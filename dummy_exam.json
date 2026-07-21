@@ -1,0 +1,156 @@
+{
+  "schemaVersion": "1.0",
+  "exam": {
+    "title": "Comprehensive Science & Mathematics Test",
+    "durationMinutes": 90,
+    "instructions": [
+      "All questions are compulsory.",
+      "Use of calculators is strictly prohibited.",
+      "Negative marking applies as indicated in the questions."
+    ]
+  },
+  "sections": [
+    {
+      "sectionId": "sec-math-1",
+      "title": "Mathematics",
+      "questionType": "SINGLE_CORRECT",
+      "subsections": [],
+      "questions": [
+        {
+          "questionId": "q-math-1",
+          "questionText": "Solve the quadratic equation: $ax^2 + bx + c = 0$. What is the standard formula for the roots $x$?",
+          "questionType": "SINGLE_CORRECT",
+          "options": {
+            "A": "$x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+            "B": "$x = \\frac{b \\pm \\sqrt{b^2 + 4ac}}{2a}$",
+            "C": "$x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{a}$",
+            "D": "$x = \\frac{-b \\pm \\sqrt{b^2 - ac}}{2a}$"
+          },
+          "correctAnswer": "A",
+          "marks": 4,
+          "negativeMarks": 1,
+          "solution": "The standard quadratic formula is derived by completing the square and is $x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+          "mathFormulas": "x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}"
+        },
+        {
+          "questionId": "q-math-2",
+          "questionText": "Evaluate the integral: $\\int e^x dx$",
+          "questionType": "SINGLE_CORRECT",
+          "options": {
+            "A": "$e^x + C$",
+            "B": "$xe^x + C$",
+            "C": "$\\ln(x) + C$",
+            "D": "$\\frac{e^x}{x} + C$"
+          },
+          "correctAnswer": "A",
+          "marks": 3,
+          "negativeMarks": 1,
+          "solution": "The derivative of $e^x$ is $e^x$, thus its integral is $e^x + C$.",
+          "mathFormulas": "\\int e^x dx = e^x + C"
+        }
+      ]
+    },
+    {
+      "sectionId": "sec-chem-1",
+      "title": "Chemistry",
+      "questionType": "MULTIPLE_CORRECT",
+      "marksPerQuestion": 4,
+      "subsections": [],
+      "questions": [
+        {
+          "questionId": "q-chem-1",
+          "questionText": "Which of the following compounds are considered strong acids in aqueous solution?",
+          "questionType": "MULTIPLE_CORRECT",
+          "options": {
+            "A": "Hydrochloric Acid (HCl)",
+            "B": "Sulfuric Acid (H2SO4)",
+            "C": "Acetic Acid (CH3COOH)",
+            "D": "Nitric Acid (HNO3)"
+          },
+          "correctAnswer": "A,B,D",
+          "marks": 4,
+          "negativeMarks": 2,
+          "solution": "HCl, H2SO4, and HNO3 are strong acids that dissociate completely in water. Acetic acid is a weak acid.",
+          "chemistryFormulas": "HCl \\rightarrow H^+ + Cl^-"
+        }
+      ]
+    },
+    {
+      "sectionId": "sec-phy-1",
+      "title": "Physics - Descriptive",
+      "questionType": "DESCRIPTIVE",
+      "marksPerQuestion": 4,
+      "subsections": [],
+      "questions": [
+        {
+          "questionId": "q-phy-1",
+          "questionText": "State Newton's Second Law of Motion and provide its mathematical expression.",
+          "questionType": "DESCRIPTIVE",
+          "options": {},
+          "correctAnswer": "",
+          "marks": 4,
+          "negativeMarks": 0,
+          "solution": "Newton's second law states that the rate of change of momentum of a body is directly proportional to the applied force. Mathematically, $F = ma$.",
+          "mathFormulas": "F = m \\cdot a"
+        }
+      ]
+    },
+    {
+      "sectionId": "sec-complex-1",
+      "title": "Logical Reasoning & Complex Formats",
+      "questionType": "SINGLE_CORRECT",
+      "marksPerQuestion": 4,
+      "subsections": [],
+      "questions": [
+        {
+          "questionId": "q-complex-1",
+          "questionText": "Consider the following experimental data:\n\n| Experiment | Reactant A (M) | Reactant B (M) | Initial Rate (M/s) |\n|---|---|---|---|\n| 1 | 0.1 | 0.1 | 0.002 |\n| 2 | 0.2 | 0.1 | 0.004 |\n| 3 | 0.1 | 0.2 | 0.008 |\n\nWhat is the overall order of the reaction?",
+          "questionType": "SINGLE_CORRECT",
+          "options": {
+            "A": "First order",
+            "B": "Second order",
+            "C": "Third order",
+            "D": "Zero order"
+          },
+          "correctAnswer": "C",
+          "marks": 4,
+          "negativeMarks": 1,
+          "solution": "From Exp 1 to 2, doubling [A] doubles the rate, so the reaction is first order with respect to A. From Exp 1 to 3, doubling [B] quadruples the rate, so the reaction is second order with respect to B. Overall order = 1 + 2 = 3.",
+          "mathFormulas": "Rate = k[A]^1[B]^2"
+        },
+        {
+          "questionId": "q-complex-2",
+          "questionText": "Consider the following statements regarding thermodynamics:\nStatement I: The entropy of an isolated system always increases in a spontaneous process.\nStatement II: The Gibbs free energy of a system at constant temperature and pressure decreases in a spontaneous process.\nStatement III: Absolute zero can be reached in a finite number of steps.\n\nWhich of the above statements is/are correct?",
+          "questionType": "SINGLE_CORRECT",
+          "options": {
+            "A": "Statements I and II only",
+            "B": "Statements II and III only",
+            "C": "Statement I only",
+            "D": "All statements I, II, and III"
+          },
+          "correctAnswer": "A",
+          "marks": 4,
+          "negativeMarks": 1,
+          "solution": "Statement I is the Second Law of Thermodynamics. Statement II is the condition for spontaneity at constant T and P. Statement III is incorrect as per the Third Law of Thermodynamics.",
+          "mathFormulas": "\\Delta G = \\Delta H - T\\Delta S"
+        },
+        {
+          "questionId": "q-complex-3",
+          "questionText": "Assertion (A): The boiling point of water is higher than that of hydrogen sulfide ($H_2S$).\nReason (R): Water molecules exhibit extensive intermolecular hydrogen bonding, whereas $H_2S$ molecules do not.\n\nChoose the correct option:",
+          "questionType": "SINGLE_CORRECT",
+          "options": {
+            "A": "Both A and R are true and R is the correct explanation of A.",
+            "B": "Both A and R are true but R is not the correct explanation of A.",
+            "C": "A is true but R is false.",
+            "D": "A is false but R is true."
+          },
+          "correctAnswer": "A",
+          "marks": 4,
+          "negativeMarks": 1,
+          "solution": "Oxygen is highly electronegative and small in size compared to Sulfur, leading to strong intermolecular hydrogen bonds in water, which significantly raises its boiling point compared to $H_2S$.",
+          "chemistryFormulas": "H_2O \\text{ vs } H_2S"
+        }
+      ]
+    }
+  ]
+}

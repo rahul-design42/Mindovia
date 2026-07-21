@@ -1,0 +1,95 @@
+import React, { createContext, useContext, useState, useEffect } from 'react';
+import * as SecureStore from 'expo-secure-store';
+import api from '../services/api';
+import { User } from '../types';
+
+interface AuthContextData {
+  user: User | null;
+  token: string | null;
+  loading: boolean;
+  signIn: (userData: User, userToken: string) => Promise<void>;
+  signOut: () => Promise<void>;
+  updateUser: (user: Partial<User>) => void;
+}
+
+const AuthContext = createContext<AuthContextData>({} as AuthContextData);
+
+export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
+  const [user, setUser] = useState<User | null>(null);
+  const [token, setToken] = useState<string | null>(null);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    async function loadStorageData() {
+      try {
+        const storedToken = await SecureStore.getItemAsync('token');
+        const storedUser = await SecureStore.getItemAsync('user');
+
+        if (storedToken && storedUser) {
+          setToken(storedToken);
+          setUser(JSON.parse(storedUser));
+          
+          // Refresh user profile in background to sync roles/privileges
+          try {
+            const res = await api.get('/users/profile');
+            const latestUser = res.data.data;
+            setUser(latestUser);
+            await SecureStore.setItemAsync('user', JSON.stringify(latestUser));
+          } catch (err) {
+            console.error('Failed to sync user profile:', err);
+          }
+        }
+      } catch (error) {
+        console.error('Failed to load auth state:', error);
+      } finally {
+        setLoading(false);
+      }
+    }
+
+    loadStorageData();
+  }, []);
+
+  const signIn = async (userData: User, userToken: string) => {
+    try {
+      await SecureStore.setItemAsync('token', userToken);
+      await SecureStore.setItemAsync('user', JSON.stringify(userData));
+      setToken(userToken);
+      setUser(userData);
+    } catch (error) {
+      console.error('Error saving auth data', error);
+    }
+  };
+
+  const signOut = async () => {
+    try {
+      await SecureStore.deleteItemAsync('token');
+      await SecureStore.deleteItemAsync('user');
+      setToken(null);
+      setUser(null);
+    } catch (error) {
+      console.error('Error signing out', error);
+    }
+  };
+
+  const updateUser = (updatedUser: Partial<User>) => {
+    if (user) {
+      const newUser = { ...user, ...updatedUser };
+      setUser(newUser);
+      SecureStore.setItemAsync('user', JSON.stringify(newUser));
+    }
+  };
+
+  return (
+    <AuthContext.Provider value={{ user, token, loading, signIn, signOut, updateUser }}>
+      {children}
+    </AuthContext.Provider>
+  );
+};
+
+export function useAuth() {
+  const context = useContext(AuthContext);
+  if (!context) {
+    throw new Error('useAuth must be used within an AuthProvider');
+  }
+  return context;
+}

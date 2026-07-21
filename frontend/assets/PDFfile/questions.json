@@ -1,0 +1,299 @@
+{
+  "schemaVersion": "1.0",
+  "exam": {
+    "title": "Civil Services (Preliminary) Examination, 2026 GENERAL STUDIES Paper-II",
+    "durationMinutes": 120,
+    "totalMarks": 200,
+    "totalQuestions": 20
+  },
+  "sections": [
+    {
+      "sectionId": "sec-1",
+      "title": "General Studies Paper-II - Subset",
+      "questionType": "mcq",
+      "marksPerQuestion": 2.5,
+      "questions": [
+        {
+          "questionId": "q-1",
+          "questionNumber": 1,
+          "questionText": "Directions for the following item: Contains a question followed by two statements. X receives three coins of different denominations: 1, 2, 5, 10 and 20. If the total amount received by X is m, does X receive a coin of denomination 5?\nStatement I: m is not a prime number.\nStatement II: The sum of the digits of m is greater than 5.",
+          "questionType": "mcq",
+          "options": {
+            "A": "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement",
+            "B": "Select this option if the question can be answered using either statement alone",
+            "C": "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone",
+            "D": "Select this option if the question cannot be answered even using any of the statements"
+          },
+          "correctAnswer": "D",
+          "marks": 2.5
+        },
+        {
+          "questionId": "q-2",
+          "questionNumber": 2,
+          "questionText": "Directions for the following item: Contains a question followed by two statements. For two distinct real numbers x and y, which of them is bigger?\nStatement I: $x^{2}<y<1$\nStatement II: $y<\\sqrt{x}<1$",
+          "questionType": "mcq",
+          "options": {
+            "A": "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement",
+            "B": "Select this option if the question can be answered using either statement alone",
+            "C": "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone",
+            "D": "Select this option if the question cannot be answered even using any of the statements"
+          },
+          "correctAnswer": "A",
+          "marks": 2.5
+        },
+        {
+          "questionId": "q-3",
+          "questionNumber": 3,
+          "questionText": "Directions for the following item: Contains a question followed by two statements. If x and y are integers, then is x even?\nStatement I: $x^{2}y^{2}$ is even.\nStatement II: $1+x^{2}+y^{2}$ is odd.",
+          "questionType": "mcq",
+          "options": {
+            "A": "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement",
+            "B": "Select this option if the question can be answered using either statement alone",
+            "C": "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone",
+            "D": "Select this option if the question cannot be answered even using any of the statements"
+          },
+          "correctAnswer": "B",
+          "marks": 2.5
+        },
+        {
+          "questionId": "q-4",
+          "questionNumber": 4,
+          "questionText": "Directions for the following item: Contains a question followed by two statements. X is a collection of certain odd numbers whereas Y is a collection of certain even numbers. T consists of the numbers all of which are either from X or from Y. Is every number of T from Y?\nStatement I: The sum of any two numbers belonging to T is even.\nStatement II: If both p and q are picked from T, then $(p-1)q$ is even.",
+          "questionType": "mcq",
+          "options": {
+            "A": "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement",
+            "B": "Select this option if the question can be answered using either statement alone",
+            "C": "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone",
+            "D": "Select this option if the question cannot be answered even using any of the statements"
+          },
+          "correctAnswer": "C",
+          "marks": 2.5
+        },
+        {
+          "questionId": "q-5",
+          "questionNumber": 5,
+          "questionText": "Directions for the following item: Contains a question followed by two statements. If x, y and z are integers, each greater than 1, then is x a prime number?\nStatement I: $xy^{2}=116$\nStatement II: $xz=261$",
+          "questionType": "mcq",
+          "options": {
+            "A": "Select this option if the question can be answered using one of these statements alone, but cannot be answered using other statement",
+            "B": "Select this option if the question can be answered using either statement alone",
+            "C": "Select this option if the question can be answered using both the statements together, but cannot be answered using either statement alone",
+            "D": "Select this option if the question cannot be answered even using any of the statements"
+          },
+          "correctAnswer": "A",
+          "marks": 2.5
+        },
+        {
+          "questionId": "q-6",
+          "questionNumber": 6,
+          "questionText": "Read the following passage and answer the item that follows. Your answers should be based solely on the passage.\n\nPassage\n'Kalagram', the cultural village set up at the Maha Kumbh Mela, unfolded as a mosaic of India's diverse regions, each represented by seven meticulously crafted 'Sanskriti Angans'- stepping through the grand portal was like entering another world. These thematic zones, inspired by iconic temples like the Dakshineshwar Kali Temple and the Brahma Mandir, were treasure troves of regional artistry. Bengal's Pattachitra paintings, Assam's bamboo crafts, Tamil Nadu's Thanjavur paintings, and Madhya Pradesh's tribal sculpture-all were showcased in these living galleries where 230 master artisans breathed life into them using age-old techniques, their hands shaping India's ancient history into creations to behold.\n\nWhich of the following conclusions are valid?\n1. Seven Sanskriti Angans, representing different regions of India, had been showcased in Kalagram.\n2. Regional artistry was recognised via the inspiration drawn from iconic temples.\n3. India's ancient history had been crafted by the contemporary craftsmanship of 230 artisans into creations to behold.\n4. Art forms from all regions of India had been showcased in these living galleries.\n\nSelect the answer using the code given below.",
+          "questionType": "mcq",
+          "options": {
+            "A": "1 and 2 only",
+            "B": "2, 3 and 4",
+            "C": "1, 2 and 4",
+            "D": "1 and 3"
+          },
+          "correctAnswer": "A",
+          "marks": 2.5
+        },
+        {
+          "questionId": "q-7",
+          "questionNumber": 7,
+          "questionText": "Read the following passage and answer the item that follows. Your answers should be based solely on the passage.\n\nPassage\n'Kalagram', the cultural village set up at the Maha Kumbh Mela, unfolded as a mosaic of India's diverse regions, each represented by seven meticulously crafted 'Sanskriti Angans'- stepping through the grand portal was like entering another world. These thematic zones, inspired by iconic temples like the Dakshineshwar Kali Temple and the Brahma Mandir, were treasure troves of regional artistry. Bengal's Pattachitra paintings, Assam's bamboo crafts, Tamil Nadu's Thanjavur paintings, and Madhya Pradesh's tribal sculpture-all were showcased in these living galleries where 230 master artisans breathed life into them using age-old techniques, their hands shaping India's ancient history into creations to behold.\n\nWhich one of the following statements is not correct?",
+          "questionType": "mcq",
+          "options": {
+            "A": "Paintings from four States of India have been mentioned.",
+            "B": "Stepping into Kalagram is likened to stepping into another world.",
+            "C": "The Angans have been described as living galleries.",
+            "D": "Kalagram is divided into thematic zones, inspired by well-known temples of India."
+          },
+          "correctAnswer": "A",
+          "marks": 2.5
+        },
+        {
+          "questionId": "q-8",
+          "questionNumber": 8,
+          "questionText": "The weight of X, in kg, is denoted by X. The weights of A, B, C, D, P, Q, R and S are measured. Given: $A+B+C+D=17$, $A+C=6$, $P+Q+S+D=15$, $P+Q+R+B=17$, $P=R$ and $Q=S$. Which one of the following statements is correct?",
+          "questionType": "mcq",
+          "options": {
+            "A": "B and D together weigh less than the total weight of P and Q.",
+            "B": "P and Q together weigh more than the total weight of A and C.",
+            "C": "P weighs more than Q.",
+            "D": "Q weighs more than P."
+          },
+          "correctAnswer": "C",
+          "marks": 2.5
+        },
+        {
+          "questionId": "q-9",
+          "questionNumber": 9,
+          "questionText": "How many words can one form by shuffling the letters of the word QUEUE, if Q is always followed by U? The words thus formed need not necessarily have any meaning.",
+          "questionType": "mcq",
+          "options": {
+            "A": "6",
+            "B": "8",
+            "C": "10",
+            "D": "12"
+          },
+          "correctAnswer": "A",
+          "marks": 2.5
+        },
+        {
+          "questionId": "q-10",
+          "questionNumber": 10,
+          "questionText": "X, Y and Z jump forward 4', 6' and 5', respectively. At 8 AM, they all land on mark 199'. How many times will they all land on the same mark (need not be at the same moment) between mark 195' and 1000', if all of them cross mark 1000' by 9 AM?",
+          "questionType": "mcq",
+          "options": {
+            "A": "11",
+            "B": "12",
+            "C": "13",
+            "D": "14"
+          },
+          "correctAnswer": "B",
+          "marks": 2.5
+        },
+        {
+          "questionId": "q-11",
+          "questionNumber": 11,
+          "questionText": "Read the following passage and answer the item that follows. Your answers should be based solely on the passage.\n\nPassage\nSport is not just about winning medals or getting jobs through a sports quota. Today's generation is struggling with issues like depression and anxiety. Parents often say that their children are inactive and rarely leave the house. Sport can help tackle these problems. From sport you can learn time management, fitness, teamwork, coordination, and so much more. We need to develop a culture in which sport is seen as a way of life-a path to building a healthier, happier society.\n\nWhich of the following conclusions are valid?\n1. Sport is more than just games; it is a way of life.\n2. Sport can help mitigate the problems of seclusion among the young.\n3. Earning laurels in sport can help one secure a job on the basis of an assigned quota.\n4. Standard corporate sector skills cannot be learnt through sport.\n\nSelect the answer using the code given below.",
+          "questionType": "mcq",
+          "options": {
+            "A": "1 and 3 only",
+            "B": "2 and 4 only",
+            "C": "1, 2 and 4",
+            "D": "1, 2 and 3"
+          },
+          "correctAnswer": "C",
+          "marks": 2.5
+        },
+        {
+          "questionId": "q-12",
+          "questionNumber": 12,
+          "questionText": "Read the following passage and answer the item that follows. Your answers should be based solely on the passage.\n\nPassage\nSport is not just about winning medals or getting jobs through a sports quota. Today's generation is struggling with issues like depression and anxiety. Parents often say that their children are inactive and rarely leave the house. Sport can help tackle these problems. From sport you can learn time management, fitness, teamwork, coordination, and so much more. We need to develop a culture in which sport is seen as a way of life-a path to building a healthier, happier society.\n\nWhich of the following statements is/are correct?\n1. Parents are not encouraging enough when it comes to children playing sport.\n2. Participation in sporting activities can help develop life skills.\n3. Sport as a way of life can help evolve the very nature of society itself.\n\nSelect the answer using the code given below.",
+          "questionType": "mcq",
+          "options": {
+            "A": "1 and 3",
+            "B": "2 and 3",
+            "C": "2 only",
+            "D": "3 only"
+          },
+          "correctAnswer": "B",
+          "marks": 2.5
+        },
+        {
+          "questionId": "q-13",
+          "questionNumber": 13,
+          "questionText": "A toy T jumps forward or backward. In each forward jump, it moves 5' forward whereas in each backward jump, it moves 2' backward. If in 31 jumps, T moves exactly 15' forward, then what is the difference of the number of forward and backward jumps?",
+          "questionType": "mcq",
+          "options": {
+            "A": "6",
+            "B": "7",
+            "C": "8",
+            "D": "9"
+          },
+          "correctAnswer": "B",
+          "marks": 2.5
+        },
+        {
+          "questionId": "q-14",
+          "questionNumber": 14,
+          "questionText": "Eight persons P, Q, R, S, T, U, V and W sit around a round table in eight different seats placed with equal distance between any two consecutive seats. Both P and R are adjacent to Q. Both T and R are adjacent to S. Both U and W are adjacent V. S and W are on opposite chairs. If while going in the clockwise direction around the table from P, one meets R before T, then how many persons shall cross while moving in the clockwise direction around the table before meeting W?",
+          "questionType": "mcq",
+          "options": {
+            "A": "5",
+            "B": "4",
+            "C": "2",
+            "D": "1"
+          },
+          "correctAnswer": "B",
+          "marks": 2.5
+        },
+        {
+          "questionId": "q-15",
+          "questionNumber": 15,
+          "questionText": "The top of a table is rectangular and its dimensions are 6' × 10'. Two rectangular portions of the table top are painted in blue colour; both these portions have dimensions 2.5' × 8' and each of them has exactly two sides common with two edges of the table top. If the table is fixed to the ground and the remaining portion of the table top is painted in white, how many different patterns are possible when observed from above?",
+          "questionType": "mcq",
+          "options": {
+            "A": "2",
+            "B": "4",
+            "C": "6",
+            "D": "8"
+          },
+          "correctAnswer": "A",
+          "marks": 2.5
+        },
+        {
+          "questionId": "q-16",
+          "questionNumber": 16,
+          "questionText": "Read the following passage and answer the item that follows. Your answers should be based solely on the passage.\n\nPassage\nHow is deflation done? Most countries use a method called 'double deflation', where input and output prices are deflated separately. Consider a manufacturer importing oil for use in production. If oil prices fall, output prices do not and quantities remain the same, real value added should not change. But if the same deflator is used for inputs and outputs, as in India, it would look as if the manufacturer had become more productive.\n\nWhich of the following statements is/are correct?\n1. Real value should not change in the instance of static output cost and unchanged quantities against falling oil prices.\n2. Deflators are to be used separately for inputs and outputs, and this is a practice universally adopted by all economies.\n\nSelect the answer using the code given below.",
+          "questionType": "mcq",
+          "options": {
+            "A": "1 only",
+            "B": "2 only",
+            "C": "Both 1 and 2",
+            "D": "Neither 1 nor 2"
+          },
+          "correctAnswer": "A",
+          "marks": 2.5
+        },
+        {
+          "questionId": "q-17",
+          "questionNumber": 17,
+          "questionText": "Read the following passage and answer the item that follows. Your answers should be based solely on the passage.\n\nPassage\nHow is deflation done? Most countries use a method called 'double deflation', where input and output prices are deflated separately. Consider a manufacturer importing oil for use in production. If oil prices fall, output prices do not and quantities remain the same, real value added should not change. But if the same deflator is used for inputs and outputs, as in India, it would look as if the manufacturer had become more productive.\n\nWhich of the following assumptions is/are valid?\n1. Deflation strategies can be used to make manufacturers appear to be doing better than they actually are.\n2. When input and output prices are both deflated against a single input price, it is referred to as 'double deflation'.\n\nSelect the answer using the code given below.",
+          "questionType": "mcq",
+          "options": {
+            "A": "1 only",
+            "B": "2 only",
+            "C": "Both 1 and 2",
+            "D": "Neither 1 nor 2"
+          },
+          "correctAnswer": "C",
+          "marks": 2.5
+        },
+        {
+          "questionId": "q-18",
+          "questionNumber": 18,
+          "questionText": "A pattern formed by two characters a and b is repeated more than once in the following string: $\\times b\\times a\\times a\\times\\times a\\times a\\times bab$ . What is x x in the 7th and 8th positions from the left in the above string?",
+          "questionType": "mcq",
+          "options": {
+            "A": "aa",
+            "B": "ab",
+            "C": "ba",
+            "D": "bb"
+          },
+          "correctAnswer": "B",
+          "marks": 2.5
+        },
+        {
+          "questionId": "q-19",
+          "questionNumber": 19,
+          "questionText": "If $10^{m}\\times1000\\times n=75^{25}\\times25^{32}\\times32^{75}$, where n is not divisible by 10, then the value of m is",
+          "questionType": "mcq",
+          "options": {
+            "A": "101",
+            "B": "111",
+            "C": "121",
+            "D": "131"
+          },
+          "correctAnswer": "C",
+          "marks": 2.5
+        },
+        {
+          "questionId": "q-20",
+          "questionNumber": 20,
+          "questionText": "The speed of a train T is 100 km per hour and the speed of a person P is 4 km per hour. T crosses P in 15 seconds, if P travels along the direction of motion of T. If P travels along the opposite direction of T, then in how much time does T cross P, in seconds, approximately?",
+          "questionType": "mcq",
+          "options": {
+            "A": "13.51",
+            "B": "13.65",
+            "C": "13.85",
+            "D": "14.05"
+          },
+          "correctAnswer": "B",
+          "marks": 2.5
+        }
+      ]
+    }
+  ]
+}

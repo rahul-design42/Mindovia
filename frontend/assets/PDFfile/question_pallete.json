@@ -1,0 +1,188 @@
+{
+  "schemaVersion": "banani-v1",
+  "metadata": {
+    "title": "Comprehensive Master Template Exam",
+    "description": "A dummy template showcasing every possible configuration, question type, and option layout.",
+    "examType": "UPSC",
+    "paperType": "General Studies",
+    "year": 2026,
+    "durationMinutes": 120,
+    "totalMarks": 200,
+    "totalQuestions": 5,
+    "language": "english",
+    "instructions": [
+      "Read all questions carefully.",
+      "Negative marking applies to certain sections."
+    ]
+  },
+  "sections": [
+    {
+      "sectionId": "SEC-01",
+      "title": "Section A: Polity & Governance (Standard MCQ)",
+      "description": "Standard objective questions with 4 options.",
+      "questionType": "multiple_choice",
+      "marksPerQuestion": 2,
+      "negativeMarks": 0.66,
+      "instructions": [
+        "Select the single most appropriate option."
+      ],
+      "questions": [
+        {
+          "questionId": "Q-101",
+          "questionNumber": 1,
+          "subject": "Polity",
+          "topic": "Constitutional Framework",
+          "difficulty": "medium",
+          "questionText": "Consider the following statements regarding the 'Basic Structure' doctrine:\n1. It was first articulated in the Kesavananda Bharati case (1973).\n2. The Constitution of India explicitly defines what constitutes the 'Basic Structure'.\nWhich of the statements given above is/are correct?",
+          "options": {
+            "A": "1 only",
+            "B": "2 only",
+            "C": "Both 1 and 2",
+            "D": "Neither 1 nor 2"
+          },
+          "correctAnswer": "A",
+          "explanation": "Statement 1 is correct: The basic structure doctrine was established in the Kesavananda Bharati judgment (1973).\nStatement 2 is incorrect: The Constitution does not define the basic structure; it is a judicial innovation.",
+          "wordLimit": null,
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "confidenceScore": 0.95,
+          "status": "published"
+        }
+      ]
+    },
+    {
+      "sectionId": "SEC-02",
+      "title": "Section B: Science & Technology (Assertion-Reason)",
+      "description": "Assertion and Reason format questions.",
+      "questionType": "multiple_choice",
+      "marksPerQuestion": 2,
+      "negativeMarks": 0.66,
+      "instructions": [
+        "A: Both Assertion and Reason are true, and Reason is the correct explanation of Assertion.",
+        "B: Both Assertion and Reason are true, but Reason is NOT the correct explanation.",
+        "C: Assertion is true, but Reason is false.",
+        "D: Assertion is false, but Reason is true."
+      ],
+      "questions": [
+        {
+          "questionId": "Q-201",
+          "questionNumber": 2,
+          "subject": "Science",
+          "topic": "Space Technology",
+          "difficulty": "hard",
+          "questionText": "Assertion (A): Satellites in Geostationary Earth Orbit (GEO) appear stationary from the Earth's surface.\nReason (R): Their orbital period is exactly equal to the Earth's rotational period and they orbit above the equator.",
+          "options": {
+            "A": "Both A and R are true and R is the correct explanation of A",
+            "B": "Both A and R are true but R is not the correct explanation of A",
+            "C": "A is true but R is false",
+            "D": "A is false but R is true"
+          },
+          "correctAnswer": "A",
+          "explanation": "A geostationary orbit matches the Earth's rotation (approx 24 hours) and must be directly above the equator, making the satellite appear perfectly still from the ground.",
+          "wordLimit": null,
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "confidenceScore": 0.98,
+          "status": "published"
+        }
+      ]
+    },
+    {
+      "sectionId": "SEC-03",
+      "title": "Section C: CSAT Comprehension (Passage Based)",
+      "description": "Reading comprehension passages.",
+      "questionType": "comprehension",
+      "marksPerQuestion": 2.5,
+      "negativeMarks": 0.83,
+      "instructions": [
+        "Read the passage and answer the questions that follow."
+      ],
+      "questions": [
+        {
+          "questionId": "Q-301",
+          "questionNumber": 3,
+          "subject": "CSAT",
+          "topic": "Reading Comprehension",
+          "difficulty": "medium",
+          "questionText": "Passage: Global warming threatens biodiversity by altering habitats. Many species are forced to migrate towards poles.\nQuestion: According to the passage, what is the primary threat to biodiversity?",
+          "options": {
+            "A": "Industrial pollution",
+            "B": "Habitat alteration due to global warming",
+            "C": "Overhunting by humans",
+            "D": "Natural evolutionary processes"
+          },
+          "correctAnswer": "B",
+          "explanation": "The passage explicitly states: \"Global warming threatens biodiversity by altering habitats.\"",
+          "wordLimit": null,
+          "marks": 2.5,
+          "negativeMarks": 0.83,
+          "confidenceScore": 0.9,
+          "status": "published"
+        }
+      ]
+    },
+    {
+      "sectionId": "SEC-04",
+      "title": "Section D: Mains Subjective (Essay/Descriptive)",
+      "description": "Subjective questions requiring detailed written answers.",
+      "questionType": "subjective",
+      "marksPerQuestion": 15,
+      "negativeMarks": 0,
+      "instructions": [
+        "Answer the following question in about 250 words."
+      ],
+      "questions": [
+        {
+          "questionId": "Q-401",
+          "questionNumber": 4,
+          "subject": "Economy",
+          "topic": "Inclusive Growth",
+          "difficulty": "hard",
+          "questionText": "Evaluate the impact of digital financial inclusion on poverty alleviation in India. Discuss the challenges that remain.",
+          "options": {},
+          "correctAnswer": "",
+          "explanation": "Structure of the answer:\n1. Introduction: Define digital financial inclusion.\n2. Impact: Direct Benefit Transfer (DBT), access to credit, reduction of leakages.\n3. Challenges: Digital divide, financial literacy, cybersecurity.\n4. Conclusion: Way forward.",
+          "wordLimit": 250,
+          "marks": 15,
+          "negativeMarks": 0,
+          "confidenceScore": 0.95,
+          "status": "published"
+        }
+      ]
+    },
+    {
+      "sectionId": "SEC-05",
+      "title": "Section E: Multiple Statements / Complex Coding",
+      "description": "Questions with multiple statements and combination codes.",
+      "questionType": "multiple_choice",
+      "marksPerQuestion": 2,
+      "negativeMarks": 0.66,
+      "instructions": [
+        "Select the correct answer using the code given below."
+      ],
+      "questions": [
+        {
+          "questionId": "Q-501",
+          "questionNumber": 5,
+          "subject": "Environment",
+          "topic": "International Conventions",
+          "difficulty": "hard",
+          "questionText": "Consider the following pairs:\n1. Ramsar Convention : Wetlands\n2. Bonn Convention : Migratory Species\n3. Basel Convention : Persistent Organic Pollutants\n\nWhich of the pairs given above is/are correctly matched?",
+          "options": {
+            "A": "1 and 2 only",
+            "B": "2 and 3 only",
+            "C": "1 and 3 only",
+            "D": "1, 2, and 3"
+          },
+          "correctAnswer": "A",
+          "explanation": "Pairs 1 and 2 are correctly matched.\nPair 3 is incorrectly matched. The Basel Convention deals with the Control of Transboundary Movements of Hazardous Wastes and their Disposal.\nPersistent Organic Pollutants (POPs) are covered under the **Stockholm Convention**.",
+          "wordLimit": null,
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "confidenceScore": 1.0,
+          "status": "published"
+        }
+      ]
+    }
+  ]
+}

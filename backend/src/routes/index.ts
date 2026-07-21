@@ -1,0 +1,57 @@
+import { Router } from 'express';
+import authRoutes from './auth.routes';
+import userRoutes from './user.routes';
+import courseRoutes from './course.routes';
+import subjectRoutes from './subject.routes';
+import currentAffairsRoutes from './currentAffairs.routes';
+import testRoutes from './test.routes';
+import aiRoutes from './ai.routes';
+import analyticsRoutes from './analytics.routes';
+import plannerRoutes from './planner.routes';
+import communityRoutes from './community.routes';
+import upscRoutes from './upsc.routes';
+import chatRoutes from './chat.routes';
+import groupRoutes from './group.routes';
+import institutionRoutes from './institution.routes';
+import learningRoutes from './learning.routes';
+import personalLearningRoutes from './personal-learning.routes';
+import userExamRoutes from './userExam.routes';
+import classRoutes from './class.routes';
+import resourceRoutes from './resource.routes';
+import announcementRoutes from './announcement.routes';
+import dashboardRoutes from './dashboard.routes';
+import accountRoutes from './account.routes';
+import educatorProfileRoutes from './educatorProfile.routes';
+import draftRoutes from './draft.routes';
+import examParserRoutes from './exam-parser.routes';
+
+const router = Router();
+
+router.use('/drafts', draftRoutes);
+router.use('/auth', authRoutes);
+router.use('/users', userRoutes);
+router.use('/institutions', institutionRoutes);
+router.use('/courses', courseRoutes);
+router.use('/subjects', subjectRoutes);
+router.use('/current-affairs', currentAffairsRoutes);
+router.use('/tests', testRoutes);
+router.use('/ai', aiRoutes);
+router.use('/analytics', analyticsRoutes);
+router.use('/planner', plannerRoutes);
+router.use('/community', communityRoutes);
+router.use('/upsc', upscRoutes);
+router.use('/chats', chatRoutes);
+router.use('/groups', groupRoutes);
+router.use('/learning', learningRoutes);
+router.use('/personal-learning', personalLearningRoutes);
+router.use('/user-exams', userExamRoutes);
+router.use('/classes', classRoutes);
+router.use('/resources', resourceRoutes);
+router.use('/announcements', announcementRoutes);
+router.use('/dashboard', dashboardRoutes);
+router.use('/account', accountRoutes);
+router.use('/educator-profile', educatorProfileRoutes);
+router.use('/exam-parser', examParserRoutes);
+
+export default router;
+

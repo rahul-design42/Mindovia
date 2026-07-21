@@ -1,0 +1,121 @@
+import mongoose, { Schema, Document } from 'mongoose';
+
+export interface IInstitution extends Document {
+  name: string;
+  slug: string;
+  logo?: string;
+  banner?: string;
+  description?: string;
+  institutionType: string;
+  website?: string;
+  email?: string;
+  phone?: string;
+  address?: string;
+  country?: string;
+  state?: string;
+  city?: string;
+  postalCode?: string;
+  status: 'Active' | 'Pending Approval' | 'Suspended' | 'Closing' | 'Closed' | 'Archived';
+  ownerId: mongoose.Types.ObjectId;
+  
+  studentJoinCode?: string;
+  teacherJoinCode?: string;
+  joinCodeStatus: 'Active' | 'Disabled';
+  joinCodeCreatedAt?: Date;
+  joinCodeLastRegeneratedAt?: Date;
+  
+  // Settings that don't belong in the root level can go here
+  settings?: {
+    studentJoining?: 'Auto Approve' | 'Require Approval';
+    teacherJoining?: 'Auto Approve' | 'Require Approval';
+    requiredJoiningFields?: string[];
+    allowMultipleClassMembership?: boolean;
+    timezone?: string;
+    language?: string;
+    visibility?: 'Public' | 'Private';
+    themeColor?: string;
+    academicSession?: string;
+    teacherPermissions?: {
+      createClasses?: boolean;
+      editClasses?: boolean;
+      createSubjects?: boolean;
+      createTests?: boolean;
+      publishTests?: boolean;
+      uploadResources?: boolean;
+      createAnnouncements?: boolean;
+      viewAnalytics?: boolean;
+    };
+    studentPolicies?: {
+      uploadPersonalExams?: boolean;
+      downloadResources?: boolean;
+      viewLeaderboard?: boolean;
+      accessPreviousYearPapers?: boolean;
+    };
+  };
+  
+  closedAt?: Date;
+  recoveryEndsAt?: Date;
+  createdAt: Date;
+  updatedAt: Date;
+}
+
+const InstitutionSchema: Schema = new Schema({
+  name: { type: String, required: true },
+  slug: { type: String, required: true, unique: true },
+  logo: { type: String },
+  banner: { type: String },
+  description: { type: String },
+  institutionType: { type: String, required: true },
+  website: { type: String },
+  email: { type: String },
+  phone: { type: String },
+  address: { type: String },
+  country: { type: String },
+  state: { type: String },
+  city: { type: String },
+  postalCode: { type: String },
+  ownerId: { type: Schema.Types.ObjectId, ref: 'User', required: true },
+  
+  studentJoinCode: { type: String, unique: true, sparse: true },
+  teacherJoinCode: { type: String, unique: true, sparse: true },
+  joinCodeStatus: { type: String, enum: ['Active', 'Disabled'], default: 'Active' },
+  joinCodeCreatedAt: { type: Date },
+  joinCodeLastRegeneratedAt: { type: Date },
+
+  settings: {
+    studentJoining: { type: String, enum: ['Auto Approve', 'Require Approval'], default: 'Require Approval' },
+    teacherJoining: { type: String, enum: ['Auto Approve', 'Require Approval'], default: 'Require Approval' },
+    requiredJoiningFields: [{ type: String }],
+    allowMultipleClassMembership: { type: Boolean, default: false },
+    timezone: { type: String, default: 'UTC' },
+    language: { type: String, default: 'English' },
+    visibility: { type: String, enum: ['Public', 'Private'], default: 'Public' },
+    themeColor: { type: String },
+    academicSession: { type: String },
+    teacherPermissions: {
+      createClasses: { type: Boolean, default: true },
+      editClasses: { type: Boolean, default: true },
+      createSubjects: { type: Boolean, default: true },
+      createTests: { type: Boolean, default: true },
+      publishTests: { type: Boolean, default: true },
+      uploadResources: { type: Boolean, default: true },
+      createAnnouncements: { type: Boolean, default: true },
+      viewAnalytics: { type: Boolean, default: true }
+    },
+    studentPolicies: {
+      uploadPersonalExams: { type: Boolean, default: true },
+      downloadResources: { type: Boolean, default: true },
+      viewLeaderboard: { type: Boolean, default: true },
+      accessPreviousYearPapers: { type: Boolean, default: true }
+    }
+  },
+  status: { 
+    type: String, 
+    enum: ['Active', 'Pending Approval', 'Suspended', 'Closing', 'Closed', 'Archived'], 
+    default: 'Active' 
+  },
+  closedAt: { type: Date },
+  recoveryEndsAt: { type: Date }
+}, { timestamps: true });
+
+export default mongoose.models.Institution || mongoose.model<IInstitution>('Institution', InstitutionSchema);
