@@ -6,21 +6,21 @@ export function resolveSequences(candidates: ScoredCandidate[], context: ParserC
     const moduleName = 'SequenceResolver';
     const startTime = Date.now();
 
-    let currentSequence: ResolvedSequence | null = null;
     let currentQuestion: QuestionChain | null = null;
     let currentOptionChain: OptionChain | null = null;
 
-    const startNewSequence = () => {
-        currentSequence = {
+    const startNewSequence = (): ResolvedSequence => {
+        const seq: ResolvedSequence = {
             sequenceId: crypto.randomUUID(),
             questions: [],
             sequenceConfidence: 0.0, // Computed at the end
             warnings: []
         };
-        sequences.push(currentSequence);
+        sequences.push(seq);
+        return seq;
     };
 
-    startNewSequence(); // Start initial default sequence
+    let currentSequence: ResolvedSequence = startNewSequence(); // Start initial default sequence
 
     // Track state for sequencing
     let expectedQuestionNum = 1;
@@ -32,9 +32,9 @@ export function resolveSequences(candidates: ScoredCandidate[], context: ParserC
         // Handle structural dividers (Sections / Passages)
         if (c.type === 'SECTION_HEADING' || c.type === 'SUBSECTION_HEADING') {
             // Start a new sequence upon major dividers
-            startNewSequence();
-            if (c.type === 'SECTION_HEADING') currentSequence!.sectionHeading = c;
-            if (c.type === 'SUBSECTION_HEADING') currentSequence!.subsectionHeading = c;
+            currentSequence = startNewSequence();
+            if (c.type === 'SECTION_HEADING') currentSequence.sectionHeading = c;
+            if (c.type === 'SUBSECTION_HEADING') currentSequence.subsectionHeading = c;
             
             // Reset expectations for new sections
             expectedQuestionNum = 1; 

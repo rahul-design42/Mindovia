@@ -12,7 +12,7 @@ function joinTokens(tokens: Token[]): string {
     let result = tokens[0].originalText;
     for (let i = 1; i < tokens.length; i++) {
         const curr = tokens[i];
-        if (curr.tokenType === 'PUNCTUATION' || curr.tokenType === 'SYMBOL') {
+        if (curr.tokenType === 'PUNCTUATION' || curr.tokenType === 'MATH_SYMBOL') {
             // Heuristic: attach punctuation without space
             result += curr.originalText;
         } else {
