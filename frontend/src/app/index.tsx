@@ -10,7 +10,7 @@ import { useAuth } from '../context/AuthContext';
 
 const { width } = Dimensions.get('window');
 
-export default function SplashScreen() {
+export default function OnboardingScreen() {
   const router = useRouter();
   const { user, token, loading } = useAuth();
   const [currentIndex, setCurrentIndex] = useState(0);

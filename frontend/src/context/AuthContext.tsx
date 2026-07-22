@@ -22,12 +22,22 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   useEffect(() => {
     async function loadStorageData() {
       try {
-        const storedToken = await SecureStore.getItemAsync('token');
-        const storedUser = await SecureStore.getItemAsync('user');
+        const getWithTimeout = (key: string) =>
+          Promise.race([
+            SecureStore.getItemAsync(key),
+            new Promise<null>((resolve) => setTimeout(() => resolve(null), 1000)),
+          ]);
+
+        const storedToken = await getWithTimeout('token');
+        const storedUser = await getWithTimeout('user');
 
         if (storedToken && storedUser) {
           setToken(storedToken);
-          setUser(JSON.parse(storedUser));
+          try {
+            setUser(JSON.parse(storedUser));
+          } catch (e) {
+            console.error('Invalid JSON stored user', e);
+          }
           
           // Non-blocking background sync of user profile
           api.get('/users/profile')
