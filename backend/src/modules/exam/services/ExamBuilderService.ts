@@ -2,6 +2,13 @@ import mongoose from 'mongoose';
 import Exam from '../models/Exam';
 import UserExam from '../models/UserExam';
 import Question from '../models/Question';
+import ExamDraft from '../models/ExamDraft';
+import ExamResult from '../models/ExamResult';
+import ExamAttempt from '../models/ExamAttempt';
+import QuestionResponse from '../models/QuestionResponse';
+import Section from '../models/Section';
+import Subsection from '../models/Subsection';
+import InstitutionMember from '../../../models/InstitutionMember';
 import ApiError from '../../../utils/ApiError';
 
 export class ExamBuilderService {
@@ -53,19 +60,19 @@ export class ExamBuilderService {
         // Attach user progress
         if (user) {
             const examIds = exams.map((e: any) => e._id);
-            const results = await mongoose.model('ExamResult').find({ examId: { $in: examIds }, userId: user._id, published: true }).lean();
+            const results = await ExamResult.find({ examId: { $in: examIds }, userId: user._id, published: true }).lean();
             
             exams.forEach((exam: any) => {
                 const examResults = results.filter((r: any) => r.examId.toString() === exam._id.toString());
                 if (examResults.length > 0) {
                     examResults.sort((a: any, b: any) => new Date(a.createdAt).getTime() - new Date(b.createdAt).getTime());
-                    const best = [...examResults].sort((a: any, b: any) => b.totalScore - a.totalScore)[0];
+                    const best = [...examResults].sort((a: any, b: any) => ((b.totalScore || 0) - (a.totalScore || 0)))[0];
                     const latest = examResults[examResults.length - 1];
                     exam.userProgress = {
                         attempts: examResults.length,
-                        bestScore: Number(best.totalScore.toFixed(2)),
-                        latestScore: Number(latest.totalScore.toFixed(2)),
-                        latestDate: latest.createdAt
+                        bestScore: best?.totalScore != null ? Number(Number(best.totalScore).toFixed(2)) : 0,
+                        latestScore: latest?.totalScore != null ? Number(Number(latest.totalScore).toFixed(2)) : 0,
+                        latestDate: latest?.createdAt
                     };
                 } else {
                     exam.userProgress = { attempts: 0 };
@@ -75,10 +82,9 @@ export class ExamBuilderService {
 
         // Fetch drafts
         let drafts: any[] = [];
-        const ExamDraft = mongoose.model('ExamDraft');
         
         if (query.institutionId) {
-           const member = await mongoose.model('InstitutionMember').findOne({ institutionId: query.institutionId, userId: user._id });
+           const member = await InstitutionMember.findOne({ institutionId: query.institutionId, userId: user._id });
            if (member) {
                if (member.role === 'Owner' || member.role === 'Institution Admin') {
                    drafts = await ExamDraft.find({ institutionId: query.institutionId }).lean();
@@ -114,9 +120,9 @@ export class ExamBuilderService {
             throw new ApiError(403, 'This exam is currently not available');
         }
 
-        const sections = await mongoose.model('Section').find({ examId: exam._id }).lean();
-        const subsections = await mongoose.model('Subsection').find({ sectionId: { $in: sections.map(s => s._id) } }).lean();
-        const questions = await mongoose.model('Question').find({ examId: exam._id }).lean();
+        const sections = await Section.find({ examId: exam._id }).lean();
+        const subsections = await Subsection.find({ sectionId: { $in: sections.map(s => s._id) } }).lean();
+        const questions = await Question.find({ examId: exam._id }).lean();
 
         const examData: any = {
             ...exam,
@@ -135,7 +141,7 @@ export class ExamBuilderService {
         };
 
         if ((exam as any).questionIds && (exam as any).questionIds.length > 0 && examData.sections.length === 0) {
-            const flatQuestions = await mongoose.model('Question').find({ _id: { $in: (exam as any).questionIds } }).lean();
+            const flatQuestions = await Question.find({ _id: { $in: (exam as any).questionIds } }).lean();
             examData.questions = flatQuestions;
         }
 
@@ -163,16 +169,16 @@ export class ExamBuilderService {
             }
         }
 
-        await mongoose.model('Section').deleteMany({ examId: exam._id });
-        await mongoose.model('Question').deleteMany({ examId: exam._id });
+        await Section.deleteMany({ examId: exam._id });
+        await Question.deleteMany({ examId: exam._id });
         
         // Find all attempts to delete their responses and results
-        const attempts = await mongoose.model('ExamAttempt').find({ examId: exam._id }).select('_id');
+        const attempts = await ExamAttempt.find({ examId: exam._id }).select('_id');
         const attemptIds = attempts.map(a => a._id);
         
-        await mongoose.model('QuestionResponse').deleteMany({ attemptId: { $in: attemptIds } });
-        await mongoose.model('ExamResult').deleteMany({ examId: exam._id });
-        await mongoose.model('ExamAttempt').deleteMany({ examId: exam._id });
+        await QuestionResponse.deleteMany({ attemptId: { $in: attemptIds } });
+        await ExamResult.deleteMany({ examId: exam._id });
+        await ExamAttempt.deleteMany({ examId: exam._id });
         
         await Exam.findByIdAndDelete(examId);
     }
@@ -227,3 +233,4 @@ export class ExamBuilderService {
 }
 
 export default ExamBuilderService;
+

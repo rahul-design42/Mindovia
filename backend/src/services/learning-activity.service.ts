@@ -109,7 +109,7 @@ export class LearningActivityService {
     
     // Overall stats
     const allActivities = await LearningActivity.find({ userId });
-    const totalStudySeconds = allActivities.reduce((acc, a) => acc + a.duration, 0);
+    const totalStudySeconds = allActivities.reduce((acc, a) => acc + (a.duration || 0), 0);
     const studyHours = (totalStudySeconds / 3600).toFixed(1);
 
     const attempts = await ExamAttempt.find({ userId, submitted: true });
@@ -117,8 +117,8 @@ export class LearningActivityService {
     let correctCount = 0;
     
     attempts.forEach(a => {
-      questionsSolved += (a.correctCount + a.incorrectCount);
-      correctCount += a.correctCount;
+      questionsSolved += ((a.correctCount || 0) + (a.incorrectCount || 0));
+      correctCount += (a.correctCount || 0);
     });
 
     const accuracy = questionsSolved > 0 ? Math.round((correctCount / questionsSolved) * 100) : 0;

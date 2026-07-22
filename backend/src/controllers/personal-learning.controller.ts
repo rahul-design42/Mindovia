@@ -6,7 +6,7 @@ import RevisionService from '../services/revision.service';
 
 export const getOverview = async (req: Request, res: Response) => {
   try {
-    const userId = req.user.id;
+    const userId = req.user.id || req.user._id;
     const stats = await LearningActivityService.getDashboardStats(userId);
     const recommendations = await RecommendationService.generateRecommendations(userId);
     const hour = new Date().getHours();
@@ -19,43 +19,52 @@ export const getOverview = async (req: Request, res: Response) => {
       data: { user: { name: req.user.displayName || req.user.name || 'Student', greeting }, stats, recommendations }
     });
   } catch (error: any) {
-    res.status(500).json({ success: false, message: 'Server error' });
+    console.error('Error in getOverview:', error);
+    res.status(500).json({ success: false, message: error.message || 'Server error' });
   }
 };
 
 export const getPracticeDashboard = async (req: Request, res: Response) => {
   try {
-    const data = await PracticeService.getPracticeDashboard(req.user.id);
+    const userId = req.user.id || req.user._id;
+    const data = await PracticeService.getPracticeDashboard(userId);
     res.json({ success: true, data });
   } catch (error: any) {
-    res.status(500).json({ success: false, message: 'Server error' });
+    console.error('Error in getPracticeDashboard:', error);
+    res.status(500).json({ success: false, message: error.message || 'Server error' });
   }
 };
 
 export const startPracticeSession = async (req: Request, res: Response) => {
   try {
     const { type, count, filters } = req.body;
-    const data = await PracticeService.generatePracticeSession(req.user.id, type, count, filters);
+    const userId = req.user.id || req.user._id;
+    const data = await PracticeService.generatePracticeSession(userId, type, count, filters);
     res.json({ success: true, data });
   } catch (error: any) {
-    res.status(500).json({ success: false, message: 'Server error' });
+    console.error('Error in startPracticeSession:', error);
+    res.status(500).json({ success: false, message: error.message || 'Server error' });
   }
 };
 
 export const getRevisionDashboard = async (req: Request, res: Response) => {
   try {
-    const data = await RevisionService.getRevisionDashboard(req.user.id);
+    const userId = req.user.id || req.user._id;
+    const data = await RevisionService.getRevisionDashboard(userId);
     res.json({ success: true, data });
   } catch (error: any) {
-    res.status(500).json({ success: false, message: 'Server error' });
+    console.error('Error in getRevisionDashboard:', error);
+    res.status(500).json({ success: false, message: error.message || 'Server error' });
   }
 };
 
 export const getProgressAnalytics = async (req: Request, res: Response) => {
   try {
-    const data = await LearningActivityService.getProgressAnalytics(req.user.id);
+    const userId = req.user.id || req.user._id;
+    const data = await LearningActivityService.getProgressAnalytics(userId);
     res.json({ success: true, data });
   } catch (error: any) {
-    res.status(500).json({ success: false, message: 'Server error' });
+    console.error('Error in getProgressAnalytics:', error);
+    res.status(500).json({ success: false, message: error.message || 'Server error' });
   }
 };
