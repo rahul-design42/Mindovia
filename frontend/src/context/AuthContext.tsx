@@ -29,15 +29,18 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
           setToken(storedToken);
           setUser(JSON.parse(storedUser));
           
-          // Refresh user profile in background to sync roles/privileges
-          try {
-            const res = await api.get('/users/profile');
-            const latestUser = res.data.data;
-            setUser(latestUser);
-            await SecureStore.setItemAsync('user', JSON.stringify(latestUser));
-          } catch (err) {
-            console.error('Failed to sync user profile:', err);
-          }
+          // Non-blocking background sync of user profile
+          api.get('/users/profile')
+            .then(async (res) => {
+              if (res.data?.data) {
+                const latestUser = res.data.data;
+                setUser(latestUser);
+                await SecureStore.setItemAsync('user', JSON.stringify(latestUser));
+              }
+            })
+            .catch((err) => {
+              console.error('Failed to sync user profile in background:', err);
+            });
         }
       } catch (error) {
         console.error('Failed to load auth state:', error);
