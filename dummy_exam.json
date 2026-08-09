@@ -119,6 +119,31 @@
           "mathFormulas": "Rate = k[A]^1[B]^2"
         },
         {
+          "questionId": "q-complex-match-1",
+          "questionText": "Match List-I (Organic Compound) with List-II (Functional Group):",
+          "questionType": "SINGLE_CORRECT",
+          "table": {
+            "title": "Match List Table",
+            "headers": ["List-I (Compound)", "List-II (Functional Group)"],
+            "rows": [
+              ["(A) Ethanol ($CH_3CH_2OH$)", "(P) Alcohol ($-OH$)"],
+              ["(B) Ethanoic acid ($CH_3COOH$)", "(Q) Carboxylic acid ($-COOH$)"],
+              ["(C) Propanone ($CH_3COCH_3$)", "(R) Ketone ($>C=O$)"],
+              ["(D) Ethanal ($CH_3CHO$)", "(S) Aldehyde ($-CHO$)"]
+            ]
+          },
+          "options": {
+            "A": "A-P, B-Q, C-R, D-S",
+            "B": "A-Q, B-P, C-S, D-R",
+            "C": "A-S, B-R, C-Q, D-P",
+            "D": "A-P, B-R, C-Q, D-S"
+          },
+          "correctAnswer": "A",
+          "marks": 4,
+          "negativeMarks": 1,
+          "solution": "Ethanol is an alcohol, Ethanoic acid is a carboxylic acid, Propanone is a ketone, and Ethanal is an aldehyde."
+        },
+        {
           "questionId": "q-complex-2",
           "questionText": "Consider the following statements regarding thermodynamics:\nStatement I: The entropy of an isolated system always increases in a spontaneous process.\nStatement II: The Gibbs free energy of a system at constant temperature and pressure decreases in a spontaneous process.\nStatement III: Absolute zero can be reached in a finite number of steps.\n\nWhich of the above statements is/are correct?",
           "questionType": "SINGLE_CORRECT",

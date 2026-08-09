@@ -1,5 +1,5 @@
 import React, { useEffect, Component, ReactNode } from 'react';
-import { View, Text, StyleSheet } from 'react-native';
+import { View, Text, StyleSheet, NativeModules } from 'react-native';
 import { Stack } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
 import { KeyboardProvider } from 'react-native-keyboard-controller';
@@ -59,6 +59,14 @@ function RootLayoutNav() {
   );
 }
 
+function SafeKeyboardProvider({ children }: { children: ReactNode }) {
+  const isKeyboardControllerAvailable = !!NativeModules.KeyboardController;
+  if (isKeyboardControllerAvailable) {
+    return <KeyboardProvider>{children}</KeyboardProvider>;
+  }
+  return <>{children}</>;
+}
+
 export default function RootLayout() {
   useEffect(() => {
     // Top-level fallback hide
@@ -70,11 +78,11 @@ export default function RootLayout() {
 
   return (
     <RootErrorBoundary>
-      <KeyboardProvider>
+      <SafeKeyboardProvider>
         <AuthProvider>
           <RootLayoutNav />
         </AuthProvider>
-      </KeyboardProvider>
+      </SafeKeyboardProvider>
     </RootErrorBoundary>
   );
 }
