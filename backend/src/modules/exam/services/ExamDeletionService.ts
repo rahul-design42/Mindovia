@@ -18,19 +18,19 @@ export class ExamDeletionService {
             throw new ApiError(404, 'Exam not found');
         }
 
-        if (user.role === 'student') {
+        if (user.globalRole === 'Student') {
             throw new ApiError(403, 'Students are not allowed to delete exams');
         }
 
-        if (user.role !== 'admin' && user.role !== 'superadmin') {
+        if (user.globalRole !== 'Platform Admin') {
             // Check institution bounds or personal ownership
             if (exam.institutionId) {
                 const member = await mongoose.model('InstitutionMember').findOne({ institutionId: exam.institutionId, userId: user._id });
                 if (!member) {
                     throw new ApiError(403, 'Not authorized in this institution');
                 }
-                if (member.role === 'Teacher' && exam.ownerId.toString() !== user._id.toString()) {
-                    throw new ApiError(403, 'Teachers can only delete their own exams');
+                if (member.role !== 'Owner' && member.role !== 'Institution Admin' && exam.ownerId.toString() !== user._id.toString()) {
+                    throw new ApiError(403, 'You can only delete your own exams');
                 }
             } else {
                 if (exam.ownerId.toString() !== user._id.toString()) {
@@ -98,11 +98,19 @@ export class ExamDeletionService {
         const draft = await ExamDraft.findById(draftId);
         if (!draft) throw new ApiError(404, 'Draft not found');
 
-        if (user.role === 'student') throw new ApiError(403, 'Students cannot delete drafts');
-        
-        if (user.role !== 'admin' && user.role !== 'superadmin') {
-            if (draft.ownerId.toString() !== user._id.toString() && !draft.institutionId) {
-                 throw new ApiError(403, 'You can only delete your own drafts');
+        if (user.globalRole === 'Student') throw new ApiError(403, 'Students cannot delete drafts');
+
+        if (user.globalRole !== 'Platform Admin') {
+            if (draft.institutionId) {
+                const member = await mongoose.model('InstitutionMember').findOne({ institutionId: draft.institutionId, userId: user._id });
+                if (!member) {
+                    throw new ApiError(403, 'Not authorized in this institution');
+                }
+                if (member.role !== 'Owner' && member.role !== 'Institution Admin' && draft.ownerId.toString() !== user._id.toString()) {
+                    throw new ApiError(403, 'You can only delete your own drafts');
+                }
+            } else if (draft.ownerId.toString() !== user._id.toString()) {
+                throw new ApiError(403, 'You can only delete your own drafts');
             }
         }
 

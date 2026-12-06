@@ -96,7 +96,7 @@ export class ExamEvaluationService {
         if (!exam) throw new ApiError(404, 'Exam not found');
 
         // Allow owner or admins
-        if (exam.ownerId?.toString() !== user.id && user.role !== 'admin' && user.role !== 'superadmin') {
+        if (exam.ownerId?.toString() !== user._id.toString() && user.globalRole !== 'Platform Admin') {
             throw new ApiError(403, 'Not authorized to view submissions');
         }
 
@@ -126,7 +126,7 @@ export class ExamEvaluationService {
         const exam = await Exam.findById(attempt.examId);
         if (!exam) throw new ApiError(404, 'Exam not found');
 
-        if (exam.ownerId?.toString() !== user.id && user.role !== 'admin' && user.role !== 'superadmin') {
+        if (exam.ownerId?.toString() !== user._id.toString() && user.globalRole !== 'Platform Admin') {
             throw new ApiError(403, 'Not authorized to evaluate');
         }
 
@@ -139,42 +139,46 @@ export class ExamEvaluationService {
         response.isEvaluated = true;
         await response.save();
 
-        // Recalculate ExamResult totalScore
+        // Recalculate ExamResult totalScore from scratch so re-evaluation and
+        // objective + descriptive scores are always summed consistently.
         const result = await ExamResult.findOne({ attemptId });
         if (result) {
-            // Need to sum all responses again or just add the diff
             const allResponses = await QuestionResponse.find({ attemptId });
+            const questionIds = allResponses.map(r => r.questionId);
+            const questions = await Question.find({ _id: { $in: questionIds } })
+                .select('correctAnswer marks negativeMarks questionType');
+            const questionsMap = new Map(questions.map((q: any) => [q._id.toString(), q]));
+
             let newScore = 0;
             let allEvaluated = true;
 
             allResponses.forEach(r => {
-                if (r.marksObtained !== undefined) {
-                    newScore += r.marksObtained;
-                } else if (r.selectedOption) {
-                    // For objective, we'd need to re-fetch the question to know marks. 
-                    // Actually, we can just store marksObtained for objective questions during submission.
-                    // For now, if marksObtained is not set, we assume it's pending.
-                    // This is a simplified fallback. A robust system would store marksObtained for every question in QuestionResponse.
-                }
+                const q = questionsMap.get(r.questionId.toString());
+                if (!q) return;
 
-                if (!r.isEvaluated && r.questionType === 'DESCRIPTIVE') {
-                    allEvaluated = false;
+                if (q.questionType === 'DESCRIPTIVE') {
+                    if (r.isEvaluated && r.marksObtained !== undefined) {
+                        newScore += r.marksObtained;
+                    } else if (r.selectedOption || r.descriptiveAnswer || (r.attachments && r.attachments.length > 0)) {
+                        allEvaluated = false;
+                    }
+                } else if (r.selectedOption) {
+                    if (r.selectedOption === q.correctAnswer) {
+                        newScore += q.marks || 0;
+                    } else {
+                        newScore -= q.negativeMarks || 0;
+                    }
                 }
             });
 
-            // For this phase, we just add the newly awarded marks to the totalScore.
-            // Wait, what if the teacher re-evaluates? We need to store previous awarded marks.
-            // To be safe, we should have stored `marksObtained` initially.
-            
-            // Simpler approach: totalScore = sum(all objective scores) + sum(all evaluated descriptive scores).
-            // Let's just update the flag for now.
+            result.totalScore = newScore;
             result.isEvaluated = allEvaluated;
-            
+
             // Check if we should auto-publish now
             if (allEvaluated && (exam as any).publishSettings?.resultVisibility === 'AFTER_EVALUATION') {
                 result.published = true;
             }
-            
+
             await result.save();
         }
 

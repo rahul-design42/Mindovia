@@ -1,14 +1,28 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { View, Text, StyleSheet, ScrollView, TouchableOpacity } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { useRouter } from 'expo-router';
 import { colors, typography, borderRadii } from '../../theme';
 import { Card } from '../../components/common/Card';
+import { useAuth } from '../../context/AuthContext';
 
 export default function ModeratorDashboardScreen() {
   const router = useRouter();
-  
+  const { user, loading: authLoading } = useAuth();
+
+  useEffect(() => {
+    // This tab is only hidden from non-admins by the tab-bar config, which doesn't
+    // stop direct navigation (e.g. typing the URL on the web build) — guard here too.
+    if (!authLoading && user?.globalRole !== 'Platform Admin') {
+      router.replace('/(tabs)');
+    }
+  }, [authLoading, user, router]);
+
+  if (authLoading || user?.globalRole !== 'Platform Admin') {
+    return null;
+  }
+
   const sections = [
     { title: 'Pending Reviews', icon: 'file-clock-outline', route: '/(moderator)/pending' },
     { title: 'Approved Questions', icon: 'check-decagram-outline', route: '/(moderator)/approved' },

@@ -1,6 +1,7 @@
 import React, { createContext, useContext, useState, useEffect } from 'react';
 import * as SecureStore from 'expo-secure-store';
-import api from '../services/api';
+import { useRouter } from 'expo-router';
+import api, { setUnauthorizedHandler } from '../services/api';
 import { User } from '../types';
 
 interface AuthContextData {
@@ -18,6 +19,19 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   const [user, setUser] = useState<User | null>(null);
   const [token, setToken] = useState<string | null>(null);
   const [loading, setLoading] = useState(true);
+  const router = useRouter();
+
+  useEffect(() => {
+    // Whenever the API reports 401 (expired/invalid token), force the in-memory
+    // auth state to log out and send the user back to the login screen instead of
+    // leaving the UI stuck rendering as "logged in" while every request fails.
+    setUnauthorizedHandler(() => {
+      setUser(null);
+      setToken(null);
+      router.replace('/(auth)/login');
+    });
+    return () => setUnauthorizedHandler(null);
+  }, [router]);
 
   useEffect(() => {
     async function loadStorageData() {

@@ -339,6 +339,9 @@ export const deleteMessage = asyncHandler(async (req: Request, res: Response) =>
     const { id, messageId } = req.params;
     const { type } = req.body;
 
+    const chat = await Chat.findOne({ _id: id, participants: req.user.id });
+    if (!chat) throw new ApiError(403, 'Not a participant of this conversation');
+
     const message = await Message.findOne({ _id: messageId, conversationId: id });
     if (!message) throw new ApiError(404, 'Message not found');
 

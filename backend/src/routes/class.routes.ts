@@ -6,7 +6,7 @@ const router = Router();
 
 router.use(authenticate);
 
-router.post('/', classController.createClass);
+router.post('/', authorizeRoles('Institution Admin', 'Teacher', 'Platform Admin'), classController.createClass);
 router.get('/', classController.getClasses);
 router.get('/:id', classController.getClassById);
 

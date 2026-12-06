@@ -27,6 +27,9 @@ export const errorHandler = (err: any, req: Request, res: Response, next: NextFu
         success: false,
         message,
         errors: err.errors || [],
-        stack: process.env.NODE_ENV === 'production' ? null : err.stack
+        // Only include the stack trace when explicitly running in development —
+        // defaulting the other way around leaked internals whenever NODE_ENV was
+        // simply left unset in a deployment.
+        stack: process.env.NODE_ENV === 'development' ? err.stack : undefined
     });
 };

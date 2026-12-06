@@ -19,7 +19,10 @@ const storage = new CloudinaryStorage({
   } as any,
 });
 
-export const uploadAvatar = multer({ storage: storage });
+export const uploadAvatar = multer({
+  storage: storage,
+  limits: { fileSize: 5 * 1024 * 1024 }, // 5MB per image
+});
 
 export const deleteImageByUrl = async (url: string) => {
   if (!url || !url.includes('cloudinary.com')) return;

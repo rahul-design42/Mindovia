@@ -44,7 +44,7 @@ export class ExamBuilderService {
 
     static async getExams(filters: any, user: any, query: any) {
         // Normal users only see published exams. Admins see all IF they pass ?admin=true
-        if (!(query.admin === 'true' && (user?.role === 'admin' || user?.role === 'superadmin'))) {
+        if (!(query.admin === 'true' && user?.globalRole === 'Platform Admin')) {
             filters.status = 'published';
         }
 
@@ -116,19 +116,45 @@ export class ExamBuilderService {
         const exam: any = await Exam.findById(examId).lean();
         if (!exam) throw new ApiError(404, 'Exam not found');
 
-        if (exam.status !== 'published' && user?.role !== 'admin' && user?.role !== 'superadmin') {
+        const isAdmin = user?.globalRole === 'Platform Admin';
+        const isOwner = exam.ownerId?.toString() === user?._id?.toString();
+
+        if (exam.status !== 'published' && !isAdmin && !isOwner) {
             throw new ApiError(403, 'This exam is currently not available');
         }
 
+        // Answer keys / model answers / explanations must never be visible to a
+        // student before or during an attempt. They may be shown to: the exam
+        // owner/admin, an Institution Admin/Owner of the exam's institution, or a
+        // student who already has a *published* result for this exam (i.e. the
+        // solutions-review screen, after submission).
+        let canSeeAnswers = isAdmin || isOwner;
+        if (!canSeeAnswers && exam.institutionId && user?._id) {
+            const member = await InstitutionMember.findOne({ institutionId: exam.institutionId, userId: user._id });
+            if (member && (member.role === 'Owner' || member.role === 'Institution Admin')) {
+                canSeeAnswers = true;
+            }
+        }
+        if (!canSeeAnswers && user?._id) {
+            const publishedResult = await ExamResult.exists({ examId: exam._id, userId: user._id, published: true });
+            if (publishedResult) canSeeAnswers = true;
+        }
+
+        const stripAnswers = (q: any) => {
+            if (canSeeAnswers) return q;
+            const { correctAnswer, modelAnswer, explanation, expectedKeywords, ...safe } = q;
+            return safe;
+        };
+
         const sections = await Section.find({ examId: exam._id }).lean();
         const subsections = await Subsection.find({ sectionId: { $in: sections.map(s => s._id) } }).lean();
-        const questions = await Question.find({ examId: exam._id }).lean();
+        const questions = (await Question.find({ examId: exam._id }).lean()).map(stripAnswers);
 
         const examData: any = {
             ...exam,
             sections: sections.map((sec: any) => {
                 const secSubsections = subsections.filter((sub: any) => sub.sectionId.toString() === sec._id.toString());
-                
+
                 return {
                     ...sec,
                     subsections: secSubsections.map((sub: any) => ({
@@ -141,7 +167,7 @@ export class ExamBuilderService {
         };
 
         if ((exam as any).questionIds && (exam as any).questionIds.length > 0 && examData.sections.length === 0) {
-            const flatQuestions = await Question.find({ _id: { $in: (exam as any).questionIds } }).lean();
+            const flatQuestions = (await Question.find({ _id: { $in: (exam as any).questionIds } }).lean()).map(stripAnswers);
             examData.questions = flatQuestions;
         }
 
@@ -163,7 +189,7 @@ export class ExamBuilderService {
         const exam = await Exam.findById(examId);
         if (!exam) throw new ApiError(404, 'Exam not found');
 
-        if (user?.role !== 'admin' && user?.role !== 'superadmin') {
+        if (user?.globalRole !== 'Platform Admin') {
             if (!exam.ownerId || exam.ownerId.toString() !== user._id.toString()) {
                 throw new ApiError(403, 'Not authorized to delete this exam');
             }

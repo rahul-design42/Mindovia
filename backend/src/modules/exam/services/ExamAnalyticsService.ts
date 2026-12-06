@@ -12,7 +12,7 @@ export class ExamAnalyticsService {
         const exam: any = attempt.examId;
         const isOwner = exam.ownerId?.toString() === user.id.toString();
         const isAttemptUser = attempt.userId.toString() === user.id.toString();
-        const isAdmin = user.role === 'admin' || user.role === 'superadmin';
+        const isAdmin = user.globalRole === 'Platform Admin';
 
         if (!isAttemptUser && !isOwner && !isAdmin) {
             throw new ApiError(403, 'Not authorized to view these analytics');

@@ -22,6 +22,7 @@ const QuestionRenderer: React.FC<QuestionRendererProps> = ({ content, style }) =
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js"></script>
   <style>
     body {
       margin: 0;
@@ -60,6 +61,14 @@ const QuestionRenderer: React.FC<QuestionRendererProps> = ({ content, style }) =
       try {
         var rawContent = decodeURIComponent("${encodeURIComponent(content || '')}");
         var htmlContent = marked.parse(rawContent, { breaks: true });
+        // Sanitize before injecting: question/post content can originate from other
+        // users (community posts, chat, teacher-authored or imported exam questions),
+        // and this WebView runs with javaScriptEnabled — so unsanitized HTML here is
+        // a stored-XSS vector. DOMPurify strips <script>, event handler attributes
+        // (onerror, onclick, ...) and javascript: URIs while keeping safe formatting/images.
+        if (typeof DOMPurify !== 'undefined') {
+          htmlContent = DOMPurify.sanitize(htmlContent);
+        }
         var container = document.getElementById('content-container');
         container.innerHTML = htmlContent;
         

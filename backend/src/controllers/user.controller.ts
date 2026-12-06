@@ -3,6 +3,7 @@ import User from '../models/User';
 import UserProgress from '../models/UserProgress';
 import Attempt from '../models/Attempt';
 import Test from '../models/Test';
+import InstitutionMember from '../models/InstitutionMember';
 import ApiError from '../utils/ApiError';
 import ApiResponse from '../utils/ApiResponse';
 import asyncHandler from '../utils/asyncHandler';
@@ -11,13 +12,17 @@ export const searchUsers = asyncHandler(async (req: Request, res: Response) => {
     const q = req.query.q as string;
     if (!q) return res.status(200).json(new ApiResponse(200, [], 'No query'));
 
-    const users = await User.find({ 
+    // Escape regex metacharacters — q comes straight from the client and was
+    // previously interpolated into $regex unescaped (ReDoS / pattern injection risk).
+    const escapedQ = q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+    const users = await User.find({
         $or: [
-            { username: { $regex: q, $options: 'i' } },
-            { displayName: { $regex: q, $options: 'i' } }
+            { username: { $regex: escapedQ, $options: 'i' } },
+            { displayName: { $regex: escapedQ, $options: 'i' } }
         ]
     })
-        .select('displayName username avatar role institutionId targetExamination')
+        .select('displayName username avatar globalRole targetExamination')
         .limit(20);
 
     res.status(200).json(new ApiResponse(200, users, 'Users fetched'));
@@ -26,13 +31,19 @@ export const searchUsers = asyncHandler(async (req: Request, res: Response) => {
 export const getInstitutionUsers = asyncHandler(async (req: Request, res: Response) => {
     const institutionId = req.query.institutionId as string;
     const role = req.query.role as string;
-    
+
     if (!institutionId) throw new ApiError(400, 'institutionId is required');
 
-    const filter: any = { institutionId };
-    if (role) filter.role = role;
+    // Institution membership (and each member's role within that institution) is
+    // tracked on InstitutionMember, not on User — User has no institutionId/role
+    // fields, so filtering User.find() directly by them always matched nothing.
+    const memberFilter: any = { institutionId, status: 'Active' };
+    if (role) memberFilter.role = role;
 
-    const users = await User.find(filter).select('displayName username avatar role email');
+    const members = await InstitutionMember.find(memberFilter)
+        .populate('userId', 'displayName username avatar globalRole email');
+
+    const users = members.map((m: any) => ({ ...m.userId.toObject(), institutionRole: m.role }));
     res.status(200).json(new ApiResponse(200, users, 'Institution users fetched'));
 });
 

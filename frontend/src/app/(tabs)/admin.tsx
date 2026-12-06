@@ -1,4 +1,4 @@
-import React, { useState, useCallback } from 'react';
+import React, { useState, useCallback, useEffect } from 'react';
 import { View, Text, StyleSheet, ScrollView, TouchableOpacity, ActivityIndicator } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { MaterialCommunityIcons } from '@expo/vector-icons';
@@ -6,9 +6,20 @@ import { useRouter, useFocusEffect } from 'expo-router';
 import { colors, typography, borderRadii } from '../../theme';
 import { Card } from '../../components/common/Card';
 import api from '../../services/api';
+import { useAuth } from '../../context/AuthContext';
 
 export default function AdminDashboardScreen() {
   const router = useRouter();
+  const { user, loading: authLoading } = useAuth();
+
+  useEffect(() => {
+    // This tab is only hidden from non-admins by the tab-bar config, which doesn't
+    // stop direct navigation (e.g. typing the URL on the web build) — guard here too.
+    if (!authLoading && user?.globalRole !== 'Platform Admin') {
+      router.replace('/(tabs)');
+    }
+  }, [authLoading, user, router]);
+
   const [stats, setStats] = useState({
     totalUsers: 0,
     totalExams: 0,
@@ -38,6 +49,10 @@ export default function AdminDashboardScreen() {
     { title: 'Users', icon: 'account-group-outline', route: '/(admin)/users' },
     { title: 'Settings', icon: 'cog-outline', route: '/(admin)/settings' }
   ];
+
+  if (authLoading || user?.globalRole !== 'Platform Admin') {
+    return null;
+  }
 
   return (
     <SafeAreaView style={styles.container}>

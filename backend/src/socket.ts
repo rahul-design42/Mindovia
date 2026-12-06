@@ -4,14 +4,17 @@ import jwt from 'jsonwebtoken';
 import Message from './models/Message';
 import Chat from './models/Chat';
 import User from './models/User';
+import InstitutionMember from './models/InstitutionMember';
 import { encryptText } from './utils/encryption';
+import { config } from './config/env';
 
 let ioInstance: Server;
 
 export const initializeSocket = (httpServer: HttpServer) => {
+    const allowedOrigins = process.env.CORS_ORIGIN?.split(',').map(o => o.trim());
     ioInstance = new Server(httpServer, {
         cors: {
-            origin: '*',
+            origin: allowedOrigins && allowedOrigins.length > 0 ? allowedOrigins : '*',
             methods: ['GET', 'POST']
         }
     });
@@ -24,7 +27,7 @@ export const initializeSocket = (httpServer: HttpServer) => {
         if (!token) return next(new Error('Authentication error'));
         
         try {
-            const decoded = jwt.verify(token, process.env.JWT_SECRET || 'secret');
+            const decoded = jwt.verify(token, config.JWT_SECRET);
             (socket as any).user = decoded;
             next();
         } catch (error) {
@@ -42,21 +45,43 @@ export const initializeSocket = (httpServer: HttpServer) => {
         // Join a personal room to receive direct messages
         socket.join(userId);
 
-        // Join specific chat/group rooms
-        socket.on('joinChat', (chatId) => {
-            socket.join(chatId);
+        // Join specific chat/group rooms — only if the socket's user is actually a
+        // participant. Without this check any authenticated socket could join an
+        // arbitrary chatId and read/inject messages into a conversation it has no
+        // part in.
+        socket.on('joinChat', async (chatId) => {
+            try {
+                if (typeof chatId !== 'string') return;
+                const chat = await Chat.findOne({ _id: chatId, participants: userId });
+                if (!chat) return;
+                socket.join(chatId);
+            } catch (error) {
+                console.error('joinChat authorization error:', error);
+            }
         });
-        
-        // Join generic rooms (e.g. for institutions, announcements)
-        socket.on('join_room', (roomId) => {
-            socket.join(roomId);
+
+        // Join generic rooms (e.g. institution-wide announcement broadcasts) — only
+        // if the socket's user is actually a member of that institution.
+        socket.on('join_room', async (roomId) => {
+            try {
+                if (typeof roomId !== 'string') return;
+                const member = await InstitutionMember.findOne({ institutionId: roomId, userId });
+                if (!member) return;
+                socket.join(roomId);
+            } catch (error) {
+                console.error('join_room authorization error:', error);
+            }
         });
 
         // Handle sending encrypted messages (Broadcasting only, DB persistence handled via REST API)
         socket.on('sendMessage', async (data) => {
             const { chatId, receiverId, rawMessage, fileData } = data;
-            
+
             try {
+                if (typeof chatId !== 'string') return;
+                const chat = await Chat.findOne({ _id: chatId, participants: userId });
+                if (!chat) return; // Not a participant of this chat — refuse to broadcast.
+
                 let encryptedData = { encryptedMessage: 'File attachment', iv: '', authTag: '' };
                 if (rawMessage) {
                     encryptedData = encryptText(rawMessage);

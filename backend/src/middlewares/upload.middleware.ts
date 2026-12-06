@@ -38,4 +38,31 @@ const storage = new CloudinaryStorage({
   },
 });
 
-export const upload = multer({ storage: storage });
+// Allow-list of mimetypes accepted for chat/document/paper uploads. This blocks
+// executables and script-bearing formats (e.g. .html, .svg with embedded
+// <script>, .exe, .sh) that could otherwise be stored and served back by
+// Cloudinary and executed in whatever context later loads them.
+const ALLOWED_MIMETYPES = new Set([
+  'application/pdf',
+  'image/jpeg', 'image/png', 'image/webp', 'image/gif',
+  'video/mp4', 'video/quicktime', 'video/webm',
+  'audio/mpeg', 'audio/wav', 'audio/ogg', 'audio/mp4', 'audio/x-m4a',
+  'application/msword',
+  'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+  'application/vnd.ms-excel',
+  'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
+  'application/vnd.ms-powerpoint',
+  'application/vnd.openxmlformats-officedocument.presentationml.presentation',
+  'text/plain', 'text/csv',
+]);
+
+export const upload = multer({
+  storage: storage,
+  limits: { fileSize: 25 * 1024 * 1024 }, // 25MB per file
+  fileFilter: (req, file, cb) => {
+    if (!ALLOWED_MIMETYPES.has(file.mimetype)) {
+      return cb(new Error(`File type '${file.mimetype}' is not allowed.`));
+    }
+    cb(null, true);
+  }
+});

@@ -23,24 +23,51 @@ const validateExamJSON = (data: any) => {
     if (!Array.isArray(data.sections) || data.sections.length === 0) {
         errors.push("Exam must contain at least one section.");
     } else {
+        const validateQuestion = (q: any, qIdx: number, sec: any, label: string) => {
+            if (!q.questionId) errors.push(`Question at index ${qIdx} in ${label} missing questionId.`);
+            if (!q.questionText) errors.push(`Question '${q.questionId || qIdx}' missing questionText.`);
+            if (q.marks === undefined) errors.push(`Question '${q.questionId || qIdx}' missing marks.`);
+
+            if ((q.questionType && q.questionType === 'mcq') || (!q.questionType && sec.questionType === 'mcq')) {
+                if (!q.correctAnswer) errors.push(`MCQ Question '${q.questionId || qIdx}' missing correctAnswer.`);
+                if (!q.options || Object.keys(q.options).length < 2) errors.push(`MCQ Question '${q.questionId || qIdx}' must have at least 2 options.`);
+            }
+        };
+
         data.sections.forEach((sec: any, sIdx: number) => {
             if (!sec.sectionId) errors.push(`Section at index ${sIdx} missing sectionId.`);
             if (!sec.title) errors.push(`Section '${sec.sectionId || sIdx}' missing title.`);
             if (!sec.questionType) errors.push(`Section '${sec.sectionId || sIdx}' missing questionType.`);
-            
-            if (!Array.isArray(sec.questions)) {
-                errors.push(`Section '${sec.sectionId || sIdx}' missing questions array.`);
-            } else {
-                sec.questions.forEach((q: any, qIdx: number) => {
-                    if (!q.questionId) errors.push(`Question at index ${qIdx} in section '${sec.sectionId}' missing questionId.`);
-                    if (!q.questionText) errors.push(`Question '${q.questionId || qIdx}' missing questionText.`);
-                    if (q.marks === undefined) errors.push(`Question '${q.questionId || qIdx}' missing marks.`);
-                    
-                    if (q.questionType && q.questionType === 'mcq' || (!q.questionType && sec.questionType === 'mcq')) {
-                        if (!q.correctAnswer) errors.push(`MCQ Question '${q.questionId || qIdx}' missing correctAnswer.`);
-                        if (!q.options || Object.keys(q.options).length < 2) errors.push(`MCQ Question '${q.questionId || qIdx}' must have at least 2 options.`);
-                    }
-                });
+
+            const hasQuestions = sec.questions !== undefined;
+            const hasSubsections = sec.subsections !== undefined;
+
+            if (!hasQuestions && !hasSubsections) {
+                errors.push(`Section '${sec.sectionId || sIdx}' must have either a questions array or a subsections array.`);
+                return;
+            }
+
+            if (hasQuestions) {
+                if (!Array.isArray(sec.questions)) {
+                    errors.push(`Section '${sec.sectionId || sIdx}' questions must be an array.`);
+                } else {
+                    sec.questions.forEach((q: any, qIdx: number) => validateQuestion(q, qIdx, sec, `section '${sec.sectionId}'`));
+                }
+            }
+
+            if (hasSubsections) {
+                if (!Array.isArray(sec.subsections)) {
+                    errors.push(`Section '${sec.sectionId || sIdx}' subsections must be an array.`);
+                } else {
+                    sec.subsections.forEach((sub: any, subIdx: number) => {
+                        if (!sub.title) errors.push(`Subsection at index ${subIdx} in section '${sec.sectionId}' missing title.`);
+                        if (!Array.isArray(sub.questions)) {
+                            errors.push(`Subsection '${sub.title || subIdx}' in section '${sec.sectionId}' missing questions array.`);
+                        } else {
+                            sub.questions.forEach((q: any, qIdx: number) => validateQuestion(q, qIdx, sub.questionType ? sub : sec, `subsection '${sub.title || subIdx}' of section '${sec.sectionId}'`));
+                        }
+                    });
+                }
             }
         });
     }
@@ -97,7 +124,7 @@ export const previewExamImport = asyncHandler(async (req: Request, res: Response
         sectionsCount: parsedData.sections.length,
         sections: parsedData.sections.map((s: any) => ({
             title: s.title,
-            questionCount: s.questions.length
+            questionCount: (s.questions?.length || 0) + (s.subsections?.reduce((sum: number, sub: any) => sum + (sub.questions?.length || 0), 0) || 0)
         }))
     };
 

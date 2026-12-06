@@ -1,5 +1,5 @@
 import { Router } from 'express';
-import { authenticate } from '../middlewares/auth.middleware';
+import { authenticate, authorizeRoles } from '../middlewares/auth.middleware';
 import { upload } from '../middlewares/upload.middleware';
 import { uploadAndParsePaper } from '../controllers/paper.controller';
 import { getQuestionsForReview, updateQuestionStatus, editQuestionBody, getPublishedQuestions, getQuestionDetails } from '../controllers/question.controller';
@@ -14,8 +14,8 @@ const router = Router();
 router.use(authenticate);
 
 // 1. Exam Import System (Admin & Educators) - Replaces PDF Upload
-router.post('/exams/import/preview', previewExamImport);
-router.post('/exams/import', importExam);
+router.post('/exams/import/preview', authorizeRoles('Teacher', 'Institution Admin', 'Platform Admin'), previewExamImport);
+router.post('/exams/import', authorizeRoles('Teacher', 'Institution Admin', 'Platform Admin'), importExam);
 
 // Legacy PDF Upload (Deprecated)
 router.post('/papers/upload', requireAdmin, upload.single('file'), uploadAndParsePaper);

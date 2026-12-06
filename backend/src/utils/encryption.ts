@@ -2,12 +2,25 @@ import crypto from 'crypto';
 
 const ALGORITHM = 'aes-256-gcm';
 
-const getEncryptionKey = () => {
+// A random fallback key generated once per process, NOT per call — generating a
+// fresh random key on every call (as this previously did) means encrypt() and a
+// later decrypt() never use the same key, so every message becomes permanently
+// undecryptable (GCM auth-tag verification throws) whenever ENCRYPTION_KEY is unset.
+let fallbackKey: Buffer | null = null;
+
+const getEncryptionKey = (): Buffer => {
     if (!process.env.ENCRYPTION_KEY) {
-        console.warn('WARNING: ENCRYPTION_KEY is not defined in environment! Data will be unreadable on restart.');
-        return crypto.randomBytes(32);
+        if (!fallbackKey) {
+            console.warn('WARNING: ENCRYPTION_KEY is not defined in environment! Using an ephemeral key — messages will be unreadable after a restart.');
+            fallbackKey = crypto.randomBytes(32);
+        }
+        return fallbackKey;
     }
-    return Buffer.from(process.env.ENCRYPTION_KEY, 'hex');
+    const key = Buffer.from(process.env.ENCRYPTION_KEY, 'hex');
+    if (key.length !== 32) {
+        throw new Error('ENCRYPTION_KEY must be a 64-character hex string (32 bytes) for AES-256-GCM.');
+    }
+    return key;
 };
 
 export interface EncryptedData {

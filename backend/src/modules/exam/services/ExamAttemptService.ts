@@ -128,7 +128,7 @@ export class ExamAttemptService {
         let attempt: any = await ExamAttempt.findById(attemptId).populate('examId').lean();
         if (!attempt) throw new ApiError(404, 'Attempt not found');
 
-        if (attempt.userId.toString() !== user.id.toString() && user.role === 'user') {
+        if (attempt.userId.toString() !== user._id.toString() && user.globalRole !== 'Platform Admin') {
             throw new ApiError(404, 'Attempt not found');
         }
 

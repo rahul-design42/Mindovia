@@ -6,14 +6,27 @@ import { useRouter } from 'expo-router';
 import { colors, typography, borderRadii } from '../../theme';
 import QuestionRenderer from '../../components/QuestionRenderer';
 import api from '../../services/api';
+import { useAuth } from '../../context/AuthContext';
 
 export default function PendingReviewsScreen() {
   const router = useRouter();
+  const { user, loading: authLoading } = useAuth();
   const [questions, setQuestions] = useState<any[]>([]);
 
   useEffect(() => {
-    fetchPending();
-  }, []);
+    // Screens outside (tabs) aren't hidden from direct navigation by the tab bar
+    // config alone (especially on the web build) — guard this moderation screen
+    // explicitly since the underlying API only grants Platform Admins access anyway.
+    if (!authLoading && user?.globalRole !== 'Platform Admin') {
+      router.replace('/(tabs)');
+    }
+  }, [authLoading, user, router]);
+
+  useEffect(() => {
+    if (user?.globalRole === 'Platform Admin') {
+      fetchPending();
+    }
+  }, [user]);
 
   const fetchPending = async () => {
     try {
@@ -34,6 +47,10 @@ export default function PendingReviewsScreen() {
       Alert.alert('Error', 'Failed to update status');
     }
   };
+
+  if (authLoading || user?.globalRole !== 'Platform Admin') {
+    return null;
+  }
 
   return (
     <SafeAreaView style={styles.container}>

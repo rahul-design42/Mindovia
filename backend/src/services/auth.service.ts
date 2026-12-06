@@ -6,6 +6,10 @@ import Institution from '../models/Institution';
 import ApiError from '../utils/ApiError';
 import { generateToken } from '../utils/jwt';
 
+// Escapes regex metacharacters so user-supplied login identifiers can never be
+// interpreted as a regex pattern (prevents ReDoS and regex-based user enumeration).
+const escapeRegex = (value: string) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
 export const registerUser = async (data: any) => {
     const { 
       displayName, username, email, password, avatar, role, createIndependentWorkspace,
@@ -85,11 +89,12 @@ export const loginUser = async (data: any) => {
     const { email, identifier, password } = data;
     const loginId = (identifier || email)?.trim();
     if (!loginId) throw new ApiError(400, 'Email or username is required');
-    const user = await User.findOne({ 
+    const escapedLoginId = escapeRegex(loginId);
+    const user = await User.findOne({
         $or: [
-            { email: { $regex: new RegExp(`^${loginId}$`, 'i') } }, 
-            { username: { $regex: new RegExp(`^${loginId}$`, 'i') } }
-        ] 
+            { email: { $regex: new RegExp(`^${escapedLoginId}$`, 'i') } },
+            { username: { $regex: new RegExp(`^${escapedLoginId}$`, 'i') } }
+        ]
     });
     if (!user || !user.password) throw new ApiError(401, 'Invalid email, username or password');
 

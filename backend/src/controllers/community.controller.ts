@@ -22,12 +22,12 @@ export const getPosts = asyncHandler(async (req: Request, res: Response) => {
 });
 
 export const createPost = asyncHandler(async (req: Request, res: Response) => {
-    const post = await CommunityPost.create({ ...req.body, author: req.user.id });
+    const post = await CommunityPost.create({ content: req.body.content, author: req.user.id });
     res.status(201).json(new ApiResponse(201, post, 'Post created'));
 });
 
 export const updatePost = asyncHandler(async (req: Request, res: Response) => {
-    const post = await CommunityPost.findOneAndUpdate({ _id: req.params.id, author: req.user.id }, req.body, { new: true });
+    const post = await CommunityPost.findOneAndUpdate({ _id: req.params.id, author: req.user.id }, { content: req.body.content }, { new: true });
     if (!post) throw new ApiError(404, 'Post not found or unauthorized');
     res.status(200).json(new ApiResponse(200, post, 'Post updated'));
 });
@@ -426,13 +426,23 @@ export const getMessageRequests = asyncHandler(async (req: Request, res: Respons
 
 export const acceptMessageRequest = asyncHandler(async (req: Request, res: Response) => {
     const { id } = req.params;
-    await MessageRequest.findByIdAndUpdate(id, { status: 'accepted' });
+    const request = await MessageRequest.findOneAndUpdate(
+        { _id: id, receiverId: req.user.id },
+        { status: 'accepted' },
+        { new: true }
+    );
+    if (!request) throw new ApiError(404, 'Message request not found');
     res.status(200).json(new ApiResponse(200, null, 'Request accepted'));
 });
 
 export const rejectMessageRequest = asyncHandler(async (req: Request, res: Response) => {
     const { id } = req.params;
-    await MessageRequest.findByIdAndUpdate(id, { status: 'rejected' });
+    const request = await MessageRequest.findOneAndUpdate(
+        { _id: id, receiverId: req.user.id },
+        { status: 'rejected' },
+        { new: true }
+    );
+    if (!request) throw new ApiError(404, 'Message request not found');
     res.status(200).json(new ApiResponse(200, null, 'Request rejected'));
 });
 
@@ -445,6 +455,23 @@ export const getUserSettings = asyncHandler(async (req: Request, res: Response) 
 });
 
 export const updateUserSettings = asyncHandler(async (req: Request, res: Response) => {
-    const settings = await UserSettings.findOneAndUpdate({ userId: req.user.id }, req.body, { new: true, upsert: true });
+    const {
+        notificationsEnabled, soundEnabled, vibrationEnabled, previewEnabled,
+        privacyOnlineStatus, privacyLastSeen, privacyMessageMe, privacyAddGroups,
+        readReceipts, typingIndicators
+    } = req.body;
+    const update: Record<string, any> = {};
+    if (notificationsEnabled !== undefined) update.notificationsEnabled = notificationsEnabled;
+    if (soundEnabled !== undefined) update.soundEnabled = soundEnabled;
+    if (vibrationEnabled !== undefined) update.vibrationEnabled = vibrationEnabled;
+    if (previewEnabled !== undefined) update.previewEnabled = previewEnabled;
+    if (privacyOnlineStatus !== undefined) update.privacyOnlineStatus = privacyOnlineStatus;
+    if (privacyLastSeen !== undefined) update.privacyLastSeen = privacyLastSeen;
+    if (privacyMessageMe !== undefined) update.privacyMessageMe = privacyMessageMe;
+    if (privacyAddGroups !== undefined) update.privacyAddGroups = privacyAddGroups;
+    if (readReceipts !== undefined) update.readReceipts = readReceipts;
+    if (typingIndicators !== undefined) update.typingIndicators = typingIndicators;
+
+    const settings = await UserSettings.findOneAndUpdate({ userId: req.user.id }, update, { new: true, upsert: true });
     res.status(200).json(new ApiResponse(200, settings, 'Settings updated'));
 });
