@@ -26,6 +26,12 @@ app.use(express.urlencoded({ extended: true, limit: '50mb' }));
 app.use('/api', rateLimit({ windowMs: 15 * 60 * 1000, max: 500, standardHeaders: true, legacyHeaders: false }));
 app.use('/api/auth', rateLimit({ windowMs: 15 * 60 * 1000, max: 20, standardHeaders: true, legacyHeaders: false, message: 'Too many attempts, please try again later.' }));
 
+// Lightweight health check for uptime monitors (e.g. Render, UptimeRobot).
+// Kept outside /api so it isn't subject to the API rate limiter.
+app.get('/health', (_req, res) => {
+    res.status(200).json({ status: 'ok' });
+});
+
 app.use('/api', routes);
 
 app.use(errorHandler);
