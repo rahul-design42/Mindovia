@@ -2,7 +2,7 @@ import { View } from 'react-native';
 
 import { useAuth } from '@/context/AuthContext';
 import { today, useLoad, Waiting } from '@/ui/data';
-import { Body, BottomNav, Button, Card, go, IconButton, Screen, T, Tag, TopBar } from '@/ui/kit';
+import { Body, BottomNav, Button, Card, go, Bell, Screen, T, Tag, TopBar } from '@/ui/kit';
 import { c } from '@/ui/theme';
 
 type Dashboard = { performance: { testsCompleted: number; accuracy: number | null } };
@@ -17,7 +17,7 @@ export default function StudentHomeScreen() {
       <TopBar
         eyebrow={today()}
         title={`Hey, ${user?.displayName?.split(' ')[0] ?? ''}!`}
-        right={<IconButton icon="bell" label="Notifications" onPress={() => go('notifications')} />}
+        right={<Bell />}
       />
       <Body gap={18}>
         <Card bg={c.yellow} pad={18} lift={5} gap={8}>

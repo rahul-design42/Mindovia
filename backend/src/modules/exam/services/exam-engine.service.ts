@@ -5,10 +5,12 @@ import Question from '../models/Question';
 import ExamAttempt from '../models/ExamAttempt';
 import QuestionResponse from '../models/QuestionResponse';
 import ExamResult from '../models/ExamResult';
+import QuestionRecord from '../models/QuestionRecord';
 import Institution from '../../../models/Institution';
 import InstitutionMember from '../../../models/InstitutionMember';
 import User from '../../../models/User';
 import ApiError from '../../../utils/ApiError';
+import { permissionsOf } from '../../../utils/membership';
 
 /**
  * The exam engine: make, publish, take and mark exams.
@@ -22,26 +24,26 @@ import ApiError from '../../../utils/ApiError';
  */
 
 /** Option letters. A question has 2 to 8 options. */
-const KEYS = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H'] as const;
+export const KEYS = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H'] as const;
 const TYPES = ['SINGLE_CORRECT', 'MULTIPLE_CORRECT', 'DESCRIPTIVE'] as const;
 const STAFF = ['Owner', 'Institution Admin'];
 const TEACHING = ['Owner', 'Institution Admin', 'Teacher'];
 const GRACE_MS = 5000; // an answer sent just before the end may arrive just after it
 
 type Id = mongoose.Types.ObjectId | string;
-const same = (a: unknown, b: unknown) => String(a) === String(b);
+export const same = (a: unknown, b: unknown) => String(a) === String(b);
 const round2 = (n: number) => Math.round(n * 100) / 100;
-const oid = (value: unknown, what = 'Exam') => {
+export const oid = (value: unknown, what = 'Exam') => {
   if (!mongoose.isValidObjectId(value)) throw new ApiError(404, `${what} not found`);
   return String(value);
 };
-const text = (value: unknown, max: number) => String(value ?? '').trim().slice(0, max);
-const answerKeys = (stored?: string) => (stored ? stored.split(',').filter(Boolean) : []);
+export const text = (value: unknown, max: number) => String(value ?? '').trim().slice(0, max);
+export const answerKeys = (stored?: string) => (stored ? stored.split(',').filter(Boolean) : []);
 
 /* ---------- who may do what ---------- */
 
 const membership = (institutionId: Id, userId: Id) =>
-  InstitutionMember.findOne({ institutionId, userId, status: 'Active' }).select('role');
+  InstitutionMember.findOne({ institutionId, userId, status: 'Active' }).select('role roleId status');
 
 /** The owner, or an admin of the institution the exam was published to. */
 const isStaff = async (exam: any, userId: Id) => {
@@ -67,6 +69,8 @@ const draftExam = async (examId: unknown, userId: Id) => {
 const openExam = async (examId: unknown, userId: Id) => {
   const exam = await Exam.findById(oid(examId));
   if (!exam || exam.status !== 'published') throw new ApiError(404, 'Exam not found');
+  // Taken down by Mindovia: it stays with its owner, who can read it but not take it.
+  if (exam.blocked) throw new ApiError(same(exam.ownerId, userId) ? 403 : 404, same(exam.ownerId, userId) ? 'Mindovia removed this exam' : 'Exam not found');
   if (same(exam.ownerId, userId)) return exam;
   const m = exam.visibility === 'institution' && exam.institutionId ? await membership(exam.institutionId, userId) : null;
   // Until it opens, an exam exists only for the people who run it.
@@ -85,7 +89,7 @@ const windowOf = (exam: any) => {
 };
 
 /** May students see their marks now? Either at once, or from the time the teacher set. Otherwise the teacher releases them. */
-const resultsOut = (exam: any) => {
+export const resultsOut = (exam: any) => {
   const how = exam.publishSettings?.resultVisibility;
   if (how === 'SCHEDULED') return !!exam.publishSettings?.resultsAt && exam.publishSettings.resultsAt.getTime() <= Date.now();
   return how !== 'MANUAL';
@@ -98,17 +102,20 @@ const futureTime = (value: unknown, what: string) => {
   return at;
 };
 
-const optionsOf = (q: any) => KEYS.filter((k) => q.options?.[k]).map((k) => ({ key: k, text: q.options[k] as string }));
+export const optionsOf = (q: any) => KEYS.filter((k) => q.options?.[k]).map((k) => ({ key: k, text: q.options[k] as string }));
+
+/** The subject a question was given. Older questions carry a placeholder, which counts as none. */
+export const subjectOf = (q: any) => (q.subject && q.subject !== 'Unclassified' ? String(q.subject) : '');
 
 /** A question as the editor and the solutions see it. */
 const fullQuestion = (q: any) => ({
   _id: q._id, sectionId: q.sectionId, type: q.questionType, text: q.questionText, options: optionsOf(q),
   correct: answerKeys(q.correctAnswer), marks: q.marks ?? 0, negativeMarks: q.negativeMarks ?? 0,
-  explanation: q.explanation ?? '', modelAnswer: q.modelAnswer ?? ''
+  explanation: q.explanation ?? '', modelAnswer: q.modelAnswer ?? '', subject: subjectOf(q), topic: q.topic ?? ''
 });
 
 /** A question as a student sees it during the exam: nothing that gives the answer away. */
-const paperQuestion = (q: any) => ({
+export const paperQuestion = (q: any) => ({
   _id: q._id, sectionId: q.sectionId, type: q.questionType, text: q.questionText, options: optionsOf(q),
   marks: q.marks ?? 0, negativeMarks: q.negativeMarks ?? 0
 });
@@ -139,7 +146,11 @@ const readQuestion = (body: any) => {
   if (!questionText) throw new ApiError(400, 'Write the question');
   const marks = Number(body.marks);
   if (!(marks > 0 && marks <= 100)) throw new ApiError(400, 'Marks must be between 0 and 100');
-  const data: any = { questionType: type, questionText, marks: round2(marks), explanation: text(body.explanation, 5000) };
+  const data: any = {
+    questionType: type, questionText, marks: round2(marks), explanation: text(body.explanation, 5000),
+    // What practice, revision and progress group questions by.
+    subject: text(body.subject, 60) || 'Unclassified', topic: text(body.topic, 60)
+  };
 
   if (type === 'DESCRIPTIVE') {
     return { ...data, options: undefined, correctAnswer: undefined, negativeMarks: 0, modelAnswer: text(body.modelAnswer, 10000), evaluationType: 'MANUAL' };
@@ -174,7 +185,20 @@ export class ExamEngine {
     const exam = await ownedExam(examId, userId);
     const { sections, questions } = await paperOf(exam._id);
     const attempts = await ExamAttempt.countDocuments({ examId: exam._id });
+    // Subjects and topics this person has used before, offered while tagging a question.
+    const mine = (await Exam.find({ ownerId: userId }).select('_id')).map((e: any) => e._id);
+    const used: { _id: { subject?: string; topic?: string } }[] = await Question.aggregate([
+      { $match: { examId: { $in: mine } } }, { $group: { _id: { subject: '$subject', topic: '$topic' } } }
+    ]);
+    const tags: Record<string, string[]> = {};
+    for (const u of used) {
+      const subject = subjectOf(u._id);
+      if (!subject) continue;
+      tags[subject] ??= [];
+      if (u._id.topic && !tags[subject].includes(u._id.topic)) tags[subject].push(u._id.topic);
+    }
     return {
+      tags: Object.keys(tags).sort().map((subject) => ({ subject, topics: tags[subject].sort() })),
       _id: exam._id, title: exam.title, durationMinutes: exam.durationMinutes, status: exam.status,
       totalQuestions: questions.length, totalMarks: round2(questions.reduce((s: number, q: any) => s + (q.marks ?? 0), 0)),
       attempts,
@@ -276,13 +300,14 @@ export class ExamEngine {
     const exam = await draftExam(examId, userId);
     const gone = await Question.findOneAndDelete({ _id: oid(questionId, 'Question'), examId: exam._id });
     if (!gone) throw new ApiError(404, 'Question not found');
+    await QuestionRecord.deleteMany({ questionId: gone._id });
     await recount(exam._id);
   }
 
   /** Institutions this person may publish an exam to. */
   static async audiences(userId: Id) {
-    const rows = await InstitutionMember.find({ userId, status: 'Active', role: { $in: TEACHING } }).populate('institutionId', 'name status');
-    const open = rows.filter((m: any) => m.institutionId?.status === 'Active');
+    const rows = await InstitutionMember.find({ userId, status: 'Active', role: { $in: TEACHING } }).populate('institutionId', 'name status roles settings');
+    const open = rows.filter((m: any) => m.institutionId?.status === 'Active' && permissionsOf(m.institutionId, m).includes('exams.publish'));
     return Promise.all(open.map(async (m: any) => ({
       _id: m.institutionId._id, name: m.institutionId.name,
       students: await InstitutionMember.countDocuments({ institutionId: m.institutionId._id, status: 'Active', role: 'Student' })
@@ -299,7 +324,9 @@ export class ExamEngine {
 
     if (body.audience === 'institution') {
       const m = await membership(oid(body.institutionId, 'Institution'), userId);
-      const place = m && TEACHING.includes(m.role) ? await Institution.findOne({ _id: body.institutionId, status: 'Active' }).select('_id') : null;
+      const found = m ? await Institution.findOne({ _id: body.institutionId, status: 'Active' }).select('_id roles settings') : null;
+      // Whoever the institution lets publish exams: its owner and admins, and teachers whose role allows it.
+      const place = found && permissionsOf(found, m).includes('exams.publish') ? found : null;
       if (!place) throw new ApiError(403, 'You cannot publish to that institution');
       exam.visibility = 'institution';
       exam.examCategory = 'INSTITUTION';
@@ -328,6 +355,13 @@ export class ExamEngine {
     exam.totalQuestions = questions.length;
     exam.totalMarks = round2(questions.reduce((s: number, q: any) => s + (q.marks ?? 0), 0));
     await exam.save();
+    if (exam.institutionId) {
+      const { NotifyService } = await import('../../../services/notify.service');
+      await NotifyService.send(await NotifyService.membersOf(exam.institutionId, { role: 'Student' }), {
+        kind: 'exam', title: `New exam: ${exam.title}`, body: startAt ? `Opens ${startAt.toLocaleString('en-IN', { day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' })}` : 'You can take it now',
+        screen: 'instructions', params: { id: String(exam._id) }
+      });
+    }
     return { _id: exam._id, status: exam.status };
   }
 
@@ -356,7 +390,7 @@ export class ExamEngine {
         await Question.insertMany(mine.map((q: any, i: number) => ({
           examId: exam._id, sectionId: section._id, order: i, status: 'draft', questionType: q.questionType, questionText: q.questionText,
           options: q.options, correctAnswer: q.correctAnswer, marks: q.marks, negativeMarks: q.negativeMarks,
-          explanation: q.explanation, modelAnswer: q.modelAnswer, evaluationType: q.evaluationType
+          explanation: q.explanation, modelAnswer: q.modelAnswer, evaluationType: q.evaluationType, subject: q.subject, topic: q.topic
         })));
       }
     }
@@ -371,7 +405,9 @@ export class ExamEngine {
     }
     const attempts = await ExamAttempt.find({ examId: exam._id }).select('_id');
     const ids = attempts.map((a: any) => a._id);
+    const questionIds = (await Question.find({ examId: exam._id }).select('_id')).map((q: any) => q._id);
     await Promise.all([
+      QuestionRecord.deleteMany({ questionId: { $in: questionIds } }),
       QuestionResponse.deleteMany({ attemptId: { $in: ids } }), ExamResult.deleteMany({ examId: exam._id }),
       ExamAttempt.deleteMany({ examId: exam._id }), Question.deleteMany({ examId: exam._id }),
       Section.deleteMany({ examId: exam._id }), Exam.deleteOne({ _id: exam._id })
@@ -395,7 +431,7 @@ export class ExamEngine {
       const mine = done.find((d: any) => same(d._id, e._id));
       return {
         _id: e._id, title: e.title, status: e.status, questions: e.totalQuestions, marks: e.totalMarks, durationMinutes: e.durationMinutes,
-        shared: e.visibility === 'institution', ...(e.status === 'published' ? windowOf(e) : {}),
+        shared: e.visibility === 'institution', removed: !!e.blocked, ...(e.status === 'published' ? windowOf(e) : {}),
         attempts: mine?.n ?? 0, best: mine?.best ?? null, latest: mine?.latest ?? null,
         inProgress: running.find((r: any) => same(r.examId, e._id))?._id ?? null
       };
@@ -406,7 +442,7 @@ export class ExamEngine {
   static async forSpace(institutionId: unknown, userId: Id) {
     const m = await membership(oid(institutionId, 'Institution'), userId);
     if (!m) throw new ApiError(403, 'You are not a member of this institution');
-    const exams = await Exam.find({ institutionId, status: 'published', visibility: 'institution' }).sort({ createdAt: -1 });
+    const exams = await Exam.find({ institutionId, status: 'published', visibility: 'institution', blocked: { $ne: true } }).sort({ createdAt: -1 });
     const ids = exams.map((e: any) => e._id);
     const mine = await ExamAttempt.find({ userId, examId: { $in: ids } }).select('examId submitted scheduledEndTime');
     const runs = (e: any) => same(e.ownerId, userId) || STAFF.includes(m.role);
@@ -658,6 +694,7 @@ export class ExamEngine {
     if (!visible) throw new ApiError(403, 'Results for this exam have not been released yet.');
     const { sections, questions } = await paperOf(exam._id);
     const responses = await QuestionResponse.find({ attemptId: attempt._id });
+    const marked = await QuestionRecord.find({ userId, bookmarked: true, questionId: { $in: questions.map((q: any) => q._id) } }).select('questionId');
     return {
       attemptId: attempt._id, title: exam.title,
       questions: questions.map((q: any) => {
@@ -669,7 +706,8 @@ export class ExamEngine {
         return {
           ...fullQuestion(q), section: (sections.find((s: any) => same(s._id, q.sectionId)) as any)?.title ?? '',
           selected: answerKeys(r?.selectedOption), answer: r?.descriptiveAnswer ?? '', state,
-          awarded: answered ? r.marksAwarded ?? null : 0, feedback: r?.feedback ?? ''
+          awarded: answered ? r.marksAwarded ?? null : 0, feedback: r?.feedback ?? '',
+          bookmarked: marked.some((m: any) => same(m.questionId, q._id))
         };
       })
     };

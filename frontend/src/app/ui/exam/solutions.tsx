@@ -1,9 +1,10 @@
 import { useLocalSearchParams } from 'expo-router';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { View } from 'react-native';
 
+import api from '@/services/api';
 import { useLoad, Waiting } from '@/ui/data';
-import { type FullQuestion, mark } from '@/ui/exams';
+import { type FullQuestion, letters, mark } from '@/ui/exams';
 import { back, Body, Button, Card, Footer, Header, IconButton, Option, Row, Screen, T, Tag } from '@/ui/kit';
 import { c } from '@/ui/theme';
 
@@ -14,23 +15,39 @@ type Solved = FullQuestion & {
   state: 'right' | 'wrong' | 'skipped' | 'pending' | 'marked';
   awarded: number | null;
   feedback: string;
+  bookmarked: boolean;
 };
-
-const letters = (keys: string[]) => keys.map((k) => `(${k.toLowerCase()})`).join(' ');
 
 /** Design 27: Solutions review */
 export default function SolutionsScreen() {
   const { id } = useLocalSearchParams<{ id?: string }>();
   const { data, error, reload } = useLoad<{ title: string; questions: Solved[] }>(id ? `/exams/attempts/${id}/solutions` : null);
   const [at, setAt] = useState(0);
+  // Bookmarks changed here, by question. A bookmarked question is kept in Revision.
+  const [marks, setMarks] = useState<Record<string, boolean>>({});
+  useEffect(() => setMarks({}), [data]);
   const q = data?.questions[at];
+  const kept = q ? (marks[q._id] ?? q.bookmarked) : false;
+  const keep = () => {
+    if (!q) return;
+    setMarks((m) => ({ ...m, [q._id]: !kept }));
+    api.put(`/practice/bookmarks/${q._id}`, { on: !kept }).catch(() => setMarks((m) => ({ ...m, [q._id]: kept })));
+  };
   const total = data?.questions.length ?? 0;
   const written = q?.type === 'DESCRIPTIVE';
   // Numbers start again at 1 in every section.
   const inSection = data?.questions.filter((x) => x.sectionId === q?.sectionId) ?? [];
   return (
     <Screen>
-      <Header title="Solutions" subtitle={q ? [`Question ${inSection.indexOf(q) + 1} of ${inSection.length}`, q.section].filter(Boolean).join(' · ') : undefined} />
+      <Header
+        title="Solutions"
+        subtitle={q ? [`Question ${inSection.indexOf(q) + 1} of ${inSection.length}`, q.section].filter(Boolean).join(' · ') : undefined}
+        right={
+          q && !written ? (
+            <IconButton icon="bookmark" label={kept ? 'Remove bookmark' : 'Bookmark'} bg={kept ? c.yellow : c.white} onPress={keep} />
+          ) : undefined
+        }
+      />
       <Body>
         {!data || !q ? (
           <Waiting error={id ? error : 'Open an exam from My exams.'} retry={reload} />

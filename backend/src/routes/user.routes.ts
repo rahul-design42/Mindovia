@@ -1,7 +1,6 @@
 import { Router } from 'express';
 import * as userController from '../controllers/user.controller';
 import { authenticate } from '../middlewares/auth.middleware';
-import { requireAdmin } from '../middlewares/rbac.middleware';
 import { ValidateRequest } from '../middlewares/validate.middleware';
 import { given, newPassword } from '../validators/auth.validator';
 
@@ -23,11 +22,5 @@ router.get('/username/:username', userController.getUserByUsername);
 router.get('/progress', userController.getProgress);
 router.get('/badges', userController.getBadges);
 router.get('/streak', userController.getStreak);
-
-// Admin Routes
-router.get('/admin/all', requireAdmin, userController.getAllUsersAdmin);
-router.get('/admin/dashboard-stats', requireAdmin, userController.getAdminDashboardStats);
-router.get('/admin/:id', requireAdmin, userController.getUserDetailsAdmin);
-router.put('/admin/:id/role', requireAdmin, userController.updateUserRoleAdmin);
 
 export default router;

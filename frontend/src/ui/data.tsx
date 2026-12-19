@@ -131,11 +131,15 @@ export type Institution = {
   reviewNote?: string;
   studentJoinCode?: string;
   teacherJoinCode?: string;
-  settings?: { studentJoining?: string; teachersCanInvite?: boolean };
+  settings?: { studentJoining?: string; teachersCanInvite?: boolean; visibility?: string; showClasses?: boolean };
   myRole?: string | null;
+  /** What the person may do here: keys from the server's list of permissions. */
+  myPermissions?: string[];
+  director?: string;
+  banner?: string;
 };
 /** waitingFor: the institutions that still have to say yes to a request. */
-export type Membership = { institution: Institution; role: string; state: 'member' | 'requested'; since: string; waitingFor?: string[] };
+export type Membership = { institution: Institution; role: string; title?: string; state: 'member' | 'requested'; since: string; waitingFor?: string[] };
 
 /** Kinds of institution. A teacher working alone has one of kind SOLO. */
 export const SOLO = 'Solo teacher';

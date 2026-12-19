@@ -12,8 +12,8 @@ type Add = { icon: IconName; title: string; note: string; key: ScreenKey; params
 // An institution account sets its institution up from Home.
 const addFor = (role: string | undefined, owns: boolean): Add[] => {
   if (role === 'Institution Admin') return []; // runs the institution made at sign-up, and nothing else
-  if (role !== 'Teacher') return [{ icon: 'plus', title: 'Join with a code', note: 'Ask your teacher for it', key: 'joinCode' }];
-  const join: Add = { icon: 'plus', title: 'Join an institution', note: 'With its teacher code', key: 'joinCode' };
+  const join: Add = { icon: 'plus', title: 'Join an institution', note: 'Find one, or use a code', key: 'joinCode' };
+  if (role !== 'Teacher') return [join];
   if (owns) return [join];
   return [
     join,
@@ -65,7 +65,7 @@ export default function LearnScreen() {
                   {m.institution.name}
                 </T>
                 <T size={14} lh={18} w={600} color={c.soft} lines={1}>
-                  {[m.state === 'member' ? m.role : 'Request sent', m.institution.city].filter(Boolean).join(' · ')}
+                  {[m.state === 'member' ? (m.title ?? m.role) : 'Request sent', m.institution.city].filter(Boolean).join(' · ')}
                 </T>
               </Col>
               {m.state === 'requested' || m.institution.status === 'Pending Approval' ? (

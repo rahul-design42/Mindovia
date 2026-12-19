@@ -31,6 +31,11 @@ export interface IUser extends Document {
   };
   blockedUsers: mongoose.Types.ObjectId[];
   deletionStatus: 'Active' | 'Pending Deletion' | 'Deleted';
+  /** Set while a platform admin has suspended the account: it cannot sign in. */
+  suspendedAt?: Date | null;
+  suspendReason?: string;
+  /** What the person was before being made a platform admin, to go back to. */
+  roleBeforeAdmin?: string;
   deletedAt?: Date;
   recoveryEndsAt?: Date;
   createdAt: Date;
@@ -74,6 +79,9 @@ const UserSchema: Schema = new Schema({
     addMeToGroups: { type: String, enum: ['Everyone', 'Invite'], default: 'Everyone' }
   },
   blockedUsers: [{ type: Schema.Types.ObjectId, ref: 'User' }],
+  suspendedAt: { type: Date, default: null },
+  suspendReason: { type: String },
+  roleBeforeAdmin: { type: String },
   deletionStatus: { 
     type: String, 
     enum: ['Active', 'Pending Deletion', 'Deleted'], 

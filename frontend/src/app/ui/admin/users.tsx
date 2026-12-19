@@ -1,39 +1,31 @@
 import { useEffect, useState } from 'react';
 
+import { type AdminUser, roleName, userState } from '@/ui/admin';
 import { day, TINTS, useLoad, Waiting } from '@/ui/data';
-import { Body, Card, Col, Field, Header, Row, Screen, T, Tabs, Tag } from '@/ui/kit';
+import { Body, Col, Field, go, Header, Press, Row, Screen, T, Tabs, Tag } from '@/ui/kit';
 import { Avatar } from '@/ui/pictures';
 import { c } from '@/ui/theme';
 
-type User = {
-  _id: string;
-  displayName: string;
-  avatar?: string;
-  email: string;
-  globalRole: string;
-  emailVerified: boolean;
-  deletionStatus: string;
-  createdAt: string;
-};
-const ROLES = ['', 'Student', 'Teacher', 'Institution Admin', 'Platform Admin'];
-const status = (u: User) =>
-  u.deletionStatus !== 'Active'
-    ? { tag: 'Being deleted', bg: c.coral }
-    : u.emailVerified
-      ? { tag: 'Active', bg: c.green }
-      : { tag: 'Unverified', bg: c.yellow };
+/** What each tab asks the server for. */
+const TABS: [string, string][] = [
+  ['All', ''],
+  ['Students', 'role=Student'],
+  ['Teachers', 'role=Teacher'],
+  ['Institutions', `role=${encodeURIComponent('Institution Admin')}`],
+  ['Admins', `role=${encodeURIComponent('Platform Admin')}`],
+  ['Suspended', 'state=suspended'],
+];
 
-/** Design 55: Users */
+/** Design 55: every account, searched and filtered. Pressing one opens it. */
 export default function AdminUsersScreen() {
   const [text, setText] = useState('');
   const [q, setQ] = useState('');
-  const [role, setRole] = useState(0);
+  const [tab, setTab] = useState(0);
   useEffect(() => {
     const timer = setTimeout(() => setQ(text.trim()), 400);
     return () => clearTimeout(timer);
   }, [text]);
-  const path = `/users/admin/all?q=${encodeURIComponent(q)}&role=${encodeURIComponent(ROLES[role])}`;
-  const { data, error, reload } = useLoad<{ total: number; users: User[] }>(path);
+  const { data, error, reload } = useLoad<{ total: number; users: AdminUser[] }>(`/admin/users?q=${encodeURIComponent(q)}&${TABS[tab][1]}`);
   return (
     <Screen>
       <Header
@@ -42,7 +34,7 @@ export default function AdminUsersScreen() {
       />
       <Body>
         <Field icon="search" placeholder="Name, username or email" value={text} onChangeText={setText} autoCapitalize="none" autoCorrect={false} />
-        <Tabs items={['All', 'Student', 'Teacher', 'Institution', 'Admin']} onChange={setRole} />
+        <Tabs items={TABS.map((t) => t[0])} onChange={setTab} scroll />
         {!data ? (
           <Waiting error={error} retry={reload} />
         ) : data.users.length === 0 ? (
@@ -51,11 +43,11 @@ export default function AdminUsersScreen() {
           </T>
         ) : (
           data.users.map((u, i) => {
-            const st = status(u);
+            const st = userState(u);
             return (
-              <Card key={u._id} lift={4} gap={10}>
+              <Press key={u._id} gap={10} label={u.displayName} onPress={() => go('adminUser', { id: u._id })}>
                 <Row gap={12}>
-                  <Avatar uri={u.avatar} name={u.displayName} size={44} bg={TINTS[i % TINTS.length]} />
+                  <Avatar uri={u.avatar} name={u.displayName} size={44} bg={TINTS[i % TINTS.length]} square={u.globalRole === 'Institution Admin'} />
                   <Col flex>
                     <T size={17} w={700} lines={1}>
                       {u.displayName}
@@ -66,11 +58,11 @@ export default function AdminUsersScreen() {
                   </Col>
                 </Row>
                 <Row gap={8} style={{ flexWrap: 'wrap' }}>
-                  <Tag title={u.globalRole} bg={c.blue} />
+                  <Tag title={roleName(u.globalRole)} bg={c.blue} />
                   <Tag title={st.tag} bg={st.bg} />
                   <Tag title={`Joined ${day(u.createdAt)}`} />
                 </Row>
-              </Card>
+              </Press>
             );
           })
         )}

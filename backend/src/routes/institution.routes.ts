@@ -26,11 +26,13 @@ router.get('/memberships', institutionController.getMemberships);
 router.get('/mine', institutionController.getMyInstitution);
 
 // Join (Must be above /:id)
+router.get('/discover', institutionController.discover);
 router.get('/join-info', institutionController.validateJoinCode);
 router.post('/join', institutionController.joinInstitution);
 router.delete('/join-request', institutionController.withdrawJoinRequest);
 
 router.get('/:id/dashboard', institutionController.getDashboardData);
+router.get('/:id/profile', institutionController.getProfile);
 
 // Basic CRUD
 router.get('/:id', institutionController.getInstitution);
@@ -51,11 +53,18 @@ router.post('/:id/requests/:requestId/reject', institutionController.rejectReque
 
 // Membership Management
 router.get('/:id/members', institutionController.getMembers);
+router.get('/:id/members/:memberId', institutionController.getMember);
 router.delete('/:id/members/:memberId', institutionController.removeMember);
 router.patch('/:id/members/:memberId/role', institutionController.updateMemberRole);
 
 // Teacher Permissions
 router.patch('/:id/members/:teacherId/permissions', institutionController.updateTeacherPermissions);
+
+// Roles: what teachers may do, and the roles the institution makes itself
+router.get('/:id/roles', institutionController.getRoles);
+router.post('/:id/roles', institutionController.createRole);
+router.put('/:id/roles/:roleId', institutionController.updateRole);
+router.delete('/:id/roles/:roleId', institutionController.deleteRole);
 
 // Ownership
 router.post('/:id/ownership/transfer', institutionController.transferOwnership);

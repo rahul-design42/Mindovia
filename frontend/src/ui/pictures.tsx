@@ -71,10 +71,10 @@ const MAX_BYTES = 5 * 1024 * 1024;
 const refuse = (message: string) => Object.assign(new Error(message), { response: { data: { message } } });
 
 /** Opens the phone's gallery (or the browser's file box). Null when the person backs out. */
-export async function pickPicture(): Promise<Picked | null> {
+export async function pickPicture(aspect: [number, number] = [1, 1]): Promise<Picked | null> {
   let result: ImagePicker.ImagePickerResult;
   try {
-    result = await ImagePicker.launchImageLibraryAsync({ mediaTypes: ['images'], allowsEditing: true, aspect: [1, 1], quality: 0.8 });
+    result = await ImagePicker.launchImageLibraryAsync({ mediaTypes: ['images'], allowsEditing: true, aspect, quality: 0.8 });
   } catch {
     // The picker itself fails on a file it cannot read as a picture.
     throw refuse('Use a JPG, PNG or WebP picture.');
@@ -97,7 +97,7 @@ export async function sendPicture(method: 'put' | 'patch', path: string, field: 
   return api.request({ method, url: path, data: form, headers: { 'Content-Type': 'multipart/form-data' }, transformRequest: (data) => data });
 }
 
-/** The picture with its two actions, used where a photo or logo is edited. */
+/** The picture with its two actions, used where a photo, logo or banner is edited. A banner is shown wide. */
 export function PictureEditor({
   uri,
   name,
@@ -109,12 +109,25 @@ export function PictureEditor({
 }: {
   uri?: string | null;
   name?: string | null;
-  what: 'photo' | 'logo';
+  what: 'photo' | 'logo' | 'banner';
   square?: boolean;
   busy?: boolean;
   onPick: () => void;
   onRemove: () => void;
 }) {
+  if (what === 'banner') {
+    return (
+      <View style={{ gap: 10 }}>
+        {uri ? (
+          <Image source={{ uri }} accessibilityIgnoresInvertColors style={{ height: 96, borderRadius: 14, borderWidth: 2.5, borderColor: c.ink }} />
+        ) : null}
+        <Row gap={10}>
+          <Button title={busy ? 'Saving…' : uri ? 'Change banner' : 'Add a banner'} icon="image" height={42} off={busy} onPress={onPick} />
+          {uri ? <Button title="Remove" icon="trash" height={42} off={busy} onPress={onRemove} /> : null}
+        </Row>
+      </View>
+    );
+  }
   return (
     <Row gap={14}>
       <Avatar uri={uri} name={name} size={84} square={square} />

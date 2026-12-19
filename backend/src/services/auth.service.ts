@@ -23,6 +23,8 @@ export const checkPassword = (password: string, hash?: string) => bcrypt.compare
 const publicUser = async (id: unknown) => User.findById(id).select('-password');
 
 export const startSession = async (userId: string, device: string) => {
+  const held = await User.findById(userId).select('suspendedAt suspendReason');
+  if (held?.suspendedAt) throw new ApiError(403, `This account is suspended.${held.suspendReason ? ` Reason: ${held.suspendReason}` : ''}`);
   const session = await Session.create({
     userId,
     device: device.slice(0, 80) || 'Unknown device',
@@ -44,7 +46,7 @@ export const userFromToken = async (token: string) => {
   const session = await Session.findOne({ _id: claims.sid, userId: claims.userId, expiresAt: { $gt: new Date() } });
   if (!session) return null;
   const user = await publicUser(claims.userId);
-  if (!user || user.deletionStatus === 'Deleted') return null;
+  if (!user || user.deletionStatus === 'Deleted' || user.suspendedAt) return null;
   if (Date.now() - session.lastUsedAt.getTime() > 3600_000) {
     await Session.updateOne({ _id: session._id }, { lastUsedAt: new Date() });
     await User.updateOne({ _id: user._id }, { lastSeen: new Date() });

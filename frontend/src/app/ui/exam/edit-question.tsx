@@ -7,7 +7,7 @@ import { Note, useAction, useLoad, Waiting } from '@/ui/data';
 import { Confirm } from '@/ui/dialog';
 import { type ExamForEditing, type FullQuestion, mark, TYPE_NAMES, TYPES } from '@/ui/exams';
 import { Icon } from '@/ui/icons';
-import { back, Body, Button, Col, Field, Footer, Header, IconButton, Link, Press, Row, Screen, T, Tabs, Tile } from '@/ui/kit';
+import { back, Body, Button, Col, Field, Footer, Header, IconButton, Link, Press, Row, Screen, T, Tabs, Tag, Tile } from '@/ui/kit';
 import { c } from '@/ui/theme';
 
 const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H'];
@@ -37,6 +37,23 @@ export default function EditQuestionScreen() {
   );
 }
 
+const same = (a: string, b: string) => a.trim().toLowerCase() === b.trim().toLowerCase();
+
+/** Earlier subjects or topics that start with what has been typed. Tapping one fills it in. */
+function Suggestions({ items, typed, onPick }: { items: string[]; typed: string; onPick: (v: string) => void }) {
+  const show = items.filter((x) => !same(x, typed) && x.toLowerCase().startsWith(typed.trim().toLowerCase())).slice(0, 6);
+  if (!show.length) return null;
+  return (
+    <Row gap={8} style={{ flexWrap: 'wrap' }}>
+      {show.map((x) => (
+        <Press key={x} label={x} onPress={() => onPick(x)} hitSlop={4}>
+          <Tag title={x} />
+        </Press>
+      ))}
+    </Row>
+  );
+}
+
 function Form({ exam, sectionId, existing }: { exam: ExamForEditing; sectionId: string; existing?: FullQuestion }) {
   // A new question starts with the marks of the one before it, which is usually what is wanted.
   const last = exam.questions.filter((x) => x.type !== 'DESCRIPTIVE').at(-1);
@@ -51,6 +68,10 @@ function Form({ exam, sectionId, existing }: { exam: ExamForEditing; sectionId: 
   const [negative, setNegative] = useState(mark(existing?.negativeMarks ?? last?.negativeMarks ?? 0));
   const [explanation, setExplanation] = useState(existing?.explanation ?? '');
   const [model, setModel] = useState(existing?.modelAnswer ?? '');
+  // A new question starts under the subject and topic of the one before it in its section.
+  const before = exam.questions.filter((x) => x.sectionId === sectionId).at(-1);
+  const [subject, setSubject] = useState(existing?.subject ?? before?.subject ?? '');
+  const [topic, setTopic] = useState(existing?.topic ?? before?.topic ?? '');
   const [sure, setSure] = useState(false);
   const [missing, setMissing] = useState('');
   const { busy, error, run } = useAction();
@@ -71,6 +92,8 @@ function Form({ exam, sectionId, existing }: { exam: ExamForEditing; sectionId: 
     }
   };
   const amount = (v: string) => v.replace(/[^0-9.]/g, '').slice(0, 6);
+  // Once the subject is one used before, its topics are offered instead.
+  const known = exam.tags.find((t) => same(t.subject, subject));
 
   /** What still has to be filled in, or nothing when the question is complete. */
   const whatIsMissing = () => {
@@ -94,6 +117,8 @@ function Form({ exam, sectionId, existing }: { exam: ExamForEditing; sectionId: 
         negativeMarks: Number(negative || 0),
         explanation,
         modelAnswer: model,
+        subject,
+        topic,
       };
       if (existing) await api.patch(`/exams/${exam._id}/questions/${existing._id}`, body);
       else await api.post(`/exams/${exam._id}/questions`, body);
@@ -117,7 +142,14 @@ function Form({ exam, sectionId, existing }: { exam: ExamForEditing; sectionId: 
         <Tabs items={TYPE_NAMES} initial={type} onChange={changeType} />
         <Field label="Question" value={text} onChangeText={setText} maxLength={5000} multiline boxStyle={{ minHeight: 110 }} />
         {written ? (
-          <Field label="Model answer, shown in solutions" value={model} onChangeText={setModel} maxLength={10000} multiline boxStyle={{ minHeight: 110 }} />
+          <Field
+            label="Model answer, shown in solutions"
+            value={model}
+            onChangeText={setModel}
+            maxLength={10000}
+            multiline
+            boxStyle={{ minHeight: 110 }}
+          />
         ) : (
           <Col gap={10}>
             <T size={14} lh={18} w={700}>
@@ -164,7 +196,11 @@ function Form({ exam, sectionId, existing }: { exam: ExamForEditing; sectionId: 
               );
             })}
             {options.length < LETTERS.length ? (
-              <Link title="Add an option" onPress={() => setOptions([...options, { text: '', right: false }])} style={{ alignSelf: 'flex-start', marginLeft: 44 }} />
+              <Link
+                title="Add an option"
+                onPress={() => setOptions([...options, { text: '', right: false }])}
+                style={{ alignSelf: 'flex-start', marginLeft: 44 }}
+              />
             ) : null}
           </Col>
         )}
@@ -186,8 +222,26 @@ function Form({ exam, sectionId, existing }: { exam: ExamForEditing; sectionId: 
             />
           )}
         </Row>
+        <Col gap={8}>
+          <Row gap={12} style={{ alignItems: 'flex-start' }}>
+            <Field label="Subject" value={subject} onChangeText={setSubject} maxLength={60} style={{ flex: 1 }} />
+            <Field label="Topic" value={topic} onChangeText={setTopic} maxLength={60} style={{ flex: 1 }} />
+          </Row>
+          {known ? (
+            <Suggestions items={known.topics} typed={topic} onPick={setTopic} />
+          ) : (
+            <Suggestions items={exam.tags.map((t) => t.subject)} typed={subject} onPick={setSubject} />
+          )}
+        </Col>
         {written ? null : (
-          <Field label="Why, shown in solutions" value={explanation} onChangeText={setExplanation} maxLength={5000} multiline boxStyle={{ minHeight: 80 }} />
+          <Field
+            label="Why, shown in solutions"
+            value={explanation}
+            onChangeText={setExplanation}
+            maxLength={5000}
+            multiline
+            boxStyle={{ minHeight: 80 }}
+          />
         )}
         <Note bad text={error} />
       </Body>

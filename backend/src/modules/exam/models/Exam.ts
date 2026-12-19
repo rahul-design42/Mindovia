@@ -17,6 +17,9 @@ export interface IExam extends Document {
   visibility: 'private' | 'institution' | 'public';
   institutionId?: mongoose.Types.ObjectId;
   ownerId?: mongoose.Types.ObjectId;
+  /** Taken down by a platform admin: nobody but its owner sees it, and it cannot be taken. */
+  blocked?: boolean;
+  blockedReason?: string;
   scheduledAt?: Date; // Keep for backward compatibility, prefer publishSettings
   publishSettings?: {
     startAt: Date;
@@ -57,6 +60,8 @@ const ExamSchema: Schema = new Schema({
   visibility: { type: String, enum: ['private', 'institution', 'public'], default: 'public' },
   institutionId: { type: Schema.Types.ObjectId, ref: 'Institution' },
   ownerId: { type: Schema.Types.ObjectId, ref: 'User' },
+  blocked: { type: Boolean, default: false },
+  blockedReason: { type: String },
   scheduledAt: { type: Date },
   publishSettings: {
     startAt: { type: Date },

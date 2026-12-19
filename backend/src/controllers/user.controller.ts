@@ -1,4 +1,5 @@
 import { Request, Response } from 'express';
+import { sharePicture } from '../services/institution.service';
 import User from '../models/User';
 import UserProgress from '../models/UserProgress';
 import Attempt from '../models/Attempt';
@@ -121,6 +122,7 @@ export const updateProfile = asyncHandler(async (req: Request, res: Response) =>
     if (files?.coverImage?.[0]?.path) update['preferences.coverImage'] = files.coverImage[0].path;
 
     const user = await User.findByIdAndUpdate(req.user.id, { $set: update }, { new: true, runValidators: true }).select('-password');
+    if (update.avatar !== undefined && user?.globalRole === 'Institution Admin') await sharePicture.fromAccount(req.user.id, update.avatar);
     if (oldAvatar && oldAvatar !== user?.avatar) await deleteImageByUrl(oldAvatar);
     res.status(200).json(new ApiResponse(200, user, 'Profile updated successfully'));
 });
@@ -195,84 +197,3 @@ export const getStreak = asyncHandler(async (req: Request, res: Response) => {
 });
 
 // Admin Controllers
-import ExamResult from '../modules/exam/models/ExamResult';
-import ExamAttempt from '../modules/exam/models/ExamAttempt';
-
-export const getAllUsersAdmin = asyncHandler(async (req: Request, res: Response) => {
-    const filter: any = { deletionStatus: { $ne: 'Deleted' } };
-    if (req.query.role) filter.globalRole = String(req.query.role);
-    const q = String(req.query.q || '').trim().slice(0, 60).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    if (q) filter.$or = ['displayName', 'username', 'email'].map((field) => ({ [field]: { $regex: q, $options: 'i' } }));
-    const [total, users] = await Promise.all([
-        User.countDocuments(filter),
-        User.find(filter).sort({ createdAt: -1 }).limit(100)
-            .select('displayName username email avatar globalRole emailVerified deletionStatus createdAt lastSeen').lean()
-    ]);
-    res.status(200).json(new ApiResponse(200, { total, users }, 'Users fetched'));
-});
-
-export const getAdminDashboardStats = asyncHandler(async (req: Request, res: Response) => {
-    const mongoose = require('mongoose');
-    const totalUsers = await User.countDocuments({});
-    const totalExams = await mongoose.model('Exam').countDocuments({});
-    const totalAttempts = await ExamAttempt.countDocuments({ submitted: true });
-    const totalQuestions = await mongoose.model('Question').countDocuments({});
-    
-    res.status(200).json(new ApiResponse(200, {
-        totalUsers,
-        totalExams,
-        totalAttempts,
-        totalQuestions
-    }, 'Admin dashboard stats fetched'));
-});
-
-export const getUserDetailsAdmin = asyncHandler(async (req: Request, res: Response) => {
-    const user = await User.findById(req.params.id).select('-password -__v').lean();
-    if (!user) throw new ApiError(404, 'User not found');
-    
-    const attempts = await ExamResult.find({ userId: user._id, published: true })
-        .populate('examId', 'title')
-        .select('totalScore correctCount incorrectCount skippedCount timeTakenSeconds createdAt')
-        .sort({ createdAt: -1 })
-        .lean();
-
-    // Fetch contacts (people this user has chatted with)
-    const mongoose = require('mongoose');
-    const chats = await mongoose.model('Chat').find({ participants: user._id })
-        .populate('participants', 'displayName email avatar')
-        .lean();
-    
-    const contacts = chats.map((chat: any) => {
-        return chat.participants.find((p: any) => p._id.toString() !== user._id.toString());
-    }).filter((c: any) => c); // remove nulls
-    
-    res.status(200).json(new ApiResponse(200, { ...user, attempts, contacts }, 'User details fetched'));
-});
-
-export const updateUserRoleAdmin = asyncHandler(async (req: Request, res: Response) => {
-    const { id } = req.params;
-    const { role: globalRole, password } = req.body;
-
-    if (!['User', 'Student', 'Teacher', 'Institution Admin', 'Platform Admin'].includes(globalRole)) {
-        throw new ApiError(400, 'Invalid role provided');
-    }
-
-    if (!password) {
-        throw new ApiError(400, 'Admin password is required to change roles');
-    }
-
-    // Verify the admin's password
-    const adminUser = await User.findById(req.user.id);
-    if (!adminUser) throw new ApiError(404, 'Admin not found');
-
-    const bcrypt = require('bcrypt');
-    const isMatch = await bcrypt.compare(password, adminUser.password);
-    if (!isMatch) {
-        throw new ApiError(401, 'Incorrect password');
-    }
-
-    const updatedUser = await User.findByIdAndUpdate(id, { globalRole }, { new: true, runValidators: true }).select('-password -__v');
-    if (!updatedUser) throw new ApiError(404, 'User not found');
-
-    res.status(200).json(new ApiResponse(200, updatedUser, 'User role updated successfully'));
-});

@@ -216,7 +216,7 @@ test('institutions: hidden until approved, joined by code, roles enforced', asyn
   const noPlace = await call('POST', '/auth/register', { role: 'institution', displayName: 'x', username: 'noplace', email: 'noplace@example.com', password: PASSWORD });
   assert.equal(noPlace.status, 400, 'an institution account needs its institution');
   const code = made.data.studentJoinCode;
-  assert.match(code, /^[A-Z0-9]{6}$/);
+  assert.match(code, /^(?=(.*[0-9]){2})(?=.*[A-Z])[A-Z0-9]{8}$/, 'eight letters and numbers');
   assert.equal((await call('GET', `/institutions/${id}`, undefined, outsider.token)).status, 404);
   assert.equal((await call('GET', `/institutions/join-info?code=${code}`, undefined, student.token)).status, 404);
   await call('PATCH', `/institutions/${id}`, { status: 'Active' }, owner.token);
@@ -260,12 +260,12 @@ test('dashboards count only real data', async () => {
   assert.equal(d.status, 200, d.raw);
   assert.deepEqual([d.data.performance.testsCompleted, d.data.performance.averageScore, d.data.performance.accuracy], [0, null, null]);
   assert.equal((await call('GET', '/dashboard/teacher', undefined, s.token)).status, 200);
-  assert.equal((await call('GET', '/dashboard/admin', undefined, s.token)).status, 403);
+  assert.equal((await call('GET', '/admin/overview', undefined, s.token)).status, 403);
   await User.updateOne({ _id: s.id }, { globalRole: 'Platform Admin' });
-  const a = await call('GET', '/dashboard/admin', undefined, s.token);
+  const a = await call('GET', '/admin/overview', undefined, s.token);
   assert.equal(a.status, 200, a.raw);
-  assert.equal(a.data.stats.totalTeachers, 1);
-  assert.ok(a.data.stats.activeUsersToday > 0);
+  assert.equal(a.data.stats.teachers, 1);
+  assert.ok(a.data.stats.seenToday > 0);
 });
 
 test('a teacher who already teaches somewhere needs a yes from both institutions', async () => {

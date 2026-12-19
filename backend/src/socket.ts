@@ -1,163 +1,117 @@
 import { Server } from 'socket.io';
 import { Server as HttpServer } from 'http';
 import mongoose from 'mongoose';
-import Message from './models/Message';
-import Chat from './models/Chat';
 import User from './models/User';
-import InstitutionMember from './models/InstitutionMember';
-import { encryptText } from './utils/encryption';
 import { userFromToken } from './services/auth.service';
 
-let ioInstance: Server;
+/*
+ * The live connection to every open app.
+ *
+ * Each signed-in device joins one room, named after its user. The server pushes everything through that room:
+ * new messages, receipts, typing, changes to a chat, notifications. Nothing is saved over the socket; saving goes
+ * through the API, which then calls `emitTo`. The only things a device sends here are "typing" and "delivered".
+ *
+ * Events sent to devices:
+ *   chat:message       { conversationId, message }
+ *   chat:update        { conversationId, message }            a message was edited or deleted
+ *   chat:receipt       { conversationId, userId, deliveredSeq, readSeq }
+ *   chat:typing        { conversationId, userId, name, on }
+ *   chat:conversation  { conversationId }                      something else about the chat changed: load it again
+ *   presence           { userId, online, lastSeen }
+ *   notification       { notification, unread }
+ */
+
+let ioInstance: Server | undefined;
+/** How many devices each person has connected. */
+const online = new Map<string, number>();
+
+export const isOnline = (userId: unknown) => online.has(String(userId));
+
+/** Sends an event to every device of these people. Does nothing where no socket server runs (tests, scripts). */
+export const emitTo = (userIds: unknown[], event: string, payload: unknown) => {
+    if (!ioInstance) return;
+    const rooms = [...new Set(userIds.map(String))];
+    if (rooms.length) ioInstance.to(rooms).emit(event, payload);
+};
+
+/** What the chat service gives the socket, so this file does not depend on it. */
+type ChatHooks = {
+    /** The people a person's coming and going is shown to. */
+    audience: (userId: string) => Promise<string[]>;
+    typing: (userId: string, conversationId: string, on: boolean) => Promise<void>;
+    delivered: (userId: string, conversationId: string, seq: number) => Promise<void>;
+    /** Everything waiting for the person counts as delivered once a device of theirs is connected. */
+    deliveredAll: (userId: string) => Promise<void>;
+};
+let hooks: ChatHooks | undefined;
+export const setChatHooks = (h: ChatHooks) => {
+    hooks = h;
+};
 
 export const initializeSocket = (httpServer: HttpServer) => {
-    const allowedOrigins = process.env.CORS_ORIGIN?.split(',').map(o => o.trim());
-    ioInstance = new Server(httpServer, {
-        cors: {
-            origin: allowedOrigins && allowedOrigins.length > 0 ? allowedOrigins : '*',
-            methods: ['GET', 'POST']
-        }
+    const allowedOrigins = process.env.CORS_ORIGIN?.split(',').map((o) => o.trim());
+    const io = new Server(httpServer, {
+        cors: { origin: allowedOrigins && allowedOrigins.length > 0 ? allowedOrigins : '*', methods: ['GET', 'POST'] }
     });
+    ioInstance = io;
 
-    const io = ioInstance;
-
-    // Socket Authentication Middleware
     io.use(async (socket, next) => {
         try {
             const found = await userFromToken(String(socket.handshake.auth.token || ''));
             if (!found || found.user.deletionStatus !== 'Active') return next(new Error('Authentication error'));
-            (socket as any).user = { userId: found.user.id };
+            socket.data.userId = String(found.user.id);
             next();
-        } catch (error) {
+        } catch {
             next(new Error('Authentication error'));
         }
     });
 
-    io.on('connection', async (socket) => {
-        const userId = (socket as any).user.userId;
-        console.log(`User connected: ${userId}`);
-        
-        await User.findByIdAndUpdate(userId, { isOnline: true });
-        io.emit('user_online', { userId });
-
-        // Join a personal room to receive direct messages
+    io.on('connection', (socket) => {
+        const userId: string = socket.data.userId;
         socket.join(userId);
+        const quietly = (work: () => Promise<unknown>) => work().catch((e) => console.error('socket:', e?.message ?? e));
 
-        // Join specific chat/group rooms — only if the socket's user is actually a
-        // participant. Without this check any authenticated socket could join an
-        // arbitrary chatId and read/inject messages into a conversation it has no
-        // part in.
-        socket.on('joinChat', async (chatId) => {
-            try {
-                if (typeof chatId !== 'string') return;
-                const chat = await Chat.findOne({ _id: chatId, participants: userId });
-                if (!chat) return;
-                socket.join(chatId);
-            } catch (error) {
-                console.error('joinChat authorization error:', error);
-            }
-        });
-
-        // Join generic rooms (e.g. institution-wide announcement broadcasts) — only
-        // if the socket's user is actually a member of that institution.
-        socket.on('join_room', async (roomId) => {
-            try {
-                if (typeof roomId !== 'string') return;
-                const member = await InstitutionMember.findOne({ institutionId: roomId, userId, status: 'Active' });
-                if (!member) return;
-                socket.join(roomId);
-            } catch (error) {
-                console.error('join_room authorization error:', error);
-            }
-        });
-
-        // Handle sending encrypted messages (Broadcasting only, DB persistence handled via REST API)
-        socket.on('sendMessage', async (data) => {
-            const { chatId, receiverId, rawMessage, fileData } = data;
-
-            try {
-                if (typeof chatId !== 'string') return;
-                const chat = await Chat.findOne({ _id: chatId, participants: userId });
-                if (!chat) return; // Not a participant of this chat — refuse to broadcast.
-
-                let encryptedData = { encryptedMessage: 'File attachment', iv: '', authTag: '' };
-                if (rawMessage) {
-                    encryptedData = encryptText(rawMessage);
-                }
-
-                // Emit to chat room directly so all participants receive it real-time
-                io.to(chatId).emit('message_received', {
-                    chatId,
-                    senderId: userId,
-                    encryptedData: encryptedData, 
-                    fileData,
-                    timestamp: new Date()
-                });
-
-            } catch (error) {
-                console.error('Socket message error:', error);
-            }
-        });
-
-        // Everything below is relayed only inside a chat the sender belongs to.
-        const inChat = async (chatId: unknown) =>
-            typeof chatId === 'string' && mongoose.isValidObjectId(chatId)
-                ? Chat.findOne({ _id: chatId, participants: userId }).select('participants')
-                : null;
-        const relay = (event: string, toOthers: boolean) =>
-            socket.on(event, async (data: any) => {
-                try {
-                    const chat = await inChat(data?.chatId);
-                    if (!chat) return;
-                    const payload = { ...data, senderId: userId };
-                    if (!toOthers) return void io.to(String(data.chatId)).emit(event, payload);
-                    for (const p of chat.participants as any[]) if (String(p) !== userId) io.to(String(p)).emit(event, payload);
-                } catch (error) {
-                    console.error(`${event} error:`, error);
-                }
+        const first = !online.has(userId);
+        online.set(userId, (online.get(userId) ?? 0) + 1);
+        // Not waited for: what the device sends must find its listeners (below) already in place.
+        if (first) {
+            void quietly(async () => {
+                await User.updateOne({ _id: userId }, { isOnline: true });
+                emitTo((await hooks?.audience(userId)) ?? [], 'presence', { userId, online: true, lastSeen: null });
             });
-        relay('typing_start', true);
-        relay('typing_stop', true);
-        relay('message_deleted', false);
-
-        // These only concern the person's own other devices.
-        for (const event of ['chat_deleted', 'chat_archived', 'chat_unarchived']) {
-            socket.on(event, (data: any) => io.to(userId).emit(event, { ...data, userId }));
         }
-        socket.on('user_blocked', (d: any) => typeof d?.blockedUserId === 'string' && io.to(d.blockedUserId).emit('user_blocked', { blockedUserId: d.blockedUserId, userId }));
-        socket.on('user_unblocked', (d: any) => typeof d?.unblockedUserId === 'string' && io.to(d.unblockedUserId).emit('user_unblocked', { unblockedUserId: d.unblockedUserId, userId }));
+        void quietly(async () => hooks?.deliveredAll(userId));
 
-        // Read receipts: only for messages other people sent in this chat.
-        const receipt = (event: string, field: 'deliveredAt' | 'seenAt') =>
-            socket.on(event, async (data: any) => {
-                try {
-                    const { messageIds, chatId } = data || {};
-                    const chat = await inChat(chatId);
-                    if (!chat || !Array.isArray(messageIds)) return;
-                    const ids = messageIds.filter((id) => mongoose.isValidObjectId(id)).slice(0, 200);
-                    await Message.updateMany({ _id: { $in: ids }, conversationId: chatId, senderId: { $ne: userId }, [field]: null }, { [field]: new Date() });
-                    for (const p of chat.participants as any[]) if (String(p) !== userId) io.to(String(p)).emit(event, { chatId, messageIds: ids });
-                } catch (error) {
-                    console.error(`${event} error:`, error);
-                }
-            });
-        receipt('message_delivered', 'deliveredAt');
-        receipt('message_seen', 'seenAt');
+        socket.on('typing', (data: any) => {
+            if (!mongoose.isValidObjectId(data?.conversationId)) return;
+            void quietly(async () => hooks?.typing(userId, String(data.conversationId), data.on === true));
+        });
+        socket.on('delivered', (data: any) => {
+            if (!mongoose.isValidObjectId(data?.conversationId) || !Number.isInteger(data?.seq)) return;
+            void quietly(async () => hooks?.delivered(userId, String(data.conversationId), data.seq));
+        });
 
-        socket.on('disconnect', async () => {
-            console.log(`User disconnected: ${userId}`);
+        socket.on('disconnect', () => {
+            const left = (online.get(userId) ?? 1) - 1;
+            if (left > 0) return void online.set(userId, left);
+            online.delete(userId);
             const lastSeen = new Date();
-            await User.findByIdAndUpdate(userId, { isOnline: false, lastSeen });
-            io.emit('user_offline', { userId, lastSeen });
+            void quietly(async () => {
+                await User.updateOne({ _id: userId }, { isOnline: false, lastSeen });
+                emitTo((await hooks?.audience(userId)) ?? [], 'presence', { userId, online: false, lastSeen });
+            });
         });
     });
-
     return io;
 };
 
+/** For the few older places that still send their own events. */
+/** Ends every live connection of a person: on suspension, or when an admin signs them out. */
+export const kick = (userId: unknown) => {
+    ioInstance?.in(String(userId)).disconnectSockets(true);
+};
+
 export const getIO = () => {
-    if (!ioInstance) {
-        throw new Error('Socket.io not initialized');
-    }
+    if (!ioInstance) throw new Error('Socket.io not initialized');
     return ioInstance;
 };

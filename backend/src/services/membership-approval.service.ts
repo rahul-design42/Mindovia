@@ -6,6 +6,7 @@ import User from '../models/User';
 import AuditLog from '../models/AuditLog';
 import ApiError from '../utils/ApiError';
 import { sendMail } from '../utils/mailer';
+import { NotifyService } from './notify.service';
 
 const same = (a: unknown, b: unknown) => String(a) === String(b);
 
@@ -62,6 +63,16 @@ export class MembershipApprovalService {
       institutionId: request.institution, userId: approverId, action: 'APPROVE_JOIN_REQUEST',
       targetId: request.user, targetType: 'User', details: { role: request.role }
     });
+    // Asked with a class code: they go straight into that class.
+    if (request.classId && request.role === 'Student') {
+      const Class = require('../models/Class').default;
+      await Class.updateOne({ _id: request.classId, institutionId: request.institution }, { $addToSet: { students: request.user } });
+    }
+    const joined = await Institution.findById(request.institution).select('name');
+    await NotifyService.send([request.user], {
+      kind: 'membership', title: `You are in ${joined?.name ?? 'the institution'}`, body: `As a ${String(request.role).toLowerCase()}`,
+      screen: 'space', params: { id: String(request.institution) }
+    });
     const { AssignmentService } = require('./assignment.service');
     await AssignmentService.evaluateAndAssign(member._id);
     // The person now teaches here as well, so their other open requests need this institution's yes.
@@ -76,10 +87,18 @@ export class MembershipApprovalService {
   }
 
   /** A new request. Tells the institutions that also have to agree. */
-  static async createRequest(institution: any, userId: string, role: string, submittedData: unknown) {
-    const request = new InstitutionJoinRequest({ institution: institution._id, user: userId, role, submittedData });
+  static async createRequest(institution: any, userId: string, role: string, submittedData: unknown, classId?: unknown) {
+    const request = new InstitutionJoinRequest({ institution: institution._id, user: userId, role, submittedData, classId });
     const asked = await MembershipApprovalService.syncConsents(request);
     await request.save();
+    const asker = await User.findById(userId).select('displayName');
+    for (const place of [institution._id, ...asked]) {
+      await NotifyService.send(await NotifyService.membersOf(place, { permission: 'requests' }), {
+        kind: 'request', title: `${asker?.displayName ?? 'Someone'} asked to join`,
+        body: String(place) === String(institution._id) ? `As a ${role.toLowerCase()} at ${institution.name}` : `They teach with you and want to teach at ${institution.name} too`,
+        screen: 'spaceSection', params: { id: String(place), part: 'People' }
+      }, userId);
+    }
     if (asked.length) {
       const [person, places] = await Promise.all([
         User.findById(userId).select('displayName'),
@@ -114,12 +133,14 @@ export class MembershipApprovalService {
     const id = new mongoose.Types.ObjectId(institutionId);
     const requests = await InstitutionJoinRequest.find({
       status: 'Pending', $or: [{ institution: id }, { consents: { $elemMatch: { institution: id, status: 'Pending' } } }]
-    }).sort({ createdAt: 1 }).populate('user', 'displayName username avatar').populate('institution', 'name');
+    }).sort({ createdAt: 1 }).populate('user', 'displayName username avatar').populate('institution', 'name').populate('classId', 'name');
     return Promise.all(requests.map(async (r: any) => {
       const joining = same(r.institution?._id, id);
       return {
         _id: r._id, role: r.role, createdAt: r.createdAt, user: r.user,
         kind: joining ? 'join' : 'consent',
+        // Asked with a class code: the class they go into.
+        className: joining ? r.classId?.name ?? '' : '',
         // For a consent: where the teacher wants to go.
         elsewhere: joining ? undefined : r.institution?.name,
         // For a join: true once this institution has said yes and others are still to answer.
@@ -174,6 +195,10 @@ export class MembershipApprovalService {
     }
     request.status = 'Rejected';
     await request.save();
+    const refused = await Institution.findById(request.institution).select('name');
+    await NotifyService.send([request.user], {
+      kind: 'membership', title: `${refused?.name ?? 'The institution'} did not accept your request`, screen: 'joinCode'
+    });
     await AuditLog.create({
       institutionId, userId: approverId, action: joining ? 'REJECT_JOIN_REQUEST' : 'REFUSE_TEACH_ELSEWHERE',
       targetId: request.user, targetType: 'User', details: joining ? undefined : { institution: request.institution }

@@ -33,7 +33,7 @@ export function Exams({ space }: { space: Space }) {
   if (!data) return <Waiting error={error} retry={reload} />;
   return (
     <>
-      {staff ? <AddRow title="Make an exam" onPress={() => go('createExam')} /> : null}
+      {can(space).may('exams.publish') ? <AddRow title="Make an exam" onPress={() => go('createExam')} /> : null}
       {data.length === 0 ? <Quiet text="No exams here yet." /> : null}
       {data.map((e) => (
         <Press key={e._id} onPress={() => open(e)}>

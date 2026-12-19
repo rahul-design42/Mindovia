@@ -1,50 +1,54 @@
 import React, { useEffect, Component, ReactNode } from 'react';
-import { View, Text, StyleSheet } from 'react-native';
+import { Pressable, View, Text, StyleSheet } from 'react-native';
 import { Stack, usePathname, useRouter, type Href } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
 import * as SystemUI from 'expo-system-ui';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { KeyboardProvider } from 'react-native-keyboard-controller';
-import {
-  useFonts,
-  Baloo2_500Medium,
-  Baloo2_600SemiBold,
-  Baloo2_700Bold,
-  Baloo2_800ExtraBold,
-} from '@expo-google-fonts/baloo-2';
+import { useFonts, Baloo2_500Medium, Baloo2_600SemiBold, Baloo2_700Bold, Baloo2_800ExtraBold } from '@expo-google-fonts/baloo-2';
 import { AuthProvider, useAuth } from '../context/AuthContext';
+import { reportError, setWhere, watchErrors } from '../ui/errors';
+import { Gate, StatusProvider } from '../ui/gate';
 import { hasKeyboardLibrary } from '../ui/keyboard';
+import { LiveProvider } from '../ui/live';
 import { homeFor, R } from '../ui/routes';
 import type { User } from '../types';
 
 // What shows behind the status bar and the navigation bar, and for a moment while screens change.
 SystemUI.setBackgroundColorAsync('#FFF4D6').catch(() => {});
 
+// Faults that no screen catches are reported to the server.
+watchErrors();
+
 // Instruct splash screen to stay visible until explicit hideAsync call
 SplashScreen.preventAutoHideAsync().catch(() => {});
 
-class RootErrorBoundary extends Component<{ children: ReactNode }, { hasError: boolean; error: Error | null }> {
-  state = { hasError: false, error: null };
+/** The last line of defence: a screen that failed while drawing. The fault is reported, and the person can carry on. */
+class RootErrorBoundary extends Component<{ children: ReactNode }, { failed: boolean }> {
+  state = { failed: false };
 
-  static getDerivedStateFromError(error: Error) {
-    return { hasError: true, error };
+  static getDerivedStateFromError() {
+    return { failed: true };
   }
 
   componentDidCatch(error: Error) {
     console.error('Root Layout Error:', error);
+    reportError(error);
     SplashScreen.hideAsync().catch(() => {});
   }
 
   render() {
-    if (this.state.hasError) {
-      return (
-        <View style={styles.errorContainer}>
-          <Text style={styles.errorTitle}>Something went wrong</Text>
-          <Text style={styles.errorMessage}>{this.state.error?.message}</Text>
-        </View>
-      );
-    }
-    return this.props.children;
+    if (!this.state.failed) return this.props.children;
+    // Plain parts only: the app's own fonts and components may be what failed.
+    return (
+      <View style={styles.errorContainer}>
+        <Text style={styles.errorTitle}>Something went wrong</Text>
+        <Text style={styles.errorMessage}>We have been told about it. Please try again.</Text>
+        <Pressable accessibilityRole="button" onPress={() => this.setState({ failed: false })} style={styles.errorButton}>
+          <Text style={styles.errorButtonText}>Try again</Text>
+        </Pressable>
+      </View>
+    );
   }
 }
 
@@ -74,6 +78,7 @@ function RootLayoutNav() {
   const loading = authLoading || (!fontsLoaded && !fontError);
 
   const target = authLoading ? null : redirectFor(path, user);
+  useEffect(() => setWhere(path), [path]);
   useEffect(() => {
     if (target) router.replace(target as Href);
   }, [target, router]);
@@ -99,7 +104,7 @@ function RootLayoutNav() {
         <Stack.Screen name="(auth)" />
         <Stack.Screen name="(tabs)" />
       </Stack>
-      {loading || target ? <View style={styles.cover} /> : null}
+      {loading || target ? <View style={styles.cover} /> : <Gate />}
     </View>
   );
 }
@@ -132,7 +137,11 @@ export default function RootLayout() {
       <GestureHandlerRootView style={styles.root}>
         <SafeKeyboardProvider>
           <AuthProvider>
-            <RootLayoutNav />
+            <StatusProvider>
+              <LiveProvider>
+                <RootLayoutNav />
+              </LiveProvider>
+            </StatusProvider>
           </AuthProvider>
         </SafeKeyboardProvider>
       </GestureHandlerRootView>
@@ -144,22 +153,9 @@ const styles = StyleSheet.create({
   fill: { flex: 1 },
   root: { flex: 1, backgroundColor: '#FFF4D6' },
   cover: { ...StyleSheet.absoluteFill, backgroundColor: '#FFF4D6' },
-  errorContainer: {
-    flex: 1,
-    justifyContent: 'center',
-    alignItems: 'center',
-    padding: 24,
-    backgroundColor: '#121212',
-  },
-  errorTitle: {
-    fontSize: 20,
-    fontWeight: 'bold',
-    color: '#ff4d4f',
-    marginBottom: 12,
-  },
-  errorMessage: {
-    fontSize: 14,
-    color: '#cccccc',
-    textAlign: 'center',
-  },
+  errorContainer: { flex: 1, justifyContent: 'center', alignItems: 'center', padding: 24, backgroundColor: '#FFF4D6' },
+  errorTitle: { fontSize: 24, fontWeight: 'bold', color: '#1A1A1A', marginBottom: 10, textAlign: 'center' },
+  errorMessage: { fontSize: 16, lineHeight: 23, color: '#4A4436', textAlign: 'center', marginBottom: 22 },
+  errorButton: { minHeight: 50, paddingHorizontal: 28, borderRadius: 14, backgroundColor: '#1A1A1A', alignItems: 'center', justifyContent: 'center' },
+  errorButtonText: { fontSize: 17, fontWeight: 'bold', color: '#FFFFFF' },
 });

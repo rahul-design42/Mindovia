@@ -9,8 +9,7 @@ import analyticsRoutes from './analytics.routes';
 import plannerRoutes from './planner.routes';
 import communityRoutes from './community.routes';
 import upscRoutes from './upsc.routes';
-import chatRoutes from './chat.routes';
-import groupRoutes from './group.routes';
+import chatRoutes, { notificationRoutes } from './chat.routes';
 import institutionRoutes from './institution.routes';
 import learningRoutes from './learning.routes';
 import personalLearningRoutes from './personal-learning.routes';
@@ -24,6 +23,9 @@ import educatorProfileRoutes from './educatorProfile.routes';
 import draftRoutes from './draft.routes';
 import examParserRoutes from './exam-parser.routes';
 import examRoutes from './exam.routes';
+import practiceRoutes from './practice.routes';
+import { homeworkRoutes, materialRoutes } from './teaching.routes';
+import adminRoutes, { appRoutes, errorRoutes, reportRoutes } from './admin.routes';
 
 const router = Router();
 
@@ -39,8 +41,8 @@ router.use('/analytics', analyticsRoutes);
 router.use('/planner', plannerRoutes);
 router.use('/community', communityRoutes);
 router.use('/upsc', upscRoutes);
-router.use('/chats', chatRoutes);
-router.use('/groups', groupRoutes);
+router.use('/chat', chatRoutes);
+router.use('/notifications', notificationRoutes);
 router.use('/learning', learningRoutes);
 router.use('/personal-learning', personalLearningRoutes);
 router.use('/user-exams', userExamRoutes);
@@ -52,6 +54,13 @@ router.use('/account', accountRoutes);
 router.use('/educator-profile', educatorProfileRoutes);
 router.use('/exam-parser', examParserRoutes);
 router.use('/exams', examRoutes);
+router.use('/practice', practiceRoutes);
+router.use('/materials', materialRoutes);
+router.use('/homework', homeworkRoutes);
+router.use('/admin', adminRoutes);
+router.use('/app', appRoutes);
+router.use('/errors', errorRoutes);
+router.use('/reports', reportRoutes);
 
 export default router;
 

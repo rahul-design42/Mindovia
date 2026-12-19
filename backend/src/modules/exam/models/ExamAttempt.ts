@@ -16,6 +16,8 @@ export interface IExamAttempt extends Document {
 
   /** True when the attempt was closed because the student left the exam screen too often. */
   endedForLeaving?: boolean;
+  /** True once its answers have been counted into the person's question records (revision and progress). */
+  noted?: boolean;
   
   integrityEvents?: {
     type: string;
@@ -41,6 +43,7 @@ const ExamAttemptSchema: Schema = new Schema({
   
   scheduledEndTime: { type: Date },
   endedForLeaving: { type: Boolean },
+  noted: { type: Boolean },
   
   integrityEvents: [{
     type: { type: String, required: true },

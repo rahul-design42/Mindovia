@@ -24,6 +24,7 @@ import { Icon, type IconName } from './icons';
 import { KeyboardRoom, KeyboardScroll, useKeyboardOpen, useReveal } from './keyboard';
 import { homeFor, R, type ScreenKey } from './routes';
 import { c, font, shadow, type Weight } from './theme';
+import { useCounts } from './live';
 
 /* ---------- navigation ---------- */
 
@@ -318,6 +319,9 @@ const TABS: { key: ScreenKey; title: string; icon: IconName }[] = [
 export function BottomNav({ active }: { active: 'Home' | 'Learn' | 'Messages' | 'Profile' }) {
   const { bottom } = useSafeAreaInsets();
   const { user } = useAuth();
+  const counts = useCounts();
+  // Chats with something new, and requests from strangers.
+  const waiting = counts.chats + counts.requests;
   // Leaves the room for what is being typed.
   if (useKeyboardOpen()) return null;
   // For a platform admin the last tab holds settings, not a learner's profile.
@@ -343,6 +347,13 @@ export function BottomNav({ active }: { active: 'Home' | 'Learn' | 'Messages' | 
                 stroke={on ? 2.5 : 2.25}
                 color={on ? c.ink : c.soft}
               />
+              {t.title === 'Messages' && waiting ? (
+                <View style={s.navBadge}>
+                  <T size={11} lh={14} w={800}>
+                    {waiting > 99 ? '99+' : waiting}
+                  </T>
+                </View>
+              ) : null}
             </View>
             <T size={13} lh={16} w={on ? 800 : 600} color={on ? c.ink : c.soft}>
               {settings(t) ? 'Settings' : place(t) ? 'Institution' : t.title}
@@ -414,6 +425,19 @@ export function Button({
       </T>
       {iconRight ? <Icon name={iconRight} size={20} stroke={3} color={dark ? c.yellow : c.ink} /> : null}
     </Press>
+  );
+}
+
+/** The bell on a home screen, with how many notifications are unread. */
+export function Bell() {
+  const { notifications } = useCounts();
+  return (
+    <IconButton
+      icon="bell"
+      label={notifications ? `Notifications, ${notifications} new` : 'Notifications'}
+      badge={notifications ? (notifications > 99 ? '99+' : String(notifications)) : undefined}
+      onPress={() => go('notifications')}
+    />
   );
 }
 
@@ -665,6 +689,7 @@ export function Tabs({
 export function Chips({
   items,
   initial = [0],
+  value,
   multi,
   on = c.yellow,
   children,
@@ -673,16 +698,19 @@ export function Chips({
 }: {
   items: string[];
   initial?: number[];
+  /** Give this to decide the selection from outside; onPick then says what was asked for. */
+  value?: number[];
   multi?: boolean;
   on?: string;
   children?: React.ReactNode;
   style?: StyleProp<ViewStyle>;
   onPick?: (selected: number[]) => void;
 }) {
-  const [sel, setSel] = useState(initial);
+  const [own, setOwn] = useState(initial);
+  const sel = value ?? own;
   const tap = (i: number) => {
     const next = multi ? (sel.includes(i) ? sel.filter((x) => x !== i) : [...sel, i]) : [i];
-    setSel(next);
+    setOwn(next);
     onPick?.(next);
   };
   return (
@@ -908,6 +936,20 @@ const s = StyleSheet.create({
     justifyContent: 'center',
   },
   navIconOn: { backgroundColor: c.yellow, borderWidth: 2, borderColor: c.ink },
+  navBadge: {
+    position: 'absolute',
+    top: -6,
+    right: -8,
+    minWidth: 20,
+    height: 20,
+    paddingHorizontal: 4,
+    borderRadius: 10,
+    borderWidth: 2,
+    borderColor: c.ink,
+    backgroundColor: c.coral,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
   btn: {
     flexDirection: 'row',
     alignItems: 'center',

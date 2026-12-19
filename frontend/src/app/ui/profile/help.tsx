@@ -1,15 +1,22 @@
 import { useState } from 'react';
+import { Linking } from 'react-native';
 
 import { useAuth } from '@/context/AuthContext';
+import { API_URL } from '@/services/api';
+import { openLink } from '@/ui/files';
+import { useAppStatus } from '@/ui/gate';
 import { Icon } from '@/ui/icons';
-import { Body, Col, Header, Press, Screen, T, Tile } from '@/ui/kit';
+import { Body, Col, Header, MenuRow, Press, Screen, T, Tile } from '@/ui/kit';
 import { c } from '@/ui/theme';
+
+/** The server's own address, where the public pages live. */
+const SITE = API_URL.replace(/\/api\/?$/, '');
 
 // The first two are for people who join an institution; an institution account gets its own.
 const JOINING = [
   [
     'How do I join my class or institution?',
-    'Ask your teacher or the admin for the 6-character join code. Then open Learn and tap “Join with a code”.',
+    'Ask your teacher or the admin for the 8-character join code. Then open Learn and tap “Join with a code”.',
   ],
   [
     'My join code does not work',
@@ -34,6 +41,7 @@ const QUESTIONS = [
 export default function HelpScreen() {
   const [open, setOpen] = useState(-1);
   const { user } = useAuth();
+  const status = useAppStatus();
   const questions = [...(user?.globalRole === 'Institution Admin' ? RUNNING : JOINING), ...QUESTIONS];
   return (
     <Screen>
@@ -57,6 +65,19 @@ export default function HelpScreen() {
             ) : null}
           </Press>
         ))}
+        <Col gap={10} style={{ marginTop: 8 }}>
+          {status?.supportEmail ? (
+            <MenuRow
+              icon="mail"
+              bg={c.blue}
+              title="Write to us"
+              note={status.supportEmail}
+              onPress={() => void Linking.openURL(`mailto:${status.supportEmail}`)}
+            />
+          ) : null}
+          <MenuRow icon="lock" bg={c.green} title="Privacy policy" onPress={() => openLink(`${SITE}/privacy`)} />
+          <MenuRow icon="file" bg={c.purple} title="Terms of use" onPress={() => openLink(`${SITE}/terms`)} />
+        </Col>
       </Body>
     </Screen>
   );

@@ -6,7 +6,7 @@ import { Col, Press, Run, T, Tile } from './kit';
 import { useReveal } from './keyboard';
 import { c, font, shadow } from './theme';
 
-/** Six boxes backed by one hidden text input, so paste and SMS autofill work. */
+/** A row of boxes (six, or eight for join codes) backed by one hidden text input, so paste and SMS autofill work. */
 export function CodeInput({
   label,
   initial = '',
@@ -31,10 +31,10 @@ export function CodeInput({
     onChange?.(next);
   };
   return (
-    <View style={s.code}>
+    <View style={[s.code, length > 6 && { gap: 5 }]}>
       {Array.from({ length }, (_, i) => (
-        <View key={i} style={[s.box, i === code.length && [s.boxNext, shadow(3)]]}>
-          <T size={28} w={800}>
+        <View key={i} style={[s.box, length > 6 && s.boxSmall, i === code.length && [s.boxNext, shadow(3)]]}>
+          <T size={length > 6 ? 22 : 28} w={800}>
             {code[i] ?? ''}
           </T>
         </View>
@@ -146,12 +146,7 @@ export function CheckMark({ on, size = 28 }: { on: boolean; size?: number }) {
 
 export function CheckLine({ title, on, onChange }: { title: string; on: boolean; onChange: (on: boolean) => void }) {
   return (
-    <Pressable
-      accessibilityRole="checkbox"
-      accessibilityState={{ checked: on }}
-      onPress={() => onChange(!on)}
-      style={s.checkLine}
-    >
+    <Pressable accessibilityRole="checkbox" accessibilityState={{ checked: on }} onPress={() => onChange(!on)} style={s.checkLine}>
       <CheckMark on={on} size={30} />
       <T size={17} w={700} style={{ flexShrink: 1 }}>
         {title}
@@ -164,6 +159,8 @@ const border = { borderWidth: 2.5, borderColor: c.ink, backgroundColor: c.white 
 const s = StyleSheet.create({
   code: { flexDirection: 'row', gap: 8 },
   box: { ...border, flex: 1, height: 58, borderRadius: 14, alignItems: 'center', justifyContent: 'center' },
+  /** Eight in a row still fit a narrow phone. */
+  boxSmall: { height: 50, borderRadius: 11 },
   boxNext: { backgroundColor: c.yellow },
   hidden: {
     position: 'absolute',

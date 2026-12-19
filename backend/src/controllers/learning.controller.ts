@@ -6,7 +6,10 @@ import Subject from '../models/Subject';
 import Resource from '../models/Resource';
 import mongoose from 'mongoose';
 import InstitutionMember from '../models/InstitutionMember';
-import { institutionFor } from '../utils/membership';
+import { institutionFor, ALL, permissionsOf, titleOf } from '../utils/membership';
+import InstitutionJoinRequest from '../models/InstitutionJoinRequest';
+import { MembershipApprovalService } from '../services/membership-approval.service';
+import { homeworkCounts } from './teaching.controller';
 
 export const getLearningSpaces = async (req: Request, res: Response) => {
   try {
@@ -30,7 +33,7 @@ export const getLearningSpaces = async (req: Request, res: Response) => {
       // Also map memberships to append the user's specific role for that institution
       institutions = memberships
         .filter(m => m.institutionId !== null)
-        .map(m => ({ ...institutionFor(m.institutionId, m.role), myRole: m.role }));
+        .map(m => ({ ...institutionFor(m.institutionId, permissionsOf(m.institutionId, m)), myRole: m.role }));
     }
 
     res.json({
@@ -68,9 +71,13 @@ export const getLearningSpaceDetails = async (req: Request, res: Response) => {
       return res.status(403).json({ success: false, message: 'Only members can see this' });
     }
 
+    const permissions = member ? permissionsOf(institution, member) : ALL;
+
     // Get statistics
     const studentsCount = await InstitutionMember.countDocuments({ institutionId: id, role: 'Student', status: 'Active' });
-    const teachersCount = await InstitutionMember.countDocuments({ institutionId: id, role: 'Teacher', status: 'Active' });
+    // Everyone who is staff counts as a teacher, as on the People page; the institution's own account is not a person.
+    const staffIds = await InstitutionMember.find({ institutionId: id, role: { $ne: 'Student' }, status: 'Active' }).distinct('userId');
+    const teachersCount = await User.countDocuments({ _id: { $in: staffIds }, globalRole: { $ne: 'Institution Admin' } });
     const classesCount = await Class.countDocuments({ institutionId: id });
     const subjectsCount = await Subject.countDocuments({ institutionId: id });
     const resourcesCount = await Resource.countDocuments({ institutionId: id });
@@ -78,8 +85,13 @@ export const getLearningSpaceDetails = async (req: Request, res: Response) => {
     res.json({
       success: true,
       data: {
-        ...institutionFor(institution, member?.role),
+        ...institutionFor(institution, permissions),
         myRole: member?.role ?? null,
+        myTitle: member ? titleOf(institution, member) : null,
+        myPermissions: permissions,
+        // For those who answer them: how many join requests are waiting.
+        ...(await homeworkCounts(id, req.user.id, member?.role)),
+        waiting: permissions.includes('requests') ? await InstitutionJoinRequest.countDocuments(MembershipApprovalService.needsAnswer(id)) : 0,
         stats: {
           students: studentsCount,
           teachers: teachersCount,

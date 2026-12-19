@@ -44,7 +44,7 @@ export default function ProfileScreen() {
             <T size={19} lh={24} w={800} heading>
               Platform
             </T>
-            <MenuRow icon="gear" bg={c.purple} title="Platform settings" note="Admin team and platform rules" onPress={() => go('adminSettings')} />
+            <MenuRow icon="gear" bg={c.purple} title="Platform settings" note="Maintenance, announcements, admin team" onPress={() => go('adminSettings')} />
           </Card>
         ) : null}
         <Card lift={5} gap={12}>

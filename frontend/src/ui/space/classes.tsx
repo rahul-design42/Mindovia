@@ -1,24 +1,46 @@
 import { useState } from 'react';
+import { View } from 'react-native';
 
 import api from '@/services/api';
 import { Note, TINTS, useAction, useLoad, Waiting } from '@/ui/data';
 import { plural } from '@/ui/exams';
 import { Icon } from '@/ui/icons';
-import { Button, Card, Col, Field, go, Press, Row, T, Tile } from '@/ui/kit';
+import { Button, Card, Col, Field, go, Link, Press, Row, T, Tag, Tile } from '@/ui/kit';
 import { c } from '@/ui/theme';
 
 import { AddRow, can, Quiet, type Space } from './shared';
 
-type ClassRow = { _id: string; name: string; section: string; teacher: { displayName: string } | null; students: number; mine: boolean };
+type ClassRow = {
+  _id: string;
+  name: string;
+  section: string;
+  teacher: { displayName: string } | null;
+  students: number;
+  mine: boolean;
+  teaches: string[];
+  /** For a student: whether they are in it, and how one gets in. */
+  joined?: boolean;
+  joining: 'closed' | 'code' | 'open';
+};
 
-/** Staff see every class and can open new ones. A student sees the classes they are in. */
+/**
+ * Staff see every class, and those allowed open new ones. A student sees their classes first, then the others:
+ * an open one is joined here, one with a code through "I have a class code".
+ */
 export function Classes({ space }: { space: Space }) {
   const { data, error, reload } = useLoad<ClassRow[]>(`/classes?institutionId=${space._id}`);
   const [adding, setAdding] = useState(false);
   const [name, setName] = useState('');
   const [section, setSection] = useState('');
   const { busy, error: problem, run } = useAction();
-  const { staff } = can(space);
+  const { student, may } = can(space);
+  const staff = may('classes.create');
+  const join = useAction();
+  const joinOpen = (id: string) =>
+    join.run(async () => {
+      await api.post(`/classes/${id}/join`);
+      go('classDetail', { id });
+    });
   const create = () =>
     run(async () => {
       const made = (await api.post('/classes', { institutionId: space._id, name, section })).data.data;
@@ -49,11 +71,11 @@ export function Classes({ space }: { space: Space }) {
       ) : (
         <AddRow title="New class" onPress={() => setAdding(true)} />
       )}
-      {data.length === 0 ? (
-        <Quiet text={space.myRole === 'Student' ? 'You are not in a class yet. Your teacher adds you.' : 'No classes yet.'} />
-      ) : null}
-      {data.map((k, i) => (
-        <Press key={k._id} onPress={() => go('classDetail', { id: k._id })}>
+      {student ? <Link title="I have a class code" onPress={() => go('joinCode')} style={{ alignSelf: 'flex-start' }} /> : null}
+      <Note bad text={join.error} />
+      {data.length === 0 ? <Quiet text={student ? 'You are not in a class yet.' : 'No classes yet.'} /> : null}
+      {[...data.filter((k) => k.joined !== false), ...data.filter((k) => k.joined === false)].map((k, i) => {
+        const card = (
           <Card lift={4} gap={12} style={{ flexDirection: 'row', alignItems: 'center' }}>
             <Tile size={46} bg={TINTS[i % TINTS.length]}>
               <Icon name="grad" />
@@ -63,13 +85,35 @@ export function Classes({ space }: { space: Space }) {
                 {k.name}
               </T>
               <T size={14} lh={18} w={600} color={c.soft} lines={1}>
-                {[k.mine ? 'You teach it' : k.teacher?.displayName, plural(k.students, 'student'), k.section].filter(Boolean).join(' · ')}
+                {[
+                  k.mine ? 'You teach it' : k.teaches.length ? `You teach ${k.teaches.join(', ')}` : k.teacher?.displayName,
+                  plural(k.students, 'student'),
+                  k.section,
+                ]
+                  .filter(Boolean)
+                  .join(' · ')}
               </T>
             </Col>
-            <Icon name="chevron" size={20} stroke={2.5} />
+            {k.joined !== false ? (
+              <Icon name="chevron" size={20} stroke={2.5} />
+            ) : k.joining === 'open' ? (
+              <Button title="Join" bg={c.green} height={40} off={join.busy} onPress={() => joinOpen(k._id)} />
+            ) : k.joining === 'code' ? (
+              <Tag title="With a code" />
+            ) : (
+              <Icon name="lock" size={20} stroke={2.5} color={c.soft} />
+            )}
           </Card>
-        </Press>
-      ))}
+        );
+        // A class the student is not in cannot be opened; its Join button is the only thing to press.
+        return k.joined === false ? (
+          <View key={k._id}>{card}</View>
+        ) : (
+          <Press key={k._id} onPress={() => go('classDetail', { id: k._id })}>
+            {card}
+          </Press>
+        );
+      })}
     </>
   );
 }

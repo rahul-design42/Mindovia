@@ -1,16 +1,15 @@
 import { useState } from 'react';
 
-import { useAuth } from '@/context/AuthContext';
 import api from '@/services/api';
 import { day, Note, TINTS, useAction, useLoad, Waiting } from '@/ui/data';
-import { Button, Card, Col, Link, Press, Row, T, Tabs, Tag } from '@/ui/kit';
+import { Button, Card, Col, Field, go, Row, T, Tabs } from '@/ui/kit';
 import { Avatar } from '@/ui/pictures';
 import { c } from '@/ui/theme';
 
-import { can, Quiet, type Space } from './shared';
+import { can, Heading, PeopleGrid, Quiet, type Space } from './shared';
 
 type Person = { _id: string; displayName: string; username: string; avatar?: string };
-type Member = { _id: string; role: string; joinedAt: string; userId: Person };
+type Member = { _id: string; role: string; title: string; joinedAt: string; userId: Person };
 type Request = {
   _id: string;
   role: string;
@@ -19,33 +18,32 @@ type Request = {
   /** consent: one of this institution's teachers asking to also teach at `elsewhere`. */
   kind: 'join' | 'consent';
   elsewhere?: string;
+  /** The class a student asked for by using its code. */
+  className: string;
   /** This institution already said yes; `waitingFor` still have to. */
   answered: boolean;
   waitingFor: string[];
 };
+/** With more people than this, a search box is shown. */
+const MANY = 12;
 
-/** Design 43: who is in the institution, and (for admins) who is asking to join. */
+/** Design 43: who is in the institution, in three tabs of cards that open the person, and (for those who answer them) who is asking to join. */
 export function People({ space, onChange }: { space: Space; onChange: () => void }) {
-  const { user } = useAuth();
-  const { admin, owner } = can(space);
+  const answers = can(space).holds('requests');
   const members = useLoad<Member[]>(`/institutions/${space._id}/members`);
-  const requests = useLoad<Request[]>(admin ? `/institutions/${space._id}/requests` : null);
+  const requests = useLoad<Request[]>(answers ? `/institutions/${space._id}/requests` : null);
+  const [search, setSearch] = useState('');
   const [tab, setTab] = useState(0);
-  const [openId, setOpenId] = useState('');
-  const [sure, setSure] = useState(false);
   const { busy, error, run } = useAction();
 
-  const act = (work: () => Promise<unknown>) =>
+  const answer = (r: Request, verb: 'approve' | 'reject') =>
     run(async () => {
-      await work();
-      setOpenId('');
-      setSure(false);
+      await api.post(`/institutions/${space._id}/requests/${r._id}/${verb}`);
       await Promise.all([requests.reload(), members.reload()]);
       onChange();
     });
-  const answer = (r: Request, verb: 'approve' | 'reject') => act(() => api.post(`/institutions/${space._id}/requests/${r._id}/${verb}`));
 
-  if (!members.data || (admin && !requests.data)) {
+  if (!members.data || (answers && !requests.data)) {
     return (
       <Waiting
         error={members.error ?? requests.error}
@@ -56,113 +54,62 @@ export function People({ space, onChange }: { space: Space; onChange: () => void
       />
     );
   }
-  const staff = members.data.filter((m) => m.role !== 'Student');
-  const students = members.data.filter((m) => m.role === 'Student');
-  const names = [...(admin ? [`Requests ${requests.data?.length ?? 0}`] : []), `Teachers ${staff.length}`, `Students ${students.length}`];
-  const group = tab - (admin ? 1 : 0);
-  const shown = group === 0 ? staff : group === 1 ? students : null;
-  // Admins remove students and teachers; only the owner removes admins or changes who is one.
-  const mayRemove = (m: Member) => admin && m.role !== 'Owner' && m.userId._id !== user?._id && (owner || m.role !== 'Institution Admin');
-  const mayPromote = (m: Member) => owner && (m.role === 'Teacher' || m.role === 'Institution Admin');
+  const wanted = search.trim().toLowerCase();
+  const fits = (m: Member) => !wanted || m.userId.displayName.toLowerCase().includes(wanted) || m.userId.username.toLowerCase().includes(wanted);
+  const byName = (a: Member, b: Member) => a.userId.displayName.localeCompare(b.userId.displayName);
+  // Three groups: students, plain teachers, and everyone with another role (the owner, and roles the institution made).
+  const group = (m: Member) => (m.role === 'Student' ? 0 : m.title === 'Teacher' ? 1 : 2);
+  const groups = [0, 1, 2].map((g) => members.data!.filter((m) => group(m) === g));
+  const shown = groups[tab].filter(fits).sort((a, b) => Number(b.role === 'Owner') - Number(a.role === 'Owner') || byName(a, b));
+  const cards = (list: Member[]) =>
+    list.map((m) => ({ _id: m.userId._id, displayName: m.userId.displayName, avatar: m.userId.avatar, title: m.title }));
+  const open = (user: string) => go('spaceMember', { id: space._id, user });
 
   return (
     <>
-      <Tabs items={names} onChange={setTab} />
       <Note bad text={error} />
-      {shown?.length === 0 ? <Quiet text={group === 0 ? 'No teachers yet.' : 'No students yet.'} /> : null}
-      {shown?.map((m, i) => {
-        const tools = mayRemove(m) || mayPromote(m);
-        const open = openId === m._id;
-        return (
-          <Col key={m._id} gap={10}>
-            <Press
-              row
-              gap={12}
-              disabled={!tools}
-              onPress={() => {
-                setOpenId(open ? '' : m._id);
-                setSure(false);
-              }}
-            >
-              <Avatar uri={m.userId.avatar} name={m.userId.displayName} size={44} bg={TINTS[i % TINTS.length]} />
-              <Col flex>
-                <T size={17} w={700} lines={1}>
-                  {m.userId.displayName}
-                </T>
-                <T size={14} lh={18} w={600} color={c.soft} lines={1}>
-                  {`@${m.userId.username} · joined ${day(m.joinedAt)}`}
-                </T>
-              </Col>
-              {m.role === 'Owner' || m.role === 'Institution Admin' ? <Tag title={m.role === 'Owner' ? 'Owner' : 'Admin'} bg={c.yellow} /> : null}
-            </Press>
-            {open ? (
-              <Row gap={18} style={{ paddingLeft: 56, flexWrap: 'wrap' }}>
-                {mayPromote(m) ? (
-                  <Link
-                    title={m.role === 'Teacher' ? 'Make admin' : 'Make teacher only'}
-                    onPress={() =>
-                      busy
-                        ? undefined
-                        : act(() =>
-                            api.patch(`/institutions/${space._id}/members/${m.userId._id}/role`, {
-                              role: m.role === 'Teacher' ? 'Institution Admin' : 'Teacher',
-                            }),
-                          )
-                    }
-                  />
-                ) : null}
-                {mayRemove(m) ? (
-                  <Link
-                    title={sure ? 'Tap again to remove' : 'Remove'}
-                    onPress={() =>
-                      busy ? undefined : sure ? act(() => api.delete(`/institutions/${space._id}/members/${m.userId._id}`)) : setSure(true)
-                    }
-                  />
-                ) : null}
-              </Row>
-            ) : null}
-          </Col>
-        );
-      })}
-      {shown ? null : requests.data?.length === 0 ? <Quiet text="No one is waiting." /> : null}
-      {shown
-        ? null
-        : requests.data?.map((r, i) => (
-            <Card key={r._id} pad={[12, 14]} lift={4} gap={10}>
-              <Row gap={12}>
-                <Avatar uri={r.user?.avatar} name={r.user?.displayName ?? '?'} size={44} bg={TINTS[i % TINTS.length]} />
-                <Col flex>
-                  <T size={17} w={700} lines={1}>
-                    {r.user?.displayName ?? 'Deleted account'}
-                  </T>
-                  <T size={14} lh={18} w={600} color={c.soft} lines={2}>
-                    {r.kind === 'consent'
-                      ? `Teaches here · asked to also teach at ${r.elsewhere}`
-                      : `Wants to join as a ${r.role.toLowerCase()} · ${day(r.createdAt)}`}
-                  </T>
-                </Col>
-              </Row>
-              {r.waitingFor.length ? (
-                <T size={14} lh={19} w={600} color={c.soft}>
-                  {`${r.answered ? 'You approved. Waiting for' : 'Also needs a yes from'} ${r.waitingFor.join(', ')}`}
-                </T>
-              ) : null}
-              <Row gap={10}>
-                <Button title="Decline" height={42} flex off={busy} onPress={() => answer(r, 'reject')} />
-                {r.answered ? null : (
-                  <Button
-                    title={r.kind === 'consent' ? 'Allow' : 'Approve'}
-                    icon="check"
-                    bg={c.green}
-                    height={42}
-                    flex
-                    off={busy || !r.user}
-                    onPress={() => answer(r, 'approve')}
-                  />
-                )}
-              </Row>
-            </Card>
-          ))}
+      {requests.data?.length ? <Heading title={`Requests ${requests.data.length}`} /> : null}
+      {requests.data?.map((r, i) => (
+        <Card key={r._id} pad={[12, 14]} lift={4} gap={10}>
+          <Row gap={12}>
+            <Avatar uri={r.user?.avatar} name={r.user?.displayName ?? '?'} size={44} bg={TINTS[i % TINTS.length]} />
+            <Col flex>
+              <T size={17} w={700} lines={1}>
+                {r.user?.displayName ?? 'Deleted account'}
+              </T>
+              <T size={14} lh={18} w={600} color={c.soft} lines={2}>
+                {r.kind === 'consent'
+                  ? `Teaches here · asked to also teach at ${r.elsewhere}`
+                  : `Wants to join as a ${r.role.toLowerCase()}${r.className ? `, in ${r.className}` : ''} · ${day(r.createdAt)}`}
+              </T>
+            </Col>
+          </Row>
+          {r.waitingFor.length ? (
+            <T size={14} lh={19} w={600} color={c.soft}>
+              {`${r.answered ? 'You approved. Waiting for' : 'Also needs a yes from'} ${r.waitingFor.join(', ')}`}
+            </T>
+          ) : null}
+          <Row gap={10}>
+            <Button title="Decline" height={42} flex off={busy} onPress={() => answer(r, 'reject')} />
+            {r.answered ? null : (
+              <Button
+                title={r.kind === 'consent' ? 'Allow' : 'Approve'}
+                icon="check"
+                bg={c.green}
+                height={42}
+                flex
+                off={busy || !r.user}
+                onPress={() => answer(r, 'approve')}
+              />
+            )}
+          </Row>
+        </Card>
+      ))}
+      <Tabs items={['Students', 'Teachers', 'Others'].map((name, g) => `${name} ${groups[g].length}`)} onChange={setTab} />
+      {groups[tab].length > MANY ? (
+        <Field icon="search" placeholder="Search people" value={search} onChangeText={setSearch} autoCapitalize="none" />
+      ) : null}
+      {shown.length ? <PeopleGrid people={cards(shown)} onOpen={open} /> : <Quiet text={wanted ? 'Nobody matches.' : 'Nobody here yet.'} />}
     </>
   );
 }

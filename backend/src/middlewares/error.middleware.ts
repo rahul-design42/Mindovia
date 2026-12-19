@@ -1,6 +1,7 @@
 import { Request, Response, NextFunction } from 'express';
 import ApiError from '../utils/ApiError';
 import { deleteImageByUrl } from '../utils/cloudinary';
+import { Platform } from '../modules/admin/platform.service';
 
 export const errorHandler = (err: any, req: Request, res: Response, next: NextFunction) => {
     // A picture is stored before the route runs. When the route then refuses, nothing points to it, so remove it.
@@ -32,6 +33,13 @@ export const errorHandler = (err: any, req: Request, res: Response, next: NextFu
     if (err.name === 'MulterError') {
         statusCode = 400;
         message = err.code === 'LIMIT_FILE_SIZE' ? 'That file is too big.' : 'That file could not be uploaded.';
+    }
+
+    // Our own fault, not the caller's: kept for the platform admins to read.
+    if (statusCode >= 500) {
+        console.error(err);
+        void Platform.recordError('server', { message, stack: err.stack, where: `${req.method} ${req.baseUrl}${req.route?.path ?? ''}` }, req.user?.id);
+        if (process.env.NODE_ENV !== 'development') message = 'Something went wrong on our side. Please try again.';
     }
 
     res.status(statusCode).json({

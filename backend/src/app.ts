@@ -4,6 +4,8 @@ import helmet from 'helmet';
 import rateLimit from 'express-rate-limit';
 import routes from './routes';
 import { errorHandler } from './middlewares/error.middleware';
+import { maintenanceGate } from './routes/admin.routes';
+import pages from './routes/pages';
 
 const app = express();
 
@@ -44,7 +46,11 @@ app.use('/api', (req, res, next) => {
     next();
 });
 
+app.use('/api', maintenanceGate);
 app.use('/api', routes);
+
+// The public pages the app stores ask for: privacy, terms, and how to delete an account.
+app.use(pages);
 
 // An address that does not exist answers in the same shape as every other error.
 app.use((req, res) => {

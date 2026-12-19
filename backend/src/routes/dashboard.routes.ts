@@ -8,6 +8,5 @@ router.use(authenticate);
 
 router.get('/student', dashboardController.getStudentDashboard);
 router.get('/teacher', dashboardController.getTeacherDashboard);
-router.get('/admin', dashboardController.getPlatformDashboard);
 
 export default router;

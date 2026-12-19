@@ -16,6 +16,13 @@ export interface IInstitution extends Document {
   city?: string;
   postalCode?: string;
   reviewNote?: string;
+  /** The head of the institution, as shown on its page. */
+  director?: string;
+  /**
+   * Roles for staff. The one with builtIn 'Teacher' holds what a plain teacher may do; the others
+   * are made by the institution and given to teachers one by one. Owner and admins may do everything.
+   */
+  roles: mongoose.Types.DocumentArray<{ _id: mongoose.Types.ObjectId; name: string; permissions: string[]; builtIn?: string }>;
   status: 'Active' | 'Pending Approval' | 'Rejected' | 'Suspended' | 'Closing' | 'Closed' | 'Archived';
   ownerId: mongoose.Types.ObjectId;
   
@@ -35,6 +42,8 @@ export interface IInstitution extends Document {
     timezone?: string;
     language?: string;
     visibility?: 'Public' | 'Private';
+    /** Students see every class of the institution, not only the ones they are in. */
+    showClasses?: boolean;
     themeColor?: string;
     academicSession?: string;
     teacherPermissions?: {
@@ -77,6 +86,12 @@ const InstitutionSchema: Schema = new Schema({
   city: { type: String },
   postalCode: { type: String },
   ownerId: { type: Schema.Types.ObjectId, ref: 'User', required: true },
+  director: { type: String },
+  roles: [{
+    name: { type: String, required: true },
+    permissions: [{ type: String }],
+    builtIn: { type: String }
+  }],
   
   studentJoinCode: { type: String, unique: true, sparse: true },
   teacherJoinCode: { type: String, unique: true, sparse: true },
@@ -93,6 +108,7 @@ const InstitutionSchema: Schema = new Schema({
     timezone: { type: String, default: 'UTC' },
     language: { type: String, default: 'English' },
     visibility: { type: String, enum: ['Public', 'Private'], default: 'Public' },
+    showClasses: { type: Boolean, default: true },
     themeColor: { type: String },
     academicSession: { type: String },
     teacherPermissions: {

@@ -16,12 +16,11 @@ export default function CreateInstitutionScreen() {
   const [city, setCity] = useState('');
   const [description, setDescription] = useState('');
   const [approveStudents, setApprove] = useState(true);
-  const [teachersCanInvite, setInvite] = useState(true);
   const { busy, error, run } = useAction();
   const { user } = useAuth();
   const create = () =>
     run(async () => {
-      const body = { name, institutionType: solo ? SOLO : KINDS[kind][1], city, description, approveStudents, teachersCanInvite };
+      const body = { name, institutionType: solo ? SOLO : KINDS[kind][1], city, description, approveStudents };
       await api.post('/institutions', body);
       replace(user?.globalRole === 'Institution Admin' ? 'institutionHome' : 'learn');
     });
@@ -59,14 +58,6 @@ export default function CreateInstitutionScreen() {
             </Col>
             <Toggle label="Approve students before they join" initial={approveStudents} onChange={setApprove} />
           </Row>
-          {solo ? null : (
-            <Row gap={12} style={{ minHeight: 44 }}>
-              <Col flex>
-                <T w={700}>Teachers can see the student code</T>
-              </Col>
-              <Toggle label="Teachers can see the student code" initial={teachersCanInvite} onChange={setInvite} />
-            </Row>
-          )}
         </Card>
         <Note text="We check every new institution before it opens, and email you the answer." />
         <Note bad text={error} />

@@ -17,6 +17,8 @@ type Mine = {
   marks: number;
   durationMinutes: number;
   shared: boolean;
+  /** Taken down by a platform admin. */
+  removed?: boolean;
   attempts: number;
   best: number | null;
   latest: number | null;
@@ -123,8 +125,13 @@ function ExamCard({ exam: e, tint, onOpen, onHold }: { exam: Mine; tint: string;
                 {`Opens ${when(e.startAt)}`}
               </T>
             ) : null}
+            {e.removed ? (
+              <Row style={{ marginTop: 6 }}>
+                <Tag title="Removed by Mindovia" bg={c.coral} />
+              </Row>
+            ) : null}
           </Col>
-          {draft ? (
+          {e.removed ? null : draft ? (
             <Tag title="Draft" bg={c.yellow} />
           ) : e.inProgress ? (
             <Tag title="In progress" bg={c.yellow} />

@@ -1,71 +1,93 @@
+import { Pressable } from 'react-native';
+
 import { useAuth } from '@/context/AuthContext';
+import { type AdminUser, roleName } from '@/ui/admin';
 import { day, TINTS, today, useLoad, Waiting } from '@/ui/data';
-import { Body, BottomNav, Button, Card, Col, go, IconButton, MenuRow, Link, Row, Screen, T, Tag, TopBar } from '@/ui/kit';
+import { useAppStatus } from '@/ui/gate';
+import { Bell, Body, BottomNav, Card, Col, go, MenuRow, Row, Screen, T, Tag, TopBar } from '@/ui/kit';
 import { Avatar } from '@/ui/pictures';
 import { c } from '@/ui/theme';
 
-type Dashboard = {
-  stats: Record<string, number>;
-  pendingInstitutionRequests: { _id: string; name: string }[];
+type Overview = {
+  stats: { students: number; teachers: number; institutions: number; seenToday: number; exams: number; suspended: number };
+  waiting: { institutions: { _id: string; name: string }[]; reports: number; errors: number };
+  newest: AdminUser[];
 };
-type Users = {
-  total: number;
-  users: {
-    _id: string;
-    displayName: string;
-    avatar?: string;
-    globalRole: string;
-    createdAt: string;
-  }[];
-};
+const count = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
 
-/** Design 10: Platform admin home. The Home tab for a platform admin. */
+/** Design 10: Platform admin home. What is waiting, the platform in numbers, and the way to every admin tool. */
 export default function AdminHomeScreen() {
   const { user } = useAuth();
-  const dash = useLoad<Dashboard>('/dashboard/admin');
-  const list = useLoad<Users>('/users/admin/all');
-  const stats = dash.data?.stats;
-  const waiting = dash.data?.pendingInstitutionRequests ?? [];
+  const { data, error, reload } = useLoad<Overview>('/admin/overview');
+  const status = useAppStatus();
+  const places = data?.waiting.institutions.length ?? 0;
+  const reports = data?.waiting.reports ?? 0;
+  const errors = data?.waiting.errors ?? 0;
+  const waiting = [
+    places ? count(places, 'institution to check', 'institutions to check') : '',
+    reports ? count(reports, 'report to answer', 'reports to answer') : '',
+    errors ? count(errors, 'error to look at', 'errors to look at') : '',
+  ].filter(Boolean);
   return (
     <Screen>
-      <TopBar
-        eyebrow={today()}
-        title={`Hey, ${user?.displayName?.split(' ')[0] ?? ''}!`}
-        right={<IconButton icon="bell" label="Notifications" onPress={() => go('notifications')} />}
-      />
+      <TopBar eyebrow={today()} title={`Hey, ${user?.displayName?.split(' ')[0] ?? ''}!`} right={<Bell />} />
       <Body gap={18}>
-        {!stats || !list.data ? (
-          <Waiting
-            error={dash.error ?? list.error}
-            retry={() => {
-              void dash.reload();
-              void list.reload();
-            }}
-          />
+        {!data ? (
+          <Waiting error={error} retry={reload} />
         ) : (
           <>
-            <Card bg={waiting.length ? c.yellow : c.white} pad={18} lift={5} gap={8}>
+            {status?.maintenance ? (
+              <MenuRow icon="lock" bg={c.coral} title="Closed for maintenance" note="Only admins can get in" onPress={() => go('adminSettings')} />
+            ) : null}
+            <Card bg={waiting.length ? c.yellow : c.white} pad={18} lift={5} gap={6}>
               <Tag title="NEEDS YOU" rotate={-3} spaced bg={waiting.length ? c.white : c.green} />
               {waiting.length ? (
-                <>
-                  <T size={24} lh={29} w={800} heading style={{ marginTop: 2 }}>
-                    {waiting.length === 1 ? '1 institution to check' : `${waiting.length} institutions to check`}
+                waiting.map((line) => (
+                  <T key={line} size={21} lh={27} w={800} heading>
+                    {line}
                   </T>
-                  <T size={15} lh={20} w={600} lines={2}>
-                    {waiting.map((i) => i.name).join(', ')}
-                  </T>
-                  <Button title="Review now" dark arrow onPress={() => go('adminModeration')} style={{ marginTop: 6 }} />
-                </>
+                ))
               ) : (
-                <>
-                  <T size={24} lh={29} w={800} heading style={{ marginTop: 2 }}>
-                    All clear
-                  </T>
-                  <T size={15} lh={20} w={600} color={c.soft}>
-                    No institution is waiting for approval.
-                  </T>
-                </>
+                <T size={24} lh={29} w={800} heading style={{ marginTop: 2 }}>
+                  All clear
+                </T>
               )}
+            </Card>
+
+            <Card lift={5} gap={12}>
+              <MenuRow icon="people" bg={c.blue} title="Users" note="Accounts, suspension, admin team" onPress={() => go('adminUsers')} />
+              <MenuRow
+                icon="building"
+                bg={c.purple}
+                title="Institutions"
+                note={count(data.stats.institutions, 'open', 'open')}
+                onPress={() => go('adminInstitutions')}
+              />
+              <MenuRow
+                icon="file"
+                bg={c.green}
+                title="Exams"
+                note={count(data.stats.exams, 'published to institutions', 'published to institutions')}
+                onPress={() => go('adminExams')}
+              />
+              <MenuRow
+                icon="flag"
+                bg={c.coral}
+                title="Moderation"
+                note="New institutions and reports"
+                tag={places + reports ? String(places + reports) : undefined}
+                tagBg={c.yellow}
+                onPress={() => go('adminModeration', reports && !places ? { tab: '1' } : undefined)}
+              />
+              <MenuRow
+                icon="alert"
+                bg={c.yellow}
+                title="Error reports"
+                note="What went wrong in the app"
+                tag={errors ? String(errors) : undefined}
+                tagBg={c.yellow}
+                onPress={() => go('adminErrors')}
+              />
             </Card>
 
             <Col gap={10}>
@@ -75,19 +97,19 @@ export default function AdminHomeScreen() {
               <Row gap={16} style={{ flexWrap: 'wrap', alignItems: 'stretch' }}>
                 {(
                   [
-                    ['Students', stats.totalStudents, c.blue],
-                    ['Teachers', stats.totalTeachers, c.green],
-                    ['Institutions', stats.totalInstitutions, c.coral],
-                    ['Institution admins', stats.totalAdmins, c.purple],
-                    ['Seen today', stats.activeUsersToday, c.yellow],
+                    ['Students', data.stats.students, c.blue],
+                    ['Teachers', data.stats.teachers, c.green],
+                    ['Institutions', data.stats.institutions, c.purple],
+                    ['Seen today', data.stats.seenToday, c.yellow],
+                    ['Suspended', data.stats.suspended, c.coral],
                   ] as const
-                ).map(([title, count, bg]) => (
+                ).map(([title, n, bg]) => (
                   <Card key={title} bg={bg} pad={[12, 14]} radius={18} lift={4} style={{ flexGrow: 1, flexBasis: 130 }}>
                     <T size={14} lh={18} w={700} lines={1}>
                       {title}
                     </T>
                     <T size={30} lh={36} w={800}>
-                      {count}
+                      {n}
                     </T>
                   </Card>
                 ))}
@@ -96,44 +118,22 @@ export default function AdminHomeScreen() {
 
             <Card lift={5} gap={12}>
               <T size={19} lh={24} w={800} heading>
-                Manage
+                Newest accounts
               </T>
-              <MenuRow
-                icon="people"
-                bg={c.blue}
-                title="Users"
-                note={`${list.data.total} ${list.data.total === 1 ? 'account' : 'accounts'}`}
-                onPress={() => go('adminUsers')}
-              />
-              <MenuRow
-                icon="building"
-                bg={c.purple}
-                title="Institutions to check"
-                note={waiting.length ? `${waiting.length} waiting` : 'None waiting'}
-                onPress={() => go('adminModeration')}
-              />
-              <MenuRow icon="file" bg={c.green} title="Exams and papers" note="Every exam on the platform" onPress={() => go('adminExams')} />
-            </Card>
-
-            <Card lift={5} gap={12}>
-              <Row style={{ justifyContent: 'space-between', minHeight: 28 }}>
-                <T size={19} lh={24} w={800} heading>
-                  Newest accounts
-                </T>
-                <Link title="All users" onPress={() => go('adminUsers')} />
-              </Row>
-              {list.data.users.slice(0, 4).map((u, i) => (
-                <Row key={u._id} gap={12}>
-                  <Avatar uri={u.avatar} name={u.displayName} size={42} bg={TINTS[i % TINTS.length]} />
-                  <Col flex>
-                    <T size={17} w={700} lines={1}>
-                      {u.displayName}
-                    </T>
-                    <T size={14} lh={18} w={600} color={c.soft} lines={1}>
-                      {u.globalRole} · joined {day(u.createdAt)}
-                    </T>
-                  </Col>
-                </Row>
+              {data.newest.map((u, i) => (
+                <Pressable key={u._id} accessibilityRole="button" accessibilityLabel={u.displayName} onPress={() => go('adminUser', { id: u._id })}>
+                  <Row gap={12}>
+                    <Avatar uri={u.avatar} name={u.displayName} size={42} bg={TINTS[i % TINTS.length]} />
+                    <Col flex>
+                      <T size={17} w={700} lines={1}>
+                        {u.displayName}
+                      </T>
+                      <T size={14} lh={18} w={600} color={c.soft} lines={1}>
+                        {roleName(u.globalRole)} · joined {day(u.createdAt)}
+                      </T>
+                    </Col>
+                  </Row>
+                </Pressable>
               ))}
             </Card>
           </>

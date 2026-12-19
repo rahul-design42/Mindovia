@@ -2,7 +2,49 @@ import mongoose from 'mongoose';
 import crypto from 'crypto';
 import Institution from '../models/Institution';
 import InstitutionMember from '../models/InstitutionMember';
+import Class from '../models/Class';
+import User from '../models/User';
 import ApiError from '../utils/ApiError';
+
+/** Join codes, of institutions and of classes: this many letters and numbers. */
+export const CODE_LENGTH = 8;
+
+/**
+ * Run once when the server starts, to bring older data in line:
+ * codes made before they had 8 characters are made again, and an institution account's own picture becomes
+ * its institution's logo where the institution has none (the two are one picture, see `sharePicture`).
+ */
+export const upgradeInstitutions = async () => {
+  const wrong = (code?: string | null) => (code ?? '').length !== CODE_LENGTH;
+  for (const i of await Institution.find().select('studentJoinCode teacherJoinCode logo ownerId')) {
+    const set: any = {};
+    if (wrong(i.studentJoinCode)) set.studentJoinCode = await InstitutionService.generateUniqueJoinCode('S');
+    if (wrong(i.teacherJoinCode)) set.teacherJoinCode = await InstitutionService.generateUniqueJoinCode('T');
+    if (!i.logo) {
+      const owner = await User.findOne({ _id: i.ownerId, globalRole: 'Institution Admin' }).select('avatar');
+      if (owner?.avatar) set.logo = owner.avatar;
+    }
+    if (Object.keys(set).length) await Institution.updateOne({ _id: i._id }, { $set: set });
+  }
+  for (const k of await Class.find({ classCode: { $exists: true } }).select('classCode')) {
+    if (wrong(k.classCode)) await Class.updateOne({ _id: k._id }, { $set: { classCode: await InstitutionService.generateUniqueJoinCode('S') } });
+  }
+};
+
+/**
+ * An institution account is the institution, not a person: its profile picture and the institution's logo are
+ * one picture. Whichever of the two is changed, the other follows. `picture` is the new address, '' when removed.
+ */
+export const sharePicture = {
+  /** The account changed its picture. */
+  async fromAccount(userId: string, picture: string) {
+    await Institution.updateMany({ ownerId: userId }, { $set: { logo: picture } });
+  },
+  /** The institution changed its logo. */
+  async fromInstitution(ownerId: unknown, picture: string) {
+    await User.updateOne({ _id: ownerId, globalRole: 'Institution Admin' }, { $set: { avatar: picture } });
+  }
+};
 
 export class InstitutionService {
   static async generateUniqueJoinCode(_type: 'S' | 'T'): Promise<string> {
@@ -11,14 +53,17 @@ export class InstitutionService {
     let code = '';
     while (!isUnique) {
       code = '';
-      for (let i = 0; i < 6; i++) {
+      for (let i = 0; i < CODE_LENGTH; i++) {
         const randomIndex = crypto.randomInt(0, chars.length);
         code += chars[randomIndex];
       }
+      // Every code mixes letters and numbers.
+      if ((code.match(/[0-9]/g) ?? []).length < 2 || !/[A-Z]/.test(code)) continue;
       const existing = await Institution.findOne({ 
         $or: [ { studentJoinCode: code }, { teacherJoinCode: code } ]
       });
-      if (!existing) {
+      // Class codes are typed into the same box, so no code may mean two things.
+      if (!existing && !(await Class.exists({ classCode: code }))) {
         isUnique = true;
       }
     }

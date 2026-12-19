@@ -4,7 +4,7 @@ import asyncHandler from '../utils/asyncHandler';
 import ApiError from '../utils/ApiError';
 import ApiResponse from '../utils/ApiResponse';
 
-import { InstitutionService } from '../services/institution.service';
+import { InstitutionService, sharePicture, CODE_LENGTH } from '../services/institution.service';
 import { MembershipService } from '../services/membership.service';
 import { InstitutionSettingsService } from '../services/institution-settings.service';
 import { InvitationService } from '../services/invitation.service';
@@ -24,14 +24,17 @@ import Subject from '../models/Subject';
 import User from '../models/User';
 import { sendMail } from '../utils/mailer';
 import { deleteImageByUrl } from '../utils/cloudinary';
-import { ADMINS, institutionFor, requireMember, requireOpenMember, STAFF } from '../utils/membership';
+import { ADMINS, ALL, institutionFor, memberWith, permissionsOf, PERMISSIONS, requireMember, STAFF, teacherPermissions, titleOf } from '../utils/membership';
+import EducatorProfile from '../models/EducatorProfile';
+import Exam from '../modules/exam/models/Exam';
+import ExamResult from '../modules/exam/models/ExamResult';
 import AcademicCalendar from '../models/AcademicCalendar';
 
 const requireAdmin = (institutionId: string, userId: string) => requireMember(institutionId, userId, ADMINS);
 const requireOwner = (institutionId: string, userId: string) => requireMember(institutionId, userId, ['Owner']);
 
 // Everything a person may set on an institution. Status, owner and join codes are never taken from a request.
-const DETAILS = ['name', 'description', 'institutionType', 'website', 'email', 'phone', 'address', 'country', 'state', 'city', 'postalCode'];
+const DETAILS = ['name', 'description', 'institutionType', 'website', 'email', 'phone', 'address', 'country', 'state', 'city', 'postalCode', 'director'];
 const readDetails = (req: Request) => {
     const data: any = {};
     for (const key of DETAILS) {
@@ -43,6 +46,7 @@ const readDetails = (req: Request) => {
     if (files?.logo?.[0]?.path) data.logo = files.logo[0].path;
     else if (String(req.body.removeLogo) === 'true') data.logo = '';
     if (files?.banner?.[0]?.path) data.banner = files.banner[0].path;
+    else if (String(req.body.removeBanner) === 'true') data.banner = '';
     return data;
 };
 
@@ -52,7 +56,7 @@ export const getDashboardData = asyncHandler(async (req: Request, res: Response)
     const active = { institutionId: id, status: 'Active' };
     const pending = MembershipApprovalService.needsAnswer(id);
     const weekAgo = new Date(Date.now() - 7 * 86400_000);
-    const [totalMembers, totalTeachers, totalStudents, newThisWeek, totalClasses, totalSubjects, pendingRequests, oldest, latest] = await Promise.all([
+    const [totalMembers, totalTeachers, totalStudents, newThisWeek, totalClasses, totalSubjects, pendingRequests, oldest] = await Promise.all([
         InstitutionMember.countDocuments(active),
         InstitutionMember.countDocuments({ ...active, role: 'Teacher' }),
         InstitutionMember.countDocuments({ ...active, role: 'Student' }),
@@ -60,13 +64,11 @@ export const getDashboardData = asyncHandler(async (req: Request, res: Response)
         Class.countDocuments({ institutionId: id }),
         Subject.countDocuments({ institutionId: id }),
         InstitutionJoinRequest.countDocuments(pending),
-        InstitutionJoinRequest.findOne(pending).sort({ createdAt: 1 }).select('createdAt'),
-        InstitutionMember.find(active).sort({ joinedAt: -1 }).limit(5).populate('userId', 'displayName avatar')
+        InstitutionJoinRequest.findOne(pending).sort({ createdAt: 1 }).select('createdAt')
     ]);
     res.status(200).json(new ApiResponse(200, {
         stats: { totalMembers, totalTeachers, totalStudents, newThisWeek, totalClasses, totalSubjects, pendingRequests },
-        oldestRequestAt: oldest?.createdAt ?? null,
-        recentMembers: latest.filter((m: any) => m.userId).map((m: any) => ({ name: m.userId.displayName, avatar: m.userId.avatar, role: m.role, joinedAt: m.joinedAt }))
+        oldestRequestAt: oldest?.createdAt ?? null
     }, 'Institution dashboard fetched successfully'));
 });
 
@@ -78,7 +80,8 @@ export const getMemberships = asyncHandler(async (req: Request, res: Response) =
     ]);
     const list = [
         ...members.filter((m: any) => m.institutionId).map((m: any) => ({
-            institution: institutionFor(m.institutionId, m.role), role: m.role, state: 'member', since: m.joinedAt
+            institution: institutionFor(m.institutionId, permissionsOf(m.institutionId, m)), role: m.role, title: titleOf(m.institutionId, m),
+            state: 'member', since: m.joinedAt
         })),
         ...await Promise.all(requests.filter((r: any) => r.institution).map(async (r: any) => ({
             institution: institutionFor(r.institution), role: r.role, state: 'requested', since: r.createdAt,
@@ -115,19 +118,21 @@ export const getInstitution = asyncHandler(async (req: Request, res: Response) =
     const member = await InstitutionMember.findOne({ institutionId: institution._id, userId: req.user.id, status: 'Active' });
     const isPlatformAdmin = req.user.globalRole === 'Platform Admin';
     if (!member && !isPlatformAdmin && institution.status !== 'Active') throw new ApiError(404, 'Institution not found');
+    const permissions = isPlatformAdmin ? ALL : permissionsOf(institution, member);
     res.status(200).json(new ApiResponse(200, {
-        ...institutionFor(institution, member?.role ?? (isPlatformAdmin ? 'Owner' : undefined)), myRole: member?.role ?? null
+        ...institutionFor(institution, permissions), myRole: member?.role ?? null, myPermissions: permissions
     }, 'Institution fetched successfully'));
 });
 
 export const updateInstitution = asyncHandler(async (req: Request, res: Response) => {
-    await requireAdmin(req.params.id, req.user.id);
+    await memberWith(req.params.id, req.user.id, 'settings');
     const data = readDetails(req);
     if (data.name === '') throw new ApiError(400, 'Give your institution a name');
     const before = await InstitutionService.getInstitution(req.params.id);
     const institution = await InstitutionService.updateInstitution(req.params.id, data);
+    if (data.logo !== undefined) await sharePicture.fromInstitution(before.ownerId, data.logo);
     if (data.logo !== undefined && before.logo && before.logo !== data.logo) await deleteImageByUrl(before.logo);
-    if (data.banner && before.banner) await deleteImageByUrl(before.banner);
+    if (data.banner !== undefined && before.banner && before.banner !== data.banner) await deleteImageByUrl(before.banner);
     res.status(200).json(new ApiResponse(200, institution, 'Institution updated successfully'));
 });
 
@@ -152,7 +157,8 @@ export const decide = asyncHandler(async (req: Request, res: Response) => {
     if (!institution) throw new ApiError(404, 'This institution is not waiting for a decision');
     await AuditLog.create({
         institutionId: institution._id, userId: req.user.id,
-        action: req.body.approve ? 'APPROVE_INSTITUTION' : 'REJECT_INSTITUTION', details: { note }
+        action: req.body.approve ? 'APPROVE_INSTITUTION' : 'REJECT_INSTITUTION',
+        details: { note, text: `${req.body.approve ? 'Approved' : 'Did not approve'} ${institution.name}${note ? `: ${note}` : ''}` }
     });
     const owner = await User.findById(institution.ownerId).select('email');
     if (owner) {
@@ -165,38 +171,157 @@ export const decide = asyncHandler(async (req: Request, res: Response) => {
 });
 
 export const updateSettings = asyncHandler(async (req: Request, res: Response) => {
-    await requireAdmin(req.params.id, req.user.id);
+    await memberWith(req.params.id, req.user.id, 'settings');
     const institution = await InstitutionSettingsService.updateSettings(req.params.id, req.body, req.user.id);
     res.status(200).json(new ApiResponse(200, institution, 'Settings updated successfully'));
 });
 
-/** Finds an open institution by join code and checks the person can still ask to join it. */
+/**
+ * Finds what a join code opens and checks the person can still use it.
+ * A code is an institution's student or teacher code, or the code of a class. A class code takes a
+ * student into the institution and into that class in one step; for someone already in the institution
+ * it is just the way into the class.
+ */
 const findByCode = async (rawCode: unknown, user: { id: string; globalRole?: string }) => {
     // An institution account runs its own institution and is not a student or teacher anywhere else.
     if (user.globalRole === 'Institution Admin') throw new ApiError(403, 'An institution account cannot join another institution.');
     const userId = user.id;
     const code = String(rawCode || '').trim().toUpperCase();
-    if (!/^[A-Z0-9]{6}$/.test(code)) throw new ApiError(400, 'Join codes have 6 letters or numbers');
-    const institution = await Institution.findOne({
+    if (code.length !== CODE_LENGTH || !/^[A-Z0-9]+$/.test(code)) throw new ApiError(400, `Join codes have ${CODE_LENGTH} letters and numbers`);
+    let institution = await Institution.findOne({
         status: 'Active', joinCodeStatus: 'Active', $or: [{ studentJoinCode: code }, { teacherJoinCode: code }]
     });
-    if (!institution) throw new ApiError(404, 'No institution has that code');
-    if (await InstitutionMember.exists({ institutionId: institution._id, userId })) {
-        throw new ApiError(400, 'You are already a member here');
+    let cls: any = null;
+    if (!institution) {
+        cls = await Class.findOne({ classCode: code, joining: 'code' });
+        institution = cls ? await Institution.findOne({ _id: cls.institutionId, status: 'Active' }) : null;
+    }
+    if (!institution) throw new ApiError(404, 'No institution or class has that code');
+    const role = cls || institution.studentJoinCode === code ? 'Student' : 'Teacher';
+    const member = await InstitutionMember.findOne({ institutionId: institution._id, userId });
+    if (member) {
+        if (!cls) throw new ApiError(400, 'You are already a member here');
+        if (member.status !== 'Active' || member.role !== 'Student') throw new ApiError(400, 'A class code is for students');
+        if (cls.students.some((x: any) => String(x) === userId)) throw new ApiError(400, 'You are already in this class');
+        return { institution, role, instant: true, cls, member };
     }
     if (await InstitutionJoinRequest.exists({ institution: institution._id, user: userId, status: 'Pending' })) {
         throw new ApiError(400, 'You already asked to join. An admin has to answer.');
     }
-    const role = institution.studentJoinCode === code ? 'Student' : 'Teacher';
     const instant = role === 'Student' && institution.settings?.studentJoining === 'Auto Approve';
-    return { institution, role, instant };
+    return { institution, role, instant, cls, member: null };
+};
+
+/** An open, public institution that this person can ask to join without a code. */
+const findPublic = async (institutionId: unknown, user: { id: string; globalRole?: string }) => {
+    if (user.globalRole === 'Institution Admin') throw new ApiError(403, 'An institution account cannot join another institution.');
+    const institution = mongoose.isValidObjectId(String(institutionId)) ? await Institution.findOne({ _id: institutionId, status: 'Active' }) : null;
+    if (!institution || institution.settings?.visibility === 'Private') throw new ApiError(404, 'Institution not found');
+    if (await InstitutionMember.exists({ institutionId: institution._id, userId: user.id })) throw new ApiError(400, 'You are already a member here');
+    if (await InstitutionJoinRequest.exists({ institution: institution._id, user: user.id, status: 'Pending' })) {
+        throw new ApiError(400, 'You already asked to join. An admin has to answer.');
+    }
+    // Without a code the account says what the person is, and somebody always has to say yes.
+    return { institution, role: user.globalRole === 'Teacher' ? 'Teacher' : 'Student', instant: false, cls: null as any, member: null as any };
 };
 
 const namesOf = async (ids: string[]) =>
     ids.length ? (await Institution.find({ _id: { $in: ids } }).select('name')).map((i: any) => i.name as string) : [];
 
+const escapeRegex = (text: string) => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+/** Public institutions the person is not in yet, by name or city. */
+export const discover = asyncHandler(async (req: Request, res: Response) => {
+    const q = String(req.query.q ?? '').trim().slice(0, 60);
+    const [mine, asked] = await Promise.all([
+        InstitutionMember.find({ userId: req.user.id }).select('institutionId'),
+        InstitutionJoinRequest.find({ user: req.user.id, status: 'Pending' }).select('institution')
+    ]);
+    const filter: any = {
+        status: 'Active', 'settings.visibility': { $ne: 'Private' },
+        _id: { $nin: [...mine.map((m: any) => m.institutionId), ...asked.map((r: any) => r.institution)] }
+    };
+    const words = q ? [{ name: new RegExp(escapeRegex(q), 'i') }, { city: new RegExp(escapeRegex(q), 'i') }] : null;
+    if (words) filter.$or = words;
+    // The ones already asked come first, private ones included, so a request is never lost from sight.
+    const askedIds = asked.map((r: any) => String(r.institution));
+    const waiting = await Institution.find({ _id: { $in: askedIds }, ...(words ? { $or: words } : {}) }).sort({ name: 1 }).select('name logo institutionType city');
+    const others = await Institution.find(filter).sort({ name: 1 }).limit(40).select('name logo institutionType city');
+    const list = [...waiting, ...others];
+    const counts = await InstitutionMember.aggregate([
+        { $match: { institutionId: { $in: list.map((i: any) => i._id) }, status: 'Active', role: 'Student' } },
+        { $group: { _id: '$institutionId', n: { $sum: 1 } } }
+    ]);
+    res.status(200).json(new ApiResponse(200, list.map((i: any) => ({
+        _id: i._id, name: i.name, logo: i.logo, institutionType: i.institutionType, city: i.city ?? '',
+        state: askedIds.includes(String(i._id)) ? 'requested' : 'none',
+        students: counts.find((x: any) => String(x._id) === String(i._id))?.n ?? 0
+    })), 'Institutions found'));
+});
+
+const person = (u: any) => ({ _id: u._id, displayName: u.displayName, avatar: u.avatar });
+/** An institution account stands for the institution. It is not one of its people. */
+const isPerson = (u: any) => !!u && u.globalRole !== 'Institution Admin';
+
+/**
+ * The institution's own page: what anyone reads before deciding to join, and what members open as "About".
+ * A private institution shows it only to its members, to people it has a request from, and to someone holding one of its codes.
+ */
+export const getProfile = asyncHandler(async (req: Request, res: Response) => {
+    const institution = mongoose.isValidObjectId(req.params.id) ? await Institution.findById(req.params.id) : null;
+    if (!institution) throw new ApiError(404, 'Institution not found');
+    const id = institution._id;
+    const [member, request] = await Promise.all([
+        InstitutionMember.findOne({ institutionId: id, userId: req.user.id, status: 'Active' }),
+        InstitutionJoinRequest.findOne({ institution: id, user: req.user.id, status: 'Pending' })
+    ]);
+    // With a code: what the code would do, or why it cannot be used.
+    let way: any = null, problem = '';
+    if (!member && !request) {
+        try {
+            way = req.query.code ? await findByCode(req.query.code, req.user) : await findPublic(id, req.user);
+            if (String(way.institution._id) !== String(id)) way = null;
+        } catch (e: any) {
+            problem = e.statusCode === 404 ? '' : e.message;
+        }
+    }
+    const open = institution.status === 'Active' && (institution.settings?.visibility !== 'Private' || !!way);
+    if (!member && !request && !open && req.user.globalRole !== 'Platform Admin') throw new ApiError(404, 'Institution not found');
+
+    const [staff, students, classes] = await Promise.all([
+        InstitutionMember.find({ institutionId: id, status: 'Active', role: { $in: STAFF } }).sort({ joinedAt: 1 }).populate('userId', 'displayName avatar globalRole'),
+        InstitutionMember.countDocuments({ institutionId: id, status: 'Active', role: 'Student' }),
+        Class.find({ institutionId: id }).sort({ name: 1 }).populate('teacherId', 'displayName globalRole')
+    ]);
+    // The owner first, then admins, then teachers by name.
+    const rank = (m: any) => ADMINS.indexOf(m.role) + 1 || 3;
+    const people = staff.filter((m: any) => isPerson(m.userId))
+        .sort((x: any, y: any) => rank(x) - rank(y) || x.userId.displayName.localeCompare(y.userId.displayName));
+    const owner: any = staff.find((m: any) => m.role === 'Owner');
+    const my = member
+        ? { state: 'member', role: member.role, title: titleOf(institution, member), since: member.joinedAt, owner: member.role === 'Owner' }
+        : request
+            ? { state: 'requested', role: request.role, since: request.createdAt, waitingFor: await MembershipApprovalService.waitingFor(request) }
+            : {
+                state: 'none', canJoin: !!way, problem, role: way?.role ?? null, instant: !!way?.instant, className: way?.cls?.name ?? '',
+                alsoAsks: way?.role === 'Teacher' ? await namesOf(await MembershipApprovalService.teachingAt(req.user.id, id)) : []
+            };
+    res.status(200).json(new ApiResponse(200, {
+        ...institutionFor(institution),
+        director: institution.director || (isPerson(owner?.userId) ? owner.userId.displayName : ''),
+        stats: { students, teachers: people.length, classes: classes.length },
+        people: people.slice(0, 30).map((m: any) => ({ ...person(m.userId), title: titleOf(institution, m) })),
+        // Classes are listed when the institution shows them to its students.
+        classes: institution.settings?.showClasses === false ? [] : classes.map((c: any) => ({
+            _id: c._id, name: c.name, section: c.section ?? '', joining: c.joining ?? 'closed',
+            teacher: isPerson(c.teacherId) ? c.teacherId.displayName : ''
+        })),
+        my
+    }, 'Institution page'));
+});
+
 export const validateJoinCode = asyncHandler(async (req: Request, res: Response) => {
-    const { institution, role, instant } = await findByCode(req.query.code, req.user);
+    const { institution, role, instant, cls, member } = await findByCode(req.query.code, req.user);
     res.status(200).json(new ApiResponse(200, {
         institutionId: institution._id,
         institutionName: institution.name,
@@ -204,20 +329,26 @@ export const validateJoinCode = asyncHandler(async (req: Request, res: Response)
         logo: institution.logo,
         role,
         instant,
-        members: await InstitutionMember.countDocuments({ institutionId: institution._id, status: 'Active' }),
-        requiredJoiningFields: institution.settings?.requiredJoiningFields || [],
+        className: cls?.name ?? '',
+        // Already in the institution: the code only adds the class.
+        member: !!member,
         alsoAsks: role === 'Teacher' ? await namesOf(await MembershipApprovalService.teachingAt(req.user.id, institution._id)) : []
     }, 'Join code valid'));
 });
 
+/** Joins, or asks to join: with a code (joinCode), or a public institution by its id. */
 export const joinInstitution = asyncHandler(async (req: Request, res: Response) => {
-    const { institution, role, instant } = await findByCode(req.body.joinCode, req.user);
-    if (instant) {
-        await InstitutionMember.create({ institutionId: institution._id, userId: req.user.id, role, status: 'Active' });
+    const { institution, role, instant, cls, member } = req.body.joinCode
+        ? await findByCode(req.body.joinCode, req.user)
+        : await findPublic(req.body.institutionId, req.user);
+    if (member || instant) {
+        if (!member) await InstitutionMember.create({ institutionId: institution._id, userId: req.user.id, role, status: 'Active' });
+        if (cls) await Class.updateOne({ _id: cls._id }, { $addToSet: { students: req.user.id } });
     } else {
-        await MembershipApprovalService.createRequest(institution, req.user.id, role, req.body.submittedData);
+        await MembershipApprovalService.createRequest(institution, req.user.id, role, req.body.submittedData, cls?._id);
     }
-    res.status(201).json(new ApiResponse(201, { institutionId: institution._id, state: instant ? 'member' : 'requested' }, instant ? 'You joined' : 'Request sent'));
+    const state = member || instant ? 'member' : 'requested';
+    res.status(201).json(new ApiResponse(201, { institutionId: institution._id, state, classId: cls?._id ?? null }, state === 'member' ? 'You joined' : 'Request sent'));
 });
 
 export const withdrawJoinRequest = asyncHandler(async (req: Request, res: Response) => {
@@ -230,14 +361,14 @@ export const withdrawJoinRequest = asyncHandler(async (req: Request, res: Respon
 
 // Invitations
 export const regenerateJoinCode = asyncHandler(async (req: Request, res: Response) => {
-    await requireAdmin(req.params.id, req.user.id);
+    await memberWith(req.params.id, req.user.id, 'settings');
     if (!['S', 'T'].includes(req.body.type)) throw new ApiError(400, 'Choose which code to change');
     const code = await InvitationService.regenerateCode(req.params.id, req.body.type, req.user.id);
     res.status(200).json(new ApiResponse(200, { code }, 'Code regenerated successfully'));
 });
 
 export const toggleJoinCodeStatus = asyncHandler(async (req: Request, res: Response) => {
-    await requireAdmin(req.params.id, req.user.id);
+    await memberWith(req.params.id, req.user.id, 'settings');
     if (!['Active', 'Disabled'].includes(req.body.status)) throw new ApiError(400, 'Choose on or off');
     const status = await InvitationService.toggleCodeStatus(req.params.id, req.body.status, req.user.id);
     res.status(200).json(new ApiResponse(200, { status }, 'Code status updated successfully'));
@@ -245,19 +376,19 @@ export const toggleJoinCodeStatus = asyncHandler(async (req: Request, res: Respo
 
 // Join Requests
 export const getRequests = asyncHandler(async (req: Request, res: Response) => {
-    await requireAdmin(req.params.id, req.user.id);
+    await memberWith(req.params.id, req.user.id, 'requests');
     const requests = await MembershipApprovalService.getPendingRequests(req.params.id);
     res.status(200).json(new ApiResponse(200, requests, 'Requests fetched successfully'));
 });
 
 export const approveRequest = asyncHandler(async (req: Request, res: Response) => {
-    await requireAdmin(req.params.id, req.user.id);
+    await memberWith(req.params.id, req.user.id, 'requests');
     const result = await MembershipApprovalService.approveRequest(req.params.requestId, req.params.id, req.user.id);
     res.status(200).json(new ApiResponse(200, result, result.joined ? 'Approved. They are in.' : 'Approved. Still waiting for others.'));
 });
 
 export const rejectRequest = asyncHandler(async (req: Request, res: Response) => {
-    await requireAdmin(req.params.id, req.user.id);
+    await memberWith(req.params.id, req.user.id, 'requests');
     await MembershipApprovalService.rejectRequest(req.params.requestId, req.params.id, req.user.id);
     res.status(200).json(new ApiResponse(200, null, 'Request rejected successfully'));
 });
@@ -270,16 +401,84 @@ export const updateTeacherPermissions = asyncHandler(async (req: Request, res: R
 });
 
 // Members
+/** The people of the institution. The institution's own account is not one of them. */
 export const getMembers = asyncHandler(async (req: Request, res: Response) => {
-    const me = await requireMember(req.params.id, req.user.id);
-    const members = await MembershipService.getInstitutionMembers(req.params.id, ADMINS.includes(me.role));
-    res.status(200).json(new ApiResponse(200, members.filter((m: any) => m.userId), 'Members fetched successfully'));
+    const { institution, can } = await memberWith(req.params.id, req.user.id);
+    const members = await InstitutionMember.find({ institutionId: req.params.id, status: 'Active' })
+        .populate('userId', `displayName username avatar globalRole${can('members') ? ' email' : ''}`);
+    res.status(200).json(new ApiResponse(200, members.filter((m: any) => isPerson(m.userId)).map((m: any) => ({
+        _id: m._id, role: m.role, title: titleOf(institution, m), joinedAt: m.joinedAt,
+        userId: { _id: m.userId._id, displayName: m.userId.displayName, username: m.userId.username, avatar: m.userId.avatar, email: m.userId.email }
+    })), 'Members fetched successfully'));
+});
+
+/** One person in the institution: who they are here, their classes, and what the caller may do with them. */
+export const getMember = asyncHandler(async (req: Request, res: Response) => {
+    const { institution, member: me, can } = await memberWith(req.params.id, req.user.id);
+    const target: any = mongoose.isValidObjectId(req.params.memberId)
+        ? await InstitutionMember.findOne({ institutionId: institution._id, userId: req.params.memberId, status: 'Active' })
+            .populate('userId', 'displayName username avatar email globalRole')
+        : null;
+    if (!target || !isPerson(target.userId)) throw new ApiError(404, 'Member not found');
+    const uid = target.userId._id;
+    const self = String(uid) === req.user.id;
+    const student = target.role === 'Student';
+    const staffLooking = STAFF.includes(me.role);
+    const classes = await Class.find({ institutionId: institution._id, ...(student ? { students: uid } : { $or: [{ teacherId: uid }, { 'subjects.teacherId': uid }] }) })
+        .sort({ name: 1 });
+    // A student sees which of their own classes another student is in, not the rest.
+    const shown = student && !staffLooking && !self ? classes.filter((c: any) => c.students.some((x: any) => String(x) === req.user.id)) : classes;
+
+    const data: any = {
+        _id: uid, displayName: target.userId.displayName, username: target.userId.username, avatar: target.userId.avatar,
+        role: target.role, title: titleOf(institution, target), joinedAt: target.joinedAt,
+        email: can('members') || self ? target.userId.email : undefined,
+        classes: shown.map((c: any) => ({
+            _id: c._id, name: c.name,
+            // For a teacher: the subjects they take in it, or none when the class is theirs.
+            subjects: student ? [] : c.subjects.filter((x: any) => String(x.teacherId) === String(uid)).map((x: any) => x.name),
+            own: !student && String(c.teacherId) === String(uid)
+        }))
+    };
+    if (!student) {
+        const profile: any = await EducatorProfile.findOne({ userId: uid }).select('title tagline biography subjects qualifications experiences');
+        if (profile) {
+            data.about = {
+                title: profile.title ?? '', tagline: profile.tagline ?? '', biography: profile.biography ?? '', subjects: profile.subjects ?? [],
+                qualifications: (profile.qualifications ?? []).map((q: any) => [q.degree, q.institution, q.year].filter(Boolean).join(', '))
+            };
+        }
+    } else if (staffLooking || self) {
+        // How the student has done in this institution's exams, from the marks that are out.
+        const exams = await Exam.find({ institutionId: institution._id, visibility: 'institution' }).select('_id');
+        const results = await ExamResult.find({ userId: uid, examId: { $in: exams.map((e: any) => e._id) }, ...(staffLooking ? {} : { published: true }) })
+            .select('totalScore maxScore');
+        const scored = results.filter((r: any) => r.maxScore > 0);
+        data.exams = {
+            taken: results.length,
+            average: scored.length ? Math.round(scored.reduce((sum: number, r: any) => sum + Math.max(0, r.totalScore) / r.maxScore, 0) / scored.length * 100) : null
+        };
+    }
+    const owner = me.role === 'Owner';
+    const notOwner = target.role !== 'Owner' && !self;
+    data.can = {
+        // Admins are removed, made and unmade by the owner alone.
+        remove: notOwner && can('members') && (owner || target.role !== 'Institution Admin'),
+        // Admins are no longer made; one from before can be turned back into a teacher.
+        admin: notOwner && owner && target.role === 'Institution Admin',
+        role: notOwner && can('roles') && target.role === 'Teacher'
+    };
+    if (data.can.role) {
+        data.roleId = target.roleId ?? null;
+        data.roles = institution.roles.filter((r: any) => !r.builtIn).map((r: any) => ({ _id: r._id, name: r.name }));
+    }
+    res.status(200).json(new ApiResponse(200, data, 'Member fetched'));
 });
 
 export const removeMember = asyncHandler(async (req: Request, res: Response) => {
     const target = await InstitutionMember.findOne({ institutionId: req.params.id, userId: req.params.memberId });
     if (req.params.memberId !== req.user.id) {
-        const me = await requireAdmin(req.params.id, req.user.id);
+        const { member: me } = await memberWith(req.params.id, req.user.id, 'members');
         if (target?.role === 'Institution Admin' && me.role !== 'Owner') throw new ApiError(403, 'Only the owner can remove an admin');
     }
     if (!target) throw new ApiError(404, 'Member not found');
@@ -287,21 +486,117 @@ export const removeMember = asyncHandler(async (req: Request, res: Response) => 
     await MembershipService.removeMember(req.params.id, req.params.memberId);
     // They leave the institution's classes with it.
     await Class.updateMany({ institutionId: req.params.id }, { $pull: { students: req.params.memberId } });
+    // A subject they taught goes back to the class teacher.
+    for (const cls of await Class.find({ institutionId: req.params.id, 'subjects.teacherId': req.params.memberId })) {
+        for (const s of cls.subjects) if (String(s.teacherId) === req.params.memberId) s.teacherId = cls.teacherId;
+        await cls.save();
+    }
     await MembershipApprovalService.recheck(req.params.memberId, req.user.id);
     res.status(200).json(new ApiResponse(200, null, 'Member removed successfully'));
 });
 
+/**
+ * Changes what a member is here.
+ * role: only the owner makes or unmakes an admin, so an admin cannot lock the owner out.
+ * roleId: someone who manages roles gives a teacher one of the institution's roles, or (null) takes it away.
+ */
 export const updateMemberRole = asyncHandler(async (req: Request, res: Response) => {
-    // Only the owner hands out or takes away admin rights, so an admin cannot lock the owner out.
-    await requireOwner(req.params.id, req.user.id);
-    const { role } = req.body;
-    if (!['Institution Admin', 'Teacher', 'Student'].includes(role)) throw new ApiError(400, 'Choose a valid role');
-    const member = await InstitutionMember.findOneAndUpdate(
-        { institutionId: req.params.id, userId: req.params.memberId, role: { $ne: 'Owner' } }, { role }, { new: true }
-    );
-    if (!member) throw new ApiError(404, 'Member not found');
+    const { institution, member: me, permissions } = await memberWith(req.params.id, req.user.id);
+    const { role, roleId } = req.body;
+    if (role !== undefined && me.role !== 'Owner') throw new ApiError(403, 'Only the owner can change this');
+    if (roleId !== undefined && !permissions.includes('roles')) throw new ApiError(403, 'Your role here does not allow this');
+    const target = mongoose.isValidObjectId(req.params.memberId)
+        ? await InstitutionMember.findOne({ institutionId: institution._id, userId: req.params.memberId, status: 'Active', role: { $ne: 'Owner' } })
+        : null;
+    if (!target || req.params.memberId === req.user.id) throw new ApiError(404, 'Member not found');
+    // The only roles are Owner, Teacher, Student and the ones the institution makes. An admin from before becomes a teacher.
+    if (role !== undefined) {
+        if (role !== 'Teacher' || target.role !== 'Institution Admin') throw new ApiError(400, 'Choose a valid role');
+        target.role = 'Teacher';
+    }
+    if (roleId !== undefined) {
+        if (target.role !== 'Teacher') throw new ApiError(400, 'Roles are for teachers');
+        if (!roleId) target.roleId = undefined;
+        else {
+            const found: any = institution.roles.find((r: any) => String(r._id) === String(roleId) && !r.builtIn);
+            if (!found) throw new ApiError(404, 'Role not found');
+            if (found.permissions.some((p: string) => !permissions.includes(p))) throw new ApiError(403, 'You cannot give a role that allows more than yours');
+            target.roleId = found._id;
+        }
+    }
+    await target.save();
     await MembershipApprovalService.recheck(req.params.memberId, req.user.id);
-    res.status(200).json(new ApiResponse(200, member, 'Member role updated successfully'));
+    res.status(200).json(new ApiResponse(200, { role: target.role, title: titleOf(institution, target) }, 'Member role updated successfully'));
+});
+
+/* ---------- roles ---------- */
+
+const MOST_ROLES = 20;
+/** A role as sent in: a name, and permissions the caller holds themselves. */
+const readRole = (institution: any, body: any, mine: string[], except?: unknown) => {
+    const name = String(body.name ?? '').trim();
+    if (name.length < 2 || name.length > 40) throw new ApiError(400, 'Give the role a name of 2 to 40 characters');
+    if (['owner', 'admin', 'teacher', 'student'].includes(name.toLowerCase())
+        || institution.roles.some((r: any) => !r.builtIn && String(r._id) !== String(except) && r.name.toLowerCase() === name.toLowerCase())) {
+        throw new ApiError(400, 'There is already a role with that name');
+    }
+    return { name, permissions: readPermissions(body, mine) };
+};
+const readPermissions = (body: any, mine: string[]) => {
+    const asked = [...new Set<string>((Array.isArray(body.permissions) ? body.permissions : []).map(String))];
+    if (asked.some((p) => !ALL.includes(p))) throw new ApiError(400, 'Choose from the list of permissions');
+    if (asked.some((p) => !mine.includes(p))) throw new ApiError(403, 'You cannot allow more than your own role allows');
+    return asked;
+};
+
+/** The list of permissions, what a plain teacher may do, and the roles made here. */
+export const getRoles = asyncHandler(async (req: Request, res: Response) => {
+    const { institution } = await memberWith(req.params.id, req.user.id, 'roles');
+    const holders = await InstitutionMember.aggregate([
+        { $match: { institutionId: institution._id, status: 'Active', role: 'Teacher' } }, { $group: { _id: '$roleId', n: { $sum: 1 } } }
+    ]);
+    const count = (id: unknown) => holders.find((h: any) => String(h._id ?? '') === String(id ?? ''))?.n ?? 0;
+    res.status(200).json(new ApiResponse(200, {
+        permissions: PERMISSIONS,
+        teacher: { permissions: teacherPermissions(institution), members: count(null) },
+        roles: institution.roles.filter((r: any) => !r.builtIn).map((r: any) => ({ _id: r._id, name: r.name, permissions: r.permissions, members: count(r._id) }))
+    }, 'Roles fetched'));
+});
+
+export const createRole = asyncHandler(async (req: Request, res: Response) => {
+    const { institution, permissions } = await memberWith(req.params.id, req.user.id, 'roles');
+    if (institution.roles.filter((r: any) => !r.builtIn).length >= MOST_ROLES) throw new ApiError(400, `An institution can have ${MOST_ROLES} roles`);
+    institution.roles.push(readRole(institution, req.body, permissions) as any);
+    await institution.save();
+    res.status(201).json(new ApiResponse(201, { _id: institution.roles[institution.roles.length - 1]._id }, 'Role made'));
+});
+
+/** Changes a role. The id "teacher" is what every plain teacher may do. */
+export const updateRole = asyncHandler(async (req: Request, res: Response) => {
+    const { institution, permissions } = await memberWith(req.params.id, req.user.id, 'roles');
+    if (req.params.roleId === 'teacher') {
+        const set = readPermissions(req.body, permissions);
+        const teacher: any = institution.roles.find((r: any) => r.builtIn === 'Teacher');
+        if (teacher) teacher.permissions = set;
+        else institution.roles.push({ name: 'Teacher', builtIn: 'Teacher', permissions: set } as any);
+    } else {
+        const role: any = institution.roles.find((r: any) => String(r._id) === req.params.roleId && !r.builtIn);
+        if (!role) throw new ApiError(404, 'Role not found');
+        Object.assign(role, readRole(institution, req.body, permissions, role._id));
+    }
+    await institution.save();
+    res.status(200).json(new ApiResponse(200, null, 'Role saved'));
+});
+
+/** Removes a role. The teachers who had it are plain teachers again. */
+export const deleteRole = asyncHandler(async (req: Request, res: Response) => {
+    const { institution } = await memberWith(req.params.id, req.user.id, 'roles');
+    const role: any = institution.roles.find((r: any) => String(r._id) === req.params.roleId && !r.builtIn);
+    if (!role) throw new ApiError(404, 'Role not found');
+    institution.roles.pull(role._id);
+    await institution.save();
+    await InstitutionMember.updateMany({ institutionId: institution._id, roleId: role._id }, { $unset: { roleId: 1 } });
+    res.status(200).json(new ApiResponse(200, null, 'Role removed'));
 });
 
 // Ownership
@@ -316,10 +611,10 @@ const EVENT_TYPES = ['Lecture', 'Exam', 'Deadline', 'Holiday', 'Workshop', 'Noti
 
 /** What is coming up, and the last month, for every member. */
 export const getCalendarEvents = asyncHandler(async (req: Request, res: Response) => {
-    const member = await requireMember(req.params.id, req.user.id);
+    const { member, can } = await memberWith(req.params.id, req.user.id);
     const events = await AcademicCalendar.find({ institutionId: member.institutionId, date: { $gte: new Date(Date.now() - 30 * 86400_000) } })
         .sort({ date: 1 }).limit(300);
-    const admin = ADMINS.includes(member.role);
+    const admin = can('calendar.manage');
     res.status(200).json(new ApiResponse(200, events.map((e: any) => ({
         _id: e._id, title: e.title, description: e.description ?? '', eventType: e.eventType, date: e.date,
         mine: admin || String(e.createdBy) === req.user.id
@@ -328,7 +623,7 @@ export const getCalendarEvents = asyncHandler(async (req: Request, res: Response
 
 /** Staff put dates on the calendar: classes, exams, deadlines, holidays. Everyone in the institution sees them. */
 export const createCalendarEvent = asyncHandler(async (req: Request, res: Response) => {
-    await requireOpenMember(req.params.id, req.user.id, STAFF);
+    await memberWith(req.params.id, req.user.id, 'calendar.add', true);
     const title = String(req.body.title ?? '').trim();
     const description = String(req.body.description ?? '').trim();
     const date = new Date(req.body.date);
@@ -341,10 +636,10 @@ export const createCalendarEvent = asyncHandler(async (req: Request, res: Respon
 });
 
 export const deleteCalendarEvent = asyncHandler(async (req: Request, res: Response) => {
-    const member = await requireMember(req.params.id, req.user.id, STAFF);
+    const { member, can } = await memberWith(req.params.id, req.user.id);
     const event = mongoose.isValidObjectId(req.params.eventId) ? await AcademicCalendar.findOne({ _id: req.params.eventId, institutionId: member.institutionId }) : null;
     if (!event) throw new ApiError(404, 'Event not found');
-    if (!ADMINS.includes(member.role) && String(event.createdBy) !== req.user.id) throw new ApiError(403, 'Only the person who added it or an admin can delete it');
+    if (!can('calendar.manage') && String(event.createdBy) !== req.user.id) throw new ApiError(403, 'Only the person who added it or an admin can delete it');
     await AcademicCalendarService.deleteEvent(req.params.eventId, req.params.id, req.user.id);
     res.status(200).json(new ApiResponse(200, null, 'Event deleted'));
 });

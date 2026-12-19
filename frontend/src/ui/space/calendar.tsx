@@ -108,7 +108,7 @@ export function Calendar({ space }: { space: Space }) {
   ]);
   return (
     <>
-      {!can(space).staff ? null : adding ? (
+      {!can(space).may('calendar.add') ? null : adding ? (
         <Card lift={4} gap={10}>
           <Field label="What is it?" value={title} onChangeText={setTitle} maxLength={120} autoFocus />
           <Chips items={KINDS.map((k) => k[0])} initial={[kind]} onPick={(picked) => setKind(picked[0] ?? 0)} />

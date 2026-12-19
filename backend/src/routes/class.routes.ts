@@ -11,5 +11,11 @@ router.get('/:id', classController.getClassById);
 router.patch('/:id', classController.updateClass);
 router.put('/:id/students', classController.setStudents);
 router.delete('/:id', classController.deleteClass);
+router.post('/:id/code', classController.newCode);
+router.post('/:id/join', classController.joinClass);
+router.delete('/:id/join', classController.leaveClass);
+router.post('/:id/subjects', classController.addSubject);
+router.patch('/:id/subjects/:subjectId', classController.updateSubject);
+router.delete('/:id/subjects/:subjectId', classController.removeSubject);
 
 export default router;

@@ -33,7 +33,7 @@ export function Notices({ space }: { space: Space }) {
   if (!data) return <Waiting error={error} retry={reload} />;
   return (
     <>
-      {!can(space).staff ? null : writing ? (
+      {!can(space).may('notices.post') ? null : writing ? (
         <Card lift={4} gap={10}>
           <Field label="Title" value={title} onChangeText={setTitle} maxLength={120} autoFocus />
           <Field

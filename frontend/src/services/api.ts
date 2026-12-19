@@ -19,12 +19,20 @@ export const setUnauthorizedHandler = (handler: (() => void) | null) => {
   onUnauthorized = handler;
 };
 
+let onMaintenance: (() => void) | null = null;
+/** Called when the server answers that the app is closed for maintenance. */
+export const setMaintenanceHandler = (handler: (() => void) | null) => {
+  onMaintenance = handler;
+};
+
 api.interceptors.response.use(
   (response) => response,
   async (error) => {
     // Only when this same session was refused: a wrong password on the sign-in screen is also a 401.
     const sent = String(error.config?.headers?.Authorization ?? '').replace('Bearer ', '');
     if (error.response?.status === 401 && sent && sent === (await storage.get('token'))) onUnauthorized?.();
+    // The app was closed for maintenance while it was open.
+    if (error.response?.status === 503 && error.response.data?.maintenance) onMaintenance?.();
     return Promise.reject(error);
   },
 );

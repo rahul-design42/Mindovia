@@ -2,7 +2,7 @@ import { View } from 'react-native';
 
 import { useAuth } from '@/context/AuthContext';
 import { type Membership, today, useLoad, Waiting } from '@/ui/data';
-import { Body, BottomNav, Card, go, IconButton, MenuRow, Screen, T, TopBar } from '@/ui/kit';
+import { Body, BottomNav, Card, go, Bell, MenuRow, Screen, T, TopBar } from '@/ui/kit';
 import { c } from '@/ui/theme';
 
 type Dashboard = { analytics: { classesManaged: number; totalStudents: number } };
@@ -21,7 +21,7 @@ export default function TeacherHomeScreen() {
       <TopBar
         eyebrow={today()}
         title={`Hey, ${user?.displayName ?? ''}!`}
-        right={<IconButton icon="bell" label="Notifications" onPress={() => go('notifications')} />}
+        right={<Bell />}
       />
       <Body gap={18}>
         {!dash.data || !spaces.data ? (
