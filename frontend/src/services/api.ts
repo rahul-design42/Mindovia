@@ -1,50 +1,37 @@
 import axios from 'axios';
-import * as SecureStore from 'expo-secure-store';
+
+import { storage } from './storage';
 
 export const API_URL = process.env.EXPO_PUBLIC_API_URL || 'https://mindovia.onrender.com/api';
 
-const api = axios.create({
-  baseURL: API_URL,
-  timeout: 15000,
-  headers: {
-    'Content-Type': 'application/json',
-  },
+// The free server sleeps when nobody uses it and can take close to a minute to wake.
+const api = axios.create({ baseURL: API_URL, timeout: 70000, headers: { 'Content-Type': 'application/json' } });
+
+api.interceptors.request.use(async (config) => {
+  const token = await storage.get('token');
+  if (token) config.headers.Authorization = `Bearer ${token}`;
+  return config;
 });
 
-api.interceptors.request.use(
-  async (config) => {
-    const token = await SecureStore.getItemAsync('token');
-    if (token) {
-      config.headers.Authorization = `Bearer ${token}`;
-    }
-    return config;
-  },
-  (error) => {
-    return Promise.reject(error);
-  }
-);
-
-// AuthContext registers a handler here on mount so that, when any request comes
-// back 401, the in-memory `user`/`token` state gets cleared too — not just
-// SecureStore. Without this, the stored session is wiped but the React state
-// (and therefore the whole UI) keeps rendering as if still logged in, with every
-// subsequent request silently 401'ing forever.
-type UnauthorizedHandler = () => void;
-let onUnauthorized: UnauthorizedHandler | null = null;
-export const setUnauthorizedHandler = (handler: UnauthorizedHandler | null) => {
+// AuthContext registers a handler, so that a session ended elsewhere also signs this device out.
+let onUnauthorized: (() => void) | null = null;
+export const setUnauthorizedHandler = (handler: (() => void) | null) => {
   onUnauthorized = handler;
 };
 
 api.interceptors.response.use(
   (response) => response,
   async (error) => {
-    if (error.response?.status === 401) {
-      await SecureStore.deleteItemAsync('token');
-      await SecureStore.deleteItemAsync('user');
-      onUnauthorized?.();
-    }
+    // Only when this same session was refused: a wrong password on the sign-in screen is also a 401.
+    const sent = String(error.config?.headers?.Authorization ?? '').replace('Bearer ', '');
+    if (error.response?.status === 401 && sent && sent === (await storage.get('token'))) onUnauthorized?.();
     return Promise.reject(error);
-  }
+  },
 );
+
+/** A message that can be shown to the person. */
+export const errorText = (error: any): string =>
+  error?.response?.data?.message ||
+  (error?.response ? 'Something went wrong. Please try again.' : 'Cannot reach Mindovia. Check your internet and try again.');
 
 export default api;

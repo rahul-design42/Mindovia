@@ -6,6 +6,7 @@ import Subject from '../models/Subject';
 import Resource from '../models/Resource';
 import mongoose from 'mongoose';
 import InstitutionMember from '../models/InstitutionMember';
+import { institutionFor } from '../utils/membership';
 
 export const getLearningSpaces = async (req: Request, res: Response) => {
   try {
@@ -22,14 +23,14 @@ export const getLearningSpaces = async (req: Request, res: Response) => {
     };
 
     if (user.globalRole === 'Platform Admin') {
-      institutions = await Institution.find();
+      institutions = (await Institution.find()).map((i: any) => institutionFor(i));
     } else {
       const memberships = await InstitutionMember.find({ userId: user._id, status: 'Active' }).populate('institutionId');
       
       // Also map memberships to append the user's specific role for that institution
       institutions = memberships
-        .map(m => m.institutionId)
-        .filter(inst => inst !== null);
+        .filter(m => m.institutionId !== null)
+        .map(m => ({ ...institutionFor(m.institutionId, m.role), myRole: m.role }));
     }
 
     res.json({
@@ -62,6 +63,11 @@ export const getLearningSpaceDetails = async (req: Request, res: Response) => {
       return res.status(404).json({ success: false, message: 'Learning space not found' });
     }
 
+    const member = await InstitutionMember.findOne({ institutionId: id, userId: req.user.id, status: 'Active' });
+    if (!member && req.user.globalRole !== 'Platform Admin') {
+      return res.status(403).json({ success: false, message: 'Only members can see this' });
+    }
+
     // Get statistics
     const studentsCount = await InstitutionMember.countDocuments({ institutionId: id, role: 'Student', status: 'Active' });
     const teachersCount = await InstitutionMember.countDocuments({ institutionId: id, role: 'Teacher', status: 'Active' });
@@ -72,7 +78,8 @@ export const getLearningSpaceDetails = async (req: Request, res: Response) => {
     res.json({
       success: true,
       data: {
-        ...institution.toObject(),
+        ...institutionFor(institution, member?.role),
+        myRole: member?.role ?? null,
         stats: {
           students: studentsCount,
           teachers: teachersCount,
@@ -113,11 +120,7 @@ export const getPersonalStats = async (req: Request, res: Response) => {
       data: {
         testsAttempted: results.length,
         averageScore,
-        hoursStudied,
-        dailyGoal: {
-          remainingText: '2 Hours Remaining (40% Complete)',
-          progressPercent: 40
-        }
+        hoursStudied
       }
     });
   } catch (error: any) {

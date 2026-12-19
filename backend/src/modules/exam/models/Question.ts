@@ -15,12 +15,8 @@ export interface IQuestion extends Document {
   topic?: string;
   difficulty?: 'easy' | 'medium' | 'hard';
   questionText: string;
-  options?: {
-    A: string;
-    B: string;
-    C: string;
-    D: string;
-  };
+  /** Letter → text, A onwards. The exam engine allows 2 to 8. */
+  options?: Record<string, string>;
   correctAnswer?: string; // used for MCQ, MULTIPLE_CORRECT (as comma separated or JSON array), INTEGER
   expectedKeywords?: string[]; // for SHORT_ANSWER
   modelAnswer?: string; // for DESCRIPTIVE
@@ -41,22 +37,17 @@ const QuestionSchema: Schema = new Schema({
   sectionId: { type: Schema.Types.ObjectId, ref: 'Section' },
   subsectionId: { type: Schema.Types.ObjectId, ref: 'Subsection' },
   order: { type: Number, default: 0 },
-  questionId: { type: String, required: true },
-  questionNumber: { type: Number, required: true },
+  questionId: { type: String, default: () => new mongoose.Types.ObjectId().toString() },
+  questionNumber: { type: Number, default: 0 },
   questionType: { type: String, required: true, enum: ['SINGLE_CORRECT', 'MULTIPLE_CORRECT', 'DESCRIPTIVE'], default: 'SINGLE_CORRECT' },
-  examType: { type: String, required: true },
-  paperType: { type: String, required: true },
-  year: { type: Number, required: true },
+  examType: { type: String, default: 'General' },
+  paperType: { type: String, default: 'General' },
+  year: { type: Number, default: () => new Date().getFullYear() },
   subject: { type: String, default: 'Unclassified' },
   topic: { type: String },
   difficulty: { type: String, enum: ['easy', 'medium', 'hard'] },
   questionText: { type: String, required: true },
-  options: {
-    A: { type: String },
-    B: { type: String },
-    C: { type: String },
-    D: { type: String }
-  },
+  options: { type: Schema.Types.Mixed },
   correctAnswer: { type: String },
   expectedKeywords: [{ type: String }],
   modelAnswer: { type: String },

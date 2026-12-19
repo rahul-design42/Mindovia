@@ -9,5 +9,11 @@ export interface User {
   badges?: string[];
   preferences?: any;
   globalRole?: string;
+  displayName?: string;
+  username?: string;
+  targetExamination?: string;
+  targetYear?: number;
+  passwordChangedAt?: string;
+  deletionStatus?: 'Active' | 'Pending Deletion' | 'Deleted';
   recoveryEndsAt?: string | Date | null;
 }

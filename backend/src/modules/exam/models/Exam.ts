@@ -25,7 +25,11 @@ export interface IExam extends Document {
     timezone?: string;
     lateEntryAllowed?: boolean;
     lateEntryBufferMinutes?: number;
-    resultVisibility?: 'IMMEDIATE' | 'AFTER_EVALUATION' | 'MANUAL';
+    resultVisibility?: 'IMMEDIATE' | 'AFTER_EVALUATION' | 'MANUAL' | 'SCHEDULED';
+    /** Leaving the exam screen this many times ends the attempt. 0 or missing: leaving is only recorded. */
+    leaveLimit?: number;
+    /** With SCHEDULED: when students may see their marks. */
+    resultsAt?: Date;
     hideRank?: boolean;
   };
   randomization?: {
@@ -40,13 +44,13 @@ const ExamSchema: Schema = new Schema({
   title: { type: String, required: true },
   description: { type: String },
   examCategory: { type: String, enum: ['PERSONAL', 'INSTITUTION'], default: 'PERSONAL' },
-  examType: { type: String, required: true },
+  examType: { type: String, default: 'General' },
   paperType: { type: String },
   subject: { type: String },
   year: { type: Number },
-  durationMinutes: { type: Number, required: true },
-  totalMarks: { type: Number, required: true },
-  totalQuestions: { type: Number, required: true },
+  durationMinutes: { type: Number, default: 60 },
+  totalMarks: { type: Number, default: 0 },
+  totalQuestions: { type: Number, default: 0 },
   language: { type: String, default: 'english' },
   instructions: [{ type: String }],
   status: { type: String, enum: ['draft', 'published'], default: 'draft' },
@@ -61,7 +65,9 @@ const ExamSchema: Schema = new Schema({
     timezone: { type: String, default: 'Asia/Kolkata' },
     lateEntryAllowed: { type: Boolean, default: false },
     lateEntryBufferMinutes: { type: Number },
-    resultVisibility: { type: String, enum: ['IMMEDIATE', 'AFTER_EVALUATION', 'MANUAL'], default: 'IMMEDIATE' },
+    resultVisibility: { type: String, enum: ['IMMEDIATE', 'AFTER_EVALUATION', 'MANUAL', 'SCHEDULED'], default: 'IMMEDIATE' },
+    resultsAt: { type: Date },
+    leaveLimit: { type: Number },
     hideRank: { type: Boolean, default: false }
   },
   randomization: {

@@ -7,8 +7,7 @@ export class PracticeService {
   static async getPracticeDashboard(userId: string) {
     const subjects = await Question.distinct('subject', { status: { $in: ['published', 'approved'] } });
     return {
-      subjects: subjects.filter(Boolean),
-      weakAreas: ['Thermodynamics', 'Optics', 'Algebra'] // Basic mock for now until we have aggregation pipeline ready
+      subjects: subjects.filter(Boolean)
     };
   }
 

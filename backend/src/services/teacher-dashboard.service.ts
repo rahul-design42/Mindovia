@@ -37,14 +37,7 @@ export class TeacherDashboardService {
       Subject.countDocuments(institutionIds.length > 0 ? { institutionId: { $in: institutionIds } } : { _id: null }) 
     ]);
 
-    // Today's Classes (In a real app, this relies on a timetable/schedule model. Here we'll return a mock schedule based on the teacher's classes)
-    const todayClasses = classes.slice(0, 3).map((c, idx) => ({
-      _id: c._id,
-      name: c.name,
-      time: ['09:00 AM - 10:00 AM', '11:00 AM - 12:30 PM', '02:00 PM - 03:00 PM'][idx] || 'TBD',
-      studentCount: c.students.length,
-      status: idx === 0 ? 'Completed' : idx === 1 ? 'Running' : 'Upcoming'
-    }));
+    const classList = classes.map((c) => ({ _id: c._id, name: c.name, studentCount: c.students.length }));
 
     // Pending Evaluations (Assignments and Tests)
     const pendingEvaluations = {
@@ -52,7 +45,7 @@ export class TeacherDashboardService {
       tests: await Resource.find({ teacherId, resourceType: 'Test' }).sort({ createdAt: -1 }).limit(2)
     };
 
-    // Student Activity (Mocking from InstitutionActivity, ideally filtered by classIds)
+    // Student Activity 
     let studentActivity = [];
     if (institutionIds.length > 0) {
       studentActivity = await InstitutionActivity.find({ institutionId: { $in: institutionIds }, type: { $in: ['Student Joined', 'Assignment Submitted', 'Test Completed'] } })
@@ -82,21 +75,12 @@ export class TeacherDashboardService {
       .sort({ createdAt: -1 })
       .limit(3);
 
-    // Class Performance (Mocked analytics)
-    const classPerformance = {
-      averageScore: 76,
-      highestScore: 98,
-      lowestScore: 32,
-      passRate: 85,
-      completionRate: 90
-    };
-
     return {
       user: {
         displayName: user.displayName,
         institutionId: institutionIds.length > 0 ? institutionIds[0] : null,
       },
-      todayClasses,
+      classes: classList,
       pendingEvaluations,
       drafts: draftResources,
       studentActivity,
@@ -110,8 +94,7 @@ export class TeacherDashboardService {
         totalResources,
         totalTests,
         totalAssignments
-      },
-      classPerformance
+      }
     };
   }
 }

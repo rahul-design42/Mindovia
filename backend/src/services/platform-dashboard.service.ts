@@ -13,6 +13,7 @@ import InstitutionActivity from '../models/InstitutionActivity';
 
 export class PlatformDashboardService {
   static async getDashboardData() {
+    const realUser = { emailVerified: true, deletionStatus: 'Active' };
     const [
       totalInstitutions,
       totalTeachers,
@@ -32,9 +33,9 @@ export class PlatformDashboardService {
       institutions
     ] = await Promise.all([
       Institution.countDocuments(),
-      User.countDocuments({ role: 'Teacher' }),
-      User.countDocuments({ role: 'Student' }),
-      User.countDocuments({ role: 'Institution Admin' }),
+      User.countDocuments({ ...realUser, globalRole: 'Teacher' }),
+      User.countDocuments({ ...realUser, globalRole: 'Student' }),
+      User.countDocuments({ ...realUser, globalRole: 'Institution Admin' }),
       Class.countDocuments(),
       Subject.countDocuments(),
       Resource.countDocuments(),
@@ -42,7 +43,7 @@ export class PlatformDashboardService {
       Resource.countDocuments({ resourceType: 'Assignment' }),
       Group.countDocuments(),
       Message.countDocuments(),
-      Institution.find({ isSetupComplete: false }).sort({ createdAt: -1 }).limit(5),
+      Institution.find({ status: 'Pending Approval' }).sort({ createdAt: -1 }).limit(5),
       Report.find().sort({ createdAt: -1 }).limit(5).populate('reporterId', 'displayName').populate('reportedUserId', 'displayName'),
       InstitutionActivity.find().sort({ createdAt: -1 }).limit(10).populate('institutionId', 'name'),
       Announcement.find().sort({ createdAt: -1 }).limit(5),
@@ -55,19 +56,6 @@ export class PlatformDashboardService {
 
     const videosUploaded = await Resource.countDocuments({ resourceType: 'Video' });
     const pdfsUploaded = await Resource.countDocuments({ resourceType: 'PDF' });
-
-    const systemHealth = [
-      { service: 'Authentication API', status: 'Healthy' },
-      { service: 'MongoDB Cluster', status: 'Healthy' },
-      { service: 'Socket.IO Server', status: 'Healthy' },
-      { service: 'Cloudinary Storage', status: 'Warning', info: '85% Capacity' },
-      { service: 'Email Dispatch', status: 'Healthy' }
-    ];
-
-    const securityAlerts = [
-      { type: 'Multiple Failed Logins', ip: '192.168.1.104', timestamp: new Date() },
-      { type: 'Suspicious API Rate', ip: '10.0.4.52', timestamp: new Date(Date.now() - 3600000) }
-    ];
 
     return {
       stats: {
@@ -82,8 +70,7 @@ export class PlatformDashboardService {
         totalAssignments,
         totalCommunities,
         totalMessages,
-        activeUsersToday,
-        storageUsed: '142 GB'
+        activeUsersToday
       },
       institutionOverview: institutions,
       pendingInstitutionRequests: pendingInstitutions,
@@ -98,13 +85,7 @@ export class PlatformDashboardService {
         assignments: totalAssignments,
         tests: totalTests
       },
-      examAnalytics: {
-        testsConducted: 450,
-        averageScores: 68
-      },
       moderationQueue: reports,
-      securityAlerts,
-      systemHealth,
       recentActivity,
       recentAnnouncements
     };

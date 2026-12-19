@@ -5,11 +5,15 @@ import UserProgress from '../models/UserProgress';
 import ApiError from '../utils/ApiError';
 import ApiResponse from '../utils/ApiResponse';
 import asyncHandler from '../utils/asyncHandler';
+import { requireMember, requireOpenMember, STAFF } from '../utils/membership';
 
 export const getSubjects = asyncHandler(async (req: Request, res: Response) => {
     const filter: any = {};
     if (req.query.institutionId) {
+        await requireMember(req.query.institutionId, req.user.id);
         filter.institutionId = req.query.institutionId;
+    } else {
+        filter.institutionId = null;
     }
     const subjects = await Subject.find(filter);
     res.status(200).json(new ApiResponse(200, subjects, 'Subjects fetched'));
@@ -17,6 +21,9 @@ export const getSubjects = asyncHandler(async (req: Request, res: Response) => {
 
 export const createSubject = asyncHandler(async (req: Request, res: Response) => {
     const { name, icon, color, institutionId } = req.body;
+    // Subjects without an institution are shared by everyone, so only the platform admin makes them.
+    if (institutionId) await requireOpenMember(institutionId, req.user.id, STAFF);
+    else if (req.user.globalRole !== 'Platform Admin') throw new ApiError(403, 'Choose an institution');
     const newSubject = await Subject.create({ name, icon, color, institutionId });
     res.status(201).json(new ApiResponse(201, newSubject, 'Subject created'));
 });

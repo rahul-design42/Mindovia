@@ -1,12 +1,12 @@
 import { Server } from 'socket.io';
 import { Server as HttpServer } from 'http';
-import jwt from 'jsonwebtoken';
+import mongoose from 'mongoose';
 import Message from './models/Message';
 import Chat from './models/Chat';
 import User from './models/User';
 import InstitutionMember from './models/InstitutionMember';
 import { encryptText } from './utils/encryption';
-import { config } from './config/env';
+import { userFromToken } from './services/auth.service';
 
 let ioInstance: Server;
 
@@ -22,13 +22,11 @@ export const initializeSocket = (httpServer: HttpServer) => {
     const io = ioInstance;
 
     // Socket Authentication Middleware
-    io.use((socket, next) => {
-        const token = socket.handshake.auth.token;
-        if (!token) return next(new Error('Authentication error'));
-        
+    io.use(async (socket, next) => {
         try {
-            const decoded = jwt.verify(token, config.JWT_SECRET);
-            (socket as any).user = decoded;
+            const found = await userFromToken(String(socket.handshake.auth.token || ''));
+            if (!found || found.user.deletionStatus !== 'Active') return next(new Error('Authentication error'));
+            (socket as any).user = { userId: found.user.id };
             next();
         } catch (error) {
             next(new Error('Authentication error'));
@@ -36,7 +34,7 @@ export const initializeSocket = (httpServer: HttpServer) => {
     });
 
     io.on('connection', async (socket) => {
-        const userId = (socket as any).user.userId || (socket as any).user.id;
+        const userId = (socket as any).user.userId;
         console.log(`User connected: ${userId}`);
         
         await User.findByIdAndUpdate(userId, { isOnline: true });
@@ -65,7 +63,7 @@ export const initializeSocket = (httpServer: HttpServer) => {
         socket.on('join_room', async (roomId) => {
             try {
                 if (typeof roomId !== 'string') return;
-                const member = await InstitutionMember.findOne({ institutionId: roomId, userId });
+                const member = await InstitutionMember.findOne({ institutionId: roomId, userId, status: 'Active' });
                 if (!member) return;
                 socket.join(roomId);
             } catch (error) {
@@ -101,33 +99,50 @@ export const initializeSocket = (httpServer: HttpServer) => {
             }
         });
 
-        // Typing indicator
-        socket.on('typing_start', ({ chatId, receiverId }) => {
-            io.to(receiverId).emit('typing_start', { chatId, senderId: userId });
-        });
+        // Everything below is relayed only inside a chat the sender belongs to.
+        const inChat = async (chatId: unknown) =>
+            typeof chatId === 'string' && mongoose.isValidObjectId(chatId)
+                ? Chat.findOne({ _id: chatId, participants: userId }).select('participants')
+                : null;
+        const relay = (event: string, toOthers: boolean) =>
+            socket.on(event, async (data: any) => {
+                try {
+                    const chat = await inChat(data?.chatId);
+                    if (!chat) return;
+                    const payload = { ...data, senderId: userId };
+                    if (!toOthers) return void io.to(String(data.chatId)).emit(event, payload);
+                    for (const p of chat.participants as any[]) if (String(p) !== userId) io.to(String(p)).emit(event, payload);
+                } catch (error) {
+                    console.error(`${event} error:`, error);
+                }
+            });
+        relay('typing_start', true);
+        relay('typing_stop', true);
+        relay('message_deleted', false);
 
-        socket.on('typing_stop', ({ chatId, receiverId }) => {
-            io.to(receiverId).emit('typing_stop', { chatId, senderId: userId });
-        });
+        // These only concern the person's own other devices.
+        for (const event of ['chat_deleted', 'chat_archived', 'chat_unarchived']) {
+            socket.on(event, (data: any) => io.to(userId).emit(event, { ...data, userId }));
+        }
+        socket.on('user_blocked', (d: any) => typeof d?.blockedUserId === 'string' && io.to(d.blockedUserId).emit('user_blocked', { blockedUserId: d.blockedUserId, userId }));
+        socket.on('user_unblocked', (d: any) => typeof d?.unblockedUserId === 'string' && io.to(d.unblockedUserId).emit('user_unblocked', { unblockedUserId: d.unblockedUserId, userId }));
 
-        // Other required events for relay
-        socket.on('message_deleted', (data) => io.to(data.chatId).emit('message_deleted', data));
-        socket.on('chat_deleted', (data) => io.to(data.userId).emit('chat_deleted', data));
-        socket.on('chat_archived', (data) => io.to(data.userId).emit('chat_archived', data));
-        socket.on('chat_unarchived', (data) => io.to(data.userId).emit('chat_unarchived', data));
-        socket.on('user_blocked', (data) => io.to(data.blockedUserId).emit('user_blocked', data));
-        socket.on('user_unblocked', (data) => io.to(data.unblockedUserId).emit('user_unblocked', data));
-
-        // Read receipts
-        socket.on('message_delivered', async ({ messageIds, chatId, senderId }) => {
-            await Message.updateMany({ _id: { $in: messageIds }, deliveredAt: null }, { deliveredAt: new Date() });
-            io.to(senderId).emit('message_delivered', { chatId, messageIds });
-        });
-
-        socket.on('message_seen', async ({ messageIds, chatId, senderId }) => {
-            await Message.updateMany({ _id: { $in: messageIds }, seenAt: null }, { seenAt: new Date() });
-            io.to(senderId).emit('message_seen', { chatId, messageIds });
-        });
+        // Read receipts: only for messages other people sent in this chat.
+        const receipt = (event: string, field: 'deliveredAt' | 'seenAt') =>
+            socket.on(event, async (data: any) => {
+                try {
+                    const { messageIds, chatId } = data || {};
+                    const chat = await inChat(chatId);
+                    if (!chat || !Array.isArray(messageIds)) return;
+                    const ids = messageIds.filter((id) => mongoose.isValidObjectId(id)).slice(0, 200);
+                    await Message.updateMany({ _id: { $in: ids }, conversationId: chatId, senderId: { $ne: userId }, [field]: null }, { [field]: new Date() });
+                    for (const p of chat.participants as any[]) if (String(p) !== userId) io.to(String(p)).emit(event, { chatId, messageIds: ids });
+                } catch (error) {
+                    console.error(`${event} error:`, error);
+                }
+            });
+        receipt('message_delivered', 'deliveredAt');
+        receipt('message_seen', 'seenAt');
 
         socket.on('disconnect', async () => {
             console.log(`User disconnected: ${userId}`);

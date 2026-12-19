@@ -12,6 +12,9 @@ export interface IExamResult extends Document {
   skippedCount: number;
   accuracyPercentage: number;
   timeTakenSeconds: number;
+  maxScore: number;
+  /** Written answers still to be marked. */
+  pendingEvaluation: number;
   
   // Institution Specific
   rank?: number;
@@ -36,6 +39,8 @@ const ExamResultSchema: Schema = new Schema({
   skippedCount: { type: Number, required: true },
   accuracyPercentage: { type: Number, required: true },
   timeTakenSeconds: { type: Number, required: true },
+  maxScore: { type: Number, default: 0 },
+  pendingEvaluation: { type: Number, default: 0 },
 
   rank: { type: Number },
   percentile: { type: Number },

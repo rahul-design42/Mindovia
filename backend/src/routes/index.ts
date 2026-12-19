@@ -5,7 +5,6 @@ import courseRoutes from './course.routes';
 import subjectRoutes from './subject.routes';
 import currentAffairsRoutes from './currentAffairs.routes';
 import testRoutes from './test.routes';
-import aiRoutes from './ai.routes';
 import analyticsRoutes from './analytics.routes';
 import plannerRoutes from './planner.routes';
 import communityRoutes from './community.routes';
@@ -24,6 +23,7 @@ import accountRoutes from './account.routes';
 import educatorProfileRoutes from './educatorProfile.routes';
 import draftRoutes from './draft.routes';
 import examParserRoutes from './exam-parser.routes';
+import examRoutes from './exam.routes';
 
 const router = Router();
 
@@ -35,7 +35,6 @@ router.use('/courses', courseRoutes);
 router.use('/subjects', subjectRoutes);
 router.use('/current-affairs', currentAffairsRoutes);
 router.use('/tests', testRoutes);
-router.use('/ai', aiRoutes);
 router.use('/analytics', analyticsRoutes);
 router.use('/planner', plannerRoutes);
 router.use('/community', communityRoutes);
@@ -52,6 +51,7 @@ router.use('/dashboard', dashboardRoutes);
 router.use('/account', accountRoutes);
 router.use('/educator-profile', educatorProfileRoutes);
 router.use('/exam-parser', examParserRoutes);
+router.use('/exams', examRoutes);
 
 export default router;
 

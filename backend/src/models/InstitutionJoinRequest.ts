@@ -6,6 +6,10 @@ export interface IInstitutionJoinRequest extends Document {
   role: 'Student' | 'Teacher';
   status: 'Pending' | 'Approved' | 'Rejected';
   submittedData?: Record<string, string>;
+  /** The institution being joined has said yes. */
+  targetApproved: boolean;
+  /** Institutions where a teacher already works. Each one has to say yes too. */
+  consents: { institution: mongoose.Types.ObjectId; status: 'Pending' | 'Approved' | 'Rejected'; decidedAt?: Date }[];
   createdAt: Date;
   updatedAt: Date;
 }
@@ -15,7 +19,14 @@ const InstitutionJoinRequestSchema: Schema = new Schema({
   institution: { type: Schema.Types.ObjectId, ref: 'Institution', required: true },
   role: { type: String, enum: ['Student', 'Teacher'], required: true },
   status: { type: String, enum: ['Pending', 'Approved', 'Rejected'], default: 'Pending' },
-  submittedData: { type: Map, of: String }
+  submittedData: { type: Map, of: String },
+  targetApproved: { type: Boolean, default: false },
+  consents: [{
+    _id: false,
+    institution: { type: Schema.Types.ObjectId, ref: 'Institution', required: true },
+    status: { type: String, enum: ['Pending', 'Approved', 'Rejected'], default: 'Pending' },
+    decidedAt: { type: Date }
+  }]
 }, { timestamps: true });
 
 export default mongoose.models.InstitutionJoinRequest || mongoose.model<IInstitutionJoinRequest>('InstitutionJoinRequest', InstitutionJoinRequestSchema);

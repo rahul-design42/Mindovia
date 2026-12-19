@@ -136,26 +136,7 @@ export class LearningActivityService {
   static async getProgressAnalytics(userId: string) {
     const attempts = await ExamAttempt.find({ userId, submitted: true });
     
-    // Returning mocked rich analytics for the frontend to render charts
-    // In production, this would run aggregations over LearningActivity and ExamAttempt
-    return {
-      totalAttempts: attempts.length,
-      subjectAccuracy: [
-        { subject: 'Physics', accuracy: 78 },
-        { subject: 'Chemistry', accuracy: 65 },
-        { subject: 'Mathematics', accuracy: 82 },
-        { subject: 'History', accuracy: 55 }
-      ],
-      weeklyStudyTime: [
-        { day: 'Mon', hours: 2 },
-        { day: 'Tue', hours: 3 },
-        { day: 'Wed', hours: 1.5 },
-        { day: 'Thu', hours: 4 },
-        { day: 'Fri', hours: 2.5 },
-        { day: 'Sat', hours: 5 },
-        { day: 'Sun', hours: 1 }
-      ]
-    };
+    return { totalAttempts: attempts.length };
   }
 }
 

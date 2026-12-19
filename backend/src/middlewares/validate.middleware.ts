@@ -1,14 +1,10 @@
-import {Request, Response, NextFunction} from "express"
-import {validationResult} from 'express-validator'
-import ApiError from "../utils/ApiError"
-import asyncHandler from "../utils/asyncHandler"
+import { Request, Response, NextFunction } from 'express';
+import { validationResult } from 'express-validator';
+import ApiError from '../utils/ApiError';
 
-export const ValidateRequest = asyncHandler(async (req:Request, res:Response, next:NextFunction)=>{
-    const errors = validationResult(req)
-
-    if(!errors.isEmpty()){
-        throw new ApiError(400, "Bad Request", errors.array());
-    }else{
-        next();
-    }
-});
+/** Put after a list of rules. Replies with the first problem, in words the person can act on. */
+export const ValidateRequest = (req: Request, _res: Response, next: NextFunction) => {
+  // Values are left out of the errors so passwords are never echoed back.
+  const errors = validationResult(req).array({ onlyFirstError: true }).map((e) => ({ field: (e as any).path, message: e.msg }));
+  next(errors.length ? new ApiError(400, errors[0].message, errors) : undefined);
+};

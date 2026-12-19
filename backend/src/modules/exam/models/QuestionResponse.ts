@@ -8,6 +8,12 @@ export interface IQuestionResponse extends Document {
   attachments?: any[]; // Array of objects containing uri, name, type
   status: 'not_visited' | 'not_answered' | 'answered' | 'marked_for_review' | 'answered_and_marked_for_review';
   timeSpentSeconds: number;
+  /** Marked by the student to come back to. */
+  flagged: boolean;
+  /** Set when the attempt is marked. For a written answer, by the person who evaluates it. */
+  marksAwarded?: number;
+  feedback?: string;
+  evaluatedBy?: mongoose.Types.ObjectId;
 }
 
 const QuestionResponseSchema: Schema = new Schema({
@@ -21,7 +27,11 @@ const QuestionResponseSchema: Schema = new Schema({
       enum: ['not_visited', 'not_answered', 'answered', 'marked_for_review', 'answered_and_marked_for_review'],
       default: 'not_visited'
   },
-  timeSpentSeconds: { type: Number, default: 0 }
+  timeSpentSeconds: { type: Number, default: 0 },
+  flagged: { type: Boolean, default: false },
+  marksAwarded: { type: Number },
+  feedback: { type: String },
+  evaluatedBy: { type: Schema.Types.ObjectId, ref: 'User' }
 }, { timestamps: true });
 
 // Ensure one response per question per attempt

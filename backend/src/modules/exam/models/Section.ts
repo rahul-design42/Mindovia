@@ -16,10 +16,10 @@ export interface ISection extends Document {
 
 const SectionSchema: Schema = new Schema({
   examId: { type: Schema.Types.ObjectId, ref: 'Exam', required: true },
-  sectionId: { type: String, required: true },
+  sectionId: { type: String, default: () => new mongoose.Types.ObjectId().toString() },
   title: { type: String, required: true },
   description: { type: String },
-  questionType: { type: String, required: true },
+  questionType: { type: String, default: 'MIXED' },
   negativeMarks: { type: Number, default: 0 },
   attemptRule: { type: String, enum: ['ALL', 'AT_LEAST', 'EXACTLY'], default: 'ALL' },
   attemptCount: { type: Number },

@@ -25,7 +25,6 @@ export const startTest = async (id: string, userId: string) => {
 };
 
 export const submitTest = async (id: string, userId: string, answers: any) => {
-    const test = await getTestById(id);
-    // Mocked logic for test submission scoring
-    return { score: 85, total: test.totalQuestions };
+    // This old route never marked answers. Exams are marked by the exam engine in modules/exam.
+    throw new ApiError(501, 'This test cannot be marked here');
 };

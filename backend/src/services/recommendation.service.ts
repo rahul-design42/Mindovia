@@ -33,7 +33,7 @@ export class RecommendationService {
       });
     }
 
-    // Rule 3: Check low accuracy (dummy check for now, can be sophisticated later)
+    // Rule 3: Check low accuracy
     const stats = await LearningActivityService.getDashboardStats(userId);
     if (stats.attemptsCount > 2 && stats.accuracy < 60) {
       recs.push({
@@ -43,18 +43,6 @@ export class RecommendationService {
         message: `Your recent accuracy is ${stats.accuracy}%. Try some topic-wise practice to strengthen weak areas.`,
         action: '/(tabs)/learn/practice',
         priority: 'medium'
-      });
-    }
-
-    // Add a default recommendation if none met
-    if (recs.length === 0) {
-      recs.push({
-        id: 'default',
-        type: 'practice',
-        title: 'Ready for a Mock Test?',
-        message: 'You have been studying well. Challenge yourself with a mock test.',
-        action: '/(tabs)/learn/practice',
-        priority: 'low'
       });
     }
 

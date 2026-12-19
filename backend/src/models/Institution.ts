@@ -15,7 +15,8 @@ export interface IInstitution extends Document {
   state?: string;
   city?: string;
   postalCode?: string;
-  status: 'Active' | 'Pending Approval' | 'Suspended' | 'Closing' | 'Closed' | 'Archived';
+  reviewNote?: string;
+  status: 'Active' | 'Pending Approval' | 'Rejected' | 'Suspended' | 'Closing' | 'Closed' | 'Archived';
   ownerId: mongoose.Types.ObjectId;
   
   studentJoinCode?: string;
@@ -28,6 +29,7 @@ export interface IInstitution extends Document {
   settings?: {
     studentJoining?: 'Auto Approve' | 'Require Approval';
     teacherJoining?: 'Auto Approve' | 'Require Approval';
+    teachersCanInvite?: boolean;
     requiredJoiningFields?: string[];
     allowMultipleClassMembership?: boolean;
     timezone?: string;
@@ -85,6 +87,7 @@ const InstitutionSchema: Schema = new Schema({
   settings: {
     studentJoining: { type: String, enum: ['Auto Approve', 'Require Approval'], default: 'Require Approval' },
     teacherJoining: { type: String, enum: ['Auto Approve', 'Require Approval'], default: 'Require Approval' },
+    teachersCanInvite: { type: Boolean, default: true },
     requiredJoiningFields: [{ type: String }],
     allowMultipleClassMembership: { type: Boolean, default: false },
     timezone: { type: String, default: 'UTC' },
@@ -111,9 +114,10 @@ const InstitutionSchema: Schema = new Schema({
   },
   status: { 
     type: String, 
-    enum: ['Active', 'Pending Approval', 'Suspended', 'Closing', 'Closed', 'Archived'], 
-    default: 'Active' 
+    enum: ['Active', 'Pending Approval', 'Rejected', 'Suspended', 'Closing', 'Closed', 'Archived'], 
+    default: 'Pending Approval' 
   },
+  reviewNote: { type: String },
   closedAt: { type: Date },
   recoveryEndsAt: { type: Date }
 }, { timestamps: true });

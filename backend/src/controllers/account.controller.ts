@@ -4,6 +4,7 @@ import ApiError from '../utils/ApiError';
 import ApiResponse from '../utils/ApiResponse';
 import { AccountService } from '../services/account.service';
 import User from '../models/User';
+import Session from '../models/Session';
 import InstitutionMember from '../models/InstitutionMember';
 import Institution from '../models/Institution';
 import bcrypt from 'bcrypt';
@@ -29,7 +30,8 @@ export const initiateDeletion = asyncHandler(async (req: Request, res: Response)
 
     const result = await AccountService.initiateAccountDeletion(userId, institutionAction);
     
-    // Disconnect sessions in a real environment here
+    // Sign out every other device. This one stays so the person can still restore.
+    await Session.deleteMany({ userId, _id: { $ne: req.sessionId } });
 
     res.status(200).json(new ApiResponse(200, result, 'Account deletion initiated'));
 });

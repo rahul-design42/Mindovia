@@ -165,22 +165,25 @@ Make sure you have the following installed on your machine:
    PORT=5000
    MONGO_URI=mongodb://localhost:27017/mindovia
    JWT_SECRET=your_jwt_secret_key_here
-   GEMINI_API_KEY=your_google_gemini_api_key
+   ENCRYPTION_KEY=64_hex_characters
+   BREVO_API_KEY=your_brevo_api_key
+   MAIL_FROM=an_address_verified_in_brevo
    CLOUDINARY_CLOUD_NAME=your_cloudinary_cloud_name
    CLOUDINARY_API_KEY=your_cloudinary_api_key
    CLOUDINARY_API_SECRET=your_cloudinary_api_secret
    ```
 
-4. (Optional) Seed initial data:
-   ```bash
-   npx ts-node src/seed.ts
-   ```
-
-5. Start the backend development server:
+4. Start the backend development server:
    ```bash
    npm run dev
    ```
    The backend API server will start on `http://localhost:5000`.
+
+   No MongoDB installed? `npm run dev:local` starts the server with its own local
+   database, kept in `backend/.localdb`. Emails are printed in the terminal.
+
+   Other commands: `npm test`, `npm run make-admin -- <email>` (turn an account into
+   the platform admin) and `npm run db:reset` (shows, then clears, the database).
 
 ---
 

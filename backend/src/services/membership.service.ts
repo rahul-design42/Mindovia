@@ -7,8 +7,8 @@ export class MembershipService {
     return await InstitutionMember.find({ userId }).populate('institutionId');
   }
 
-  static async getInstitutionMembers(institutionId: string) {
-    return await InstitutionMember.find({ institutionId }).populate('userId', 'displayName email avatar globalRole');
+  static async getInstitutionMembers(institutionId: string, withEmail = false) {
+    return await InstitutionMember.find({ institutionId, status: 'Active' }).populate('userId', `displayName username avatar${withEmail ? ' email' : ''}`);
   }
 
   static async getMembership(institutionId: string, userId: string) {

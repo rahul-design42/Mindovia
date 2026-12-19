@@ -6,6 +6,10 @@ export interface IUser extends Document {
   username: string;
   email: string;
   password?: string;
+  emailVerified: boolean;
+  /** Set only on a sign-up whose email is not verified yet. MongoDB deletes the account at this time. */
+  verifyBy?: Date;
+  passwordChangedAt?: Date;
   avatar: string;
   globalRole: 'User' | 'Student' | 'Teacher' | 'Institution Admin' | 'Platform Admin';
   streak: number;
@@ -17,6 +21,8 @@ export interface IUser extends Document {
   targetExamination?: string;
   currentStage?: string;
   targetYear?: number;
+  /** Details of the institution to open once the email is verified. Only on an unfinished institution sign-up. */
+  pendingInstitution?: Record<string, any> | null;
   attemptNumber?: string;
   secondaryExam?: string;
   privacySettings: {
@@ -27,6 +33,8 @@ export interface IUser extends Document {
   deletionStatus: 'Active' | 'Pending Deletion' | 'Deleted';
   deletedAt?: Date;
   recoveryEndsAt?: Date;
+  createdAt: Date;
+  updatedAt: Date;
 }
 
 const UserSchema: Schema = new Schema({
@@ -38,8 +46,11 @@ const UserSchema: Schema = new Schema({
     lowercase: true, 
     match: /^[a-z0-9_]{3,30}$/ 
   },
-  email: { type: String, required: true, unique: true },
+  email: { type: String, required: true, unique: true, lowercase: true, trim: true },
   password: { type: String },
+  emailVerified: { type: Boolean, default: false },
+  verifyBy: { type: Date },
+  passwordChangedAt: { type: Date },
   avatar: { type: String },
   globalRole: { 
     type: String, 
@@ -55,6 +66,7 @@ const UserSchema: Schema = new Schema({
   targetExamination: { type: String },
   currentStage: { type: String },
   targetYear: { type: Number },
+  pendingInstitution: { type: Schema.Types.Mixed, select: false },
   attemptNumber: { type: String },
   secondaryExam: { type: String },
   privacySettings: {
@@ -70,5 +82,8 @@ const UserSchema: Schema = new Schema({
   deletedAt: { type: Date },
   recoveryEndsAt: { type: Date }
 }, { timestamps: true });
+
+// Unfinished sign-ups are not kept: MongoDB removes them once verifyBy has passed.
+UserSchema.index({ verifyBy: 1 }, { expireAfterSeconds: 0 });
 
 export default mongoose.model<IUser>('User', UserSchema);

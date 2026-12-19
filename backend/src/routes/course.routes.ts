@@ -8,8 +8,8 @@ router.use(authenticate);
 
 router.get('/', courseController.getCourses);
 router.get('/:id', courseController.getCourseById);
-router.post('/', authorizeRoles('Institution Admin', 'Teacher', 'Platform Admin'), courseController.createCourse);
-router.put('/:id', authorizeRoles('Institution Admin', 'Teacher', 'Platform Admin'), courseController.updateCourse);
-router.delete('/:id', authorizeRoles('Institution Admin', 'Teacher', 'Platform Admin'), courseController.deleteCourse);
+router.post('/', authorizeRoles('Platform Admin'), courseController.createCourse);
+router.put('/:id', authorizeRoles('Platform Admin'), courseController.updateCourse);
+router.delete('/:id', authorizeRoles('Platform Admin'), courseController.deleteCourse);
 
 export default router;

@@ -1,7 +1,12 @@
 import { Request, Response, NextFunction } from 'express';
 import ApiError from '../utils/ApiError';
+import { deleteImageByUrl } from '../utils/cloudinary';
 
 export const errorHandler = (err: any, req: Request, res: Response, next: NextFunction) => {
+    // A picture is stored before the route runs. When the route then refuses, nothing points to it, so remove it.
+    const uploaded = [req.file, ...(Array.isArray(req.files) ? req.files : Object.values(req.files ?? {}).flat())];
+    for (const file of uploaded) if (file?.path) void deleteImageByUrl(file.path);
+
     let statusCode = err.statusCode || 500;
     let message = err.message || 'Internal Server Error';
 
@@ -21,6 +26,12 @@ export const errorHandler = (err: any, req: Request, res: Response, next: NextFu
     if (err.name === 'ValidationError') {
         message = Object.values(err.errors).map((val: any) => val.message).join(', ');
         statusCode = 400;
+    }
+
+    // Uploads: multer's own errors carry no status.
+    if (err.name === 'MulterError') {
+        statusCode = 400;
+        message = err.code === 'LIMIT_FILE_SIZE' ? 'That file is too big.' : 'That file could not be uploaded.';
     }
 
     res.status(statusCode).json({
