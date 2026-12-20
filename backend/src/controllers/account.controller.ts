@@ -4,10 +4,13 @@ import ApiError from '../utils/ApiError';
 import ApiResponse from '../utils/ApiResponse';
 import { AccountService } from '../services/account.service';
 import User from '../models/User';
+import Session from '../models/Session';
 import InstitutionMember from '../models/InstitutionMember';
 import Institution from '../models/Institution';
 import bcrypt from 'bcrypt';
 import { DeletionPolicy } from '../config/deletionPolicy';
+import { LEGAL_VERSION } from '../config/legal';
+import { readBirthDate } from '../utils/age';
 
 export const initiateDeletion = asyncHandler(async (req: Request, res: Response) => {
     const { password, institutionAction } = req.body;
@@ -29,7 +32,8 @@ export const initiateDeletion = asyncHandler(async (req: Request, res: Response)
 
     const result = await AccountService.initiateAccountDeletion(userId, institutionAction);
     
-    // Disconnect sessions in a real environment here
+    // Sign out every other device. This one stays so the person can still restore.
+    await Session.deleteMany({ userId, _id: { $ne: req.sessionId } });
 
     res.status(200).json(new ApiResponse(200, result, 'Account deletion initiated'));
 });
@@ -77,4 +81,15 @@ export const getDeletionInfo = asyncHandler(async (req: Request, res: Response) 
         recoveryDays,
         ownedInstitutions: ownedInstitutions.filter(Boolean)
     }, 'Deletion info fetched'));
+});
+
+/** A student from before dates of birth were asked gives theirs, once. It cannot be changed afterwards. */
+export const setAge = asyncHandler(async (req: Request, res: Response) => {
+    if (!['Student', 'User'].includes(req.user.globalRole)) throw new ApiError(400, 'This is asked of students only');
+    const birthDate = readBirthDate(req.body.birthDate);
+    const done = await User.updateOne({ _id: req.user.id, birthDate: null }, {
+        $set: { birthDate, agreed: { version: LEGAL_VERSION, at: new Date() } }
+    });
+    if (!done.matchedCount) throw new ApiError(400, 'Your date of birth is already saved');
+    res.status(200).json(new ApiResponse(200, await User.findById(req.user.id).select('-password'), 'Saved'));
 });

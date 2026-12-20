@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "199838279417",
+    "project_id": "mindoviaa",
+    "storage_bucket": "mindoviaa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:199838279417:android:6b714398fe83c8005de428",
+        "android_client_info": {
+          "package_name": "com.mindovia.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_AUBvI4yrPTTgGPBL-UZj1terV9Rc3sw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

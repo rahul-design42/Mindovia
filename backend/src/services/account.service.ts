@@ -51,6 +51,7 @@ export class AccountService {
         for (const membership of ownerMemberships) {
           const inst = await Institution.findById(membership.institutionId);
           if (inst) {
+            if (inst.status !== 'Active') continue;
             inst.status = 'Closing';
             inst.closedAt = new Date();
             const instRecoveryDays = DeletionPolicy.institutionClosureRecoveryDays;
@@ -92,25 +93,12 @@ export class AccountService {
     user.avatar = ''; // Remove avatar visually
     user.preferences = updatedPreferences;
 
-    if (recoveryDays === 0) {
-      user.deletionStatus = 'Deleted';
-      // In a real app we might completely drop the row or just permanently scrub here
-      user.displayName = 'Deleted Student';
-      user.username = `deleted_${Date.now()}`;
-      user.email = `deleted_${Date.now()}@mindovia.local`;
-      user.password = '';
-    } else {
-      user.deletionStatus = 'Pending Deletion';
-      const recoveryEndsAt = new Date();
-      recoveryEndsAt.setDate(recoveryEndsAt.getDate() + recoveryDays);
-      user.recoveryEndsAt = recoveryEndsAt;
-    }
+    user.deletionStatus = 'Pending Deletion';
+    const recoveryEndsAt = new Date();
+    recoveryEndsAt.setDate(recoveryEndsAt.getDate() + recoveryDays);
+    user.recoveryEndsAt = recoveryEndsAt;
 
     await user.save();
-
-    if (recoveryDays === 0) {
-      return { message: 'Account has been permanently deleted.', recoveryEndsAt: null };
-    }
 
     return {
       message: `Account scheduled for deletion. You have ${recoveryDays} days to recover it.`,
@@ -135,8 +123,8 @@ export class AccountService {
     user.avatar = originalAvatar;
 
     if (user.preferences) {
-      delete user.preferences.originalDisplayName;
-      delete user.preferences.originalAvatar;
+      const { originalDisplayName, originalAvatar: _avatar, ...rest } = user.preferences;
+      user.preferences = rest;
     }
 
     await user.save();

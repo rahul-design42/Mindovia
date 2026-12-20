@@ -1,48 +1,34 @@
 import { Request, Response, NextFunction } from 'express';
-import jwt from 'jsonwebtoken';
-import { config } from '../config/env';
 import ApiError from '../utils/ApiError';
 import asyncHandler from '../utils/asyncHandler';
-import User from '../models/User';
-
-interface JwtPayload {
-    userId?: string;
-    id?: string;
-    role?: string;
-}
+import { userFromToken } from '../services/auth.service';
 
 declare global {
     namespace Express {
         interface Request {
             user?: any;
+            sessionId?: string;
         }
     }
 }
 
+// While an account waits for deletion it can only be looked at, restored or signed out.
+const PENDING_DELETION_PATHS = ['/api/account', '/api/auth/logout', '/api/users/profile'];
+
 export const authenticate = asyncHandler(async (req: Request, res: Response, next: NextFunction) => {
-    let token;
-    if (req.headers.authorization && req.headers.authorization.startsWith('Bearer')) {
-        token = req.headers.authorization.split(' ')[1];
+    const [scheme, token] = (req.headers.authorization || '').split(' ');
+    const found = scheme === 'Bearer' && token ? await userFromToken(token) : null;
+    if (!found) throw new ApiError(401, 'Please sign in again.');
+
+    if (found.user.deletionStatus === 'Pending Deletion') {
+        const path = req.originalUrl.split('?')[0];
+        const allowed = PENDING_DELETION_PATHS.some((p) => path === p || path.startsWith(`${p}/`));
+        if (!allowed) throw new ApiError(403, 'This account is waiting to be deleted. Restore it to continue.');
     }
 
-    if (!token) {
-        throw new ApiError(401, 'Not authorized, no token provided');
-    }
-
-    try {
-        const decoded = jwt.verify(token, config.JWT_SECRET) as JwtPayload;
-        const userId = decoded.userId || decoded.id;
-        const user = await User.findById(userId).select('-password');
-        
-        if (!user) {
-            throw new ApiError(401, 'Not authorized, user not found');
-        }
-
-        req.user = user;
-        next();
-    } catch (error) {
-        throw new ApiError(401, 'Not authorized, token failed');
-    }
+    req.user = found.user;
+    req.sessionId = found.sessionId;
+    next();
 });
 
 export const authorizeRoles = (...roles: string[]) => {

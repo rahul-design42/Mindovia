@@ -1,39 +1,47 @@
 import axios from 'axios';
-import * as SecureStore from 'expo-secure-store';
+
+import { storage } from './storage';
 
 export const API_URL = process.env.EXPO_PUBLIC_API_URL || 'https://mindovia.onrender.com/api';
+/** The server's own address, where the public pages (privacy, terms) live. */
+export const SITE = API_URL.replace(/\/api\/?$/, '');
 
-const api = axios.create({
-  baseURL: API_URL,
-  timeout: 15000,
-  headers: {
-    'Content-Type': 'application/json',
-  },
+// The free server sleeps when nobody uses it and can take close to a minute to wake.
+const api = axios.create({ baseURL: API_URL, timeout: 70000, headers: { 'Content-Type': 'application/json' } });
+
+api.interceptors.request.use(async (config) => {
+  const token = await storage.get('token');
+  if (token) config.headers.Authorization = `Bearer ${token}`;
+  return config;
 });
 
-api.interceptors.request.use(
-  async (config) => {
-    const token = await SecureStore.getItemAsync('token');
-    if (token) {
-      config.headers.Authorization = `Bearer ${token}`;
-    }
-    return config;
-  },
-  (error) => {
-    return Promise.reject(error);
-  }
-);
+// AuthContext registers a handler, so that a session ended elsewhere also signs this device out.
+let onUnauthorized: (() => void) | null = null;
+export const setUnauthorizedHandler = (handler: (() => void) | null) => {
+  onUnauthorized = handler;
+};
+
+let onMaintenance: (() => void) | null = null;
+/** Called when the server answers that the app is closed for maintenance. */
+export const setMaintenanceHandler = (handler: (() => void) | null) => {
+  onMaintenance = handler;
+};
 
 api.interceptors.response.use(
   (response) => response,
   async (error) => {
-    if (error.response?.status === 401) {
-      // Handle unauthorized (e.g., dispatch logout event or clear storage)
-      await SecureStore.deleteItemAsync('token');
-      await SecureStore.deleteItemAsync('user');
-    }
+    // Only when this same session was refused: a wrong password on the sign-in screen is also a 401.
+    const sent = String(error.config?.headers?.Authorization ?? '').replace('Bearer ', '');
+    if (error.response?.status === 401 && sent && sent === (await storage.get('token'))) onUnauthorized?.();
+    // The app was closed for maintenance while it was open.
+    if (error.response?.status === 503 && error.response.data?.maintenance) onMaintenance?.();
     return Promise.reject(error);
-  }
+  },
 );
+
+/** A message that can be shown to the person. */
+export const errorText = (error: any): string =>
+  error?.response?.data?.message ||
+  (error?.response ? 'Something went wrong. Please try again.' : 'Cannot reach Mindovia. Check your internet and try again.');
 
 export default api;

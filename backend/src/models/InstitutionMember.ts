@@ -5,6 +5,8 @@ export interface IInstitutionMember extends Document {
   userId: mongoose.Types.ObjectId;
   role: 'Owner' | 'Institution Admin' | 'Teacher' | 'Student';
   status: 'Active' | 'Pending' | 'Suspended' | 'Removed';
+  /** A role the institution made (Institution.roles), for a teacher. Empty: the plain role above. */
+  roleId?: mongoose.Types.ObjectId;
   joinedAt: Date;
   invitedBy?: mongoose.Types.ObjectId;
   permissions?: Record<string, boolean>;
@@ -25,6 +27,7 @@ const InstitutionMemberSchema: Schema = new Schema({
     enum: ['Active', 'Pending', 'Suspended', 'Removed'],
     default: 'Active'
   },
+  roleId: { type: Schema.Types.ObjectId },
   joinedAt: { type: Date, default: Date.now },
   invitedBy: { type: Schema.Types.ObjectId, ref: 'User' },
   permissions: { type: Object }
@@ -32,5 +35,7 @@ const InstitutionMemberSchema: Schema = new Schema({
 
 // A user can only have one membership per institution
 InstitutionMemberSchema.index({ institutionId: 1, userId: 1 }, { unique: true });
+
+InstitutionMemberSchema.index({ userId: 1, status: 1 });
 
 export default mongoose.models.InstitutionMember || mongoose.model<IInstitutionMember>('InstitutionMember', InstitutionMemberSchema);

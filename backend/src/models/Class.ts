@@ -7,9 +7,16 @@ export interface IClass extends Document {
   section?: string;
   inviteLink: string;
   classCode?: string;
+  /**
+   * How a student gets in. closed: staff add them. code: with the class code (which also works for
+   * someone not yet in the institution). open: any student of the institution joins with a tap.
+   */
+  joining: 'closed' | 'code' | 'open';
   institutionId: mongoose.Types.ObjectId;
   teacherId: mongoose.Types.ObjectId;
   students: mongoose.Types.ObjectId[];
+  /** What is taught in the class, each by one teacher. Optional: a class with one teacher needs none. */
+  subjects: mongoose.Types.DocumentArray<{ _id: mongoose.Types.ObjectId; name: string; teacherId: mongoose.Types.ObjectId }>;
   createdAt: Date;
   updatedAt: Date;
 }
@@ -20,10 +27,20 @@ const ClassSchema: Schema = new Schema({
   academicYear: { type: String },
   section: { type: String },
   inviteLink: { type: String, required: true, unique: true },
-  classCode: { type: String },
+  classCode: { type: String, index: true },
+  joining: { type: String, enum: ['closed', 'code', 'open'], default: 'closed' },
   institutionId: { type: Schema.Types.ObjectId, ref: 'Institution', required: true },
   teacherId: { type: Schema.Types.ObjectId, ref: 'User', required: true },
-  students: [{ type: Schema.Types.ObjectId, ref: 'User' }]
+  students: [{ type: Schema.Types.ObjectId, ref: 'User' }],
+  subjects: [{
+    name: { type: String, required: true },
+    teacherId: { type: Schema.Types.ObjectId, ref: 'User', required: true }
+  }]
 }, { timestamps: true });
+
+ClassSchema.index({ institutionId: 1, name: 1 });
+ClassSchema.index({ students: 1 });
+ClassSchema.index({ teacherId: 1 });
+ClassSchema.index({ 'subjects.teacherId': 1 });
 
 export default mongoose.model<IClass>('Class', ClassSchema);

@@ -1,5 +1,5 @@
 export const DeletionPolicy = {
-    studentRecoveryDays: 0,
+    studentRecoveryDays: 7,
     teacherRecoveryDays: 7,
     institutionOwnerRecoveryDays: 30,
     institutionClosureRecoveryDays: 30,

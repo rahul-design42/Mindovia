@@ -13,6 +13,7 @@
     "src/**/*"
   ],
   "exclude": [
+    "src/scripts/devLocal.ts",
     "src/**/*.spec.ts",
     "src/**/*.test.ts",
     "src/**/tests/**"

@@ -106,10 +106,11 @@ Mindovia/
 ├── backend/                  # Node.js & Express TypeScript Backend
 │   ├── src/
 │   │   ├── config/           # Database, Cloudinary & App Configurations
-│   │   ├── controllers/      # Route Controllers (Auth, AI, Exam, Chat, etc.)
-│   │   ├── models/           # Mongoose Data Schemas & Models (45+ Models)
+│   │   ├── controllers/      # Route Controllers (Auth, Institution, Class, etc.)
+│   │   ├── models/           # Mongoose Data Schemas & Models
+│   │   ├── modules/          # Exam Engine, Paper Import, Chat & Admin
 │   │   ├── routes/           # RESTful API Endpoint Definitions
-│   │   ├── services/         # Business Logic, AI, Parsing & SRS Algorithms
+│   │   ├── services/         # Business Logic
 │   │   ├── socket.ts         # Socket.IO Real-Time Handler
 │   │   └── server.ts         # Backend Application Entry Point
 │   ├── package.json
@@ -118,21 +119,15 @@ Mindovia/
 ├── frontend/                 # Expo React Native Cross-Platform Client
 │   ├── src/
 │   │   ├── app/              # Expo Router File-Based Pages & Layouts
-│   │   │   ├── (auth)/       # Authentication & Onboarding Screens
-│   │   │   ├── (tabs)/       # Core Navigation Tabs (Home, Learn, Feed, Profile)
-│   │   │   ├── (admin)/      # Platform Administration Center
-│   │   │   ├── (moderator)/  # Content & Community Moderation Panel
-│   │   │   ├── chat/         # Real-time Chat & Group Messaging Screens
-│   │   │   ├── exam/         # Interactive Test & Exam Simulator Screens
-│   │   │   ├── institution/  # Institutional Dashboard & Batch Management
-│   │   │   └── learning/     # Personal Learning & AI Tutor Screens
-│   │   ├── components/       # Reusable UI Components
-│   │   ├── context/          # Global Context Providers (Auth, Theme)
+│   │   │   └── ui/           # All Screens: auth, home, learn, exam, space, chat, profile, admin
+│   │   ├── ui/               # Reusable UI Components, Theme & Icons
+│   │   ├── context/          # Signed-in User
 │   │   └── services/         # API Service Wrappers & Axios Clients
 │   ├── package.json
 │   └── app.json
 │
-└── docs/                     # Documentation & Parser Specifications
+├── ARCHITECTURE.md           # How the App Works Now & Progress
+└── OLD_CODE_BLUEPRINT.md     # What the Code Before the Redesign Did
 ```
 
 ---
@@ -164,23 +159,29 @@ Make sure you have the following installed on your machine:
    ```env
    PORT=5000
    MONGO_URI=mongodb://localhost:27017/mindovia
+   DB_NAME=mindovia_dev   # needed when MONGO_URI is on the internet, so that the live data is not used
    JWT_SECRET=your_jwt_secret_key_here
-   GEMINI_API_KEY=your_google_gemini_api_key
+   ENCRYPTION_KEY=64_hex_characters
+   BREVO_API_KEY=your_brevo_api_key
+   MAIL_FROM=an_address_verified_in_brevo
    CLOUDINARY_CLOUD_NAME=your_cloudinary_cloud_name
    CLOUDINARY_API_KEY=your_cloudinary_api_key
    CLOUDINARY_API_SECRET=your_cloudinary_api_secret
    ```
 
-4. (Optional) Seed initial data:
-   ```bash
-   npx ts-node src/seed.ts
-   ```
-
-5. Start the backend development server:
+4. Start the backend development server:
    ```bash
    npm run dev
    ```
    The backend API server will start on `http://localhost:5000`.
+
+   No MongoDB installed? `npm run dev:local` starts the server with its own local
+   database, kept in `backend/.localdb`. Emails are printed in the terminal.
+
+   Other commands: `npm test`, `npm run make-admin -- <email>` (turn an account into
+   the platform admin) and `npm run db:reset` (shows, then clears, the database). Both use `DB_NAME`.
+   `npm run db:backup` copies the live database into `backend/backups`, and
+   `npm run db:restore -- <folder> <new name>` puts a copy into a new database.
 
 ---
 
@@ -220,13 +221,12 @@ Make sure you have the following installed on your machine:
 | Endpoint Module | Description |
 | :--- | :--- |
 | `/api/auth` | User registration, login, token verification, and role selection |
-| `/api/ai` | Gemini AI query resolution, tutor response generation, and paper parsing |
-| `/api/tests` & `/api/papers` | Exam paper creation, question fetching, submissions, and scorecard analytics |
-| `/api/personal-learning` | SRS review queue management, personal study plans, and daily goals |
-| `/api/institution` | Institution onboarding, batch assignments, teacher profiles, and calendar |
-| `/api/chat` & `/api/groups` | Real-time direct messaging, group chat channels, and member permissions |
-| `/api/community` | Community post creation, upvoting, commenting, and topic feeds |
-| `/api/import` | CSV/JSON bulk import handler for questions, students, and educators |
+| `/api/exams` | Making, importing, publishing, taking and marking exams |
+| `/api/practice` | Practice, revision, bookmarks and progress |
+| `/api/institutions` & `/api/classes` | Institutions, members, roles, calendar and classes |
+| `/api/materials` & `/api/homework` | Class library and homework |
+| `/api/chat` & `/api/notifications` | Direct and group messages, and the notification bell |
+| `/api/admin` & `/api/reports` | Platform administration and reports |
 
 ---
 

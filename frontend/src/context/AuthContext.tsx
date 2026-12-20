@@ -1,6 +1,7 @@
-import React, { createContext, useContext, useState, useEffect } from 'react';
-import * as SecureStore from 'expo-secure-store';
-import api from '../services/api';
+import React, { createContext, useCallback, useContext, useEffect, useState } from 'react';
+
+import api, { setUnauthorizedHandler } from '../services/api';
+import { storage } from '../services/storage';
 import { User } from '../types';
 
 interface AuthContextData {
@@ -19,90 +20,68 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   const [token, setToken] = useState<string | null>(null);
   const [loading, setLoading] = useState(true);
 
+  const clear = useCallback(async () => {
+    setUser(null);
+    setToken(null);
+    await storage.remove('token');
+    await storage.remove('user');
+  }, []);
+
+  // Moving to the right screen is done by the guard in app/_layout.tsx, not here.
   useEffect(() => {
-    async function loadStorageData() {
+    setUnauthorizedHandler(() => void clear());
+    return () => setUnauthorizedHandler(null);
+  }, [clear]);
+
+  useEffect(() => {
+    (async () => {
       try {
-        const getWithTimeout = (key: string) =>
-          Promise.race([
-            SecureStore.getItemAsync(key),
-            new Promise<null>((resolve) => setTimeout(() => resolve(null), 1000)),
-          ]);
-
-        const storedToken = await getWithTimeout('token');
-        const storedUser = await getWithTimeout('user');
-
-        if (storedToken && storedUser) {
-          setToken(storedToken);
-          try {
-            setUser(JSON.parse(storedUser));
-          } catch (e) {
-            console.error('Invalid JSON stored user', e);
-          }
-          
-          // Non-blocking background sync of user profile
-          api.get('/users/profile')
+        const savedToken = await storage.get('token');
+        const savedUser = await storage.get('user');
+        if (savedToken && savedUser) {
+          setUser(JSON.parse(savedUser));
+          setToken(savedToken);
+          // Show the saved copy at once and refresh it in the background.
+          api
+            .get('/users/profile')
             .then(async (res) => {
-              if (res.data?.data) {
-                const latestUser = res.data.data;
-                setUser(latestUser);
-                await SecureStore.setItemAsync('user', JSON.stringify(latestUser));
-              }
+              if ((await storage.get('token')) !== savedToken) return;
+              setUser(res.data.data);
+              await storage.set('user', JSON.stringify(res.data.data));
             })
-            .catch((err) => {
-              console.error('Failed to sync user profile in background:', err);
-            });
+            .catch(() => {});
         }
       } catch (error) {
-        console.error('Failed to load auth state:', error);
+        console.error('Could not read the saved sign-in:', error);
       } finally {
         setLoading(false);
       }
-    }
-
-    loadStorageData();
+    })();
   }, []);
 
   const signIn = async (userData: User, userToken: string) => {
-    try {
-      await SecureStore.setItemAsync('token', userToken);
-      await SecureStore.setItemAsync('user', JSON.stringify(userData));
-      setToken(userToken);
-      setUser(userData);
-    } catch (error) {
-      console.error('Error saving auth data', error);
-    }
+    await storage.set('token', userToken);
+    await storage.set('user', JSON.stringify(userData));
+    setToken(userToken);
+    setUser(userData);
   };
 
   const signOut = async () => {
-    try {
-      await SecureStore.deleteItemAsync('token');
-      await SecureStore.deleteItemAsync('user');
-      setToken(null);
-      setUser(null);
-    } catch (error) {
-      console.error('Error signing out', error);
-    }
+    // Ends the session on the server too. If there is no internet, still sign out here.
+    await Promise.race([api.post('/auth/logout').catch(() => {}), new Promise((r) => setTimeout(r, 3000))]);
+    await clear();
   };
 
-  const updateUser = (updatedUser: Partial<User>) => {
-    if (user) {
-      const newUser = { ...user, ...updatedUser };
-      setUser(newUser);
-      SecureStore.setItemAsync('user', JSON.stringify(newUser));
-    }
+  const updateUser = (changes: Partial<User>) => {
+    if (!user) return;
+    const next = { ...user, ...changes };
+    setUser(next);
+    void storage.set('user', JSON.stringify(next));
   };
 
-  return (
-    <AuthContext.Provider value={{ user, token, loading, signIn, signOut, updateUser }}>
-      {children}
-    </AuthContext.Provider>
-  );
+  return <AuthContext.Provider value={{ user, token, loading, signIn, signOut, updateUser }}>{children}</AuthContext.Provider>;
 };
 
 export function useAuth() {
-  const context = useContext(AuthContext);
-  if (!context) {
-    throw new Error('useAuth must be used within an AuthProvider');
-  }
-  return context;
+  return useContext(AuthContext);
 }
