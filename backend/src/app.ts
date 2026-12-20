@@ -1,9 +1,9 @@
 import express from 'express';
 import cors from 'cors';
 import helmet from 'helmet';
-import rateLimit from 'express-rate-limit';
 import routes from './routes';
 import { errorHandler } from './middlewares/error.middleware';
+import { examLimit, generalLimit, signInLimit } from './middlewares/limits.middleware';
 import { maintenanceGate } from './routes/admin.routes';
 import pages from './routes/pages';
 
@@ -24,13 +24,13 @@ app.use(cors({
     origin: allowedOrigins && allowedOrigins.length > 0 ? allowedOrigins : '*',
 }));
 
-app.use(express.json({ limit: '50mb' }));
-app.use(express.urlencoded({ extended: true, limit: '50mb' }));
+// Counted before the body is read, so a flood costs nothing to refuse.
+app.use('/api', generalLimit, examLimit);
+app.use('/api/auth', signInLimit);
 
-// Global API rate limit, plus a much stricter one on auth endpoints to blunt
-// brute-force/credential-stuffing and signup spam.
-app.use('/api', rateLimit({ windowMs: 15 * 60 * 1000, max: 500, standardHeaders: true, legacyHeaders: false }));
-app.use('/api/auth', rateLimit({ windowMs: 15 * 60 * 1000, max: 100, standardHeaders: true, legacyHeaders: false, message: { success: false, message: 'Too many tries. Please wait 15 minutes.' } }));
+// The largest thing sent as JSON is a question with a long model answer. Files go another way (multer, with limits of their own).
+app.use(express.json({ limit: '200kb' }));
+app.use(express.urlencoded({ extended: false, limit: '20kb' }));
 
 // Lightweight health check for uptime monitors (e.g. Render, UptimeRobot).
 // Kept outside /api so it isn't subject to the API rate limiter.

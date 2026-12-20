@@ -37,7 +37,7 @@ const open = async (id: string, userId: string) => {
     const admin = can('classes.all');
     const manages = admin || (member.role !== 'Student' && same(cls.teacherId, userId));
     if (member.role === 'Student' && !cls.students.some((s) => same(s, userId))) throw new ApiError(403, 'You are not in this class');
-    return { cls, admin, manages, member };
+    return { cls, admin, manages, member, can };
 };
 const mustManage = async (id: string, userId: string) => {
     const found = await open(id, userId);
@@ -87,7 +87,7 @@ export const getClasses = asyncHandler(async (req: Request, res: Response) => {
 });
 
 export const getClassById = asyncHandler(async (req: Request, res: Response) => {
-    const { cls, admin, manages, member } = await open(req.params.id, req.user.id);
+    const { cls, admin, manages, member, can } = await open(req.params.id, req.user.id);
     if (manages && !cls.classCode) {
         cls.classCode = await InstitutionService.generateUniqueJoinCode('S');
         await cls.save();
@@ -104,7 +104,7 @@ export const getClassById = asyncHandler(async (req: Request, res: Response) => 
         joining: c.joining ?? 'closed', classCode: manages ? c.classCode : undefined,
         // A student may walk out of a class they could walk into.
         canLeave: member.role === 'Student' && (c.joining ?? 'closed') !== 'closed',
-        manages, admin
+        manages, admin, attendance: member.role !== 'Student' && (manages || can('attendance.manage') || c.subjects.some((s: any) => same(s.teacherId?._id, req.user.id)))
     }, 'Class fetched'));
 });
 

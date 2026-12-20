@@ -76,30 +76,15 @@ The initial focus is Indian competitive exams, starting with UPSC. Papers may be
 - **Realtime:** Socket.IO
 - **Files:** Cloudinary
 - **Chat storage:** AES-256-GCM encryption using a server-held key; this is not end-to-end encryption
-- **AI:** Google Gemini code exists but is not connected to any feature
+- **AI:** none
 
 ## 6. Code map
 
-```text
-frontend/src/app/               Screens (file-based routing)
-frontend/src/components/        Shared UI, dashboards, QuestionRenderer
-frontend/src/context/           Auth and exam editor state
-frontend/src/services/api.ts    API client
-backend/src/routes/             Routes, mounted under /api
-backend/src/controllers/        Request handlers
-backend/src/services/           Business logic
-backend/src/models/             General MongoDB models
-backend/src/modules/exam/       Exams, attempts, evaluation and parsers
-backend/src/socket.ts           Realtime events
-```
+See `ARCHITECTURE.md`, sections 3 and 4. The code from before the redesign was removed on 20 December 2026; `OLD_CODE_BLUEPRINT.md` describes it.
 
 **Important details**
 - Use `globalRole` on the user. There is no `role` field on the User model.
-- The main exam API is under `/api/upsc`, despite also serving general exams.
-- `/api/tests` is an older system with mocked scoring. Do not build on it.
-- Main exam models: `Exam`, `Section`, `Subsection`, `Question`, `ExamAttempt`, `QuestionResponse`, `ExamResult`.
-- Question types: `SINGLE_CORRECT`, `MULTIPLE_CORRECT`, `DESCRIPTIVE`. Objective questions currently support options A to D.
-- A separate parser in `modules/exam/parser` (`ParserPipeline`) is not connected to the app. The live import uses `examParser.controller.ts`.
+- Question types: `SINGLE_CORRECT`, `MULTIPLE_CORRECT`, `DESCRIPTIVE`.
 
 ## 7. Current priority: the question paper parser
 

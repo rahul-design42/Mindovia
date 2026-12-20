@@ -20,6 +20,12 @@ export interface IExam extends Document {
   /** Taken down by a platform admin: nobody but its owner sees it, and it cannot be taken. */
   blocked?: boolean;
   blockedReason?: string;
+  /** Grows each time the answer key is corrected, so that marking under way notices. */
+  keyVersion?: number;
+  /** Set while its attempts are being marked again. */
+  remarking?: boolean;
+  /** Students were told that the results set for a time are out. */
+  resultsTold?: boolean;
   scheduledAt?: Date; // Keep for backward compatibility, prefer publishSettings
   publishSettings?: {
     startAt: Date;
@@ -38,6 +44,7 @@ export interface IExam extends Document {
   randomization?: {
     sectionOrder: 'fixed' | 'random';
     questionOrder: 'fixed' | 'random';
+    optionOrder?: 'fixed' | 'random';
   };
   createdAt: Date;
   updatedAt: Date;
@@ -62,6 +69,9 @@ const ExamSchema: Schema = new Schema({
   ownerId: { type: Schema.Types.ObjectId, ref: 'User' },
   blocked: { type: Boolean, default: false },
   blockedReason: { type: String },
+  keyVersion: { type: Number, default: 0 },
+  remarking: { type: Boolean },
+  resultsTold: { type: Boolean },
   scheduledAt: { type: Date },
   publishSettings: {
     startAt: { type: Date },
@@ -77,8 +87,15 @@ const ExamSchema: Schema = new Schema({
   },
   randomization: {
     sectionOrder: { type: String, enum: ['fixed', 'random'], default: 'fixed' },
-    questionOrder: { type: String, enum: ['fixed', 'random'], default: 'fixed' }
+    questionOrder: { type: String, enum: ['fixed', 'random'], default: 'fixed' },
+    optionOrder: { type: String, enum: ['fixed', 'random'], default: 'fixed' }
   }
 }, { timestamps: true });
+
+ExamSchema.index({ ownerId: 1, updatedAt: -1 });
+ExamSchema.index({ institutionId: 1, status: 1, createdAt: -1 });
+ExamSchema.index({ status: 1, createdAt: -1 });
+ExamSchema.index({ remarking: 1 }, { sparse: true });
+ExamSchema.index({ 'publishSettings.resultVisibility': 1, 'publishSettings.resultsAt': 1 });
 
 export default mongoose.models.Exam || mongoose.model<IExam>('Exam', ExamSchema);

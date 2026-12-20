@@ -29,6 +29,10 @@ export interface IConversation extends Document {
    */
   status: 'open' | 'request';
   requestedBy?: mongoose.Types.ObjectId;
+  /** The other person accepted a request. Without this, an open chat lasts only as long as the two share an institution. */
+  accepted?: boolean;
+  /** A chat that closed and was asked for again: the request counts from after this message. */
+  requestSeq?: number;
   // Group only.
   name: string;
   description: string;
@@ -56,6 +60,8 @@ const ConversationSchema: Schema = new Schema({
   pair: { type: String },
   status: { type: String, enum: ['open', 'request'], default: 'open' },
   requestedBy: { type: Schema.Types.ObjectId, ref: 'User' },
+  accepted: { type: Boolean },
+  requestSeq: { type: Number },
   name: { type: String, default: '' },
   description: { type: String, default: '' },
   avatar: { type: String, default: '' },

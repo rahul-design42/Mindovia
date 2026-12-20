@@ -32,4 +32,10 @@ const InstitutionJoinRequestSchema: Schema = new Schema({
   }]
 }, { timestamps: true });
 
+// One open request per person and institution, however often the button is pressed.
+InstitutionJoinRequestSchema.index({ user: 1, institution: 1 }, { unique: true, partialFilterExpression: { status: 'Pending' } });
+InstitutionJoinRequestSchema.index({ user: 1, status: 1 });
+InstitutionJoinRequestSchema.index({ institution: 1, status: 1, createdAt: 1 });
+InstitutionJoinRequestSchema.index({ 'consents.institution': 1, status: 1 });
+
 export default mongoose.models.InstitutionJoinRequest || mongoose.model<IInstitutionJoinRequest>('InstitutionJoinRequest', InstitutionJoinRequestSchema);

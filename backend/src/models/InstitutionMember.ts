@@ -36,4 +36,6 @@ const InstitutionMemberSchema: Schema = new Schema({
 // A user can only have one membership per institution
 InstitutionMemberSchema.index({ institutionId: 1, userId: 1 }, { unique: true });
 
+InstitutionMemberSchema.index({ userId: 1, status: 1 });
+
 export default mongoose.models.InstitutionMember || mongoose.model<IInstitutionMember>('InstitutionMember', InstitutionMemberSchema);

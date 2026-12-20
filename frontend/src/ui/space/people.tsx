@@ -5,6 +5,7 @@ import { day, Note, TINTS, useAction, useLoad, Waiting } from '@/ui/data';
 import { Button, Card, Col, Field, go, Row, T, Tabs } from '@/ui/kit';
 import { Avatar } from '@/ui/pictures';
 import { c } from '@/ui/theme';
+import { Grid } from '@/ui/wide';
 
 import { can, Heading, PeopleGrid, Quiet, type Space } from './shared';
 
@@ -69,42 +70,44 @@ export function People({ space, onChange }: { space: Space; onChange: () => void
     <>
       <Note bad text={error} />
       {requests.data?.length ? <Heading title={`Requests ${requests.data.length}`} /> : null}
-      {requests.data?.map((r, i) => (
-        <Card key={r._id} pad={[12, 14]} lift={4} gap={10}>
-          <Row gap={12}>
-            <Avatar uri={r.user?.avatar} name={r.user?.displayName ?? '?'} size={44} bg={TINTS[i % TINTS.length]} />
-            <Col flex>
-              <T size={17} w={700} lines={1}>
-                {r.user?.displayName ?? 'Deleted account'}
+      <Grid min={400}>
+        {requests.data?.map((r, i) => (
+          <Card key={r._id} pad={[12, 14]} lift={4} gap={10}>
+            <Row gap={12}>
+              <Avatar uri={r.user?.avatar} name={r.user?.displayName ?? '?'} size={44} bg={TINTS[i % TINTS.length]} />
+              <Col flex>
+                <T size={17} w={700} lines={1}>
+                  {r.user?.displayName ?? 'Deleted account'}
+                </T>
+                <T size={14} lh={18} w={600} color={c.soft} lines={2}>
+                  {r.kind === 'consent'
+                    ? `Teaches here · asked to also teach at ${r.elsewhere}`
+                    : `Wants to join as a ${r.role.toLowerCase()}${r.className ? `, in ${r.className}` : ''} · ${day(r.createdAt)}`}
+                </T>
+              </Col>
+            </Row>
+            {r.waitingFor.length ? (
+              <T size={14} lh={19} w={600} color={c.soft}>
+                {`${r.answered ? 'You approved. Waiting for' : 'Also needs a yes from'} ${r.waitingFor.join(', ')}`}
               </T>
-              <T size={14} lh={18} w={600} color={c.soft} lines={2}>
-                {r.kind === 'consent'
-                  ? `Teaches here · asked to also teach at ${r.elsewhere}`
-                  : `Wants to join as a ${r.role.toLowerCase()}${r.className ? `, in ${r.className}` : ''} · ${day(r.createdAt)}`}
-              </T>
-            </Col>
-          </Row>
-          {r.waitingFor.length ? (
-            <T size={14} lh={19} w={600} color={c.soft}>
-              {`${r.answered ? 'You approved. Waiting for' : 'Also needs a yes from'} ${r.waitingFor.join(', ')}`}
-            </T>
-          ) : null}
-          <Row gap={10}>
-            <Button title="Decline" height={42} flex off={busy} onPress={() => answer(r, 'reject')} />
-            {r.answered ? null : (
-              <Button
-                title={r.kind === 'consent' ? 'Allow' : 'Approve'}
-                icon="check"
-                bg={c.green}
-                height={42}
-                flex
-                off={busy || !r.user}
-                onPress={() => answer(r, 'approve')}
-              />
-            )}
-          </Row>
-        </Card>
-      ))}
+            ) : null}
+            <Row gap={10}>
+              <Button title="Decline" height={42} flex off={busy} onPress={() => answer(r, 'reject')} />
+              {r.answered ? null : (
+                <Button
+                  title={r.kind === 'consent' ? 'Allow' : 'Approve'}
+                  icon="check"
+                  bg={c.green}
+                  height={42}
+                  flex
+                  off={busy || !r.user}
+                  onPress={() => answer(r, 'approve')}
+                />
+              )}
+            </Row>
+          </Card>
+        ))}
+      </Grid>
       <Tabs items={['Students', 'Teachers', 'Others'].map((name, g) => `${name} ${groups[g].length}`)} onChange={setTab} />
       {groups[tab].length > MANY ? (
         <Field icon="search" placeholder="Search people" value={search} onChangeText={setSearch} autoCapitalize="none" />

@@ -4,47 +4,13 @@ import Class from '../models/Class';
 import User from '../models/User';
 import Subject from '../models/Subject';
 import Resource from '../models/Resource';
-import mongoose from 'mongoose';
 import InstitutionMember from '../models/InstitutionMember';
-import { institutionFor, ALL, permissionsOf, titleOf } from '../utils/membership';
+import { institutionFor, ALL, SHUT, permissionsOf, titleOf } from '../utils/membership';
 import InstitutionJoinRequest from '../models/InstitutionJoinRequest';
 import { MembershipApprovalService } from '../services/membership-approval.service';
+import { AttendanceService } from '../services/attendance.service';
+import { FeesService } from '../services/fees.service';
 import { homeworkCounts } from './teaching.controller';
-
-export const getLearningSpaces = async (req: Request, res: Response) => {
-  try {
-    const user = req.user as any;
-    if (!user) return res.status(401).json({ message: 'Unauthorized' });
-
-    let institutions: any[] = [];
-    const personalSpace = {
-      _id: 'personal',
-      name: 'Personal Learning',
-      type: 'Personal',
-      description: 'Your private workspace for self-study and practice.',
-      logo: null
-    };
-
-    if (user.globalRole === 'Platform Admin') {
-      institutions = (await Institution.find()).map((i: any) => institutionFor(i));
-    } else {
-      const memberships = await InstitutionMember.find({ userId: user._id, status: 'Active' }).populate('institutionId');
-      
-      // Also map memberships to append the user's specific role for that institution
-      institutions = memberships
-        .filter(m => m.institutionId !== null)
-        .map(m => ({ ...institutionFor(m.institutionId, permissionsOf(m.institutionId, m)), myRole: m.role }));
-    }
-
-    res.json({
-      success: true,
-      data: [personalSpace, ...institutions]
-    });
-  } catch (error: any) {
-    console.error('Error fetching learning spaces:', error);
-    res.status(500).json({ success: false, message: 'Server error fetching learning spaces' });
-  }
-};
 
 export const getLearningSpaceDetails = async (req: Request, res: Response) => {
   try {
@@ -90,8 +56,12 @@ export const getLearningSpaceDetails = async (req: Request, res: Response) => {
         myTitle: member ? titleOf(institution, member) : null,
         myPermissions: permissions,
         // For those who answer them: how many join requests are waiting.
-        ...(await homeworkCounts(id, req.user.id, member?.role)),
-        waiting: permissions.includes('requests') ? await InstitutionJoinRequest.countDocuments(MembershipApprovalService.needsAnswer(id)) : 0,
+        ...(SHUT.includes(institution.status) ? {} : {
+          ...(await homeworkCounts(id, req.user.id, member?.role)),
+          ...(await AttendanceService.tile(institution, member, req.user.id, permissions)),
+          ...(await FeesService.tile(institution._id, member, req.user.id, permissions))
+        }),
+        waiting: !SHUT.includes(institution.status) && permissions.includes('requests') ? await InstitutionJoinRequest.countDocuments(MembershipApprovalService.needsAnswer(id)) : 0,
         stats: {
           students: studentsCount,
           teachers: teachersCount,
@@ -107,36 +77,3 @@ export const getLearningSpaceDetails = async (req: Request, res: Response) => {
   }
 };
 
-import ExamResult from '../modules/exam/models/ExamResult';
-
-export const getPersonalStats = async (req: Request, res: Response) => {
-  try {
-    const userId = req.user.id;
-    const results = await ExamResult.find({ userId, published: true });
-    
-    let totalScore = 0;
-    let maxPossibleScore = 0; // In reality this requires the exam, but approximating based on results for now
-    let totalTimeTakenSeconds = 0;
-    
-    results.forEach(r => {
-      totalScore += r.totalScore;
-      maxPossibleScore += (r.correctCount + r.incorrectCount + r.skippedCount); // Simplification, max score usually 1 per q
-      totalTimeTakenSeconds += r.timeTakenSeconds || 0;
-    });
-
-    const averageScore = maxPossibleScore > 0 ? Math.round((totalScore / maxPossibleScore) * 100) : 0;
-    const hoursStudied = Math.round(totalTimeTakenSeconds / 3600);
-
-    res.json({
-      success: true,
-      data: {
-        testsAttempted: results.length,
-        averageScore,
-        hoursStudied
-      }
-    });
-  } catch (error: any) {
-    console.error('Error fetching personal stats:', error);
-    res.status(500).json({ success: false, message: 'Server error fetching personal stats' });
-  }
-};

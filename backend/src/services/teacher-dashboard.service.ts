@@ -7,6 +7,7 @@ import Announcement from '../models/Announcement';
 import InstitutionActivity from '../models/InstitutionActivity';
 
 import InstitutionMember from '../models/InstitutionMember';
+import { myInstitutionIds } from '../utils/membership';
 
 export class TeacherDashboardService {
   static async getDashboardData(userId: string) {
@@ -15,10 +16,11 @@ export class TeacherDashboardService {
 
     const teacherId = user._id;
     const memberships = await InstitutionMember.find({ userId, role: 'Teacher', status: 'Active' });
-    const institutionIds = memberships.map(m => m.institutionId);
+    const open = (await myInstitutionIds(userId)).map(String);
+    const institutionIds = memberships.map(m => m.institutionId).filter((i) => open.includes(String(i)));
 
     // Fetch teacher's classes
-    const classes = await Class.find({ teacherId });
+    const classes = await Class.find({ teacherId, institutionId: { $in: open } });
     const classIds = classes.map(c => c._id);
     
     // Total Students across all classes (unique)
@@ -66,7 +68,7 @@ export class TeacherDashboardService {
     const announcements = await Announcement.find({ 
       $or: [
         { institutionId: { $in: institutionIds } },
-        { authorId: teacherId }
+        { authorId: teacherId, institutionId: { $in: open } }
       ]
     }).sort({ createdAt: -1 }).limit(3).populate('authorId', 'displayName');
 

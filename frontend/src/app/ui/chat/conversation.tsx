@@ -8,7 +8,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useAuth } from '@/context/AuthContext';
 import api, { errorText } from '@/services/api';
 import { type ChatDetail, clock, dayName, EDIT_MS, Face, lastSeen, type Message, type Receipt, tickOf, Ticks, UNSEND_MS } from '@/ui/chat';
-import { Note, useAction, useLoad, Waiting } from '@/ui/data';
+import { Note, useAction, useFresh, useLoad, Waiting } from '@/ui/data';
 import { Confirm, Menu } from '@/ui/dialog';
 import { FileRow, openLink, pickFile, type PickedFile, sendForm } from '@/ui/files';
 import { Icon } from '@/ui/icons';
@@ -16,6 +16,7 @@ import { useKeyboardOpen } from '@/ui/keyboard';
 import { back, Button, Col, go, IconButton, Row, Screen, T } from '@/ui/kit';
 import { useLive, useLiveLink } from '@/ui/live';
 import { c, font } from '@/ui/theme';
+import { mark, RightClick, useWide } from '@/ui/wide';
 
 const PAGE = 40;
 const MOST_FILES = 5;
@@ -30,6 +31,12 @@ type Draft = { text: string; files: PickedFile[]; replyTo: Message | null };
 /** Design 46: one chat or group. Messages arrive live; what is written here is saved by the server and then shown to everyone. */
 export default function ConversationScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
+  // Another chat is another screen: nothing of the last one stays.
+  return <Conversation key={id} id={id} />;
+}
+
+function Conversation({ id }: { id: string }) {
+  const wide = useWide();
   const me = useAuth().user?._id ?? '';
   const detail = useLoad<ChatDetail>(`/chat/conversations/${id}`);
   const { send: emit, reconnects } = useLiveLink();
@@ -79,6 +86,7 @@ export default function ConversationScreen() {
   useEffect(() => {
     void load();
   }, [load]);
+  useFresh(load);
   // The connection came back: fetch what was missed.
   useEffect(() => {
     if (reconnects) {
@@ -182,11 +190,11 @@ export default function ConversationScreen() {
       const path = `/chat/conversations/${id}/messages`;
       const res = draft.files.length
         ? await sendForm(
-            'post',
-            path,
-            fields,
-            draft.files.map((file) => ({ field: 'files', file })),
-          )
+          'post',
+          path,
+          fields,
+          draft.files.map((file) => ({ field: 'files', file })),
+        )
         : await api.post(path, fields);
       drafts.current.delete(clientId);
       setMessages((old) => put(old ?? [], res.data.data));
@@ -285,6 +293,14 @@ export default function ConversationScreen() {
   }
 
   const names = Object.values(typers);
+  const options = (m: Message) =>
+    wide && (!m.state || m.state === 'failed') ? (
+      <View {...mark('more')}>
+        <Pressable accessibilityRole="button" accessibilityLabel="Message options" onPress={() => setHeld(m)} style={s.more}>
+          <Icon name="down" size={18} stroke={2.5} color={c.soft} />
+        </Pressable>
+      </View>
+    ) : null;
   const status = names.length
     ? group
       ? `${names.length > 2 ? `${names.length} people are` : `${names.join(' and ')} ${names.length > 1 ? 'are' : 'is'}`} typing…`
@@ -320,67 +336,71 @@ export default function ConversationScreen() {
             </T>
           </View>
         ) : (
-          <Row gap={8} style={[s.line, mine ? s.lineMine : s.lineTheirs, { marginTop: startsRun ? 10 : 3 }]}>
+          <Row gap={8} style={[s.line, mine ? s.lineMine : s.lineTheirs, { marginTop: startsRun ? 10 : 3 }]} {...mark('line')}>
+            {mine ? options(m) : null}
             {group && !mine ? (
               <View style={{ width: 30 }}>{endsRun ? <Face uri={m.senderAvatar} name={m.senderName} size={30} /> : null}</View>
             ) : null}
-            <Pressable
-              accessibilityLabel={`${mine ? 'You' : m.senderName}: ${m.deleted ? 'deleted message' : m.text || 'attachment'}, ${clock(m.at)}`}
-              onLongPress={() => setHeld(m)}
-              onPress={m.state === 'failed' ? () => setHeld(m) : undefined}
-              delayLongPress={300}
-              style={[s.bubble, mine ? s.mine : s.theirs, m.state === 'failed' && { borderColor: c.bad }]}
-            >
-              {group && !mine && startsRun ? (
-                <T size={13} lh={17} w={800} color={c.link} lines={1}>
-                  {m.senderName}
-                </T>
-              ) : null}
-              {m.replyTo ? (
-                <View style={s.quote}>
-                  <T size={13} lh={17} w={800} lines={1}>
-                    {m.replyTo.senderId === me ? 'You' : m.replyTo.senderName}
-                  </T>
-                  <T size={14} lh={18} w={500} color={c.soft} lines={2}>
-                    {m.replyTo.text}
-                  </T>
-                </View>
-              ) : null}
-              {pictures.map((f) => (
-                <Pressable
-                  key={f.url}
-                  accessibilityRole="imagebutton"
-                  accessibilityLabel={f.name}
-                  onPress={() => openLink(f.url)}
-                  onLongPress={() => setHeld(m)}
-                >
-                  <Image source={{ uri: f.url }} style={s.picture} contentFit="cover" />
-                </Pressable>
-              ))}
-              {papers.map((f) => (
-                <FileRow key={f.url} file={m.state ? { uri: f.url, name: f.name, type: f.type, size: f.size } : f} />
-              ))}
-              {m.deleted ? (
-                <T size={15} lh={21} w={500} color={c.soft} style={{ fontStyle: 'italic' }}>
-                  This message was deleted
-                </T>
-              ) : m.text ? (
-                <T size={16} lh={22} w={500}>
-                  {m.text}
-                </T>
-              ) : null}
-              <Row gap={4} style={s.meta}>
-                {m.edited && !m.deleted ? (
-                  <T size={11} lh={14} w={600} color={c.soft}>
-                    Edited
+            <RightClick on={() => setHeld(m)} style={s.held}>
+              <Pressable
+                accessibilityLabel={`${mine ? 'You' : m.senderName}: ${m.deleted ? 'deleted message' : m.text || 'attachment'}, ${clock(m.at)}`}
+                onLongPress={() => setHeld(m)}
+                onPress={m.state === 'failed' ? () => setHeld(m) : undefined}
+                delayLongPress={300}
+                style={[s.bubble, mine ? s.mine : s.theirs, m.state === 'failed' && { borderColor: c.bad }]}
+              >
+                {group && !mine && startsRun ? (
+                  <T size={13} lh={17} w={800} color={c.link} lines={1}>
+                    {m.senderName}
                   </T>
                 ) : null}
-                <T size={11} lh={14} w={600} color={c.soft}>
-                  {clock(m.at)}
-                </T>
-                {mine && !m.deleted ? <Ticks tick={m.state ?? tickOf(m.seq, receipts)} size={14} /> : null}
-              </Row>
-            </Pressable>
+                {m.replyTo ? (
+                  <View style={s.quote}>
+                    <T size={13} lh={17} w={800} lines={1}>
+                      {m.replyTo.senderId === me ? 'You' : m.replyTo.senderName}
+                    </T>
+                    <T size={14} lh={18} w={500} color={c.soft} lines={2}>
+                      {m.replyTo.text}
+                    </T>
+                  </View>
+                ) : null}
+                {pictures.map((f) => (
+                  <Pressable
+                    key={f.url}
+                    accessibilityRole="imagebutton"
+                    accessibilityLabel={f.name}
+                    onPress={() => openLink(f.url)}
+                    onLongPress={() => setHeld(m)}
+                  >
+                    <Image source={{ uri: f.url }} style={s.picture} contentFit="cover" />
+                  </Pressable>
+                ))}
+                {papers.map((f) => (
+                  <FileRow key={f.url} file={m.state ? { uri: f.url, name: f.name, type: f.type, size: f.size } : f} />
+                ))}
+                {m.deleted ? (
+                  <T size={15} lh={21} w={500} color={c.soft} style={{ fontStyle: 'italic' }}>
+                    This message was deleted
+                  </T>
+                ) : m.text ? (
+                  <T size={16} lh={22} w={500}>
+                    {m.text}
+                  </T>
+                ) : null}
+                <Row gap={4} style={s.meta}>
+                  {m.edited && !m.deleted ? (
+                    <T size={11} lh={14} w={600} color={c.soft}>
+                      Edited
+                    </T>
+                  ) : null}
+                  <T size={11} lh={14} w={600} color={c.soft}>
+                    {clock(m.at)}
+                  </T>
+                  {mine && !m.deleted ? <Ticks tick={m.state ?? tickOf(m.seq, receipts)} size={14} /> : null}
+                </Row>
+              </Pressable>
+            </RightClick>
+            {mine ? null : options(m)}
           </Row>
         )}
       </View>
@@ -406,20 +426,20 @@ export default function ConversationScreen() {
       ...(m.text ? [{ title: 'Copy', icon: 'copy' as const, onPress: () => void Clipboard.setStringAsync(m.text) }] : []),
       ...(mine && !m.deleted && m.text && age < EDIT_MS && d.send.ok
         ? [
-            {
-              title: 'Edit',
-              icon: 'pencil' as const,
-              onPress: () => {
-                setReplyTo(null);
-                setFiles([]);
-                setEditing(m);
-                setText(m.text);
-                input.current?.focus();
-              },
+          {
+            title: 'Edit',
+            icon: 'pencil' as const,
+            onPress: () => {
+              setReplyTo(null);
+              setFiles([]);
+              setEditing(m);
+              setText(m.text);
+              input.current?.focus();
             },
-          ]
+          },
+        ]
         : []),
-      ...(!mine && !m.deleted
+      ...(!mine
         ? [{ title: 'Report', icon: 'flag' as const, onPress: () => go('report', { kind: 'message', id: m._id, name: m.senderName }) }]
         : []),
       { title: 'Delete for me', icon: 'trash' as const, onPress: () => void remove(m, false) },
@@ -432,14 +452,15 @@ export default function ConversationScreen() {
   const cannot: Record<string, string> = {
     admins: 'Only admins can send messages',
     unavailable: 'You can’t message this person',
-    waiting: `Waiting for ${d.name} to accept`,
+    waiting: `Waiting for ${d.name} to allow you`,
+    apart: 'You can’t message each other any more',
   };
   const pad = { paddingBottom: typingNow ? 10 : Math.max(14, bottom + 8) };
 
   return (
     <Screen>
       <Row gap={10} style={s.header}>
-        <IconButton icon="back" label="Back" onPress={back} />
+        {wide ? null : <IconButton icon="back" label="Back" onPress={back} />}
         <Pressable accessibilityRole="button" accessibilityLabel={`${d.name}, ${status}`} onPress={() => go('groupInfo', { id })} style={s.who}>
           <Face uri={d.avatar} name={d.name} size={44} group={group} org={d.other?.org} online={d.other?.online} />
           <Col flex style={{ minWidth: 0 }}>
@@ -489,16 +510,19 @@ export default function ConversationScreen() {
         </View>
       ) : null}
 
-      {d.request === 'in' ? (
+      {d.send.why === 'blocked' ? (
+        <View style={[s.bar, pad]}>
+          <Button title={`Unblock ${d.name}`} height={46} off={busy} onPress={() => void act(() => api.delete(`/chat/blocks/${d.other!._id}`))} />
+        </View>
+      ) : d.request === 'in' ? (
         <Col gap={10} style={[s.bar, pad]}>
           <T size={15} lh={20} w={700} center>
-            {d.name} is not in your institutions
+            {`Allow ${d.name} to chat with you?`}
           </T>
           <Row gap={8}>
             <Button title="Block" height={46} flex off={busy} onPress={() => setBlocking(true)} />
-            <Button title="Delete" height={46} flex off={busy} onPress={() => void run(() => api.post(`/chat/conversations/${id}/decline`))} />
             <Button
-              title="Accept"
+              title="Allow"
               height={46}
               flex
               bg={c.yellow}
@@ -507,10 +531,6 @@ export default function ConversationScreen() {
             />
           </Row>
         </Col>
-      ) : d.send.why === 'blocked' ? (
-        <View style={[s.bar, pad]}>
-          <Button title={`Unblock ${d.name}`} height={46} off={busy} onPress={() => void act(() => api.delete(`/chat/blocks/${d.other!._id}`))} />
-        </View>
       ) : !d.send.ok ? (
         <View style={[s.bar, pad]}>
           <T size={15} lh={20} w={600} color={c.soft} center>
@@ -562,6 +582,12 @@ export default function ConversationScreen() {
                 maxLength={4000}
                 value={text}
                 onChangeText={write}
+                onKeyPress={(e) => {
+                  const key = e.nativeEvent as unknown as KeyboardEvent;
+                  if (!wide || key.key !== 'Enter' || key.shiftKey || key.isComposing) return;
+                  e.preventDefault();
+                  send();
+                }}
                 onContentSizeChange={(e) => setTall(Math.min(110, Math.max(22, Math.ceil(e.nativeEvent.contentSize.height))))}
                 style={[s.input, { height: text ? tall : 22 }]}
               />
@@ -634,6 +660,8 @@ const s = StyleSheet.create({
   theirs: { backgroundColor: c.white, borderBottomLeftRadius: 6 },
   quote: { paddingLeft: 8, paddingVertical: 2, borderLeftWidth: 4, borderColor: c.ink, backgroundColor: 'rgba(26,26,26,0.06)', borderRadius: 6 },
   picture: { width: 220, height: 220, borderRadius: 12, borderWidth: 2, borderColor: c.ink, backgroundColor: c.cream },
+  held: { flexShrink: 1, maxWidth: 620 },
+  more: { width: 32, height: 32, borderRadius: 16, alignItems: 'center', justifyContent: 'center' },
   meta: { alignSelf: 'flex-end', alignItems: 'center' },
   down: { position: 'absolute', right: 16, bottom: 12 },
   bar: { paddingTop: 10, paddingLeft: 14, paddingRight: 18, borderTopWidth: 2.5, borderColor: c.ink },
@@ -666,5 +694,6 @@ const s = StyleSheet.create({
     padding: 0,
     textAlignVertical: 'center',
     outlineStyle: 'none',
+    scrollbarWidth: 'none',
   } as never,
 });

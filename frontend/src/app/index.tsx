@@ -1,5 +1,2 @@
-/**
- * The app opens on the new UI.
- * The previous start screen (with the working login redirect) is in old-welcome.tsx until sign-in is connected here.
- */
+/** The app opens on the welcome screen; the guard in _layout.tsx sends a signed-in person to their Home. */
 export { default } from './ui/welcome';

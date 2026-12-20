@@ -176,6 +176,22 @@ export function SettingsPanel({ id }: { id: string }) {
               />
             </Row>
           </Card>
+          <Card lift={4} gap={6}>
+            <T size={17} w={800}>
+              Messages
+            </T>
+            <Row gap={12} style={{ minHeight: 44 }}>
+              <Col flex>
+                <T w={700}>Students under 18 can message adults of their classes</T>
+              </Col>
+              <Toggle
+                key={`child-${data.settings?.childChat}`}
+                label="Students under 18 can message adults of their classes"
+                initial={data.settings?.childChat !== false}
+                onChange={(childChat) => save({ childChat })}
+              />
+            </Row>
+          </Card>
         </>
       )}
     </>

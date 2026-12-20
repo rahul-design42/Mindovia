@@ -23,6 +23,7 @@ const NotificationSchema: Schema = new Schema({
   readAt: { type: Date, default: null }
 }, { timestamps: true });
 NotificationSchema.index({ userId: 1, createdAt: -1 });
+NotificationSchema.index({ userId: 1, readAt: 1 });
 // Kept for 60 days.
 NotificationSchema.index({ createdAt: 1 }, { expireAfterSeconds: 60 * 86400 });
 

@@ -229,7 +229,7 @@ export const AdminService = {
         };
     },
 
-    /** Nobody new can join and nothing new is published until it is restored. Its people keep what they have. */
+    /** Nothing in it can be used until it is restored: classes, homework, library, exams and people. Nothing is removed, and students keep their own results. */
     async suspendInstitution(adminId: string, id: unknown, rawReason: unknown) {
         const reason = reasonOf(rawReason);
         const i: any = await Institution.findOneAndUpdate({ _id: oid(id, 'Institution'), status: 'Active' }, { status: 'Suspended', reviewNote: reason });

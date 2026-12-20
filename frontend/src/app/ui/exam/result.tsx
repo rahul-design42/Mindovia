@@ -1,7 +1,7 @@
 import { useLocalSearchParams } from 'expo-router';
 
-import { Empty, useLoad, Waiting } from '@/ui/data';
-import { mark, plural, took } from '@/ui/exams';
+import { Empty, Note, useLoad, Waiting } from '@/ui/data';
+import { mark, plural, took, when } from '@/ui/exams';
 import { Body, Button, Card, Col, Footer, go, Header, Progress, Row, Screen, T, Tag } from '@/ui/kit';
 import { c } from '@/ui/theme';
 
@@ -16,6 +16,10 @@ type Result = {
   right: number;
   wrong: number;
   skipped: number;
+  /** Several right answers, of which only some were chosen. */
+  partial: number;
+  /** Among everyone who took it. Null until it is over and marked. */
+  standing: { rank: number; of: number; percentile: number; average: number; highest: number } | null;
   pending: number;
   seconds: number;
   bySection: { title: string; right: number; total: number; score: number; max: number }[];
@@ -26,6 +30,9 @@ type Result = {
   canMark: boolean;
   canRetry: boolean;
   endedForLeaving: boolean;
+  /** The right answers are held back while anyone can still take the exam; `answersAt` is when it closes, if that is set. */
+  answersOpen: boolean;
+  answersAt: string | null;
 };
 
 /** Design 26: Result */
@@ -71,12 +78,13 @@ export default function ResultScreen() {
               {(
                 [
                   ['Right', data.right, c.green],
+                  ...(data.partial ? [['Partly', data.partial, c.yellow] as const] : []),
                   ['Wrong', data.wrong, c.coral],
                   ['Skipped', data.skipped, c.white],
                 ] as const
               ).map(([title, n, bg]) => (
                 <Card key={title} bg={bg} pad={[12, 14]} radius={18} lift={4} flex>
-                  <T size={14} lh={18} w={700}>
+                  <T size={14} lh={18} w={700} lines={1}>
                     {title}
                   </T>
                   <T size={30} lh={36} w={800}>
@@ -85,6 +93,30 @@ export default function ResultScreen() {
                 </Card>
               ))}
             </Row>
+            {data.standing ? (
+              <Card lift={5} gap={10}>
+                <Row gap={12}>
+                  <Col flex>
+                    <T size={14} lh={18} w={700} color={c.soft}>
+                      Rank
+                    </T>
+                    <T size={30} lh={36} w={800}>
+                      {data.standing.rank}
+                      <T size={17} lh={36} w={700}>{` of ${data.standing.of}`}</T>
+                    </T>
+                  </Col>
+                  <Col flex>
+                    <T size={14} lh={18} w={700} color={c.soft}>
+                      Percentile
+                    </T>
+                    <T size={30} lh={36} w={800}>
+                      {mark(data.standing.percentile)}
+                    </T>
+                  </Col>
+                </Row>
+                <T size={15} lh={20} w={600}>{`Average ${mark(data.standing.average)} · highest ${mark(data.standing.highest)}`}</T>
+              </Card>
+            ) : null}
             {data.endedForLeaving ? (
               <Card bg={c.coral} lift={4}>
                 <T w={700}>This exam ended early because the exam screen was left too many times.</T>
@@ -103,6 +135,9 @@ export default function ResultScreen() {
                 ) : null}
               </Card>
             ) : null}
+            {data.answersOpen ? null : (
+              <Note icon="clock" text={data.answersAt ? `The right answers open ${when(data.answersAt)}.` : 'The right answers open when everyone has finished.'} />
+            )}
             <Card lift={5} gap={12}>
               <T size={19} lh={24} w={800} heading>
                 By section
@@ -127,10 +162,10 @@ export default function ResultScreen() {
           </>
         )}
       </Body>
-      {data && !data.hidden ? (
+      {data && !data.hidden && (data.canRetry || data.answersOpen) ? (
         <Footer>
           {data.canRetry ? <Button title="Try again" onPress={() => go('instructions', { id: data.examId })} /> : null}
-          <Button title="See solutions" dark arrow flex onPress={() => go('solutions', { id: data.attemptId })} />
+          {data.answersOpen ? <Button title="See solutions" dark arrow flex onPress={() => go('solutions', { id: data.attemptId })} /> : null}
         </Footer>
       ) : null}
     </Screen>

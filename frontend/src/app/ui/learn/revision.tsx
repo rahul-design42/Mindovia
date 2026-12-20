@@ -1,11 +1,15 @@
 import { useState } from 'react';
 
 import { Empty, TINTS, useLoad, Waiting } from '@/ui/data';
-import { ago, letters } from '@/ui/exams';
+import { ago, answerText, type QuestionType } from '@/ui/exams';
 import { Body, Button, Card, Footer, go, Header, Press, Row, Screen, T, Tabs, Tag } from '@/ui/kit';
+import { Words } from '@/ui/maths';
 import { c } from '@/ui/theme';
+import { Grid } from '@/ui/wide';
 
 type Item = {
+  type: QuestionType;
+  options: { key: string }[];
   _id: string;
   text: string;
   subject: string;
@@ -32,7 +36,7 @@ export default function RevisionScreen() {
   const list = data?.[KINDS[tab]];
   const n = Math.min(list?.total ?? 0, MOST);
   return (
-    <Screen>
+    <Screen size="page">
       <Header title="Revision" />
       <Body>
         <Tabs
@@ -52,25 +56,27 @@ export default function RevisionScreen() {
             }
           />
         ) : (
-          list.questions.map((q) => (
-            <Press key={q._id} onPress={() => go('session', { q: q._id })}>
-              <Card pad={16} lift={4} gap={8}>
-                <Row gap={8} style={{ flexWrap: 'wrap' }}>
-                  {q.subject ? <Tag title={q.subject} bg={tint(q.subject)} /> : null}
-                  {q.wrong ? <Tag title={`Wrong ${times(q.wrong)}`} bg={c.coral} /> : q.state === 'skipped' ? <Tag title="Skipped" /> : null}
-                  {q.bookmarked ? <Tag title="Bookmarked" bg={c.yellow} /> : null}
-                </Row>
-                <T size={17} lh={24} w={600} lines={4}>
-                  {q.text}
-                </T>
-                {q.state ? (
-                  <T size={14} lh={18} w={600} color={c.soft}>
-                    Last tried {ago(q.lastAt)} · {q.picked.length ? `you chose ${letters(q.picked)}` : 'you skipped it'}
-                  </T>
-                ) : null}
-              </Card>
-            </Press>
-          ))
+          <Grid min={400}>
+            {list.questions.map((q) => (
+              <Press key={q._id} onPress={() => go('session', { q: q._id })}>
+                <Card pad={16} lift={4} gap={8}>
+                  <Row gap={8} style={{ flexWrap: 'wrap' }}>
+                    {q.subject ? <Tag title={q.subject} bg={tint(q.subject)} /> : null}
+                    {q.wrong ? <Tag title={`Wrong ${times(q.wrong)}`} bg={c.coral} /> : q.state === 'skipped' ? <Tag title="Skipped" /> : null}
+                    {q.bookmarked ? <Tag title="Bookmarked" bg={c.yellow} /> : null}
+                  </Row>
+                  <Words size={17} lh={24} w={600} lines={4}>
+                    {q.text || 'A question with a picture'}
+                  </Words>
+                  {q.state ? (
+                    <T size={14} lh={18} w={600} color={c.soft}>
+                      Last tried {ago(q.lastAt)} · {q.picked.length ? `your answer: ${answerText(q, q.picked)}` : 'you skipped it'}
+                    </T>
+                  ) : null}
+                </Card>
+              </Press>
+            ))}
+          </Grid>
         )}
       </Body>
       {n ? (

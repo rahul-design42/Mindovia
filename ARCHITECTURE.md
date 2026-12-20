@@ -2,20 +2,22 @@
 
 **Update this file in the same piece of work as every code change:** the phase table, the section the change touches, and one line in the change log. It describes the code as it is now, not as planned. `PROJECT_BRIEF.md` holds the product idea; where its status notes disagree with this file, this file is right.
 
-Last updated: 18 December 2026
+Last updated: 20 December 2026
 
 ## 1. Phases
 
 | # | Phase | Covers | Status |
 |---|---|---|---|
 | 1 | **Accounts and security** | Sign-up, email codes, sign-in, password reset, devices, account deletion, roles, institution approval and joining | **Built and tested on the laptop. Not live yet** |
-| 2 | Exam engine | Make, edit, publish, take and mark exams; results and solutions | **Built and tested on the laptop (18 Dec 2026). Not live yet, not yet tried on a phone.** Making an exam from a PDF is phase 3 |
-| 3 | Question paper parser | Turn PDFs and scans into questions, with a review step | Not started. Old parser cannot finish an import and rejects scanned PDFs |
+| 2 | Exam engine | Make, edit, publish, take and mark exams; results and solutions | **Built and tested on the laptop (18 Dec 2026). Not live yet, not yet tried on a phone.** Added 20 Dec 2026: pictures, maths and Hindi, number answers, passages, part marks, shuffling, extra time or a second chance, rank and analysis. Making an exam from a PDF is phase 3 |
+| 3 | Question paper parser | Turn PDFs into questions, with a review step | **Built and tested on the laptop (20 Dec 2026) for PDFs with printed text, by rules, without AI.** Tried only on sample papers made for the tests, not on real ones or on a phone. Scans, photos and handwriting (OCR) are left for later |
 | 4 | Personal learning | Practice, revision, progress, weak topics | **Built and tested on the laptop (19 Dec 2026). Not live yet, not yet tried on a phone.** No AI tutor or study plan |
 | 5 | Institutions and classes | Finding and joining, classes, subjects, calendar, announcements, people, roles | **Built: finding and joining an institution, its public page, front page with tiles, classes (with subjects and three ways in), notices, calendar, people, roles and permissions, settings (reworked 19 Dec 2026).** Server tests pass; screens seen in a browser on a test server, not on a phone |
-| 6 | Teaching tools | Notes, lecture videos, homework | **Built and tested on the laptop (19 Dec 2026): class library (notes, files, lecture links) and homework (give, hand in, check).** Not yet tried on a phone; file upload never run for real. Lectures are links (YouTube plays in the app); uploading video files waits for storage (Cloudflare R2) |
+| 6 | Teaching tools | Notes, lecture videos, homework | **Built and tested on the laptop (19 Dec 2026): class library (notes, files, lecture links) and homework (give, hand in, check).** Not yet tried on a phone; file upload tried with the real file service on 20 Dec 2026, not from a phone. Lectures are links (YouTube plays in the app); uploading video files waits for storage (Cloudflare R2) |
 | 7 | Chat and notifications | Messages, groups, notifications | **Built and tested on the laptop (19 Dec 2026): direct chats, groups, message requests, blocking, live delivery with ticks, typing and online, and the notification bell.** Not yet tried on a phone; attachments never sent for real. Notifications for a closed app (push) are not built: they need `expo-notifications` and a development build |
 | 8 | Admin and launch | Platform admin tools, error reports, Play Store | Built and checked in a browser on sample data. Not yet tried on a phone or on the real database. No store build has been made. Push notifications are not built |
+| 9 | Attendance and fees | Who was there; what a class pays, dues, payments and receipts | **Built and tested on the laptop (20 Dec 2026): server tests, and every screen used in a browser on a test server.** Fees are step 1: the money goes straight to the institution's own UPI ID and staff confirm it. Nothing is paid through the app |
+| 10 | Web app | The whole app laid out for a computer, from the same code | **Built and tested on the laptop (20 Dec 2026)**: every screen at 1440 px, a selection at 1000 px, phone width unchanged, and the production build used in Chromium by a student, a teacher, an institution and an admin. Not hosted yet; not tried in Firefox or Safari |
 
 ### Phase 2: still to be tested by the owner
 Built and covered by server tests, but not yet tried by hand. The owner will test these later.
@@ -23,6 +25,10 @@ Built and covered by server tests, but not yet tried by hand. The owner will tes
 - [ ] The exam lock (Android screen pinning, `frontend/modules/exam-lock`). Never compiled or run: it needs an Android build of the app, not Expo Go
 - [ ] On a real phone: hold-and-drag on a long section, the day and time picker, the exam cards in My exams, the Save button's "Saved" state, and the app reaching the top and bottom edges
 - [ ] Square option letters while taking an exam (seen only in solutions), and the question palette's numbering
+
+### Phase 3: still to be tested by the owner
+- [ ] Import real question papers of different kinds (one and two columns, with and without an answer key) and compare the result with the paper
+- [ ] On a phone: choosing the PDF, the wait while it is read, and ticking answers on the Check questions screen
 
 ### Phases 4 and 5: still to be tested by the owner
 - [ ] Phase 4 on a phone: Practice, a sitting (with the 1-minute timer), Revision, Progress, the Subject and Topic fields with their suggestions in the question editor, the bookmark button in solutions
@@ -51,13 +57,33 @@ Built and covered by server tests, but not yet tried by hand. The owner will tes
 - [ ] Read `/privacy`, `/terms` and `/delete-account` on the live server. They are drafts: the wording is the owner's to approve before the store listing
 - [ ] Error reports from a real build (the app does not report errors while in development)
 
+### Phase 9 and the exam additions: still to be tested by the owner
+- [ ] On a phone: writing a formula with the maths sheet, a question and options with pictures from the gallery, making a picture larger, a number answer
+- [ ] Scan the QR code with two or three real UPI apps and pay ₹1; "Pay in a UPI app" on a phone (some apps refuse that button for a personal UPI ID, while the QR code works)
+- [ ] Attendance for a real class: mark, correct, a holiday in the calendar, the report as a file
+- [ ] Print a receipt, and open the fees file in Excel
+
+### Phase 10: still to be done by the owner
+- [ ] Choose where the website is hosted and its address, then follow "Putting the web app online" in section 5
+- [ ] Look at it in Firefox and Safari, and in a window made narrower and wider
+
 ### Launch checklist (Play Store)
 - [ ] Deploy the server and check `https://mindovia.onrender.com/privacy` opens
 - [ ] In Platform settings: support email, store link once the listing exists
 - [ ] Play Console: privacy policy link = `/privacy`, account deletion link = `/delete-account`, data safety form (name, email, pictures, messages, exam answers; no ads, nothing sold)
-- [ ] `app.json`: the Android adaptive icon background is still Expo's default `#E6F4FE`; the package is `com.rahul_saha.Mindovia` and cannot change after the first upload
+- [x] Own icon, adaptive icon, splash picture, notification icon and favicon, drawn from the logo (20 Dec 2026). They appear in the next build; not yet seen on a phone
+- [ ] `app.json`: the package is `com.mindovia.app` and cannot change after the first upload
 - [ ] `eas build -p android --profile production` (the server address is set in `eas.json`); try the `preview` APK on a phone first
-- [ ] Push notifications need `expo-notifications`, a Firebase project and server work; not started
+- [ ] Push notifications: upload the Firebase service account key to the Expo account (expo.dev → the project → Credentials → Android → `com.mindovia.app` → FCM V1 service account key). Without it nothing is delivered
+- [ ] Push on a real phone: install a build, sign in, allow notifications, close the app, send a message from another account; press the notification and see the chat open. Cannot be tried in Expo Go
+
+### Before the live server is updated
+The fixes of 20 Dec 2026 are in the code only. The live server gets them when it is updated, and then:
+- [ ] It does not start without `ENCRYPTION_KEY` (the same key as in `backend/.env`, or old messages cannot be read), `JWT_SECRET` and `MONGO_URI`
+- [ ] Its first start adds the indexes to the live database (checked on 20 Dec 2026: nothing in it breaks the new unique rules)
+- [ ] Older builds of the app can no longer sign students up: they do not send a date of birth
+- [ ] Backups are made by hand (`npm run db:backup`). Nothing makes them by itself yet
+- [ ] The terms and the privacy policy need a lawyer's reading, above all this: under-18s sign up by themselves and no parent is asked (the owner's decision, 20 Dec 2026), while India's DPDP Act, section 9, asks for a parent's verifiable consent
 
 ### Left to finish phase 1
 - [x] Clear the live MongoDB (done 18 Dec 2026: all 53 collections dropped from the Atlas database `test`; local `.localdb` removed too)
@@ -88,6 +114,7 @@ Android, iOS, web  <--Socket.IO-- chat events         --> Brevo (email)
 | Path | What it is |
 |---|---|
 | `app/_layout.tsx` | Root. Loads fonts and holds the **guard**, which decides who may open which screen |
+| `app/+not-found.tsx` | Sends an address that does not exist to the start |
 | `app/index.tsx`, `app/ui/**` | All current screens: `auth, home, learn, exam, space, chat, profile, admin` |
 | `ui/kit.tsx` | Shared parts: text, cards, buttons, fields, `Screen`, `Body`, `Footer`, `Header`, bottom navigation |
 | `ui/keyboard.tsx` | Keyboard handling for all screens |
@@ -95,9 +122,17 @@ Android, iOS, web  <--Socket.IO-- chat events         --> Brevo (email)
 | `ui/auth.tsx` | Sign-up in progress, password rules, step bar |
 | `ui/pictures.tsx` | `Avatar` (photo or logo, initials when there is none), `pickPicture`, `sendPicture`, `PictureEditor` |
 | `ui/inputs.tsx`, `icons.tsx`, `theme.ts`, `routes.ts` | Code boxes and choices, icons, colours and fonts, list of every screen |
+| `ui/maths/` | Formulas between `$…$`: `layout.ts` turns KaTeX's result into boxes, `index.tsx` draws them without a web view, `field.tsx` is the text field with the maths sheet |
+| `ui/question.tsx` | A question as it is shown: text, pictures, passage, options, number field |
+| `ui/qr.ts`, `ui/money.ts` | Draws a QR code (checked against a real reader at all 213 lengths); paise to rupees and back |
+| `ui/wide.tsx` | What changes in a wide window: `useWide`, page widths, `Grid`, `Split`, `Filters`, keys, right click |
+| `ui/logo.tsx`, `ui/sketch.ts` | `Logo` (a pencil bent into an M, drawing the line under it) and `Sketching`, the same logo whose right leg draws the line. It is the only loader of the app: `Waiting`, reading a paper, and the cover while the app opens. CSS in a browser, `Animated` on a phone, both from the steps in `sketch.ts`. The files in `assets/images` are drawn from the same shapes |
+| `ui/web/` | `frame.tsx` (what stands around the screens), `sidebar.tsx`, `landing.tsx` (the first page and the side of the sign-in pages), `people.tsx` (the drawing of a teacher and a student), `things.tsx` (the small drawings), `motion.ts` (how they move) |
+| `app/+html.tsx` | The HTML around the web app: title, description, focus ring, scrollbars, print |
+| `ui/when.tsx` | Day and time pickers, the month grid, `DayDialog` |
 | `context/AuthContext.tsx` | Who is signed in |
 | `services/api.ts`, `storage.ts` | Calls to the server; saved sign-in (keychain on phones, localStorage on web) |
-| Other folders in `app/`, `components/`, `redesign/` | Before the redesign. The guard blocks these screens. Kept for reference until their phase is rebuilt |
+| `types/index.ts` | Shared types |
 
 **Rules**
 - **No invented data.** Every number or name comes from the server or the person. A feature that is not built uses `Soon`. The designs with sample data are in `UI/code-with-sample-data`.
@@ -106,6 +141,13 @@ Android, iOS, web  <--Socket.IO-- chat events         --> Brevo (email)
 - **Platform admin** uses the same four tabs as everyone. Home is `app/ui/admin/overview.tsx` (what needs approval, platform numbers, Users / Institutions to check / Exams and papers, newest accounts). The last tab is titled Settings (gear icon) and has four rows that each open a different screen: Edit profile, Account and security, Platform settings, Help; then Sign out. It has no top-right button, and Users is reached from Home only. Other roles see the same screen titled Profile, without the Platform card; students also get an Exam goal row (`profile/goal.tsx`). `admin/settings.tsx` shows the admin team and the rules the server applies; nothing there is editable yet. Settings-style rows use `MenuRow` from the kit.
 - **Pictures.** Profile photos are changed in Edit profile, institution logos in Space settings. The app sends one form field (`avatar` to `PUT /users/profile`, `logo` to `PATCH /institutions/:id`); `removeAvatar` / `removeLogo` clear them. JPG, PNG or WebP up to 5 MB, kept at 800 px at most in Cloudinary folder `mindovia/avatars`. The server deletes the old picture when one is replaced or removed, and deletes an upload whose request was refused. Lists show pictures through `Avatar`.
 - **Fields.** In `Field` the whole box focuses the input, because the text line is much shorter than the box and a tap beside it used to close the keyboard. On Android a shown password stays a password field of the visible kind (`keyboardType="visible-password"` with `secureTextEntry` left on), so Show/Hide does not swap the keyboard.
+- **Wide windows (web, from 1000 px).** The same screens as on a phone; `useWide()` is always false on phones and in narrow windows, so the phone layout is not touched.
+  - `Frame` puts the sidebar beside the screens, the chat list beside an open chat, and a picture side beside sign-in. A running exam stands alone. The screens stay the same element, so typed text survives a change of width. The sidebar replaces the bottom tabs; pages it leads to have no back button (`IN_SIDEBAR` in `ui/kit.tsx`).
+  - A screen says how wide it gets with `<Screen size>`: `form` (760, the default), `page` (1160) or `full`. Cards go in `Grid`, rows without a box in `Grid rows`, a side column in `Split`, which uses the full width when `side` is null.
+  - Keys: in an exam and in practice a letter or a number picks an option and the arrows move; in solutions the arrows move; in a chat Enter sends and Shift+Enter starts a new line. Holding a finger on a phone is a right click here, with a visible button as well.
+  - Somebody who opens a page by its address and has to sign in first is taken to it afterwards. It is forgotten once anybody has been inside.
+  - Only the first page, sign-in and sign-up are drawn when the site is built (`OPEN_PAGES` in `app/_layout.tsx`). The others depend on the account and the address, and start in the browser.
+- **Movement on the first page and the sign-in pages** (wide windows only) is plain CSS in `ui/web/motion.ts`, put into the page by `app/+html.tsx`; a part takes it with `{...move('float')}`. Nothing moves for who has asked the computer for less movement. Parts that appear while scrolling are simply there in browsers without scroll animations. The drawings around a form show only where 100 px are left (`Above`, `Below`).
 - **Server address:** `EXPO_PUBLIC_API_URL`, otherwise the Render address. `frontend/.env.local` (not in git) points to the laptop.
 
 ## 4. Backend (`backend/src`)
@@ -114,13 +156,20 @@ A request goes `routes` -> `validators` + `middlewares` -> `controllers` -> `ser
 
 | Path | What it is |
 |---|---|
-| `app.ts`, `server.ts`, `socket.ts` | Web app with rate limits; start-up and the 6-hourly deletion job; live chat events |
+| `app.ts`, `server.ts`, `socket.ts` | Web app; start-up, the half-minute job that ends exams and releases results on time (`ExamEngine.keepTime`), and the 6-hourly jobs (deleted accounts, old message copies), and the hourly fee reminders; live chat events |
+| `config/env.ts`, `config/db.ts` | Checks the settings and refuses to start half set up; connects and creates every index (`prepareDatabase`), writing down one that fails |
+| `middlewares/limits.middleware.ts` | Request limits: per account when signed in (1500 in 15 minutes), per address when signed out (3000), a separate count for a running exam (3000), and 300 wrong sign-ins per address |
+| `utils/age.ts` | Who counts as a child |
 | `services/auth.service.ts`, `emailCode.service.ts` | Accounts and sessions; email codes |
 | `utils/mailer.ts` | Sends email through Brevo's web API, because Render's free plan blocks SMTP |
 | `utils/membership.ts` | Checks a person's role in an institution, and what they may see of it |
 | `modules/exam/services/exam-engine.service.ts`, `routes/exam.routes.ts` | The exam engine (phase 2), at `/api/exams` |
-| `modules/exam/` (the rest) | Older exam code and the parser. Its models are reused by the engine; its routes (`/upsc`, `/tests`, `/user-exams`, `/drafts`, `/exam-parser`) are still mounted, unused by the app and not reviewed |
-| `scripts/` | `dev:local`, `db:reset`, `make-admin` |
+| `modules/exam/import/` | Reads a question paper from a PDF (phase 3) |
+| `modules/exam/models/`, `services/learning.service.ts` | Exam models; personal learning, at `/api/practice` |
+| `services/attendance.service.ts`, `services/fees.service.ts` | Attendance and fees, at `/api/attendance` and `/api/fees` |
+| `utils/day.ts` | Days as `YYYY-MM-DD` in India, whatever the server's clock zone |
+| `utils/download.ts`, `routes/download.routes.ts` | Files a phone's browser fetches (results, attendance, fees, a receipt): a link for five minutes; whoever asked must still be allowed when it is opened |
+| `scripts/` | `dev:local`, `db:reset`, `make-admin`, `db:backup`, `db:restore` |
 | `tests/accounts.test.ts`, `tests/exams.test.ts`, `tests/spaces.test.ts` | Tests: accounts, exams, and running an institution (classes, notices, calendar) |
 
 ### Accounts
@@ -129,7 +178,9 @@ A request goes `routes` -> `validators` + `middlewares` -> `controllers` -> `ser
 - **Username and email are permanent** once the account is verified. The profile route ignores both, and there is no change-email route or screen. Before verifying, a person can still start the sign-up again with other details.
 - **Sessions:** one `Session` record per device, for 30 days. The token is valid only while that record exists, so signing out works at once.
 - **Password reset** takes email, code, then new password, and signs out every device.
-- **Deletion** waits 7 days for students and teachers, 30 for institution owners and platform admins. During it the account can only be restored or signed out. Afterwards personal details are erased.
+- **Age.** Students give their date of birth once and cannot change it; a student account without one is asked before anything else opens (`auth/age.tsx`). Everyone agrees to the terms when signing up (`User.agreed`, version and time). Students of any age sign up by themselves; no parent is asked. The date of birth decides who may write to a student under 18 (Messaging). There are no parent accounts.
+- **Deletion** waits 7 days for students and teachers, 30 for institution owners and platform admins. During it the account can only be restored or signed out. Afterwards (`jobs/cleanup.job.ts`) personal details are erased, with: places in institutions and classes, every message and file sent in chats (`forgetPerson`), homework handed in with its files (`forgetHandedIn`), private exams and drafts, the educator profile, practice records, notifications, blocks, devices and the picture. An institution they own becomes `Closed`. What stays, without a name: results and answers in an institution's exams, what a teacher made for its classes, and message copies kept for reports until their 90 days are over. The page `/delete-account` says the same.
+- **Passwords** (`utils/password.ts`): 8 characters or more with letters and a number, not a common one ("password123", "qwerty2024"), not built from the person's username, email or name. Asked of new passwords only (sign-up, reset, change); older ones still sign in.
 
 ### Roles
 - **Account role:** Student, Teacher, Institution Admin or Platform Admin. It picks the home screen. Nobody can choose Platform Admin; it is given by the script or another platform admin.
@@ -165,15 +216,16 @@ A request goes `routes` -> `validators` + `middlewares` -> `controllers` -> `ser
 - Students see all the institution's classes, with Join on open ones, unless the institution turns off "Students see every class" (`settings.showClasses`); they can open only the classes they are in.
 
 ### Roles and permissions inside an institution (`utils/membership.ts`, screen `app/ui/space/roles.tsx`)
-- What a person may do is a list of **permissions**: `requests` (answer join requests), `members` (remove people, see emails), `roles`, `invite` (see the student code), `classes.create`, `classes.all` (run every class), `exams.publish`, `notices.post`, `notices.manage` (delete anyone's), `calendar.add`, `calendar.manage`, `settings`.
+- What a person may do is a list of **permissions**: `requests` (answer join requests), `members` (remove people, see emails), `roles`, `invite` (see the student code), `classes.create`, `classes.all` (run every class), `exams.publish`, `notices.post`, `notices.manage` (delete anyone's), `calendar.add`, `calendar.manage`, `settings`, `attendance.manage` (choose how attendance is taken, correct earlier days), `fees` (set fees, take payments, see who owes), `fees.account` (change the UPI ID).
 - The roles are **Owner**, **Teacher**, **Student** and the ones the institution makes. Nobody is made an admin any more (an `Institution Admin` member from before still works and the owner can make them a teacher again). The **owner** holds every permission. **Students** hold none. **Teacher** is a built-in role whose permissions the institution edits (default: open classes, publish exams, post notices, add dates, see the student code). The institution also **makes its own roles** (`Institution.roles`: a name and permissions) and gives one to a teacher from that person's card (`InstitutionMember.roleId`); the role's name is shown as the person's title. Removing a role turns its holders back into plain teachers.
 - Limits: nobody can put into a role, or hand out, a permission they do not hold themselves; roles are for teachers only.
 - Things a person does to their own work need no permission: a class teacher runs their class, an author deletes their own notice or date.
+- **Suspended or closed** (`SHUT` in `utils/membership.ts`: Suspended, Rejected, Closing, Closed, Archived). Nothing inside can be used by anyone, the owner included: `requireMember`, `memberWith` and, in the exam engine, `mustBeOpen` refuse with the reason; chats and dashboards leave such an institution out. What stays: its front page with what happened, "About" without its people and classes, leaving it, and a student's own results. An exam already begun can be finished. Waiting for approval is not closed: the owner can prepare it.
 - The server checks every action with `memberWith(institutionId, userId, permission)`. The app gets the list as `myPermissions` and shows only what is allowed (`can(space).may(...)` in `ui/space/shared.tsx`).
 - Routes: `GET, POST /institutions/:id/roles`, `PUT, DELETE /institutions/:id/roles/:roleId` (`teacher` as the id edits the built-in role), `PATCH /institutions/:id/members/:memberId/role` with `roleId` or (owner) `role`.
 
 ### The institution page (`app/ui/space/index.tsx`, `space/section.tsx`, parts in `ui/space/`)
-The front page shows the logo and numbers, then **eight tiles** (Classes, Exams, Library, Homework, Notices, Calendar, People, About), then the latest notice and next dates. A tile opens a page of its own (`space/section?part=`); About opens the institution's public page. There is no tab strip. Each task has one place.
+The front page shows the logo and numbers, then the **tiles** (Classes, Exams, Library, Homework, Attendance, Fees, Notices, Calendar, People, About; Fees only for a student who has any and for those who look after them), then the latest notice and next dates. A tile opens a page of its own (`space/section?part=`); About opens the institution's public page. There is no tab strip. Each task has one place.
 
 | Part | Everyone | With the permission |
 |---|---|---|
@@ -193,6 +245,25 @@ The front page shows the logo and numbers, then **eight tiles** (Classes, Exams,
 - **Subjects** belong to a class (`Class.subjects`: a name and a teacher). The class teacher or an admin adds, renames and removes them and gives each to any teacher of the institution; without a choice it is the class teacher. A subject teacher does not run the class. In the class list a teacher sees which subjects they teach. A teacher who leaves the institution hands their subjects back to the class teacher. Routes: `POST /classes/:id/subjects`, `PATCH` and `DELETE /classes/:id/subjects/:subjectId`. The old `Subject` model and `/api/subjects` routes are not used by any screen.
 - Deleting a class removes its library and homework.
 
+### Attendance (`services/attendance.service.ts`, model `Attendance`, `ui/space/attendance.tsx`, screens `space/attendance-sheet`, `-report`, `-record`)
+- **The institution decides** (`attendance.manage`, `Institution.settings.attendance`): once a day or in each subject, below what percentage a student counts as short, and whether leave counts as absence. A class without subjects is marked by the day.
+- **Marking.** The class teacher marks the day, a subject's teacher their subject. Everyone starts as present; the teacher taps those who were absent, late or on leave. It can be corrected the same day; another day only with `attendance.manage`. Every correction keeps who, when, and from what to what. Two people cannot overwrite each other unseen (`rev`).
+- **Counting.** Late is present. Holidays in the calendar are not counted. A sheet holds who was in the class that day, so someone who joins later is not counted for earlier days.
+- **Who sees it.** A student their own month and percentage; a student marked away, or whose mark is corrected, is told. Staff see the classes they teach, or all with `classes.all` or `attendance.manage`, with a report by month that can be downloaded.
+- Deleting a class deletes its sheets; erasing an account takes the person out of every sheet.
+- Routes under `/api/attendance`: `GET /space/:id`, `PUT /space/:id/rules`, `GET /space/:id/record`, `GET, PUT /class/:id`, `GET /class/:id/report`, `POST /class/:id/download`.
+
+### Fees (`services/fees.service.ts`, models in `models/Fees.ts`, `ui/space/fees.tsx`, screens `space/class-fees`, `fee-plan`, `student-fees`, `pay-fee`, `fee-receipt`)
+**No money passes through Mindovia.** A student pays the institution's own UPI ID, or at its office, and staff confirm that it arrived.
+- **What is owed.** A class has fees (`FeePlan`) in one or more instalments with due dates. `FeeDue` ties a student to an instalment and holds only a discount, or that it is not charged, with the reason. What is left is always worked out from the dues and the confirmed payments, earliest instalment first; it is stored nowhere. Amounts are whole paise.
+- **Paying.** The student sees a QR code (or opens a UPI app on a phone), pays, and enters the 12-digit UPI reference. Nothing changes until staff answer "Received" or "Not found". A reference belongs to one payment only (unique index on `refKey`). Staff also write down cash, bank transfers and cheques.
+- **Receipts.** Only a confirmed payment gets one: numbered within the financial year (`2026-27/0001`), number and payment saved together, with a page to print. A mistaken receipt is cancelled with a reason and its number is never used again.
+- **Who.** `fees` sees and changes everything here; `fees.account` changes the UPI ID, and everyone who looks after fees is told. A student sees only their own.
+- **Reminders** go out by themselves between 9 and 20 h: three days before, on the day, and 1, 7, 15 and 30 days late, each once; staff can also remind a class once a day. They need the server to be awake.
+- **What stays.** Removing a fee, a class or an account never removes a payment. An erased account's payments stay without its name.
+- Not built (step 2): paying inside the app through a payment company, late fines, refunds, fees for part of a class.
+- Routes under `/api/fees`: `/space/:id` (+ `/account`, `/mine`, `/claims`, `/payments`, `/students/:studentId`), `/class/:id` (+ `/plans`, `/remind`, `/download`), `/plans/:id`, `/dues/:id`, `/payments/:id` (+ `/decision`, `/download`).
+
 ### Teaching tools (`controllers/teaching.controller.ts`, routes `/materials` and `/homework`, screens in `app/ui/space/`)
 Two more tiles on the institution's front page, **Library** and **Homework**; both show the person's classes together, with a class filter. A class's own screen links to the same two pages narrowed to that class.
 - **Who adds:** the class teacher, the teacher of one of the class's subjects, and whoever may run every class (`classes.all`). No separate permission. **Who reads:** the class's students and every teacher of the institution.
@@ -200,7 +271,7 @@ Two more tiles on the institution's front page, **Library** and **Homework**; bo
 - **Homework** (`Homework`, `HomeworkSubmission`). The teacher gives a title, what to do, a time to hand in, optional marks and one file; it can be changed (marks cannot drop below marks already given) and removed. A student hands in text, up to 3 files, or both, and may change it **until it is checked**. Handing in after the time is allowed and marked *late*. States: `todo`, `missing` (time up, nothing in), `submitted`, `checked`.
 - **Checking** (`space/check-homework`): marks (when the homework has them; halves allowed) and a remark. "Give it back" removes the check so the student can hand in again.
 - The Homework tile counts what waits: for a student, homework not handed in whose time is not up; for a teacher, unchecked work for homework they gave.
-- **Files** (`uploadFile` in `utils/cloudinary.ts`, `ui/files.tsx` in the app): PDF, pictures, Word, PowerPoint, Excel and text, up to 10 MB, kept in Cloudinary under `mindovia/files`, and deleted there when the note, homework or answer that holds them goes.
+- **Files** (`uploadFile` in `utils/cloudinary.ts`, `ui/files.tsx` in the app): PDF, pictures, Word, PowerPoint, Excel and text, up to 10 MB, kept in Cloudinary under `mindovia/files` as **private** files (`type: authenticated`). The stored address alone opens nothing. `fileOut` adds a signed link that works for one to two hours, and is called only where the reader has been checked (`openClass`, a chat's membership); chat files work the same way. The app fetches a screen with files again before its links end (`useFresh` in `ui/data.tsx`). Files are deleted there when the note, homework or answer that holds them goes.
 - Not built: uploading video files (needs R2), comments, reminders before homework is due, homework dates on the calendar.
 
 | Routes | For |
@@ -216,16 +287,18 @@ One engine for direct chats and groups. It replaced the old two (`chat.controlle
 - **Numbers, not flags.** Ticks, unread counts and "who has seen it" all come from comparing a message's `seq` with each member's `deliveredSeq` and `readSeq`. Deleting a chat for oneself only raises one's `floorSeq`; it comes back with the next message.
 - **Saving and pushing.** Everything is saved through the API. The socket only pushes (`emitTo`): `chat:message`, `chat:update`, `chat:receipt`, `chat:typing`, `chat:conversation`, `presence`, `notification`. A device sends just two things over it: `typing` and `delivered`. So the app works without the socket, only less promptly; on reconnecting, screens fetch what they missed.
 - **Sending.** The app shows a message at once with a clock, sends it with a `clientId`, and the server refuses to store the same `clientId` twice, so a retry never doubles a message. A failed one offers "Try again".
-- **Who may write to whom.** People who share an institution write freely. Anyone else is found only by the start of their username, and their chat arrives as a *request*: kept in its own tab, up to 3 messages, no read receipt or online status until accepted; the receiver accepts, deletes or blocks. A person can refuse requests altogether (Chat settings, `privacySettings.messageMe`). Blocking (`Block`) stops direct messages both ways without telling the other person.
+- **Children (under 18, or of unknown age).** An adult and a child can write only if they share a class, or if one of them is the institution's own account; children can write to children of the same institution; nobody else can find or write to a child. An institution can turn adult–child messages off (`settings.childChat`). The rule is checked on every message and edit, so a chat closes when the class ends (`send.why` `apart`); a group loses whoever may no longer be there (`settle`). Rules in `modules/chat/links.ts`.
+- **Copies for reports.** What is edited, deleted for everyone or declined is kept encrypted for 90 days (`KeptMessage`), seen by nobody but used when somebody in that chat reports it.
+- **Who may write to whom (adults).** People who share an institution write freely while they do. Anyone else is found only by their whole username, and their chat arrives as a *request*: it stands in the normal chat list as "Wants to chat with you", without its words, and opening it asks "Allow … to chat with you?" with Block and Allow. Up to 3 messages without files, a notification that shows neither name nor words, no read receipt or online status until allowed. A blocked person's request leaves the list. A person can refuse requests altogether (Chat settings, `privacySettings.messageMe`). Blocking (`Block`) stops direct messages both ways without telling the other person.
 - **Groups.** Owner, admins, members; up to 256. Admins rename, set the picture and description, add people (only people they share an institution or a chat with), remove members, and may let only admins write. The owner makes and unmakes admins. Leaving as owner passes the group on; the last one out deletes it. Each change writes a line in the chat ("Kavya added Arjun"). Someone added later does not see earlier messages.
 - **Messages.** Reply, copy, edit one's own for 15 minutes, delete for oneself, delete for everyone (own for 24 hours; a group admin any time). Up to 5 files of 10 MB.
 - **An institution's own account** appears as the institution (its name and logo, flag `org`), never as a person.
 - **In the app.** `ui/live.tsx` holds the one connection and the badge counts (`useLive`, `useCounts`); `ui/chat.tsx` has the shared pieces. Screens: inbox (`chat/index.tsx`), conversation, new chat (`find.tsx`), new group and add people (`create-group.tsx`), group or chat information (`group-info.tsx`), chat settings.
-- Not built: push to a closed app, reactions, forwarding, search inside a chat, voice notes, reporting, automatic class groups. The old models `Chat`, `Message`, `Group`, `MessageRequest`, `MutedChat`, `ArchivedChat` are still used only by the unreviewed community backend and the admin dashboard counts.
+- Not built: push to a closed app, reactions, forwarding, search inside a chat, voice notes, reporting, automatic class groups.
 
 | Routes (under `/chat`) | For |
 |---|---|
-| `GET /conversations`, `GET /unread` | Inbox (chats and requests); the badge numbers, including notifications |
+| `GET /conversations`, `GET /unread` | Inbox (one list; `request: 'in'` marks someone waiting to be allowed); the badge numbers, including notifications |
 | `POST /conversations/direct`, `POST /conversations/group` | Open the chat with a person; make a group |
 | `GET, PATCH, DELETE /conversations/:id` | Detail; change a group; delete the chat for oneself |
 | `POST /conversations/:id/accept`, `/decline`, `/read`; `PUT /conversations/:id/mute` | Answer a request; mark read; mute |
@@ -259,15 +332,25 @@ Everything a platform admin does is under `/api/admin` (signed in and `Platform 
 | `GET, PUT /admin/settings`, `POST /admin/announce` | Switches; announcement |
 | `GET /app/status`, `POST /errors`, `POST /reports` | For every app: status, send an error, send a report |
 
+### Push: notifications for a closed app (`services/push.service.ts`, app side `ui/push.ts`)
+After sign-in the phone asks permission once, gets an Expo push token and gives it to the server (`PUT /notifications/push`), which keeps it on that device's `Session.pushToken`. Deleting a session, by sign-out, suspension or any other road, therefore stops its notifications; one phone belongs to the session that registered it last. `NotifyService.send` and `broadcast` push what they store, and every chat message pushes to the other members who have not muted the chat (channel `messages`; title the sender or group, body the first 120 characters). Sending goes to Expo's push service (`exp.host`), which hands it to Firebase Cloud Messaging; `frontend/google-services.json` ties the app `com.mindovia.app` to the Firebase project. A token Expo reports as gone is forgotten. `EXPO_ACCESS_TOKEN` in the server settings is optional. While the app is open nothing pops up: the bell and the Messages tab are already live. Pressing a notification opens `data.screen` with `data.params`. Not loaded in the browser or in Expo Go.
+
 ### Exam engine (`modules/exam/services/exam-engine.service.ts`, routes in `routes/exam.routes.ts`)
-Screens: `learn/my-exams`, `exam/create`, `edit`, `edit-question`, `publish`, `instructions`, `attempt` (the question palette is inside it), `result`, `solutions`, `attempts`, `submissions`, `evaluate`; an institution's exams are listed in `space/index`. Shared types and helpers are in `ui/exams.tsx`.
+Screens: `learn/my-exams`, `exam/create`, `edit`, `edit-question`, `publish`, `instructions`, `attempt` (the question palette is inside it), `result`, `solutions`, `attempts`, `submissions`, `evaluate`, `key`; an institution's exams are listed in `space/index`. Shared types and helpers are in `ui/exams.tsx`.
 
 - **Making.** Anyone can make an exam. It has sections; a question is single-answer, multiple-answer or written, with 2 to 8 options. The time allowed is 1 minute to 10 hours. Sections, and the questions inside a section, are put in a new order by holding one and dragging it (`ui/drag.tsx`); question numbers start at 1 in every section, in the editor, the attempt and the solutions. A question is saved only when it is complete; otherwise a prompt says what is missing. Only a draft can be changed. A published exam can be copied into a new draft, or unpublished while nobody has attempted it.
 - **Publishing.** "Only me" is private practice, repeatable. A teacher, owner or admin of an institution can publish to it: every student there gets one attempt. Either kind can be given a start time; nobody can start before it, and students do not see an institution exam at all until then (the owner and the institution's owner and admins do). With a start time, an institution exam either runs its clock from that moment for everyone (open exactly as long as it takes, so a late student has less time) or stays open for a longer period in which each student gets the full time. An institution exam's marks reach students in one of three ways: at once, when the teacher releases them, or at a time set when publishing (`resultVisibility` `IMMEDIATE`, `MANUAL`, `SCHEDULED` with `resultsAt`).
 - **Deleting.** In My exams, hold an exam and confirm (`ui/dialog.tsx`). There is no delete inside a published exam. An institution exam that students have taken cannot be deleted.
-- **Taking.** The server owns the clock: an attempt ends at the earlier of start + duration and the closing time, late answers are refused, and an unfinished attempt is closed and marked when next read. Each answer is saved as it is given and resent if the connection drops. During an institution exam, leaving the exam screen (another app or the home screen on a phone, another tab or window in a browser) is counted on the server, shown to the teacher in submissions, and the student is warned on return. If the teacher set a limit when publishing (`publishSettings.leaveLimit`), the attempt is closed and marked as it stands at that count (`endedForLeaving`). Leaves made while offline are sent when the connection returns. The back button does not leave an institution exam. In the Android app (a real build, not Expo Go) the exam is also taken pinned: `frontend/modules/exam-lock` is a small Android module of our own (`ui/examlock.ts` is its wrapper) that turns on Android's screen pinning, keeps the screen on and blocks screenshots while the attempt is open. The phone asks the student to agree; refusing shows "Pin the exam to carry on" while the clock runs, and undoing the pin counts as leaving. On iPhone, in Expo Go and in a browser there is no pinning, only the count.
+- **Taking.** The server owns the clock: an attempt ends at the earlier of start + duration and the closing time, late answers are refused, and an unfinished attempt is closed and marked when next read. Starting is safe to press twice: the database allows one attempt. Each answer goes into a queue that is also kept on the device (`ui/answers.ts`, `services/keep.ts`) and leaves it only when the server confirms it or definitely refuses it; the screen says "Saved" only then. It survives closing the app, and submitting waits for it. Every answer carries `rev`, its time, so a late older one never replaces a newer one. If the exam had closed before answers arrived, the student is told how many. During an institution exam, leaving the exam screen (another app or the home screen on a phone, another tab or window in a browser) is counted on the server, shown to the teacher in submissions, and the student is warned on return. If the teacher set a limit when publishing (`publishSettings.leaveLimit`), the attempt is closed and marked as it stands at that count (`endedForLeaving`). Leaves made while offline are sent when the connection returns. The back button does not leave an institution exam. In the Android app (a real build, not Expo Go) the exam is also taken pinned: `frontend/modules/exam-lock` is a small Android module of our own (`ui/examlock.ts` is its wrapper) that turns on Android's screen pinning, keeps the screen on and blocks screenshots while the attempt is open. The phone asks the student to agree; refusing shows "Pin the exam to carry on" while the clock runs, and undoing the pin counts as leaving. On iPhone, in Expo Go and in a browser there is no pinning, only the count.
 - **Marking.** Single and multiple answers are marked by the server (exact match gets the marks, a wrong answer loses the question's penalty, a skip is 0). Written answers are marked by hand, 0 to the question's marks: by the owner for a private exam, by the exam's owner or the institution's owner or admins otherwise.
-- **Never sent early.** Right answers, explanations and model answers go only to the exam's owner while editing, and to a student in solutions after submitting and once results are visible.
+- **Never sent early.** Right answers, explanations and model answers go only to those who run the exam, and to a student in solutions after submitting, once results are visible **and the exam is over for everyone** (`examOver`): its closing time has passed, or, without one, every student has taken it, and nobody is still taking it. Until then a student sees the marks and when the answers open. Practice and revision wait for the same moment. A teacher can end an exam early from Submissions (`POST /:id/close`); those taking it keep their time.
+- **Kinds of question.** Single answer, multiple answers (with part of the marks, when the teacher allows it: some right options and no wrong one), a **number** (exact or a range; `marking.ts` reads Hindi digits too) and written. A question, an option and a **passage** (`Passage`, shared by several questions of a section) can each have a picture. Text can hold formulas between `$…$`, and Hindi.
+- **Pictures** (`uploadPictures`) are private like class files. One goes when no question uses it any more; a copied exam shares them. When one file of a form is refused, the others are taken away again (`Storage` in `utils/cloudinary.ts`).
+- **Shuffling.** Questions, options or both, per attempt, from a seed, so an attempt always has the same order. Passage questions stay together; options are left in place when one speaks of the others ("All of the above").
+- **One student** (`ExamAllowance`, `exam/allowance`): extra time, or a chance to take the exam again or after it closed. Who allowed it and when is kept.
+- **Standing.** With the result a student sees rank, percentile and the class average, unless the teacher switched rank off. **Analysis** (`insight.service.ts`, `exam/analysis`), for those who run the exam: ranking, spread of marks, how each question went, and the results as a file.
+- **A wrong answer key** (`correctKey`, `PUT /:id/questions/:questionId/key`, screen `exam/key`, opened from "Questions and right answers" of a published exam). The owner, or an admin of the institution, changes the right options or cancels the question (full marks for everyone, left out of practice). All attempts are marked again (`remark`), revision records are put right, and students who can see their marks are told if theirs changed. `Question.keyChanges` keeps who, when, from what and to what. `Exam.keyVersion` makes marking that was under way start again.
+- **On time** (`keepTime`, every 30 seconds from `server.ts`). Closes attempts whose time is over, finishes marking a restart cut short (`ExamAttempt.toMark`, `Exam.remarking`), and at the time set for results lets them out and tells the students once (`Exam.resultsTold`). It works only while the server runs: one that sleeps catches up when it wakes.
 
 | Routes under `/api/exams` | For |
 |---|---|
@@ -275,6 +358,17 @@ Screens: `learn/my-exams`, `exam/create`, `edit`, `edit-question`, `publish`, `i
 | `/:id/publish, unpublish, copy`, `/audiences`, `/mine`, `/space/:institutionId` | Publish and list |
 | `POST/GET /:id/attempts`, `/attempts`, `/attempts/:attemptId` + `answers/:questionId, events, submit, result, solutions` | Take, results, history |
 | `/:id/submissions, release`, `/attempts/:attemptId/evaluation…` | Teacher: submissions, marking, releasing results |
+| `/:id/analysis, download`, `PUT /:id/students/:studentId/allowance` | Teacher: analysis, results as a file, extra time or another chance |
+
+### Importing a paper (`modules/exam/import/`, `POST /api/exams/import`, screens `exam/import` and `exam/review-import`)
+- **Flow.** One PDF (form field `file`, up to 10 MB and 60 pages, 30 an hour per person) is read in memory, never stored, and becomes a private draft exam. Papers are read one at a time. A PDF without text, with a password or with no numbered questions is refused with the reason, and nothing is created.
+- **`pdf-lines.ts`** turns pages into lines in reading order from the position of each piece of text (`pdf-parse`): two columns, raised and lowered digits (x², H₂O), and no headers, footers, page numbers or slanted watermarks.
+- **`paper-reader.ts`** finds the questions. It sets the answer key or solutions apart, picks the best run of question numbers (so numbered statements inside a question and cover instructions are not questions), then splits each question into text, options, answer and explanation. It reads sections, subjects, marks, negative marks, time and passages when they are printed. No AI, and nothing is guessed.
+- **Doubts.** A question with no printed answer is kept without one. `Question.doubts` (`options`, `figure`, `number`, `characters`, `passage`) says what else to look at; saving the question or "Looks fine" clears it.
+- **Check questions** lists what needs a look: tap the right option (`PUT /:id/questions/:questionId/check`), or give all questions with options the same marks (`PUT /:id/marks`). The editor links to it while something is left. Everything else is changed in the editor.
+- **Publishing is refused** while a question with options has no right answer.
+- **Not read:** pictures (the question is marked "Needs its figure"), stacked fractions and other laid-out maths, old non-Unicode Hindi fonts, a key in a separate file.
+- Tests: `tests/import.test.ts`, with sample PDFs in `tests/papers/`.
 
 ### Personal learning (`modules/exam/services/learning.service.ts`, routes in `routes/practice.routes.ts`, screens in `app/ui/learn/`)
 Practice, revision and progress, all worked out from one record per person per question (`QuestionRecord`): right and wrong counts, the last answer, when it is next due, and whether it is bookmarked. Written questions are left out: there is no right or wrong to count.
@@ -306,30 +400,55 @@ Practice, revision and progress, all worked out from one record per person per q
 | `/institutions/admin/review`, `/institutions/admin/:id/decision` | Platform admin: new institutions (everything else is under `/admin`) |
 
 ### Settings (`backend/.env`, or Environment in Render)
-`MONGO_URI`, `JWT_SECRET`, `ENCRYPTION_KEY`, `BREVO_API_KEY`, `MAIL_FROM`, `CLOUDINARY_*`, `CORS_ORIGIN`, `TRUST_PROXY`. See `backend/.env.example`. Never commit real values.
+`MONGO_URI`, `JWT_SECRET`, `ENCRYPTION_KEY`, `BREVO_API_KEY`, `MAIL_FROM`, `CLOUDINARY_*`, `CORS_ORIGIN`, `TRUST_PROXY`, and on a developer's computer `DB_NAME`. The server does not start without the first three. See `backend/.env.example`. Never commit real values.
 
 ## 5. Run and test
 
 | Where | Command | Does |
 |---|---|---|
-| `backend/` | `npm run dev` | Server on port 5000 with the real Atlas database from `.env`; real emails. Normal way to run. Atlas holds the demo accounts `demo_student`, `demo_teacher`, `demo_institution` (to delete before launch) |
+| `backend/` | `npm run dev` | Server on port 5000 with the Atlas database named by `DB_NAME` (`mindovia_dev`, a copy of the live one made on 20 Dec 2026); real emails. Normal way to run. Without `DB_NAME` it refuses, so the live database (`test`) is never used by accident. Both hold the demo accounts `demo_student`, `demo_teacher`, `demo_institution` (to delete before launch) |
 | `backend/` | `npm run dev:local` | Server on port 5000 with its own local database; emails are printed |
-| `backend/` | `npm test` | Phase 1 and 2 tests on a temporary database |
+| `backend/` | `npm run db:backup` | Copies the live database into `backend/backups` (only reads; keeps the newest 14; contains personal data). Pictures are with Cloudinary and not in it |
+| `backend/` | `npm run db:restore -- <folder> <new name>` | Puts a copy into a new, empty database. Tried on 20 Dec 2026 with the real data |
+| `backend/` | `npm test` | Server tests on a temporary database |
+| `frontend/` | `npm test` | Tests of the exam answer queue, the QR code and amounts |
 | `backend/` | `PORT=5001 BREVO_API_KEY= MAIL_FROM= npm run dev:local` | A throwaway test server: own database, emails printed, real Cloudinary. Delete `backend/.localdb` afterwards |
 | `frontend/` | `npx expo start --go --lan` | App in the browser (port 8081) and Expo Go for SDK 56 |
+| `frontend/` | `npx expo export -p web` | Builds the website into `frontend/dist` |
+
+**Putting the web app online**
+1. Build with `EXPO_PUBLIC_API_URL` set to the live server (`https://…/api`). `.env.local` points to the laptop, and a value given with the command wins over it.
+2. Serve `dist` as a static site. `/ui/learn` must give `ui/learn.html` or `ui/learn/index.html`, and an address without a file `+not-found.html`.
+3. Add the website's address to `CORS_ORIGIN` on the server, separated by a comma.
 
 ## 6. Known gaps
-- Screens hidden since the redesign still contain sample data, but cannot be opened.
+- **See section 8 for the full audit**. The eight things to fix first are done in the code; see "Before the live server is updated" in section 1.
+- The code from before the redesign was removed on 20 Dec 2026. `OLD_CODE_BLUEPRINT.md` describes all of it, and the git tag `old-code-archive` holds every file. The old collections and their data are still in MongoDB, where nothing reads them; account deletion does not clear them.
 - Admin: no way to delete an account or an institution outright, no export of data, and error reports carry no device model. The privacy, terms and deletion pages are drafts.
-- Personal learning: a published exam cannot be given subjects afterwards (unpublish it, or copy it); the old `/api/personal-learning` routes and the `Bookmark` and `RevisionQueue` models are no longer used by any screen and have not been removed; no AI tutor or study plan.
-- The older exam routes and the community backend have not been reviewed since the redesign.
-- Notifications reach only an open app. Nothing is pushed to a closed one, and chat messages do not ring.
-- Exams: no images, maths or Hindi typing in questions; no per-class audience (an institution exam goes to all its students); nothing is emailed or pushed when an exam is published.
+- Personal learning: a published exam cannot be given subjects afterwards (unpublish it, or copy it); the old `Bookmark` model is still read by the student dashboard and cleared on account deletion, but nothing writes it; no AI tutor or study plan.
+- Push notifications are built but have never been delivered to a phone: that needs a build and the Firebase key in the Expo account. iPhone would also need an Apple key. A phone signed out with no internet keeps receiving until its session ends.
+- Exams: pictures in an imported PDF are not taken over; no question bank; no per-class audience (an institution exam goes to all its students); nothing is emailed or pushed when an exam is published.
+
+- **Cut-off text on Android**, seen on the first screen in the emulator (20 Dec 2026): "Mindovi", "Create accou…". The cause is not known yet, nor whether other screens do it. Formulas, pictures, attendance and fees have not been looked at on a phone.
 
 ## 7. Change log
 
 | Date | Change |
 |---|---|
+| 20 Dec 2026 | **The logo**: a pencil bent into an M, in the app, the website and all icon files. Its right leg, the pencil, draws the line under it wherever something loads; the round loaders are gone. |
+| 20 Dec 2026 | **First page and sign-in pages, livelier.** A drawn teacher and student who move (and shut their eyes while a password is typed) instead of a sample question, floating drawings, a strip of subjects, three steps from a paper to an exam, a shelf of books. The browser's own box inside fields is gone. |
+| 20 Dec 2026 | **Phase 10, the web app.** The same app laid out for wide windows: sidebar, chat list beside the chat, exam with the question list at its side, cards in columns, a landing page and sign-in layout, keys and right click. New `ui/wide.tsx`, `ui/web/`, `app/+html.tsx`; the server is unchanged. |
+| 20 Dec 2026 | **Fees, step 1** (phase 9): fees per class in instalments, discounts, UPI QR code, payments confirmed by staff, receipts, reminders, two new permissions. Attendance and fees also open from a student's page under People. Privacy and deletion pages name both. |
+| 20 Dec 2026 | **Attendance** (phase 9): by day or by subject as the institution chooses, corrections kept, holidays left out, reports as a file. |
+| 20 Dec 2026 | **Exam additions:** pictures, formulas, Hindi, number answers, passages, part marks, shuffling, extra time and second chances, rank, percentile, average, analysis, results as a file. Found with the real file service and fixed for all private uploads: when one file of a form was refused, the others stayed in storage and the person saw a server error. |
+| 20 Dec 2026 | **No parents.** Students under 18 sign up by themselves: the parent's email, the consent page, `guardian.service.ts`, `POST /account/guardian`, `User.guardian`, `PUBLIC_URL` and the waiting card in Messages are removed. No stored account had any of it. The limits on who may write to a student under 18 stay. |
+| 20 Dec 2026 | **Seven more fixes from section 8.** Right answers held back until an exam is over for everyone, and Close the exam; correcting or cancelling a question after publishing, with everyone marked again; a half-minute job that ends exams and releases results; private class and chat files with links that end; account deletion that also removes messages, homework, files and private exams, and closes an owned institution; suspended and closed institutions locked everywhere; passwords of 8 or more, not easy ones. New: `utils/password.ts`, `exam/key.tsx`, `SHUT`, `mustBeOpen`, `useFresh`. Removed: `requireOpenMember`. Tests: `holes.test.ts`. There were no stored files in the live database, so nothing had to be moved. |
+| 20 Dec 2026 | Message requests (adults only) moved from their own tab into the chat list, with the question to allow or block inside the chat. Students under 18 still cannot be reached by strangers |
+| 20 Dec 2026 | **The six fixes before real students.** Exam answers are kept on the device until the server confirms them; limits are per account; every collection has its indexes and an exam one attempt; development has its own database, with backup and restore; under-18s need a parent's yes and adults reach them only through a shared class; requests over 200 kB are refused, the server does not start without its keys, own icon and splash, the "All screens" list is gone |
+| 20 Dec 2026 | **Old code removed.** 251 files from before the redesign: every screen outside `app/ui`, `components`, `redesign`, `theme`, `hooks`, `constants`, `data`; on the server 14 route files with their controllers, services, validators and models, and the old parser. `/users` and `/learning` lost the routes no screen used. New `OLD_CODE_BLUEPRINT.md`; the code is in the git tag `old-code-archive`. No data was touched. |
+| 20 Dec 2026 | **Phase 3, importing a paper.** New `modules/exam/import` (rules, no AI), `POST /exams/import`, `PUT /exams/:id/marks`, `PUT /exams/:id/questions/:questionId/check`, `Question.doubts`; publishing needs every right answer. Screens Import a paper and Check questions replace the placeholders. Tests: `import.test.ts`. The old parser is untouched and unused. |
+| 20 Dec 2026 | Section 8 added: the professional audit of 19 Dec 2026 (what each feature does now and what is expected). No code changed. |
+| 19 Dec 2026 | **Push notifications.** `expo-notifications` installed; `services/push.service.ts`, `Session.pushToken`, `PUT, DELETE /notifications/push`; notifications and chat messages are pushed to closed apps. App: `ui/push.ts`, `google-services.json`, the notifications plugin in `app.json`. The Android package is now `com.mindovia.app`. Privacy page names Expo and Google. Test added to `chat.test.ts`. |
 | 19 Dec 2026 | **Phase 8, admin and launch.** New `modules/admin` (`admin.service.ts`, `platform.service.ts`) and `routes/admin.routes.ts`; models `ErrorReport`, `PlatformSetting`, `Report` rewritten; `User.suspendedAt`, `Exam.blocked`. Suspension, institution suspension, exam removal, reports, error reports, maintenance and oldest-version switches, announcements, activity log, public privacy, terms and deletion pages. The old `/users/admin/*` and `/dashboard/admin` routes and `platform-dashboard.service.ts` are gone. App: admin screens rewritten (Home, Users, Exams, Moderation, Settings) and added (account, institutions, institution, error reports, announcement, activity), the Report screen and its four entry points, `ui/gate.tsx`, `ui/errors.ts`, `ui/admin.tsx`, a themed crash screen, Help links. Final deletion clears more. `eas.json` names the server for builds. Tests: `admin.test.ts` (5). |
 | 19 Dec 2026 | **Phase 7, chat and notifications.** New messaging engine (`modules/chat`: `Conversation`, `ChatMessage`, `chat.service.ts`) at `/chat`, replacing the old chat and group controllers and routes (deleted). `socket.ts` rewritten to push only. New `Notification` model, `notify.service.ts` and `/notifications`, called from notices, homework, the library, exams, join requests and class lists. App: `ui/live.tsx` (connection and badges), `ui/chat.tsx`, six chat screens and the notifications screen replace their placeholders; `Bell` and the Messages badge in the kit; `Menu` in `ui/dialog.tsx`. Tests: `chat.test.ts` (29 in all). Seen working live in a browser with two accounts; not yet on a phone |
 | 19 Dec 2026 | **Phase 6, teaching tools.** New models `Material`, `Homework`, `HomeworkSubmission`; `teaching.controller.ts` with `/materials` and `/homework`; a file uploader for class files. Screens: Library and Homework pages and tiles, add a note or lecture, note and lecture viewer, give or change homework, the homework screen for students and teachers, check homework. The old placeholder screens are replaced (`space/library.tsx` deleted). Tests: `teaching.test.ts` (25 in all) |
@@ -362,3 +481,144 @@ Practice, revision and progress, all worked out from one record per person per q
 | 18 Dec 2026 | Keyboard no longer covers content on any screen (`ui/keyboard.tsx`). Added this file |
 | 17 Dec 2026 | Phase 1 built: accounts, sessions, email codes, deletion, institution approval and joining. Sample data removed from screens and backend. Security fixes: role change through the profile, missing membership checks, chat event checks |
 | Dec 2026 | New design copied into `app/ui` |
+
+## 8. Professional audit (19 Dec 2026)
+
+A read-only check of the whole codebase against what a professional product is expected to do, done by six independent reviews (security, exams, institutions and admin, chat and notifications, the app, operations). Items marked ✔ were confirmed in the code a second time; the rest are one reviewer's reading and should be re-checked when picked up. Nothing was changed by the audit. A ticked box is fixed; a row starting "Fixed" too.
+
+**Verdict:** the redesigned code is sound at its core, but the app is not ready for real schools: old code left running opened serious holes (removed on 20 Dec 2026), and several things a professional product must have are missing.
+
+### 8.1 Fix before anyone real uses it
+- [x] **Old server routes were still open.** Removed on 20 Dec 2026, with the holes they had (listed in `OLD_CODE_BLUEPRINT.md`, section 6). The live server still runs the old code until it is updated.
+- [x] **A failed answer save is shown as "Saved"** ✔ (`app/ui/exam/attempt.tsx:138`): any error reply but 409 drops the answer from the unsent queue. Unsent answers are also only in memory, so they are lost if the app is killed. Expected: drop only on a definite refusal, retry 5xx and 429, keep the queue on the device.
+- [x] **One request limit for a whole school** ✔ (`app.ts:32`): 500 requests per 15 minutes per network address, 100 for `/auth`. A class on one Wi-Fi exhausts it during an exam, and with the item above loses answers silently. Expected: limit per signed-in user, per address only when signed out.
+- [x] **Exam collections have no indexes** ✔ (`Exam`, `ExamAttempt`, `ExamResult`, `Section`; `Question` has none on `examId`). Also missing: `InstitutionJoinRequest` (none at all), `InstitutionMember.userId`, `Class.institutionId/students/teacherId`, `Announcement.institutionId`, `Notification {userId, readAt}`.
+- [x] **Development runs on the live database, with no backups.** (Separated; backup and restore tried. Scheduling them is still open.) The Atlas database is the one `npm run dev` uses, and the free tier keeps no backups. Expected: separate development and live databases, scheduled backups, a restore that has been tried.
+- [x] **A missing `ENCRYPTION_KEY` destroys chat history** ✔ (`utils/encryption.ts:11`): the server starts with a random key and every message written is unreadable after a restart. Expected: refuse to start without it; all required settings checked in one place at boot (`MONGO_URI`, `CORS_ORIGIN`, mail and Cloudinary keys too).
+- [x] **Template artwork and a developer screen in the build** ✔: the splash image is Expo's logo (same file as `expo-logo.png`), the icon and adaptive icon are the template's; the "All screens" list at `/ui` opens for any signed-in user (`_layout.tsx:65`).
+- [x] **JSON bodies of 50 MB accepted on every route, before sign-in** ✔ (`app.ts:27`). Expected: about 100 kB by default, more only where needed.
+
+### 8.2 Sign-in and accounts
+| Now | Professional norm |
+|---|---|
+| **Fixed 20 Dec 2026.** Password: 6 characters and a digit | 8 or more, common passwords refused |
+| A signed-out device keeps its live connection: only admin actions call `kick` ✔ | Cut the socket whenever a session ends (sign-out, sign out others, password change, expiry) |
+| **Fixed 20 Dec 2026.** Nothing shown or recorded at sign-up about Terms and Privacy | Links on the sign-up screen, acceptance stored with version and time (Play policy) |
+| Admins sign in like students | A second factor or password re-entry for suspending, making admins, maintenance |
+| Changing password, deleting the account and transferring ownership have no guess limit of their own | The same strict limit as sign-in |
+| Sign-up says "an account with this email already exists" | A neutral reply; tell the owner by email |
+| A session ends 30 days after sign-in whatever the use; one device cannot be signed out by itself; no email on password change or new device | Sliding expiry, per-device sign-out, security emails |
+| `GET /users/search` lists every account on the platform | Search only inside shared institutions |
+| One secret signs sessions, step tokens and email codes | Separate keys, able to be changed |
+
+### 8.3 Children's safety and privacy (the largest gap for a school app)
+| Now | Professional norm |
+|---|---|
+| **Fixed 20 Dec 2026.** Any adult in an institution can privately message any child, with no oversight (`chat.service.ts` `startDirect`) | Contact limited to class relationships, institution controls (off, class only, hours), a record for staff–student chats |
+| **Fixed 20 Dec 2026.** Strangers find accounts by the start of a username and send requests; `messageMe` defaults to `Everyone` ✔ | Off by default for minors; exact username only; no files in requests |
+| **Fixed 20 Dec 2026.** A stranger's request shows its text on the lock screen before it is accepted | "New message request" only; a setting to hide previews |
+| Anyone adds up to 255 people to a group without consent; no limit on groups | Invite and accept, or "who can add me"; limits per person |
+| **Fixed 20 Dec 2026.** A chat once open stays open after a teacher or member leaves the institution | Close or turn back into a request when the shared institution ends |
+| **Age fixed 20 Dec 2026; parental consent built and taken out again the same day by the owner's decision.** No age, no guardian collected | Parental consent for under-18s (DPDP Act s.9), or the school consenting under a written agreement |
+| `/privacy`, `/terms`, `/delete-account` are drafts: no operator name and address, grievance officer, lawful basis, retention per kind of data, rights, where data is kept, breach notice | A lawyer-reviewed policy covering these |
+| **Fixed 20 Dec 2026.** Delete-for-everyone, edit and decline leave no copy, so an abuser can send, be read, unsend | A short, access-controlled moderation copy on a platform with minors |
+| No screening of pictures or files; file type trusted from the client | Content check by bytes, malware scan, image screening |
+| Last seen, online, read receipts always shown; blocking does not hide presence everywhere or cover shared groups | Per-person switches, off or limited for children; a block hides everything |
+| **Fixed 20 Dec 2026.** Final deletion keeps the person's messages, chat memberships, homework files, educator profile, drafts | Deletion that covers every collection and file, matching the public page |
+
+### 8.4 Exams and personal learning
+| Now | Professional norm |
+|---|---|
+| **Fixed 20 Dec 2026.** With immediate results, a student who submits sees the answer key while the window is still open for others | Hold solutions until the window closes |
+| **Fixed 20 Dec 2026.** A wrong answer key cannot be corrected once anyone has attempted | Correct, cancel or give bonus on a live exam, then re-score with a record |
+| **Fixed 20 Dec 2026.** An expired attempt closes only when someone next opens it; scheduled results have no job | A server job that closes attempts and releases results on time |
+| **Fixed 20 Dec 2026.** "One attempt" is check-then-create (`exam-engine.service.ts:493`): a double tap makes two | A unique database rule |
+| **Fixed 20 Dec 2026.** `finish` flags the attempt, then marks it: a crash between leaves it without a result for good | Mark and flag together, or repair on read |
+| **Fixed 20 Dec 2026.** Everyone gets the same question and option order. A question bank is still open | Per-student shuffle stored on the attempt; a question bank |
+| **Fixed 20 Dec 2026.** No re-attempt, reopen or extra time for one student | Per-student overrides, logged |
+| **Fixed 20 Dec 2026.** All-or-nothing marking for multiple answers; no rank, percentile, average, item analysis, export; no notice when results are released | These |
+| **Fixed 20 Dec 2026.** No images, maths, Hindi, numeric-answer or passage questions | These |
+| Leaving the app is reported only by the app; nothing recorded about device, platform or address; two devices can hold one attempt | Treat as deterrence; record client, pin state and device per attempt; one device per attempt |
+| The owner of an exam keeps staff rights after leaving the institution | Check active membership on every staff action |
+| **Fixed 20 Dec 2026.** Student home lists the three newest published exams of the whole platform ✔ (`student-dashboard.service.ts:84`) | Only exams the person may open |
+| The "New exam" notice formats the time on the server with no time zone | Format on the device |
+| Back leaves a personal exam silently while the clock runs; no leave warning in the browser | Confirm before leaving, everywhere |
+| Revision step advances on any right answer, even five in one sitting; learning routes load every record on each call | Advance only when due; count in the database |
+
+### 8.5 Institutions, classes and teaching
+| Now | Professional norm |
+|---|---|
+| **Fixed 20 Dec 2026.** In a suspended, closing or rejected institution members still approve joins, edit classes, hand in homework ✔ (`memberWith` checks status only when `open` is passed) | Read-only or locked for everyone, in one place; members told |
+| **Partly fixed 20 Dec 2026:** it now becomes `Closed` when the account is erased. An owner deleting their account leaves the institution `Closing` and ownerless for good; ownership transfer needs a role nobody can be given any more | Forced hand-over or a clean closure with export; a working transfer |
+| **Fixed 20 Dec 2026.** Library files, homework sheets and hand-ins are public Cloudinary links that work forever without signing in | Private delivery with short-lived signed links after a membership check |
+| `GET /institutions/:id/members` gives every member to any member, students included, unpaged | Paging and search; students see classmates |
+| Removing a member deletes only the membership row: the class keeps its teacher, nothing is logged, an expelled student can rejoin with the same code | Reassign first, a ban flag, a log, a notice to the person |
+| **Fixed 20 Dec 2026.** Join requests: no unique rule, two taps make two. Still open: a refused person can ask again at once | Unique pending request; a cool-down |
+| Deleting a class or homework destroys every submission, mark and file; the roster is replaced whole on save | Archive; add and remove one at a time; a confirm that says what is lost |
+| Any teacher of a class can check or delete another teacher's homework; no hand-in history, no closing date | Ownership by author or class teacher; history; an optional last date |
+| A notice always goes to the whole institution, cannot be edited, has no read tracking | Audience by class or role, edit, read receipts |
+| Sending to N people runs N count queries inside the request | A background queue in batches |
+| Old `PATCH /institutions/:id/settings` writes name, logo, website unvalidated | One validated path |
+| **Partly fixed 20 Dec 2026:** attendance, fees (step 1) and exports of both are built. Still missing | Timetable, bulk import by CSV, gradebook, academic years and promotion |
+
+### 8.6 Chat, notifications and push
+| Now | Professional norm |
+|---|---|
+| Every live event makes each device reload the whole inbox and recount (`unread()` runs the full `list()`, up to 300 chats, with writes) | Per-member counters; update from the event; a paged inbox |
+| In a group every device answers each message with a delivered receipt sent to all members | No per-member receipts in large groups, or batched to the sender |
+| No per-person limit on sending, starting chats, groups, search; no per-socket limit on `typing` and `delivered` | Limits per action |
+| Receipt markers are read-then-set and can move backwards; two retries with one `clientId` can give a 500 | `$max` updates; catch the duplicate and return the message |
+| **Fixed 20 Dec 2026.** `edit` skips the checks `send` makes (blocked, admins-only, request cap) | The same check |
+| Files are uploaded before membership is checked | Authorise first |
+| Push: only tickets are read, no receipts, retry or queue; no grouping or badge count; no per-type switches or quiet hours; iPhone not set up | A queue with retries and receipts; preferences |
+| Presence and delivery live in one process; `User.isOnline` stays true after a restart | A shared store (Redis) before a second server; reset at boot |
+| Outgoing messages live in the screen: leaving loses failed ones; the chat is marked read even when the screen is not in view | A saved outbox; mark read only while focused |
+| Inbox and notifications are plain scroll lists; notifications never load past 40 | Virtual lists with paging |
+
+### 8.7 The app
+| Now | Professional norm |
+|---|---|
+| The old screens are gone, but unused packages are still installed (backend: `@google/genai`, `moment`; app: `country-state-city`, `katex`, `marked`, chart and icon libraries and more) | Remove the unused packages |
+| Every screen refetches on every visit (`useLoad`), tabs remount, no pull-to-refresh, lists unpaged | A cache layer, kept tabs, pull-to-refresh, virtual paged lists |
+| English only; dates fixed to `en-IN` | A string catalogue with Hindi at least |
+| A sleeping server shows a bare spinner for up to 70 s; no offline notice or retry | An always-on server; "connecting" and offline states; retry |
+| Home-made error reports: no native crashes, no source maps, lost when the server is down | Sentry or Crashlytics; a boundary per screen |
+| No app tests, no automatic checks, no over-the-air updates, no staging server | These |
+| Hardware back leaves sign-up and forms without asking; any signed-in user can open another role's screens by address | Back mirrors the header; role-aware routes |
+| Fixed heights with font scaling on (large system fonts will clip); some tap targets under 48 dp | `minHeight`, tested at 1.3× and 2× |
+| Links from server data opened without checking the scheme; chat pictures open in the browser | `https` only; an in-app viewer |
+| Notification permission asked at once after sign-in, with no explanation | A short screen first |
+| Permissions left to library defaults (camera and microphone may be requested) | Declare the smallest set |
+| Toggles and tabs keep the new value when a save fails | Roll back on error |
+
+### 8.8 Running the service
+| Now | Professional norm |
+|---|---|
+| Render free tier: sleeps when idle, so a 9:00 exam starts cold for the whole class; jobs and sockets stop while asleep | An always-on server |
+| No shutdown handling; an unhandled error is logged and the server carries on | Drain and close on SIGTERM; exit on an uncaught error |
+| `upgradeInstitutions()` runs on every start and can rewrite join codes; no record of what ran | Versioned run-once migrations as a deploy step |
+| No automatic checks, lint or deploy file for the server; types checked only at install | A pipeline on every push |
+| `console.*` only; no request log, metrics, uptime alert; `/health` says ok with the database down | Structured logs, an uptime monitor, a readiness check |
+| Email from a Gmail address, 300 a day, one try | An owned domain with SPF, DKIM and DMARC; a queue with retries |
+| Few transactions where several documents change together | Transactions or resumable steps |
+| `multer` 1.x, `cloudinary` 1.x, `moment`; about 710 `any` on the server; three code layouts side by side | Updated packages; one layout; typed requests |
+| Three parser test files never run; no tests for sockets, jobs, races | Coverage of these |
+| 27 MB PDF and design pictures tracked in git | Out of the repository |
+| What breaks first: about 100 students, the email limit and cold starts; about 1,000, the missing indexes and the single small server; about 10,000, 512 MB of storage and the need for a second server | — |
+
+### 8.9 Already at a professional level (do not redo)
+- Sessions behind every token, checked on each request; email codes; password reset; sign-in that does not reveal whether an account exists.
+- The exam clock is the server's; the new engine sends no answers during an attempt; submit cannot happen twice.
+- Permission checks inside institutions: no route was found that reaches another institution's data through the new code. Join codes are random and rate-limited.
+- Chat: membership checked on every call, targets worked out on the server, messages encrypted at rest with AES-256-GCM, push tied to the session.
+- Admin: every route guarded, reasons required, last-admin guard, actions logged.
+- The design system: accessibility labels and roles, colour contrast passing AA throughout, token in the phone's keychain.
+- No secret was ever committed.
+
+### 8.10 Suggested order
+1. ~~Remove the old routes and the dead screens (8.1).~~ Done on 20 Dec 2026; the live server still needs the update.
+2. ~~Fix answer saving and the request limit.~~ Done on 20 Dec 2026.
+3. ~~Add the indexes and the one-attempt rule.~~ Done on 20 Dec 2026.
+4. ~~A separate live database with backups.~~ Done on 20 Dec 2026, by hand. Scheduled backups and an always-on server are open.
+5. ~~Close the child-safety gaps in chat.~~ The first rows of 8.3 are done; screening pictures and hiding presence are open.
+6. The rest, feature by feature.

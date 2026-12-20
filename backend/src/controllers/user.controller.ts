@@ -1,59 +1,11 @@
 import { Request, Response } from 'express';
 import { sharePicture } from '../services/institution.service';
 import User from '../models/User';
-import UserProgress from '../models/UserProgress';
-import Attempt from '../models/Attempt';
-import Test from '../models/Test';
-import InstitutionMember from '../models/InstitutionMember';
 import ApiError from '../utils/ApiError';
 import ApiResponse from '../utils/ApiResponse';
 import asyncHandler from '../utils/asyncHandler';
 import { changePassword } from '../services/auth.service';
 import { deleteImageByUrl } from '../utils/cloudinary';
-
-export const searchUsers = asyncHandler(async (req: Request, res: Response) => {
-    const q = req.query.q as string;
-    if (!q) return res.status(200).json(new ApiResponse(200, [], 'No query'));
-
-    // Escape regex metacharacters — q comes straight from the client and was
-    // previously interpolated into $regex unescaped (ReDoS / pattern injection risk).
-    const escapedQ = q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-
-    const users = await User.find({
-        emailVerified: true,
-        deletionStatus: 'Active',
-        $or: [
-            { username: { $regex: escapedQ, $options: 'i' } },
-            { displayName: { $regex: escapedQ, $options: 'i' } }
-        ]
-    })
-        .select('displayName username avatar globalRole targetExamination')
-        .limit(20);
-
-    res.status(200).json(new ApiResponse(200, users, 'Users fetched'));
-});
-
-export const getInstitutionUsers = asyncHandler(async (req: Request, res: Response) => {
-    const institutionId = req.query.institutionId as string;
-    const role = req.query.role as string;
-
-    if (!institutionId) throw new ApiError(400, 'institutionId is required');
-    const me = await InstitutionMember.findOne({ institutionId, userId: req.user.id, status: 'Active' });
-    if (!me) throw new ApiError(403, 'Only members can see this');
-    const canSeeEmail = me.role === 'Owner' || me.role === 'Institution Admin';
-
-    // Institution membership (and each member's role within that institution) is
-    // tracked on InstitutionMember, not on User — User has no institutionId/role
-    // fields, so filtering User.find() directly by them always matched nothing.
-    const memberFilter: any = { institutionId, status: 'Active' };
-    if (role) memberFilter.role = role;
-
-    const members = await InstitutionMember.find(memberFilter)
-        .populate('userId', `displayName username avatar globalRole${canSeeEmail ? ' email' : ''}`);
-
-    const users = members.filter((m: any) => m.userId).map((m: any) => ({ ...m.userId.toObject(), institutionRole: m.role }));
-    res.status(200).json(new ApiResponse(200, users, 'Institution users fetched'));
-});
 
 export const checkUsername = asyncHandler(async (req: Request, res: Response) => {
     const username = String(req.query.username || '').trim().toLowerCase();
@@ -70,16 +22,6 @@ export const checkUsername = asyncHandler(async (req: Request, res: Response) =>
     }
     
     return res.status(200).json(new ApiResponse(200, { available: true }, 'Username available'));
-});
-
-export const getUserByUsername = asyncHandler(async (req: Request, res: Response) => {
-    const { username } = req.params;
-    if (!username) throw new ApiError(400, 'Username is required');
-
-    const user = await User.findOne({ username, emailVerified: true, deletionStatus: 'Active' }).select('displayName username avatar globalRole targetExamination badges streak');
-    if (!user) throw new ApiError(404, 'User not found');
-    
-    res.status(200).json(new ApiResponse(200, user, 'User profile fetched'));
 });
 
 export const getProfile = asyncHandler(async (req: Request, res: Response) => {
@@ -131,69 +73,3 @@ export const updatePassword = asyncHandler(async (req: Request, res: Response) =
     await changePassword(req.user.id, req.sessionId!, req.body.oldPassword, req.body.newPassword);
     res.status(200).json(new ApiResponse(200, null, 'Password changed. Your other devices were signed out.'));
 });
-
-export const getDashboard = asyncHandler(async (req: Request, res: Response) => {
-    // 1. Fetch recent activity (attempts)
-    const attempts = await Attempt.find({ user: req.user.id })
-        .sort({ createdAt: -1 })
-        .limit(3)
-        .populate('test', 'title');
-    
-    // 2. Fetch upcoming exams
-    const upcomingTests = await Test.find({ isLive: true, liveDate: { $gt: new Date() } })
-        .sort({ liveDate: 1 })
-        .limit(2);
-    
-    const formattedActivity = attempts.map(a => ({
-        id: a._id,
-        title: (a.test as any)?.title || 'Mock Test',
-        score: a.score,
-        date: a.createdAt
-    }));
-
-    const formattedUpcoming = upcomingTests.map(t => ({
-        id: t._id,
-        title: t.title,
-        date: t.liveDate
-    }));
-
-    res.status(200).json(new ApiResponse(200, {
-        recentActivity: formattedActivity,
-        upcomingTests: formattedUpcoming
-    }, 'Dashboard fetched'));
-});
-
-export const getStats = asyncHandler(async (req: Request, res: Response) => {
-    const attempts = await Attempt.find({ user: req.user.id });
-    
-    const totalScore = attempts.reduce((acc, curr) => acc + curr.score, 0);
-    const totalAccuracy = attempts.reduce((acc, curr) => acc + curr.accuracy, 0);
-    const totalTime = attempts.reduce((acc, curr) => acc + curr.timeSpent, 0);
-
-    const stats = {
-        testsAttempted: attempts.length,
-        averageScore: attempts.length ? Math.round(totalScore / attempts.length) : 0,
-        accuracy: attempts.length ? Math.round(totalAccuracy / attempts.length) : 0,
-        rank: null,
-        studyHours: Math.round(totalTime / 60)
-    };
-
-    res.status(200).json(new ApiResponse(200, stats, 'Stats fetched'));
-});
-
-export const getProgress = asyncHandler(async (req: Request, res: Response) => {
-    const progress = await UserProgress.findOne({ user: req.user.id });
-    res.status(200).json(new ApiResponse(200, progress || { completedTopics: 0 }, 'Progress fetched'));
-});
-
-export const getBadges = asyncHandler(async (req: Request, res: Response) => {
-    const user = await User.findById(req.user.id).populate('badges');
-    res.status(200).json(new ApiResponse(200, user?.badges || [], 'Badges fetched'));
-});
-
-export const getStreak = asyncHandler(async (req: Request, res: Response) => {
-    const user = await User.findById(req.user.id);
-    res.status(200).json(new ApiResponse(200, { streak: user?.streak || 0 }, 'Streak fetched'));
-});
-
-// Admin Controllers

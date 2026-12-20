@@ -7,16 +7,20 @@ import { type CalendarEvent, EventRow, kindName, upcoming } from './calendar';
 import type { Notice } from './notices';
 import { can, Heading, type Space } from './shared';
 
-/** What is new in the institution, under the tiles of its front page. */
-export function Overview({ space }: { space: Space }) {
-  const notices = useLoad<Notice[]>(`/announcements?institutionId=${space._id}`);
-  const events = useLoad<CalendarEvent[]>(`/institutions/${space._id}/calendar`);
+/** What is new in the institution, under or beside the tiles of its front page. Null when there is nothing. */
+export function useOverview(space?: Space | null) {
+  const notices = useLoad<Notice[]>(space ? `/announcements?institutionId=${space._id}` : null);
+  const events = useLoad<CalendarEvent[]>(space ? `/institutions/${space._id}/calendar` : null);
   const latest = notices.data?.[0];
   const next = upcoming(events.data ?? []).slice(0, 3);
+  if (!space) return null;
+  const code = space.studentJoinCode && !can(space).holds('settings');
+  const asking = (!notices.data && !notices.error) || (!events.data && !events.error);
+  if (!asking && !code && !latest && !next.length) return null;
   return (
     <>
       {/* Those who change settings find the codes there. Others who may hand out the student code see it here. */}
-      {space.studentJoinCode && !can(space).holds('settings') ? (
+      {code ? (
         <Card bg={c.yellow} lift={4} gap={2}>
           <T size={14} lh={18} w={600}>
             Student join code

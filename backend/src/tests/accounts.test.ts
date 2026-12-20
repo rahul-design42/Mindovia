@@ -3,6 +3,7 @@ import http from 'node:http';
 import { after, before, test } from 'node:test';
 
 process.env.JWT_SECRET = 'test-secret';
+process.env.ENCRYPTION_KEY = 'ab'.repeat(32);
 process.env.NODE_ENV = 'development'; // emails go to the log, where this test reads the codes
 // Empty, not deleted: dotenv would put the real values from .env back and the tests would send real email.
 process.env.BREVO_API_KEY = '';
@@ -36,7 +37,7 @@ const letResend = () => EmailCode.updateMany({}, { sentAt: new Date(0) });
 const PASSWORD = 'long-enough-1';
 const signUp = async (name: string, role = 'student', place = `${name} school`) => {
   const email = `${name}@example.com`;
-  const r = await call('POST', '/auth/register', { role, displayName: name, username: name, email, password: PASSWORD, ...(role === 'institution' ? { institution: { name: place, institutionType: 'School' } } : {}) });
+  const r = await call('POST', '/auth/register', { role, displayName: name, username: name, email, password: PASSWORD, birthDate: '2000-01-01', agree: true, ...(role === 'institution' ? { institution: { name: place, institutionType: 'School' } } : {}) });
   assert.equal(r.status, 201, r.raw);
   const v = await call('POST', '/auth/verify-email', { verifyToken: r.data.verifyToken, code: codeFor(email) });
   assert.equal(v.status, 200, v.raw);
@@ -65,7 +66,7 @@ after(async () => {
 });
 
 test('sign-up needs a real code, and nobody can pick admin', async () => {
-  const form = { displayName: 'A', username: 'amy', email: 'Amy@Example.com', password: PASSWORD };
+  const form = { displayName: 'A', username: 'amy', email: 'Amy@Example.com', password: PASSWORD, birthDate: '2000-01-01', agree: true };
   assert.equal((await call('POST', '/auth/register', { ...form, role: 'Platform Admin' })).status, 400);
   assert.equal((await call('POST', '/auth/register', { ...form, role: 'student', password: 'shrt1' })).status, 400);
   const r = await call('POST', '/auth/register', { ...form, role: 'student', globalRole: 'Platform Admin', emailVerified: true });
@@ -84,7 +85,7 @@ test('sign-up needs a real code, and nobody can pick admin', async () => {
 });
 
 test('five wrong codes use a code up', async () => {
-  const r = await call('POST', '/auth/register', { role: 'student', displayName: 'B', username: 'bob', email: 'bob@example.com', password: PASSWORD });
+  const r = await call('POST', '/auth/register', { role: 'student', displayName: 'B', username: 'bob', email: 'bob@example.com', password: PASSWORD, birthDate: '2000-01-01', agree: true });
   const code = codeFor('bob@example.com');
   const wrong = code === '000000' ? '111111' : '000000';
   for (let i = 0; i < 5; i++) await call('POST', '/auth/verify-email', { verifyToken: r.data.verifyToken, code: wrong });
@@ -96,7 +97,7 @@ test('five wrong codes use a code up', async () => {
 });
 
 test('a second sign-up for an unverified email cannot take over the first', async () => {
-  const form = { role: 'student', displayName: 'V', username: 'victim', email: 'victim@example.com' };
+  const form = { role: 'student', displayName: 'V', username: 'victim', email: 'victim@example.com', birthDate: '2000-01-01', agree: true };
   const mine = await call('POST', '/auth/register', { ...form, password: 'my-password-1' });
   await letResend();
   await call('POST', '/auth/register', { ...form, username: 'attacker', password: 'attacker-pass-1' });
@@ -106,11 +107,11 @@ test('a second sign-up for an unverified email cannot take over the first', asyn
 });
 
 test('an unfinished sign-up does not hold its username, and is set to be deleted', async () => {
-  const first = await call('POST', '/auth/register', { role: 'student', displayName: 'E', username: 'eve', email: 'eve1@example.com', password: PASSWORD });
+  const first = await call('POST', '/auth/register', { role: 'student', displayName: 'E', username: 'eve', email: 'eve1@example.com', password: PASSWORD, birthDate: '2000-01-01', agree: true });
   assert.ok((await User.findOne({ username: 'eve' })).verifyBy > new Date());
   assert.equal((await call('GET', '/users/check-username?username=eve')).data.available, true);
   // Someone else takes the name: the unfinished sign-up is gone and its code no longer works.
-  const second = await call('POST', '/auth/register', { role: 'student', displayName: 'E', username: 'eve', email: 'eve2@example.com', password: PASSWORD });
+  const second = await call('POST', '/auth/register', { role: 'student', displayName: 'E', username: 'eve', email: 'eve2@example.com', password: PASSWORD, birthDate: '2000-01-01', agree: true });
   assert.equal(second.status, 201, second.raw);
   assert.equal(await User.countDocuments({ email: 'eve1@example.com' }), 0);
   assert.equal((await call('POST', '/auth/verify-email', { verifyToken: first.data.verifyToken, code: codeFor('eve1@example.com') })).status, 400);
@@ -119,7 +120,7 @@ test('an unfinished sign-up does not hold its username, and is set to be deleted
   // Verified now: the name is held and the account is kept.
   assert.equal((await User.findOne({ username: 'eve' })).verifyBy, undefined);
   assert.equal((await call('GET', '/users/check-username?username=eve')).data.available, false);
-  assert.equal((await call('POST', '/auth/register', { role: 'student', displayName: 'E', username: 'eve', email: 'eve3@example.com', password: PASSWORD })).status, 409);
+  assert.equal((await call('POST', '/auth/register', { role: 'student', displayName: 'E', username: 'eve', email: 'eve3@example.com', password: PASSWORD, birthDate: '2000-01-01', agree: true })).status, 409);
 });
 
 test('sign-in, devices, and signing out the others', async () => {
@@ -135,7 +136,7 @@ test('sign-in, devices, and signing out the others', async () => {
 });
 
 test('signing in before verifying leads back to the code step', async () => {
-  await call('POST', '/auth/register', { role: 'teacher', displayName: 'D', username: 'dan', email: 'dan@example.com', password: PASSWORD });
+  await call('POST', '/auth/register', { role: 'teacher', displayName: 'D', username: 'dan', email: 'dan@example.com', password: PASSWORD, birthDate: '2000-01-01', agree: true });
   const r = await call('POST', '/auth/login', { identifier: 'dan', password: PASSWORD });
   assert.equal(r.data.needsVerification, true);
   assert.equal(r.data.token, undefined);
@@ -213,7 +214,7 @@ test('institutions: hidden until approved, joined by code, roles enforced', asyn
   const id = String(made.data._id);
   assert.deepEqual([made.data.name, made.data.status, String(made.data.ownerId)], ['Test Academy', 'Pending Approval', owner.id]);
   assert.equal((await call('POST', '/institutions', { name: 'Second', institutionType: 'School', status: 'Active', ownerId: student.id }, owner.token)).status, 400, 'one institution per account');
-  const noPlace = await call('POST', '/auth/register', { role: 'institution', displayName: 'x', username: 'noplace', email: 'noplace@example.com', password: PASSWORD });
+  const noPlace = await call('POST', '/auth/register', { role: 'institution', displayName: 'x', username: 'noplace', email: 'noplace@example.com', password: PASSWORD, birthDate: '2000-01-01', agree: true });
   assert.equal(noPlace.status, 400, 'an institution account needs its institution');
   const code = made.data.studentJoinCode;
   assert.match(code, /^(?=(.*[0-9]){2})(?=.*[A-Z])[A-Z0-9]{8}$/, 'eight letters and numbers');

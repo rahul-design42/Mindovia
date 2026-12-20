@@ -11,6 +11,15 @@ import Class from '../models/Class';
 import Notification from '../models/Notification';
 import Block from '../models/Block';
 import QuestionRecord from '../modules/exam/models/QuestionRecord';
+import Exam from '../modules/exam/models/Exam';
+import ExamAttempt from '../modules/exam/models/ExamAttempt';
+import { ExamEngine } from '../modules/exam/services/exam-engine.service';
+import { AttendanceService } from '../services/attendance.service';
+import { FeesService } from '../services/fees.service';
+import { forgetPerson } from '../modules/chat/chat.service';
+import { forgetHandedIn } from '../controllers/teaching.controller';
+import EducatorProfile from '../models/EducatorProfile';
+import Institution from '../models/Institution';
 
 export const runPermanentDeletionJob = async () => {
   const now = new Date();
@@ -46,18 +55,37 @@ export const runPermanentDeletionJob = async () => {
         await Block.deleteMany({ $or: [{ blockerId: user._id }, { blockedUserId: user._id }] });
         await QuestionRecord.deleteMany({ userId: user._id });
 
-        // We DO NOT delete TestAttempts (preserves institutional analytics)
-        // We DO NOT delete User completely to preserve referential integrity of messages and assignments.
-        // Instead, we scrub all PII (Personally Identifiable Information) from the user document.
+        await EducatorProfile.deleteMany({ userId: user._id });
+        // What they wrote and sent in chats, and the homework they handed in, with the files.
+        await forgetPerson(user._id);
+        await forgetHandedIn(user._id);
+        await AttendanceService.forget(user._id);
+        await FeesService.forget(user._id);
+        // Their private exams and drafts. Exams given to an institution stay with it.
+        for (const e of await Exam.find({ ownerId: user._id, visibility: { $ne: 'institution' } }).select('_id')) await ExamEngine.remove(e._id, user._id);
+        // An institution left without its owner is closed for good, and can no longer be reached through them.
+        await Institution.updateMany(
+          { ownerId: user._id, status: { $nin: ['Closed', 'Rejected'] } },
+          { $set: { status: 'Closed' }, $unset: { email: 1, phone: 1, address: 1, director: 1, website: 1, recoveryEndsAt: 1 } }
+        );
+
+        // Results in an institution's exams stay with the institution, without a name: the account itself is kept
+        // as an empty shell they point to, with everything personal taken out of it.
+        // An attempt still open has nobody to finish it.
+        for (const a of await ExamAttempt.find({ userId: user._id, submitted: false })) await ExamEngine.finish(a);
 
         user.email = `deleted_${user._id}@deleted.mindovia.com`;
         user.username = `del_${user._id}`;
         user.password = undefined; // Remove password hash
-        await deleteImageByUrl(user.avatar);
+        // While an account waits, its picture is kept aside for a restore. An institution may be using the same one.
+        for (const picture of new Set<string>([user.avatar, user.preferences?.originalAvatar].filter(Boolean))) {
+          if (!(await Institution.exists({ $or: [{ logo: picture }, { banner: picture }], status: { $ne: 'Closed' } }))) await deleteImageByUrl(picture);
+        }
         user.avatar = '';
         user.emailVerified = false;
         user.targetExamination = undefined;
         user.targetYear = undefined;
+        user.birthDate = undefined;
         user.suspendedAt = null;
         user.suspendReason = undefined;
         user.preferences = {}; // Remove original name and avatar

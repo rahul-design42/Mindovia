@@ -63,11 +63,20 @@ function useNativeKeyboardOpen() {
   return open;
 }
 
-export function KeyboardRoom({ children }: { children: React.ReactNode }) {
+/** `above` and `below`: what stands in the room that is left, with the children in the middle of the height. */
+export function KeyboardRoom({ children, above, below }: { children: React.ReactNode; above?: React.ReactNode; below?: React.ReactNode }) {
   const covered = useWebKeyboard();
   const open = useNativeKeyboardOpen() || covered > 0;
   const inside = <OpenContext.Provider value={open}>{children}</OpenContext.Provider>;
-  if (web) return <View style={{ flex: 1, paddingBottom: covered }}>{inside}</View>;
+  if (web) {
+    return (
+      <View style={{ flex: 1, paddingBottom: covered }}>
+        {above}
+        {inside}
+        {below}
+      </View>
+    );
+  }
   const Avoid = hasKeyboardLibrary ? KeyboardAvoidingView : PlainAvoidingView;
   return (
     <Avoid behavior="padding" style={{ flex: 1 }}>
@@ -95,7 +104,9 @@ export const useScroller = () => useContext(ScrollerContext);
 const GAP = 20;
 
 /** The scrolling part of a screen. Keeps the focused input visible above the keyboard. */
-export function KeyboardScroll({ children, onScroll, ...props }: ScrollViewProps) {
+/** `hug`: no taller than what is in it, as long as that fits. */
+export function KeyboardScroll({ children, onScroll, hug, ...props }: ScrollViewProps & { hug?: boolean }) {
+  const room = hug ? ({ flexGrow: 0, flexShrink: 1, flexBasis: 'auto' } as const) : ({ flex: 1 } as const);
   const box = useRef<View>(null);
   const scroll = useRef<ScrollView>(null);
   const offset = useRef(0);
@@ -137,10 +148,10 @@ export function KeyboardScroll({ children, onScroll, ...props }: ScrollViewProps
   return (
     <ScrollerContext.Provider value={scroller}>
     <RevealContext.Provider value={reveal}>
-      <View ref={box} style={{ flex: 1 }} onLayout={reveal} collapsable={false}>
+      <View ref={box} style={room} onLayout={reveal} collapsable={false}>
         <ScrollView
           ref={scroll}
-          style={{ flex: 1 }}
+          style={room}
           keyboardShouldPersistTaps="handled"
           scrollEventThrottle={16}
           scrollEnabled={!locked}

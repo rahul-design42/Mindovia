@@ -3,6 +3,7 @@ import http from 'node:http';
 import { after, before, test } from 'node:test';
 
 process.env.JWT_SECRET = 'test-secret';
+process.env.ENCRYPTION_KEY = 'ab'.repeat(32);
 process.env.NODE_ENV = 'development'; // emails go to the log, where this test reads the codes
 // Empty, not deleted: dotenv would put the real values from .env back and the tests would send real email.
 process.env.BREVO_API_KEY = '';
@@ -36,7 +37,7 @@ const letResend = () => EmailCode.updateMany({}, { sentAt: new Date(0) });
 const PASSWORD = 'long-enough-1';
 const signUp = async (name: string, role = 'student') => {
   const email = `${name}@example.com`;
-  const r = await call('POST', '/auth/register', { role, displayName: name, username: name, email, password: PASSWORD });
+  const r = await call('POST', '/auth/register', { role, displayName: name, username: name, email, password: PASSWORD, birthDate: '2000-01-01', agree: true });
   assert.equal(r.status, 201, r.raw);
   const v = await call('POST', '/auth/verify-email', { verifyToken: r.data.verifyToken, code: codeFor(email) });
   assert.equal(v.status, 200, v.raw);

@@ -3,16 +3,17 @@ import { useState } from 'react';
 
 import api from '@/services/api';
 import { Note, TINTS, useAction, useLoad, Waiting } from '@/ui/data';
+import { Confirm } from '@/ui/dialog';
 import { mark, plural, when } from '@/ui/exams';
-import { Icon } from '@/ui/icons';
-import { Body, Button, Card, Col, Footer, go, Header, Press, Row, Screen, SpaceBar, T, Tabs, Tag } from '@/ui/kit';
+import { Body, Button, Card, Col, Footer, go, Header, IconButton, Press, Row, Screen, SpaceBar, T, Tabs, Tag } from '@/ui/kit';
 import { Avatar } from '@/ui/pictures';
 import { c } from '@/ui/theme';
+import { Grid } from '@/ui/wide';
 
-type Submitted = {
+/** What was allowed this student, and their attempts that no longer count. */
+type About = { userId: string | null; extraMinutes: number; until: string | null; earlier: string[]; name: string; avatar?: string };
+type Submitted = About & {
   attemptId: string;
-  name: string;
-  avatar?: string;
   submittedAt: string;
   score: number;
   max: number;
@@ -29,8 +30,11 @@ type Data = {
   resultsLater: boolean;
   toEvaluate: Submitted[];
   done: Submitted[];
-  running: number;
-  missing: { name: string; avatar?: string }[];
+  running: (About & { endsAt: string })[];
+  state: 'open' | 'upcoming' | 'closed';
+  endAt: string | null;
+  answersOpen: boolean;
+  missing: About[];
 };
 
 /** Design 29: Exam submissions */
@@ -44,11 +48,27 @@ export default function SubmissionsScreen() {
       await api.post(`/exams/${id}/release`);
       await reload();
     });
+  const [closing, setClosing] = useState(false);
+  const close = async () => {
+    await run(async () => {
+      await api.post(`/exams/${id}/close`);
+      await reload();
+    });
+    setClosing(false);
+  };
   const submitted = data ? data.toEvaluate.length + data.done.length : 0;
   const rows = data ? [data.toEvaluate, data.done][tab] : undefined;
+  // Those still to take it, with whoever is taking it now first.
+  const waiting = data ? [...data.running.map((r) => ({ ...r, now: true })), ...data.missing.map((m) => ({ ...m, now: false, endsAt: '' }))] : [];
+  const more = (a: About) =>
+    a.userId ? <IconButton icon="more" label={`More for ${a.name}`} onPress={() => go('allowance', { id: id!, user: a.userId! })} /> : null;
   return (
-    <Screen>
-      <Header title="Submissions" subtitle={data?.title} />
+    <Screen size="page">
+      <Header
+        title="Submissions"
+        subtitle={data?.title}
+        right={data ? <IconButton icon="chart" label="How it went" onPress={() => go('analysis', { id: id! })} /> : undefined}
+      />
       {data ? <SpaceBar name={data.institution} /> : null}
       <Body>
         {!data ? (
@@ -65,7 +85,7 @@ export default function SubmissionsScreen() {
                   <T size={17} lh={36} w={700}>{` / ${data.students}`}</T>
                 </T>
                 <T size={14} lh={18} w={600}>
-                  {data.running ? `${data.running} taking it now` : `${data.missing.length} not yet`}
+                  {data.running.length ? `${data.running.length} taking it now` : `${data.missing.length} not yet`}
                 </T>
               </Card>
               <Card bg={data.toEvaluate.length ? c.coral : c.green} pad={[12, 14]} radius={18} lift={4} flex>
@@ -84,36 +104,59 @@ export default function SubmissionsScreen() {
                 <Button title={busy ? 'Releasing…' : 'Release results'} icon="check" height={44} off={busy} onPress={release} />
               </Card>
             ) : null}
+            {data.state === 'open' && !data.answersOpen ? (
+              <Card bg={c.white} lift={4} gap={10}>
+                <T w={700}>
+                  {data.endAt ? `Open until ${when(data.endAt)}. Students see the right answers after that.` : 'Students see the right answers once everyone has taken it, or you close it.'}
+                </T>
+                <Button title="Close the exam" icon="clock" height={44} off={busy} onPress={() => setClosing(true)} />
+              </Card>
+            ) : null}
             <Note bad text={problem} />
-            <Tabs items={[`To evaluate ${data.toEvaluate.length}`, `Done ${data.done.length}`, `Missing ${data.missing.length}`]} onChange={setTab} />
-            {(rows ?? data.missing).length === 0 ? (
+            <Tabs items={[`To evaluate ${data.toEvaluate.length}`, `Done ${data.done.length}`, `Not yet ${waiting.length}`]} onChange={setTab} />
+            {(rows ?? waiting).length === 0 ? (
               <T size={15} lh={21} w={600} color={c.soft}>
                 {tab === 2 ? 'Everyone has taken it.' : 'No one here.'}
               </T>
             ) : null}
-            {rows
-              ? rows.map((s, i) => (
-                  <Press key={s.attemptId} row gap={12} onPress={() => go(tab === 0 ? 'evaluate' : 'result', { id: s.attemptId })}>
-                    <Avatar uri={s.avatar} name={s.name} size={44} bg={TINTS[i % TINTS.length]} />
+            <Grid rows min={440}>
+              {rows
+                ? rows.map((s, i) => (
+                  <Row key={s.attemptId} gap={10}>
+                    <Press row gap={12} style={{ flex: 1 }} onPress={() => go(tab === 0 ? 'evaluate' : 'result', { id: s.attemptId })}>
+                      <Avatar uri={s.avatar} name={s.name} size={44} bg={TINTS[i % TINTS.length]} />
+                      <Col flex>
+                        <T size={17} w={700} lines={1}>
+                          {s.name}
+                        </T>
+                        <T size={14} lh={18} w={600} color={c.soft} lines={1}>
+                          {[tab === 1 ? `${mark(s.score)} of ${mark(s.max)}` : '', `Submitted ${when(s.submittedAt)}`].filter(Boolean).join(' · ')}
+                        </T>
+                      </Col>
+                      {s.leftScreen ? <Tag title={s.endedForLeaving ? `Ended · left ${s.leftScreen}×` : `Left ${s.leftScreen}×`} bg={s.endedForLeaving ? c.coral : c.yellow} /> : null}
+                    </Press>
+                    {more(s)}
+                  </Row>
+                ))
+                : waiting.map((m, i) => (
+                  <Row key={m.userId ?? i} gap={12}>
+                    <Avatar uri={m.avatar} name={m.name} size={44} bg={TINTS[i % TINTS.length]} />
                     <Col flex>
                       <T size={17} w={700} lines={1}>
-                        {s.name}
+                        {m.name}
                       </T>
-                      <T size={14} lh={18} w={600} color={c.soft} lines={1}>
-                        {[tab === 1 ? `${mark(s.score)} of ${mark(s.max)}` : '', `Submitted ${when(s.submittedAt)}`].filter(Boolean).join(' · ')}
-                      </T>
+                      {m.now || m.until || m.extraMinutes ? (
+                        <T size={14} lh={18} w={600} color={c.soft} lines={1}>
+                          {[m.now ? `Taking it now, until ${when(m.endsAt)}` : m.until ? `May start until ${when(m.until)}` : '', m.extraMinutes ? `${m.extraMinutes} min extra` : '']
+                            .filter(Boolean)
+                            .join(' · ')}
+                        </T>
+                      ) : null}
                     </Col>
-                    {s.leftScreen ? <Tag title={s.endedForLeaving ? `Ended · left ${s.leftScreen}×` : `Left ${s.leftScreen}×`} bg={s.endedForLeaving ? c.coral : c.yellow} /> : <Icon name="chevron" size={20} stroke={2.5} />}
-                  </Press>
-                ))
-              : data.missing.map((m, i) => (
-                  <Row key={`${m.name}${i}`} gap={12}>
-                    <Avatar uri={m.avatar} name={m.name} size={44} bg={TINTS[i % TINTS.length]} />
-                    <T size={17} w={700} lines={1} style={{ flex: 1 }}>
-                      {m.name}
-                    </T>
+                    {more(m)}
                   </Row>
                 ))}
+            </Grid>
           </>
         )}
       </Body>
@@ -128,6 +171,16 @@ export default function SubmissionsScreen() {
           />
         </Footer>
       ) : null}
+      <Confirm
+        open={closing}
+        title="Close this exam?"
+        text={data?.missing.length ? `${plural(data.missing.length, 'student')} can no longer take it.` : 'Nobody can start it any more.'}
+        yes={busy ? 'Closing…' : 'Close'}
+        bad
+        busy={busy}
+        onYes={close}
+        onNo={() => setClosing(false)}
+      />
     </Screen>
   );
 }

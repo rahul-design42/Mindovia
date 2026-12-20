@@ -2,15 +2,12 @@ import { useState } from 'react';
 import { Linking } from 'react-native';
 
 import { useAuth } from '@/context/AuthContext';
-import { API_URL } from '@/services/api';
+import { SITE } from '@/services/api';
 import { openLink } from '@/ui/files';
 import { useAppStatus } from '@/ui/gate';
 import { Icon } from '@/ui/icons';
 import { Body, Col, Header, MenuRow, Press, Screen, T, Tile } from '@/ui/kit';
 import { c } from '@/ui/theme';
-
-/** The server's own address, where the public pages live. */
-const SITE = API_URL.replace(/\/api\/?$/, '');
 
 // The first two are for people who join an institution; an institution account gets its own.
 const JOINING = [

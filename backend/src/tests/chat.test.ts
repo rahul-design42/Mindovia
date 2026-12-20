@@ -3,6 +3,7 @@ import http from 'node:http';
 import { after, before, test } from 'node:test';
 
 process.env.JWT_SECRET = 'test-secret';
+process.env.ENCRYPTION_KEY = 'ab'.repeat(32);
 process.env.NODE_ENV = 'development'; // emails go to the log, where this test reads the codes
 // Empty, not deleted: dotenv would put the real values from .env back and the tests would send real email.
 process.env.BREVO_API_KEY = '';
@@ -36,7 +37,7 @@ const letResend = () => EmailCode.updateMany({}, { sentAt: new Date(0) });
 const PASSWORD = 'long-enough-1';
 const signUp = async (name: string, role = 'student') => {
   const email = `${name}@example.com`;
-  const r = await call('POST', '/auth/register', { role, displayName: name, username: name, email, password: PASSWORD });
+  const r = await call('POST', '/auth/register', { role, displayName: name, username: name, email, password: PASSWORD, birthDate: '2000-01-01', agree: true });
   assert.equal(r.status, 201, r.raw);
   const v = await call('POST', '/auth/verify-email', { verifyToken: r.data.verifyToken, code: codeFor(email) });
   assert.equal(v.status, 200, v.raw);
@@ -80,7 +81,8 @@ const setUp = async () => {
 };
 
 const chat = (m: string, p: string, body: unknown, who: { token: string }) => call(m, `/chat${p}`, body, who.token);
-const inbox = async (who: any) => (await chat('GET', '/conversations', undefined, who)).data as { chats: any[]; requests: any[] };
+const inbox = async (who: any) => (await chat('GET', '/conversations', undefined, who)).data as { chats: any[] };
+const asking = async (who: any) => (await inbox(who)).chats.filter((c) => c.request === 'in');
 const open = async (from: any, to: any) => (await chat('POST', '/conversations/direct', { userId: to.id }, from)).data._id as string;
 const say = (who: any, id: string, text: string, more: object = {}) => chat('POST', `/conversations/${id}/messages`, { text, ...more }, who);
 const texts = async (who: any, id: string) => ((await chat('GET', `/conversations/${id}/messages`, undefined, who)).data.messages as any[]).map((m) => m.text);
@@ -161,11 +163,11 @@ test('strangers, requests and blocking', async () => {
   const { tea, s1, out } = await setUp();
   const find = async (who: any, q: string) => ((await chat('GET', `/people?q=${q}`, undefined, who)).data as any[]).map((p) => [p.displayName, p.known]);
 
-  // People of one's institutions are listed; anyone else only by the start of their username.
+  // People of one's institutions are listed; anyone else only by their whole username.
   assert.deepEqual((await find(s1, '')).map((p) => p[0]), ['olga', 'sal', 'sky', 'tess', 'theo']);
   assert.deepEqual(await find(s1, 'te'), [['tess', true]]);
-  assert.deepEqual(await find(s1, 'ott'), [['otto', false]]);
-  assert.deepEqual(await find(s1, 'tto'), [], 'not from the middle of a name');
+  assert.deepEqual(await find(s1, 'otto'), [['otto', false]]);
+  assert.deepEqual(await find(s1, 'ott'), [], 'not from a part of it');
 
   // An institution's own account is the institution: it is found, named and shown as that, never as a person.
   await User.updateOne({ username: 'olga' }, { globalRole: 'Institution Admin' });
@@ -177,12 +179,17 @@ test('strangers, requests and blocking', async () => {
   assert.deepEqual([(await inbox(s1)).chats[0].name, (await chat('GET', `/conversations/${desk}`, undefined, s1)).data.other.org], ['Oak School', true]);
   await User.updateOne({ username: 'olga' }, { globalRole: 'User' });
 
-  // A stranger's chat is a request: a few messages, kept apart, no answer needed.
+  // A stranger's chat is a request: a few messages, waiting to be allowed, none of their words in the list.
   const id = await open(out, s1);
   for (const t of ['Hi', 'Are you Sid?', 'From school']) assert.equal((await say(out, id, t)).status, 201);
   assert.equal((await say(out, id, 'Hello??')).status, 403, 'no more until answered');
-  let mine = await inbox(s1);
-  assert.deepEqual([mine.chats.length, mine.requests.map((r) => [r.name, r.request])], [1, [['otto', 'in']]]);
+  assert.deepEqual([(await inbox(s1)).chats.length, (await asking(s1)).map((r) => [r.name, r.last.text])], [2, [['otto', '']]]);
+  // Blocked instead: gone from the list and the number on the tab, and back when unblocked.
+  const badge = async () => (await chat('GET', '/unread', undefined, s1)).data.requests;
+  await chat('PUT', `/blocks/${out.id}`, {}, s1);
+  assert.deepEqual([(await asking(s1)).length, await badge(), (await chat('GET', `/conversations/${id}`, undefined, s1)).data.send.why], [0, 0, 'blocked']);
+  await chat('DELETE', `/blocks/${out.id}`, undefined, s1);
+  assert.deepEqual([(await asking(s1)).length, await badge()], [1, 1]);
   assert.deepEqual([(await inbox(out)).chats[0].request, (await chat('GET', '/unread', undefined, s1)).data.requests], ['out', 1]);
   assert.equal((await say(s1, id, 'Who is this?')).status, 403, 'accept first');
   // Looking at a request does not tell the stranger it was seen, nor whether one is online.
@@ -192,7 +199,7 @@ test('strangers, requests and blocking', async () => {
   assert.equal((await chat('POST', `/conversations/${id}/accept`, {}, s1)).status, 200);
   assert.equal((await say(s1, id, 'Who is this?')).status, 201);
   assert.equal((await say(out, id, 'Otto')).status, 201);
-  assert.deepEqual([(await inbox(s1)).requests.length, (await inbox(s1)).chats[0].request], [0, null]);
+  assert.deepEqual([(await asking(s1)).length, (await inbox(s1)).chats[0].request], [0, null]);
 
   // Blocking: neither can write; the blocked person is not told why. Unblocking brings it back.
   assert.equal((await chat('PUT', `/blocks/${out.id}`, {}, s1)).status, 200);
@@ -212,7 +219,7 @@ test('strangers, requests and blocking', async () => {
   await say(out, again, 'Hi Sal');
   const sal = { token: (await call('POST', '/auth/login', { identifier: 'sal', password: PASSWORD })).data.token };
   assert.equal((await chat('POST', `/conversations/${again}/decline`, {}, sal)).status, 200);
-  assert.deepEqual([(await inbox(sal)).requests.length, (await inbox(out)).chats.filter((c) => c.name === 'sal').length], [0, 0]);
+  assert.deepEqual([(await asking(sal)).length, (await inbox(out)).chats.filter((c) => c.name === 'sal').length], [0, 0]);
   assert.equal((await chat('PUT', '/settings', { messageMe: 'Nobody' }, sal)).status, 400);
   assert.equal((await chat('PUT', '/settings', { messageMe: 'Contacts' }, sal)).data.messageMe, 'Contacts');
   assert.equal((await chat('POST', '/conversations/direct', { userId: (await User.findOne({ username: 'sal' }))._id }, out)).status, 403);
@@ -318,4 +325,58 @@ test('notifications: who hears what, and reading them', async () => {
   assert.equal((await call('POST', '/notifications/read', {}, s1.token)).data.unread, 0);
   assert.deepEqual([(await bell(s1)).items.every((n) => n.read), (await call('GET', '/chat/unread', undefined, s2.token)).data.notifications], [true, 4]);
   assert.equal((await call('GET', '/notifications')).status, 401);
+});
+
+test('push: a closed phone hears chats and notifications until it signs out', async () => {
+  const { pushTransport } = await import('../services/push.service');
+  const sent: any[] = [];
+  pushTransport.deliver = async (messages) => void sent.push(...messages);
+  const quiet = () => new Promise((r) => setTimeout(r, 150));
+  const [a, b] = [await signUp('pusha'), await signUp('pushb')];
+  const phone = 'ExponentPushToken[bbbbbbbbbbbbbbbbbbbbbb]';
+
+  assert.equal((await call('PUT', '/notifications/push', { token: phone })).status, 401);
+  assert.equal((await call('PUT', '/notifications/push', { token: 'not-a-token' }, b.token)).data.on, false);
+  assert.equal((await call('PUT', '/notifications/push', { token: phone }, b.token)).data.on, true);
+
+  // A message reaches the other person's phone, never the sender's, and says which chat to open.
+  await User.updateMany({ _id: { $in: [a.id, b.id] } }, { 'chatSettings.messageMe': 'Everyone' });
+  const chat = await call('POST', '/chat/conversations/direct', { userId: b.id }, a.token);
+  assert.equal(chat.status, 200, chat.raw);
+  assert.equal((await call('POST', `/chat/conversations/${chat.data._id}/messages`, { text: 'Are you coming?' }, a.token)).status, 201);
+  await quiet();
+  assert.equal(sent.length, 1);
+  // From a stranger: nothing of what they wrote, or who they are, is on the locked phone.
+  assert.deepEqual([sent[0].to, sent[0].title, sent[0].body, sent[0].channelId], [phone, 'New message request', '', 'messages']);
+  assert.ok(!JSON.stringify(sent[0]).includes('coming') && !JSON.stringify(sent[0]).includes('pusha'));
+
+  // Once accepted it carries the name and the words, and says which chat to open.
+  await call('POST', `/chat/conversations/${chat.data._id}/accept`, {}, b.token);
+  await call('POST', `/chat/conversations/${chat.data._id}/messages`, { text: 'See you at five' }, a.token);
+  await quiet();
+  assert.deepEqual([sent[1].title, sent[1].body, sent[1].data], ['pusha', 'See you at five', { screen: 'conversation', params: { id: chat.data._id } }]);
+  sent.pop();
+
+  // A muted chat stays silent.
+  assert.equal((await call('PUT', `/chat/conversations/${chat.data._id}/mute`, { until: 'always' }, b.token)).data.muted, true);
+  await call('POST', `/chat/conversations/${chat.data._id}/messages`, { text: 'Hello?' }, a.token);
+  await quiet();
+  assert.equal(sent.length, 1);
+
+  // The same phone signing in as someone else stops hearing for the first account.
+  const a2 = await call('POST', '/auth/login', { identifier: a.email, password: PASSWORD, birthDate: '2000-01-01', agree: true });
+  assert.equal((await call('PUT', '/notifications/push', { token: phone }, a2.data.token)).data.on, true);
+  const { NotifyService } = await import('../services/notify.service');
+  await NotifyService.send([b.id], { kind: 'platform', title: 'For b' });
+  await quiet();
+  assert.equal(sent.length, 1);
+  await NotifyService.send([a.id], { kind: 'platform', title: 'For a', body: 'Hello', screen: 'notifications' });
+  await quiet();
+  assert.deepEqual([sent.length, sent[1].to, sent[1].title, sent[1].channelId], [2, phone, 'For a', 'default']);
+
+  // Signing out ends it.
+  assert.equal((await call('POST', '/auth/logout', {}, a2.data.token)).status, 200);
+  await NotifyService.send([a.id], { kind: 'platform', title: 'After sign-out' });
+  await quiet();
+  assert.equal(sent.length, 2);
 });

@@ -1,6 +1,7 @@
 import { Router } from 'express';
 import rateLimit, { ipKeyGenerator } from 'express-rate-limit';
 import * as auth from '../controllers/auth.controller';
+import { wrongTriesLimit } from '../middlewares/limits.middleware';
 import { authenticate } from '../middlewares/auth.middleware';
 import { ValidateRequest as check } from '../middlewares/validate.middleware';
 import { code, email, given, newPassword, registerRules, token } from '../validators/auth.validator';
@@ -21,9 +22,9 @@ const guessLimit = (field: string) => rateLimit({
 router.post('/register', registerRules, check, auth.register);
 router.post('/verify-email', token('verifyToken'), code(), check, auth.verifyEmail);
 router.post('/resend-code', token('verifyToken'), check, auth.resendCode);
-router.post('/login', given('identifier', 'Email or username'), given('password', 'Password'), check, guessLimit('identifier'), auth.login);
+router.post('/login', given('identifier', 'Email or username'), given('password', 'Password'), check, wrongTriesLimit, guessLimit('identifier'), auth.login);
 router.post('/forgot-password', email(), check, auth.forgotPassword);
-router.post('/check-reset-code', email(), code(), check, guessLimit('email'), auth.checkResetCode);
+router.post('/check-reset-code', email(), code(), check, wrongTriesLimit, guessLimit('email'), auth.checkResetCode);
 router.post('/reset-password', token('resetToken'), newPassword(), check, auth.resetPassword);
 
 router.use(authenticate);

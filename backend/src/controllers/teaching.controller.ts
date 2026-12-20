@@ -8,7 +8,9 @@ import ApiError from '../utils/ApiError';
 import ApiResponse from '../utils/ApiResponse';
 import asyncHandler from '../utils/asyncHandler';
 import { memberWith } from '../utils/membership';
-import { deleteFileByUrl, storedFile } from '../utils/cloudinary';
+import { deleteFileByUrl, fileOut, sameFile, storedFile } from '../utils/cloudinary';
+import { AttendanceService } from '../services/attendance.service';
+import { FeesService } from '../services/fees.service';
 import { NotifyService } from '../services/notify.service';
 
 // Teaching tools of a class: its library (notes and lectures) and its homework.
@@ -90,7 +92,7 @@ export const listMaterials = asyncHandler(async (req: Request, res: Response) =>
     res.status(200).json(new ApiResponse(200, {
         classes,
         items: list.map((m: any) => ({
-            _id: m._id, kind: m.kind, title: m.title, text: m.text, subject: m.subject, url: m.url, file: m.file ?? null,
+            _id: m._id, kind: m.kind, title: m.title, text: m.text, subject: m.subject, url: m.url, file: fileOut(m.file),
             class: { _id: m.classId, name: nameOf(m.classId) }, by: m.createdBy?.displayName ?? '', createdAt: m.createdAt,
             canRemove: same(m.createdBy?._id, req.user.id) || !!classes.find((k) => same(k._id, m.classId))?.teaches
         }))
@@ -120,7 +122,7 @@ export const getMaterial = asyncHandler(async (req: Request, res: Response) => {
     if (!m) throw new ApiError(404, 'Not found');
     const { cls, teaches, student } = await openClass(m.classId, req.user.id);
     res.status(200).json(new ApiResponse(200, {
-        _id: m._id, kind: m.kind, title: m.title, text: m.text, subject: m.subject, url: m.url, file: m.file ?? null,
+        _id: m._id, kind: m.kind, title: m.title, text: m.text, subject: m.subject, url: m.url, file: fileOut(m.file),
         class: { _id: cls._id, name: cls.name }, by: m.createdBy?.displayName ?? '', createdAt: m.createdAt,
         canRemove: !student && (teaches || same(m.createdBy?._id, req.user.id))
     }, 'Fetched'));
@@ -200,7 +202,7 @@ const findHomework = async (id: string) => {
 };
 const submissionOut = (s: any) =>
     s ? {
-        text: s.text, files: s.files, submittedAt: s.submittedAt, late: s.late,
+        text: s.text, files: s.files.map(fileOut), submittedAt: s.submittedAt, late: s.late,
         checked: s.checked?.at ? { marks: s.checked.marks ?? null, remark: s.checked.remark ?? '', at: s.checked.at } : null
     } : null;
 
@@ -209,7 +211,7 @@ export const getHomework = asyncHandler(async (req: Request, res: Response) => {
     const { cls, student, teaches } = await openClass(hw.classId, req.user.id);
     const by: any = await User.findById(hw.createdBy).select('displayName');
     const out: any = {
-        _id: hw._id, title: hw.title, instructions: hw.instructions, subject: hw.subject, dueAt: hw.dueAt, maxMarks: hw.maxMarks, file: hw.file ?? null,
+        _id: hw._id, title: hw.title, instructions: hw.instructions, subject: hw.subject, dueAt: hw.dueAt, maxMarks: hw.maxMarks, file: fileOut(hw.file),
         class: { _id: cls._id, name: cls.name, subjects: cls.subjects.map((s: any) => s.name) }, by: by?.displayName ?? '', createdAt: hw.createdAt, teaches
     };
     if (student) {
@@ -269,12 +271,21 @@ export const removeHomework = asyncHandler(async (req: Request, res: Response) =
     res.status(200).json(new ApiResponse(200, null, 'Homework removed'));
 });
 
-/** When a class is deleted, its library and homework go with it. */
+/** A person's account is erased: what they handed in goes, with its files. */
+export const forgetHandedIn = async (studentId: unknown) => {
+    const subs: any[] = await HomeworkSubmission.find({ studentId }).select('files');
+    await Promise.all(subs.flatMap((s) => s.files.map((f: any) => deleteFileByUrl(f.url))));
+    await HomeworkSubmission.deleteMany({ studentId });
+};
+
+/** When a class is deleted, its library, homework, attendance and unpaid fees go with it. */
 export const removeClassWork = async (classId: unknown) => {
     const materials = await Material.find({ classId }).select('file');
     await Material.deleteMany({ classId });
     await Promise.all(materials.map((m: any) => deleteFileByUrl(m.file?.url)));
     await dropHomework(await Homework.find({ classId }));
+    await AttendanceService.removeClass(classId);
+    await FeesService.removeClass(classId);
 };
 
 /** A student hands in, or changes, their work. Body: text, keep (addresses of earlier files to keep), files. */
@@ -285,7 +296,7 @@ export const handIn = withFiles(async (req, res) => {
     const before: any = await HomeworkSubmission.findOne({ homeworkId: hw._id, studentId: req.user.id });
     if (before?.checked?.at) throw new ApiError(400, 'This has been checked already');
     const keep = ([] as unknown[]).concat(req.body.keep ?? []).map(String);
-    const kept = (before?.files ?? []).filter((f: any) => keep.includes(f.url));
+    const kept = (before?.files ?? []).filter((f: any) => keep.some((k) => sameFile(k, f.url)));
     const files = [...kept.map((f: any) => ({ url: f.url, name: f.name, type: f.type, size: f.size })), ...filesOf(req).map((f) => storedFile(f))];
     if (files.length > MOST_FILES) throw new ApiError(400, `At most ${MOST_FILES} files`);
     const words = text(req.body.text, 'your answer', 5000);
@@ -296,7 +307,7 @@ export const handIn = withFiles(async (req, res) => {
         { $set: { text: words, files, submittedAt: now, late: now > hw.dueAt } },
         { upsert: true, new: true, setDefaultsOnInsert: true }
     );
-    const gone = (before?.files ?? []).filter((f: any) => !keep.includes(f.url));
+    const gone = (before?.files ?? []).filter((f: any) => !keep.some((k) => sameFile(k, f.url)));
     await Promise.all(gone.map((f: any) => deleteFileByUrl(f.url)));
     res.status(200).json(new ApiResponse(200, submissionOut(saved), 'Handed in'));
 });

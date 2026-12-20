@@ -10,18 +10,17 @@ export interface IExamResult extends Document {
   correctCount: number;
   incorrectCount: number;
   skippedCount: number;
+  /** Several right answers of which only some were chosen. */
+  partialCount?: number;
   accuracyPercentage: number;
   timeTakenSeconds: number;
   maxScore: number;
   /** Written answers still to be marked. */
   pendingEvaluation: number;
   
-  // Institution Specific
-  rank?: number;
-  percentile?: number;
-  classAverage?: number;
-  topperScore?: number;
-  
+  /** A later attempt of the same student counts instead. */
+  setAside?: boolean;
+
   // Review
   teacherRemarks?: string;
   isEvaluated: boolean;
@@ -37,19 +36,19 @@ const ExamResultSchema: Schema = new Schema({
   correctCount: { type: Number, required: true },
   incorrectCount: { type: Number, required: true },
   skippedCount: { type: Number, required: true },
+  partialCount: { type: Number, default: 0 },
+  setAside: { type: Boolean },
   accuracyPercentage: { type: Number, required: true },
   timeTakenSeconds: { type: Number, required: true },
   maxScore: { type: Number, default: 0 },
   pendingEvaluation: { type: Number, default: 0 },
 
-  rank: { type: Number },
-  percentile: { type: Number },
-  classAverage: { type: Number },
-  topperScore: { type: Number },
-
   teacherRemarks: { type: String },
   isEvaluated: { type: Boolean, default: false }, // Useful if descriptive questions are pending
   published: { type: Boolean, default: true } // Personal are auto-published, institution can be delayed
 }, { timestamps: true });
+
+ExamResultSchema.index({ examId: 1, userId: 1, createdAt: 1 });
+ExamResultSchema.index({ userId: 1, createdAt: -1 });
 
 export default mongoose.models.ExamResult || mongoose.model<IExamResult>('ExamResult', ExamResultSchema);

@@ -4,10 +4,11 @@ import { View } from 'react-native';
 
 import api from '@/services/api';
 import { Note, useAction, useLoad, Waiting } from '@/ui/data';
-import { type ExamForEditing, type FullQuestion, mark, minutes, plural, type SectionName, TYPE_NAMES, TYPES } from '@/ui/exams';
+import { type ExamForEditing, type FullQuestion, answerText, mark, minutes, plural, type SectionName, toCheck, TYPE_NAMES, TYPES } from '@/ui/exams';
 import { DragList } from '@/ui/drag';
 import { Icon } from '@/ui/icons';
 import { Body, Button, Card, Col, Field, go, Header, Link, Press, Row, Screen, T, Tag, Tile } from '@/ui/kit';
+import { Words } from '@/ui/maths';
 import { c } from '@/ui/theme';
 
 /** Design 21: Exam editor */
@@ -34,6 +35,7 @@ function Editor({ exam, reload }: { exam: ExamForEditing; reload: () => Promise<
   const [name, setName] = useState('');
   const { busy, error, run } = useAction();
   const locked = exam.status !== 'draft';
+  const left = exam.questions.filter(toCheck).length;
 
   const change = (work: () => Promise<unknown>) =>
     run(async () => {
@@ -83,7 +85,7 @@ function Editor({ exam, reload }: { exam: ExamForEditing; reload: () => Promise<
         }
       />
       <Body>
-        {locked ? <Note text="This exam is published, so its questions cannot be changed." /> : null}
+        {locked ? <Note text="This exam is published, so only its right answers can be changed." /> : null}
         <Field label="Exam title" value={title} onChangeText={setTitle} onBlur={saveDetails} maxLength={150} editable={!locked} />
         <Field
           label="Time allowed, in minutes"
@@ -98,6 +100,9 @@ function Editor({ exam, reload }: { exam: ExamForEditing; reload: () => Promise<
           <Tag title={`${mark(exam.totalMarks)} marks`} bg={c.green} />
           <Tag title={minutes(exam.durationMinutes)} bg={c.purple} />
         </Row>
+        {!locked && left ? (
+          <Button title={`Check ${plural(left, 'question')}`} bg={c.yellow} height={46} arrow onPress={() => go('reviewImport', { id: exam._id })} />
+        ) : null}
         <Note bad text={error} />
         <T size={19} lh={24} w={800} heading>
           Sections
@@ -194,7 +199,7 @@ function SectionCard({
             off={locked}
             onOrder={(ids) => change(() => api.put(`/exams/${exam._id}/sections/${section._id}/questions/order`, { ids }))}
             render={(q, i) => (
-              <QuestionRow number={i + 1} q={q} onPress={locked ? undefined : () => go('editQuestion', { id: exam._id, q: q._id })} />
+              <QuestionRow number={i + 1} q={q} locked={locked} onPress={() => go(locked ? 'answerKey' : 'editQuestion', { id: exam._id, q: q._id })} />
             )}
           />
           {locked ? null : renaming ? (
@@ -241,7 +246,7 @@ function SectionCard({
   );
 }
 
-function QuestionRow({ number, q, onPress }: { number: number; q: FullQuestion; onPress?: () => void }) {
+function QuestionRow({ number, q, locked, onPress }: { number: number; q: FullQuestion; locked: boolean; onPress: () => void }) {
   return (
     <Press row gap={10} onPress={onPress} style={{ alignItems: 'flex-start' }}>
       <Tile size={32} radius={10} bg={c.cream}>
@@ -250,13 +255,17 @@ function QuestionRow({ number, q, onPress }: { number: number; q: FullQuestion; 
         </T>
       </Tile>
       <Col flex>
-        <T size={15} lh={20} w={600} lines={2}>
-          {q.text}
-        </T>
+        <Words size={15} lh={20} w={600} lines={2}>
+          {q.text || 'Picture'}
+        </Words>
         <T size={13} lh={17} w={600} color={c.soft}>
-          {`${TYPE_NAMES[TYPES.indexOf(q.type)]} · ${mark(q.marks)} marks`}
+          {[
+            !locked || q.type === 'DESCRIPTIVE' ? TYPE_NAMES[TYPES.indexOf(q.type)] : q.cancelled ? 'Cancelled, full marks for everyone' : `Right answer ${answerText(q, q.correct)}`,
+            `${mark(q.marks)} mark${q.marks === 1 ? '' : 's'}`,
+          ].join(' · ')}
         </T>
       </Col>
+      {locked ? <Icon name="pencil" size={18} stroke={2.5} /> : null}
     </Press>
   );
 }

@@ -35,6 +35,10 @@ export const errorHandler = (err: any, req: Request, res: Response, next: NextFu
         message = err.code === 'LIMIT_FILE_SIZE' ? 'That file is too big.' : 'That file could not be uploaded.';
     }
 
+    // More JSON than any part of the app sends, or JSON that cannot be read.
+    if (err.type === 'entity.too.large') message = 'That is too big to send.';
+    if (err.type === 'entity.parse.failed') message = 'Bad request';
+
     // Our own fault, not the caller's: kept for the platform admins to read.
     if (statusCode >= 500) {
         console.error(err);

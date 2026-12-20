@@ -14,6 +14,8 @@ export interface User {
   targetExamination?: string;
   targetYear?: number;
   passwordChangedAt?: string;
+  /** Students only. */
+  birthDate?: string | null;
   deletionStatus?: 'Active' | 'Pending Deletion' | 'Deleted';
   recoveryEndsAt?: string | Date | null;
 }

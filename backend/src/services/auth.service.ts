@@ -7,6 +7,9 @@ import { readSession, readStep, signSession, signStep } from '../utils/jwt';
 import EmailCode from '../models/EmailCode';
 import { sendCode, useCode } from './emailCode.service';
 import { InstitutionService } from './institution.service';
+import { LEGAL_VERSION } from '../config/legal';
+import { passwordProblem } from '../utils/password';
+import { readBirthDate } from '../utils/age';
 
 const SESSION_DAYS = 30;
 const ROLES: Record<string, IUser['globalRole']> = {
@@ -73,6 +76,7 @@ export const dropUnfinished = async (by: { username: string } | { email: string 
 export const registerUser = async (data: {
   role: string; displayName: string; username: string; email: string; password: string;
   targetExamination?: string; targetYear?: number; institution?: Record<string, any>;
+  birthDate?: string;
 }) => {
   const { email, username } = data;
   const [byEmail, byUsername] = await Promise.all([User.findOne({ email }), User.findOne({ username })]);
@@ -83,6 +87,7 @@ export const registerUser = async (data: {
     await dropUnfinished({ username });
   }
 
+  const birthDate = readBirthDate(data.birthDate) ?? undefined;
   const fields = {
     displayName: data.displayName,
     username,
@@ -91,6 +96,8 @@ export const registerUser = async (data: {
     globalRole: ROLES[data.role],
     targetExamination: data.targetExamination,
     targetYear: data.targetYear,
+    birthDate: birthDate ?? null,
+    agreed: { version: LEGAL_VERSION, at: new Date() },
     pendingInstitution: data.institution ?? null,
     verifyBy: verifyBy()
   };
@@ -170,10 +177,16 @@ export const checkResetCode = async (email: string, code: string) => {
   return { resetToken: signStep('reset', user.id, user.password, '10m') };
 };
 
+const mustBeStrong = (password: string, user: IUser) => {
+  const problem = passwordProblem(password, user);
+  if (problem) throw new ApiError(400, problem);
+};
+
 export const resetPassword = async (resetToken: string, password: string) => {
   const step = readStep('reset', resetToken);
   const user = step && (await User.findById(step.uid));
   if (!user || !step!.matches(user.password)) throw new ApiError(400, 'This reset has expired. Please ask for a new code.');
+  mustBeStrong(password, user);
   const done = await User.findOneAndUpdate(
     { _id: user._id, password: user.password },
     { password: await hashPassword(password), passwordChangedAt: new Date() }
@@ -185,6 +198,7 @@ export const resetPassword = async (resetToken: string, password: string) => {
 export const changePassword = async (userId: string, sessionId: string, oldPassword: string, newPassword: string) => {
   const user = await User.findById(userId);
   if (!user || !(await checkPassword(oldPassword, user.password))) throw new ApiError(400, 'Your current password is wrong.');
+  mustBeStrong(newPassword, user);
   user.password = await hashPassword(newPassword);
   user.passwordChangedAt = new Date();
   await user.save();

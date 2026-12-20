@@ -3,16 +3,14 @@ import { View } from 'react-native';
 
 import { useAuth } from '@/context/AuthContext';
 import { Empty, isAdmin, type Membership, Note, useLoad, Waiting } from '@/ui/data';
-import { plural } from '@/ui/exams';
-import { Icon, type IconName } from '@/ui/icons';
+import { Icon } from '@/ui/icons';
 import { Body, BottomNav, Card, go, Header, IconButton, Press, Row, Screen, T, Tag, Tile, TopBar } from '@/ui/kit';
 import { Avatar } from '@/ui/pictures';
-import { Overview } from '@/ui/space/overview';
-import { can, type Space } from '@/ui/space/shared';
+import { useOverview } from '@/ui/space/overview';
+import { can, isShut, type Space } from '@/ui/space/shared';
+import { type Part, partLink, tilesOf } from '@/ui/space/tiles';
 import { c } from '@/ui/theme';
-
-export const PARTS = ['Classes', 'Exams', 'Library', 'Homework', 'Notices', 'Calendar', 'People'] as const;
-export type Part = (typeof PARTS)[number];
+import { Grid, Split, useWide } from '@/ui/wide';
 
 /**
  * Design 34: an institution. Its front page shows a tile for each thing that happens in it, then what is new;
@@ -28,45 +26,40 @@ export default function SpaceScreen() {
   const { data, error, reload } = useLoad<Space>(id ? `/learning/space/${id}` : null);
 
   const kind = data ? [data.institutionType, data.city].filter(Boolean).join(' · ') : undefined;
+  const shut = !!data && isShut(data);
   const gear =
-    data && !asTab && (can(data).holds('settings') || can(data).holds('roles')) ? (
+    data && !shut && !asTab && (can(data).holds('settings') || can(data).holds('roles')) ? (
       <IconButton icon="gear" label="Institution settings" onPress={() => go('spaceSettings', { id: data._id })} />
     ) : undefined;
+  const news = useOverview(shut ? null : data);
   const missing = asTab && own.data && !id;
-  const tiles: { title: Part | 'About'; icon: IconName; bg: string; note: string; badge?: string }[] = data
-    ? [
-        {
-          title: 'Classes',
-          icon: 'grad',
-          bg: c.purple,
-          note: can(data).student ? 'Yours and others' : plural(data.stats.classes, 'class').replace(/classs$/, 'classes'),
-        },
-        { title: 'Exams', icon: 'file', bg: c.blue, note: can(data).student ? 'Take and review' : 'Set and mark' },
-        { title: 'Library', icon: 'book', bg: c.yellow, note: 'Notes and lectures' },
-        {
-          title: 'Homework',
-          icon: 'pencil',
-          bg: c.green,
-          note: can(data).student ? 'Hand in your work' : 'Give and check',
-          badge: data.homeworkToDo ? `${data.homeworkToDo} to do` : data.homeworkToCheck ? `${data.homeworkToCheck} to check` : undefined,
-        },
-        { title: 'Notices', icon: 'horn', bg: c.coral, note: 'From the staff' },
-        { title: 'Calendar', icon: 'calendar', bg: c.purple, note: 'Dates to know' },
-        {
-          title: 'People',
-          icon: 'people',
-          bg: c.blue,
-          note: `${data.stats.teachers + data.stats.students} here`,
-          badge: data.waiting ? `${data.waiting} waiting` : undefined,
-        },
-        { title: 'About', icon: 'info', bg: c.white, note: 'Who we are' },
-      ]
-    : [];
-  const open = (title: Part | 'About') =>
-    title === 'About' ? go('institutionStatus', { id: data!._id, inside: '1' }) : go('spaceSection', { id: data!._id, part: title });
+  const tiles = data ? tilesOf(data) : [];
+  const open = (title: Part | 'About') => go(...partLink(data!._id, title));
+
+  const wide = useWide();
+  const cards = tiles.filter((t) => !shut || t.title === 'About').map((t) => (
+    <Press key={t.title} label={t.title} onPress={() => open(t.title)} style={wide ? undefined : { width: '48%', flexGrow: 1 }}>
+      <Card lift={4} pad={14} gap={10}>
+        <Row style={{ justifyContent: 'space-between', alignItems: 'flex-start' }}>
+          <Tile size={46} bg={t.bg}>
+            <Icon name={t.icon} />
+          </Tile>
+          {t.badge ? <Tag title={t.badge} bg={c.coral} /> : null}
+        </Row>
+        <View>
+          <T size={18} lh={23} w={800}>
+            {t.title}
+          </T>
+          <T size={14} lh={18} w={600} color={c.soft} lines={1}>
+            {t.note}
+          </T>
+        </View>
+      </Card>
+    </Press>
+  ));
 
   return (
-    <Screen>
+    <Screen size="page">
       {asTab ? (
         <TopBar eyebrow={kind ?? 'Your institution'} title={data?.name ?? 'Institution'} right={gear} />
       ) : (
@@ -97,6 +90,7 @@ export default function SpaceScreen() {
             {data.status === 'Rejected' ? (
               <Note bad text={data.reviewNote ? `Not approved: ${data.reviewNote}` : 'Mindovia did not approve this institution.'} />
             ) : null}
+            {shut && data.status !== 'Suspended' && data.status !== 'Rejected' ? <Note bad text="This institution has closed." /> : null}
             <Row gap={10}>
               <Avatar uri={data.logo} name={data.name} size={58} bg={c.yellow} square />
               {(
@@ -116,29 +110,12 @@ export default function SpaceScreen() {
                 </Card>
               ))}
             </Row>
-            <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 12 }}>
-              {tiles.map((t) => (
-                <Press key={t.title} label={t.title} onPress={() => open(t.title)} style={{ width: '48%', flexGrow: 1 }}>
-                  <Card lift={4} pad={14} gap={10}>
-                    <Row style={{ justifyContent: 'space-between', alignItems: 'flex-start' }}>
-                      <Tile size={46} bg={t.bg}>
-                        <Icon name={t.icon} />
-                      </Tile>
-                      {t.badge ? <Tag title={t.badge} bg={c.coral} /> : null}
-                    </Row>
-                    <View>
-                      <T size={18} lh={23} w={800}>
-                        {t.title}
-                      </T>
-                      <T size={14} lh={18} w={600} color={c.soft} lines={1}>
-                        {t.note}
-                      </T>
-                    </View>
-                  </Card>
-                </Press>
-              ))}
-            </View>
-            <Overview space={data} />
+            <Split
+              width={280}
+              gap={16}
+              main={wide ? <Grid min={160}>{cards}</Grid> : <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 12 }}>{cards}</View>}
+              side={news}
+            />
           </>
         )}
       </Body>

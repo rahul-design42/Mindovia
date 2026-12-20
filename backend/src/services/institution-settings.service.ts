@@ -8,7 +8,7 @@ export class InstitutionSettingsService {
     if (!institution) throw new ApiError(404, 'Institution not found');
 
     // Extract root level properties
-    const { name, description, logo, banner, website, email, phone, address, timezone, academicSession, studentJoining, teacherJoining, teachersCanInvite, visibility, showClasses } = data;
+    const { name, description, logo, banner, website, email, phone, address, timezone, academicSession, studentJoining, teacherJoining, teachersCanInvite, visibility, showClasses, childChat } = data;
 
     if (name) institution.name = name;
     if (description) institution.description = description;
@@ -27,6 +27,8 @@ export class InstitutionSettingsService {
     // Public: anyone can find it and ask to join. Private: only with a code.
     if (visibility === 'Public' || visibility === 'Private') institution.settings.visibility = visibility;
     if (typeof showClasses === 'boolean') institution.settings.showClasses = showClasses;
+
+    if (typeof childChat === 'boolean') institution.settings.childChat = childChat;
 
     await institution.save();
 

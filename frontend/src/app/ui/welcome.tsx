@@ -1,18 +1,22 @@
 import { Icon } from '@/ui/icons';
-import { Body, Button, Card, Col, Footer, go, Link, Row, Screen, T, Tile } from '@/ui/kit';
+import { Logo } from '@/ui/logo';
+import { Body, Button, Card, Col, Footer, go, Link, Row, Screen, T, Tile, useTitle } from '@/ui/kit';
 import { c } from '@/ui/theme';
+import { Landing } from '@/ui/web/landing';
+import { useWide } from '@/ui/wide';
 
 /** Design 1: Welcome */
 export default function WelcomeScreen() {
+  return useWide() ? <Landing /> : <Welcome />;
+}
+
+function Welcome() {
+  useTitle('Mindovia');
   return (
     <Screen>
       <Body top={44} gap={18} left={22} right={26}>
         <Row gap={14}>
-          <Tile size={64} bg={c.yellow} radius={18}>
-            <T size={38} lh={40} w={800}>
-              M
-            </T>
-          </Tile>
+          <Logo size={76} />
           <T size={40} lh={44} w={800}>
             Mindovia
           </T>

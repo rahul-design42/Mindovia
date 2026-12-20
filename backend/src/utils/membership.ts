@@ -20,6 +20,9 @@ export const PERMISSIONS: { key: string; name: string; group: string }[] = [
   { key: 'invite', name: 'See the student join code', group: 'People' },
   { key: 'classes.create', name: 'Open classes', group: 'Classes' },
   { key: 'classes.all', name: 'Run every class, not only their own', group: 'Classes' },
+  { key: 'attendance.manage', name: 'Choose how attendance is taken, and correct earlier days', group: 'Attendance' },
+  { key: 'fees', name: 'Set fees, take payments and see who owes', group: 'Fees' },
+  { key: 'fees.account', name: 'Change the UPI ID fees are paid to', group: 'Fees' },
   { key: 'exams.publish', name: 'Publish exams', group: 'Exams' },
   { key: 'notices.post', name: 'Post notices', group: 'Notices and calendar' },
   { key: 'notices.manage', name: 'Delete any notice', group: 'Notices and calendar' },
@@ -55,22 +58,24 @@ export const titleOf = (institution: any, member: any): string =>
 
 /* ---------- who is calling ---------- */
 
-/** The caller's active membership, or a 403. Pass roles to allow only some members. */
+/** Not yet approved is not closed: its owner prepares it. In all of these nothing of the institution can be used. */
+export const SHUT = ['Suspended', 'Rejected', 'Closing', 'Closed', 'Archived'];
+const shutFor = (status: string) => new ApiError(403, status === 'Suspended' ? 'Mindovia has suspended this institution.' : status === 'Rejected' ? 'Mindovia did not approve this institution.' : 'This institution has closed.');
+/** Refuses anything inside an institution that is suspended or closed. */
+export const mustBeOpen = async (institutionId: unknown) => {
+  const found: any = await Institution.findById(institutionId).select('status');
+  if (!found) throw new ApiError(404, 'Institution not found');
+  if (SHUT.includes(found.status)) throw shutFor(found.status);
+};
+
+/** The caller's active membership in an institution that is not suspended or closed, or a 403. Pass roles to allow only some members. */
 export const requireMember = async (institutionId: unknown, userId: string, roles?: string[]) => {
   const id = String(institutionId || '');
   if (!mongoose.isValidObjectId(id)) throw new ApiError(400, 'Choose an institution');
   const member = await InstitutionMember.findOne({ institutionId: id, userId, status: 'Active' });
   if (!member) throw new ApiError(403, 'Only members can do this');
   if (roles && !roles.includes(member.role)) throw new ApiError(403, 'Your role here does not allow this');
-  return member;
-};
-
-/** Same, and the institution must also be approved and open. */
-export const requireOpenMember = async (institutionId: unknown, userId: string, roles?: string[]) => {
-  const member = await requireMember(institutionId, userId, roles);
-  if (!(await Institution.exists({ _id: member.institutionId, status: 'Active' }))) {
-    throw new ApiError(403, 'This institution is not open yet');
-  }
+  await mustBeOpen(member.institutionId);
   return member;
 };
 
@@ -88,8 +93,9 @@ export const memberWith = async (institutionId: unknown, userId: string, permiss
   return { member, institution, permissions, can: (p: string) => permissions.includes(p) };
 };
 
-export const myInstitutionIds = async (userId: string) =>
-  (await InstitutionMember.find({ userId, status: 'Active' }).select('institutionId')).map((m: any) => m.institutionId);
+/** The institutions a person is in that can be used now. */
+export const myInstitutionIds = async (userId: unknown) =>
+  Institution.find({ _id: { $in: await InstitutionMember.find({ userId, status: 'Active' }).distinct('institutionId') }, status: { $nin: SHUT } }).distinct('_id');
 
 /**
  * What a person may see of an institution, given what they may do in it.

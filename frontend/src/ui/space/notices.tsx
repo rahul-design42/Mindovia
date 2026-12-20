@@ -4,6 +4,7 @@ import api from '@/services/api';
 import { day, Note, useAction, useLoad, Waiting } from '@/ui/data';
 import { Button, Card, Field, Link, Row, T } from '@/ui/kit';
 import { c } from '@/ui/theme';
+import { FORM, Grid } from '@/ui/wide';
 
 import { AddRow, can, Quiet, type Space } from './shared';
 
@@ -34,7 +35,7 @@ export function Notices({ space }: { space: Space }) {
   return (
     <>
       {!can(space).may('notices.post') ? null : writing ? (
-        <Card lift={4} gap={10}>
+        <Card lift={4} gap={10} style={FORM}>
           <Field label="Title" value={title} onChangeText={setTitle} maxLength={120} autoFocus />
           <Field
             label="Notice"
@@ -62,27 +63,29 @@ export function Notices({ space }: { space: Space }) {
       )}
       <Note bad text={action.error} />
       {data.length === 0 ? <Quiet text="No notices yet." /> : null}
-      {data.map((n) => (
-        <Card key={n._id} lift={4} gap={6}>
-          <T size={17} lh={23} w={800}>
-            {n.title}
-          </T>
-          <T size={15} lh={22} w={600}>
-            {n.message}
-          </T>
-          <Row gap={10} style={{ justifyContent: 'space-between' }}>
-            <T size={14} lh={18} w={600} color={c.soft} lines={1} style={{ flex: 1 }}>
-              {[n.author?.displayName, day(n.createdAt)].filter(Boolean).join(' · ')}
+      <Grid min={400}>
+        {data.map((n) => (
+          <Card key={n._id} lift={4} gap={6}>
+            <T size={17} lh={23} w={800}>
+              {n.title}
             </T>
-            {n.mine ? (
-              <Link
-                title={sure === n._id ? 'Tap again to delete' : 'Delete'}
-                onPress={() => (sure === n._id ? void remove(n._id) : setSure(n._id))}
-              />
-            ) : null}
-          </Row>
-        </Card>
-      ))}
+            <T size={15} lh={22} w={600}>
+              {n.message}
+            </T>
+            <Row gap={10} style={{ justifyContent: 'space-between' }}>
+              <T size={14} lh={18} w={600} color={c.soft} lines={1} style={{ flex: 1 }}>
+                {[n.author?.displayName, day(n.createdAt)].filter(Boolean).join(' · ')}
+              </T>
+              {n.mine ? (
+                <Link
+                  title={sure === n._id ? 'Tap again to delete' : 'Delete'}
+                  onPress={() => (sure === n._id ? void remove(n._id) : setSure(n._id))}
+                />
+              ) : null}
+            </Row>
+          </Card>
+        ))}
+      </Grid>
     </>
   );
 }

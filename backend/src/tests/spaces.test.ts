@@ -3,6 +3,7 @@ import http from 'node:http';
 import { after, before, test } from 'node:test';
 
 process.env.JWT_SECRET = 'test-secret';
+process.env.ENCRYPTION_KEY = 'ab'.repeat(32);
 process.env.NODE_ENV = 'development'; // emails go to the log, where this test reads the codes
 // Empty, not deleted: dotenv would put the real values from .env back and the tests would send real email.
 process.env.BREVO_API_KEY = '';
@@ -36,7 +37,7 @@ const letResend = () => EmailCode.updateMany({}, { sentAt: new Date(0) });
 const PASSWORD = 'long-enough-1';
 const signUp = async (name: string, role = 'student') => {
   const email = `${name}@example.com`;
-  const r = await call('POST', '/auth/register', { role, displayName: name, username: name, email, password: PASSWORD });
+  const r = await call('POST', '/auth/register', { role, displayName: name, username: name, email, password: PASSWORD, birthDate: '2000-01-01', agree: true });
   assert.equal(r.status, 201, r.raw);
   const v = await call('POST', '/auth/verify-email', { verifyToken: r.data.verifyToken, code: codeFor(email) });
   assert.equal(v.status, 200, v.raw);
@@ -318,11 +319,17 @@ test('people, roles and permissions', async () => {
   await call('POST', `/classes/${cls}/subjects`, { name: 'Maths', teacherId: tea2.id }, tea.token);
   await call('PUT', `/classes/${cls}/students`, { studentIds: [s1.id] }, tea.token);
   let one = await call('GET', `/institutions/${id}/members/${tea2.id}`, undefined, s1.token);
-  assert.deepEqual([one.data.displayName, one.data.title, one.data.classes, one.data.email, one.data.can], ['theo', 'Teacher', [{ _id: cls, name: 'Batch A', subjects: ['Maths'], own: false }], undefined, { remove: false, admin: false, role: false }]);
+  assert.deepEqual([one.data.displayName, one.data.title, one.data.classes, one.data.email, one.data.can], ['theo', 'Teacher', [{ _id: cls, name: 'Batch A', subjects: ['Maths'], own: false }], undefined, { remove: false, admin: false, role: false, attendance: false, fees: false }]);
   one = await call('GET', `/institutions/${id}/members/${s1.id}`, undefined, tea.token);
   assert.deepEqual([one.data.classes.map((c: any) => c.name), one.data.exams, one.data.email], [['Batch A'], { taken: 0, average: null }, undefined]);
   one = await call('GET', `/institutions/${id}/members/${s1.id}`, undefined, owner.token);
-  assert.deepEqual([one.data.email, one.data.can], ['sid@example.com', { remove: true, admin: false, role: false }]);
+  assert.deepEqual([one.data.email, one.data.can], ['sid@example.com', { remove: true, admin: false, role: false, attendance: true, fees: true }]);
+  // The links to a student's attendance and fees show exactly to those the server lets in.
+  for (const [who, attendance, fees] of [[owner, true, true], [tea, true, false], [tea2, true, false], [s2, false, false]] as [any, boolean, boolean][]) {
+    const { can } = (await call('GET', `/institutions/${id}/members/${s1.id}`, undefined, who.token)).data;
+    const open = [await st('GET', `/attendance/space/${id}/record?student=${s1.id}`, undefined, who), await st('GET', `/fees/space/${id}/students/${s1.id}`, undefined, who)].map((x) => x === 200);
+    assert.deepEqual([can.attendance, can.fees, ...open], [attendance, fees, attendance, fees]);
+  }
   one = await call('GET', `/institutions/${id}/members/${s1.id}`, undefined, s2.token);
   assert.deepEqual([one.data.classes, one.data.exams, one.data.email], [[], undefined, undefined], 'another student sees little');
   assert.equal(await st('GET', `/institutions/${id}/members/${s1.id}`, undefined, out), 403);
@@ -330,7 +337,7 @@ test('people, roles and permissions', async () => {
   // What a plain teacher may do is the institution's choice.
   assert.deepEqual((await perms(tea)).sort(), ['calendar.add', 'classes.create', 'exams.publish', 'invite', 'notices.post']);
   assert.deepEqual(await perms(s1), []);
-  assert.equal((await perms(owner)).length, 12);
+  assert.equal((await perms(owner)).length, 15);
   assert.equal(await st('GET', `/institutions/${id}/roles`, undefined, tea), 403);
   assert.equal(await st('PUT', `/institutions/${id}/roles/teacher`, { permissions: ['nope'] }, owner), 400);
   assert.equal(await st('PUT', `/institutions/${id}/roles/teacher`, { permissions: ['notices.post'] }, owner), 200);
@@ -369,7 +376,7 @@ test('people, roles and permissions', async () => {
   assert.equal(await give(tea2, tea, { roleId: coord }), 200);
   const roles = (await call('GET', `/institutions/${id}/roles`, undefined, owner.token)).data;
   assert.deepEqual([roles.permissions.length, roles.teacher, roles.roles.map((r: any) => [r.name, r.members])],
-    [12, { permissions: ['notices.post'], members: 0 }, [['Coordinator', 2], ['Helper', 0]]]);
+    [15, { permissions: ['notices.post'], members: 0 }, [['Coordinator', 2], ['Helper', 0]]]);
 
   // Changing a role changes what its holders may do; removing it makes them plain teachers.
   assert.equal((await role({ name: 'Coordinator', permissions: ['requests'] }, owner, coord)).status, 200);
@@ -380,7 +387,7 @@ test('people, roles and permissions', async () => {
   // Nobody is made an admin any more. One from before can be made a teacher again, by the owner.
   assert.equal(await give(owner, tea2, { role: 'Institution Admin' }), 400);
   await Member.updateOne({ institutionId: id, userId: tea2.id }, { role: 'Institution Admin' });
-  assert.equal((await perms(tea2)).length, 12);
+  assert.equal((await perms(tea2)).length, 15);
   assert.equal((await call('GET', `/institutions/${id}/members/${tea2.id}`, undefined, owner.token)).data.can.admin, true);
   assert.equal(await give(tea, tea2, { role: 'Teacher' }), 403);
   assert.equal(await give(owner, tea2, { role: 'Teacher' }), 200);

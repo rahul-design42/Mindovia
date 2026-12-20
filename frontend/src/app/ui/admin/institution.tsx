@@ -70,7 +70,7 @@ export default function AdminInstitutionScreen() {
               {[i.institutionType, i.city].filter(Boolean).join(' · ')}
             </T>
           </Col>
-          <Tag title={st.tag} bg={st.bg} />
+          <Tag title={st.tag} bg={st.bg} style={{ alignSelf: 'center' }} />
         </Card>
         {i.reviewNote && i.status !== 'Active' ? <Note bad text={`${st.tag}: ${i.reviewNote}`} /> : null}
         {i.status === 'Pending Approval' ? (

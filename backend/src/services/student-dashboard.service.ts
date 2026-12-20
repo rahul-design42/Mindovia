@@ -6,18 +6,17 @@ import Announcement from '../models/Announcement';
 import InstitutionActivity from '../models/InstitutionActivity';
 import Bookmark from '../models/Bookmark';
 import Exam from '../modules/exam/models/Exam';
-import InstitutionMember from '../models/InstitutionMember';
+import { myInstitutionIds } from '../utils/membership';
 
 export class StudentDashboardService {
   static async getDashboardData(userId: string) {
     const user = await User.findById(userId);
     if (!user) throw new Error('User not found');
 
-    const memberships = await InstitutionMember.find({ userId, status: 'Active' });
-    const institutionIds = memberships.map(m => m.institutionId);
+    const institutionIds = await myInstitutionIds(userId);
 
     // 1. Fetch all ExamResults to calculate stats & weak areas
-    const testAttempts = await ExamResult.find({ userId, published: true })
+    const testAttempts = await ExamResult.find({ userId, published: true, setAside: { $ne: true } })
       .populate('examId', 'subject title createdAt');
     
     const testsCompleted = testAttempts.length;
@@ -80,8 +79,8 @@ export class StudentDashboardService {
       .populate('subjectId', 'name color')
       .populate('teacherId', 'displayName');
       
-    // Platform Official Exams (Recently added or upcoming)
-    const platformExams = await Exam.find({ status: 'published', createdAt: { $gte: new Date(Date.now() - 30 * 24 * 60 * 60 * 1000) } })
+    // New exams of the student's own institutions. Other people's exams are nobody else's business.
+    const platformExams = await Exam.find({ institutionId: { $in: institutionIds }, visibility: 'institution', blocked: { $ne: true }, status: 'published', createdAt: { $gte: new Date(Date.now() - 30 * 24 * 60 * 60 * 1000) } })
       .sort({ createdAt: -1 })
       .limit(3);
 

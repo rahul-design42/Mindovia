@@ -4,13 +4,15 @@ import { View } from 'react-native';
 
 import api from '@/services/api';
 import { Empty, Note, useAction, useLoad, Waiting } from '@/ui/data';
-import { mark } from '@/ui/exams';
+import { mark, type Passage, type Pic } from '@/ui/exams';
 import { MarkStepper } from '@/ui/inputs';
 import { back, Body, Button, Card, Field, Footer, Header, IconButton, Link, Row, Screen, T } from '@/ui/kit';
+import { Words } from '@/ui/maths';
+import { PassageCard, QuestionText } from '@/ui/question';
 import { c } from '@/ui/theme';
 
-type Written = { questionId: string; text: string; max: number; modelAnswer: string; answer: string; awarded: number | null; feedback: string };
-type Data = { attemptId: string; examId: string; title: string; name: string; own: boolean; answers: Written[] };
+type Written = { questionId: string; text: string; image: Pic | null; passageId: string | null; max: number; modelAnswer: string; answer: string; awarded: number | null; feedback: string };
+type Data = { attemptId: string; examId: string; title: string; name: string; own: boolean; passages: Passage[]; answers: Written[] };
 
 /** Design 30: Evaluate answers. Goes through the written answers of one attempt. */
 export default function EvaluateScreen() {
@@ -35,6 +37,7 @@ export default function EvaluateScreen() {
           key={a.questionId}
           attemptId={data.attemptId}
           answer={a}
+          passage={data.passages.find((p) => p._id === a.passageId)}
           whose={data.own ? 'Your answer' : `${first}'s answer`}
           feedbackLabel={data.own ? 'A note to yourself' : `Feedback for ${first}`}
           last={at === data.answers.length - 1}
@@ -49,6 +52,7 @@ export default function EvaluateScreen() {
 function Marking({
   attemptId,
   answer,
+  passage,
   whose,
   feedbackLabel,
   last,
@@ -57,6 +61,7 @@ function Marking({
 }: {
   attemptId: string;
   answer: Written;
+  passage?: Passage;
   whose: string;
   feedbackLabel: string;
   last: boolean;
@@ -76,11 +81,10 @@ function Marking({
   return (
     <>
       <Body>
-        <Card lift={4} gap={4}>
+        <PassageCard passage={passage} />
+        <Card lift={4} gap={8}>
           <T size={14} lh={18} w={700} color={c.soft}>{`Question · ${mark(answer.max)} marks`}</T>
-          <T size={17} lh={24} w={700}>
-            {answer.text}
-          </T>
+          <QuestionText q={answer} lh={24} w={700} />
         </Card>
         <T size={14} lh={18} w={700}>
           {whose}
@@ -96,9 +100,9 @@ function Marking({
               <T size={15} w={800}>
                 Model answer
               </T>
-              <T size={16} lh={23}>
+              <Words size={16} lh={23}>
                 {answer.modelAnswer}
-              </T>
+              </Words>
             </Card>
           ) : (
             <Link title="Show the model answer" onPress={() => setShowModel(true)} style={{ alignSelf: 'flex-start' }} />

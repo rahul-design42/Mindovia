@@ -5,6 +5,7 @@ import { Note, useAction, useLoad, Waiting } from '@/ui/data';
 import { when } from '@/ui/exams';
 import { Button, Card, Chips, Col, Field, go, Link, Press, Row, T, Tile } from '@/ui/kit';
 import { c } from '@/ui/theme';
+import { FORM, Grid } from '@/ui/wide';
 import { WhenPicker } from '@/ui/when';
 
 import { AddRow, can, Quiet, type Space } from './shared';
@@ -109,7 +110,7 @@ export function Calendar({ space }: { space: Space }) {
   return (
     <>
       {!can(space).may('calendar.add') ? null : adding ? (
-        <Card lift={4} gap={10}>
+        <Card lift={4} gap={10} style={FORM}>
           <Field label="What is it?" value={title} onChangeText={setTitle} maxLength={120} autoFocus />
           <Chips items={KINDS.map((k) => k[0])} initial={[kind]} onPick={(picked) => setKind(picked[0] ?? 0)} />
           {date ? (
@@ -137,21 +138,23 @@ export function Calendar({ space }: { space: Space }) {
       )}
       <Note bad text={action.error} />
       {rows.length === 0 ? <Quiet text="Nothing is coming up." /> : null}
-      {rows.map((e) => (
-        <EventRow
-          key={e._id}
-          title={e.title}
-          at={e.date}
-          bg={TINT[e.eventType]}
-          note={[kindName(e.eventType), when(e.date).split(', ').slice(-1)[0], e.description].filter(Boolean).join(' · ')}
-          onPress={e.exam ? () => go('instructions', { id: e._id }) : undefined}
-          right={
-            e.mine ? (
-              <Link title={sure === e._id ? 'Tap again' : 'Delete'} onPress={() => (sure === e._id ? void remove(e._id) : setSure(e._id))} />
-            ) : undefined
-          }
-        />
-      ))}
+      <Grid rows min={400}>
+        {rows.map((e) => (
+          <EventRow
+            key={e._id}
+            title={e.title}
+            at={e.date}
+            bg={TINT[e.eventType]}
+            note={[kindName(e.eventType), when(e.date).split(', ').slice(-1)[0], e.description].filter(Boolean).join(' · ')}
+            onPress={e.exam ? () => go('instructions', { id: e._id }) : undefined}
+            right={
+              e.mine ? (
+                <Link title={sure === e._id ? 'Tap again' : 'Delete'} onPress={() => (sure === e._id ? void remove(e._id) : setSure(e._id))} />
+              ) : undefined
+            }
+          />
+        ))}
+      </Grid>
     </>
   );
 }

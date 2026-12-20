@@ -30,6 +30,10 @@ export interface IUser extends Document {
     addMeToGroups: 'Everyone' | 'Invite'
   };
   blockedUsers: mongoose.Types.ObjectId[];
+  /** Students only. Missing on accounts from before it was asked: the app asks before anything else. */
+  birthDate?: Date;
+  /** Which privacy policy and terms the person agreed to, and when. */
+  agreed?: { version: string; at: Date };
   deletionStatus: 'Active' | 'Pending Deletion' | 'Deleted';
   /** Set while a platform admin has suspended the account: it cannot sign in. */
   suspendedAt?: Date | null;
@@ -78,6 +82,8 @@ const UserSchema: Schema = new Schema({
     messageMe: { type: String, enum: ['Everyone', 'Contacts'], default: 'Everyone' },
     addMeToGroups: { type: String, enum: ['Everyone', 'Invite'], default: 'Everyone' }
   },
+  birthDate: { type: Date },
+  agreed: { type: new Schema({ version: String, at: Date }, { _id: false }) },
   blockedUsers: [{ type: Schema.Types.ObjectId, ref: 'User' }],
   suspendedAt: { type: Date, default: null },
   suspendReason: { type: String },

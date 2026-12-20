@@ -1,5 +1,5 @@
-import { router, type Href } from 'expo-router';
-import React, { useEffect, useRef, useState } from 'react';
+import { router, useFocusEffect, usePathname, type Href } from 'expo-router';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
 import {
   Platform,
   Pressable,
@@ -25,6 +25,8 @@ import { KeyboardRoom, KeyboardScroll, useKeyboardOpen, useReveal } from './keyb
 import { homeFor, R, type ScreenKey } from './routes';
 import { c, font, shadow, type Weight } from './theme';
 import { useCounts } from './live';
+import { Above, Below } from './web/things';
+import { enterKey, mark, PageContext, type PageSize, useFrame, usePage, usePageStyle, useScrollPageStyle, useWide, web } from './wide';
 
 /* ---------- navigation ---------- */
 
@@ -70,8 +72,21 @@ export function T({ children, size = 16, lh = 22, w = 500, color = c.ink, lines,
   );
 }
 /** Styled run inside a <T>. Inherits whatever is not set. */
-export function Run({ children, size, w, color }: { children?: React.ReactNode; size?: number; w?: Weight; color?: string }) {
-  return <Text style={[size ? { fontSize: size } : null, w ? { fontFamily: font[w] } : null, color ? { color } : null]}>{children}</Text>;
+export function Run({
+  children,
+  size,
+  w,
+  color,
+  onPress,
+}: {
+  children?: React.ReactNode;
+  size?: number;
+  w?: Weight;
+  color?: string;
+  /** Makes it a link inside the text. */
+  onPress?: () => void;
+}) {
+  return <Text accessibilityRole={onPress ? 'link' : undefined} onPress={onPress} style={[size ? { fontSize: size } : null, w ? { fontFamily: font[w] } : null, color ? { color } : null]}>{children}</Text>;
 }
 
 /* ---------- layout ---------- */
@@ -126,7 +141,7 @@ export function Press({
       accessibilityRole="button"
       accessibilityLabel={label}
       hitSlop={4}
-      style={({ pressed }) => [row && s.row, { gap }, style, pressed && s.pressed]}
+      style={(now) => [row && s.row, { gap }, web && s.moves, style, (now as { hovered?: boolean }).hovered && !p.disabled && s.hovered, now.pressed && s.pressed]}
       {...p}
     />
   );
@@ -205,12 +220,28 @@ export function DashedLine() {
 
 /* ---------- screen frame ---------- */
 
-export function Screen({ children }: { children: React.ReactNode }) {
+/** `size`: how wide its content gets in a wide window. Say 'page' for lists and overviews; forms and texts stay narrow. */
+export function Screen({ children, size = 'form' }: { children: React.ReactNode; size?: PageSize }) {
   const { top } = useSafeAreaInsets();
+  const wide = useWide();
+  const auth = useFrame() === 'auth';
   return (
-    <View style={[s.screen, { paddingTop: top }]}>
-      <KeyboardRoom>{children}</KeyboardRoom>
-    </View>
+    <PageContext.Provider value={size}>
+      <View style={[s.screen, { paddingTop: top }]} {...enterKey}>
+        <KeyboardRoom above={wide && auth ? <Above /> : null} below={wide && auth ? <Below /> : null}>
+          {children}
+        </KeyboardRoom>
+      </View>
+    </PageContext.Provider>
+  );
+}
+
+/** The name of the browser tab while this screen is in front. */
+export function useTitle(title?: string) {
+  useFocusEffect(
+    useCallback(() => {
+      if (web && title && typeof document !== 'undefined') document.title = title === 'Mindovia' ? title : `${title} · Mindovia`;
+    }, [title]),
   );
 }
 
@@ -229,10 +260,14 @@ export function Body({
 }) {
   // The page reaches the bottom edge of the phone, so the last thing on it stays clear of the navigation bar.
   const { bottom } = useSafeAreaInsets();
+  const page = useScrollPageStyle();
   return (
     <KeyboardScroll
-      showsVerticalScrollIndicator={false}
-      contentContainerStyle={[s.body, { paddingTop: top, paddingLeft: left, paddingRight: right, paddingBottom: 24 + bottom, gap }]}
+      // In a wide window the buttons of a short form follow it, instead of standing far below.
+      hug={!!page}
+      showsVerticalScrollIndicator={!!page}
+      {...mark('gutter', page)}
+      contentContainerStyle={[s.body, { paddingTop: top, paddingLeft: left, paddingRight: right, paddingBottom: 24 + bottom, gap }, page, page && { paddingTop: 24, paddingBottom: 32 }]}
     >
       {children}
     </KeyboardScroll>
@@ -242,7 +277,20 @@ export function Body({
 export function Footer({ children, gap = 12, column }: { children: React.ReactNode; gap?: number; column?: boolean }) {
   const { bottom } = useSafeAreaInsets();
   const typing = useKeyboardOpen();
-  return <View style={[s.footer, { gap, paddingBottom: typing ? 12 : Math.max(22, bottom + 12) }, column && s.column]}>{children}</View>;
+  const page = usePageStyle();
+  const auth = useFrame() === 'auth';
+  if (page) {
+    return (
+      <View style={page} {...mark('footer')}>
+        <View style={[s.row, { gap, paddingTop: 12, paddingBottom: 28 }, !auth && s.footerWide, column && s.columnWide]}>{children}</View>
+      </View>
+    );
+  }
+  return (
+    <View style={[s.footer, { gap, paddingBottom: typing ? 12 : Math.max(22, bottom + 12) }, column && s.column]} {...mark('footer')}>
+      {children}
+    </View>
+  );
 }
 
 export function Header({
@@ -256,11 +304,15 @@ export function Header({
   right?: React.ReactNode;
   onBack?: () => void;
 }) {
+  const page = usePageStyle();
+  const path = usePathname();
+  useTitle(title);
+  const top = !!page && onBack === back && IN_SIDEBAR.some((key) => R[key] === path);
   return (
-    <View style={s.header}>
-      <IconButton icon="back" label="Back" onPress={onBack} />
+    <View style={[s.header, page, page && { paddingTop: 28 }]}>
+      {top ? null : <IconButton icon="back" label="Back" onPress={onBack} />}
       <View style={s.fill}>
-        <T size={24} lh={30} w={800} lines={1} heading>
+        <T size={page ? 30 : 24} lh={page ? 36 : 30} w={800} lines={1} heading>
           {title}
         </T>
         {subtitle ? (
@@ -274,15 +326,20 @@ export function Header({
   );
 }
 
+/** Pages the sidebar leads to. There is nothing to go back to in a wide window. */
+const IN_SIDEBAR: ScreenKey[] = ['myExams', 'practice', 'revision', 'progress', 'notifications', 'space', 'spaceSection', 'adminUsers', 'adminInstitutions', 'adminExams', 'adminModeration', 'adminErrors', 'adminActivity', 'adminSettings'];
+
 /** Large greeting or page title used on the four main tabs. */
 export function TopBar({ eyebrow, title, right }: { eyebrow: string; title: string; right?: React.ReactNode }) {
+  const page = usePageStyle();
+  useTitle(title);
   return (
-    <View style={s.topBar}>
+    <View style={[s.topBar, page, page && { paddingTop: 28 }]}>
       <View style={s.shrink}>
         <T size={14} lh={18} w={600} color={c.soft}>
           {eyebrow}
         </T>
-        <T size={30} lh={36} w={800} heading>
+        <T size={page ? 36 : 30} lh={page ? 44 : 36} w={800} heading>
           {title}
         </T>
       </View>
@@ -293,8 +350,9 @@ export function TopBar({ eyebrow, title, right }: { eyebrow: string; title: stri
 
 /** Purple strip that says which institution you are in. */
 export function SpaceBar({ name, action, onPress, top = 10 }: { name: string; action?: string; onPress?: () => void; top?: number }) {
-  return (
-    <View style={[s.space, { marginTop: top }]}>
+  const page = usePageStyle();
+  const bar = (
+    <View style={[s.space, { marginTop: top }, page && { marginLeft: 0, marginRight: 0 }]}>
       <Icon name="building" size={18} />
       <T size={14} lh={18} w={700} lines={1} style={[s.fill, { paddingVertical: 7 }]}>
         {name}
@@ -308,6 +366,7 @@ export function SpaceBar({ name, action, onPress, top = 10 }: { name: string; ac
       ) : null}
     </View>
   );
+  return page ? <View style={page}>{bar}</View> : bar;
 }
 
 const TABS: { key: ScreenKey; title: string; icon: IconName }[] = [
@@ -320,10 +379,13 @@ export function BottomNav({ active }: { active: 'Home' | 'Learn' | 'Messages' | 
   const { bottom } = useSafeAreaInsets();
   const { user } = useAuth();
   const counts = useCounts();
+  const wide = useWide();
   // Chats with something new, and requests from strangers.
   const waiting = counts.chats + counts.requests;
   // Leaves the room for what is being typed.
-  if (useKeyboardOpen()) return null;
+  const typing = useKeyboardOpen();
+  // In a wide window the sidebar does this.
+  if (typing || wide) return null;
   // For a platform admin the last tab holds settings, not a learner's profile.
   const settings = (t: (typeof TABS)[number]) => t.title === 'Profile' && user?.globalRole === 'Platform Admin';
   // An institution account runs one institution, so that is its second tab.
@@ -406,6 +468,7 @@ export function Button({
 }: BtnProps) {
   return (
     <Press
+      {...mark('main', dark)}
       label={label}
       onPress={onPress}
       disabled={off}
@@ -431,6 +494,8 @@ export function Button({
 /** The bell on a home screen, with how many notifications are unread. */
 export function Bell() {
   const { notifications } = useCounts();
+  // The sidebar of a wide window has it already.
+  if (useWide()) return null;
   return (
     <IconButton
       icon="bell"
@@ -587,6 +652,7 @@ export function Field({
             onFocus?.(e);
           }}
           {...p}
+          {...mark('own', icon === 'search' || !!p.onSubmitEditing)}
           secureTextEntry={sameKeyboard ? true : secure && hidden}
           keyboardType={sameKeyboard && !hidden ? 'visible-password' : p.keyboardType}
         />
@@ -638,6 +704,8 @@ export function Tabs({
 }) {
   const [at, setAt] = useState(initial);
   const strip = useRef<ScrollView>(null);
+  const wide = useWide();
+  const page = usePage();
   const tabs = items.map((t, i) => (
     <Pressable
       key={t}
@@ -663,19 +731,19 @@ export function Tabs({
   ));
   if (!scroll) {
     return (
-      <View style={[s.border, s.tabs, shadow(3)]} accessibilityRole="tablist">
+      <View style={[s.border, s.tabs, shadow(3), wide && page !== 'form' && s.tabsWide]} accessibilityRole="tablist">
         {tabs}
       </View>
     );
   }
   return (
-    <View style={s.tabStrip}>
+    <View style={wide ? undefined : s.tabStrip}>
       <ScrollView
         ref={strip}
         horizontal
         showsHorizontalScrollIndicator={false}
         keyboardShouldPersistTaps="handled"
-        contentContainerStyle={s.tabStripIn}
+        contentContainerStyle={[s.tabStripIn, wide && { paddingLeft: 0, paddingRight: 5 }]}
       >
         <View style={[s.border, s.tabs, shadow(3)]} accessibilityRole="tablist">
           {tabs}
@@ -801,57 +869,6 @@ export function OptionList({ options, initial, onPick }: { options: string[]; in
   );
 }
 
-/* ---------- maths ---------- */
-
-type MathPart = string | { frac: [string, string]; root?: boolean };
-export const frac = (a: string, b: string): MathPart => ({ frac: [a, b] });
-export const root = (a: string, b: string): MathPart => ({
-  frac: [a, b],
-  root: true,
-});
-
-function Fraction({ value: [a, b] }: { value: [string, string] }) {
-  return (
-    <View style={s.frac} accessible accessibilityLabel={`${a} over ${b}`}>
-      <View style={s.fracTop}>
-        <T size={16} lh={20} w={700}>
-          {a}
-        </T>
-      </View>
-      <T size={16} lh={20} w={700}>
-        {b}
-      </T>
-    </View>
-  );
-}
-/** Text with fractions in it. Wraps word by word, because native text cannot hold a stacked fraction. */
-export function MathText({ parts, size = 16, lh = 44, w = 500 }: { parts: MathPart[]; size?: number; lh?: number; w?: Weight }) {
-  return (
-    <View style={s.math}>
-      {parts.flatMap((p, i) => {
-        if (typeof p === 'string') {
-          return (p.match(/\s*\S+\s*/g) ?? []).map((word, j) => (
-            <T key={`${i}-${j}`} size={size} lh={lh} w={w}>
-              {word.replace(/ /g, '\u00A0')}
-            </T>
-          ));
-        }
-        if (!p.root) return <Fraction key={i} value={p.frac} />;
-        return (
-          <Row key={i}>
-            <T size={30} lh={42} w={500}>
-              √
-            </T>
-            <View style={s.root}>
-              <Fraction value={p.frac} />
-            </View>
-          </Row>
-        );
-      })}
-    </View>
-  );
-}
-
 /* ---------- styles ---------- */
 
 const s = StyleSheet.create({
@@ -863,6 +880,10 @@ const s = StyleSheet.create({
   fill: { flex: 1, minWidth: 0 },
   shrink: { flexShrink: 1 },
   border: { borderWidth: 2.5, borderColor: c.ink, backgroundColor: c.white },
+  moves: { transitionProperty: 'transform, background-color', transitionDuration: '90ms' } as ViewStyle,
+  hovered: { transform: [{ translateX: -1 }, { translateY: -1 }] },
+  footerWide: { width: '100%', maxWidth: 440, alignSelf: 'flex-end' },
+  columnWide: { flexDirection: 'column', alignItems: 'stretch' },
   pressed: { transform: [{ translateX: 2 }, { translateY: 2 }] },
   dashed: { height: 2, opacity: 0.25 },
   screen: { flex: 1, backgroundColor: c.cream },
@@ -1047,6 +1068,7 @@ const s = StyleSheet.create({
   },
   tabOn: { backgroundColor: c.ink },
   tabWide: { flexGrow: 0, flexShrink: 0, flexBasis: 'auto', paddingHorizontal: 16 },
+  tabsWide: { width: '100%', maxWidth: 560 },
   tabStrip: { marginTop: 10 },
   tabStripIn: { paddingLeft: 20, paddingRight: 24, paddingBottom: 6 },
   chips: {

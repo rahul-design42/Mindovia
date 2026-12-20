@@ -10,6 +10,8 @@ export interface IQuestionResponse extends Document {
   timeSpentSeconds: number;
   /** Marked by the student to come back to. */
   flagged: boolean;
+  /** When the student gave this answer (the device's clock set to the server's). An older one arriving late is not taken. */
+  rev?: number;
   /** Set when the attempt is marked. For a written answer, by the person who evaluates it. */
   marksAwarded?: number;
   feedback?: string;
@@ -29,6 +31,7 @@ const QuestionResponseSchema: Schema = new Schema({
   },
   timeSpentSeconds: { type: Number, default: 0 },
   flagged: { type: Boolean, default: false },
+  rev: { type: Number },
   marksAwarded: { type: Number },
   feedback: { type: String },
   evaluatedBy: { type: Schema.Types.ObjectId, ref: 'User' }

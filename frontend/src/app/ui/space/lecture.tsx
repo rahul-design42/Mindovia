@@ -4,7 +4,7 @@ import { Platform, View } from 'react-native';
 import { WebView } from 'react-native-webview';
 
 import api from '@/services/api';
-import { day, Note, useAction, useLoad, Waiting } from '@/ui/data';
+import { day, Note, useAction, useFresh, useLoad, Waiting } from '@/ui/data';
 import { Confirm } from '@/ui/dialog';
 import { FileRow, openLink, type StoredFile, youtubeId } from '@/ui/files';
 import { back, Body, Button, Card, Header, IconButton, Screen, T } from '@/ui/kit';
@@ -58,6 +58,7 @@ function Player({ video }: { video: string }) {
 export default function LectureScreen() {
   const { id } = useLocalSearchParams<{ id?: string }>();
   const { data, error, reload } = useLoad<Material>(id ? `/materials/${id}` : null);
+  useFresh(reload);
   const [removing, setRemoving] = useState(false);
   const { busy, error: problem, run } = useAction();
   const video = data?.kind === 'lecture' ? youtubeId(data.url) : '';

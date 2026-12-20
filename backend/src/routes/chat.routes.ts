@@ -2,6 +2,7 @@ import { Request, Router } from 'express';
 import { authenticate } from '../middlewares/auth.middleware';
 import { ChatService } from '../modules/chat/chat.service';
 import { NotifyService } from '../services/notify.service';
+import { PushService } from '../services/push.service';
 import ApiResponse from '../utils/ApiResponse';
 import asyncHandler from '../utils/asyncHandler';
 import { deleteFileByUrl, deleteImageByUrl, uploadAvatar, uploadFile } from '../utils/cloudinary';
@@ -65,3 +66,6 @@ export const notificationRoutes = Router();
 notificationRoutes.use(authenticate);
 notificationRoutes.get('/', send((req) => NotifyService.list(me(req), req.query.before as string | undefined)));
 notificationRoutes.post('/read', send((req) => NotifyService.read(me(req), req.body.ids)));
+// This phone's address for notifications while the app is closed. It lives and dies with the session.
+notificationRoutes.put('/push', send((req) => PushService.register(req.sessionId, req.body.token)));
+notificationRoutes.delete('/push', send((req) => PushService.unregister(req.sessionId)));

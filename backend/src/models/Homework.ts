@@ -57,4 +57,7 @@ const HomeworkSubmissionSchema: Schema = new Schema({
 HomeworkSubmissionSchema.index({ homeworkId: 1, studentId: 1 }, { unique: true });
 
 export const HomeworkSubmission = mongoose.models.HomeworkSubmission || mongoose.model<IHomeworkSubmission>('HomeworkSubmission', HomeworkSubmissionSchema);
+HomeworkSchema.index({ institutionId: 1, createdBy: 1 });
+HomeworkSubmissionSchema.index({ studentId: 1 });
+
 export default mongoose.models.Homework || mongoose.model<IHomework>('Homework', HomeworkSchema);

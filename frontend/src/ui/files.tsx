@@ -3,7 +3,7 @@ import * as Linking from 'expo-linking';
 import * as WebBrowser from 'expo-web-browser';
 import { Platform } from 'react-native';
 
-import api from '@/services/api';
+import api, { SITE } from '@/services/api';
 import { Icon } from '@/ui/icons';
 import { Col, IconButton, Press, Row, T, Tile } from '@/ui/kit';
 import { c } from '@/ui/theme';
@@ -31,12 +31,13 @@ const MAX_BYTES = 10 * 1024 * 1024;
 /** Thrown in the shape `errorText` reads, so the reason reaches the person. */
 const refuse = (message: string) => Object.assign(new Error(message), { response: { data: { message } } });
 
-/** Opens the device's file chooser. Null when the person backs out. */
-export async function pickFile(): Promise<PickedFile | null> {
-  const result = await DocumentPicker.getDocumentAsync({ type: TYPES, copyToCacheDirectory: true, multiple: false });
+/** Opens the device's file chooser. Null when the person backs out. With `pdfOnly` nothing else can be chosen. */
+export async function pickFile(pdfOnly = false): Promise<PickedFile | null> {
+  const result = await DocumentPicker.getDocumentAsync({ type: pdfOnly ? 'application/pdf' : TYPES, copyToCacheDirectory: true, multiple: false });
   const asset = result.canceled ? null : result.assets[0];
   if (!asset) return null;
   const type = asset.mimeType ?? asset.file?.type ?? '';
+  if (pdfOnly && type !== 'application/pdf') throw refuse('Use a PDF.');
   if (!TYPES.includes(type)) throw refuse('Use a PDF, a picture, or a Word, PowerPoint, Excel or text file.');
   const size = asset.size ?? asset.file?.size ?? 0;
   if (size > MAX_BYTES) throw refuse('That file is too big. Use one under 10 MB.');
@@ -73,6 +74,14 @@ export async function openLink(url: string) {
     await Linking.openURL(url);
   }
 }
+
+/** Fetches a file the server makes for this person: `path` is the link it gave, which ends after a few minutes. `page`: it is to be read, not saved. */
+export const download = async (path: string, page = false) => {
+  const url = `${SITE}/api${path}`;
+  // A new tab would be stopped as a pop-up. The page stays, as the file is sent to be saved.
+  if (Platform.OS === 'web' && !page) window.location.assign(url);
+  else await openLink(url);
+};
 
 export const sizeText = (bytes: number) =>
   bytes >= 1024 * 1024 ? `${(bytes / 1024 / 1024).toFixed(1)} MB` : `${Math.max(1, Math.round(bytes / 1024))} KB`;

@@ -16,4 +16,6 @@ const AnnouncementSchema: Schema = new Schema({
   authorId: { type: Schema.Types.ObjectId, ref: 'User', required: true }
 }, { timestamps: true });
 
+AnnouncementSchema.index({ institutionId: 1, createdAt: -1 });
+
 export default mongoose.models.Announcement || mongoose.model<IAnnouncement>('Announcement', AnnouncementSchema);

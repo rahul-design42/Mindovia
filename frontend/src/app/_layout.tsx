@@ -1,4 +1,4 @@
-import React, { useEffect, Component, ReactNode } from 'react';
+import React, { useEffect, useState, Component, ReactNode } from 'react';
 import { Pressable, View, Text, StyleSheet } from 'react-native';
 import { Stack, usePathname, useRouter, type Href } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
@@ -11,7 +11,11 @@ import { reportError, setWhere, watchErrors } from '../ui/errors';
 import { Gate, StatusProvider } from '../ui/gate';
 import { hasKeyboardLibrary } from '../ui/keyboard';
 import { LiveProvider } from '../ui/live';
+import { Sketching } from '../ui/logo';
+import { usePush } from '../ui/push';
 import { homeFor, R } from '../ui/routes';
+import { Frame } from '../ui/web/frame';
+import { useStarted, web } from '../ui/wide';
 import type { User } from '../types';
 
 // What shows behind the status bar and the navigation bar, and for a moment while screens change.
@@ -57,15 +61,21 @@ function redirectFor(path: string, user: User | null): string | null {
   const opening = path === '/' || (path.startsWith('/ui/auth/') && path !== R.restoreAccount);
   if (!user) return opening ? null : R.welcome;
   if (user.deletionStatus === 'Pending Deletion') return path === R.restoreAccount ? null : R.restoreAccount;
+  // A student whose date of birth is not known is asked for it before anything else.
+  if (['Student', 'User'].includes(user.globalRole ?? '') && !user.birthDate) return path === R.age ? null : R.age;
   const home = R[homeFor(user.globalRole)];
   if (opening || path === R.restoreAccount) return home;
   if (path.startsWith('/ui/admin/') && user.globalRole !== 'Platform Admin') return home;
-  // Screens from before the redesign still hold sample data, so they cannot be opened.
-  if (path !== '/ui' && !path.startsWith('/ui/')) return home;
+  // Every screen is under /ui.
+  if (!path.startsWith('/ui/')) return home;
   return null;
 }
 
+/** What anybody may open. Only these are drawn ahead of time for the web: the others depend on who is signed in and on what stands after the ? in the address. */
+const OPEN_PAGES: string[] = [R.welcome, R.signIn, R.signUp];
+
 function RootLayoutNav() {
+  const started = useStarted();
   const { loading: authLoading, user } = useAuth();
   const router = useRouter();
   const path = usePathname();
@@ -77,7 +87,13 @@ function RootLayoutNav() {
   });
   const loading = authLoading || (!fontsLoaded && !fontError);
 
-  const target = authLoading ? null : redirectFor(path, user);
+  // In a browser a page can be opened by its address. Who has to sign in first is taken there afterwards. Once
+  // somebody has been inside it is forgotten: after signing out, the next person may be somebody else.
+  const [asked, setAsked] = useState(() => (web && typeof window !== 'undefined' ? window.location.pathname + window.location.search : null));
+  let target = authLoading ? null : redirectFor(path, user);
+  if (asked && user && target && path + (web ? window.location.search : '') !== asked && !redirectFor(asked.split('?')[0], user)) target = asked;
+  if (asked && user && !authLoading && !target) setAsked(null);
+  usePush(user?._id, !loading && !target && !!user);
   useEffect(() => setWhere(path), [path]);
   useEffect(() => {
     if (target) router.replace(target as Href);
@@ -99,12 +115,16 @@ function RootLayoutNav() {
 
   return (
     <View style={styles.fill}>
-      <Stack screenOptions={{ headerShown: false }}>
-        <Stack.Screen name="index" />
-        <Stack.Screen name="(auth)" />
-        <Stack.Screen name="(tabs)" />
-      </Stack>
-      {loading || target ? <View style={styles.cover} /> : <Gate />}
+      <Frame ready={!loading && !target}>
+        {started || OPEN_PAGES.includes(path) ? (
+          <Stack screenOptions={{ headerShown: false }}>
+            <Stack.Screen name="index" />
+          </Stack>
+        ) : null}
+      </Frame>
+      {loading || target ? <View style={styles.cover}>
+          <Sketching size={110} />
+        </View> : <Gate />}
     </View>
   );
 }
@@ -152,7 +172,7 @@ export default function RootLayout() {
 const styles = StyleSheet.create({
   fill: { flex: 1 },
   root: { flex: 1, backgroundColor: '#FFF4D6' },
-  cover: { ...StyleSheet.absoluteFill, backgroundColor: '#FFF4D6' },
+  cover: { ...StyleSheet.absoluteFill, alignItems: 'center', justifyContent: 'center', backgroundColor: '#FFF4D6' },
   errorContainer: { flex: 1, justifyContent: 'center', alignItems: 'center', padding: 24, backgroundColor: '#FFF4D6' },
   errorTitle: { fontSize: 24, fontWeight: 'bold', color: '#1A1A1A', marginBottom: 10, textAlign: 'center' },
   errorMessage: { fontSize: 16, lineHeight: 23, color: '#4A4436', textAlign: 'center', marginBottom: 22 },

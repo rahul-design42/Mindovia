@@ -2,7 +2,7 @@ import { useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
 
 import api from '@/services/api';
-import { Note, TINTS, useAction, useLoad, Waiting } from '@/ui/data';
+import { Note, TINTS, useAction, useFresh, useLoad, Waiting } from '@/ui/data';
 import { Confirm } from '@/ui/dialog';
 import { mark, when } from '@/ui/exams';
 import { FileRow, pickFile, type PickedFile, sendForm, type StoredFile } from '@/ui/files';
@@ -11,6 +11,7 @@ import { Avatar } from '@/ui/pictures';
 import { StateTag, type WorkState } from '@/ui/space/homework';
 import { Heading } from '@/ui/space/shared';
 import { c } from '@/ui/theme';
+import { Grid } from '@/ui/wide';
 
 export type Submission = {
   text: string;
@@ -68,6 +69,7 @@ export function Handed({ work }: { work: Submission }) {
 export default function HomeworkScreen() {
   const { id } = useLocalSearchParams<{ id?: string }>();
   const { data, error, reload } = useLoad<Detail>(id ? `/homework/${id}` : null);
+  useFresh(reload);
   const [removing, setRemoving] = useState(false);
   const { busy, error: problem, run } = useAction();
   const remove = async () => {
@@ -105,32 +107,34 @@ export default function HomeworkScreen() {
               <About hw={data} />
               <Note bad text={problem} />
               <Heading title={`Class ${data.students?.length ?? 0}`} />
-              {data.students?.map((p, i) => {
-                const row = (
-                  <Row gap={12}>
-                    <Avatar uri={p.avatar} name={p.displayName} size={44} bg={TINTS[i % TINTS.length]} />
-                    <Col flex>
-                      <T size={17} w={700} lines={1}>
-                        {p.displayName}
-                      </T>
-                      {p.submittedAt ? (
-                        <T size={14} lh={18} w={600} color={c.soft} lines={1}>
-                          {when(p.submittedAt)}
+              <Grid rows min={300}>
+                {data.students?.map((p, i) => {
+                  const row = (
+                    <Row gap={12}>
+                      <Avatar uri={p.avatar} name={p.displayName} size={44} bg={TINTS[i % TINTS.length]} />
+                      <Col flex>
+                        <T size={17} w={700} lines={1}>
+                          {p.displayName}
                         </T>
-                      ) : null}
-                    </Col>
-                    <StateTag state={p.state} late={p.late} marks={p.marks} maxMarks={data.maxMarks} />
-                  </Row>
-                );
-                // Only work that was handed in can be opened, and only by a teacher of the class.
-                return p.submittedAt && data.teaches ? (
-                  <Press key={p._id} onPress={() => go('checkHomework', { id: data._id, student: p._id })}>
-                    {row}
-                  </Press>
-                ) : (
-                  <Col key={p._id}>{row}</Col>
-                );
-              })}
+                        {p.submittedAt ? (
+                          <T size={14} lh={18} w={600} color={c.soft} lines={1}>
+                            {when(p.submittedAt)}
+                          </T>
+                        ) : null}
+                      </Col>
+                      <StateTag state={p.state} late={p.late} marks={p.marks} maxMarks={data.maxMarks} />
+                    </Row>
+                  );
+                  // Only work that was handed in can be opened, and only by a teacher of the class.
+                  return p.submittedAt && data.teaches ? (
+                    <Press key={p._id} onPress={() => go('checkHomework', { id: data._id, student: p._id })}>
+                      {row}
+                    </Press>
+                  ) : (
+                    <Col key={p._id}>{row}</Col>
+                  );
+                })}
+              </Grid>
             </Body>
           )}
         </>

@@ -1,6 +1,7 @@
 import * as Clipboard from 'expo-clipboard';
 import { useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
+import { View } from 'react-native';
 
 import api from '@/services/api';
 import { Note, TINTS, useAction, useLoad, Waiting } from '@/ui/data';
@@ -10,6 +11,7 @@ import { Icon } from '@/ui/icons';
 import { CheckLine, RadioCards } from '@/ui/inputs';
 import { back, Body, Button, Card, Col, Field, Footer, go, Header, IconButton, Link, Press, Row, Screen, T, Tile } from '@/ui/kit';
 import { c } from '@/ui/theme';
+import { Grid, useWide } from '@/ui/wide';
 import { Avatar } from '@/ui/pictures';
 import { Heading, Quiet } from '@/ui/space/shared';
 
@@ -28,6 +30,8 @@ type ClassData = {
   classCode?: string;
   canLeave: boolean;
   manages: boolean;
+  /** Whether the person sees the attendance of the class. */
+  attendance: boolean;
   admin: boolean;
 };
 type Member = { role: string; userId: Person };
@@ -40,6 +44,7 @@ export default function ClassScreen() {
   // 'new' or a subject's id while a subject is being added or changed.
   const [mode, setMode] = useState<'view' | 'details' | 'students' | { subject: string }>('view');
   const view = () => setMode('view');
+  const wide = useWide();
   const [copied, setCopied] = useState(false);
   const [leaving, setLeaving] = useState(false);
   const act = useAction();
@@ -55,7 +60,7 @@ export default function ClassScreen() {
     if (ok) back();
   };
   return (
-    <Screen>
+    <Screen size="page">
       {!data ? (
         <>
           <Header title="Class" />
@@ -106,69 +111,87 @@ export default function ClassScreen() {
               </Card>
             ) : null}
             <Note bad text={act.error} />
-            <Row gap={12}>
-              {(
-                [
-                  ['Library', 'book', c.yellow],
-                  ['Homework', 'pencil', c.green],
-                ] as const
-              ).map(([part, icon, bg]) => (
-                <Press key={part} style={{ flex: 1 }} onPress={() => go('spaceSection', { id: data.institutionId, part, classId: data._id })}>
+            <View style={wide ? { flexDirection: 'row', gap: 12 } : { gap: 14 }}>
+              <Row gap={12} style={wide && { flex: 2 }}>
+                {(
+                  [
+                    ['Library', 'book', c.yellow],
+                    ['Homework', 'pencil', c.green],
+                  ] as const
+                ).map(([part, icon, bg]) => (
+                  <Press key={part} style={{ flex: 1 }} onPress={() => go('spaceSection', { id: data.institutionId, part, classId: data._id })}>
+                    <Card lift={4} pad={[12, 14]} gap={10} style={{ flexDirection: 'row', alignItems: 'center' }}>
+                      <Tile size={40} bg={bg}>
+                        <Icon name={icon} size={20} />
+                      </Tile>
+                      <T size={16} w={700}>
+                        {part}
+                      </T>
+                    </Card>
+                  </Press>
+                ))}
+              </Row>
+              {data.attendance ? (
+                <Press style={wide && { flex: 1 }} onPress={() => go('attendanceSheet', { id: data._id })}>
                   <Card lift={4} pad={[12, 14]} gap={10} style={{ flexDirection: 'row', alignItems: 'center' }}>
-                    <Tile size={40} bg={bg}>
-                      <Icon name={icon} size={20} />
+                    <Tile size={40} bg={c.blue}>
+                      <Icon name="check" size={20} />
                     </Tile>
                     <T size={16} w={700}>
-                      {part}
+                      Attendance
                     </T>
                   </Card>
                 </Press>
-              ))}
-            </Row>
+              ) : null}
+            </View>
             {data.subjects.length || data.manages ? (
               <Row style={{ justifyContent: 'space-between', minHeight: 28 }}>
                 <Heading title={`Subjects ${data.subjects.length || ''}`.trim()} />
                 {data.manages ? <Link title="Add" onPress={() => setMode({ subject: 'new' })} /> : null}
               </Row>
             ) : null}
-            {data.subjects.map((s, i) => {
-              const row = (
-                <Card lift={3} pad={[10, 14]} gap={12} style={{ flexDirection: 'row', alignItems: 'center' }}>
-                  <Tile size={42} bg={TINTS[i % TINTS.length]}>
-                    <Icon name="book" size={20} />
-                  </Tile>
-                  <Col flex>
-                    <T size={17} w={700} lines={1}>
-                      {s.name}
-                    </T>
-                    <T size={14} lh={18} w={600} color={c.soft} lines={1}>
-                      {s.teacher?.displayName ?? ''}
-                    </T>
-                  </Col>
-                  {data.manages ? <Icon name="chevron" size={20} stroke={2.5} /> : null}
-                </Card>
-              );
-              return data.manages ? (
-                <Press key={s._id} label={`Edit ${s.name}`} onPress={() => setMode({ subject: s._id })}>
-                  {row}
-                </Press>
-              ) : (
-                <Col key={s._id}>{row}</Col>
-              );
-            })}
+            <Grid min={340}>
+              {data.subjects.map((s, i) => {
+                const row = (
+                  <Card lift={3} pad={[10, 14]} gap={12} style={{ flexDirection: 'row', alignItems: 'center' }}>
+                    <Tile size={42} bg={TINTS[i % TINTS.length]}>
+                      <Icon name="book" size={20} />
+                    </Tile>
+                    <Col flex>
+                      <T size={17} w={700} lines={1}>
+                        {s.name}
+                      </T>
+                      <T size={14} lh={18} w={600} color={c.soft} lines={1}>
+                        {s.teacher?.displayName ?? ''}
+                      </T>
+                    </Col>
+                    {data.manages ? <Icon name="chevron" size={20} stroke={2.5} /> : null}
+                  </Card>
+                );
+                return data.manages ? (
+                  <Press key={s._id} label={`Edit ${s.name}`} onPress={() => setMode({ subject: s._id })}>
+                    {row}
+                  </Press>
+                ) : (
+                  <Col key={s._id}>{row}</Col>
+                );
+              })}
+            </Grid>
             <Row style={{ justifyContent: 'space-between', minHeight: 28 }}>
               <Heading title={`Students ${data.students.length}`} />
               {data.manages ? <Link title="Add or remove" onPress={() => setMode('students')} /> : null}
             </Row>
             {data.students.length === 0 ? <Quiet text="No students in this class yet." /> : null}
-            {data.students.map((s, i) => (
-              <Row key={s._id} gap={12}>
-                <Avatar uri={s.avatar} name={s.displayName} size={44} bg={TINTS[i % TINTS.length]} />
-                <T size={17} w={700} lines={1} style={{ flex: 1 }}>
-                  {s.displayName}
-                </T>
-              </Row>
-            ))}
+            <Grid rows min={300}>
+              {data.students.map((s, i) => (
+                <Row key={s._id} gap={12}>
+                  <Avatar uri={s.avatar} name={s.displayName} size={44} bg={TINTS[i % TINTS.length]} />
+                  <T size={17} w={700} lines={1} style={{ flex: 1 }}>
+                    {s.displayName}
+                  </T>
+                </Row>
+              ))}
+            </Grid>
             {data.canLeave ? <Link title="Leave this class" onPress={() => setLeaving(true)} style={{ alignSelf: 'center', marginTop: 6 }} /> : null}
           </Body>
         </>

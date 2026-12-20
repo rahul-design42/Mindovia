@@ -4,7 +4,9 @@ import { Icon, type IconName } from '@/ui/icons';
 import { Body, BottomNav, Card, Col, go, Press, Screen, T, Tag, Tile, TopBar } from '@/ui/kit';
 import type { ScreenKey } from '@/ui/routes';
 import { Avatar } from '@/ui/pictures';
+import { isShut } from '@/ui/space/shared';
 import { c } from '@/ui/theme';
+import { Grid } from '@/ui/wide';
 
 type Add = { icon: IconName; title: string; note: string; key: ScreenKey; params?: Record<string, string> };
 
@@ -28,7 +30,7 @@ export default function LearnScreen() {
   const { data, error, reload } = useLoad<Membership[]>('/institutions/memberships');
   const owns = !!data?.some((m) => m.role === 'Owner' && m.institution.status !== 'Rejected');
   return (
-    <Screen>
+    <Screen size="page">
       <TopBar eyebrow="Your spaces" title="Learn" />
       <Body gap={16}>
         <Press onPress={() => go('personal')}>
@@ -56,54 +58,60 @@ export default function LearnScreen() {
             You have not joined one yet.
           </T>
         ) : null}
-        {data?.map((m, i) => (
-          <Press key={m.institution._id} onPress={() => go(m.state === 'member' ? 'space' : 'institutionStatus', { id: m.institution._id })}>
-            <Card lift={4} gap={12} style={{ flexDirection: 'row', alignItems: 'center' }}>
-              <Avatar uri={m.institution.logo} name={m.institution.name} size={44} bg={TINTS[i % TINTS.length]} square />
+        <Grid min={340} gap={16}>
+          {data?.map((m, i) => (
+            <Press key={m.institution._id} onPress={() => go(m.state === 'member' ? 'space' : 'institutionStatus', { id: m.institution._id })}>
+              <Card lift={4} gap={12} style={{ flexDirection: 'row', alignItems: 'center' }}>
+                <Avatar uri={m.institution.logo} name={m.institution.name} size={44} bg={TINTS[i % TINTS.length]} square />
+                <Col flex>
+                  <T size={17} w={700} lines={1}>
+                    {m.institution.name}
+                  </T>
+                  <T size={14} lh={18} w={600} color={c.soft} lines={1}>
+                    {[m.state === 'member' ? (m.title ?? m.role) : 'Request sent', m.institution.city].filter(Boolean).join(' · ')}
+                  </T>
+                </Col>
+                {m.state === 'requested' || m.institution.status === 'Pending Approval' ? (
+                  <Tag title="Pending" bg={c.yellow} style={{ alignSelf: 'center' }} />
+                ) : isShut(m.institution) ? (
+                  <Tag title={m.institution.status === 'Suspended' ? 'Suspended' : m.institution.status === 'Rejected' ? 'Not approved' : 'Closed'} bg={c.coral} style={{ alignSelf: 'center' }} />
+                ) : (
+                  <Icon name="chevron" size={20} stroke={2.5} />
+                )}
+              </Card>
+            </Press>
+          ))}
+        </Grid>
+        <Grid min={340} gap={16}>
+          {(data ? addFor(user?.globalRole, owns) : []).map((a) => (
+            <Press
+              key={a.title}
+              row
+              gap={12}
+              onPress={() => go(a.key, a.params)}
+              style={{
+                paddingVertical: 12,
+                paddingHorizontal: 16,
+                borderRadius: 20,
+                borderWidth: 2.5,
+                borderColor: c.ink,
+                borderStyle: 'dashed',
+              }}
+            >
+              <Tile size={46}>
+                <Icon name={a.icon} />
+              </Tile>
               <Col flex>
-                <T size={17} w={700} lines={1}>
-                  {m.institution.name}
+                <T size={17} w={700}>
+                  {a.title}
                 </T>
-                <T size={14} lh={18} w={600} color={c.soft} lines={1}>
-                  {[m.state === 'member' ? (m.title ?? m.role) : 'Request sent', m.institution.city].filter(Boolean).join(' · ')}
+                <T size={14} lh={18} w={600} color={c.soft}>
+                  {a.note}
                 </T>
               </Col>
-              {m.state === 'requested' || m.institution.status === 'Pending Approval' ? (
-                <Tag title="Pending" bg={c.yellow} style={{ alignSelf: 'center' }} />
-              ) : (
-                <Icon name="chevron" size={20} stroke={2.5} />
-              )}
-            </Card>
-          </Press>
-        ))}
-        {(data ? addFor(user?.globalRole, owns) : []).map((a) => (
-          <Press
-            key={a.title}
-            row
-            gap={12}
-            onPress={() => go(a.key, a.params)}
-            style={{
-              paddingVertical: 12,
-              paddingHorizontal: 16,
-              borderRadius: 20,
-              borderWidth: 2.5,
-              borderColor: c.ink,
-              borderStyle: 'dashed',
-            }}
-          >
-            <Tile size={46}>
-              <Icon name={a.icon} />
-            </Tile>
-            <Col flex>
-              <T size={17} w={700}>
-                {a.title}
-              </T>
-              <T size={14} lh={18} w={600} color={c.soft}>
-                {a.note}
-              </T>
-            </Col>
-          </Press>
-        ))}
+            </Press>
+          ))}
+        </Grid>
       </Body>
       <BottomNav active="Learn" />
     </Screen>

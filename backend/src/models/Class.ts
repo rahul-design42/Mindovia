@@ -38,4 +38,9 @@ const ClassSchema: Schema = new Schema({
   }]
 }, { timestamps: true });
 
+ClassSchema.index({ institutionId: 1, name: 1 });
+ClassSchema.index({ students: 1 });
+ClassSchema.index({ teacherId: 1 });
+ClassSchema.index({ 'subjects.teacherId': 1 });
+
 export default mongoose.model<IClass>('Class', ClassSchema);

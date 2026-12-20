@@ -17,7 +17,7 @@ export default function TeacherHomeScreen() {
     void spaces.reload();
   };
   return (
-    <Screen>
+    <Screen size="page">
       <TopBar
         eyebrow={today()}
         title={`Hey, ${user?.displayName ?? ''}!`}

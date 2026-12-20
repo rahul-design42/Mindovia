@@ -14,9 +14,11 @@ import path from 'path';
   });
   // Always the local database, whatever .env says.
   process.env.MONGO_URI = db.getUri('mindovia');
+  process.env.DB_NAME = ''; // not the one .env names
   process.env.NODE_ENV = 'development';
   process.env.PORT = process.env.PORT || '5000';
   process.env.JWT_SECRET = process.env.JWT_SECRET || 'local-development-only';
+  process.env.ENCRYPTION_KEY = process.env.ENCRYPTION_KEY || '0'.repeat(64);
   for (const signal of ['SIGINT', 'SIGTERM'] as const) {
     process.on(signal, async () => {
       await db.stop({ doCleanup: false });

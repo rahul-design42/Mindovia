@@ -7,6 +7,7 @@ import User from '../../models/User';
 import Institution from '../../models/Institution';
 import Conversation from '../chat/models/Conversation';
 import ChatMessage from '../chat/models/ChatMessage';
+import KeptMessage from '../chat/models/KeptMessage';
 import ApiError from '../../utils/ApiError';
 import { decryptText } from '../../utils/encryption';
 
@@ -26,6 +27,29 @@ export const compareVersions = (a: string, b: string) => {
     const [x, y] = [a, b].map((v) => v.split('.').map((n) => parseInt(n, 10) || 0));
     for (let i = 0; i < 3; i++) if ((x[i] ?? 0) !== (y[i] ?? 0)) return (x[i] ?? 0) > (y[i] ?? 0) ? 1 : -1;
     return 0;
+};
+
+/** What a message says, for the admins who read a report. */
+const wordsOf = (m: any): string => {
+    let said = '';
+    try {
+        said = m.body ? decryptText(m.body) : '';
+    } catch {
+        // Cannot be read any more.
+    }
+    const files = m.files?.length ? `[${m.files.map((f: any) => f.name).join(', ')}]` : '';
+    return [said, files].filter(Boolean).join('\n');
+};
+/** The last messages one person sent another in private, those taken back included. */
+const recentFrom = async (senderId: string, to: string) => {
+    const chat = await Conversation.findOne({ pair: [senderId, to].sort().join(':') }).select('_id');
+    const [there, kept]: [any[], any[]] = await Promise.all([
+        chat ? ChatMessage.find({ conversationId: chat._id, senderId, kind: 'text', deletedAt: null }).sort({ seq: -1 }).limit(10) : [],
+        // `to` with one name only: a private chat, not a group.
+        KeptMessage.find({ senderId, to: [to] }).sort({ sentAt: -1 }).limit(10)
+    ]);
+    return [...there.map((m) => ({ at: m.createdAt as Date, text: wordsOf(m) })), ...kept.map((m) => ({ at: m.sentAt as Date, text: `(${m.why === 'edited' ? 'before an edit' : 'deleted'}) ${wordsOf(m)}` }))]
+        .sort((a, b) => b.at.getTime() - a.at.getTime()).slice(0, 10).reverse().map((m) => m.text.slice(0, 300)).join('\n');
 };
 
 const MOST_PEOPLE = 200;
@@ -119,19 +143,18 @@ export const Platform = {
             if (targetId === userId) throw new ApiError(400, 'You cannot report yourself');
             if (!(await User.exists({ _id: targetId, deletionStatus: { $ne: 'Deleted' } }))) throw new ApiError(404, 'Person not found');
             reportedUserId = targetId;
+            snapshot = await recentFrom(targetId, userId);
         } else if (kind === 'message') {
-            const message: any = await ChatMessage.findById(targetId);
-            // Only a message the person can read, from someone else.
-            const allowed = message && message.kind === 'text' && (await Conversation.exists({ _id: message.conversationId, 'members.userId': userId }));
+            const there: any = await ChatMessage.findById(targetId);
+            // Taken back, or gone with its chat: what it said is in the copy.
+            const copy: any = !there || there.deletedAt ? await KeptMessage.findOne({ messageId: targetId, why: { $ne: 'edited' }, to: userId }).sort({ keptAt: -1 }) : null;
+            const message: any = copy ?? there;
+            // Only a message the person can read or was sent, from someone else.
+            const allowed = !!copy || (there && there.kind === 'text' && (await Conversation.exists({ _id: there.conversationId, 'members.userId': userId })));
             if (!allowed) throw new ApiError(404, 'Message not found');
             if (String(message.senderId) === userId) throw new ApiError(400, 'You cannot report your own message');
             reportedUserId = message.senderId;
-            try {
-                snapshot = message.body ? decryptText(message.body) : '';
-            } catch {
-                snapshot = '';
-            }
-            if (message.files?.length) snapshot = `${snapshot}${snapshot ? '\n' : ''}[${message.files.map((f: any) => f.name).join(', ')}]`;
+            snapshot = wordsOf(message);
         } else if (!(await Institution.exists({ _id: targetId }))) throw new ApiError(404, 'Institution not found');
 
         const again = await Report.findOne({ reporterId: userId, kind, targetId, status: 'open' });

@@ -70,11 +70,11 @@ const MAX_BYTES = 5 * 1024 * 1024;
 /** Thrown in the shape `errorText` reads, so the reason reaches the person. */
 const refuse = (message: string) => Object.assign(new Error(message), { response: { data: { message } } });
 
-/** Opens the phone's gallery (or the browser's file box). Null when the person backs out. */
-export async function pickPicture(aspect: [number, number] = [1, 1]): Promise<Picked | null> {
+/** Opens the phone's gallery (or the browser's file box). `aspect` null: cut to any shape. Null when the person backs out. */
+export async function pickPicture(aspect: [number, number] | null = [1, 1]): Promise<Picked | null> {
   let result: ImagePicker.ImagePickerResult;
   try {
-    result = await ImagePicker.launchImageLibraryAsync({ mediaTypes: ['images'], allowsEditing: true, aspect, quality: 0.8 });
+    result = await ImagePicker.launchImageLibraryAsync({ mediaTypes: ['images'], allowsEditing: true, ...(aspect ? { aspect } : {}), quality: 0.8 });
   } catch {
     // The picker itself fails on a file it cannot read as a picture.
     throw refuse('Use a JPG, PNG or WebP picture.');

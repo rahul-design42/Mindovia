@@ -9,7 +9,7 @@ const WHO = ['Everyone', 'Contacts'];
 
 /** Design 50: who may write to me, and the people I have blocked. */
 export default function ChatSettingsScreen() {
-  const settings = useLoad<{ messageMe: string }>('/chat/settings');
+  const settings = useLoad<{ messageMe: string; child: boolean }>('/chat/settings');
   const blocked = useLoad<Person[]>('/chat/blocks');
   const { busy, error, run } = useAction();
 
@@ -23,15 +23,19 @@ export default function ChatSettingsScreen() {
         ) : (
           <>
             <Heading title="Who can message me" />
-            <RadioCards
-              label="Who can message me"
-              initial={Math.max(0, WHO.indexOf(settings.data.messageMe))}
-              onChange={(i) => void run(() => api.put('/chat/settings', { messageMe: WHO[i] }))}
-              items={[
-                { icon: 'globe', title: 'Anyone', note: 'Others arrive as a request' },
-                { icon: 'building', title: 'My institutions only', note: 'Teachers, classmates and staff' },
-              ]}
-            />
+            {settings.data.child ? (
+              <Note icon="building" text="People of your classes, other students under 18 and your institution" />
+            ) : (
+              <RadioCards
+                label="Who can message me"
+                initial={Math.max(0, WHO.indexOf(settings.data.messageMe))}
+                onChange={(i) => void run(() => api.put('/chat/settings', { messageMe: WHO[i] }))}
+                items={[
+                  { icon: 'globe', title: 'Anyone', note: 'You allow or block new people' },
+                  { icon: 'building', title: 'My institutions only', note: 'Teachers, classmates and staff' },
+                ]}
+              />
+            )}
             {blocked.data.length ? (
               <>
                 <Heading title="Blocked" />

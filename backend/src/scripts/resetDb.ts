@@ -1,17 +1,13 @@
 /**
- * Deletes everything in the database in MONGO_URI. The app rebuilds its indexes when it starts.
+ * Deletes everything in the development database (DB_NAME in .env). The app rebuilds its indexes when it starts.
  *   npm run db:reset                 shows what would be deleted, deletes nothing
  *   npm run db:reset -- <db name>    deletes it all
  */
-import dotenv from 'dotenv';
 import mongoose from 'mongoose';
-
-dotenv.config();
+import { connectDB } from '../config/db';
 
 (async () => {
-  const uri = process.env.MONGO_URI;
-  if (!uri) throw new Error('MONGO_URI is not set');
-  await mongoose.connect(uri);
+  await connectDB();
   const db = mongoose.connection.db!;
   const names = (await db.listCollections({}, { nameOnly: true }).toArray())
     .map((x) => x.name)

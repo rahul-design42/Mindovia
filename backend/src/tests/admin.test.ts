@@ -3,6 +3,7 @@ import http from 'node:http';
 import { after, before, test } from 'node:test';
 
 process.env.JWT_SECRET = 'test-secret';
+process.env.ENCRYPTION_KEY = 'ab'.repeat(32);
 process.env.NODE_ENV = 'development'; // emails go to the log, where this test reads the codes
 // Empty, not deleted: dotenv would put the real values from .env back and the tests would send real email.
 process.env.BREVO_API_KEY = '';
@@ -36,7 +37,7 @@ const letResend = () => EmailCode.updateMany({}, { sentAt: new Date(0) });
 const PASSWORD = 'long-enough-1';
 const signUp = async (name: string, role = 'student') => {
   const email = `${name}@example.com`;
-  const r = await call('POST', '/auth/register', { role, displayName: name, username: name, email, password: PASSWORD });
+  const r = await call('POST', '/auth/register', { role, displayName: name, username: name, email, password: PASSWORD, birthDate: '2000-01-01', agree: true });
   assert.equal(r.status, 201, r.raw);
   const v = await call('POST', '/auth/verify-email', { verifyToken: r.data.verifyToken, code: codeFor(email) });
   assert.equal(v.status, 200, v.raw);
@@ -284,7 +285,7 @@ test('errors, switches, announcements and the public pages', async () => {
   assert.equal((await adm('PUT', '/settings', { maintenance: true, maintenanceMessage: 'Back at 6 pm' }, boss)).status, 200);
   const shut = await call('GET', '/users/profile', undefined, s1.token);
   assert.deepEqual([shut.status, shut.message], [503, 'Back at 6 pm']);
-  assert.equal((await call('POST', '/auth/register', { role: 'student', displayName: 'New', username: 'newone', email: 'new@example.com', password: PASSWORD })).status, 503);
+  assert.equal((await call('POST', '/auth/register', { role: 'student', displayName: 'New', username: 'newone', email: 'new@example.com', password: PASSWORD, birthDate: '2000-01-01', agree: true })).status, 503);
   assert.deepEqual([(await status()).maintenance, (await status()).message, (await login('boss')).status, (await adm('GET', '/overview', undefined, boss)).status], [true, 'Back at 6 pm', 200, 200]);
   assert.equal((await adm('PUT', '/settings', { maintenance: false }, boss)).status, 200);
   assert.equal((await call('GET', '/users/profile', undefined, s1.token)).status, 200);

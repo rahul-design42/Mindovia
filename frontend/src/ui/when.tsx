@@ -51,58 +51,13 @@ function Picker({ label, value, onSet, onClose }: { label: string; value: Date |
 
   const chosen = new Date(day.getFullYear(), day.getMonth(), day.getDate(), (hour % 12) + (pm ? 12 : 0), minute);
   const past = chosen.getTime() <= Date.now();
-  const lead = (month.getDay() + 6) % 7; // the week starts on Monday
-  const count = new Date(month.getFullYear(), month.getMonth() + 1, 0).getDate();
-  const cells: (number | null)[] = [...Array<null>(lead).fill(null), ...Array.from({ length: count }, (_, i) => i + 1)];
-  const thisMonth = month.getFullYear() === now.getFullYear() && month.getMonth() === now.getMonth();
-  const turn = (by: number) => setMonth(new Date(month.getFullYear(), month.getMonth() + by, 1));
-  const today = startOfDay(now).getTime();
-
   return (
     <Modal visible transparent animationType="fade" statusBarTranslucent onRequestClose={onClose}>
       <Pressable accessible={false} style={s.back} onPress={onClose}>
         {/* Taps on the card itself must not close it. */}
         <Pressable accessible={false} style={s.box}>
           <Card lift={6} pad={[16, 16]} gap={12}>
-            <Row gap={10}>
-              <T size={20} lh={26} w={800} heading style={s.fill}>
-                {month.toLocaleDateString('en-IN', { month: 'long', year: 'numeric' })}
-              </T>
-              <Arrow label="Earlier month" back off={thisMonth} onPress={() => turn(-1)} />
-              <Arrow label="Later month" onPress={() => turn(1)} />
-            </Row>
-            <View>
-              <Row>
-                {WEEK.map((d) => (
-                  <T key={d} size={12} lh={18} w={700} color={c.soft} center style={s.cell}>
-                    {d}
-                  </T>
-                ))}
-              </Row>
-              <View style={s.grid}>
-                {cells.map((n, i) => {
-                  if (n === null) return <View key={`gap${i}`} style={s.cell} />;
-                  const date = new Date(month.getFullYear(), month.getMonth(), n);
-                  const gone = date.getTime() < today;
-                  const on = date.getTime() === day.getTime();
-                  return (
-                    <View key={n} style={s.cell}>
-                      <Press
-                        label={date.toLocaleDateString('en-IN', { day: 'numeric', month: 'long' })}
-                        accessibilityState={{ selected: on, disabled: gone }}
-                        disabled={gone}
-                        onPress={() => setDay(date)}
-                        style={[s.day, on && s.dayOn, on && shadow(2), date.getTime() === today && !on && s.dayToday, gone && s.gone]}
-                      >
-                        <T size={16} lh={20} w={on ? 800 : 600}>
-                          {n}
-                        </T>
-                      </Press>
-                    </View>
-                  );
-                })}
-              </View>
-            </View>
+            <MonthGrid month={month} onMonth={setMonth} min={dayKey(now)} chosen={dayKey(day)} onPick={(k) => setDay(dateOf(k))} />
             <Row gap={8} style={s.time}>
               <Dial label="Hour" text={String(hour)} onDown={() => setHour((h) => (h === 1 ? 12 : h - 1))} onUp={() => setHour((h) => (h === 12 ? 1 : h + 1))} />
               <T size={22} lh={28} w={800}>
@@ -136,6 +91,109 @@ function Picker({ label, value, onSet, onClose }: { label: string; value: Date |
               <Button title="Cancel" height={46} flex onPress={onClose} />
               <Button title={`Set ${label.toLowerCase()}`} height={46} flex bg={c.yellow} off={past} onPress={() => onSet(chosen)} />
             </Row>
+          </Card>
+        </Pressable>
+      </Pressable>
+    </Modal>
+  );
+}
+
+/** 'YYYY-MM-DD', the way the server writes a day. */
+export const dayKey = (d: Date) => `${d.getFullYear()}-${two(d.getMonth() + 1)}-${two(d.getDate())}`;
+export const dateOf = (key: string) => {
+  const [y, m, d] = key.split('-').map(Number);
+  return new Date(y, m - 1, d || 1);
+};
+/** "Fri, 18 Dec", with the year when it is another one. */
+export const dayName = (key: string) => {
+  const d = dateOf(key);
+  return d.toLocaleDateString('en-IN', { weekday: 'short', day: 'numeric', month: 'short', ...(d.getFullYear() === new Date().getFullYear() ? {} : { year: 'numeric' }) });
+};
+
+/** One month of days. `min` and `max` limit which can be pressed; `tint` colours a day. Without `onPick` it is only read. */
+export function MonthGrid({
+  month,
+  onMonth,
+  min,
+  max,
+  chosen,
+  tint,
+  onPick,
+}: {
+  month: Date;
+  onMonth: (d: Date) => void;
+  min?: string;
+  max?: string;
+  chosen?: string;
+  tint?: (key: string) => { bg: string; say: string } | undefined;
+  onPick?: (key: string) => void;
+}) {
+  const lead = (month.getDay() + 6) % 7; // the week starts on Monday
+  const count = new Date(month.getFullYear(), month.getMonth() + 1, 0).getDate();
+  const cells: (number | null)[] = [...Array<null>(lead).fill(null), ...Array.from({ length: count }, (_, i) => i + 1)];
+  const turn = (by: number) => onMonth(new Date(month.getFullYear(), month.getMonth() + by, 1));
+  const here = dayKey(month).slice(0, 7);
+  const today = dayKey(new Date());
+  return (
+    <View style={{ gap: 12 }}>
+      <Row gap={10}>
+        <T size={20} lh={26} w={800} heading style={s.fill}>
+          {month.toLocaleDateString('en-IN', { month: 'long', year: 'numeric' })}
+        </T>
+        <Arrow label="Earlier month" back off={!!min && here <= min.slice(0, 7)} onPress={() => turn(-1)} />
+        <Arrow label="Later month" off={!!max && here >= max.slice(0, 7)} onPress={() => turn(1)} />
+      </Row>
+      <View>
+        <Row>
+          {WEEK.map((d) => (
+            <T key={d} size={12} lh={18} w={700} color={c.soft} center style={s.cell}>
+              {d}
+            </T>
+          ))}
+        </Row>
+        <View style={s.grid}>
+          {cells.map((n, i) => {
+            if (n === null) return <View key={`gap${i}`} style={s.cell} />;
+            const key = `${here}-${two(n)}`;
+            const gone = (!!min && key < min) || (!!max && key > max);
+            const on = key === chosen;
+            const look = tint?.(key);
+            const name = dateOf(key).toLocaleDateString('en-IN', { day: 'numeric', month: 'long' });
+            return (
+              <View key={n} style={s.cell}>
+                <Press
+                  label={look ? `${name}: ${look.say}` : name}
+                  accessibilityState={{ selected: on, disabled: gone || !onPick }}
+                  disabled={gone || !onPick}
+                  onPress={() => onPick?.(key)}
+                  style={[s.day, key === today && s.dayToday, look && { backgroundColor: look.bg, borderColor: c.ink }, on && s.dayOn, on && shadow(2), gone && s.gone]}
+                >
+                  <T size={16} lh={20} w={on || look ? 800 : 600}>
+                    {n}
+                  </T>
+                </Press>
+              </View>
+            );
+          })}
+        </View>
+      </View>
+    </View>
+  );
+}
+
+/** Picks a day without a time, in a dialog. */
+export function DayDialog({ value, min, max, onPick, onClose }: { value?: string; min?: string; max?: string; onPick: (key: string) => void; onClose: () => void }) {
+  const [month, setMonth] = useState(() => {
+    const d = dateOf(value || (max && max < dayKey(new Date()) ? max : dayKey(new Date())));
+    return new Date(d.getFullYear(), d.getMonth(), 1);
+  });
+  return (
+    <Modal visible transparent animationType="fade" statusBarTranslucent onRequestClose={onClose}>
+      <Pressable accessible={false} style={s.back} onPress={onClose}>
+        <Pressable accessible={false} style={s.box}>
+          <Card lift={6} pad={[16, 16]} gap={12}>
+            <MonthGrid month={month} onMonth={setMonth} min={min} max={max} chosen={value} onPick={onPick} />
+            <Button title="Cancel" height={46} onPress={onClose} />
           </Card>
         </Pressable>
       </Pressable>

@@ -3,6 +3,7 @@ import http from 'node:http';
 import { after, before, test } from 'node:test';
 
 process.env.JWT_SECRET = 'test-secret';
+process.env.ENCRYPTION_KEY = 'ab'.repeat(32);
 process.env.NODE_ENV = 'development'; // emails go to the log, where this test reads the codes
 // Empty, not deleted: dotenv would put the real values from .env back and the tests would send real email.
 process.env.BREVO_API_KEY = '';
@@ -36,7 +37,7 @@ const letResend = () => EmailCode.updateMany({}, { sentAt: new Date(0) });
 const PASSWORD = 'long-enough-1';
 const signUp = async (name: string, role = 'student') => {
   const email = `${name}@example.com`;
-  const r = await call('POST', '/auth/register', { role, displayName: name, username: name, email, password: PASSWORD });
+  const r = await call('POST', '/auth/register', { role, displayName: name, username: name, email, password: PASSWORD, birthDate: '2000-01-01', agree: true });
   assert.equal(r.status, 201, r.raw);
   const v = await call('POST', '/auth/verify-email', { verifyToken: r.data.verifyToken, code: codeFor(email) });
   assert.equal(v.status, 200, v.raw);
@@ -182,7 +183,7 @@ test('private practice: locked once published, timed, marked, repeatable', async
   assert.equal((await answer(a, e.written, { text: 'My essay.' }, s.token)).status, 200);
   assert.equal((await answer(a, e.id, { selected: ['A'] }, s.token)).status, 404);
   const saved = (await call('GET', `/exams/attempts/${a}`, undefined, s.token)).data.answers;
-  assert.deepEqual(saved.find((x: any) => x.questionId === e.single), { questionId: e.single, selected: ['B'], text: '', flagged: true });
+  assert.deepEqual(saved.find((x: any) => x.questionId === e.single), { questionId: e.single, selected: ['B'], text: '', flagged: true, rev: 0 });
   assert.deepEqual(saved.find((x: any) => x.questionId === e.multiple).selected, ['B', 'C']);
 
   const other = await signUp('dan');
@@ -323,7 +324,9 @@ test('an exam for an institution: members only, one attempt, teacher marks and r
   assert.equal((await call('POST', `/exams/${e.id}/release`, undefined, teacher.token)).status, 200);
   const r = (await call('GET', `/exams/attempts/${a}/result`, undefined, stu.token)).data;
   assert.deepEqual([r.hidden, r.score, r.right, r.wrong, r.pending, r.canRetry, r.canMark], [false, 7, 1, 1, 0, false, false]);
-  const sol = (await call('GET', `/exams/attempts/${a}/solutions`, undefined, stu.token)).data.questions;
+  assert.deepEqual([r.answersOpen, !!r.answersAt], [false, true], 'the marks are out, the right answers are not: others can still take it');
+  assert.equal((await call('GET', `/exams/attempts/${a}/solutions`, undefined, stu.token)).status, 403);
+  const sol = (await call('GET', `/exams/attempts/${a}/solutions`, undefined, teacher.token)).data.questions;
   assert.deepEqual([sol[2].awarded, sol[2].feedback, sol[1].state, sol[1].awarded], [6, 'Add examples', 'wrong', -1]);
 
   // The second student never submits: when time is up the teacher's list closes it for them.
@@ -331,7 +334,7 @@ test('an exam for an institution: members only, one attempt, teacher marks and r
   await answer(b, e.single, { selected: ['B'] }, stu2.token);
   await Attempt.updateOne({ _id: b }, { scheduledEndTime: new Date(Date.now() - 1000) });
   sub = (await call('GET', `/exams/${e.id}/submissions`, undefined, teacher.token)).data;
-  assert.deepEqual([sub.done.length, sub.missing.length, sub.running], [2, 0, 0]);
+  assert.deepEqual([sub.done.length, sub.missing.length, sub.running], [2, 0, []]);
   assert.equal((await call('DELETE', `/exams/${e.id}`, undefined, teacher.token)).status, 400, 'taken by students, so kept');
   assert.equal((await call('POST', `/exams/${e.id}/unpublish`, undefined, teacher.token)).status, 400);
 
@@ -364,7 +367,7 @@ test('an exam for an institution: members only, one attempt, teacher marks and r
   assert.equal((await call('GET', `/exams/attempts/${t}/result`, undefined, stu.token)).data.hidden, true);
   assert.equal((await call('GET', `/exams/${timed.id}/submissions`, undefined, teacher.token)).data.resultsReleased, false);
   await Exam.updateOne({ _id: timed.id }, { 'publishSettings.resultsAt': new Date(Date.now() - 1000) });
-  assert.deepEqual([(await call('GET', `/exams/attempts/${t}/result`, undefined, stu.token)).data.score, (await call('GET', `/exams/attempts/${t}/solutions`, undefined, stu.token)).status], [2, 200]);
+  assert.deepEqual([(await call('GET', `/exams/attempts/${t}/result`, undefined, stu.token)).data.score, (await call('GET', `/exams/attempts/${t}/solutions`, undefined, stu.token)).status], [2, 403], 'the second student has not taken it yet');
   assert.equal((await call('GET', '/exams/attempts', undefined, stu.token)).data.attempts.find((x: any) => x.attemptId === t).score, 2);
   assert.equal((await call('GET', `/exams/${timed.id}/submissions`, undefined, teacher.token)).data.resultsReleased, true);
 });

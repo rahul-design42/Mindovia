@@ -28,4 +28,6 @@ const SectionSchema: Schema = new Schema({
   order: { type: Number, default: 0 }
 }, { timestamps: true });
 
+SectionSchema.index({ examId: 1, order: 1 });
+
 export default mongoose.models.Section || mongoose.model<ISection>('Section', SectionSchema);

@@ -1,17 +1,17 @@
 import { useFocusEffect } from 'expo-router';
-import React, { useCallback, useRef, useState } from 'react';
-import { ActivityIndicator } from 'react-native';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
+import { AppState } from 'react-native';
 
 import api, { errorText } from '@/services/api';
 
 import { Icon, type IconName } from './icons';
 import { Body, BottomNav, Button, Card, Header, Row, Screen, T, Tile, TopBar } from './kit';
+import { Sketching } from './logo';
 import { c } from './theme';
 
 /* ---------- loading and saving ---------- */
 
-/** Loads from our server each time the screen is opened. Pass null to load nothing. */
-export function useLoad<D>(path: string | null) {
+function useLoader<D>(path: string | null) {
   const [state, setState] = useState<{ path?: string | null; data?: D; error?: string }>({});
   const latest = useRef(0);
   const reload = useCallback(async () => {
@@ -25,12 +25,50 @@ export function useLoad<D>(path: string | null) {
       if (mine === latest.current) setState((s) => ({ path, data: s.path === path ? s.data : undefined, error: errorText(e) }));
     }
   }, [path]);
+  return { data: state.path === path ? state.data : undefined, error: state.path === path ? state.error : undefined, reload };
+}
+/** Loads from our server each time the screen is opened. Pass null to load nothing. */
+export function useLoad<D>(path: string | null) {
+  const found = useLoader<D>(path);
+  const { reload } = found;
   useFocusEffect(
     useCallback(() => {
       void reload();
     }, [reload]),
   );
-  return { data: state.path === path ? state.data : undefined, error: state.path === path ? state.error : undefined, reload };
+  return found;
+}
+/** The same for what stands beside the screens, which are opened and closed while it stays: loads once, and again when `again` changes. */
+export function useLoadAlways<D>(path: string | null, again: unknown = 0) {
+  const found = useLoader<D>(path);
+  const { reload } = found;
+  useEffect(() => {
+    void reload();
+  }, [reload, again]);
+  return found;
+}
+
+const FRESH_FOR = 50 * 60_000;
+/**
+ * For a screen with files on it. Links to files stop working after an hour or two, so what is shown is fetched
+ * again before that: while the screen stays open, and when the app is opened again after a long time.
+ */
+export function useFresh(reload: () => Promise<void>) {
+  const at = useRef(0);
+  useEffect(() => {
+    at.current = Date.now();
+    const look = () => {
+      if (AppState.currentState === 'background' || Date.now() - at.current < FRESH_FOR) return;
+      at.current = Date.now();
+      void reload();
+    };
+    const timer = setInterval(look, 60_000);
+    const sub = AppState.addEventListener('change', look);
+    return () => {
+      clearInterval(timer);
+      sub.remove();
+    };
+  }, [reload]);
 }
 
 /** Runs one action at a time and keeps its error message. */
@@ -90,9 +128,9 @@ export function Empty({ icon, title, text, action, onPress }: { icon: IconName; 
   );
 }
 
-/** Spinner, or the problem with a button to try again. */
+/** The logo at work, or the problem with a button to try again. */
 export function Waiting({ error, retry }: { error?: string; retry: () => void }) {
-  if (!error) return <ActivityIndicator size="large" color={c.ink} style={{ marginTop: 24 }} accessibilityLabel="Loading" />;
+  if (!error) return <Sketching style={{ marginTop: 28 }} />;
   return (
     <>
       <Note bad text={error} />
@@ -131,7 +169,7 @@ export type Institution = {
   reviewNote?: string;
   studentJoinCode?: string;
   teacherJoinCode?: string;
-  settings?: { studentJoining?: string; teachersCanInvite?: boolean; visibility?: string; showClasses?: boolean };
+  settings?: { studentJoining?: string; teachersCanInvite?: boolean; visibility?: string; showClasses?: boolean; childChat?: boolean };
   myRole?: string | null;
   /** What the person may do here: keys from the server's list of permissions. */
   myPermissions?: string[];

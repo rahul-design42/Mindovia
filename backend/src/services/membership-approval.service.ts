@@ -90,7 +90,12 @@ export class MembershipApprovalService {
   static async createRequest(institution: any, userId: string, role: string, submittedData: unknown, classId?: unknown) {
     const request = new InstitutionJoinRequest({ institution: institution._id, user: userId, role, submittedData, classId });
     const asked = await MembershipApprovalService.syncConsents(request);
-    await request.save();
+    try {
+      await request.save();
+    } catch (e: any) {
+      if (e?.code === 11000) throw new ApiError(400, 'You already asked to join. An admin has to answer.');
+      throw e;
+    }
     const asker = await User.findById(userId).select('displayName');
     for (const place of [institution._id, ...asked]) {
       await NotifyService.send(await NotifyService.membersOf(place, { permission: 'requests' }), {

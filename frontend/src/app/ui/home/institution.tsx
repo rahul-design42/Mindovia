@@ -48,7 +48,7 @@ export default function InstitutionHomeScreen() {
               place.status === 'Pending Approval'
                 ? 'Your join codes start working once it is approved. We will email you.'
                 : place.status === 'Suspended'
-                  ? `${place.reviewNote ? `Reason: ${place.reviewNote}. ` : ''}Nobody new can join and nothing new can be published until Mindovia restores it.`
+                  ? `${place.reviewNote ? `Reason: ${place.reviewNote}. ` : ''}Nothing in it can be used until Mindovia restores it.`
                   : 'New people cannot join it now.'
             }
           />

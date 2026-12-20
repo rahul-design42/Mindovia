@@ -9,13 +9,15 @@ const ok = (res: Response, data: unknown, message: string, status = 200) =>
   res.status(status).json(new ApiResponse(status, data, message));
 
 export const register = asyncHandler(async (req: Request, res: Response) => {
-  const { role, displayName, username, email, password, targetExamination, targetYear } = req.body;
+  const { role, displayName, username, email, password, targetExamination, targetYear, birthDate } = req.body;
   const i = role === 'institution' ? req.body.institution : undefined;
   const institution = i && {
     name: String(i.name).trim(), institutionType: i.institutionType, city: String(i.city ?? '').trim(), description: String(i.description ?? '').trim(),
     approveStudents: i.approveStudents !== false, teachersCanInvite: i.teachersCanInvite !== false
   };
-  const data = await AuthService.registerUser({ role, displayName, username, email, password, targetExamination, targetYear, institution });
+  const data = await AuthService.registerUser({
+    role, displayName, username, email, password, targetExamination, targetYear, institution, ...(role === 'student' ? { birthDate } : {})
+  });
   ok(res, data, 'We sent you a code', 201);
 });
 

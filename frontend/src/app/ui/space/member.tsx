@@ -8,7 +8,7 @@ import { Confirm } from '@/ui/dialog';
 import { plural } from '@/ui/exams';
 import { Icon, type IconName } from '@/ui/icons';
 import { RadioCards } from '@/ui/inputs';
-import { back, Body, Button, Card, Col, Header, Link, Row, Screen, T, Tag, Tile } from '@/ui/kit';
+import { back, Body, Button, Card, Col, go, Header, Link, MenuRow, Row, Screen, T, Tag, Tile } from '@/ui/kit';
 import { Avatar } from '@/ui/pictures';
 import { Heading } from '@/ui/space/shared';
 import { c } from '@/ui/theme';
@@ -27,7 +27,7 @@ type Detail = {
   about?: { title: string; tagline: string; biography: string; subjects: string[]; qualifications: string[] };
   /** A student's exams here. Shown to staff and to the student. */
   exams?: { taken: number; average: number | null };
-  can: { remove: boolean; admin: boolean; role: boolean };
+  can: { remove: boolean; admin: boolean; role: boolean; attendance: boolean; fees: boolean };
   roleId?: string | null;
   roles?: { _id: string; name: string }[];
 };
@@ -138,6 +138,10 @@ export default function MemberScreen() {
                 ))}
               </Card>
             ) : null}
+            {student && data.can.attendance ? (
+              <MenuRow icon="check" bg={c.blue} title="Attendance" onPress={() => go('attendanceRecord', { id: id!, user: user!, name: data.displayName })} />
+            ) : null}
+            {student && data.can.fees ? <MenuRow icon="rupee" bg={c.green} title="Fees" onPress={() => go('studentFees', { id: id!, user: user! })} /> : null}
             {data.classes.length ? (
               <>
                 <Heading title={student ? 'Classes' : 'Teaches'} />

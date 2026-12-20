@@ -4,6 +4,7 @@ import Institution from '../models/Institution';
 import InstitutionMember from '../models/InstitutionMember';
 import { permissionsOf } from '../utils/membership';
 import { emitTo } from '../socket';
+import { PushService } from './push.service';
 
 export type NotificationKind = 'request' | 'membership' | 'notice' | 'homework' | 'library' | 'exam' | 'class' | 'platform';
 type What = { kind: NotificationKind; title: string; body?: string; screen?: string; params?: Record<string, string> };
@@ -26,6 +27,7 @@ export const NotifyService = {
         ids.map((userId) => ({ userId, kind: what.kind, title: what.title.slice(0, 140), body: (what.body ?? '').slice(0, 300), link: { screen: what.screen ?? '', params: what.params ?? {} } }))
       );
       await Promise.all(made.map(async (n: any) => emitTo([n.userId], 'notification', { notification: out(n), unread: await this.unread(n.userId) })));
+      PushService.send(ids, what);
     } catch (e) {
       console.error('Could not send a notification:', e);
     }
@@ -43,6 +45,7 @@ export const NotifyService = {
         part.map((userId) => ({ userId, kind: what.kind, title: what.title.slice(0, 140), body: (what.body ?? '').slice(0, 300), link: { screen: what.screen ?? '', params: what.params ?? {} } }))
       );
       if (made[0]) emitTo(part, 'notification', { notification: { ...out(made[0]), _id: null }, bump: true });
+      PushService.send(part, what);
     }
     return ids.length;
   },

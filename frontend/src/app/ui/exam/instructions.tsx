@@ -178,6 +178,9 @@ export default function InstructionsScreen() {
                     onPress={() => go('submissions', { id: data._id })}
                   />
                 ) : null}
+                {data.staff ? (
+                  <MenuRow icon="file" bg={c.coral} title="Questions and right answers" onPress={() => go('editExam', { id: data._id })} />
+                ) : null}
                 {data.owner ? (
                   <>
                     <MenuRow icon="copy" bg={c.purple} title="Make a copy to edit" onPress={busy ? undefined : copy} />

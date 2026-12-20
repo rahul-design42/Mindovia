@@ -15,7 +15,7 @@ import { AddRow, Heading } from '@/ui/space/shared';
 import { c } from '@/ui/theme';
 
 import { openChatWith } from './find';
-import { quietChoices } from './index';
+import { quietChoices } from '@/ui/chat-list';
 
 const ROLE = { owner: 'Owner', admin: 'Admin', member: '' };
 

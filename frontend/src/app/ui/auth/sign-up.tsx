@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 
-import api from '@/services/api';
+import api, { errorText } from '@/services/api';
+import { type Age, AgeFields, ageFields, ageOk, Agree, NO_AGE } from '@/ui/age';
 import { passwordOk, PasswordRules, pending, Steps } from '@/ui/auth';
 import { KINDS, Note, useAction } from '@/ui/data';
 import { Icon } from '@/ui/icons';
@@ -25,6 +26,7 @@ export default function SignUpScreen() {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [again, setAgain] = useState('');
+  const [age, setAge] = useState<Age>(NO_AGE);
   const [exam, setExam] = useState('');
   const [year, setYear] = useState(1);
   const [place, setPlace] = useState('');
@@ -55,13 +57,19 @@ export default function SignUpScreen() {
     };
   }, [username, validName]);
 
-  const detailsOk = !!displayName.trim() && validName && free !== false && /^\S+@\S+\.\S+$/.test(email.trim()) && passwordOk(password, again);
+  const student = role === 'student';
+  const detailsOk = (!student || ageOk(age)) && !!displayName.trim() && validName && free !== false && /^\S+@\S+\.\S+$/.test(email.trim()) && passwordOk(password, again);
 
   const create = (withGoal: boolean) =>
     run(async () => {
       const goal = withGoal && exam.trim() ? { targetExamination: exam.trim(), targetYear: Number(YEARS[year]) } : {};
       const institution = runsPlace ? { name: place, institutionType: KINDS[kind][1], city, description: about, approveStudents, teachersCanInvite } : undefined;
-      const { data } = (await api.post('/auth/register', { role, displayName, username, email, password, ...goal, institution })).data;
+      // A refused password is put right where it was typed.
+      const refused = (e: unknown) => {
+        if (/password/i.test(errorText(e))) setStep(2);
+        throw e;
+      };
+      const { data } = (await api.post('/auth/register', { role, displayName, username, email, password, ...goal, institution, ...(student ? ageFields(age) : {}), agree: true }).catch(refused)).data;
       pending.verifyToken = data.verifyToken;
       pending.email = data.email;
       replace('verifyEmail');
@@ -162,6 +170,7 @@ export default function SignUpScreen() {
             autoComplete="email"
             keyboardType="email-address"
           />
+          {student ? <AgeFields value={age} onChange={setAge} /> : null}
           <Field label="Password" secure value={password} onChangeText={setPassword} autoCapitalize="none" autoComplete="new-password" />
           <Field label="Type it again" secure value={again} onChangeText={setAgain} autoCapitalize="none" autoComplete="new-password" right={null} />
           <PasswordRules password={password} again={again} />
@@ -217,6 +226,7 @@ export default function SignUpScreen() {
         </Body>
       )}
       <Footer column>
+        {step === steps ? <Agree adult={!student} /> : null}
         <Button
           title={busy ? 'Creating…' : step === steps ? 'Create account' : 'Next'}
           dark

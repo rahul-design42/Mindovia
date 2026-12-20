@@ -44,6 +44,10 @@ export interface IInstitution extends Document {
     visibility?: 'Public' | 'Private';
     /** Students see every class of the institution, not only the ones they are in. */
     showClasses?: boolean;
+    /** Teachers and students under 18 of the same class may message each other. */
+    childChat?: boolean;
+    /** How attendance is taken. `low`: below this percentage a student is short. */
+    attendance?: { by: 'day' | 'subject'; low: number; leaveCounts: boolean };
     themeColor?: string;
     academicSession?: string;
     teacherPermissions?: {
@@ -109,6 +113,12 @@ const InstitutionSchema: Schema = new Schema({
     language: { type: String, default: 'English' },
     visibility: { type: String, enum: ['Public', 'Private'], default: 'Public' },
     showClasses: { type: Boolean, default: true },
+    childChat: { type: Boolean, default: true },
+    attendance: {
+      by: { type: String, enum: ['day', 'subject'], default: 'day' },
+      low: { type: Number, default: 75 },
+      leaveCounts: { type: Boolean, default: false }
+    },
     themeColor: { type: String },
     academicSession: { type: String },
     teacherPermissions: {

@@ -24,7 +24,7 @@ import Subject from '../models/Subject';
 import User from '../models/User';
 import { sendMail } from '../utils/mailer';
 import { deleteImageByUrl } from '../utils/cloudinary';
-import { ADMINS, ALL, institutionFor, memberWith, permissionsOf, PERMISSIONS, requireMember, STAFF, teacherPermissions, titleOf } from '../utils/membership';
+import { ADMINS, ALL, institutionFor, memberWith, permissionsOf, PERMISSIONS, requireMember, SHUT, STAFF, teacherPermissions, titleOf } from '../utils/membership';
 import EducatorProfile from '../models/EducatorProfile';
 import Exam from '../modules/exam/models/Exam';
 import ExamResult from '../modules/exam/models/ExamResult';
@@ -288,10 +288,12 @@ export const getProfile = asyncHandler(async (req: Request, res: Response) => {
     const open = institution.status === 'Active' && (institution.settings?.visibility !== 'Private' || !!way);
     if (!member && !request && !open && req.user.globalRole !== 'Platform Admin') throw new ApiError(404, 'Institution not found');
 
+    // Closed or suspended: who is in it and its classes are not shown, except to Mindovia.
+    const shut = SHUT.includes(institution.status) && req.user.globalRole !== 'Platform Admin';
     const [staff, students, classes] = await Promise.all([
-        InstitutionMember.find({ institutionId: id, status: 'Active', role: { $in: STAFF } }).sort({ joinedAt: 1 }).populate('userId', 'displayName avatar globalRole'),
+        InstitutionMember.find(shut ? { _id: null } : { institutionId: id, status: 'Active', role: { $in: STAFF } }).sort({ joinedAt: 1 }).populate('userId', 'displayName avatar globalRole'),
         InstitutionMember.countDocuments({ institutionId: id, status: 'Active', role: 'Student' }),
-        Class.find({ institutionId: id }).sort({ name: 1 }).populate('teacherId', 'displayName globalRole')
+        Class.find(shut ? { _id: null } : { institutionId: id }).sort({ name: 1 }).populate('teacherId', 'displayName globalRole')
     ]);
     // The owner first, then admins, then teachers by name.
     const rank = (m: any) => ADMINS.indexOf(m.role) + 1 || 3;
@@ -342,7 +344,11 @@ export const joinInstitution = asyncHandler(async (req: Request, res: Response) 
         ? await findByCode(req.body.joinCode, req.user)
         : await findPublic(req.body.institutionId, req.user);
     if (member || instant) {
-        if (!member) await InstitutionMember.create({ institutionId: institution._id, userId: req.user.id, role, status: 'Active' });
+        if (!member) {
+            await InstitutionMember.create({ institutionId: institution._id, userId: req.user.id, role, status: 'Active' }).catch((e: any) => {
+                if (e?.code !== 11000) throw e; // pressed twice: they are in already
+            });
+        }
         if (cls) await Class.updateOne({ _id: cls._id }, { $addToSet: { students: req.user.id } });
     } else {
         await MembershipApprovalService.createRequest(institution, req.user.id, role, req.body.submittedData, cls?._id);
@@ -451,7 +457,7 @@ export const getMember = asyncHandler(async (req: Request, res: Response) => {
     } else if (staffLooking || self) {
         // How the student has done in this institution's exams, from the marks that are out.
         const exams = await Exam.find({ institutionId: institution._id, visibility: 'institution' }).select('_id');
-        const results = await ExamResult.find({ userId: uid, examId: { $in: exams.map((e: any) => e._id) }, ...(staffLooking ? {} : { published: true }) })
+        const results = await ExamResult.find({ userId: uid, examId: { $in: exams.map((e: any) => e._id) }, setAside: { $ne: true }, ...(staffLooking ? {} : { published: true }) })
             .select('totalScore maxScore');
         const scored = results.filter((r: any) => r.maxScore > 0);
         data.exams = {
@@ -466,7 +472,10 @@ export const getMember = asyncHandler(async (req: Request, res: Response) => {
         remove: notOwner && can('members') && (owner || target.role !== 'Institution Admin'),
         // Admins are no longer made; one from before can be turned back into a teacher.
         admin: notOwner && owner && target.role === 'Institution Admin',
-        role: notOwner && can('roles') && target.role === 'Teacher'
+        role: notOwner && can('roles') && target.role === 'Teacher',
+        // Whose attendance and fees they may look at.
+        attendance: student && (can('attendance.manage') || can('classes.all') || (staffLooking && classes.some((c: any) => [c.teacherId, ...c.subjects.map((x: any) => x.teacherId)].some((x) => String(x) === req.user.id)))),
+        fees: student && can('fees')
     };
     if (data.can.role) {
         data.roleId = target.roleId ?? null;

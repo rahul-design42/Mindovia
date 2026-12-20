@@ -4,6 +4,7 @@ import { day, useLoad, Waiting } from '@/ui/data';
 import { Icon } from '@/ui/icons';
 import { Card, Chips, Col, go, Press, T, Tile } from '@/ui/kit';
 import { c } from '@/ui/theme';
+import { Grid } from '@/ui/wide';
 
 import { AddRow, Quiet, type Space } from './shared';
 
@@ -42,24 +43,26 @@ export function Library({ space, classId = '' }: { space: Space; classId?: strin
       <ClassFilter classes={data.classes} value={only} onChange={setOnly} />
       {mayAdd ? <AddRow title="Add a note or lecture" onPress={() => go('shareResource', { id: space._id, classId: only })} /> : null}
       {shown.length === 0 ? <Quiet text="Nothing here yet." /> : null}
-      {shown.map((m) => (
-        <Press key={m._id} onPress={() => go('lecture', { id: m._id })}>
-          <Card lift={4} gap={12} style={{ flexDirection: 'row', alignItems: 'center' }}>
-            <Tile size={46} bg={m.kind === 'lecture' ? c.coral : c.blue}>
-              <Icon name={m.kind === 'lecture' ? 'play' : 'file'} />
-            </Tile>
-            <Col flex>
-              <T size={17} w={700} lines={2}>
-                {m.title}
-              </T>
-              <T size={14} lh={18} w={600} color={c.soft} lines={1}>
-                {[only ? '' : m.class.name, m.subject, m.by, day(m.createdAt)].filter(Boolean).join(' · ')}
-              </T>
-            </Col>
-            <Icon name="chevron" size={20} stroke={2.5} />
-          </Card>
-        </Press>
-      ))}
+      <Grid min={380}>
+        {shown.map((m) => (
+          <Press key={m._id} onPress={() => go('lecture', { id: m._id })}>
+            <Card lift={4} gap={12} style={{ flexDirection: 'row', alignItems: 'center' }}>
+              <Tile size={46} bg={m.kind === 'lecture' ? c.coral : c.blue}>
+                <Icon name={m.kind === 'lecture' ? 'play' : 'file'} />
+              </Tile>
+              <Col flex>
+                <T size={17} w={700} lines={2}>
+                  {m.title}
+                </T>
+                <T size={14} lh={18} w={600} color={c.soft} lines={1}>
+                  {[only ? '' : m.class.name, m.subject, m.by, day(m.createdAt)].filter(Boolean).join(' · ')}
+                </T>
+              </Col>
+              <Icon name="chevron" size={20} stroke={2.5} />
+            </Card>
+          </Press>
+        ))}
+      </Grid>
     </>
   );
 }

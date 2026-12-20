@@ -44,7 +44,7 @@ export type ChatDetail = {
   mutedUntil: string | null;
   request: 'in' | 'out' | null;
   blockedByMe: boolean;
-  /** why: admins, blocked, request, waiting or unavailable. */
+  /** why: admins, blocked, request, waiting, apart or unavailable. */
   send: { ok: boolean; why: string };
   seq: number;
   receipts: Receipt[];
@@ -178,7 +178,7 @@ export function PersonRow({
 }
 
 /**
- * People to choose from: those of the person's institutions, searched by name; anyone else by the start of their username.
+ * People to choose from: those of the person's institutions, searched by name; another adult by their whole username.
  * With `picked` it is a list of check marks; without it, pressing a person calls `onOpen`.
  */
 export function PeoplePicker({

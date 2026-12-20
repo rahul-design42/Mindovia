@@ -1,4 +1,5 @@
 import { Router } from 'express';
+import { LEGAL_DATE } from '../config/legal';
 import asyncHandler from '../utils/asyncHandler';
 import { Platform } from '../modules/admin/platform.service';
 
@@ -7,8 +8,6 @@ import { Platform } from '../modules/admin/platform.service';
  * /privacy, /terms and /delete-account. Their addresses go into the store listing, and the app links to them from Help.
  * The contact address on them is the support email set in Platform settings.
  */
-
-const UPDATED = '19 December 2026';
 
 const page = (title: string, body: string, contact: string) => `<!doctype html>
 <html lang="en">
@@ -31,7 +30,7 @@ const page = (title: string, body: string, contact: string) => `<!doctype html>
 <body>
 <main>
 <h1>${title}</h1>
-<p class="soft">Mindovia · last updated ${UPDATED}</p>
+<p class="soft">Mindovia · last updated ${LEGAL_DATE}</p>
 ${body}
 <h2>Contact</h2>
 <p>${contact ? `Write to <a href="mailto:${contact}">${contact}</a>.` : 'Use Help in the app.'}</p>
@@ -45,26 +44,29 @@ const PRIVACY = `
 
 <h2>What we keep</h2>
 <ul>
-<li><b>Your account:</b> your name, username, email address and, if you add one, a profile picture and your exam goal. Your password is stored only as a scrambled value that cannot be read back.</li>
+<li><b>Your account:</b> your name, username, email address, for a student their date of birth and, if you add one, a profile picture and your exam goal. Your password is stored only as a scrambled value that cannot be read back.</li>
 <li><b>Your institutions:</b> the institutions and classes you join or ask to join, and your role in them.</li>
 <li><b>Your study work:</b> exams you make, your answers and results, practice and revision history, homework you hand in, and notes or files you share.</li>
-<li><b>Your messages:</b> chats and group messages. Their text is stored encrypted on our servers. Files you attach are stored with our file host.</li>
+<li><b>Attendance:</b> if your institution takes it here, whether you were present, absent, late or on leave on each day or in each subject, and who marked it.</li>
+<li><b>Fees:</b> if your institution uses them here, what it asks you to pay, discounts and their reason, and your payments with their date, way and reference number. Money never passes through Mindovia: you pay the institution itself, and we do not see your bank account, card or UPI PIN.</li>
+<li><b>Your messages:</b> chats and group messages. Their text is stored encrypted on our servers. Files you attach are stored with our file host. When a message is edited, deleted for everyone or removed with a request, a copy is kept for 90 days. It is opened only if someone who received the message reports it or the person who sent it.</li>
 <li><b>Your devices:</b> a record of each device that is signed in, so you can see them and sign them out.</li>
 <li><b>Problems:</b> when the app fails, a short technical report (the error, the screen, the app version and the kind of device) so we can fix it.</li>
-<li><b>Reports:</b> if you report a person, a message or an institution, we keep the report and, for a message, a copy of that message.</li>
+<li><b>Reports:</b> if you report a person, a message or an institution, we keep the report with a copy of the message, or of the last private messages that person sent you.</li>
 </ul>
 <p>We do not collect your location, your contacts, or advertising identifiers. The app shows no advertising and we do not sell your information.</p>
 
 <h2>Who can see it</h2>
 <ul>
 <li>People in your institutions see your name, username and picture. The people who run an institution you join, or ask to join, also see your email address.</li>
-<li>Your teachers see your exam results and homework in their classes.</li>
-<li>People you chat with see your messages, when you are online and when you were last seen. People outside your institutions can only send you a request, and you can turn that off in Chat settings.</li>
+<li>Your teachers see your exam results, homework and attendance in their classes. In an exam you may see your own rank, not the names or marks of others.</li>
+<li>Your fees are seen only by you and by the people your institution has chosen to look after fees.</li>
+<li>People you chat with see your messages, when you are online and when you were last seen. People outside your institutions can only send you a request, and you can turn that off in Chat settings. For students under 18 this is stricter: see Children, below.</li>
 <li>Mindovia’s platform admins can see account details, and the content of a message only when someone reports it.</li>
 </ul>
 
 <h2>Companies that process it for us</h2>
-<p>We use other companies to run the service. They handle your information only to provide it: a hosting provider for our server, MongoDB Atlas for the database, Cloudinary for pictures and files, and Brevo to send email such as sign-in codes.</p>
+<p>We use other companies to run the service. They handle your information only to provide it: a hosting provider for our server, MongoDB Atlas for the database, Cloudinary for pictures and files, Brevo to send email such as sign-in codes, and Expo and Google (Firebase Cloud Messaging) to deliver notifications to your phone. A notification carries its title and a short text, such as the start of a message.</p>
 
 <h2>How long we keep it</h2>
 <ul>
@@ -82,7 +84,12 @@ const PRIVACY = `
 </ul>
 
 <h2>Children</h2>
-<p>Students of any school age may use Mindovia through their school or coaching centre. If you are a parent or guardian and want a child’s account removed, write to us.</p>
+<p>Students give their date of birth when they sign up. We use it to limit who can reach a student under 18.</p>
+<ul>
+<li>A student under 18 can message the teachers and classmates of their own classes, other students under 18 of their institution, and the institution itself. Nobody else can find the account or write to it. An institution can also turn off messages between teachers and students under 18.</li>
+<li>A parent or guardian can write to us, at the address below, to see or delete what we keep about their child.</li>
+</ul>
+<p>We show children no advertising and do not follow what they do outside the app.</p>
 
 <h2>Changes</h2>
 <p>If this page changes in a way that matters, we will say so in the app.</p>`;
@@ -94,6 +101,7 @@ const TERMS = `
 <ul>
 <li>Give a real email address and keep your password to yourself. You are responsible for what is done with your account.</li>
 <li>One person, one account. An institution uses its own institution account.</li>
+<li>Students give their real date of birth. Teacher and institution accounts are for people of 18 or older.</li>
 </ul>
 
 <h2>Institutions</h2>
@@ -137,8 +145,10 @@ const DELETE = `
 <h2>What happens next</h2>
 <ul>
 <li>Your account waits <b>7 days</b> (30 days for the owner of an institution). If you sign in again during that time you can restore it.</li>
-<li>After that it is erased for good: your name, username, email address, password and picture, your places in institutions and classes, your practice history, your notifications and your devices.</li>
-<li>Work you did for an institution (exam results and homework you handed in) stays with that institution without your name, shown as from a deleted user. Messages you sent stay in other people’s chats the same way.</li>
+<li>After that it is erased for good: your name, username, email address, password and picture, your places in institutions and classes, your private exams, your practice history, your attendance, the homework you handed in with its files, your teaching profile, your notifications and your devices.</li>
+<li>The messages and files you sent are taken out of every chat. Copies kept for reports, described in the privacy policy, go within 90 days.</li>
+<li>Your results in an institution’s exams, and what you made for its classes as a teacher, stay with that institution without your name, shown as from a deleted user.</li>
+<li>Fee payments you made stay in the institution’s books, with their amount, date and receipt number but without your name.</li>
 <li>If you own an institution, deleting your account closes it too. The app asks you to confirm this.</li>
 </ul>
 

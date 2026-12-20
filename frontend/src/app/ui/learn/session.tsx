@@ -4,10 +4,13 @@ import { View } from 'react-native';
 
 import api, { errorText } from '@/services/api';
 import { Note, useAction, Waiting } from '@/ui/data';
-import { type PaperQuestion, plural } from '@/ui/exams';
+import { answerText, letterAt, type Passage, type PaperQuestion, plural } from '@/ui/exams';
 import { Icon } from '@/ui/icons';
 import { back, Body, Button, Card, Footer, Header, IconButton, Option, Row, Screen, T, Tag } from '@/ui/kit';
+import { Words } from '@/ui/maths';
+import { NumberField, OptionText, PassageCard, passageOf, QuestionText } from '@/ui/question';
 import { c } from '@/ui/theme';
+import { optionOf, useKeys } from '@/ui/wide';
 
 type Q = PaperQuestion & { subject: string; topic: string; bookmarked: boolean };
 type Checked = { state: 'right' | 'wrong' | 'skipped'; correct: string[]; explanation: string };
@@ -22,7 +25,7 @@ export default function SessionScreen() {
   const practice = !p.q && (p.from ?? 'practice') === 'practice';
   const title = practice ? 'Practice' : 'Revision';
   const [round, setRound] = useState(0);
-  const [got, setGot] = useState<{ round: number; questions?: Q[]; error?: string }>({ round: -1 });
+  const [got, setGot] = useState<{ round: number; questions?: Q[]; passages?: Passage[]; error?: string }>({ round: -1 });
   const load = useCallback(async () => {
     setGot({ round });
     try {
@@ -34,7 +37,7 @@ export default function SessionScreen() {
         count: Number(p.count),
         missedOnly: !!p.missed,
       });
-      setGot({ round, questions: res.data.data.questions });
+      setGot({ round, questions: res.data.data.questions, passages: res.data.data.passages });
     } catch (e) {
       setGot({ round, error: errorText(e) });
     }
@@ -46,7 +49,7 @@ export default function SessionScreen() {
   return (
     <Screen>
       {got.round === round && got.questions ? (
-        <Sitting key={round} title={title} questions={got.questions} timed={!!p.timed} onAgain={practice ? () => setRound(round + 1) : undefined} />
+        <Sitting key={round} title={title} questions={got.questions} passages={got.passages ?? []} timed={!!p.timed} onAgain={practice ? () => setRound(round + 1) : undefined} />
       ) : (
         <>
           <Header title={title} />
@@ -59,9 +62,10 @@ export default function SessionScreen() {
   );
 }
 
-function Sitting({ title, questions, timed, onAgain }: { title: string; questions: Q[]; timed: boolean; onAgain?: () => void }) {
+function Sitting({ title, questions, passages, timed, onAgain }: { title: string; questions: Q[]; passages: Passage[]; timed: boolean; onAgain?: () => void }) {
   const [at, setAt] = useState(0);
   const [picked, setPicked] = useState<string[]>([]);
+  const [number, setNumber] = useState('');
   const [checked, setChecked] = useState<Checked | null>(null);
   const [tally, setTally] = useState({ right: 0, wrong: 0, skipped: 0 });
   const [done, setDone] = useState(false);
@@ -72,16 +76,18 @@ function Sitting({ title, questions, timed, onAgain }: { title: string; question
   const many = q.type === 'MULTIPLE_CORRECT';
   const bookmarked = kept[q._id] ?? q.bookmarked;
 
-  const check = (selected: string[]) =>
+  const numeric = q.type === 'NUMERIC';
+  const check = (selected: string[], skip = false) =>
     run(async () => {
-      const res = await api.post('/practice/answers', { questionId: q._id, selected });
+      const res = await api.post('/practice/answers', { questionId: q._id, selected, text: skip ? '' : number });
       const result: Checked = res.data.data;
       setChecked(result);
       setTally((t) => ({ ...t, [result.state]: t[result.state] + 1 }));
     });
   // When the minute is up, what is chosen so far is the answer.
   const timeUp = useRef(() => {});
-  timeUp.current = () => void check(picked);
+  // Half a number is no answer.
+  timeUp.current = () => void check(picked, !/\d/.test(number));
   useEffect(() => {
     if (!timed || checked || done) return;
     setLeft(SECONDS);
@@ -101,8 +107,19 @@ function Sitting({ title, questions, timed, onAgain }: { title: string; question
     if (at === questions.length - 1) return setDone(true);
     setAt(at + 1);
     setPicked([]);
+    setNumber('');
     setChecked(null);
   };
+  useKeys((key) => {
+    if (done || checked) {
+      if (!done && checked && key === 'ArrowRight') next();
+      return !done && !!checked && key === 'ArrowRight';
+    }
+    const i = optionOf(key, q.options.length);
+    if (i < 0) return false;
+    pick(q.options[i].key);
+    return true;
+  });
   const keep = () => {
     setKept((k) => ({ ...k, [q._id]: !bookmarked }));
     api.put(`/practice/bookmarks/${q._id}`, { on: !bookmarked }).catch(() => setKept((k) => ({ ...k, [q._id]: bookmarked })));
@@ -194,25 +211,26 @@ function Sitting({ title, questions, timed, onAgain }: { title: string; question
               />
             </Row>
           ) : null}
-          <Card pad={16} lift={5}>
-            <T size={17} lh={25} w={600}>
-              {q.text}
-            </T>
+          <PassageCard passage={passageOf(q, passages)} />
+          <Card pad={16} lift={5} gap={10}>
+            <QuestionText q={q} />
           </Card>
+          {numeric ? <NumberField value={number} onChange={setNumber} off={!!checked} /> : null}
+          {numeric && checked ? <Tag title={`Right answer: ${answerText(q, checked.correct)}`} bg={c.green} style={{ alignSelf: 'flex-start' }} /> : null}
           <View style={{ gap: 10 }}>
-            {q.options.map((o) => {
+            {q.options.map((o, i) => {
               const chosen = picked.includes(o.key);
               const right = checked?.correct.includes(o.key);
               return (
                 <Option
                   key={o.key}
-                  letter={o.key.toLowerCase()}
+                  letter={letterAt(i)}
                   square={many}
                   tone={checked ? (right ? 'right' : chosen ? 'wrong' : 'plain') : chosen ? 'picked' : 'plain'}
                   icon={checked ? (right ? 'check' : chosen ? 'close' : undefined) : chosen ? 'check' : undefined}
                   onPress={checked ? undefined : () => pick(o.key)}
                 >
-                  {o.text}
+                  <OptionText o={o} />
                 </Option>
               );
             })}
@@ -222,9 +240,9 @@ function Sitting({ title, questions, timed, onAgain }: { title: string; question
               <T size={15} w={800}>
                 Why
               </T>
-              <T size={16} lh={23}>
+              <Words size={16} lh={23}>
                 {checked.explanation}
-              </T>
+              </Words>
             </Card>
           ) : null}
           <Note bad text={error} />
@@ -242,8 +260,8 @@ function Sitting({ title, questions, timed, onAgain }: { title: string; question
           />
         ) : (
           <>
-            <Button title="Skip" off={busy} onPress={() => check([])} />
-            <Button title={busy ? 'Checking…' : 'Check'} dark iconRight="check" flex off={busy || !picked.length} onPress={() => check(picked)} />
+            <Button title="Skip" off={busy} onPress={() => check([], true)} />
+            <Button title={busy ? 'Checking…' : 'Check'} dark iconRight="check" flex off={busy || (numeric ? !/\d/.test(number) : !picked.length)} onPress={() => check(picked)} />
           </>
         )}
       </Footer>

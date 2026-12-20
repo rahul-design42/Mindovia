@@ -1,4 +1,6 @@
 import { body, ValidationChain } from 'express-validator';
+import { readBirthDate } from '../utils/age';
+import { passwordProblem } from '../utils/password';
 
 const YEAR = new Date().getFullYear();
 
@@ -11,8 +13,14 @@ export const email = (): ValidationChain =>
 
 export const newPassword = (field = 'password'): ValidationChain =>
   body(field).isString().bail()
-    .isLength({ min: 6 }).withMessage('The password needs at least 6 characters')
-    .matches(/[0-9]/).withMessage('The password needs a number')
+    // At sign-up the person's name and email come with it; later the service checks against the account's own.
+    .custom((v: string, { req }) => {
+      const text = (x: unknown) => (typeof x === 'string' ? x : undefined);
+      const { username, email, displayName } = (req as any).body;
+      const problem = passwordProblem(v, { username: text(username), email: text(email), displayName: text(displayName) });
+      if (problem) throw new Error(problem);
+      return true;
+    })
     // bcrypt ignores everything after 72 bytes.
     .custom((v: string) => Buffer.byteLength(v) <= 72).withMessage('That password is too long');
 
@@ -42,7 +50,19 @@ const institution = () =>
     return true;
   });
 
+/** Only students are asked. Outside sign-up there is no role in the request, and the route itself is for students. */
+const asked = (req: any) => !req.body.role || req.body.role === 'student';
+/** A student's date of birth. */
+export const ageRules = () => [
+  body('birthDate').custom((v, { req }) => {
+    if (asked(req) && !readBirthDate(v)) throw new Error('Enter your date of birth');
+    return true;
+  })
+];
+export const agreed = () => body('agree').custom((v) => v === true).withMessage('Please agree to the terms and the privacy policy');
+
 export const registerRules = [
   body('role').isIn(['student', 'teacher', 'institution']).withMessage('Choose who you are'),
-  displayName(), username(), email(), newPassword(), ...goal(), institution()
+  displayName(), username(), email(), newPassword(), ...goal(), institution(),
+  ...ageRules(), agreed()
 ];

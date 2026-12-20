@@ -52,6 +52,9 @@ function Form({ exam, places }: { exam: ExamForEditing; places: Audience[] }) {
   const [leaves, setLeaves] = useState(3);
   const [results, setResults] = useState(0);
   const [resultsAt, setResultsAt] = useState<Date | null>(null);
+  const [mixQuestions, setMixQuestions] = useState(false);
+  const [mixOptions, setMixOptions] = useState(false);
+  const [showRank, setShowRank] = useState(true);
   const { busy, error, run } = useAction();
   const place = at > 0 ? places[at - 1] : null;
   // With a start time the clock either runs from that moment for everyone, so the exam is open exactly as long
@@ -73,6 +76,9 @@ function Form({ exam, places }: { exam: ExamForEditing; places: Audience[] }) {
               startAt,
               openMinutes,
               leaveLimit: LEAVES[leaves],
+              shuffleQuestions: mixQuestions,
+              shuffleOptions: mixOptions,
+              showRank,
               results: RESULTS[results],
               resultsAt: timed ? resultsAt?.toISOString() : null,
             }
@@ -132,6 +138,13 @@ function Form({ exam, places }: { exam: ExamForEditing; places: Audience[] }) {
         {place ? (
           <>
             <T size={19} lh={24} w={800} heading>
+              A different order for each student?
+            </T>
+            <Card lift={5} gap={4}>
+              <Switch title="Questions" on={mixQuestions} onChange={setMixQuestions} />
+              <Switch title="Options" on={mixOptions} onChange={setMixOptions} />
+            </Card>
+            <T size={19} lh={24} w={800} heading>
               End the exam when a student leaves the screen?
             </T>
             <Card lift={5}>
@@ -152,6 +165,7 @@ function Form({ exam, places }: { exam: ExamForEditing; places: Audience[] }) {
                   <WhenPicker value={resultsAt} onChange={setResultsAt} label="Time for the marks" />
                 </>
               ) : null}
+              <Switch title="Show each student their rank once it is over" on={showRank} onChange={setShowRank} />
             </Card>
           </>
         ) : null}
@@ -163,3 +177,12 @@ function Form({ exam, places }: { exam: ExamForEditing; places: Audience[] }) {
     </>
   );
 }
+
+const Switch = ({ title, on, onChange }: { title: string; on: boolean; onChange: (on: boolean) => void }) => (
+  <Row gap={12} style={{ minHeight: 44 }}>
+    <T w={700} style={{ flex: 1 }}>
+      {title}
+    </T>
+    <Toggle label={title} initial={on} onChange={onChange} />
+  </Row>
+);

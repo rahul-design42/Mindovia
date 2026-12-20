@@ -6,7 +6,8 @@ import QuestionResponse from '../models/QuestionResponse';
 import ExamResult from '../models/ExamResult';
 import QuestionRecord from '../models/QuestionRecord';
 import ApiError from '../../../utils/ApiError';
-import { answerKeys, oid, optionsOf, paperQuestion, resultsOut, same, subjectOf, text } from './exam-engine.service';
+import { answerKeys, isRight, optionKeys, readNumber } from '../marking';
+import { examOver, oid, optionsOf, paperQuestion, passagesOf, resultsOut, same, subjectOf, text } from './exam-engine.service';
 
 /**
  * Personal learning: practice, revision and progress.
@@ -30,7 +31,7 @@ const SIZES = [10, 20, 30, 50];
 /** Under this share of right answers a topic is one to work on. */
 const WEAK_BELOW = 75;
 
-const stateOf = (question: any, picked: string): State => (!picked ? 'skipped' : picked === question.correctAnswer ? 'right' : 'wrong');
+const stateOf = (question: any, picked: string): State => (!picked ? 'skipped' : isRight(question, picked) ? 'right' : 'wrong');
 
 /** The record after one more answer. */
 const after = (record: any, state: State, picked: string, at: Date) => {
@@ -60,7 +61,7 @@ const shuffle = <T>(list: T[]) => {
 };
 
 const card = (q: any, r: any) => ({
-  _id: q._id, text: q.questionText, subject: subjectOf(q), topic: q.topic ?? '', wrong: r.wrong ?? 0, state: r.lastState ?? null,
+  _id: q._id, text: q.questionText, type: q.questionType, options: optionKeys(q).map((key) => ({ key })), subject: subjectOf(q), topic: q.topic ?? '', wrong: r.wrong ?? 0, state: r.lastState ?? null,
   picked: answerKeys(r.lastPicked), lastAt: r.lastAt ?? null, bookmarked: !!r.bookmarked
 });
 
@@ -69,16 +70,16 @@ export class Learning {
   static async catchUp(userId: Id) {
     const attempts = await ExamAttempt.find({ userId, submitted: true, noted: { $ne: true }, examId: { $ne: null } }).sort({ endTime: 1 }).limit(MOST);
     for (const attempt of attempts as any[]) {
-      const exam: any = await Exam.findById(attempt.examId).select('visibility publishSettings');
+      const exam: any = await Exam.findById(attempt.examId).select('visibility publishSettings institutionId');
       if (exam?.visibility === 'institution') {
-        // Not before the student may see the marks: revision would give the answers away.
+        // Not before the student may see the right answers: revision would give them away.
         const result: any = await ExamResult.findOne({ attemptId: attempt._id }).select('published');
-        if (!result?.published && !resultsOut(exam)) continue;
+        if ((!result?.published && !resultsOut(exam)) || !(await examOver(exam))) continue;
       }
       const claimed = await ExamAttempt.findOneAndUpdate({ _id: attempt._id, noted: { $ne: true } }, { noted: true });
       if (!claimed || !exam) continue;
       const [questions, responses] = await Promise.all([
-        Question.find({ examId: exam._id, questionType: { $ne: 'DESCRIPTIVE' } }),
+        Question.find({ examId: exam._id, questionType: { $ne: 'DESCRIPTIVE' }, cancelled: { $ne: true } }),
         QuestionResponse.find({ attemptId: attempt._id })
       ]);
       const at: Date = attempt.endTime ?? new Date();
@@ -111,7 +112,7 @@ export class Learning {
       QuestionRecord.find({ userId })
     ]);
     const questions = await Question.find({
-      questionType: { $ne: 'DESCRIPTIVE' },
+      questionType: { $ne: 'DESCRIPTIVE' }, cancelled: { $ne: true },
       $or: [{ examId: { $in: own.map((e: any) => e._id) } }, { _id: { $in: (records as any[]).map((r) => r.questionId) } }]
     });
     const byQuestion = new Map<string, any>((records as any[]).map((r) => [String(r.questionId), r]));
@@ -159,6 +160,7 @@ export class Learning {
     }
     if (!chosen.length) throw new ApiError(404, 'There are no questions here to practise.');
     return {
+      passages: await passagesOf(chosen.map(({ q }) => q)),
       questions: chosen.map(({ q, r }) => ({ ...paperQuestion(q), subject: subjectOf(q), topic: q.topic ?? '', bookmarked: !!r?.bookmarked }))
     };
   }
@@ -166,7 +168,7 @@ export class Learning {
   /** A question this person may practise or bookmark. */
   private static async mine(userId: Id, questionId: unknown) {
     await Learning.catchUp(userId);
-    const question: any = await Question.findOne({ _id: oid(questionId, 'Question'), questionType: { $ne: 'DESCRIPTIVE' } });
+    const question: any = await Question.findOne({ _id: oid(questionId, 'Question'), questionType: { $ne: 'DESCRIPTIVE' }, cancelled: { $ne: true } });
     if (!question) throw new ApiError(404, 'Question not found');
     const allowed = (await QuestionRecord.exists({ userId, questionId: question._id }))
       || (await Exam.exists({ _id: question.examId, ownerId: userId, status: 'published' }));
@@ -180,7 +182,9 @@ export class Learning {
     const allowed = optionsOf(question).map((o) => o.key as string);
     const chosen = [...new Set<string>((Array.isArray(body.selected) ? body.selected : []).map(String))].filter((k) => allowed.includes(k)).sort();
     if (question.questionType === 'SINGLE_CORRECT' && chosen.length > 1) throw new ApiError(400, 'Choose one option');
-    const picked = chosen.join(',');
+    const number = question.questionType === 'NUMERIC' && text(body.text, 40) ? readNumber(body.text) : '';
+    if (number === null) throw new ApiError(400, 'Write a number');
+    const picked = question.questionType === 'NUMERIC' ? number : chosen.join(',');
     await Learning.count(userId, [{ question, picked }], new Date());
     return { state: stateOf(question, picked), correct: answerKeys(question.correctAnswer), explanation: question.explanation ?? '' };
   }
@@ -209,7 +213,7 @@ export class Learning {
     const tried = (await Learning.pool(userId)).filter(({ r }) => r?.lastState);
     const since = Date.now() - 30 * DAY;
     const recent = tried.filter(({ r }) => r.lastAt.getTime() >= since && r.lastState !== 'skipped');
-    const results = await ExamResult.find({ userId, examId: { $ne: null } }).select('examId');
+    const results = await ExamResult.find({ userId, examId: { $ne: null }, setAside: { $ne: true } }).select('examId');
 
     const groups: Record<string, { subject: string; topic: string; right: number; total: number }> = {};
     for (const { q, r } of tried) {

@@ -100,6 +100,7 @@ const shapes = {
       <Path d="M12 10v4M12 17v.5" />
     </>
   ),
+  rupee: <Path d="M7 4h11M7 9h11M7 4h3.5a5 5 0 0 1 0 10H7l8 7" />,
   grip: <Path d="M9 6h.01M15 6h.01M9 12h.01M15 12h.01M9 18h.01M15 18h.01" />,
   trash: <Path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14" />,
   image: (

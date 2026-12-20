@@ -5,6 +5,7 @@ import { day, useLoad, Waiting } from '@/ui/data';
 import { Body, Col, Field, go, Header, Press, Row, Screen, T, Tabs, Tag } from '@/ui/kit';
 import { Avatar } from '@/ui/pictures';
 import { c } from '@/ui/theme';
+import { Filters, Grid } from '@/ui/wide';
 
 type Item = { _id: string; name: string; institutionType: string; city: string; status: string; logo: string; createdAt: string; members: number };
 const TABS: [string, string][] = [
@@ -28,7 +29,7 @@ export default function AdminInstitutionsScreen() {
     `/admin/institutions?q=${encodeURIComponent(q)}&status=${encodeURIComponent(TABS[tab][1])}`,
   );
   return (
-    <Screen>
+    <Screen size="page">
       <Header
         title="Institutions"
         subtitle={
@@ -36,8 +37,10 @@ export default function AdminInstitutionsScreen() {
         }
       />
       <Body>
-        <Field icon="search" placeholder="Name or city" value={text} onChangeText={setText} autoCorrect={false} />
-        <Tabs items={TABS.map((t) => t[0])} onChange={setTab} scroll />
+        <Filters>
+          <Field icon="search" placeholder="Name or city" value={text} onChangeText={setText} autoCorrect={false} />
+          <Tabs items={TABS.map((t) => t[0])} onChange={setTab} scroll />
+        </Filters>
         {!data ? (
           <Waiting error={error} retry={reload} />
         ) : data.institutions.length === 0 ? (
@@ -45,29 +48,31 @@ export default function AdminInstitutionsScreen() {
             None match.
           </T>
         ) : (
-          data.institutions.map((i) => {
-            const st = placeState(i.status);
-            return (
-              <Press key={i._id} gap={10} label={i.name} onPress={() => go('adminInstitution', { id: i._id })}>
-                <Row gap={12}>
-                  <Avatar uri={i.logo} name={i.name} size={44} bg={c.yellow} square />
-                  <Col flex>
-                    <T size={17} w={700} lines={1}>
-                      {i.name}
-                    </T>
-                    <T size={14} lh={18} w={600} color={c.soft} lines={1}>
-                      {[i.institutionType, i.city].filter(Boolean).join(' · ')}
-                    </T>
-                  </Col>
-                </Row>
-                <Row gap={8} style={{ flexWrap: 'wrap' }}>
-                  <Tag title={st.tag} bg={st.bg} />
-                  <Tag title={`${i.members} ${i.members === 1 ? 'member' : 'members'}`} bg={c.blue} />
-                  <Tag title={`Since ${day(i.createdAt)}`} />
-                </Row>
-              </Press>
-            );
-          })
+          <Grid min={340} gap={18}>
+            {data.institutions.map((i) => {
+              const st = placeState(i.status);
+              return (
+                <Press key={i._id} gap={10} label={i.name} onPress={() => go('adminInstitution', { id: i._id })}>
+                  <Row gap={12}>
+                    <Avatar uri={i.logo} name={i.name} size={44} bg={c.yellow} square />
+                    <Col flex>
+                      <T size={17} w={700} lines={1}>
+                        {i.name}
+                      </T>
+                      <T size={14} lh={18} w={600} color={c.soft} lines={1}>
+                        {[i.institutionType, i.city].filter(Boolean).join(' · ')}
+                      </T>
+                    </Col>
+                  </Row>
+                  <Row gap={8} style={{ flexWrap: 'wrap' }}>
+                    <Tag title={st.tag} bg={st.bg} />
+                    <Tag title={`${i.members} ${i.members === 1 ? 'member' : 'members'}`} bg={c.blue} />
+                    <Tag title={`Since ${day(i.createdAt)}`} />
+                  </Row>
+                </Press>
+              );
+            })}
+          </Grid>
         )}
       </Body>
     </Screen>

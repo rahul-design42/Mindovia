@@ -3,6 +3,8 @@ import axios from 'axios';
 import { storage } from './storage';
 
 export const API_URL = process.env.EXPO_PUBLIC_API_URL || 'https://mindovia.onrender.com/api';
+/** The server's own address, where the public pages (privacy, terms) live. */
+export const SITE = API_URL.replace(/\/api\/?$/, '');
 
 // The free server sleeps when nobody uses it and can take close to a minute to wake.
 const api = axios.create({ baseURL: API_URL, timeout: 70000, headers: { 'Content-Type': 'application/json' } });
