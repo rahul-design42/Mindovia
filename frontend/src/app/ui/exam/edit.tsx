@@ -14,10 +14,10 @@ import { c } from '@/ui/theme';
 /** Design 21: Exam editor */
 export default function EditExamScreen() {
   const { id } = useLocalSearchParams<{ id?: string }>();
-  const { data, error, reload } = useLoad<ExamForEditing>(id ? `/exams/${id}/edit` : null);
+  const { data, error, viewing, reload } = useLoad<ExamForEditing>(id ? `/exams/${id}/edit` : null);
   return (
     <Screen>
-      {data ? <Editor key={data._id} exam={data} reload={reload} /> : <Header title="Edit exam" />}
+      {data ? <Editor viewing={viewing} key={data._id} exam={data} reload={reload} /> : <Header title="Edit exam" />}
       {!data ? (
         <Body>
           <Waiting error={id ? error : 'Open an exam from My exams.'} retry={reload} />
@@ -27,7 +27,7 @@ export default function EditExamScreen() {
   );
 }
 
-function Editor({ exam, reload }: { exam: ExamForEditing; reload: () => Promise<void> }) {
+function Editor({ exam, viewing, reload }: { exam: ExamForEditing; viewing: boolean; reload: () => Promise<void> }) {
   const [title, setTitle] = useState(exam.title);
   const [time, setTime] = useState(String(exam.durationMinutes));
   const [openId, setOpenId] = useState<string | null>(exam.sections[0]?._id ?? null);
@@ -85,7 +85,7 @@ function Editor({ exam, reload }: { exam: ExamForEditing; reload: () => Promise<
         }
       />
       <Body>
-        {locked ? <Note text="This exam is published, so only its right answers can be changed." /> : null}
+        {locked && !viewing ? <Note text="This exam is published, so only its right answers can be changed." /> : null}
         <Field label="Exam title" value={title} onChangeText={setTitle} onBlur={saveDetails} maxLength={150} editable={!locked} />
         <Field
           label="Time allowed, in minutes"

@@ -7,6 +7,7 @@ import { Icon } from '@/ui/icons';
 import { Body, BottomNav, Card, go, Header, IconButton, Press, Row, Screen, T, Tag, Tile, TopBar } from '@/ui/kit';
 import { Avatar } from '@/ui/pictures';
 import { useOverview } from '@/ui/space/overview';
+import { PrivacyTag, SpaceFacts } from '@/ui/space/admin-spaces';
 import { can, isShut, type Space } from '@/ui/space/shared';
 import { type Part, partLink, tilesOf } from '@/ui/space/tiles';
 import { c } from '@/ui/theme';
@@ -23,11 +24,14 @@ export default function SpaceScreen() {
   const asTab = !params.id && user?.globalRole === 'Institution Admin';
   const own = useLoad<Membership[]>(asTab ? '/institutions/memberships' : null);
   const id = params.id ?? own.data?.find((m) => m.state === 'member' && isAdmin(m.role))?.institution._id;
-  const { data, error, reload } = useLoad<Space>(id ? `/learning/space/${id}` : null);
+  const { data: found, error, viewing, reload } = useLoad<Space>(id ? `/learning/space/${id}` : null);
+  const data = found && { ...found, viewing };
 
   const kind = data ? [data.institutionType, data.city].filter(Boolean).join(' · ') : undefined;
-  const shut = !!data && isShut(data);
-  const gear =
+  const shut = !!data && isShut(data) && !viewing;
+  const gear = viewing ? (
+    <IconButton icon="gear" label="Manage this space" onPress={() => go('adminInstitution', { id: id! })} />
+  ) :
     data && !shut && !asTab && (can(data).holds('settings') || can(data).holds('roles')) ? (
       <IconButton icon="gear" label="Institution settings" onPress={() => go('spaceSettings', { id: data._id })} />
     ) : undefined;
@@ -90,31 +94,16 @@ export default function SpaceScreen() {
             {data.status === 'Rejected' ? (
               <Note bad text={data.reviewNote ? `Not approved: ${data.reviewNote}` : 'Mindovia did not approve this institution.'} />
             ) : null}
-            {shut && data.status !== 'Suspended' && data.status !== 'Rejected' ? <Note bad text="This institution has closed." /> : null}
-            <Row gap={10}>
+            {isShut(data) && data.status !== 'Suspended' && data.status !== 'Rejected' ? <Note bad text="This institution has closed." /> : null}
+            <Row gap={12} style={{ alignItems: 'center' }}>
               <Avatar uri={data.logo} name={data.name} size={58} bg={c.yellow} square />
-              {(
-                [
-                  ['Students', data.stats.students, c.blue],
-                  ['Teachers', data.stats.teachers, c.green],
-                  ['Classes', data.stats.classes, c.purple],
-                ] as const
-              ).map(([title, count, bg]) => (
-                <Card key={title} bg={bg} pad={[6, 10]} radius={14} flex>
-                  <T size={20} lh={25} w={800}>
-                    {count}
-                  </T>
-                  <T size={12} lh={16} w={700} lines={1}>
-                    {title}
-                  </T>
-                </Card>
-              ))}
+              {viewing ? <PrivacyTag secret={data.settings?.visibility === 'Private'} /> : null}
             </Row>
             <Split
               width={280}
               gap={16}
               main={wide ? <Grid min={160}>{cards}</Grid> : <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 12 }}>{cards}</View>}
-              side={news}
+              side={viewing ? <>{news}<SpaceFacts space={data} /></> : news}
             />
           </>
         )}

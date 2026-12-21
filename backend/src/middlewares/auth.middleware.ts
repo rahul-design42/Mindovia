@@ -2,6 +2,7 @@ import { Request, Response, NextFunction } from 'express';
 import ApiError from '../utils/ApiError';
 import asyncHandler from '../utils/asyncHandler';
 import { userFromToken } from '../services/auth.service';
+import { lookAround } from '../utils/viewer';
 
 declare global {
     namespace Express {
@@ -28,7 +29,13 @@ export const authenticate = asyncHandler(async (req: Request, res: Response, nex
 
     req.user = found.user;
     req.sessionId = found.sessionId;
-    next();
+    if (req.method !== 'GET' || found.user.globalRole !== 'Platform Admin') return next();
+    lookAround(String(found.user.id), (look) => {
+        // Tells the app to show the page without its buttons.
+        const json = res.json.bind(res);
+        res.json = (body: any) => json(look.used && body && typeof body === 'object' ? { ...body, viewing: true } : body);
+        next();
+    });
 });
 
 export const authorizeRoles = (...roles: string[]) => {

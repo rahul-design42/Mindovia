@@ -15,6 +15,7 @@ import practiceRoutes from './practice.routes';
 import attendanceRoutes from './attendance.routes';
 import feesRoutes from './fees.routes';
 import { homeworkRoutes, materialRoutes } from './teaching.routes';
+import shareRoutes, { savedRoutes } from './share.routes';
 import adminRoutes, { appRoutes, errorRoutes, reportRoutes } from './admin.routes';
 
 const router = Router();
@@ -37,6 +38,8 @@ router.use('/materials', materialRoutes);
 router.use('/homework', homeworkRoutes);
 router.use('/attendance', attendanceRoutes);
 router.use('/fees', feesRoutes);
+router.use('/share', shareRoutes);
+router.use('/saved', savedRoutes);
 router.use('/admin', adminRoutes);
 router.use('/app', appRoutes);
 router.use('/errors', errorRoutes);

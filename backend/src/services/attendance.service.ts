@@ -61,12 +61,12 @@ const sheetsOf = async (institutionId: unknown, filter: object, from = '0000-01-
 const openClass = async (classId: unknown, userId: string) => {
   const cls = mongoose.isValidObjectId(String(classId)) ? await Class.findById(classId) : null;
   if (!cls) throw new ApiError(404, 'Class not found');
-  const { institution, member, can } = await memberWith(cls.institutionId, userId);
+  const { institution, member, can, viewer } = await memberWith(cls.institutionId, userId);
   const manage = can('attendance.manage');
   const own = member.role !== 'Student' && (same(cls.teacherId, userId) || can('classes.all') || manage);
   const teaches = member.role !== 'Student' ? cls.subjects.filter((s: any) => same(s.teacherId, userId)) : [];
   if (!own && !teaches.length) throw new ApiError(403, 'Only the teachers of this class see its attendance');
-  return { cls, institution, rules: rulesOf(institution), manage, own, teaches, open: institution.status === 'Active' };
+  return { cls, institution, rules: rulesOf(institution), manage, own, teaches, open: institution.status === 'Active' && !viewer };
 };
 /** What there is to mark in a class: each subject, or the day. A class without subjects is always marked by the day. */
 const slotsOf = (cls: any, rules: Rules) =>
@@ -89,7 +89,7 @@ export const AttendanceService = {
 
   /** For staff: the classes they may look at, and what is still to be marked today. */
   async overview(institutionId: string, userId: string) {
-    const { institution, member, can } = await memberWith(institutionId, userId);
+    const { institution, member, can, viewer } = await memberWith(institutionId, userId);
     if (member.role === 'Student') throw new ApiError(403, 'Only staff see this');
     const rules = rulesOf(institution);
     const all = can('attendance.manage') || can('classes.all');
@@ -97,7 +97,7 @@ export const AttendanceService = {
     const today = dayOf();
     const taken: any[] = await Attendance.find({ classId: { $in: classes.map((k: any) => k._id) }, day: today }).lean();
     return {
-      rules, manage: can('attendance.manage'), today, holiday: (await holidays(institutionId, today, today)).get(today) ?? null,
+      rules, manage: can('attendance.manage') && !viewer, today, holiday: (await holidays(institutionId, today, today)).get(today) ?? null,
       classes: classes.map((k: any) => ({
         _id: k._id, name: k.name, students: k.students.length,
         slots: slotsOf(k, rules)

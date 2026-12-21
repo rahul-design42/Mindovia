@@ -151,7 +151,7 @@ function Papers({ papers, reload }: { papers: Paper[]; reload: () => Promise<voi
                     {p.year}
                     {p.set ? <T size={16} lh={26} w={700} color={c.soft}>{`  Set ${p.set}`}</T> : null}
                   </T>
-                  {p.answers === 'missing' ? <Tag title="No answers" /> : null}
+                  {p.answers === 'missing' ? <Tag title="No answers" bg={c.coral} /> : null}
                 </Row>
                 <T size={14} lh={19} w={600} color={c.soft}>
                   {[plural(p.questions, 'question'), minutes(p.durationMinutes), `${mark(p.marks)} marks`].join(' · ')}

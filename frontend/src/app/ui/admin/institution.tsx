@@ -99,6 +99,7 @@ export default function AdminInstitutionScreen() {
             ]}
           />
         </Card>
+        <MenuRow icon="eye" bg={c.green} title="Look inside" note="Classes, exams, homework, people and the rest" onPress={() => go('space', { id: i._id })} />
         {i.owner ? (
           <MenuRow
             icon="person"

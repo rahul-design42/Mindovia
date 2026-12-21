@@ -68,7 +68,7 @@ export function Handed({ work }: { work: Submission }) {
 /** Design 38: one homework. A student reads it and hands in; a teacher of the class sees who handed in. Params: id. */
 export default function HomeworkScreen() {
   const { id } = useLocalSearchParams<{ id?: string }>();
-  const { data, error, reload } = useLoad<Detail>(id ? `/homework/${id}` : null);
+  const { data, error, viewing, reload } = useLoad<Detail>(id ? `/homework/${id}` : null);
   useFresh(reload);
   const [removing, setRemoving] = useState(false);
   const { busy, error: problem, run } = useAction();
@@ -84,10 +84,15 @@ export default function HomeworkScreen() {
         title="Homework"
         subtitle={data ? [data.class.name, data.subject].filter(Boolean).join(' · ') : undefined}
         right={
-          data?.teaches ? (
+          data && !viewing ? (
             <Row gap={8}>
+              <IconButton icon="share" label="Share" onPress={() => go('shareTo', { kind: 'homework', id: data._id, title: data.title })} />
+              {data.teaches ? (
+                <>
               <IconButton icon="pencil" label="Change homework" onPress={() => go('createHomework', { homework: data._id })} />
               <IconButton icon="trash" label="Remove homework" onPress={() => setRemoving(true)} />
+                </>
+              ) : null}
             </Row>
           ) : undefined
         }
@@ -125,8 +130,8 @@ export default function HomeworkScreen() {
                       <StateTag state={p.state} late={p.late} marks={p.marks} maxMarks={data.maxMarks} />
                     </Row>
                   );
-                  // Only work that was handed in can be opened, and only by a teacher of the class.
-                  return p.submittedAt && data.teaches ? (
+                  // Only work that was handed in can be opened, and only by a teacher of the class or a platform admin.
+                  return p.submittedAt && (data.teaches || viewing) ? (
                     <Press key={p._id} onPress={() => go('checkHomework', { id: data._id, student: p._id })}>
                       {row}
                     </Press>

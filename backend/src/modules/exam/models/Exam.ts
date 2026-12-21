@@ -17,6 +17,8 @@ export interface IExam extends Document {
   visibility: 'private' | 'institution' | 'public';
   institutionId?: mongoose.Types.ObjectId;
   ownerId?: mongoose.Types.ObjectId;
+  /** Made from something shared in a chat, so that adding it twice gives one exam. */
+  sharedFrom?: mongoose.Types.ObjectId;
   /** Taken down by a platform admin: nobody but its owner sees it, and it cannot be taken. */
   blocked?: boolean;
   blockedReason?: string;
@@ -67,6 +69,7 @@ const ExamSchema: Schema = new Schema({
   visibility: { type: String, enum: ['private', 'institution', 'public'], default: 'public' },
   institutionId: { type: Schema.Types.ObjectId, ref: 'Institution' },
   ownerId: { type: Schema.Types.ObjectId, ref: 'User' },
+  sharedFrom: { type: Schema.Types.ObjectId },
   blocked: { type: Boolean, default: false },
   blockedReason: { type: String },
   keyVersion: { type: Number, default: 0 },
@@ -93,6 +96,7 @@ const ExamSchema: Schema = new Schema({
 }, { timestamps: true });
 
 ExamSchema.index({ ownerId: 1, updatedAt: -1 });
+ExamSchema.index({ ownerId: 1, sharedFrom: 1 }, { unique: true, partialFilterExpression: { sharedFrom: { $type: 'objectId' } } });
 ExamSchema.index({ institutionId: 1, status: 1, createdAt: -1 });
 ExamSchema.index({ status: 1, createdAt: -1 });
 ExamSchema.index({ remarking: 1 }, { sparse: true });

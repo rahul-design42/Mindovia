@@ -11,6 +11,7 @@ import { isChild } from '../../utils/age';
  * ends at once what it allowed.
  *
  * Two adults: any shared institution. Two children: the same.
+ * A platform admin and any other adult: always, so that Mindovia can reach the people who use it.
  * An adult and a child: only a class they share (its teacher, a subject's teacher or an adult classmate), unless the
  * institution has turned this off; and the institution's own account, which is the institution and not a person.
  */
@@ -45,6 +46,7 @@ export const linksOf = async (people: unknown[]) => {
   }
 
   const child = (id: unknown) => classmates.has(String(id));
+  const admin = (id: unknown) => byId.get(String(id))?.globalRole === 'Platform Admin';
   const shares = (a: unknown, b: unknown) => {
     const mine = placesOf.get(String(a)), theirs = placesOf.get(String(b));
     return !!mine && !!theirs && [...mine].some((p) => theirs.has(p));
@@ -55,11 +57,12 @@ export const linksOf = async (people: unknown[]) => {
   const linked = (x: unknown, y: unknown): boolean => {
     const a = String(x), b = String(y);
     if (!byId.has(a) || !byId.has(b)) return false;
+    if (!child(a) && !child(b) && (admin(a) || admin(b))) return true;
     if (child(a) === child(b)) return shares(a, b);
     const [kid, adult] = child(a) ? [a, b] : [b, a];
     return classmates.get(kid)!.has(adult) || isPlace(adult, kid);
   };
-  return { child, shares, linked, anyChild: children.length > 0 };
+  return { child, admin, shares, linked, anyChild: children.length > 0 };
 };
 export type Links = Awaited<ReturnType<typeof linksOf>>;
 

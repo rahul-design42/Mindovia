@@ -185,6 +185,9 @@ function ExamCard({ exam: e, tint, onOpen, onHold }: { exam: Mine; tint: string;
               onPress={onOpen}
             />
             {!draft && e.attempts ? <Button title="Results" icon="chart" height={46} onPress={() => go('attempts', { id: e._id })} /> : null}
+            {e.removed || !e.questions || e.shared ? null : (
+              <IconButton icon="share" label={`Share ${e.title}`} onPress={() => go('shareTo', { kind: 'exam', id: e._id, title: e.title })} style={{ borderRadius: 14 }} />
+            )}
             {wide ? <IconButton icon="trash" label={`${e.library ? 'Remove' : 'Delete'} ${e.title}`} onPress={onHold} style={{ borderRadius: 14 }} /> : null}
           </Row>
         </Card>

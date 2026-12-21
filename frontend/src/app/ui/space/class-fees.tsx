@@ -12,6 +12,7 @@ import { rupees } from '@/ui/money';
 import { Avatar } from '@/ui/pictures';
 import { AddRow, Heading, Quiet } from '@/ui/space/shared';
 import { c } from '@/ui/theme';
+import { dayName } from '@/ui/when';
 import { FORM, Grid } from '@/ui/wide';
 
 export type Plan = { _id: string; title: string; parts: { _id: string; title: string; amount: number; dueOn: string }[] };
@@ -25,7 +26,7 @@ export type ClassFees = {
 /** The fees of one class and how each student stands. For those who look after fees. Params: id (class). */
 export default function ClassFeesScreen() {
   const { id } = useLocalSearchParams<{ id?: string }>();
-  const { data, error, reload } = useLoad<ClassFees>(id ? `/fees/class/${id}` : null);
+  const { data, error, viewing, reload } = useLoad<ClassFees>(id ? `/fees/class/${id}` : null);
   const [asking, setAsking] = useState(false);
   const [told, setTold] = useState(0);
   const { busy, error: problem, run } = useAction();
@@ -36,7 +37,7 @@ export default function ClassFeesScreen() {
         title="Fees"
         subtitle={data?.class.name}
         right={
-          data?.plans.length ? (
+          data?.plans.length && !viewing ? (
             <IconButton
               icon="download"
               label="Download the fees of this class"
@@ -60,7 +61,7 @@ export default function ClassFeesScreen() {
           <>
             <Grid min={400}>
               {data.plans.map((p) => (
-                <Press key={p._id} label={`Change ${p.title}`} onPress={() => go('feePlan', { id: data.class._id, plan: p._id })}>
+                <Press key={p._id} label={viewing ? p.title : `Change ${p.title}`} disabled={viewing} onPress={() => go('feePlan', { id: data.class._id, plan: p._id })}>
                   <Card lift={4} gap={12} style={{ flexDirection: 'row', alignItems: 'center' }}>
                     <Tile size={44} bg={c.green}>
                       <Icon name="rupee" size={20} />
@@ -72,15 +73,16 @@ export default function ClassFeesScreen() {
                       <T size={14} lh={18} w={600} color={c.soft}>
                         {[rupees(p.parts.reduce((n, x) => n + x.amount, 0)), p.parts.length > 1 ? plural(p.parts.length, 'instalment') : ''].filter(Boolean).join(' · ')}
                       </T>
+                      {viewing ? p.parts.map((x) => <T key={x._id} size={14} lh={19} w={600}>{`${x.title || p.title} · ${rupees(x.amount)} · due ${dayName(x.dueOn)}`}</T>) : null}
                     </Col>
-                    <Icon name="chevron" size={20} stroke={2.5} />
+                    {viewing ? null : <Icon name="chevron" size={20} stroke={2.5} />}
                   </Card>
                 </Press>
               ))}
             </Grid>
-            <AddRow title="Add a fee" onPress={() => go('feePlan', { id: data.class._id })} />
+            {viewing ? null : <AddRow title="Add a fee" onPress={() => go('feePlan', { id: data.class._id })} />}
             <Note bad text={problem} />
-            {late ? (
+            {late && !viewing ? (
               <Button title={told ? `${plural(told, 'student')} reminded` : `Remind ${plural(late, 'student')} who ${late === 1 ? 'is' : 'are'} late`} icon="bell" off={busy || !!told} onPress={() => setAsking(true)} style={FORM} />
             ) : null}
             <Heading title={`Students ${data.students.length}`} />

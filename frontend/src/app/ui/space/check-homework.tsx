@@ -23,22 +23,22 @@ type Found = {
 export default function CheckHomeworkScreen() {
   const { id, student } = useLocalSearchParams<{ id?: string; student?: string }>();
   const path = id && student ? `/homework/${id}/submissions/${student}` : null;
-  const { data, error, reload } = useLoad<Found>(path);
+  const { data, error, viewing, reload } = useLoad<Found>(path);
   return (
     <Screen>
-      <Header title="Check homework" subtitle={data?.homework.title} />
+      <Header title={viewing ? 'Homework' : 'Check homework'} subtitle={data?.homework.title} />
       {!data ? (
         <Body>
           <Waiting error={path ? error : 'Open a student from a homework.'} retry={reload} />
         </Body>
       ) : (
-        <Check key={data.submission?.checked?.at ?? data.submission?.submittedAt ?? 'none'} found={data} path={path!} />
+        <Check key={data.submission?.checked?.at ?? data.submission?.submittedAt ?? 'none'} found={data} path={path!} viewing={viewing} />
       )}
     </Screen>
   );
 }
 
-function Check({ found, path }: { found: Found; path: string }) {
+function Check({ found, path, viewing }: { found: Found; path: string; viewing: boolean }) {
   const { homework, student, submission } = found;
   const done = submission?.checked ?? null;
   const [marks, setMarks] = useState(done?.marks === null || done?.marks === undefined ? '' : String(done.marks));
@@ -66,7 +66,12 @@ function Check({ found, path }: { found: Found; path: string }) {
           </Col>
           <StateTag state={found.state} late={submission?.late} marks={done?.marks} maxMarks={homework.maxMarks} />
         </Row>
-        {submission ? (
+        {submission && viewing ? (
+          <>
+            <Handed work={submission} />
+            {done?.remark ? <Note icon="pencil" text={done.remark} /> : null}
+          </>
+        ) : submission ? (
           <>
             <Handed work={submission} />
             {homework.maxMarks ? (
@@ -95,7 +100,7 @@ function Check({ found, path }: { found: Found; path: string }) {
           </>
         ) : null}
       </Body>
-      {submission ? (
+      {submission && !viewing ? (
         <Footer>
           <Button
             title={busy ? 'Saving…' : done ? 'Save' : 'Mark as checked'}

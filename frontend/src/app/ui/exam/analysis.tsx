@@ -32,7 +32,7 @@ type Data = {
 /** How an exam went: the marks, the ranking and each question. For those who run it. */
 export default function AnalysisScreen() {
   const { id } = useLocalSearchParams<{ id?: string }>();
-  const { data, error, reload } = useLoad<Data>(id ? `/exams/${id}/analysis` : null);
+  const { data, error, viewing, reload } = useLoad<Data>(id ? `/exams/${id}/analysis` : null);
   useFresh(reload);
   const [tab, setTab] = useState(0);
   const { busy, error: problem, run } = useAction();
@@ -47,7 +47,7 @@ export default function AnalysisScreen() {
       <Header
         title="How it went"
         subtitle={data?.title}
-        right={s ? <IconButton icon="download" label="Download the results" onPress={busy ? undefined : save} /> : undefined}
+        right={s && !viewing ? <IconButton icon="download" label="Download the results" onPress={busy ? undefined : save} /> : undefined}
       />
       <Body>
         {!data ? (

@@ -6,7 +6,7 @@ import { Note, useAction, useLoad, Waiting } from '@/ui/data';
 import { mark, minutes, plural, swap, when } from '@/ui/exams';
 import { Icon, type IconName } from '@/ui/icons';
 import { CheckLine } from '@/ui/inputs';
-import { Body, Button, Card, Footer, go, Header, MenuRow, Row, Screen, T, Tile } from '@/ui/kit';
+import { Body, Button, Card, Footer, go, Header, IconButton, MenuRow, Row, Screen, T, Tile } from '@/ui/kit';
 import { c } from '@/ui/theme';
 
 type Summary = {
@@ -16,6 +16,8 @@ type Summary = {
   marks: number;
   durationMinutes: number;
   personal: boolean;
+  /** The person may send it to someone in a chat. */
+  canShare?: boolean;
   owner: boolean;
   staff: boolean;
   startAt: string | null;
@@ -44,7 +46,7 @@ const nth = (n: number) => `${n}${n === 1 ? 'st' : n === 2 ? 'nd' : n === 3 ? 'r
 /** Design 24: Instructions */
 export default function InstructionsScreen() {
   const { id } = useLocalSearchParams<{ id?: string }>();
-  const { data, error, reload } = useLoad<Summary>(id ? `/exams/${id}` : null);
+  const { data, error, viewing, reload } = useLoad<Summary>(id ? `/exams/${id}` : null);
   const [ready, setReady] = useState(false);
   const { busy, error: problem, run } = useAction();
 
@@ -110,7 +112,10 @@ export default function InstructionsScreen() {
 
   return (
     <Screen>
-      <Header title={data?.attemptId ? 'Continue' : 'Before you start'} />
+      <Header
+        title={viewing ? 'Exam' : data?.attemptId ? 'Continue' : 'Before you start'}
+        right={data?.canShare ? <IconButton icon="share" label="Share" onPress={() => go('shareTo', { kind: 'exam', id: data._id, title: data.title })} /> : undefined}
+      />
       <Body gap={16}>
         {!data ? (
           <Waiting error={id ? error : 'Open an exam from My exams.'} retry={reload} />
@@ -173,7 +178,7 @@ export default function InstructionsScreen() {
                 ))}
               </Card>
             ) : null}
-            {data.blocked ? (
+            {viewing ? null : data.blocked ? (
               <Note text={data.blocked} />
             ) : data.attemptId ? null : (
               <CheckLine title="I have read this and I am ready" on={ready} onChange={setReady} />
@@ -195,7 +200,7 @@ export default function InstructionsScreen() {
                     icon="people"
                     bg={c.green}
                     title="Submissions"
-                    note="Who has taken it, and marking"
+                    note={viewing ? 'Who has taken it' : 'Who has taken it, and marking'}
                     onPress={() => go('submissions', { id: data._id })}
                   />
                 ) : null}
@@ -222,7 +227,7 @@ export default function InstructionsScreen() {
           </>
         )}
       </Body>
-      {data && (data.attemptId || !data.blocked) ? (
+      {data && !viewing && (data.attemptId || !data.blocked) ? (
         <Footer>
           <Button
             title={busy ? 'Please wait…' : data.attemptId ? 'Continue exam' : 'Start exam'}

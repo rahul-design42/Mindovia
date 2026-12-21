@@ -179,7 +179,7 @@ export class Library {
     const objective = paper.questions.filter((q) => q.questionType !== 'DESCRIPTIVE');
     const uniform = (pick: (q: any) => number) => (objective.length && objective.every((q) => pick(q) === pick(objective[0])) ? pick(objective[0]) : null);
     return {
-      _id: paper.id, title: paper.title, library: true, added: mine, questions: paper.questions.length, marks: paper.marks, durationMinutes: paper.minutes, extraMinutes: 0,
+      _id: paper.id, title: paper.title, library: true, canShare: true, added: mine, questions: paper.questions.length, marks: paper.marks, durationMinutes: paper.minutes, extraMinutes: 0,
       personal: true, owner: false, staff: false, startAt: null, endAt: null, state: 'open',
       marksEach: uniform((q) => q.marks), negativeEach: uniform((q) => q.negativeMarks), written: paper.questions.length - objective.length,
       // Questions with options or a number, for which no official answer was ever published.

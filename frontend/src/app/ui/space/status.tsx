@@ -203,7 +203,7 @@ export default function InstitutionPageScreen() {
               />
             ) : null}
             <Note bad text={problem || (my.state === 'none' ? my.problem : '')} />
-            {!(my.state === 'member' && my.owner) && user?.globalRole !== 'Institution Admin' ? (
+            {!(my.state === 'member' && my.owner) && !['Institution Admin', 'Platform Admin'].includes(user?.globalRole ?? '') ? (
               <View style={{ alignItems: 'center', gap: 14 }}>
                 {my.state === 'member' && inside ? <Link title="Leave this institution" onPress={() => setLeaving(true)} /> : null}
                 <Link title="Report this institution" onPress={() => go('report', { kind: 'institution', id: id!, name: data!.name })} />

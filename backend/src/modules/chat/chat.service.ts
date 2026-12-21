@@ -3,6 +3,7 @@ import Conversation, { IConversation, IConversationMember } from './models/Conve
 import ChatMessage from './models/ChatMessage';
 import KeptMessage, { KEEP_DAYS } from './models/KeptMessage';
 import { clashes, Links, linksOf } from './links';
+import { refOf, Share, sharedWords } from '../share/share.service';
 import User from '../../models/User';
 import Block from '../../models/Block';
 import Institution from '../../models/Institution';
@@ -32,6 +33,11 @@ import { PushService } from '../../services/push.service';
  * and may block anyone. In a group nobody is blocked; admins remove people instead. A group with a child in it holds only
  * people who may write to that child: whoever no longer may is taken out (`settle`).
  *
+ * A platform admin reaches any adult directly, without a request, and cannot be blocked (`liveBlocks`). Nobody else can
+ * start a chat with one they do not know. The limits around students under 18 hold for platform admins too.
+ *
+ * A message may carry something of the app, such as an exam or homework, for others to copy (`modules/share`).
+ *
  * What is edited or deleted for everyone leaves a copy for 90 days that only a report can open (`KeptMessage`).
  */
 
@@ -40,6 +46,8 @@ const MOST_FILES = 5;
 const MOST_MEMBERS = 256;
 /** Messages someone may send before their request is accepted. */
 const REQUEST_MESSAGES = 3;
+/** Chats and people one thing can be sent to in one go. */
+const MOST_AT_ONCE = 10;
 const EDIT_MINUTES = 15;
 /** How long a person can still delete their own message for everyone. Group admins always can. */
 const UNSEND_HOURS = 24;
@@ -79,7 +87,7 @@ const wordsOf = (m: any): string => {
 };
 /** A message as one line, for the inbox and for reply headers. */
 const preview = (m: any) =>
-    m.deletedAt ? 'This message was deleted' : wordsOf(m) || (m.files?.[0] ? (m.files[0].type.startsWith('image/') ? 'Photo' : m.files[0].name) : '');
+    m.deletedAt ? 'This message was deleted' : wordsOf(m) || (sharedWords(m.shared) || (m.files?.[0] ? (m.files[0].type.startsWith('image/') ? 'Photo' : m.files[0].name) : ''));
 
 const memberOf = (conv: any, userId: unknown): IConversationMember | undefined => conv.members.find((m: any) => same(m.userId, userId));
 const others = (conv: any, userId: unknown) => conv.members.filter((m: any) => !same(m.userId, userId));
@@ -108,8 +116,14 @@ const placesOf = (userId: unknown) => myInstitutionIds(userId);
 /** Everyone who shares an institution with the person. */
 const sharedPeople = async (userId: unknown): Promise<string[]> =>
     (await InstitutionMember.find({ institutionId: { $in: await placesOf(userId) }, status: 'Active', userId: { $ne: userId } }).distinct('userId')).map(String);
+/** Blocks that count. One against a platform admin does not, also when it was made before they became one. */
+const liveBlocks = async (filter: object): Promise<any[]> => {
+    const all: any[] = await Block.find(filter).sort({ createdAt: -1 }).lean();
+    const admins = all.length ? (await User.find({ _id: { $in: all.map((b) => b.blockedUserId) }, globalRole: 'Platform Admin' }).distinct('_id')).map(String) : [];
+    return all.filter((b) => !admins.includes(String(b.blockedUserId)));
+};
 const blocks = async (me: unknown, them: unknown) => {
-    const found = await Block.find({ $or: [{ blockerId: me, blockedUserId: them }, { blockerId: them, blockedUserId: me }] });
+    const found = await liveBlocks({ $or: [{ blockerId: me, blockedUserId: them }, { blockerId: them, blockedUserId: me }] });
     return { byMe: found.some((b: any) => same(b.blockerId, me)), byThem: found.some((b: any) => same(b.blockerId, them)) };
 };
 const pairOf = (a: unknown, b: unknown) => [String(a), String(b)].sort().join(':');
@@ -126,7 +140,8 @@ const messagesOut = async (list: any[]) => {
         return {
             _id: m._id, conversationId: m.conversationId, seq: m.seq, senderId: m.senderId, senderName: nameOf(m.senderId),
             senderAvatar: people.find((p: any) => same(p._id, m.senderId))?.avatar ?? '',
-            kind: m.kind, text: wordsOf(m), files: m.deletedAt ? [] : m.files.map(fileOut), deleted: !!m.deletedAt, edited: !!m.editedAt,
+            kind: m.kind, text: wordsOf(m), files: m.deletedAt ? [] : m.files.map(fileOut),
+            shared: !m.deletedAt && m.shared?.itemId ? { kind: m.shared.kind, title: m.shared.title, line: m.shared.line ?? '' } : null, deleted: !!m.deletedAt, edited: !!m.editedAt,
             replyTo: reply ? { _id: reply._id, senderId: reply.senderId, senderName: nameOf(reply.senderId), text: preview(reply) } : null,
             clientId: m.clientId ?? null, at: m.createdAt
         };
@@ -136,11 +151,11 @@ const tell = (conv: any, event: string, payload: object, alsoTo: unknown[] = [])
 const changed = (conv: any, alsoTo: unknown[] = []) => tell(conv, 'chat:conversation', {}, alsoTo);
 
 /** Adds a message under the next number of its chat. */
-const append = async (convId: unknown, senderId: unknown, fields: { kind?: 'text' | 'system'; text?: string; files?: unknown[]; replyTo?: unknown; clientId?: string }) => {
+const append = async (convId: unknown, senderId: unknown, fields: { kind?: 'text' | 'system'; text?: string; files?: unknown[]; shared?: unknown; replyTo?: unknown; clientId?: string }) => {
     const conv: any = await Conversation.findByIdAndUpdate(convId, { $inc: { seq: 1 }, $set: { lastAt: new Date() } }, { new: true });
     const message = await ChatMessage.create({
         conversationId: convId, seq: conv.seq, senderId, kind: fields.kind ?? 'text', body: fields.text ? encryptText(fields.text) : null,
-        files: fields.files ?? [], replyTo: fields.replyTo, clientId: fields.clientId
+        files: fields.files ?? [], shared: fields.shared, replyTo: fields.replyTo, clientId: fields.clientId
     });
     // The sender has, of course, received and read their own message.
     await setMember(convId, senderId, { deliveredSeq: conv.seq, readSeq: conv.seq });
@@ -174,7 +189,7 @@ const keep = async (conv: any, list: any[], why: 'edited' | 'deleted' | 'chat re
     if (said.length) {
         await KeptMessage.insertMany(said.map((m) => ({
             messageId: m._id, conversationId: conv._id, senderId: m.senderId, to: ids(conv).filter((id: string) => !same(id, m.senderId)), why,
-            body: m.body, files: why === 'edited' ? [] : m.files, sentAt: m.createdAt
+            body: m.body, files: why === 'edited' ? [] : m.files, shared: why === 'edited' ? undefined : m.shared, sentAt: m.createdAt
         })));
     }
 };
@@ -183,6 +198,7 @@ export const purgeKeptMessages = async (now = new Date()) => {
     const old: any[] = await KeptMessage.find({ keptAt: { $lt: new Date(now.getTime() - KEEP_DAYS * 86400_000) } }).limit(5000);
     for (const m of old) for (const f of m.files) await deleteFileByUrl(f.url);
     await KeptMessage.deleteMany({ _id: { $in: old.map((m) => m._id) } });
+    await Share.drop(old.map((m) => m.shared?.itemId));
     return old.length;
 };
 
@@ -203,7 +219,8 @@ export const forgetPerson = async (userId: unknown) => {
         const some: any[] = await ChatMessage.find({ senderId: userId, kind: 'text', deletedAt: null }).limit(500);
         if (!some.length) break;
         for (const m of some) for (const f of m.files) if (!kept.has(f.url)) await deleteFileByUrl(f.url);
-        await ChatMessage.updateMany({ _id: { $in: some.map((m) => m._id) } }, { $set: { deletedAt: new Date(), body: null, files: [] } });
+        await ChatMessage.updateMany({ _id: { $in: some.map((m) => m._id) } }, { $set: { deletedAt: new Date(), body: null, files: [] }, $unset: { shared: 1 } });
+        await Share.drop(some.map((m) => m.shared?.itemId));
     }
     // A chat nobody is left to read goes whole.
     for (const conv of (await Conversation.find({ kind: 'direct', 'members.userId': userId })) as any[]) {
@@ -287,7 +304,7 @@ const addable = async (userId: string, wanted: unknown[]) => {
     const shared = await sharedPeople(userId);
     const chats = await Conversation.find({ kind: 'direct', status: 'open', 'members.userId': userId }).select('members');
     const known = new Set([...shared, ...chats.flatMap((c: any) => ids(c))]);
-    const blocked = await Block.find({ $or: [{ blockerId: userId }, { blockedUserId: userId }] });
+    const blocked = await liveBlocks({ $or: [{ blockerId: userId }, { blockedUserId: userId }] });
     const barred = new Set(blocked.flatMap((b: any) => [String(b.blockerId), String(b.blockedUserId)]));
     const people = await User.find({ _id: { $in: list }, ...usable }).select('_id');
     const ok = people.map((p: any) => String(p._id)).filter((id) => known.has(id) && !barred.has(id));
@@ -334,7 +351,7 @@ export const ChatService = {
         const people = await peopleBy({ _id: { $in: [...convs.flatMap((c) => (c.kind === 'direct' ? ids(c) : [])), ...lasts.map((m: any) => m.senderId)] } });
         const find = (id: unknown) => people.find((p: any) => same(p._id, id));
         const links = await linksOf([userId, ...convs.flatMap((c) => (c.kind === 'direct' ? ids(c) : []))]);
-        const refused = (await Block.find({ blockerId: userId }).select('blockedUserId')).map((b: any) => String(b.blockedUserId));
+        const refused = (await liveBlocks({ blockerId: userId })).map((b: any) => String(b.blockedUserId));
         const items = convs.map((c) => {
             const me = memberOf(c, userId)!;
             const last: any = lasts.find((m: any) => same(m.conversationId, c._id));
@@ -399,7 +416,7 @@ export const ChatService = {
                 : [],
             myRole: me.role, muted: muted(me), mutedUntil: muted(me) ? me.mutedUntil : null,
             request: conv.status === 'request' ? (same(conv.requestedBy, userId) ? 'out' : 'in') : null,
-            blockedByMe: b.byMe, send,
+            blockedByMe: b.byMe, canBlock: !!other && other.globalRole !== 'Platform Admin', send,
             seq: conv.seq, floorSeq: me.floorSeq,
             // Where everyone else has got to, for the ticks.
             receipts: others(conv, userId).map((m: any) => ({ userId: m.userId, deliveredSeq: m.deliveredSeq, readSeq: m.readSeq }))
@@ -422,14 +439,16 @@ export const ChatService = {
         return { messages: await messagesOut(forward ? page : page.reverse()), more };
     },
 
-    async send(id: unknown, userId: string, body: { text?: unknown; replyTo?: unknown; clientId?: unknown }, uploaded: Express.Multer.File[] = []) {
+    async send(id: unknown, userId: string, body: { text?: unknown; replyTo?: unknown; clientId?: unknown; share?: any }, uploaded: Express.Multer.File[] = [], frozen?: any) {
         const { conv, me } = await load(id, userId, true);
         await maySend(conv, userId);
+        const shares = !!frozen || (!!body.share && typeof body.share === 'object');
         if (uploaded.length && conv.status === 'request') throw new ApiError(400, 'You can send files once they accept');
+        if (shares && conv.status === 'request') throw new ApiError(400, 'You can share with them once they accept');
         const text = String(body.text ?? '').trim();
         if (text.length > MAX_TEXT) throw new ApiError(400, 'That message is too long');
         if (uploaded.length > MOST_FILES) throw new ApiError(400, `At most ${MOST_FILES} files in one message`);
-        if (!text && !uploaded.length) throw new ApiError(400, 'Write a message');
+        if (!text && !uploaded.length && !shares) throw new ApiError(400, 'Write a message');
         const clientId = typeof body.clientId === 'string' && body.clientId.length <= 64 ? body.clientId : undefined;
         if (clientId) {
             // The same message arriving twice (a retry after a lost answer) is the same message.
@@ -442,8 +461,50 @@ export const ChatService = {
             if (!target) throw new ApiError(400, 'The message you are answering is gone');
             replyTo = target._id;
         }
-        const { message } = await append(conv._id, userId, { text, files: uploaded.map((f) => storedFile(f)), replyTo, clientId });
-        return message;
+        const item = frozen ?? (shares ? await Share.freeze(userId, body.share) : null);
+        try {
+            const { message } = await append(conv._id, userId, { text, files: uploaded.map((f) => storedFile(f)), shared: item ? refOf(item) : undefined, replyTo, clientId });
+            return message;
+        } catch (e) {
+            // Not sent, so nothing points to the copy. One made for several chats is dropped by `share`.
+            if (item && !frozen) await Share.drop([item._id]);
+            throw e;
+        }
+    },
+
+    /** Sends one thing to several chats and people at once. Tells who did not get it, and why; if nobody did, that is an error. */
+    async share(userId: string, body: { kind?: unknown; id?: unknown; text?: unknown; conversationIds?: unknown; userIds?: unknown; clientId?: unknown }) {
+        const list = (v: unknown) => [...new Set((Array.isArray(v) ? v : []).map(String))].filter(valid);
+        const chats = list(body.conversationIds), people = list(body.userIds);
+        if (!chats.length && !people.length) throw new ApiError(400, 'Choose who to send it to');
+        if (chats.length + people.length > MOST_AT_ONCE) throw new ApiError(400, `At most ${MOST_AT_ONCE} chats at once`);
+        const item: any = await Share.freeze(userId, body);
+        const sent: string[] = [];
+        const failed: { id: string; why: string }[] = [];
+        for (const [id, person] of [...chats.map((c) => [c, false] as const), ...people.map((p) => [p, true] as const)]) {
+            try {
+                const to = person ? String((await this.startDirect(userId, id))._id) : id;
+                // The same person chosen as a chat and by name gets it once.
+                if (sent.includes(to)) continue;
+                await this.send(to, userId, { text: body.text, clientId: body.clientId }, [], item);
+                sent.push(to);
+            } catch (e: any) {
+                if (!(e instanceof ApiError)) console.error('Not shared:', e?.message);
+                failed.push({ id, why: e instanceof ApiError ? e.message : 'Something went wrong' });
+            }
+        }
+        // Nobody got it, or a retry found the messages already there with a copy of their own.
+        await Share.drop([item._id]);
+        if (!sent.length) throw new ApiError(400, failed[0].why);
+        return { sent, failed };
+    },
+    /** What a message shares, for someone who can read the message now. */
+    async sharedIn(messageId: unknown, userId: string) {
+        const m: any = valid(messageId) ? await ChatMessage.findById(messageId) : null;
+        if (!m || m.deletedAt || !m.shared?.itemId || m.hiddenFor.some((h: unknown) => same(h, userId))) throw new ApiError(404, 'This is no longer available');
+        const { me } = await load(m.conversationId, userId, true);
+        if (m.seq <= me.floorSeq) throw new ApiError(404, 'This is no longer available');
+        return m.shared;
     },
 
     /** The person has seen the chat up to this message. */
@@ -496,7 +557,7 @@ export const ChatService = {
         if (Date.now() - m.createdAt.getTime() > EDIT_MINUTES * 60_000) throw new ApiError(400, `A message can be changed for ${EDIT_MINUTES} minutes`);
         await maySend(conv, userId);
         const text = String(rawText ?? '').trim();
-        if (!text && !m.files.length) throw new ApiError(400, 'Write a message');
+        if (!text && !m.files.length && !m.shared?.itemId) throw new ApiError(400, 'Write a message');
         if (text.length > MAX_TEXT) throw new ApiError(400, 'That message is too long');
         await keep(conv, [m], 'edited');
         m.body = text ? encryptText(text) : null;
@@ -527,6 +588,7 @@ export const ChatService = {
             m.deletedAt = new Date();
             m.body = null;
             m.files = [];
+            m.shared = undefined;
             await m.save();
         }
         const [out] = await messagesOut([m]);
@@ -542,8 +604,11 @@ export const ChatService = {
         if (conv) await keep(conv, [m], 'deleted');
         m.deletedAt = new Date();
         m.body = null;
+        const itemId = m.shared?.itemId;
         m.files = [];
+        m.shared = undefined;
         await m.save();
+        await Share.drop([itemId]);
         if (conv) tell(conv, 'chat:update', { message: (await messagesOut([m]))[0] });
     },
 
@@ -555,8 +620,15 @@ export const ChatService = {
         const pair = pairOf(userId, otherId);
         const existing: any = await Conversation.findOne({ pair });
         const links = await linksOf([userId, otherId]);
-        const known = links.linked(userId, otherId);
+        // Admins write to anyone; to write to one of them first, a person has to know them.
+        const known = links.linked(userId, otherId) && (links.admin(userId) || !links.admin(otherId) || links.shares(userId, otherId));
         const withChild = links.child(userId) || links.child(otherId);
+        // An admin's request from before they were one needs no answer any more.
+        if (existing?.status === 'request' && same(existing.requestedBy, userId) && links.admin(userId) && known) {
+            Object.assign(existing, { status: 'open', accepted: true, requestedBy: undefined });
+            await existing.save();
+            changed(existing);
+        }
         // A chat there already is can always be read again. Two adults who have parted may ask anew to go on with it.
         if (existing && (known || withChild || existing.status === 'request' || existing.accepted)) return { _id: existing._id };
         if ((await blocks(userId, otherId)).byThem) throw new ApiError(403, 'You cannot message this person');
@@ -738,7 +810,7 @@ export const ChatService = {
         const everyone = await sharedPeople(userId);
         const links = await linksOf([userId, ...everyone]);
         const shared = everyone.filter((id) => links.linked(userId, id));
-        const barred = (await Block.find({ blockedUserId: userId }).distinct('blockerId')).map(String);
+        const barred = (await liveBlocks({ blockedUserId: userId })).map((b) => String(b.blockerId));
         // Found by name as it is shown, which for an institution's account is the institution's name.
         const all = await peopleBy({ _id: { $in: shared.filter((id) => !barred.includes(id)) }, ...usable });
         const near = all
@@ -747,11 +819,12 @@ export const ChatService = {
             .slice(0, 60);
         // Outside one's institutions a person is found only by their whole username, and only if they take requests.
         // Children are not found, and find nobody.
+        const admin = links.admin(userId);
         const far = q.length >= 3 && !links.child(userId)
             ? await dress(
                 (await User.find({
                     _id: { $nin: [...everyone, ...barred, userId] }, ...usable, username: q.toLowerCase(),
-                    globalRole: { $ne: 'Platform Admin' }, 'privacySettings.messageMe': { $ne: 'Contacts' }
+                    globalRole: { $ne: 'Platform Admin' }, ...(admin ? {} : { 'privacySettings.messageMe': { $ne: 'Contacts' } })
                 }).select(`${PERSON} birthDate`).lean()).filter((u: any) => !isChild(u))
             )
             : [];
@@ -759,12 +832,13 @@ export const ChatService = {
     },
 
     async blocked(userId: string) {
-        const list = await Block.find({ blockerId: userId }).sort({ createdAt: -1 });
+        const list = await liveBlocks({ blockerId: userId });
         const people = await peopleBy({ _id: { $in: list.map((b: any) => b.blockedUserId) } });
         return list.map((b: any) => person(people.find((p: any) => same(p._id, b.blockedUserId)))).filter(Boolean);
     },
     async block(userId: string, otherId: unknown, on: boolean) {
         if (!valid(otherId) || same(otherId, userId)) throw new ApiError(400, 'Choose a person');
+        if (on && (await User.exists({ _id: otherId, globalRole: 'Platform Admin' }))) throw new ApiError(403, 'Mindovia’s admins cannot be blocked');
         if (on) await Block.updateOne({ blockerId: userId, blockedUserId: otherId }, { $setOnInsert: { blockerId: userId, blockedUserId: otherId } }, { upsert: true });
         else await Block.deleteOne({ blockerId: userId, blockedUserId: otherId });
         const conv = await Conversation.findOne({ pair: pairOf(userId, otherId) });

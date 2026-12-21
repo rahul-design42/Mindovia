@@ -18,6 +18,7 @@ import { Library } from '../modules/library/library.service';
 import { AttendanceService } from '../services/attendance.service';
 import { FeesService } from '../services/fees.service';
 import { forgetPerson } from '../modules/chat/chat.service';
+import { Share } from '../modules/share/share.service';
 import { forgetHandedIn } from '../controllers/teaching.controller';
 import EducatorProfile from '../models/EducatorProfile';
 import Institution from '../models/Institution';
@@ -61,6 +62,7 @@ export const runPermanentDeletionJob = async () => {
         // What they wrote and sent in chats, and the homework they handed in, with the files.
         await forgetPerson(user._id);
         await forgetHandedIn(user._id);
+        await Share.forget(user._id);
         await AttendanceService.forget(user._id);
         await FeesService.forget(user._id);
         // Their private exams and drafts. Exams given to an institution stay with it.

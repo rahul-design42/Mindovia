@@ -14,7 +14,7 @@ export function useOverview(space?: Space | null) {
   const latest = notices.data?.[0];
   const next = upcoming(events.data ?? []).slice(0, 3);
   if (!space) return null;
-  const code = space.studentJoinCode && !can(space).holds('settings');
+  const code = !space.viewing && space.studentJoinCode && !can(space).holds('settings');
   const asking = (!notices.data && !notices.error) || (!events.data && !events.error);
   if (!asking && !code && !latest && !next.length) return null;
   return (

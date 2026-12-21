@@ -12,20 +12,22 @@ import { c } from './theme';
 /* ---------- loading and saving ---------- */
 
 function useLoader<D>(path: string | null) {
-  const [state, setState] = useState<{ path?: string | null; data?: D; error?: string }>({});
+  const [state, setState] = useState<{ path?: string | null; data?: D; error?: string; viewing?: boolean }>({});
   const latest = useRef(0);
   const reload = useCallback(async () => {
     const mine = ++latest.current;
     if (!path) return;
     try {
       const res = await api.get(path);
-      if (mine === latest.current) setState({ path, data: res.data.data });
+      if (mine === latest.current) setState({ path, data: res.data.data, viewing: res.data.viewing === true });
     } catch (e) {
       // Keep what is on screen if a refresh fails.
-      if (mine === latest.current) setState((s) => ({ path, data: s.path === path ? s.data : undefined, error: errorText(e) }));
+      if (mine === latest.current) setState((s) => ({ path, data: s.path === path ? s.data : undefined, viewing: s.path === path && s.viewing, error: errorText(e) }));
     }
   }, [path]);
-  return { data: state.path === path ? state.data : undefined, error: state.path === path ? state.error : undefined, reload };
+  const now = state.path === path;
+  // viewing: a platform admin looks at somebody else's space. Nothing on the screen can be changed.
+  return { data: now ? state.data : undefined, error: now ? state.error : undefined, viewing: now && !!state.viewing, reload };
 }
 /** Loads from our server each time the screen is opened. Pass null to load nothing. */
 export function useLoad<D>(path: string | null) {
@@ -169,6 +171,7 @@ export type Institution = {
   reviewNote?: string;
   studentJoinCode?: string;
   teacherJoinCode?: string;
+  joinCodeStatus?: string;
   settings?: { studentJoining?: string; teachersCanInvite?: boolean; visibility?: string; showClasses?: boolean; childChat?: boolean };
   myRole?: string | null;
   /** What the person may do here: keys from the server's list of permissions. */

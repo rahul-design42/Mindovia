@@ -40,7 +40,7 @@ const WAYS = ['closed', 'code', 'open'] as const;
 /** Design 35: a class. Its teacher or an admin names it, lists its subjects, chooses its students and, for an admin, its teacher. */
 export default function ClassScreen() {
   const { id } = useLocalSearchParams<{ id?: string }>();
-  const { data, error, reload } = useLoad<ClassData>(id ? `/classes/${id}` : null);
+  const { data, error, viewing, reload } = useLoad<ClassData>(id ? `/classes/${id}` : null);
   // 'new' or a subject's id while a subject is being added or changed.
   const [mode, setMode] = useState<'view' | 'details' | 'students' | { subject: string }>('view');
   const view = () => setMode('view');
@@ -88,7 +88,7 @@ export default function ClassScreen() {
             right={data.manages ? <IconButton icon="pencil" label="Edit class" onPress={() => setMode('details')} /> : undefined}
           />
           <Body>
-            {data.manages && data.joining === 'code' ? (
+            {(data.manages || viewing) && data.joining === 'code' ? (
               <Card bg={c.yellow} lift={5} gap={4}>
                 <T size={14} lh={18} w={600}>
                   Class code
@@ -107,7 +107,7 @@ export default function ClassScreen() {
                     }}
                   />
                 </Row>
-                <Link title="Make a new code" onPress={newCode} style={{ alignSelf: 'flex-start' }} />
+                {viewing ? null : <Link title="Make a new code" onPress={newCode} style={{ alignSelf: 'flex-start' }} />}
               </Card>
             ) : null}
             <Note bad text={act.error} />

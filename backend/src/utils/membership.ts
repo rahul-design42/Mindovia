@@ -2,6 +2,7 @@ import mongoose from 'mongoose';
 import Institution from '../models/Institution';
 import InstitutionMember from '../models/InstitutionMember';
 import ApiError from './ApiError';
+import { onlyLooking, viewerIn } from './viewer';
 
 export const ADMINS = ['Owner', 'Institution Admin'];
 export const STAFF = [...ADMINS, 'Teacher'];
@@ -65,14 +66,20 @@ const shutFor = (status: string) => new ApiError(403, status === 'Suspended' ? '
 export const mustBeOpen = async (institutionId: unknown) => {
   const found: any = await Institution.findById(institutionId).select('status');
   if (!found) throw new ApiError(404, 'Institution not found');
-  if (SHUT.includes(found.status)) throw shutFor(found.status);
+  if (SHUT.includes(found.status) && !onlyLooking()) throw shutFor(found.status);
+};
+
+/** A person's active membership. A platform admin who is reading gets one that sees everything (see `viewer.ts`). */
+export const activeMember = async (institutionId: unknown, userId: unknown): Promise<any> => {
+  const member = await InstitutionMember.findOne({ institutionId, userId, status: 'Active' });
+  return member && ADMINS.includes(member.role) ? member : viewerIn(institutionId, userId) ?? member;
 };
 
 /** The caller's active membership in an institution that is not suspended or closed, or a 403. Pass roles to allow only some members. */
 export const requireMember = async (institutionId: unknown, userId: string, roles?: string[]) => {
   const id = String(institutionId || '');
   if (!mongoose.isValidObjectId(id)) throw new ApiError(400, 'Choose an institution');
-  const member = await InstitutionMember.findOne({ institutionId: id, userId, status: 'Active' });
+  const member = await activeMember(id, userId);
   if (!member) throw new ApiError(403, 'Only members can do this');
   if (roles && !roles.includes(member.role)) throw new ApiError(403, 'Your role here does not allow this');
   await mustBeOpen(member.institutionId);
@@ -90,7 +97,7 @@ export const memberWith = async (institutionId: unknown, userId: string, permiss
   if (open && institution.status !== 'Active') throw new ApiError(403, 'This institution is not open yet');
   const permissions = permissionsOf(institution, member);
   if (permission && !permissions.includes(permission)) throw new ApiError(403, 'Your role here does not allow this');
-  return { member, institution, permissions, can: (p: string) => permissions.includes(p) };
+  return { member, institution, permissions, viewer: !!member.viewer, can: (p: string) => permissions.includes(p) };
 };
 
 /** The institutions a person is in that can be used now. */

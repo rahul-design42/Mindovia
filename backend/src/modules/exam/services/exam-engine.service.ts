@@ -12,9 +12,11 @@ import Institution from '../../../models/Institution';
 import InstitutionMember from '../../../models/InstitutionMember';
 import User from '../../../models/User';
 import ApiError from '../../../utils/ApiError';
-import { mustBeOpen, permissionsOf } from '../../../utils/membership';
+import { activeMember, mustBeOpen, permissionsOf } from '../../../utils/membership';
+import { onlyLooking } from '../../../utils/viewer';
 import { NotifyService } from '../../../services/notify.service';
-import { deleteFileByUrl, pictureOut, storedFile } from '../../../utils/cloudinary';
+import { pictureOut, storedFile } from '../../../utils/cloudinary';
+import { dropFiles } from '../../../utils/files';
 import { answerKeys, arrange, isRight, KEYS, optionKeys, outcome, readNumber } from '../marking';
 import { standingOf } from './standings';
 import type { ReadPaper } from '../import/paper-reader';
@@ -62,8 +64,7 @@ const keyFrom = (question: any, given: unknown) => {
 };
 /* ---------- who may do what ---------- */
 
-const membership = (institutionId: Id, userId: Id) =>
-  InstitutionMember.findOne({ institutionId, userId, status: 'Active' }).select('role roleId status');
+const membership = (institutionId: Id, userId: Id) => activeMember(institutionId, userId);
 
 /** The owner, or an admin of the institution the exam was published to. */
 const isStaff = async (exam: any, userId: Id) => {
@@ -202,13 +203,6 @@ const recount = async (examId: Id) => {
 /** Pictures just sent with a question, by the name of the place they are for. */
 export type Sent = Record<string, Express.Multer.File[] | undefined>;
 const urlsOf = (...files: any[]): string[] => files.flatMap((f) => (f?.url ? [f.url] : []));
-/** Removes pictures that no question or passage uses any more. A copied exam shares them with the first. */
-const dropPictures = async (urls: string[]) => {
-  for (const url of new Set(urls)) {
-    if (!(await Question.exists({ files: url })) && !(await Passage.exists({ files: url }))) await deleteFileByUrl(url);
-  }
-};
-
 /**
  * A question as the editor sends it, checked. `had` is the question being changed.
  * A picture is 'new' (it came with this request, under `place`), 'keep' or, for an option, the letter it had before.
@@ -273,7 +267,7 @@ const savePassage = async (examId: Id, given: any, sent: Sent) => {
   const before = urlsOf(had.image);
   had.set(fields);
   await had.save();
-  await dropPictures(before);
+  await dropFiles(before);
   return had._id;
 };
 /** Passages nothing is about any more. */
@@ -282,7 +276,31 @@ const dropPassages = async (examId: Id) => {
   const gone = await Passage.find({ examId, _id: { $nin: used } });
   if (!gone.length) return;
   await Passage.deleteMany({ _id: { $in: gone.map((p: any) => p._id) } });
-  await dropPictures(gone.flatMap((p: any) => urlsOf(p.image)));
+  await dropFiles(gone.flatMap((p: any) => urlsOf(p.image)));
+};
+
+/** What a question is, apart from the exam it stands in. */
+const OF_A_QUESTION = [
+  'questionType', 'questionText', 'options', 'image', 'optionImages', 'files', 'partial', 'correctAnswer', 'alsoAccepted', 'wordLimit', 'marks', 'negativeMarks',
+  'explanation', 'modelAnswer', 'evaluationType', 'subject', 'topic', 'doubts'
+];
+export type Pack = { durationMinutes: number; passages: { text: string; image?: any; files?: string[] }[]; sections: { title: string; questions: any[] }[] };
+/** Everything in an exam, free of the database. `sound`: without the questions found faulty after publishing. */
+const packOf = async (exam: any, sound = false): Promise<Pack> => {
+  const { sections, questions } = await paperOf(exam._id);
+  const passages: any[] = await Passage.find({ examId: exam._id }).sort({ createdAt: 1 }).lean();
+  return {
+    durationMinutes: exam.durationMinutes,
+    passages: passages.map((p) => ({ text: p.text, image: p.image, files: p.files })),
+    sections: sections.map((s: any) => ({
+      title: s.title,
+      questions: questions.filter((q: any) => same(q.sectionId, s._id) && !(sound && q.cancelled)).map((q: any) => {
+        const o = q.toObject();
+        const at = passages.findIndex((p) => same(p._id, q.passageId));
+        return { ...Object.fromEntries(OF_A_QUESTION.filter((k) => o[k] !== undefined).map((k) => [k, o[k]])), ...(at >= 0 ? { passage: at } : {}) };
+      })
+    }))
+  };
 };
 
 export class ExamEngine {
@@ -370,7 +388,7 @@ export class ExamEngine {
     const pictures = await Question.distinct('files', { examId: exam._id, sectionId: gone._id });
     await Question.deleteMany({ examId: exam._id, sectionId: gone._id });
     await dropPassages(exam._id);
-    await dropPictures(pictures);
+    await dropFiles(pictures);
     await recount(exam._id);
   }
 
@@ -425,7 +443,7 @@ export class ExamEngine {
     question.set({ ...data, passageId, doubts: undefined });
     await question.save();
     await dropPassages(exam._id);
-    await dropPictures(before);
+    await dropFiles(before);
     await recount(exam._id);
     return fullQuestion(question);
   }
@@ -486,7 +504,7 @@ export class ExamEngine {
     if (!gone) throw new ApiError(404, 'Question not found');
     await QuestionRecord.deleteMany({ questionId: gone._id });
     await dropPassages(exam._id);
-    await dropPictures(gone.files ?? []);
+    await dropFiles(gone.files ?? []);
     await recount(exam._id);
   }
 
@@ -568,29 +586,71 @@ export class ExamEngine {
   /** A private draft with the same sections and questions. */
   static async copy(examId: unknown, userId: Id) {
     const from = await ownedExam(examId, userId);
-    const { sections, questions } = await paperOf(from._id);
-    const exam = await Exam.create({
-      title: `${from.title} (copy)`.slice(0, 150), ownerId: userId, status: 'draft', visibility: 'private',
-      examCategory: 'PERSONAL', durationMinutes: from.durationMinutes
+    return ExamEngine.unpack({ title: `${from.title} (copy)`.slice(0, 150), pack: await packOf(from) }, userId);
+  }
+
+  /**
+   * An exam as it is sent to somebody in a chat, right answers included. The owner may send theirs, and in an institution
+   * also whoever runs the exam, and a student who has taken it. One given to an institution can be sent only when its
+   * answers are open to all: anything earlier would hand them out before the exam.
+   */
+  static async shareable(examId: unknown, userId: Id) {
+    const exam: any = await Exam.findById(oid(examId));
+    if (!exam) throw new ApiError(404, 'Exam not found');
+    const owner = same(exam.ownerId, userId);
+    if (exam.blocked) throw new ApiError(owner ? 403 : 404, owner ? 'Mindovia removed this exam' : 'Exam not found');
+    if (exam.status === 'published' && exam.visibility === 'institution') {
+      if (!owner && !(await isStaff(exam, userId))) {
+        if (!(await membership(exam.institutionId, userId))) throw new ApiError(404, 'Exam not found');
+        const taken: any = await ExamAttempt.findOne({ examId: exam._id, userId, submitted: true, ...COUNTS }).select('_id');
+        if (!taken) throw new ApiError(403, 'Take this exam before you share it');
+        if (!(await ExamEngine.forReading(taken._id, userId)).visible) throw new ApiError(403, 'You can share this exam once its results are out');
+      }
+      await mustBeOpen(exam.institutionId);
+      if (!(await examOver(exam))) throw new ApiError(403, 'You can share this exam once it is over for everyone');
+    } else if (!owner) throw new ApiError(404, 'Exam not found');
+    return exam;
+  }
+
+  static async forSharing(examId: unknown, userId: Id) {
+    const exam = await ExamEngine.shareable(examId, userId);
+    const pack = await packOf(exam, true);
+    const all = pack.sections.flatMap((s) => s.questions);
+    if (!all.length) throw new ApiError(400, 'There are no questions in this exam yet');
+    return {
+      title: exam.title as string, pack, questions: all.length, marks: round2(all.reduce((n: number, q: any) => n + (q.marks ?? 0), 0)),
+      files: [...new Set<string>([...all, ...pack.passages].flatMap((x: any) => x.files ?? []))]
+    };
+  }
+
+  /**
+   * A private exam of the person's own made from a packed one. `sharedFrom`: it came in a chat, and can be taken at once
+   * if every question has its answer; asked for again, the same exam is given.
+   */
+  static async unpack({ title, pack }: { title: string; pack: Pack }, userId: Id, sharedFrom?: Id) {
+    const ready = !!sharedFrom && !pack.sections.some((s) => s.questions.some(unfinished));
+    // A draft until everything is in it.
+    const exam: any = await Exam.create({
+      title, ownerId: userId, status: 'draft', visibility: 'private', examCategory: 'PERSONAL', durationMinutes: pack.durationMinutes, sharedFrom
     });
-    const passages = new Map<string, Id>();
-    for (const p of (await Passage.find({ examId: from._id }).sort({ createdAt: 1 })) as any[]) {
-      passages.set(String(p._id), (await Passage.create({ examId: exam._id, text: p.text, image: p.image, files: p.files }))._id);
-    }
-    for (const [order, s] of sections.entries()) {
-      const section = await Section.create({ examId: exam._id, title: (s as any).title, order });
-      const mine = questions.filter((q: any) => same(q.sectionId, (s as any)._id));
-      if (mine.length) {
-        await Question.insertMany(mine.map((q: any, i: number) => ({
-          examId: exam._id, sectionId: section._id, order: i, status: 'draft', questionType: q.questionType, questionText: q.questionText,
-          options: q.options, image: q.image, optionImages: q.optionImages, files: q.files, partial: q.partial, passageId: passages.get(String(q.passageId)),
-          correctAnswer: q.correctAnswer, alsoAccepted: q.alsoAccepted, wordLimit: q.wordLimit, marks: q.marks, negativeMarks: q.negativeMarks,
-          explanation: q.explanation, modelAnswer: q.modelAnswer, evaluationType: q.evaluationType, subject: q.subject, topic: q.topic, doubts: q.doubts
+    try {
+      const passages: Id[] = [];
+      for (const p of pack.passages) passages.push((await Passage.create({ ...p, examId: exam._id }))._id);
+      for (const [order, s] of pack.sections.entries()) {
+        const section = await Section.create({ examId: exam._id, title: s.title, order });
+        if (!s.questions.length) continue;
+        await Question.insertMany(s.questions.map(({ passage, doubts, ...q }: any, i: number) => ({
+          ...q, examId: exam._id, sectionId: section._id, order: i, status: 'draft', passageId: passage === undefined ? undefined : passages[passage],
+          doubts: ready ? undefined : doubts
         })));
       }
+      await recount(exam._id);
+      if (ready) await Exam.updateOne({ _id: exam._id }, { status: 'published', publishSettings: { resultVisibility: 'IMMEDIATE' } });
+    } catch (e) {
+      await ExamEngine.remove(exam._id, userId);
+      throw e;
     }
-    await recount(exam._id);
-    return { _id: exam._id };
+    return { _id: exam._id, status: ready ? 'published' : 'draft' };
   }
 
   static async remove(examId: unknown, userId: Id) {
@@ -609,7 +669,7 @@ export class ExamEngine {
       Section.deleteMany({ examId: exam._id }), Passage.deleteMany({ examId: exam._id }), ExamAllowance.deleteMany({ examId: exam._id }),
       Exam.deleteOne({ _id: exam._id })
     ]);
-    await dropPictures(pictures);
+    await dropFiles(pictures);
   }
 
   /* ---------- lists ---------- */
@@ -677,6 +737,7 @@ export class ExamEngine {
     const uniform = (pick: (q: any) => number) => (objective.length && objective.every((q: any) => pick(q) === pick(objective[0])) ? pick(objective[0]) : null);
     return {
       _id: exam._id, title: exam.title, questions: questions.length, marks: exam.totalMarks, durationMinutes: exam.durationMinutes + extra, extraMinutes: extra,
+      canShare: !onlyLooking() && (await ExamEngine.shareable(exam._id, userId).then(() => true, () => false)),
       personal, owner: same(exam.ownerId, userId), staff: await isStaff(exam, userId), ...w,
       // Filled only when every objective question is marked the same way.
       marksEach: uniform((q) => q.marks ?? 0), negativeEach: uniform((q) => q.negativeMarks ?? 0),
@@ -999,7 +1060,7 @@ export class ExamEngine {
       best: all.length > 1 && result.totalScore === best,
       // In private practice the person marks their own written answers.
       endedForLeaving: !!attempt.endedForLeaving,
-      canMark: result.pendingEvaluation > 0 && (personal ? own : staff),
+      canMark: result.pendingEvaluation > 0 && !onlyLooking() && (personal ? own : staff),
       canRetry: personal && own,
       // The right answers wait until nobody can still be taking the exam.
       // Where they stand among everyone who took it, once it is over and every answer is marked.

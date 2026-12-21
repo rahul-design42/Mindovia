@@ -33,9 +33,9 @@ export const createAnnouncement = asyncHandler(async (req: Request, res: Respons
 });
 
 export const getAnnouncements = asyncHandler(async (req: Request, res: Response) => {
-    const { member, can } = await memberWith(req.query.institutionId, req.user.id);
+    const { member, can, viewer } = await memberWith(req.query.institutionId, req.user.id);
     const list = await Announcement.find({ institutionId: member.institutionId }).populate('authorId', 'displayName avatar').sort({ createdAt: -1 }).limit(100);
-    res.status(200).json(new ApiResponse(200, list.map((a: any) => view(a, req.user.id, can('notices.manage'))), 'Notices fetched'));
+    res.status(200).json(new ApiResponse(200, list.map((a: any) => view(a, req.user.id, can('notices.manage') && !viewer)), 'Notices fetched'));
 });
 
 /** The person who posted a notice, or an admin, can take it down. */

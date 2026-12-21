@@ -35,6 +35,7 @@ const reasonOf = (v: unknown) => {
 };
 const real = { emailVerified: true, deletionStatus: 'Active' };
 const ROLES = ['Student', 'Teacher', 'Institution Admin', 'Platform Admin'];
+const SOLO = 'Solo teacher';
 const INSTITUTION_STATES = ['Active', 'Pending Approval', 'Suspended', 'Rejected'];
 const mail = (to: string | undefined, subject: string, text: string) => {
     if (to) sendMail(to, subject, text).catch(() => {});
@@ -88,7 +89,7 @@ export const AdminService = {
 
     async users(query: { q?: unknown; role?: unknown; state?: unknown }) {
         const filter: any = { deletionStatus: { $ne: 'Deleted' } };
-        if (ROLES.includes(String(query.role))) filter.globalRole = String(query.role);
+        if (ROLES.includes(String(query.role))) filter.globalRole = query.role === 'Student' ? { $in: ['Student', 'User'] } : String(query.role); // 'User' is a student from before roles
         if (query.state === 'suspended') filter.suspendedAt = { $ne: null };
         const q = words(query.q);
         if (q) filter.$or = ['displayName', 'username', 'email'].map((field) => ({ [field]: { $regex: q, $options: 'i' } }));
@@ -186,14 +187,17 @@ export const AdminService = {
 
     /* ---------- institutions ---------- */
 
-    async institutions(query: { q?: unknown; status?: unknown }) {
+    async institutions(query: { q?: unknown; status?: unknown; kind?: unknown }) {
         const filter: any = {};
+        // A teacher who works alone has a space of this kind.
+        if (query.kind === 'solo') filter.institutionType = SOLO;
+        if (query.kind === 'institution') filter.institutionType = { $ne: SOLO };
         if (INSTITUTION_STATES.includes(String(query.status))) filter.status = String(query.status);
         const q = words(query.q);
         if (q) filter.$or = ['name', 'city'].map((field) => ({ [field]: { $regex: q, $options: 'i' } }));
         const [total, list] = await Promise.all([
             Institution.countDocuments(filter),
-            Institution.find(filter).sort({ createdAt: -1 }).limit(100).select('name institutionType city status logo createdAt ownerId').lean()
+            Institution.find(filter).sort({ createdAt: -1 }).limit(100).select('name institutionType city status logo createdAt ownerId settings.visibility').lean()
         ]);
         const counts = await InstitutionMember.aggregate([
             { $match: { institutionId: { $in: list.map((i: any) => i._id) }, status: 'Active' } }, { $group: { _id: '$institutionId', n: { $sum: 1 } } }
@@ -202,6 +206,7 @@ export const AdminService = {
             total,
             institutions: list.map((i: any) => ({
                 _id: i._id, name: i.name, institutionType: i.institutionType, city: i.city ?? '', status: i.status, logo: i.logo ?? '', createdAt: i.createdAt,
+                private: i.settings?.visibility === 'Private',
                 members: counts.find((n: any) => same(n._id, i._id))?.n ?? 0
             }))
         };

@@ -24,7 +24,7 @@ type Solved = FullQuestion & {
 /** Design 27: Solutions review */
 export default function SolutionsScreen() {
   const { id } = useLocalSearchParams<{ id?: string }>();
-  const { data, error, reload } = useLoad<{ title: string; passages: Passage[]; questions: Solved[] }>(id ? `/exams/attempts/${id}/solutions` : null);
+  const { data, error, viewing, reload } = useLoad<{ title: string; passages: Passage[]; questions: Solved[] }>(id ? `/exams/attempts/${id}/solutions` : null);
   useFresh(reload);
   const [at, setAt] = useState(0);
   // Bookmarks changed here, by question. A bookmarked question is kept in Revision.
@@ -54,7 +54,7 @@ export default function SolutionsScreen() {
         title="Solutions"
         subtitle={q ? [`Question ${numberOf(q, inSection)}${q.label ? '' : ` of ${inSection.length}`}`, q.section].filter(Boolean).join(' · ') : undefined}
         right={
-          q && !written && !q.cancelled && q.correct.length ? (
+          q && !viewing && !written && !q.cancelled && q.correct.length ? (
             <IconButton icon="bookmark" label={kept ? 'Remove bookmark' : 'Bookmark'} bg={kept ? c.yellow : c.white} onPress={keep} />
           ) : undefined
         }

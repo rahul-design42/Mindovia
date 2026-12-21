@@ -37,7 +37,7 @@ type Overview = {
   classes: { _id: string; name: string; students: number; slots: { subjectId: string; subject: string; mine: boolean; taken: boolean; away: number }[] }[];
 };
 function Staff({ space }: { space: Space }) {
-  const { data, error, reload } = useLoad<Overview>(`/attendance/space/${space._id}`);
+  const { data, error, viewing, reload } = useLoad<Overview>(`/attendance/space/${space._id}`);
   useFresh(reload);
   const [setting, setSetting] = useState(false);
   if (!data) return <Waiting error={error} retry={reload} />;
@@ -47,6 +47,9 @@ function Staff({ space }: { space: Space }) {
         <Heading title={dayName(data.today)} />
         {data.manage ? <Link title={setting ? 'Close' : 'How it is taken'} onPress={() => setSetting(!setting)} /> : null}
       </Row>
+      {viewing ? (
+        <Quiet text={[data.rules.by === 'subject' ? 'Taken in each subject' : 'Taken once a day', `low below ${data.rules.low}%`, data.rules.leaveCounts ? 'leave counts as absence' : ''].filter(Boolean).join(' · ')} />
+      ) : null}
       {setting ? (
         <RulesCard
           institution={space._id}
@@ -58,7 +61,7 @@ function Staff({ space }: { space: Space }) {
         />
       ) : null}
       {data.holiday ? <Note icon="calendar" text={`Holiday today: ${data.holiday}`} /> : null}
-      {data.classes.length === 0 ? <Quiet text="No classes of yours yet." /> : null}
+      {data.classes.length === 0 ? <Quiet text={viewing ? 'No classes yet.' : 'No classes of yours yet.'} /> : null}
       <Grid min={400}>
         {data.classes.map((k) => (
           <Card key={k._id} lift={4} gap={10}>
@@ -87,7 +90,7 @@ function Staff({ space }: { space: Space }) {
                   style={{ minHeight: 48, paddingHorizontal: 12, borderWidth: 2, borderColor: c.ink, borderRadius: 14, backgroundColor: s.taken ? c.white : s.mine ? c.yellow : c.white }}
                 >
                   <T w={700} style={{ flex: 1 }} lines={1}>
-                    {s.subject || (s.taken ? 'Marked' : 'Take attendance')}
+                    {s.subject || (s.taken ? 'Marked' : viewing ? 'Not taken yet' : 'Take attendance')}
                   </T>
                   {s.taken ? <Tag title={s.away ? `${s.away} absent` : 'Nobody absent'} bg={s.away ? c.coral : c.green} style={{ alignSelf: 'center' }} /> : <Icon name="chevron" size={20} stroke={2.5} />}
                 </Press>
