@@ -1,0 +1,980 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ce-2023-set-2",
+  "exam": "GATE",
+  "branch": "CE",
+  "year": 2023,
+  "set": 2,
+  "title": "GATE 2023 Civil Engineering, Set 2",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2026.iitg.ac.in",
+    "file": "CE2-2023.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "The line ran ______ the page, right through the centre, and divided the page into two.",
+          "options": {
+            "A": "across",
+            "B": "of",
+            "C": "between",
+            "D": "about"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Prepositions"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Kind : ______ : : Often : Seldom\n\n(By word meaning)",
+          "options": {
+            "A": "Cruel",
+            "B": "Variety",
+            "C": "Type",
+            "D": "Kindred"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Word Analogy"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "In how many ways can cells in a $3 \\times 3$ grid be shaded, such that each row and each column have exactly one shaded cell? An example of one valid shading is shown.",
+          "image": "ga-q3.png",
+          "options": {
+            "A": "2",
+            "B": "9",
+            "C": "3",
+            "D": "6"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Permutations"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "There are 4 red, 5 green, and 6 blue balls inside a box. If $N$ number of balls are picked simultaneously, what is the smallest value of $N$ that guarantees there will be at least two balls of the same colour?\n\nOne cannot see the colour of the balls until they are picked.",
+          "options": {
+            "A": "4",
+            "B": "15",
+            "C": "5",
+            "D": "2"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Pigeonhole Principle"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a circle with its centre at the origin (O), as shown. Two operations are allowed on the circle.\n\nOperation 1: Scale independently along the x and y axes.\nOperation 2: Rotation in any direction about the origin.\n\nWhich figure among the options can be achieved through a combination of these two operations on the given circle?",
+          "image": "ga-q5.png",
+          "optionImages": {
+            "A": "ga-q5-a.png",
+            "B": "ga-q5-b.png",
+            "C": "ga-q5-c.png",
+            "D": "ga-q5-d.png"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Transformation of Figures"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Elvesland is a country that has peculiar beliefs and practices. They express almost all their emotions by gifting flowers. For instance, if anyone gifts a white flower to someone, then it is always taken to be a declaration of one’s love for that person. In a similar manner, the gifting of a yellow flower to someone often means that one is angry with that person.\n\nBased only on the information provided above, which one of the following sets of statement(s) can be logically inferred with certainty?\n\n(i) In Elvesland, one always declares one’s love by gifting a white flower.\n(ii) In Elvesland, all emotions are declared by gifting flowers.\n(iii) In Elvesland, sometimes one expresses one’s anger by gifting a flower that is not yellow.\n(iv) In Elvesland, sometimes one expresses one’s love by gifting a white flower.",
+          "options": {
+            "A": "only (ii)",
+            "B": "(i), (ii) and (iii)",
+            "C": "(i), (iii) and (iv)",
+            "D": "only (iv)"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical Reasoning"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Three husband-wife pairs are to be seated at a circular table that has six identical chairs. Seating arrangements are defined only by the relative position of the people. How many seating arrangements are possible such that every husband sits next to his wife?",
+          "options": {
+            "A": "16",
+            "B": "4",
+            "C": "120",
+            "D": "720"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Circular Arrangements"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Based only on the following passage, which one of the options can be inferred with certainty?\n\nWhen the congregation sang together, Apenyo would also join, though her little screams were not quite audible because of the group singing. But whenever there was a special number, trouble would begin; Apenyo would try singing along, much to the embarrassment of her mother. After two or three such mortifying Sunday evenings, the mother stopped going to church altogether until Apenyo became older and learnt to behave.\n\nAt home too, Apenyo never kept quiet; she hummed or made up silly songs to sing by herself, which annoyed her mother at times but most often made her become pensive. She was by now convinced that her daughter had inherited her love of singing from her father who had died unexpectedly away from home.\n\n[Excerpt from These Hills Called Home by Temsula Ao]",
+          "options": {
+            "A": "The mother was embarrassed about her daughter’s singing at home.",
+            "B": "The mother’s feelings about her daughter’s singing at home were only of annoyance.",
+            "C": "The mother was not sure if Apenyo had inherited her love of singing from her father.",
+            "D": "When Apenyo hummed at home, her mother tended to become thoughtful."
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "If $x$ satisfies the equation $4^{8^x} = 256$, then $x$ is equal to ______.",
+          "options": {
+            "A": "$\\frac{1}{2}$",
+            "B": "$\\log_{16} 8$",
+            "C": "$\\frac{2}{3}$",
+            "D": "$\\log_4 8$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Exponents and Logarithms"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a spherical globe rotating about an axis passing through its poles. There are three points $P$, $Q$, and $R$ situated respectively on the equator, the north pole, and midway between the equator and the north pole in the northern hemisphere. Let $P$, $Q$, and $R$ move with speeds $v_P$, $v_Q$, and $v_R$, respectively.\n\nWhich one of the following options is CORRECT?",
+          "options": {
+            "A": "$v_P < v_R < v_Q$",
+            "B": "$v_P < v_Q < v_R$",
+            "C": "$v_P > v_R > v_Q$",
+            "D": "$v_P = v_R \\neq v_Q$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Circular Motion"
+        }
+      ]
+    },
+    {
+      "title": "Civil Engineering",
+      "questions": [
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $\\phi$ be a scalar field, and $\\mathbf{u}$ be a vector field. Which of the following identities is true for $\\text{div}(\\phi\\mathbf{u})$?",
+          "options": {
+            "A": "$\\text{div}(\\phi\\mathbf{u}) = \\phi\\,\\text{div}(\\mathbf{u}) + \\mathbf{u} \\cdot \\text{grad}(\\phi)$",
+            "B": "$\\text{div}(\\phi\\mathbf{u}) = \\phi\\,\\text{div}(\\mathbf{u}) + \\mathbf{u} \\times \\text{grad}(\\phi)$",
+            "C": "$\\text{div}(\\phi\\mathbf{u}) = \\phi\\,\\text{grad}(\\mathbf{u}) + \\mathbf{u} \\cdot \\text{grad}(\\phi)$",
+            "D": "$\\text{div}(\\phi\\mathbf{u}) = \\phi\\,\\text{grad}(\\mathbf{u}) + \\mathbf{u} \\times \\text{grad}(\\phi)$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Identities"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following probability distribution functions (PDFs) has the mean greater than the median?",
+          "image": "q12.png",
+          "options": {
+            "A": "Function 1",
+            "B": "Function 2",
+            "C": "Function 3",
+            "D": "Function 4"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability Distributions"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "A remote village has exactly 1000 vehicles with sequential registration numbers starting from 1000. Out of the total vehicles, 30% are without pollution clearance certificate. Further, even- and odd-numbered vehicles are operated on even- and odd-numbered dates, respectively.\n\nIf 100 vehicles are chosen at random on an even-numbered date, the number of vehicles expected without pollution clearance certificate is ______.",
+          "options": {
+            "A": "15",
+            "B": "30",
+            "C": "50",
+            "D": "70"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "A circular solid shaft of span $L$ = 5 m is fixed at one end and free at the other end. A torque $T$ = 100 kN.m is applied at the free end. The shear modulus and polar moment of inertia of the section are denoted as $G$ and $J$, respectively. The torsional rigidity $GJ$ is 50,000 $\\text{kN.m}^2/\\text{rad}$. The following are reported for this shaft:\n\nStatement i) The rotation at the free end is 0.01 rad\nStatement ii) The torsional strain energy is 1.0 kN.m\n\nWith reference to the above statements, which of the following is true?",
+          "options": {
+            "A": "Both the statements are correct",
+            "B": "Statement i) is correct, but Statement ii) is wrong",
+            "C": "Statement i) is wrong, but Statement ii) is correct",
+            "D": "Both the statements are wrong"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Torsion of Shafts"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "M20 concrete as per IS 456: 2000 refers to concrete with a design mix having ______",
+          "options": {
+            "A": "an average cube strength of 20 MPa",
+            "B": "an average cylinder strength of 20 MPa",
+            "C": "a 5-percentile cube strength of 20 MPa",
+            "D": "a 5-percentile cylinder strength of 20 MPa"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Construction Materials and Management",
+          "topic": "Concrete Mix Design"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "When a simply-supported elastic beam of span $L$ and flexural rigidity $EI$ ($E$ is the modulus of elasticity and $I$ is the moment of inertia of the section) is loaded with a uniformly distributed load $w$ per unit length, the deflection at the mid-span is\n\n$$\\Delta_0 = \\frac{5}{384} \\frac{wL^4}{EI}.$$\n\nIf the load on one half of the span is now removed, the mid-span deflection ______.",
+          "options": {
+            "A": "reduces to $\\Delta_0/2$",
+            "B": "reduces to a value less than $\\Delta_0/2$",
+            "C": "reduces to a value greater than $\\Delta_0/2$",
+            "D": "remains unchanged at $\\Delta_0$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Beam Deflection"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "Muller-Breslau principle is used in analysis of structures for ______.",
+          "options": {
+            "A": "drawing an influence line diagram for any force response in the structure",
+            "B": "writing the virtual work expression to get the equilibrium equation",
+            "C": "superposing the load effects to get the total force response in the structure",
+            "D": "relating the deflection between two points in a member with the curvature diagram in-between"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Influence Lines"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "A standard penetration test (SPT) was carried out at a location by using a manually operated hammer dropping system with 50% efficiency. The recorded SPT value at a particular depth is 28. If an automatic hammer dropping system with 70% efficiency is used at the same location, the recorded SPT value will be ______.",
+          "options": {
+            "A": "28",
+            "B": "20",
+            "C": "40",
+            "D": "25"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Standard Penetration Test"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "A vertical sheet pile wall is installed in an anisotropic soil having coefficient of horizontal permeability, $k_H$ and coefficient of vertical permeability, $k_V$. In order to draw the flow net for the isotropic condition, the embedment depth of the wall should be scaled by a factor of ______, without changing the horizontal scale.",
+          "options": {
+            "A": "$\\sqrt{\\frac{k_H}{k_V}}$",
+            "B": "$\\sqrt{\\frac{k_V}{k_H}}$",
+            "C": "1.0",
+            "D": "$\\frac{k_H}{k_V}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Flow Nets"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "Identify the cross-drainage work in the figure.",
+          "image": "q20.png",
+          "options": {
+            "A": "Super passage",
+            "B": "Aqueduct",
+            "C": "Siphon aqueduct",
+            "D": "Level crossing"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Cross-Drainage Works"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following options provides the correct match of the terms listed in Column-1 and Column-2?\n\n$$\\begin{array}{|l|l|}\\hline \\text{Column-1} & \\text{Column-2} \\\\ \\hline \\text{P: Horton equation} & \\text{I: Precipitation} \\\\ \\hline \\text{Q: Muskingum method} & \\text{II: Flood frequency} \\\\ \\hline \\text{R: Penman method} & \\text{III: Evapotranspiration} \\\\ \\hline & \\text{IV: Infiltration} \\\\ \\hline & \\text{V: Channel routing} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P-IV, Q-V, R-III",
+            "B": "P-III, Q-IV, R-I",
+            "C": "P-IV, Q-III, R-II",
+            "D": "P-III, Q-I, R-IV"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Hydrology Methods"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "In the context of Municipal Solid Waste Management, ‘Haul’ in ‘Hauled Container System operated in conventional mode’ includes the ______.",
+          "options": {
+            "A": "time spent by the transport truck at the disposal site",
+            "B": "time spent by the transport truck in traveling between a pickup point and the disposal site with a loaded container",
+            "C": "time spent by the transport truck in picking up a loaded container at a pickup point",
+            "D": "time spent by the transport truck in driving from the depot to the first pickup point"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Municipal Solid Waste"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following is equal to the stopping sight distance?",
+          "options": {
+            "A": "(braking distance required to come to stop) + (distance travelled during the perception-reaction time)",
+            "B": "(braking distance required to come to stop) – (distance travelled during the perception-reaction time)",
+            "C": "(braking distance required to come to stop)",
+            "D": "(distance travelled during the perception-reaction time)"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Stopping Sight Distance"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "The magnetic bearing of the sun for a location at noon is $183^\\circ\\ 30'$. If the sun is exactly on the geographic meridian at noon, the magnetic declination of the location is ______.",
+          "options": {
+            "A": "$3^\\circ\\ 30'\\ \\text{W}$",
+            "B": "$3^\\circ\\ 30'\\ \\text{E}$",
+            "C": "$93^\\circ\\ 30'\\ \\text{W}$",
+            "D": "$93^\\circ\\ 30'\\ \\text{E}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geomatics Engineering",
+          "topic": "Magnetic Declination"
+        },
+        {
+          "number": 25,
+          "type": "MULTIPLE_CORRECT",
+          "text": "For the matrix\n\n$$[A] = \\begin{bmatrix} 1 & -1 & 0 \\\\ -1 & 2 & -1 \\\\ 0 & -1 & 1 \\end{bmatrix}$$\n\nwhich of the following statements is/are TRUE?",
+          "options": {
+            "A": "$[A]\\{x\\} = \\{b\\}$ has a unique solution",
+            "B": "$[A]\\{x\\} = \\{b\\}$ does not have a unique solution",
+            "C": "$[A]$ has three linearly independent eigenvectors",
+            "D": "$[A]$ is a positive definite matrix"
+          },
+          "answer": "B,C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Systems of Linear Equations"
+        },
+        {
+          "number": 26,
+          "type": "MULTIPLE_CORRECT",
+          "text": "In the frame shown in the figure (not to scale), all four members (AB, BC, CD, and AD) have the same length and same constant flexural rigidity. All the joints A, B, C, and D are rigid joints. The midpoints of AB, BC, CD, and AD, are denoted by E, F, G, and H, respectively. The frame is in unstable equilibrium under the shown forces of magnitude $P$ acting at E and G. Which of the following statements is/are TRUE?",
+          "image": "q26.png",
+          "options": {
+            "A": "Shear forces at H and F are zero",
+            "B": "Horizontal displacements at H and F are zero",
+            "C": "Vertical displacements at H and F are zero",
+            "D": "Slopes at E, F, G, and H are zero"
+          },
+          "answer": "A,B,D",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Frame Analysis"
+        },
+        {
+          "number": 27,
+          "type": "MULTIPLE_CORRECT",
+          "text": "With regard to the shear design of RCC beams, which of the following statements is/are TRUE?",
+          "options": {
+            "A": "Excessive shear reinforcement can lead to compression failure in concrete",
+            "B": "Beams without shear reinforcement, even if adequately designed for flexure, can have brittle failure",
+            "C": "The main (longitudinal) reinforcement plays no role in the shear resistance of beam",
+            "D": "As per IS456:2000, the nominal shear stress in the beams of varying depth depends on both the design shear force as well as the design bending moment"
+          },
+          "answer": "A,B,D",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Shear Design of RCC Beams"
+        },
+        {
+          "number": 28,
+          "type": "MULTIPLE_CORRECT",
+          "text": "The reason(s) of the nonuniform elastic settlement profile below a flexible footing, resting on a cohesionless soil while subjected to uniform loading, is/are:",
+          "options": {
+            "A": "Variation of friction angle along the width of the footing",
+            "B": "Variation of soil stiffness along the width of the footing",
+            "C": "Variation of friction angle along the depth of the footing",
+            "D": "Variation of soil stiffness along the depth of the footing"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Settlement of Footings"
+        },
+        {
+          "number": 29,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Which of the following is/are NOT active disinfectant(s) in water treatment?",
+          "options": {
+            "A": "•OH (hydroxyl radical)",
+            "B": "$\\text{O}_3$ (ozone)",
+            "C": "$\\text{OCl}^-$ (hypochlorite ion)",
+            "D": "$\\text{Cl}^-$ (chloride ion)"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Disinfection"
+        },
+        {
+          "number": 30,
+          "type": "MULTIPLE_CORRECT",
+          "text": "As per the Indian Roads Congress guidelines (IRC 86: 2018), extra widening depends on which of the following parameters?",
+          "options": {
+            "A": "Horizontal curve radius",
+            "B": "Superelevation",
+            "C": "Number of lanes",
+            "D": "Longitudinal gradient"
+          },
+          "answer": "A,C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Extra Widening"
+        },
+        {
+          "number": 31,
+          "type": "NUMERIC",
+          "text": "The steady-state temperature distribution in a square plate ABCD is governed by the 2-dimensional Laplace equation. The side AB is kept at a temperature of $100\\ ^\\circ\\text{C}$ and the other three sides are kept at a temperature of $0\\ ^\\circ\\text{C}$. Ignoring the effect of discontinuities in the boundary conditions at the corners, the steady-state temperature at the center of the plate is obtained as $T_0\\ ^\\circ\\text{C}$. Due to symmetry, the steady-state temperature at the center will be same ($T_0\\ ^\\circ\\text{C}$), when any one side of the square is kept at a temperature of $100\\ ^\\circ\\text{C}$ and the remaining three sides are kept at a temperature of $0\\ ^\\circ\\text{C}$. Using the principle of superposition, the value of $T_0$ is ______ (rounded off to two decimal places).",
+          "answer": "24.90,25.10",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Laplace Equation"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "An unconfined compression strength test was conducted on a cohesive soil. The test specimen failed at an axial stress of 76 kPa. The undrained cohesion (in kPa, in integer) of the soil is ______.",
+          "answer": "38",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Unconfined Compression Test"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "The pressure in a pipe at X is to be measured by an open manometer as shown in figure. Fluid A is oil with a specific gravity of 0.8 and Fluid B is mercury with a specific gravity of 13.6. The absolute pressure at X is ______ $\\text{kN/m}^2$ (round off to one decimal place).\n\n[Assume density of water as 1000 $\\text{kg/m}^3$ and acceleration due to gravity as 9.81 $\\text{m/s}^2$ and atmospheric pressure as 101.3 $\\text{kN/m}^2$]\n\n[Note: Figure is not to scale]",
+          "image": "q33.png",
+          "answer": "140.0,141.0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Manometers"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "For the elevation and temperature data given in the table, the existing lapse rate in the environment is ______ $^\\circ\\text{C}$/100 m (round off to two decimal places).\n\n$$\\begin{array}{|c|c|}\\hline \\begin{array}{c}\\text{Elevation from}\\\\\\text{ground level (m)}\\end{array} & \\text{Temperature }(^\\circ\\text{C}) \\\\ \\hline 5 & 14.2 \\\\ \\hline 325 & 16.9 \\\\ \\hline \\end{array}$$",
+          "answer": "0.84,0.85",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Lapse Rate"
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "If the size of the ground area is 6 km $\\times$ 3 km and the corresponding photo size in the aerial photograph is 30 cm $\\times$ 15 cm, then the scale of the photograph is 1 : ______ (in integer).",
+          "answer": "20000",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Geomatics Engineering",
+          "topic": "Photogrammetry"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "The solution of the differential equation\n\n$$\\frac{d^3y}{dx^3} - 5.5\\,\\frac{d^2y}{dx^2} + 9.5\\,\\frac{dy}{dx} - 5\\,y = 0$$\n\nis expressed as $y = C_1e^{2.5\\,x} + C_2e^{\\alpha\\,x} + C_3e^{\\beta\\,x}$, where $C_1$, $C_2$, $C_3$, $\\alpha$, and $\\beta$ are constants, with $\\alpha$ and $\\beta$ being distinct and not equal to 2.5. Which of the following options is correct for the values of $\\alpha$ and $\\beta$?",
+          "options": {
+            "A": "1 and 2",
+            "B": "$-1$ and $-2$",
+            "C": "2 and 3",
+            "D": "$-2$ and $-3$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Higher Order Differential Equations"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "Two vectors $[2 \\quad 1 \\quad 0 \\quad 3]^T$ and $[1 \\quad 0 \\quad 1 \\quad 2]^T$ belong to the null space of a $4 \\times 4$ matrix of rank 2. Which one of the following vectors also belongs to the null space?",
+          "options": {
+            "A": "$[1 \\quad 1 \\quad -1 \\quad 1]^T$",
+            "B": "$[2 \\quad 0 \\quad 1 \\quad 2]^T$",
+            "C": "$[0 \\quad -2 \\quad 1 \\quad -1]^T$",
+            "D": "$[3 \\quad 1 \\quad 1 \\quad 2]^T$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Null Space"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "Cholesky decomposition is carried out on the following square matrix $[A]$.\n\n$$[A] = \\begin{bmatrix} 8 & -5 \\\\ -5 & a_{22} \\end{bmatrix}$$\n\nLet $l_{\\text{ij}}$ and $a_{\\text{ij}}$ be the $(\\text{i,j})^{\\text{th}}$ elements of matrices $[L]$ and $[A]$, respectively. If the element $l_{22}$ of the decomposed lower triangular matrix $[L]$ is 1.968, what is the value (rounded off to the nearest integer) of the element $a_{22}$?",
+          "options": {
+            "A": "5",
+            "B": "7",
+            "C": "9",
+            "D": "11"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Cholesky Decomposition"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "In a two-dimensional stress analysis, the state of stress at a point is shown in the figure. The values of length of PQ, QR, and RP are 4, 3, and 5 units, respectively. The principal stresses are ______. (round off to one decimal place)",
+          "image": "q39.png",
+          "options": {
+            "A": "$\\sigma_{\\text{x}}$ = 26.7 MPa, $\\sigma_{\\text{y}}$ = 172.5 MPa",
+            "B": "$\\sigma_{\\text{x}}$ = 54.0 MPa, $\\sigma_{\\text{y}}$ = 128.5 MPa",
+            "C": "$\\sigma_{\\text{x}}$ = 67.5 MPa, $\\sigma_{\\text{y}}$ = 213.3 MPa",
+            "D": "$\\sigma_{\\text{x}}$ = 16.0 MPa, $\\sigma_{\\text{y}}$ = 138.5 MPa"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Plane Stress"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "Two plates are connected by fillet welds of size 10 mm and subjected to tension, as shown in the figure. The thickness of each plate is 12 mm. The yield stress and the ultimate stress of steel under tension are 250 MPa and 410 MPa, respectively. The welding is done in the workshop (partial safety factor, $\\gamma_{mw}$ = 1.25). As per the Limit State Method of IS 800: 2007, what is the minimum length (in mm, rounded off to the nearest higher multiple of 5 mm) required of each weld to transmit a factored force $P$ equal to 275 kN?",
+          "image": "q40.png",
+          "options": {
+            "A": "100",
+            "B": "105",
+            "C": "110",
+            "D": "115"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Welded Connections"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "In the given figure, Point O indicates the stress point of a soil element at initial non-hydrostatic stress condition. For the stress path (OP), which of the following loading conditions is correct?",
+          "image": "q41.png",
+          "options": {
+            "A": "$\\sigma_v$ is increasing and $\\sigma_h$ is constant",
+            "B": "$\\sigma_v$ is constant and $\\sigma_h$ is increasing",
+            "C": "$\\sigma_v$ is increasing and $\\sigma_h$ is decreasing",
+            "D": "$\\sigma_v$ is decreasing and $\\sigma_h$ is increasing"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Stress Paths"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "The figure shows a vertical retaining wall with backfill consisting of cohesive-frictional soil and a failure plane developed due to passive earth pressure. The forces acting on the failure wedge are: $P$ as the reaction force between the wall and the soil, $R$ as the reaction force on the failure plane, $C$ as the cohesive force along the failure plane and $W$ as the weight of the failure wedge. Assuming that there is no adhesion between the wall and the wedge, identify the most appropriate force polygon for the wedge.",
+          "image": "q42.png",
+          "optionImages": {
+            "A": "q42-a.png",
+            "B": "q42-b.png",
+            "C": "q42-c.png",
+            "D": "q42-d.png"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Earth Pressure"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "A compound symmetrical open channel section as shown in the figure has a maximum of ______ critical depth(s).\n\n$\\text{B}_{\\text{m}}$ – Bottom width of main channel\n$\\text{B}_{\\text{f}}$ – Bottom width of flood channel\n$\\text{y}_{\\text{m}}$ – Depth of main channel\ny – Total depth of the channel\n$\\text{n}_{\\text{m}}$ – Manning’s roughness of the main channel\n$\\text{n}_{\\text{f}}$ – Manning’s roughness of the flood channel",
+          "image": "q43.png",
+          "options": {
+            "A": "3",
+            "B": "2",
+            "C": "1",
+            "D": "4"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Water Resources Engineering",
+          "topic": "Critical Flow",
+          "note": "The list of symbols is printed beside the drawing; it is typed so that it can be read on a phone."
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "The critical flow condition in a channel is given by ______.\n\n[Note: $\\alpha$ – kinetic energy correction factor; $Q$ – discharge; $A_c$ – cross-sectional area of flow at critical flow condition; $T_c$ – top width of flow at critical flow condition; $g$ – acceleration due to gravity]",
+          "options": {
+            "A": "$\\frac{\\alpha Q^2}{g} = \\frac{A_c^3}{T_c}$",
+            "B": "$\\frac{\\alpha Q}{g} = \\frac{A_c^3}{T_C^2}$",
+            "C": "$\\frac{\\alpha Q^2}{g} = \\frac{A_c^3}{T_c^2}$",
+            "D": "$\\frac{\\alpha Q}{g} = \\frac{A_c^3}{T_c}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Water Resources Engineering",
+          "topic": "Critical Flow",
+          "note": "In option (B) the width is printed with a capital subscript, $T_C$; it is the same $T_c$ as in the other options."
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the following air pollutants with the most appropriate adverse health effects:\n\n$$\\begin{array}{|l|l|}\\hline \\text{Air pollutant} & \\begin{array}{l}\\text{Health effect to human}\\\\\\text{and/or test animal}\\end{array} \\\\ \\hline \\begin{array}{l}\\text{(P) Aromatic}\\\\\\text{hydrocarbons}\\end{array} & \\begin{array}{l}\\text{(I) Reduce the capability of}\\\\\\text{the blood to carry oxygen}\\end{array} \\\\ \\hline \\text{(Q) Carbon monoxide} & \\begin{array}{l}\\text{(II) Bronchitis and}\\\\\\text{pulmonary emphysema}\\end{array} \\\\ \\hline \\text{(R) Sulfur oxides} & \\begin{array}{l}\\text{(III) Damage of}\\\\\\text{chromosomes}\\end{array} \\\\ \\hline \\text{(S) Ozone} & \\text{(IV) Carcinogenic effect} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "(P) – (II), (Q) – (I), (R) – (IV), (S) – (III)",
+            "B": "(P) – (IV), (Q) – (I), (R) – (III), (S) – (II)",
+            "C": "(P) – (III), (Q) – (I), (R) – (II), (S) – (IV)",
+            "D": "(P) – (IV), (Q) – (I), (R) – (II), (S) – (III)"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environmental Engineering",
+          "topic": "Air Pollution"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "A delivery agent is at a location R. To deliver the order, she is instructed to travel to location P along straight-line paths of RC, CA, AB and BP of 5 km each. The direction of each path is given in the table below as whole circle bearings. Assume that the latitude (L) and departure (D) of R is (0, 0) km. What is the latitude and departure of P (in km, rounded off to one decimal place)?\n\n$$\\begin{array}{|c|c|c|c|c|}\\hline \\text{Paths} & \\text{RC} & \\text{CA} & \\text{AB} & \\text{BP} \\\\ \\hline \\begin{array}{c}\\text{Directions}\\\\\\text{(in degrees)}\\end{array} & 120 & 0 & 90 & 240 \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "L = 2.5; D = 5.0",
+            "B": "L = 0.0; D = 5.0",
+            "C": "L = 5.0; D = 2.5",
+            "D": "L = 0.0; D = 0.0"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geomatics Engineering",
+          "topic": "Traversing"
+        },
+        {
+          "number": 47,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Which of the following statements is/are TRUE?",
+          "options": {
+            "A": "The thickness of a turbulent boundary layer on a flat plate kept parallel to the flow direction is proportional to the square root of the distance from the leading edge",
+            "B": "If the streamlines and equipotential lines of a source are interchanged with each other, the resulting flow will be a sink",
+            "C": "For a curved surface immersed in a stationary liquid, the vertical component of the force on the curved surface is equal to the weight of the liquid above it",
+            "D": "For flow through circular pipes, the momentum correction factor for laminar flow is larger than that for turbulent flow"
+          },
+          "answer": "C,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Fluid Mechanics Concepts"
+        },
+        {
+          "number": 48,
+          "type": "MULTIPLE_CORRECT",
+          "text": "In the context of water and wastewater treatments, the correct statements are:",
+          "options": {
+            "A": "particulate matter may shield microorganisms during disinfection",
+            "B": "ammonia decreases chlorine demand",
+            "C": "phosphorous stimulates algal and aquatic growth",
+            "D": "calcium and magnesium increase hardness and total dissolved solids"
+          },
+          "answer": "A,C,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Water and Wastewater Treatment",
+          "note": "Option (C) is printed with \"phosphorous\"; \"phosphorus\" is meant."
+        },
+        {
+          "number": 49,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Which of the following statements is/are TRUE for the aerobic composting of sewage sludge?",
+          "options": {
+            "A": "Bulking agent is added during the composting process to reduce the porosity of the solid mixture",
+            "B": "Leachate can be generated during composting",
+            "C": "Actinomycetes are involved in the process",
+            "D": "In-vessel composting systems cannot be operated in the plug-flow mode"
+          },
+          "answer": "B,C",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Composting"
+        },
+        {
+          "number": 50,
+          "type": "MULTIPLE_CORRECT",
+          "text": "The figure presents the time-space diagram for when the traffic on a highway is suddenly stopped for a certain time and then released. Which of the following statements are true?",
+          "image": "q50.png",
+          "options": {
+            "A": "Speed is higher in Region R than in Region P",
+            "B": "Volume is lower in Region Q than in Region P",
+            "C": "Volume is higher in Region R than in Region P",
+            "D": "Density is higher in Region Q than in Region R"
+          },
+          "answer": "B,C,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Shock Waves in Traffic"
+        },
+        {
+          "number": 51,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider the Marshall method of mix design for bituminous mix. With the increase in bitumen content, which of the following statements is/are TRUE?",
+          "options": {
+            "A": "the Stability decreases initially and then increases",
+            "B": "the Flow increases monotonically",
+            "C": "the air voids ($VA$) increases initially and then decreases",
+            "D": "the voids filled with bitumen ($VFB$) increases monotonically"
+          },
+          "answer": "B,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Marshall Mix Design"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "A 5 cm long metal rod AB was initially at a uniform temperature of $T_0\\ ^\\circ\\text{C}$. Thereafter, temperature at both the ends are maintained at $0\\ ^\\circ\\text{C}$. Neglecting the heat transfer from the lateral surface of the rod, the heat transfer in the rod is governed by the one-dimensional diffusion equation $\\frac{\\partial T}{\\partial t} = D\\frac{\\partial^2 T}{\\partial x^2}$, where $D$ is the thermal diffusivity of the metal, given as 1.0 $\\text{cm}^2/\\text{s}$.\n\nThe temperature distribution in the rod is obtained as\n\n$$T(x, t) = \\sum_{n=1,3,5\\ldots}^{\\infty} C_n \\sin\\frac{n\\pi x}{5}\\,e^{-\\beta n^2 t},$$\n\nwhere $x$ is in cm measured from A to B with $x = 0$ at A, $t$ is in s, $C_n$ are constants in $^\\circ\\text{C}$, $T$ is in $^\\circ\\text{C}$, and $\\beta$ is in $\\text{s}^{-1}$.\n\nThe value of $\\beta$ (in $s^{-1}$, rounded off to three decimal places) is ______.",
+          "answer": "0.394,0.396",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Heat Equation"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "A beam is subjected to a system of coplanar forces as shown in the figure. The magnitude of vertical reaction at Support P is ______ N (round off to one decimal place).",
+          "image": "q53.png",
+          "answer": "195.0,200.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Support Reactions"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "For the frame shown in the figure (not to scale), all members (AB, BC, CD, GB, and CH) have the same length, $L$ and flexural rigidity, $EI$. The joints at B and C are rigid joints, and the supports A and D are fixed supports. Beams GB and CH carry uniformly distributed loads of $w$ per unit length. The magnitude of the moment reaction at A is $wL^2/k$. What is the value of $k$ (in integer)? ______",
+          "image": "q54.png",
+          "answer": "6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Frame Analysis"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "Consider the singly reinforced section of a cantilever concrete beam under bending, as shown in the figure (M25 grade concrete, Fe415 grade steel). The stress block parameters for the section at ultimate limit state, as per IS 456: 2000 notations, are given. The ultimate moment of resistance for the section by the Limit State Method is ______ kN.m (round off to one decimal place).\n\n[Note: Here, $\\text{A}_{\\text{s}}$ is the total area of tension steel bars, b is the width of the section, d is the effective depth of the bars, $\\text{f}_{\\text{ck}}$ is the characteristic compressive cube strength of concrete, $\\text{f}_{\\text{y}}$ is the yield stress of steel, and $\\text{x}_{\\text{u}}$ is the depth of neutral axis.]",
+          "image": "q55.png",
+          "answer": "295.0,305.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Limit State of Flexure"
+        },
+        {
+          "number": 56,
+          "type": "NUMERIC",
+          "text": "A 2D thin plate with modulus of elasticity, $E = 1.0\\ \\text{N/m}^2$, and Poisson’s ratio, $\\mu = 0.5$, is in plane stress condition. The displacement field in the plate is given by $u = Cx^2y$ and $v = 0$, where $u$ and $v$ are displacements (in m) along the $X$ and $Y$ directions, respectively, and $C$ is a constant (in $\\text{m}^{-2}$). The distances $x$ and $y$ along $X$ and $Y$, respectively, are in m. The stress in the $X$ direction is $\\sigma_{XX} = 40xy\\ \\text{N/m}^2$, and the shear stress is $\\tau_{XY} = \\alpha x^2\\ \\text{N/m}^2$. What is the value of $\\alpha$ (in $\\text{N/m}^4$, in integer)? ______",
+          "answer": "5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Plane Stress"
+        },
+        {
+          "number": 57,
+          "type": "NUMERIC",
+          "text": "An idealised frame supports a load as shown in the figure. The horizontal component of the force transferred from the horizontal member PQ to the vertical member RS at P is ______ N (round off to one decimal place).",
+          "image": "q57.png",
+          "answer": "17.5,18.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Frame Analysis"
+        },
+        {
+          "number": 58,
+          "type": "NUMERIC",
+          "text": "A square footing is to be designed to carry a column load of 500 kN which is resting on a soil stratum having the following average properties: bulk unit weight = 19 $\\text{kN/m}^3$; angle of internal friction = $0^\\circ$ and cohesion = 25 kPa. Considering the depth of the footing as 1 m and adopting Meyerhof’s bearing capacity theory with a factor of safety of 3, the width of the footing (in m) is ______ (round off to one decimal place)\n\n[Assume the applicable shape and depth factor values as unity; ground water level at greater depth.]",
+          "answer": "3.0,3.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Bearing Capacity"
+        },
+        {
+          "number": 59,
+          "type": "NUMERIC",
+          "text": "A circular pile of diameter 0.6 m and length 8 m was constructed in a cohesive soil stratum having the following properties: bulk unit weight = 19 $\\text{kN/m}^3$; angle of internal friction = $0^\\circ$ and cohesion = 25 kPa.\n\nThe allowable load the pile can carry with a factor of safety of 3 is ______ kN (round off to one decimal place).\n\n[Adopt: Adhesion factor, $\\alpha$ = 1.0 and Bearing capacity factor, $N_c$ = 9.0]",
+          "answer": "145.0,149.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Pile Capacity"
+        },
+        {
+          "number": 60,
+          "type": "NUMERIC",
+          "text": "For the flow setup shown in the figure (not to scale), the hydraulic conductivities of the two soil samples, Soil 1 and Soil 2, are 10 mm/s and 1 mm/s, respectively. Assume the unit weight of water as 10 $\\text{kN/m}^3$ and ignore the velocity head. At steady state, what is the total head (in m, rounded off to two decimal places) at any point located at the junction of the two samples? ______",
+          "image": "q60.png",
+          "answer": "4.50,4.60",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Seepage"
+        },
+        {
+          "number": 61,
+          "type": "NUMERIC",
+          "text": "A consolidated drained (CD) triaxial test was carried out on a sand sample with the known effective shear strength parameters, $c' = 0$ and $\\phi' = 30^\\circ$. In the test, prior to the failure, when the sample was undergoing axial compression under constant cell pressure, the drainage valve was accidentally closed. At the failure, 360 kPa deviatoric stress was recorded along with 70 kPa pore water pressure. If the test is repeated without such error, and no back pressure is applied in either of the tests, what is the deviatoric stress (in kPa, in integer) at the failure? ______",
+          "answer": "500",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Triaxial Test"
+        },
+        {
+          "number": 62,
+          "type": "NUMERIC",
+          "text": "A catchment may be idealized as a circle of radius 30 km. There are five rain gauges, one at the center of the catchment and four on the boundary (equi-spaced), as shown in the figure (not to scale).\n\nThe annual rainfall recorded at these gauges in a particular year are given below.\n\n$$\\begin{array}{|l|l|l|l|l|l|}\\hline \\text{Gauge} & \\text{G}_1 & \\text{G}_2 & \\text{G}_3 & \\text{G}_4 & \\text{G}_5 \\\\ \\hline \\text{Rainfall (mm)} & 910 & 930 & 925 & 895 & 905 \\\\ \\hline \\end{array}$$\n\nUsing the Thiessen polygon method, what is the average rainfall (in mm, rounded off to two decimal places) over the catchment in that year? ______",
+          "image": "q62.png",
+          "answer": "912.28,912.82",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Thiessen Polygon Method"
+        },
+        {
+          "number": 63,
+          "type": "NUMERIC",
+          "text": "The cross-section of a small river is sub-divided into seven segments of width 1.5 m each. The average depth, and velocity at different depths were measured during a field campaign at the middle of each segment width. The discharge computed by the velocity area method for the given data is ______ $\\text{m}^3/\\text{s}$ (round off to one decimal place).\n\n$$\\begin{array}{|c|c|c|c|c|}\\hline \\text{Segment} & \\begin{array}{c}\\text{Average}\\\\\\text{depth (D)}\\\\\\text{(m)}\\end{array} & \\begin{array}{c}\\text{Velocity}\\\\\\text{(m/s)}\\\\\\text{at 0.2D}\\end{array} & \\begin{array}{c}\\text{Velocity}\\\\\\text{(m/s)}\\\\\\text{at 0.6D}\\end{array} & \\begin{array}{c}\\text{Velocity}\\\\\\text{(m/s)}\\\\\\text{at 0.8D}\\end{array} \\\\ \\hline 1 & 0.40 & \\text{--} & 0.40 & \\text{--} \\\\ \\hline 2 & 0.70 & 0.76 & \\text{--} & 0.70 \\\\ \\hline 3 & 1.20 & 1.19 & \\text{--} & 1.13 \\\\ \\hline 4 & 1.40 & 1.25 & \\text{--} & 1.10 \\\\ \\hline 5 & 1.10 & 1.13 & \\text{--} & 1.09 \\\\ \\hline 6 & 0.80 & 0.69 & \\text{--} & 0.65 \\\\ \\hline 7 & 0.45 & \\text{--} & 0.42 & \\text{--} \\\\ \\hline \\end{array}$$",
+          "answer": "8.4,8.6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Stream Flow Measurement",
+          "note": "In the paper \"Velocity (m/s) at different depths\" is one heading over the three columns 0.2D, 0.6D and 0.8D; here it is repeated in each of the three column headings."
+        },
+        {
+          "number": 64,
+          "type": "NUMERIC",
+          "text": "The theoretical aerobic oxidation of biomass ($\\text{C}_5\\text{H}_7\\text{O}_2\\text{N}$) is given below:\n\n$$\\text{C}_5\\text{H}_7\\text{O}_2\\text{N} + 5\\text{O}_2 \\rightarrow 5\\text{CO}_2 + \\text{NH}_3 + 2\\text{H}_2\\text{O}$$\n\nThe biochemical oxidation of biomass is assumed as a first-order reaction with a rate constant of 0.23/d at $20^\\circ\\text{C}$ (logarithm to base $e$). Neglecting the second-stage oxygen demand from its biochemical oxidation, the ratio of $\\text{BOD}_5$ at $20^\\circ\\text{C}$ to total organic carbon (TOC) of biomass is ______ (round off to two decimal places).\n\n[Consider the atomic weights of C, H, O and N as 12 g/mol, 1 g/mol, 16 g/mol and 14 g/mol, respectively]",
+          "answer": "1.80,2.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Biochemical Oxygen Demand"
+        },
+        {
+          "number": 65,
+          "type": "NUMERIC",
+          "text": "A system of seven river segments is shown in the schematic diagram. The $\\text{R}_{\\text{i}}$’s, $\\text{Q}_{\\text{i}}$’s, and $\\text{C}_{\\text{i}}$’s (i = 1 to 7) are the river segments, their corresponding flow rates, and concentrations of a conservative pollutant, respectively. Assume complete mixing at the intersections, no additional water loss or gain in the system, and steady state condition. Given: $\\text{Q}_1$ = 5 $\\text{m}^3/\\text{s}$; $\\text{Q}_2$ = 15 $\\text{m}^3/\\text{s}$; $\\text{Q}_4$ = 3 $\\text{m}^3/\\text{s}$; $\\text{Q}_6$ = 8 $\\text{m}^3/\\text{s}$; $\\text{C}_1$ = 8 $\\text{kg/m}^3$; $\\text{C}_2$ = 12 $\\text{kg/m}^3$; $\\text{C}_6$ = 10 $\\text{kg/m}^3$. What is the steady state concentration (in $\\text{kg/m}^3$, rounded off to two decimal place) of the pollutant in the river segment 7? ______",
+          "image": "q65.png",
+          "answer": "10.58,10.78",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "River Water Quality"
+        }
+      ]
+    }
+  ]
+}

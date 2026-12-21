@@ -31,6 +31,12 @@ type Summary = {
   attemptId: string | null;
   done: number;
   blocked: string;
+  /** A past paper. `rubric` is what it prints above its sections. */
+  library?: boolean;
+  added?: boolean;
+  unkeyed?: number;
+  provisional?: boolean;
+  rubric?: { title: string; text: string }[];
 };
 
 const nth = (n: number) => `${n}${n === 1 ? 'st' : n === 2 ? 'nd' : n === 3 ? 'rd' : 'th'}`;
@@ -44,6 +50,7 @@ export default function InstructionsScreen() {
 
   const start = () =>
     run(async () => {
+      if (data!.library && !data!.added) await api.post(`/library/${id}`);
       const attemptId = data!.attemptId ?? (await api.post(`/exams/${id}/attempts`)).data.data.attemptId;
       swap('attempt', { id: attemptId });
     });
@@ -61,6 +68,10 @@ export default function InstructionsScreen() {
   const facts: [IconName, string, string][] = !data
     ? []
     : [
+        ...(data.unkeyed
+          ? [['info', c.coral, data.unkeyed === data.questions - data.written ? 'No official answers were published, so there is no score' : `${plural(data.unkeyed, 'question')} without an official answer`] as [IconName, string, string]]
+          : []),
+        ...(data.provisional ? [['info', c.yellow, 'Marked with the provisional answer key'] as [IconName, string, string]] : []),
         data.marksEach !== null
           ? [
               'check',
@@ -153,12 +164,22 @@ export default function InstructionsScreen() {
                 </Row>
               ))}
             </Card>
+            {data.rubric?.length ? (
+              <Card lift={4} gap={12}>
+                {data.rubric.map((r) => (
+                  <T key={r.title} size={15} lh={22} w={600}>
+                    {r.text}
+                  </T>
+                ))}
+              </Card>
+            ) : null}
             {data.blocked ? (
               <Note text={data.blocked} />
             ) : data.attemptId ? null : (
               <CheckLine title="I have read this and I am ready" on={ready} onChange={setReady} />
             )}
-            {(data.done && !data.personal) || data.staff ? (
+            {(data.done && !data.personal) || data.staff || data.library ? (
+
               <Card lift={4} gap={12}>
                 {data.done && !data.personal ? (
                   <MenuRow
@@ -180,6 +201,12 @@ export default function InstructionsScreen() {
                 ) : null}
                 {data.staff ? (
                   <MenuRow icon="file" bg={c.coral} title="Questions and right answers" onPress={() => go('editExam', { id: data._id })} />
+                ) : null}
+                {data.library ? (
+                  <>
+                    {data.done ? <MenuRow icon="chart" bg={c.blue} title="Results" note={plural(data.done, 'attempt')} onPress={() => go('attempts', { id: data._id })} /> : null}
+                    <MenuRow icon="copy" bg={c.purple} title="Make a copy to edit" onPress={busy ? undefined : copy} />
+                  </>
                 ) : null}
                 {data.owner ? (
                   <>

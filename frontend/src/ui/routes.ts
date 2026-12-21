@@ -26,6 +26,7 @@ export const R = {
   learn: '/ui/learn',
   personal: '/ui/learn/personal',
   myExams: '/ui/learn/my-exams',
+  library: '/ui/learn/library',
   practice: '/ui/learn/practice',
   revision: '/ui/learn/revision',
   progress: '/ui/learn/progress',

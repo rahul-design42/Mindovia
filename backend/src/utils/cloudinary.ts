@@ -153,8 +153,11 @@ export const fileOut = (file: any) => {
   return { ...out, url };
 };
 
+/** A picture of a past paper is kept with it, and comes from this server (routes/library.routes.ts). */
+const LIBRARY = 'library:';
 /** A picture of a question. `key` stays the same while the link changes, so that a device can keep what it has loaded. */
-export const pictureOut = (file: any) => (file?.url ? { url: fileOut(file)!.url, key: fileAt(file.url)?.id ?? file.url } : null);
+export const pictureOut = (file: any) =>
+  file?.url?.startsWith(LIBRARY) ? { url: `/library/pictures/${file.url.slice(LIBRARY.length)}`, key: file.url as string } : (file?.url ? { url: fileOut(file)!.url, key: fileAt(file.url)?.id ?? file.url } : null);
 
 /** Removes a class or chat file this app uploaded. Other addresses are left alone. */
 export const deleteFileByUrl = async (url?: string) => {

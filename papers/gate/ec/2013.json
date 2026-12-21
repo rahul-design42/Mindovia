@@ -1,0 +1,1120 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ec-2013",
+  "exam": "GATE",
+  "branch": "EC",
+  "year": 2013,
+  "set": null,
+  "title": "GATE 2013 Electronics and Communication Engineering",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "EC2013.pdf",
+    "answerKey": "missing"
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "text": "Bits 1 and 0 are transmitted with equal probability. At the receiver, the pdf of the respective received signals for both bits are as shown below.",
+      "image": "p1.png"
+    },
+    {
+      "id": "p2",
+      "text": "Consider the following figure",
+      "image": "p2.png"
+    },
+    {
+      "id": "p3",
+      "text": "A monochromatic plane wave of wavelength $\\lambda = 600\\,\\mu$m is propagating in the direction as shown in the figure below. $\\vec{E}_i$, $\\vec{E}_r$, and $\\vec{E}_t$ denote incident, reflected, and transmitted electric field vectors associated with the wave.",
+      "image": "p3.png"
+    },
+    {
+      "id": "p4",
+      "text": "The state diagram of a system is shown below. A system is described by the state-variable equations\n\n$$\\dot{\\mathbf{X}} = \\mathbf{A}\\mathbf{X} + \\mathbf{B}u; \\quad y = \\mathbf{C}\\mathbf{X} + \\mathbf{D}u$$",
+      "image": "p4.png"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Electronics and Communication Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "A bulb in a staircase has two switches, one switch being at the ground floor and the other one at the first floor. The bulb can be turned ON and also can be turned OFF by any one of the switches irrespective of the state of the other switch. The logic of switching of the bulb resembles",
+          "options": {
+            "A": "an AND gate",
+            "B": "an OR gate",
+            "C": "an XOR gate",
+            "D": "a NAND gate"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "Logic Gates"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a vector field $\\vec{A}(\\vec{r})$. The closed loop line integral $\\oint \\vec{A} \\bullet d\\vec{l}$ can be expressed as",
+          "options": {
+            "A": "$\\oiint (\\nabla \\times \\vec{A}) \\bullet d\\vec{s}$ over the closed surface bounded by the loop",
+            "B": "$\\oiiint (\\nabla \\bullet \\vec{A})dv$ over the closed volume bounded by the loop",
+            "C": "$\\iiint (\\nabla \\bullet \\vec{A})dv$ over the open volume bounded by the loop",
+            "D": "$\\iint (\\nabla \\times \\vec{A}) \\bullet d\\vec{s}$ over the open surface bounded by the loop"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetics",
+          "topic": "Vector Calculus",
+          "note": "The PDF shows an empty box in place of the ring on the integral signs of the question and of options A and B; typed as closed integrals, as the words say."
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Two systems with impulse responses $h_1(t)$ and $h_2(t)$ are connected in cascade. Then the overall impulse response of the cascaded system is given by",
+          "options": {
+            "A": "product of $h_1(t)$ and $h_2(t)$",
+            "B": "sum of $h_1(t)$ and $h_2(t)$",
+            "C": "convolution of $h_1(t)$ and $h_2(t)$",
+            "D": "subtraction of $h_2(t)$ from $h_1(t)$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "LTI Systems"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "In a forward biased pn junction diode, the sequence of events that best describes the mechanism of current flow is",
+          "options": {
+            "A": "injection, and subsequent diffusion and recombination of minority carriers",
+            "B": "injection, and subsequent drift and generation of minority carriers",
+            "C": "extraction, and subsequent diffusion and generation of minority carriers",
+            "D": "extraction, and subsequent drift and recombination of minority carriers"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electronic Devices",
+          "topic": "PN Junction"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "In IC technology, dry oxidation (using dry oxygen) as compared to wet oxidation (using steam or water vapor) produces",
+          "options": {
+            "A": "superior quality oxide with a higher growth rate",
+            "B": "inferior quality oxide with a higher growth rate",
+            "C": "inferior quality oxide with a lower growth rate",
+            "D": "superior quality oxide with a lower growth rate"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electronic Devices",
+          "topic": "IC Fabrication"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "The maximum value of $\\theta$ until which the approximation $\\sin\\theta \\approx \\theta$ holds to within 10% error is",
+          "options": {
+            "A": "$10^\\circ$",
+            "B": "$18^\\circ$",
+            "C": "$50^\\circ$",
+            "D": "$90^\\circ$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Series Approximation"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "The divergence of the vector field $\\vec{A} = x\\hat{a}_x + y\\hat{a}_y + z\\hat{a}_z$ is",
+          "options": {
+            "A": "0",
+            "B": "1/3",
+            "C": "1",
+            "D": "3"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "The impulse response of a system is $h(t) = t\\,u(t)$. For an input $u(t-1)$, the output is",
+          "options": {
+            "A": "$\\frac{t^2}{2}u(t)$",
+            "B": "$\\frac{t(t-1)}{2}u(t-1)$",
+            "C": "$\\frac{(t-1)^2}{2}u(t-1)$",
+            "D": "$\\frac{t^2-1}{2}u(t-1)$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "LTI Systems"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "The Bode plot of a transfer function $G(s)$ is shown in the figure below.\n\nThe gain $(20 \\log |G(s)|)$ is 32 dB and $-8$ dB at 1 rad/s and 10 rad/s respectively. The phase is negative for all $\\omega$. Then $G(s)$ is",
+          "image": "q9.png",
+          "options": {
+            "A": "$\\frac{39.8}{s}$",
+            "B": "$\\frac{39.8}{s^2}$",
+            "C": "$\\frac{32}{s}$",
+            "D": "$\\frac{32}{s^2}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Bode Plot"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown below what is the output voltage ($V_{out}$) if a silicon transistor Q and an ideal op-amp are used?",
+          "image": "q10.png",
+          "options": {
+            "A": "$-15$ V",
+            "B": "$-0.7$ V",
+            "C": "$+0.7$ V",
+            "D": "$+15$ V"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog Circuits",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a delta connection of resistors and its equivalent star connection as shown below. If all elements of the delta connection are scaled by a factor $k$, $k > 0$, the elements of the corresponding star equivalent will be scaled by a factor of",
+          "image": "q11.png",
+          "options": {
+            "A": "$k^2$",
+            "B": "$k$",
+            "C": "$1/k$",
+            "D": "$\\sqrt{k}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Star-Delta Transformation"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "For 8085 microprocessor, the following program is executed.\n\n```\n     MVI A, 05H;\n     MVI B, 05H;\nPTR: ADD B;\n     DCR B;\n     JNZ PTR;\n     ADI 03H;\n     HLT;\n```\n\nAt the end of program, accumulator contains",
+          "options": {
+            "A": "17H",
+            "B": "20H",
+            "C": "23H",
+            "D": "05H"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "8085 Microprocessor"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "The bit rate of a digital communication system is $R$ kbits/s. The modulation used is 32-QAM. The minimum bandwidth required for ISI free transmission is",
+          "options": {
+            "A": "$R/10$ Hz",
+            "B": "$R/10$ kHz",
+            "C": "$R/5$ Hz",
+            "D": "$R/5$ kHz"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Communications",
+          "topic": "Digital Modulation"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "For a periodic signal $v(t) = 30\\sin 100t + 10\\cos 300t + 6\\sin(500t + \\pi/4)$, the fundamental frequency in rad/s is",
+          "options": {
+            "A": "100",
+            "B": "300",
+            "C": "500",
+            "D": "1500"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Fourier Series"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "In a voltage-voltage feedback as shown below, which one of the following statements is TRUE if the gain $k$ is increased?",
+          "image": "q15.png",
+          "options": {
+            "A": "The input impedance increases and output impedance decreases.",
+            "B": "The input impedance increases and output impedance also increases.",
+            "C": "The input impedance decreases and output impedance also decreases.",
+            "D": "The input impedance decreases and output impedance increases."
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog Circuits",
+          "topic": "Feedback Amplifiers"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "A band-limited signal with a maximum frequency of 5 kHz is to be sampled. According to the sampling theorem, the sampling frequency which is not valid is",
+          "options": {
+            "A": "5 kHz",
+            "B": "12 kHz",
+            "C": "15 kHz",
+            "D": "20 kHz"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Sampling"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "In a MOSFET operating in the saturation region, the channel length modulation effect causes",
+          "options": {
+            "A": "an increase in the gate-source capacitance",
+            "B": "a decrease in the transconductance",
+            "C": "a decrease in the unity-gain cutoff frequency",
+            "D": "a decrease in the output resistance"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electronic Devices",
+          "topic": "MOSFET"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following statements is NOT TRUE for a continuous time causal and stable LTI system?",
+          "options": {
+            "A": "All the poles of the system must lie on the left side of the $j\\omega$ axis.",
+            "B": "Zeros of the system can lie anywhere in the s-plane.",
+            "C": "All the poles must lie within $|s| = 1$.",
+            "D": "All the roots of the characteristic equation must be located on the left side of the $j\\omega$ axis."
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "LTI Systems"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "The minimum eigenvalue of the following matrix is\n\n$$\\begin{bmatrix}3 & 5 & 2\\\\5 & 12 & 7\\\\2 & 7 & 5\\end{bmatrix}$$",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "2",
+            "D": "3"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "A polynomial $f(x) = a_4x^4 + a_3x^3 + a_2x^2 + a_1x - a_0$ with all coefficients positive has",
+          "options": {
+            "A": "no real roots",
+            "B": "no negative real root",
+            "C": "odd number of real roots",
+            "D": "at least one positive and one negative real root"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Polynomial Roots"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "Assuming zero initial condition, the response $y(t)$ of the system given below to a unit step input $u(t)$ is",
+          "image": "q21.png",
+          "options": {
+            "A": "$u(t)$",
+            "B": "$t\\,u(t)$",
+            "C": "$\\frac{t^2}{2}u(t)$",
+            "D": "$e^{-t}u(t)$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "The transfer function $\\frac{V_2(s)}{V_1(s)}$ of the circuit shown below is",
+          "image": "q22.png",
+          "options": {
+            "A": "$\\frac{0.5s+1}{s+1}$",
+            "B": "$\\frac{3s+6}{s+2}$",
+            "C": "$\\frac{s+2}{s+1}$",
+            "D": "$\\frac{s+1}{s+2}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Transfer Function"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "A source $v_s(t) = V\\cos 100\\pi t$ has an internal impedance of $(4 + j3)\\ \\Omega$. If a purely resistive load connected to this source has to extract the maximum power out of the source, its value in $\\Omega$ should be",
+          "options": {
+            "A": "3",
+            "B": "4",
+            "C": "5",
+            "D": "7"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Maximum Power Transfer"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "The return loss of a device is found to be 20 dB. The voltage standing wave ratio (VSWR) and magnitude of reflection coefficient are respectively",
+          "options": {
+            "A": "1.22 and 0.1",
+            "B": "0.81 and 0.1",
+            "C": "$-1.22$ and 0.1",
+            "D": "2.44 and 0.2"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetics",
+          "topic": "Transmission Lines"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $g(t) = e^{-\\pi t^2}$, and $h(t)$ is a filter matched to $g(t)$. If $g(t)$ is applied as input to $h(t)$, then the Fourier transform of the output is",
+          "options": {
+            "A": "$e^{-\\pi f^2}$",
+            "B": "$e^{-\\pi f^2/2}$",
+            "C": "$e^{-\\pi |f|}$",
+            "D": "$e^{-2\\pi f^2}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Communications",
+          "topic": "Matched Filter"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $U$ and $V$ be two independent zero mean Gaussian random variables of variances $\\frac{1}{4}$ and $\\frac{1}{9}$ respectively. The probability $P(3V \\ge 2U)$ is",
+          "options": {
+            "A": "4/9",
+            "B": "1/2",
+            "C": "2/3",
+            "D": "5/9"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Random Variables"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "Let A be an $m \\times n$ matrix and $B$ an $n \\times m$ matrix. It is given that determinant $(I_m + AB)$ = determinant $(I_n + BA)$, where $I_k$ is the $k \\times k$ identity matrix. Using the above property, the determinant of the matrix given below is\n\n$$\\begin{bmatrix}2 & 1 & 1 & 1\\\\1 & 2 & 1 & 1\\\\1 & 1 & 2 & 1\\\\1 & 1 & 1 & 2\\end{bmatrix}$$",
+          "options": {
+            "A": "2",
+            "B": "5",
+            "C": "8",
+            "D": "16"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Determinants"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown below, if the source voltage $V_S = 100\\angle 53.13^\\circ$ V then the Thevenin’s equivalent voltage in Volts as seen by the load resistance $R_L$ is",
+          "image": "q28.png",
+          "options": {
+            "A": "$100\\angle 90^\\circ$",
+            "B": "$800\\angle 0^\\circ$",
+            "C": "$800\\angle 90^\\circ$",
+            "D": "$100\\angle 60^\\circ$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Thevenin's Theorem"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "The open-loop transfer function of a dc motor is given as $\\frac{\\omega(s)}{V_a(s)} = \\frac{10}{1+10s}$. When connected in feedback as shown below, the approximate value of $K_a$ that will reduce the time constant of the closed loop system by one hundred times as compared to that of the open-loop system is",
+          "image": "q29.png",
+          "options": {
+            "A": "1",
+            "B": "5",
+            "C": "10",
+            "D": "100"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Closed-Loop Response"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown below, the knee current of the ideal Zener diode is 10 mA. To maintain 5 V across $R_L$, the minimum value of $R_L$ in $\\Omega$ and the minimum power rating of the Zener diode in mW, respectively, are",
+          "image": "q30.png",
+          "options": {
+            "A": "125 and 125",
+            "B": "125 and 250",
+            "C": "250 and 125",
+            "D": "250 and 250"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog Circuits",
+          "topic": "Zener Regulator"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "The following arrangement consists of an ideal transformer and an attenuator which attenuates by a factor of 0.8. An ac voltage $V_{WX1}$ = 100V is applied across WX to get an open circuit voltage $V_{YZ1}$ across YZ. Next, an ac voltage $V_{YZ2}$ = 100V is applied across YZ to get an open circuit voltage $V_{WX2}$ across WX. Then, $V_{YZ1}/V_{WX1}$, $V_{WX2}/V_{YZ2}$ are respectively,",
+          "image": "q31.png",
+          "options": {
+            "A": "125/100 and 80/100",
+            "B": "100/100 and 80/100",
+            "C": "100/100 and 100/100",
+            "D": "80/100 and 80/100"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Transformer"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "Two magnetically uncoupled inductive coils have $Q$ factors $q_1$ and $q_2$ at the chosen operating frequency. Their respective resistances are $R_1$ and $R_2$. When connected in series, their effective $Q$ factor at the same operating frequency is",
+          "options": {
+            "A": "$q_1 + q_2$",
+            "B": "$(1/q_1) + (1/q_2)$",
+            "C": "$(q_1R_1 + q_2R_2)/(R_1 + R_2)$",
+            "D": "$(q_1R_2 + q_2R_1)/(R_1 + R_2)$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Quality Factor"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "The impulse response of a continuous time system is given by $h(t) = \\delta(t-1) + \\delta(t-3)$. The value of the step response at $t = 2$ is",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "2",
+            "D": "3"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Step Response"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "The small-signal resistance (i.e., $dV_B/dI_D$) in k$\\Omega$ offered by the n-channel MOSFET M shown in the figure below, at a bias point of $V_B$ = 2 V is (device data for M: device transconductance parameter $k_N = \\mu_n C'_{ox}(W/L) = 40\\ \\mu\\text{A/V}^2$, threshold voltage $V_{TN}$ = 1 V, and neglect body effect and channel length modulation effects)",
+          "image": "q34.png",
+          "options": {
+            "A": "12.5",
+            "B": "25",
+            "C": "50",
+            "D": "100"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog Circuits",
+          "topic": "MOSFET Circuits"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "The ac schematic of an NMOS common-source stage is shown in the figure below, where part of the biasing circuits has been omitted for simplicity. For the $n$-channel MOSFET M, the transconductance $g_m$ = 1 mA/V, and body effect and channel length modulation effect are to be neglected. The lower cutoff frequency in Hz of the circuit is approximately at",
+          "image": "q35.png",
+          "options": {
+            "A": "8",
+            "B": "32",
+            "C": "50",
+            "D": "200"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog Circuits",
+          "topic": "MOSFET Amplifiers"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "A system is described by the differential equation $\\frac{d^2y}{dt^2} + 5\\frac{dy}{dt} + 6y(t) = x(t)$.\n\nLet $x(t)$ be a rectangular pulse given by\n\n$$x(t) = \\begin{cases}1 & 0 < t < 2\\\\0 & \\text{otherwise}\\end{cases}$$\n\nAssuming that $y(0) = 0$ and $\\frac{dy}{dt} = 0$ at $t = 0$, the Laplace transform of $y(t)$ is",
+          "options": {
+            "A": "$\\frac{e^{-2s}}{s(s+2)(s+3)}$",
+            "B": "$\\frac{1-e^{-2s}}{s(s+2)(s+3)}$",
+            "C": "$\\frac{e^{-2s}}{(s+2)(s+3)}$",
+            "D": "$\\frac{1-e^{-2s}}{(s+2)(s+3)}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "A system described by a linear, constant coefficient, ordinary, first order differential equation has an exact solution given by $y(t)$ for $t > 0$, when the forcing function is $x(t)$ and the initial condition is $y(0)$. If one wishes to modify the system so that the solution becomes $-2y(t)$ for $t > 0$, we need to",
+          "options": {
+            "A": "change the initial condition to $-y(0)$ and the forcing function to $2x(t)$",
+            "B": "change the initial condition to $2y(0)$ and the forcing function to $-x(t)$",
+            "C": "change the initial condition to $j\\sqrt{2}y(0)$ and the forcing function to $j\\sqrt{2}x(t)$",
+            "D": "change the initial condition to $-2y(0)$ and the forcing function to $-2x(t)$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider two identically distributed zero-mean random variables $U$ and $V$. Let the cumulative distribution functions of $U$ and $2V$ be $F(x)$ and $G(x)$ respectively. Then, for all values of $x$",
+          "options": {
+            "A": "$F(x) - G(x) \\le 0$",
+            "B": "$F(x) - G(x) \\ge 0$",
+            "C": "$(F(x) - G(x)) \\cdot x \\le 0$",
+            "D": "$(F(x) - G(x)) \\cdot x \\ge 0$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Random Variables"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "The DFT of a vector $\\begin{bmatrix}a & b & c & d\\end{bmatrix}$ is the vector $\\begin{bmatrix}\\alpha & \\beta & \\gamma & \\delta\\end{bmatrix}$. Consider the product\n\n$$\\begin{bmatrix}p & q & r & s\\end{bmatrix} = \\begin{bmatrix}a & b & c & d\\end{bmatrix}\\begin{bmatrix}a & b & c & d\\\\d & a & b & c\\\\c & d & a & b\\\\b & c & d & a\\end{bmatrix}.$$\n\nThe DFT of the vector $\\begin{bmatrix}p & q & r & s\\end{bmatrix}$ is a scaled version of",
+          "options": {
+            "A": "$\\begin{bmatrix}\\alpha^2 & \\beta^2 & \\gamma^2 & \\delta^2\\end{bmatrix}$",
+            "B": "$\\begin{bmatrix}\\sqrt{\\alpha} & \\sqrt{\\beta} & \\sqrt{\\gamma} & \\sqrt{\\delta}\\end{bmatrix}$",
+            "C": "$\\begin{bmatrix}\\alpha+\\beta & \\beta+\\delta & \\delta+\\gamma & \\gamma+\\alpha\\end{bmatrix}$",
+            "D": "$\\begin{bmatrix}\\alpha & \\beta & \\gamma & \\delta\\end{bmatrix}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Discrete Fourier Transform"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "The signal flow graph for a system is given below. The transfer function $\\frac{Y(s)}{U(s)}$ for this system is",
+          "image": "q40.png",
+          "options": {
+            "A": "$\\frac{s+1}{5s^2+6s+2}$",
+            "B": "$\\frac{s+1}{s^2+6s+2}$",
+            "C": "$\\frac{s+1}{s^2+4s+2}$",
+            "D": "$\\frac{1}{5s^2+6s+2}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Signal Flow Graph"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown below the op-amps are ideal. Then $V_{out}$ in Volts is",
+          "image": "q41.png",
+          "options": {
+            "A": "4",
+            "B": "6",
+            "C": "8",
+            "D": "10"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog Circuits",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown below, $Q_1$ has negligible collector-to-emitter saturation voltage and the diode drops negligible voltage across it under forward bias. If $V_{cc}$ is +5 V, X and Y are digital signals with 0 V as logic 0 and $V_{cc}$ as logic 1, then the Boolean expression for Z is",
+          "image": "q42.png",
+          "options": {
+            "A": "$XY$",
+            "B": "$\\overline{X}\\,Y$",
+            "C": "$X\\,\\overline{Y}$",
+            "D": "$\\overline{XY}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "Logic Families"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "A voltage $1000\\sin\\omega t$ Volts is applied across YZ. Assuming ideal diodes, the voltage measured across WX in Volts, is",
+          "image": "q43.png",
+          "options": {
+            "A": "$\\sin\\omega t$",
+            "B": "$(\\sin\\omega t + |\\sin\\omega t|)/2$",
+            "C": "$(\\sin\\omega t - |\\sin\\omega t|)/2$",
+            "D": "0 for all $t$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog Circuits",
+          "topic": "Diode Circuits"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "Three capacitors $C_1$, $C_2$ and $C_3$ whose values are $10\\mu$F, $5\\mu$F, and $2\\mu$F respectively, have breakdown voltages of 10V, 5V, and 2V respectively. For the interconnection shown below, the maximum safe voltage in Volts that can be applied across the combination, and the corresponding total charge in $\\mu$C stored in the effective capacitance across the terminals are respectively,",
+          "image": "q44.png",
+          "options": {
+            "A": "2.8 and 36",
+            "B": "7 and 119",
+            "C": "2.8 and 32",
+            "D": "7 and 80"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Capacitors"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "There are four chips each of 1024 bytes connected to a 16 bit address bus as shown in the figure below. RAMs 1, 2, 3 and 4 respectively are mapped to addresses",
+          "image": "q45.png",
+          "options": {
+            "A": "0C00H-0FFFH, 1C00H-1FFFH, 2C00H-2FFFH, 3C00H-3FFFH",
+            "B": "1800H-1FFFH, 2800H-2FFFH, 3800H-3FFFH, 4800H-4FFFH",
+            "C": "0500H-08FFH, 1500H-18FFH, 3500H-38FFH, 5500H-58FFH",
+            "D": "0800H-0BFFH, 1800H-1BFFH, 2800H-2BFFH, 3800H-3BFFH"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "Memory Interfacing"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown below, the silicon npn transistor Q has a very high value of $\\beta$. The required value of $R_2$ in k$\\Omega$ to produce $I_C$ = 1 mA is",
+          "image": "q46.png",
+          "options": {
+            "A": "20",
+            "B": "30",
+            "C": "40",
+            "D": "50"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog Circuits",
+          "topic": "BJT Biasing"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $U$ and $V$ be two independent and identically distributed random variables such that $P(U = +1) = P(U = -1) = \\frac{1}{2}$. The entropy $H(U + V)$ in bits is",
+          "options": {
+            "A": "3/4",
+            "B": "1",
+            "C": "3/2",
+            "D": "$\\log_2 3$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Communications",
+          "topic": "Entropy"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "If the detection threshold is 1, the BER will be",
+          "options": {
+            "A": "$\\frac{1}{2}$",
+            "B": "$\\frac{1}{4}$",
+            "C": "$\\frac{1}{8}$",
+            "D": "$\\frac{1}{16}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Communications",
+          "topic": "Probability of Error",
+          "passage": "p1"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "The optimum threshold to achieve minimum bit error rate (BER) is",
+          "options": {
+            "A": "$\\frac{1}{2}$",
+            "B": "$\\frac{4}{5}$",
+            "C": "1",
+            "D": "$\\frac{3}{2}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Communications",
+          "topic": "Probability of Error",
+          "passage": "p1"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "The current $I_S$ in Amps in the voltage source, and voltage $V_S$ in Volts across the current source respectively, are",
+          "options": {
+            "A": "13, $-20$",
+            "B": "8, $-10$",
+            "C": "$-8$, 20",
+            "D": "$-13$, 20"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Kirchhoff Laws",
+          "passage": "p2"
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "The current in the 1$\\Omega$ resistor in Amps is",
+          "options": {
+            "A": "2",
+            "B": "3.33",
+            "C": "10",
+            "D": "12"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Kirchhoff Laws",
+          "passage": "p2"
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "The angle of incidence $\\theta_i$ and the expression for $\\vec{E}_i$ are",
+          "options": {
+            "A": "$60^0$ and $\\frac{E_0}{\\sqrt{2}}\\left(\\hat{a}_x - \\hat{a}_z\\right)e^{-j\\frac{\\pi\\times 10^4 (x+z)}{3\\sqrt{2}}}$ V/m",
+            "B": "$45^0$ and $\\frac{E_0}{\\sqrt{2}}\\left(\\hat{a}_x + \\hat{a}_z\\right)e^{-j\\frac{\\pi\\times 10^4 z}{3}}$ V/m",
+            "C": "$45^0$ and $\\frac{E_0}{\\sqrt{2}}\\left(\\hat{a}_x - \\hat{a}_z\\right)e^{-j\\frac{\\pi\\times 10^4 (x+z)}{3\\sqrt{2}}}$ V/m",
+            "D": "$60^0$ and $\\frac{E_0}{\\sqrt{2}}\\left(\\hat{a}_x - \\hat{a}_z\\right)e^{-j\\frac{\\pi\\times 10^4 z}{3}}$ V/m"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetics",
+          "topic": "Plane Waves",
+          "passage": "p3"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "The expression for $\\vec{E}_r$ is",
+          "options": {
+            "A": "$0.23\\frac{E_0}{\\sqrt{2}}\\left(\\hat{a}_x + \\hat{a}_z\\right)e^{-j\\frac{\\pi\\times 10^4 (x-z)}{3\\sqrt{2}}}$ V/m",
+            "B": "$-\\frac{E_0}{\\sqrt{2}}\\left(\\hat{a}_x + \\hat{a}_z\\right)e^{j\\frac{\\pi\\times 10^4 z}{3}}$ V/m",
+            "C": "$0.44\\frac{E_0}{\\sqrt{2}}\\left(\\hat{a}_x + \\hat{a}_z\\right)e^{-j\\frac{\\pi\\times 10^4 (x-z)}{3\\sqrt{2}}}$ V/m",
+            "D": "$\\frac{E_0}{\\sqrt{2}}\\left(\\hat{a}_x + \\hat{a}_z\\right)e^{-j\\frac{\\pi\\times 10^4 (x+z)}{3}}$ V/m"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Reflection of Waves",
+          "passage": "p3"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "The state-variable equations of the system shown in the figure above are",
+          "options": {
+            "A": "$\\dot{\\mathbf{X}} = \\begin{bmatrix}-1 & 0\\\\1 & -1\\end{bmatrix}\\mathbf{X} + \\begin{bmatrix}-1\\\\1\\end{bmatrix}u$\n$y = \\begin{bmatrix}1 & -1\\end{bmatrix}\\mathbf{X} + u$",
+            "B": "$\\dot{\\mathbf{X}} = \\begin{bmatrix}-1 & 0\\\\-1 & -1\\end{bmatrix}\\mathbf{X} + \\begin{bmatrix}-1\\\\1\\end{bmatrix}u$\n$y = \\begin{bmatrix}-1 & -1\\end{bmatrix}\\mathbf{X} + u$",
+            "C": "$\\dot{\\mathbf{X}} = \\begin{bmatrix}-1 & 0\\\\-1 & -1\\end{bmatrix}\\mathbf{X} + \\begin{bmatrix}-1\\\\1\\end{bmatrix}u$\n$y = \\begin{bmatrix}-1 & -1\\end{bmatrix}\\mathbf{X} - u$",
+            "D": "$\\dot{\\mathbf{X}} = \\begin{bmatrix}-1 & -1\\\\0 & -1\\end{bmatrix}\\mathbf{X} + \\begin{bmatrix}-1\\\\1\\end{bmatrix}u$\n$y = \\begin{bmatrix}1 & -1\\end{bmatrix}\\mathbf{X} - u$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "State Space",
+          "passage": "p4"
+        },
+        {
+          "number": 55,
+          "type": "SINGLE_CORRECT",
+          "text": "The state transition matrix $\\mathbf{e}^{\\mathbf{A}t}$ of the system shown in the figure above is",
+          "options": {
+            "A": "$\\begin{bmatrix}e^{-t} & 0\\\\te^{-t} & e^{-t}\\end{bmatrix}$",
+            "B": "$\\begin{bmatrix}e^{-t} & 0\\\\-te^{-t} & e^{-t}\\end{bmatrix}$",
+            "C": "$\\begin{bmatrix}e^{-t} & 0\\\\e^{-t} & e^{-t}\\end{bmatrix}$",
+            "D": "$\\begin{bmatrix}e^{-t} & -te^{-t}\\\\0 & e^{-t}\\end{bmatrix}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "State Transition Matrix",
+          "passage": "p4"
+        }
+      ]
+    },
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 56,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the grammatically CORRECT sentence:",
+          "options": {
+            "A": "Two and two add four.",
+            "B": "Two and two become four.",
+            "C": "Two and two are four.",
+            "D": "Two and two make four."
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Grammar"
+        },
+        {
+          "number": 57,
+          "type": "SINGLE_CORRECT",
+          "text": "Statement: You can always give me a ring whenever you need.\n\nWhich one of the following is the best inference from the above statement?",
+          "options": {
+            "A": "Because I have a nice caller tune.",
+            "B": "Because I have a better telephone facility.",
+            "C": "Because a friend in need is a friend indeed.",
+            "D": "Because you need not pay towards the telephone bills when you give me a ring."
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Verbal Reasoning"
+        },
+        {
+          "number": 58,
+          "type": "SINGLE_CORRECT",
+          "text": "In the summer of 2012, in New Delhi, the mean temperature of Monday to Wednesday was 41°C and of Tuesday to Thursday was 43°C. If the temperature on Thursday was 15% higher than that of Monday, then the temperature in °C on Thursday was",
+          "options": {
+            "A": "40",
+            "B": "43",
+            "C": "46",
+            "D": "49"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Averages"
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "Complete the sentence:\n\nDare ______ mistakes.",
+          "options": {
+            "A": "commit",
+            "B": "to commit",
+            "C": "committed",
+            "D": "committing"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 60,
+          "type": "SINGLE_CORRECT",
+          "text": "They were requested not to quarrel with others.\n\nWhich one of the following options is the closest in meaning to the word quarrel?",
+          "options": {
+            "A": "make out",
+            "B": "call out",
+            "C": "dig out",
+            "D": "fall out"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Synonyms"
+        },
+        {
+          "number": 61,
+          "type": "SINGLE_CORRECT",
+          "text": "A car travels 8 km in the first quarter of an hour, 6 km in the second quarter and 16 km in the third quarter. The average speed of the car in km per hour over the entire journey is",
+          "options": {
+            "A": "30",
+            "B": "36",
+            "C": "40",
+            "D": "24"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Speed and Distance"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "Find the sum to $n$ terms of the series $10 + 84 + 734 + .....$",
+          "options": {
+            "A": "$\\frac{9(9^n+1)}{10} + 1$",
+            "B": "$\\frac{9(9^n-1)}{8} + 1$",
+            "C": "$\\frac{9(9^n-1)}{8} + n$",
+            "D": "$\\frac{9(9^n-1)}{8} + n^2$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Series"
+        },
+        {
+          "number": 63,
+          "type": "SINGLE_CORRECT",
+          "text": "Statement: There were different streams of freedom movements in colonial India carried out by the moderates, liberals, radicals, socialists, and so on.\n\nWhich one of the following is the best inference from the above statement?",
+          "options": {
+            "A": "The emergence of nationalism in colonial India led to our Independence.",
+            "B": "Nationalism in India emerged in the context of colonialism.",
+            "C": "Nationalism in India is homogeneous.",
+            "D": "Nationalism in India is heterogeneous."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Verbal Reasoning"
+        },
+        {
+          "number": 64,
+          "type": "SINGLE_CORRECT",
+          "text": "The set of values of $p$ for which the roots of the equation $3x^2 + 2x + p(p-1) = 0$ are of opposite sign is",
+          "options": {
+            "A": "$(-\\infty, 0)$",
+            "B": "$(0, 1)$",
+            "C": "$(1, \\infty)$",
+            "D": "$(0, \\infty)$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Quadratic Equations"
+        },
+        {
+          "number": 65,
+          "type": "SINGLE_CORRECT",
+          "text": "What is the chance that a leap year, selected at random, will contain 53 Saturdays?",
+          "options": {
+            "A": "2/7",
+            "B": "3/7",
+            "C": "1/7",
+            "D": "5/7"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,978 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ce-2016-set-2",
+  "exam": "GATE",
+  "branch": "CE",
+  "year": 2016,
+  "set": 2,
+  "title": "GATE 2016 Civil Engineering, Set 2",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "CE2016.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "If I were you, I ______ that laptop. It’s much too expensive.",
+          "options": {
+            "A": "won’t buy",
+            "B": "shan’t buy",
+            "C": "wouldn’t buy",
+            "D": "would buy"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Conditionals"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "He $\\underline{\\text{turned a deaf ear to}}$ my request.\n\nWhat does the underlined phrasal verb mean?",
+          "options": {
+            "A": "ignored",
+            "B": "appreciated",
+            "C": "twisted",
+            "D": "returned"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Phrasal Verbs"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most appropriate set of words from the options given below to complete the following sentence.\n\n______ ______ is a will, ______ is a way.",
+          "options": {
+            "A": "Wear, there, their",
+            "B": "Were, their, there",
+            "C": "Where, there, there",
+            "D": "Where, their, their"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "($x$ % of $y$) + ($y$ % of $x$) is equivalent to ______.",
+          "options": {
+            "A": "2 % of $xy$",
+            "B": "2 % of $(xy/100)$",
+            "C": "$xy$ % of 100",
+            "D": "100 % of $xy$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Percentages"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "The sum of the digits of a two digit number is 12. If the new number formed by reversing the digits is greater than the original number by 54, find the original number.",
+          "options": {
+            "A": "39",
+            "B": "57",
+            "C": "66",
+            "D": "93"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Number Problems"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Two finance companies, P and Q, declared fixed annual rates of interest on the amounts invested with them. The rates of interest offered by these companies may differ from year to year. Year-wise annual rates of interest offered by these companies are shown by the line graph provided below.\n\nIf the amounts invested in the companies, P and Q, in 2006 are in the ratio 8:9, then the amounts received after one year as interests from companies P and Q would be in the ratio:",
+          "image": "ga-q6.png",
+          "options": {
+            "A": "2:3",
+            "B": "3:4",
+            "C": "6:7",
+            "D": "4:3"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Data Interpretation"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Today, we consider Ashoka as a great ruler because of the copious evidence he left behind in the form of stone carved edicts. Historians tend to correlate greatness of a king at his time with the availability of evidence today.\n\nWhich of the following can be logically inferred from the above sentences?",
+          "options": {
+            "A": "Emperors who do not leave significant sculpted evidence are completely forgotten.",
+            "B": "Ashoka produced stone carved edicts to ensure that later historians will respect him.",
+            "C": "Statues of kings are a reminder of their greatness.",
+            "D": "A king’s greatness, as we know him today, is interpreted by historians."
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical Inference"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Fact 1: Humans are mammals.\nFact 2: Some humans are engineers.\nFact 3: Engineers build houses.\n\nIf the above statements are facts, which of the following can be logically inferred?\n\nI. All mammals build houses.\nII. Engineers are mammals.\nIII. Some humans are not engineers.",
+          "options": {
+            "A": "II only.",
+            "B": "III only.",
+            "C": "I, II and III.",
+            "D": "I only."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Syllogisms"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "A square pyramid has a base perimeter $x$, and the slant height is half of the perimeter. What is the lateral surface area of the pyramid?",
+          "options": {
+            "A": "$x^2$",
+            "B": "$0.75\\,x^2$",
+            "C": "$0.50\\,x^2$",
+            "D": "$0.25\\,x^2$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Mensuration"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Ananth takes 6 hours and Bharath takes 4 hours to read a book. Both started reading copies of the book at the same time. After how many hours is the number of pages to be read by Ananth, twice that to be read by Bharath? Assume Ananth and Bharath read all the pages with constant pace.",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Time and Work"
+        }
+      ]
+    },
+    {
+      "title": "Civil Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "NUMERIC",
+          "text": "The spot speeds (expressed in km/hr) observed at a road section are 66, 62, 45, 79, 32, 51, 56, 60, 53, and 49. The median speed (expressed in km/hr) is ______ (Note: answer with one decimal accuracy)",
+          "answer": "54.49,54.51",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Spot Speed Studies"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The optimum value of the function $f(x) = x^2 - 4x + 2$ is",
+          "options": {
+            "A": "2 (maximum)",
+            "B": "2 (minimum)",
+            "C": "−2 (maximum)",
+            "D": "−2 (minimum)"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "The Fourier series of the function,\n\n$$\\begin{array}{ll} f(x) = 0, & -\\pi < x \\le 0 \\\\ \\quad\\;\\;\\, = \\pi - x, & 0 < x < \\pi \\end{array}$$\n\nin the interval $[-\\pi, \\pi]$ is\n\n$$f(x) = \\frac{\\pi}{4} + \\frac{2}{\\pi}\\left[\\frac{\\cos x}{1^2} + \\frac{\\cos 3x}{3^2} + \\ldots\\right] + \\left[\\frac{\\sin x}{1} + \\frac{\\sin 2x}{2} + \\frac{\\sin 3x}{3} + \\ldots\\right].$$\n\nThe convergence of the above Fourier series at $x = 0$ gives",
+          "options": {
+            "A": "$\\sum_{n=1}^{\\infty} \\frac{1}{n^2} = \\frac{\\pi^2}{6}$",
+            "B": "$\\sum_{n=1}^{\\infty} \\frac{(-1)^{n+1}}{n^2} = \\frac{\\pi^2}{12}$",
+            "C": "$\\sum_{n=1}^{\\infty} \\frac{1}{(2n-1)^2} = \\frac{\\pi^2}{8}$",
+            "D": "$\\sum_{n=1}^{\\infty} \\frac{(-1)^{n+1}}{2n-1} = \\frac{\\pi}{4}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Fourier Series"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "$X$ and Y are two random independent events. It is known that $P(X) = 0.40$ and $P(X \\cup Y^C) = 0.7$. Which one of the following is the value of $P(X \\cup Y)$ ?",
+          "options": {
+            "A": "0.7",
+            "B": "0.5",
+            "C": "0.4",
+            "D": "0.3"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "What is the value of $\\lim_{\\substack{x \\to 0 \\\\ y \\to 0}} \\frac{xy}{x^2 + y^2}$ ?",
+          "options": {
+            "A": "1",
+            "B": "−1",
+            "C": "0",
+            "D": "Limit does not exist"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Limits"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "The kinematic indeterminacy of the plane truss shown in the figure is",
+          "image": "q6.png",
+          "options": {
+            "A": "11",
+            "B": "8",
+            "C": "3",
+            "D": "0"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Kinematic Indeterminacy"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "As per IS 456-2000 for the design of reinforced concrete beam, the maximum allowable shear stress $(\\tau_{c\\,\\text{max}})$ depends on the",
+          "options": {
+            "A": "grade of concrete and grade of steel",
+            "B": "grade of concrete only",
+            "C": "grade of steel only",
+            "D": "grade of concrete and percentage of reinforcement"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Shear Design of RC Beams"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "An assembly made of a rigid arm A-B-C hinged at end A and supported by an elastic rope C-D at end C is shown in the figure. The members may be assumed to be weightless and the lengths of the respective members are as shown in the figure.\n\nUnder the action of a concentrated load $P$ at C as shown, the magnitude of tension developed in the rope is",
+          "image": "q8.png",
+          "options": {
+            "A": "$\\frac{3P}{\\sqrt{2}}$",
+            "B": "$\\frac{P}{\\sqrt{2}}$",
+            "C": "$\\frac{3P}{8}$",
+            "D": "$\\sqrt{2}P$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Support Reactions"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "As per Indian standards for bricks, minimum acceptable compressive strength of any class of burnt clay bricks in dry state is",
+          "options": {
+            "A": "10.0 MPa",
+            "B": "7.5 MPa",
+            "C": "5.0 MPa",
+            "D": "3.5 MPa"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Construction Materials and Management",
+          "topic": "Bricks"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "A construction project consists of twelve activities. The estimated duration (in days) required to complete each of the activities along with the corresponding network diagram is shown below.\n\n$$\\begin{array}{|c|l|c|}\\hline & \\text{Activity} & \\text{Duration (days)} \\\\ \\hline \\text{A} & \\text{Inauguration} & 1 \\\\ \\hline \\text{B} & \\text{Foundation work} & 7 \\\\ \\hline \\text{C} & \\text{Structural construction-1} & 30 \\\\ \\hline \\text{D} & \\text{Structural construction-2} & 30 \\\\ \\hline \\text{E} & \\text{Brick masonry work} & 25 \\\\ \\hline \\text{F} & \\text{Plastering} & 7 \\\\ \\hline \\text{G} & \\text{Flooring} & 25 \\\\ \\hline \\text{H} & \\text{Electrification} & 7 \\\\ \\hline \\text{I} & \\text{Plumbing} & 7 \\\\ \\hline \\text{J} & \\text{Wood work} & 7 \\\\ \\hline \\text{K} & \\text{Coloring} & 3 \\\\ \\hline \\text{L} & \\text{Handing over function} & 1 \\\\ \\hline \\end{array}$$\n\nTotal floats (in days) for the activities 5-7 and 11-12 for the project are, respectively,",
+          "image": "q10.png",
+          "options": {
+            "A": "25 and 1",
+            "B": "1 and 1",
+            "C": "0 and 0",
+            "D": "81 and 0"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Construction Materials and Management",
+          "topic": "CPM"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "A strip footing is resting on the surface of a purely clayey soil deposit. If the width of the footing is doubled, the ultimate bearing capacity of the soil",
+          "options": {
+            "A": "becomes double",
+            "B": "becomes half",
+            "C": "becomes four-times",
+            "D": "remains the same"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Bearing Capacity"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "The relationship between the specific gravity of sand ($G$) and the hydraulic gradient ($i$) to initiate quick condition in the sand layer having porosity of 30% is",
+          "options": {
+            "A": "$G = 0.7i + 1$",
+            "B": "$G = 1.43i - 1$",
+            "C": "$G = 1.43i + 1$",
+            "D": "$G = 0.7i - 1$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Quick Condition"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "The results of a consolidation test on an undisturbed soil, sampled at a depth of 10 m below the ground level are as follows:\n\nSaturated unit weight : 16 kN/m$^3$\nPre-consolidation pressure : 90 kPa\n\nThe water table was encountered at the ground level. Assuming the unit weight of water as 10 kN/m$^3$, the over-consolidation ratio of the soil is",
+          "options": {
+            "A": "0.67",
+            "B": "1.50",
+            "C": "1.77",
+            "D": "2.00"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Consolidation"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Profile of a weir on permeable foundation is shown in figure I and an elementary profile of 'upstream pile only case' according to Khosla's theory is shown in figure II. The uplift pressure heads at key points Q, R and S are 3.14 m, 2.75 m and 0 m, respectively (refer figure II).\n\nWhat is the uplift pressure head at point P downstream of the weir (junction of floor and pile as shown in the figure I)?",
+          "image": "q14.png",
+          "options": {
+            "A": "2.75 m",
+            "B": "1.25 m",
+            "C": "0.8 m",
+            "D": "Data not sufficient"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Khosla's Theory"
+        },
+        {
+          "number": 15,
+          "type": "NUMERIC",
+          "text": "Water table of an aquifer drops by 100 cm over an area of 1000 km$^2$. The porosity and specific retention of the aquifer material are 25% and 5%, respectively. The amount of water (expressed in km$^3$) drained out from the area is ______",
+          "answer": "0.19,0.21",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Groundwater"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "Group I contains the types of fluids while Group II contains the shear stress - rate of shear relationship of different types of fluids, as shown in the figure.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Group I} & \\text{Group II} \\\\ \\hline \\text{P. Newtonian fluid} & \\text{1. Curve 1} \\\\ \\hline \\text{Q. Pseudo plastic fluid} & \\text{2. Curve 2} \\\\ \\hline \\text{R. Plastic fluid} & \\text{3. Curve 3} \\\\ \\hline \\text{S. Dilatant fluid} & \\text{4. Curve 4} \\\\ \\hline & \\text{5. Curve 5} \\\\ \\hline \\end{array}$$\n\nThe correct match between Group I and Group II is",
+          "image": "q16.png",
+          "options": {
+            "A": "P-2, Q-4, R-1, S-5",
+            "B": "P-2, Q-5, R-4, S-1",
+            "C": "P-2, Q-4, R-5, S-3",
+            "D": "P-2, Q-1, R-3, S-4"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Types of Fluids"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "The atmospheric layer closest to the earth surface is",
+          "options": {
+            "A": "the mesosphere",
+            "B": "the stratosphere",
+            "C": "the thermosphere",
+            "D": "the troposphere"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Atmosphere"
+        },
+        {
+          "number": 18,
+          "type": "NUMERIC",
+          "text": "A water supply board is responsible for treating 1500 m$^3$/day of water. A settling column analysis indicates that an overflow rate of 20 m/day will produce satisfactory removal for a depth of 3.1 m. It is decided to have two circular settling tanks in parallel. The required diameter (expressed in m) of the settling tanks is ______",
+          "answer": "6.8,7.0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Sedimentation"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "The hardness of a ground water sample was found to be 420 mg/L as $\\text{CaCO}_3$. A softener containing ion exchange resins was installed to reduce the total hardness to 75 mg/L as $\\text{CaCO}_3$ before supplying to 4 households. Each household gets treated water at a rate of 540 L/day. If the efficiency of the softener is 100%, the bypass flow rate (expressed in L/day) is ______",
+          "answer": "380,390",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Water Softening"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "The sound pressure (expressed in µPa) of the faintest sound that a normal healthy individual can hear is",
+          "options": {
+            "A": "0.2",
+            "B": "2",
+            "C": "20",
+            "D": "55"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Noise Pollution"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "In the context of the IRC 58-2011 guidelines for rigid pavement design, consider the following pair of statements.\n\nI: Radius of relative stiffness is directly related to modulus of elasticity of concrete and inversely related to Poisson's ratio\nII: Radius of relative stiffness is directly related to thickness of slab and modulus of subgrade reaction.\n\nWhich one of the following combinations is correct?",
+          "options": {
+            "A": "I: True; II: True",
+            "B": "I: False; II: False",
+            "C": "I: True; II: False",
+            "D": "I: False; II: True"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Rigid Pavements"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "If the total number of commercial vehicles per day ranges from 3000 to 6000, the minimum percentage of commercial traffic to be surveyed for axle load is",
+          "options": {
+            "A": "15",
+            "B": "20",
+            "C": "25",
+            "D": "30"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Axle Load Survey"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "Optimal flight planning for a photogrammetric survey should be carried out considering",
+          "options": {
+            "A": "only side-lap",
+            "B": "only end-lap",
+            "C": "either side-lap or end-lap",
+            "D": "both side-lap as well as end-lap"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geomatics Engineering",
+          "topic": "Photogrammetry"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "The reduced bearing of a 10 m long line is N30°E. The departure of the line is",
+          "options": {
+            "A": "10.00 m",
+            "B": "8.66 m",
+            "C": "7.52 m",
+            "D": "5.00 m"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geomatics Engineering",
+          "topic": "Traversing"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "A circular curve of radius R connects two straights with a deflection angle of 60°. The tangent length is",
+          "options": {
+            "A": "0.577 R",
+            "B": "1.155 R",
+            "C": "1.732 R",
+            "D": "3.464 R"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geomatics Engineering",
+          "topic": "Curves"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following linear system.\n\n$x + 2y - 3z = a$\n$2x + 3y + 3z = b$\n$5x + 9y - 6z = c$\n\nThis system is consistent if $a$, $b$ and $c$ satisfy the equation",
+          "options": {
+            "A": "$7a - b - c = 0$",
+            "B": "$3a + b - c = 0$",
+            "C": "$3a - b + c = 0$",
+            "D": "$7a - b + c = 0$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "System of Linear Equations"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "If $f(x)$ and $g(x)$ are two probability density functions,\n\n$$f(x) = \\begin{cases} \\frac{x}{a} + 1 & : -a \\le x < 0 \\\\ -\\frac{x}{a} + 1 & : 0 \\le x \\le a \\\\ 0 & : \\text{otherwise} \\end{cases}$$\n\n$$g(x) = \\begin{cases} -\\frac{x}{a} & : -a \\le x < 0 \\\\ \\frac{x}{a} & : 0 \\le x \\le a \\\\ 0 & : \\text{otherwise} \\end{cases}$$\n\nWhich one of the following statements is true?",
+          "options": {
+            "A": "Mean of $f(x)$ and $g(x)$ are same; Variance of $f(x)$ and $g(x)$ are same",
+            "B": "Mean of $f(x)$ and $g(x)$ are same; Variance of $f(x)$ and $g(x)$ are different",
+            "C": "Mean of $f(x)$ and $g(x)$ are different; Variance of $f(x)$ and $g(x)$ are same",
+            "D": "Mean of $f(x)$ and $g(x)$ are different; Variance of $f(x)$ and $g(x)$ are different"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability Distributions"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "The angle of intersection of the curves $x^2 = 4y$ and $y^2 = 4x$ at point (0, 0) is",
+          "options": {
+            "A": "0°",
+            "B": "30°",
+            "C": "45°",
+            "D": "90°"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Angle between Curves"
+        },
+        {
+          "number": 29,
+          "type": "NUMERIC",
+          "text": "The area between the parabola $x^2 = 8y$ and the straight line $y = 8$ is ______.",
+          "answer": "85.0,85.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Area under Curves"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "The quadratic approximation of $f(x) = x^3 - 3x^2 - 5$ at the point $x = 0$ is",
+          "options": {
+            "A": "$3x^2 - 6x - 5$",
+            "B": "$-3x^2 - 5$",
+            "C": "$-3x^2 + 6x - 5$",
+            "D": "$3x^2 - 5$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Taylor Series"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "An elastic isotropic body is in a hydrostatic state of stress as shown in the figure. For no change in the volume to occur, what should be its Poisson's ratio?",
+          "image": "q31.png",
+          "options": {
+            "A": "0.00",
+            "B": "0.25",
+            "C": "0.50",
+            "D": "1.00"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Elastic Constants"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "For the stress state (in MPa) shown in the figure, the major principal stress is 10 MPa.\n\nThe shear stress $\\tau$ is",
+          "image": "q32.png",
+          "options": {
+            "A": "10.0 MPa",
+            "B": "5.0 MPa",
+            "C": "2.5 MPa",
+            "D": "0.0 MPa"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Principal Stresses"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "The portal frame shown in the figure is subjected to a uniformly distributed vertical load $w$ (per unit length).\n\nThe bending moment in the beam at the joint ‘Q’ is",
+          "image": "q33.png",
+          "options": {
+            "A": "zero",
+            "B": "$\\frac{wL^2}{24}$ (hogging)",
+            "C": "$\\frac{wL^2}{12}$ (hogging)",
+            "D": "$\\frac{wL^2}{8}$ (sagging)"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Frames"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the structural system shown in the figure under the action of weight $W$. All the joints are hinged. The properties of the members in terms of length ($L$), area ($A$) and the modulus of elasticity ($E$) are also given in the figure. Let $L$, $A$ and $E$ be 1 m, 0.05 m$^2$ and $30 \\times 10^6$ N/m$^2$, respectively, and $W$ be 100 kN.\n\nWhich one of the following sets gives the correct values of the force, stress and change in length of the horizontal member QR?",
+          "image": "q34.png",
+          "options": {
+            "A": "Compressive force = 25 kN; Stress = 250 kN/m$^2$; Shortening = 0.0118 m",
+            "B": "Compressive force = 14.14 kN; Stress = 141.4 kN/m$^2$; Extension = 0.0118 m",
+            "C": "Compressive force = 100 kN; Stress = 1000 kN/m$^2$; Shortening = 0.0417 m",
+            "D": "Compressive force = 100 kN; Stress = 1000 kN/m$^2$; Extension = 0.0417 m"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Trusses"
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "A haunched (varying depth) reinforced concrete beam is simply supported at both ends, as shown in the figure. The beam is subjected to a uniformly distributed factored load of intensity 10 kN/m. The design shear force (expressed in kN) at the section X-X of the beam is ______",
+          "image": "q35.png",
+          "answer": "64,66",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Shear Design of RC Beams"
+        },
+        {
+          "number": 36,
+          "type": "NUMERIC",
+          "text": "A 450 mm long plain concrete prism is subjected to the concentrated vertical loads as shown in the figure. Cross section of the prism is given as 150 mm × 150 mm. Considering linear stress distribution across the cross-section, the modulus of rupture (expressed in MPa) is ______",
+          "image": "q36.png",
+          "answer": "2.9,3.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Modulus of Rupture"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "Two bolted plates under tension with alternative arrangement of bolt holes are shown in figures 1 and 2. The hole diameter, pitch, and gauge length are d, p and g, respectively.\n\nWhich one of the following conditions must be ensured to have higher net tensile capacity of configuration shown in Figure 2 than that shown in Figure 1 ?",
+          "image": "q37.png",
+          "options": {
+            "A": "$p^2 > 2gd$",
+            "B": "$p^2 < \\sqrt{4gd}$",
+            "C": "$p^2 > 4gd$",
+            "D": "$p > 4gd$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Bolted Connections"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "A fixed-end beam is subjected to a concentrated load $(P)$ as shown in the figure. The beam has two different segments having different plastic moment capacities $(M_p, 2M_p)$ as shown.\n\nThe minimum value of load $(P)$ at which the beam would collapse (ultimate load) is",
+          "image": "q38.png",
+          "options": {
+            "A": "$7.5M_P/L$",
+            "B": "$5.0M_P/L$",
+            "C": "$4.5M_P/L$",
+            "D": "$2.5M_P/L$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Plastic Analysis"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "The activity-on-arrow network of activities for a construction project is shown in the figure. The durations (expressed in days) of the activities are mentioned below the arrows.\n\nThe critical duration for this construction project is",
+          "image": "q39.png",
+          "options": {
+            "A": "13 days",
+            "B": "14 days",
+            "C": "15 days",
+            "D": "16 days"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Construction Materials and Management",
+          "topic": "CPM"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "The seepage occurring through an earthen dam is represented by a flownet comprising of 10 equipotential drops and 20 flow channels. The coefficient of permeability of the soil is 3 mm/min and the head loss is 5 m. The rate of seepage (expressed in cm$^3$/s per m length of the dam) through the earthen dam is ______",
+          "answer": "495,505",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Flow Nets"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "The soil profile at a site consists of a 5 m thick sand layer underlain by a $c$-$\\phi$ soil as shown in figure. The water table is found 1 m below the ground level. The entire soil mass is retained by a concrete retaining wall and is in the active state. The back of the wall is smooth and vertical. The total active earth pressure (expressed in kN/m$^2$) at point A as per Rankine's theory is ______",
+          "image": "q41.png",
+          "answer": "69.0,70.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Earth Pressure"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "OMC-SP and MDD-SP denote the optimum moisture content and maximum dry density obtained from standard Proctor compaction test, respectively. OMC-MP and MDD-MP denote the optimum moisture content and maximum dry density obtained from the modified Proctor compaction test, respectively. Which one of the following is correct?",
+          "options": {
+            "A": "OMC-SP < OMC-MP and MDD-SP < MDD-MP",
+            "B": "OMC-SP > OMC-MP and MDD-SP < MDD-MP",
+            "C": "OMC-SP < OMC-MP and MDD-SP > MDD-MP",
+            "D": "OMC-SP > OMC-MP and MDD-SP > MDD-MP"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Compaction"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "Water flows from P to Q through two soil samples, Soil 1 and Soil 2, having cross sectional area of 80 cm$^2$ as shown in the figure. Over a period of 15 minutes, 200 ml of water was observed to pass through any cross section. The flow conditions can be assumed to be steady state. If the coefficient of permeability of Soil 1 is 0.02 mm/s, the coefficient of permeability of Soil 2 (expressed in mm/s) would be ______",
+          "image": "q43.png",
+          "answer": "0.04,0.05",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Permeability"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "A 4 m wide strip footing is founded at a depth of 1.5 m below the ground surface in a $c$-$\\phi$ soil as shown in the figure. The water table is at a depth of 5.5 m below ground surface. The soil properties are: $c'$ = 35 kN/m$^2$, $\\phi'$ = 28.63°, $\\gamma_{sat}$ = 19 kN/m$^3$, $\\gamma_{bulk}$ = 17 kN/m$^3$ and $\\gamma_w$ = 9.81 kN/m$^3$. The values of bearing capacity factors for different $\\phi'$ are given below.\n\n$$\\begin{array}{|c|c|c|c|}\\hline \\phi' & N_c & N_q & N_\\gamma \\\\ \\hline 15° & 12.9 & 4.4 & 2.5 \\\\ \\hline 20° & 17.7 & 7.4 & 5.0 \\\\ \\hline 25° & 25.1 & 12.7 & 9.7 \\\\ \\hline 30° & 37.2 & 22.5 & 19.7 \\\\ \\hline \\end{array}$$\n\nUsing Terzaghi's bearing capacity equation and a factor of safety $F_s = 2.5$, the net safe bearing capacity (expressed in kN/m$^2$) for local shear failure of the soil is ______",
+          "image": "q44.png",
+          "answer": "298,300",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Bearing Capacity"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "A square plate is suspended vertically from one of its edges using a hinge support as shown in figure. A water jet of 20 mm diameter having a velocity of 10 m/s strikes the plate at its mid-point, at an angle of 30° with the vertical. Consider $g$ as 9.81 m/s$^2$ and neglect the self-weight of the plate. The force F (expressed in N) required to keep the plate in its vertical position is ______",
+          "image": "q45.png",
+          "answer": "7.4,8.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Impact of Jets"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "The ordinates of a one-hour unit hydrograph at sixty minute interval are 0, 3, 12, 8, 6, 3 and 0 m$^3$/s. A two-hour storm of 4 cm excess rainfall occurred in the basin from 10 AM. Considering constant base flow of 20 m$^3$/s, the flow of the river (expressed in m$^3$/s) at 1 PM is ______",
+          "answer": "59,61",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Hydrographs"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "A 3 m wide rectangular channel carries a flow of 6 m$^3$/s. The depth of flow at a section P is 0.5 m. A flat-topped hump is to be placed at the downstream of the section P. Assume negligible energy loss between section P and hump, and consider $g$ as 9.81 m/s$^2$. The maximum height of the hump (expressed in m) which will not change the depth of flow at section P is ______",
+          "answer": "0.19,0.21",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Open Channel Flow"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "A penstock of 1 m diameter and 5 km length is used to supply water from a reservoir to an impulse turbine. A nozzle of 15 cm diameter is fixed at the end of the penstock. The elevation difference between the turbine and water level in the reservoir is 500 m. Consider the head loss due to friction as 5% of the velocity head available at the jet. Assume unit weight of water = 10 kN/m$^3$ and acceleration due to gravity ($g$) = 10 m/s$^2$. If the overall efficiency is 80%, power generated (expressed in kW and rounded to nearest integer) is ______",
+          "answer": "6560,6580",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Hydraulic Turbines"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "A tracer takes 100 days to travel from Well-1 to Well-2 which are 100 m apart. The elevation of water surface in Well-2 is 3 m below that in Well-1. Assuming porosity equal to 15%, the coefficient of permeability (expressed in m/day) is",
+          "options": {
+            "A": "0.30",
+            "B": "0.45",
+            "C": "1.00",
+            "D": "5.00"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Water Resources Engineering",
+          "topic": "Groundwater"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "A sample of water has been analyzed for common ions and results are presented in the form of a bar diagram as shown.\n\nThe non-carbonate hardness (expressed in mg/L as $\\text{CaCO}_3$) of the sample is",
+          "image": "q50.png",
+          "options": {
+            "A": "40",
+            "B": "165",
+            "C": "195",
+            "D": "205"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environmental Engineering",
+          "topic": "Hardness of Water"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "A noise meter located at a distance of 30 m from a point source recorded 74 dB. The reading at a distance of 60 m from the point source would be ______",
+          "answer": "67,69",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Noise Pollution"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "For a wastewater sample, the three-day biochemical oxygen demand at incubation temperature of 20°C ($\\text{BOD}_{\\text{3day, 20°C}}$) is estimated as 200 mg/L. Taking the value of the first order BOD reaction rate constant as 0.22 day$^{-1}$, the five-day BOD (expressed in mg/L) of the wastewater at incubation temperature of 20°C ($\\text{BOD}_{\\text{5day, 20°c}}$) would be ______",
+          "answer": "275,278",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "BOD",
+          "note": "The last subscript is printed \"20°c\", with a small c."
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "The critical flow ratios for a three-phase signal are found to be 0.30, 0.25, and 0.25. The total time lost in the cycle is 10 s. Pedestrian crossings at this junction are not significant. The respective Green times (expressed in seconds and rounded off to the nearest integer) for the three phases are",
+          "options": {
+            "A": "34, 28, and 28",
+            "B": "40, 25, and 25",
+            "C": "40, 30, and 30",
+            "D": "50, 25, and 25"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Transportation Engineering",
+          "topic": "Signal Design"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "A motorist traveling at 100 km/h on a highway needs to take the next exit, which has a speed limit of 50 km/h. The section of the roadway before the ramp entry has a downgrade of 3% and coefficient of friction ($f$) is 0.35. In order to enter the ramp at the maximum allowable speed limit, the braking distance (expressed in m) from the exit ramp is ______",
+          "answer": "92,93",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Braking Distance"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "A tall tower was photographed from an elevation of 700 m above the datum. The radial distances of the top and bottom of the tower from the principal points are 112.50 mm and 82.40 mm, respectively. If the bottom of the tower is at an elevation 250 m above the datum, then the height (expressed in m) of the tower is ______",
+          "answer": "120,121",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geomatics Engineering",
+          "topic": "Photogrammetry"
+        }
+      ]
+    }
+  ]
+}

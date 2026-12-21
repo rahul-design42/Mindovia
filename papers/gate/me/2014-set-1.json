@@ -1,0 +1,929 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-me-2014-set-1",
+  "exam": "GATE",
+  "branch": "ME",
+  "year": 2014,
+  "set": 1,
+  "title": "GATE 2014 Mechanical Engineering, Set 1",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "ME2014.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most appropriate phrase from the options given below to complete the following sentence.\n\nThe aircraft ______ take off as soon as its flight plan was filed.",
+          "options": {
+            "A": "is allowed to",
+            "B": "will be allowed to",
+            "C": "was allowed to",
+            "D": "has been allowed to"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence completion"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Read the statements:\n\nAll women are entrepreneurs.\nSome women are doctors.\n\nWhich of the following conclusions can be logically inferred from the above statements?",
+          "options": {
+            "A": "All women are doctors",
+            "B": "All doctors are entrepreneurs",
+            "C": "All entrepreneurs are women",
+            "D": "Some entrepreneurs are doctors"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Syllogisms"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most appropriate word from the options given below to complete the following sentence.\n\nMany ancient cultures attributed disease to supernatural causes. However, modern science has largely helped ______ such notions.",
+          "options": {
+            "A": "impel",
+            "B": "dispel",
+            "C": "propel",
+            "D": "repel"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence completion"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "The statistics of runs scored in a series by four batsmen are provided in the following table. Who is the most $\\underline{\\text{consistent}}$ batsman of these four?\n$$\\begin{array}{|c|c|c|}\\hline \\text{Batsman} & \\text{Average} & \\text{Standard deviation} \\\\ \\hline \\text{K} & 31.2 & 5.21 \\\\ \\hline \\text{L} & 46.0 & 6.35 \\\\ \\hline \\text{M} & 54.4 & 6.22 \\\\ \\hline \\text{N} & 17.9 & 5.90 \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "K",
+            "B": "L",
+            "C": "M",
+            "D": "N"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Statistics"
+        },
+        {
+          "number": 5,
+          "type": "NUMERIC",
+          "text": "What is the next number in the series?\n\n12  35  81  173  357  ______",
+          "answer": "725",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "General Aptitude",
+          "topic": "Number series"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Find the odd one from the following group:\n\nW,E,K,O    I,Q,W,A    F,N,T,X    N,V,B,D",
+          "options": {
+            "A": "W,E,K,O",
+            "B": "I,Q,W,A",
+            "C": "F,N,T,X",
+            "D": "N,V,B,D"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Odd one out"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "For submitting tax returns, all resident males with annual income below Rs 10 lakh should fill up Form P and all resident females with income below Rs 8 lakh should fill up Form Q. All people with incomes above Rs 10 lakh should fill up Form R, except non residents with income above Rs 15 lakhs, who should fill up Form S. All others should fill Form T. An example of a person who should fill Form T is",
+          "options": {
+            "A": "a resident male with annual income Rs 9 lakh",
+            "B": "a resident female with annual income Rs 9 lakh",
+            "C": "a non-resident male with annual income Rs 16 lakh",
+            "D": "a non-resident female with annual income Rs 16 lakh"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical reasoning"
+        },
+        {
+          "number": 8,
+          "type": "NUMERIC",
+          "text": "A train that is 280 metres long, travelling at a uniform speed, crosses a platform in 60 seconds and passes a man standing on the platform in 20 seconds. What is the length of the platform in metres?",
+          "answer": "560",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "General Aptitude",
+          "topic": "Speed and distance"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "The exports and imports (in crores of Rs.) of a country from 2000 to 2007 are given in the following bar chart. If the trade deficit is defined as excess of imports over exports, in which year is the trade deficit 1/5th of the exports?",
+          "image": "ga-q9.png",
+          "options": {
+            "A": "2005",
+            "B": "2004",
+            "C": "2007",
+            "D": "2006"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Data interpretation"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "You are given three coins: one has heads on both faces, the second has tails on both faces, and the third has a head on one face and a tail on the other. You choose a coin at random and toss it, and it comes up heads. The probability that the other face is tails is",
+          "options": {
+            "A": "1/4",
+            "B": "1/3",
+            "C": "1/2",
+            "D": "2/3"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        }
+      ]
+    },
+    {
+      "title": "Mechanical Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Given that the determinant of the matrix $\\begin{bmatrix} 1 & 3 & 0 \\\\ 2 & 6 & 4 \\\\ -1 & 0 & 2 \\end{bmatrix}$ is $-12$, the determinant of the matrix $\\begin{bmatrix} 2 & 6 & 0 \\\\ 4 & 12 & 8 \\\\ -2 & 0 & 4 \\end{bmatrix}$ is",
+          "options": {
+            "A": "$-96$",
+            "B": "$-24$",
+            "C": "24",
+            "D": "96"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Determinants"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "$\\underset{x \\to 0}{\\text{Lt}}\\ \\frac{x-\\sin x}{1-\\cos x}$ is",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "3",
+            "D": "not defined"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Limits"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "The argument of the complex number $\\frac{1+i}{1-i}$, where $i=\\sqrt{-1}$, is",
+          "options": {
+            "A": "$-\\pi$",
+            "B": "$-\\frac{\\pi}{2}$",
+            "C": "$\\frac{\\pi}{2}$",
+            "D": "$\\pi$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Numbers"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "The matrix form of the linear system $\\frac{\\text{d}x}{\\text{d}t}=3x-5y$ and $\\frac{\\text{d}y}{\\text{d}t}=4x+8y$ is",
+          "options": {
+            "A": "$\\frac{\\text{d}}{\\text{d}t}\\begin{Bmatrix} x \\\\ y \\end{Bmatrix}=\\begin{bmatrix} 3 & -5 \\\\ 4 & 8 \\end{bmatrix}\\begin{Bmatrix} x \\\\ y \\end{Bmatrix}$",
+            "B": "$\\frac{\\text{d}}{\\text{d}t}\\begin{Bmatrix} x \\\\ y \\end{Bmatrix}=\\begin{bmatrix} 3 & 8 \\\\ 4 & -5 \\end{bmatrix}\\begin{Bmatrix} x \\\\ y \\end{Bmatrix}$",
+            "C": "$\\frac{\\text{d}}{\\text{d}t}\\begin{Bmatrix} x \\\\ y \\end{Bmatrix}=\\begin{bmatrix} 4 & -5 \\\\ 3 & 8 \\end{bmatrix}\\begin{Bmatrix} x \\\\ y \\end{Bmatrix}$",
+            "D": "$\\frac{\\text{d}}{\\text{d}t}\\begin{Bmatrix} x \\\\ y \\end{Bmatrix}=\\begin{bmatrix} 4 & 8 \\\\ 3 & -5 \\end{bmatrix}\\begin{Bmatrix} x \\\\ y \\end{Bmatrix}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Systems of Differential Equations"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following describes the relationship among the three vectors, $\\hat{i}+\\hat{j}+\\hat{k}$, $2\\hat{i}+3\\hat{j}+\\hat{k}$ and $5\\hat{i}+6\\hat{j}+4\\hat{k}$?",
+          "options": {
+            "A": "The vectors are mutually perpendicular",
+            "B": "The vectors are linearly dependent",
+            "C": "The vectors are linearly independent",
+            "D": "The vectors are unit vectors"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Linear Dependence of Vectors"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "A circular rod of length '$L$' and area of cross-section '$A$' has a modulus of elasticity '$E$' and coefficient of thermal expansion '$\\alpha$'. One end of the rod is fixed and other end is free. If the temperature of the rod is increased by $\\Delta T$, then",
+          "options": {
+            "A": "stress developed in the rod is $E\\ \\alpha\\ \\Delta T$ and strain developed in the rod is $\\alpha\\ \\Delta T$",
+            "B": "both stress and strain developed in the rod are zero",
+            "C": "stress developed in the rod is zero and strain developed in the rod is $\\alpha\\ \\Delta T$",
+            "D": "stress developed in the rod is $E\\ \\alpha\\ \\Delta T$ and strain developed in the rod is zero"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Mechanics of Materials",
+          "topic": "Thermal Stress"
+        },
+        {
+          "number": 7,
+          "type": "NUMERIC",
+          "text": "A metallic rod of 500 mm length and 50 mm diameter, when subjected to a tensile force of 100 kN at the ends, experiences an increase in its length by 0.5 mm and a reduction in its diameter by 0.015 mm. The Poisson's ratio of the rod material is ______",
+          "answer": "0.29,0.31",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Poisson's Ratio"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Critical damping is the",
+          "options": {
+            "A": "largest amount of damping for which no oscillation occurs in free vibration",
+            "B": "smallest amount of damping for which no oscillation occurs in free vibration",
+            "C": "largest amount of damping for which the motion is simple harmonic in free vibration",
+            "D": "smallest amount of damping for which the motion is simple harmonic in free vibration"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Damped Vibration"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "A circular object of radius $r$ rolls without slipping on a horizontal level floor with the center having velocity $V$. The velocity at the point of contact between the object and the floor is",
+          "options": {
+            "A": "zero",
+            "B": "$V$ in the direction of motion",
+            "C": "$V$ opposite to the direction of motion",
+            "D": "$V$ vertically upward from the floor"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mechanics",
+          "topic": "Rolling Motion"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "For the given statements:\n\nI. Mating spur gear teeth is an example of higher pair\nII. A revolute joint is an example of lower pair\n\nIndicate the correct answer.",
+          "options": {
+            "A": "Both I and II are false",
+            "B": "I is true and II is false",
+            "C": "I is false and II is true",
+            "D": "Both I and II are true"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Kinematic Pairs"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "A rigid link PQ is 2 m long and oriented at $20^\\circ$ to the horizontal as shown in the figure. The magnitude and direction of velocity $\\text{V}_\\text{Q}$, and the direction of velocity $\\text{V}_\\text{P}$ are given. The magnitude of $\\text{V}_\\text{P}$ (in m/s) at this instant is",
+          "image": "q11.png",
+          "options": {
+            "A": "2.14",
+            "B": "1.89",
+            "C": "1.21",
+            "D": "0.96"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Velocity Analysis"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "Biot number signifies the ratio of",
+          "options": {
+            "A": "convective resistance in the fluid to conductive resistance in the solid",
+            "B": "conductive resistance in the solid to convective resistance in the fluid",
+            "C": "inertia force to viscous force in the fluid",
+            "D": "buoyancy force to viscous force in the fluid"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Heat Transfer",
+          "topic": "Biot Number"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "The maximum theoretical work obtainable, when a system interacts to equilibrium with a reference environment, is called",
+          "options": {
+            "A": "Entropy",
+            "B": "Enthalpy",
+            "C": "Exergy",
+            "D": "Rothalpy"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Exergy"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a two-dimensional laminar flow over a long cylinder as shown in the figure below.\n\nThe free stream velocity is $\\text{U}_\\infty$ and the free stream temperature $\\text{T}_\\infty$ is lower than the cylinder surface temperature $\\text{T}_\\text{s}$. The local heat transfer coefficient is minimum at point",
+          "image": "q14.png",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Heat Transfer",
+          "topic": "Flow over a Cylinder"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "For a completely submerged body with centre of gravity 'G' and centre of buoyancy 'B', the condition of stability will be",
+          "options": {
+            "A": "G is located below B",
+            "B": "G is located above B",
+            "C": "G and B are coincident",
+            "D": "independent of the locations of G and B"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Stability of Submerged Bodies"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "In a power plant, water (density = 1000 kg/m$^3$) is pumped from 80 kPa to 3 MPa. The pump has an isentropic efficiency of 0.85. Assuming that the temperature of the water remains the same, the specific work (in kJ/kg) supplied to the pump is",
+          "options": {
+            "A": "0.34",
+            "B": "2.48",
+            "C": "2.92",
+            "D": "3.43"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Pump Work"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following is a CFC refrigerant?",
+          "options": {
+            "A": "R744",
+            "B": "R290",
+            "C": "R502",
+            "D": "R718"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Refrigerants"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "The jobs arrive at a facility, for service, in a random manner. The probability distribution of number of arrivals of jobs in a fixed time interval is",
+          "options": {
+            "A": "Normal",
+            "B": "Poisson",
+            "C": "Erlang",
+            "D": "Beta"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Industrial Engineering",
+          "topic": "Queuing Theory"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "In exponential smoothening method, which one of the following is true?",
+          "options": {
+            "A": "$0 \\le \\alpha \\le 1$ and high value of $\\alpha$ is used for stable demand",
+            "B": "$0 \\le \\alpha \\le 1$ and high value of $\\alpha$ is used for unstable demand",
+            "C": "$\\alpha \\ge 1$ and high value of $\\alpha$ is used for stable demand",
+            "D": "$\\alpha \\le 0$ and high value of $\\alpha$ is used for unstable demand"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Industrial Engineering",
+          "topic": "Forecasting"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "For machining a rectangular island represented by coordinates P(0,0), Q(100,0), R(100,50) and S(0,50) on a casting using CNC milling machine, an end mill with a diameter of 16 mm is used. The trajectory of the cutter centre to machine the island PQRS is",
+          "options": {
+            "A": "$(-8,-8)$, $(108,-8)$, $(108,58)$, $(-8,58)$, $(-8,-8)$",
+            "B": "$(8,8)$, $(94,8)$, $(94,44)$, $(8,44)$, $(8,8)$",
+            "C": "$(-8,8)$, $(94,0)$, $(94,44)$, $(8,44)$, $(-8,8)$",
+            "D": "$(0,0)$, $(100,0)$, $(100,50)$, $(50,0)$, $(0,0)$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "CNC Machining"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following instruments is widely used to check and calibrate geometric features of machine tools during their assembly?",
+          "options": {
+            "A": "Ultrasonic probe",
+            "B": "Coordinate Measuring Machine (CMM)",
+            "C": "Laser interferometer",
+            "D": "Vernier calipers"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metrology"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "The major difficulty during welding of aluminium is due to its",
+          "options": {
+            "A": "high tendency of oxidation",
+            "B": "high thermal conductivity",
+            "C": "low melting point",
+            "D": "low density"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Welding"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "The main cutting force acting on a tool during the turning (orthogonal cutting) operation of a metal is 400 N. The turning was performed using 2 mm depth of cut and 0.1 mm/rev feed rate. The specific cutting pressure (in N/mm$^2$) is",
+          "options": {
+            "A": "1000",
+            "B": "2000",
+            "C": "3000",
+            "D": "4000"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Specific Cutting Pressure"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "The process of reheating the martensitic steel to reduce its brittleness without any significant loss in its hardness is",
+          "options": {
+            "A": "normalising",
+            "B": "annealing",
+            "C": "quenching",
+            "D": "tempering"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Heat Treatment",
+          "note": "The official key says A (normalising), but reheating martensitic steel to reduce brittleness describes D (tempering). The key is kept."
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "In solid-state welding, the contamination layers between the surfaces to be welded are removed by",
+          "options": {
+            "A": "alcohol",
+            "B": "plastic deformation",
+            "C": "water jet",
+            "D": "sand blasting"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Solid-state Welding"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "The integral $\\oint_C (y\\text{d}x-x\\text{d}y)$ is evaluated along the circle $x^2+y^2=\\frac{1}{4}$ traversed in counter clockwise direction. The integral is equal to",
+          "options": {
+            "A": "0",
+            "B": "$-\\frac{\\pi}{4}$",
+            "C": "$-\\frac{\\pi}{2}$",
+            "D": "$\\frac{\\pi}{4}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Line Integrals"
+        },
+        {
+          "number": 27,
+          "type": "NUMERIC",
+          "text": "If $y=f(x)$ is the solution of $\\frac{\\text{d}^2y}{\\text{d}x^2}=0$ with the boundary conditions $y=5$ at $x=0$, and $\\frac{\\text{d}y}{\\text{d}x}=2$ at $x=10$, $f(15)$ = ______",
+          "answer": "34,36",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "In the following table, $x$ is a discrete random variable and $p(x)$ is the probability density. The standard deviation of $x$ is\n\n$$\\begin{array}{|c|c|c|c|}\\hline x & 1 & 2 & 3 \\\\ \\hline p(x) & 0.3 & 0.6 & 0.1 \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "0.18",
+            "B": "0.36",
+            "C": "0.54",
+            "D": "0.6"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Random Variables"
+        },
+        {
+          "number": 29,
+          "type": "NUMERIC",
+          "text": "Using the trapezoidal rule, and dividing the interval of integration into three equal subintervals, the definite integral $\\int_{-1}^{+1}|x|\\ \\text{d}x$ is ______",
+          "answer": "1.10,1.12",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Integration"
+        },
+        {
+          "number": 30,
+          "type": "NUMERIC",
+          "text": "The state of stress at a point is given by $\\sigma_x=-6$ MPa, $\\sigma_y=4$ MPa, and $\\tau_{xy}=-8$ MPa. The maximum tensile stress (in MPa) at the point is ______",
+          "answer": "8.4,8.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Principal Stresses"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "A block R of mass 100 kg is placed on a block $S$ of mass 150 kg as shown in the figure. Block R is tied to the wall by a massless and inextensible string PQ. If the coefficient of static friction for all surfaces is 0.4, the minimum force F (in kN) needed to move the block $S$ is",
+          "image": "q31.png",
+          "options": {
+            "A": "0.69",
+            "B": "0.88",
+            "C": "0.98",
+            "D": "1.37"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mechanics",
+          "topic": "Friction"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "A pair of spur gears with module 5 mm and a center distance of 450 mm is used for a speed reduction of 5:1. The number of teeth on pinion is ______",
+          "answer": "29,31",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Gears"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "Consider a cantilever beam, having negligible mass and uniform flexural rigidity, with length 0.01 m. The frequency of vibration of the beam, with a 0.5 kg mass attached at the free tip, is 100 Hz. The flexural rigidity (in N.m$^2$) of the beam is ______",
+          "answer": "0.064,0.067",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Natural Frequency"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "An ideal water jet with volume flow rate of 0.05 m$^3$/s strikes a flat plate placed normal to its path and exerts a force of 1000 N. Considering the density of water as 1000 kg/m$^3$, the diameter (in mm) of the water jet is ______",
+          "answer": "56,57",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Impact of Jets"
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "A block weighing 200 N is in contact with a level plane whose coefficients of static and kinetic friction are 0.4 and 0.2, respectively. The block is acted upon by a horizontal force (in newton) $P=10t$, where $t$ denotes the time in seconds. The velocity (in m/s) of the block attained after 10 seconds is ______",
+          "answer": "4.8,5.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Impulse and Momentum"
+        },
+        {
+          "number": 36,
+          "type": "NUMERIC",
+          "text": "A slider crank mechanism has slider mass of 10 kg, stroke of 0.2 m and rotates with a uniform angular velocity of 10 rad/s. The primary inertia forces of the slider are partially balanced by a revolving mass of 6 kg at the crank, placed at a distance equal to crank radius. Neglect the mass of connecting rod and crank. When the crank angle (with respect to slider axis) is 30°, the unbalanced force (in newton) normal to the slider axis is ______",
+          "answer": "29,31",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Balancing"
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "An offset slider-crank mechanism is shown in the figure at an instant. Conventionally, the Quick Return Ratio (QRR) is considered to be greater than one. The value of QRR is ______",
+          "image": "q37.png",
+          "answer": "1.2,1.3",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Quick Return Mechanism"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "A rigid uniform rod $AB$ of length $L$ and mass $m$ is hinged at $C$ such that $AC=L/3$, $CB=2L/3$. Ends $A$ and $B$ are supported by springs of spring constant $k$. The natural frequency of the system is given by",
+          "image": "q38.png",
+          "options": {
+            "A": "$\\sqrt{\\frac{k}{2m}}$",
+            "B": "$\\sqrt{\\frac{k}{m}}$",
+            "C": "$\\sqrt{\\frac{2k}{m}}$",
+            "D": "$\\sqrt{\\frac{5k}{m}}$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Natural Frequency"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "A hydrodynamic journal bearing is subject to 2000 N load at a rotational speed of 2000 rpm. Both bearing bore diameter and length are 40 mm. If radial clearance is 20 µm and bearing is lubricated with an oil having viscosity 0.03 Pa.s, the Sommerfeld number of the bearing is ______",
+          "answer": "0.75,0.85",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Journal Bearings"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "A 200 mm long, stress free rod at room temperature is held between two immovable rigid walls. The temperature of the rod is uniformly raised by 250°C. If the Young's modulus and coefficient of thermal expansion are 200 GPa and $1\\times 10^{-5}$ /°C, respectively, the magnitude of the longitudinal stress (in MPa) developed in the rod is ______",
+          "answer": "499,501",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Thermal Stress"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "1.5 kg of water is in saturated liquid state at 2 bar ($v_f$ = 0.001061 m$^3$/kg, $u_f$ = 504.0 kJ/kg, $h_f$ = 505 kJ/kg). Heat is added in a constant pressure process till the temperature of water reaches 400°C ($v$ = 1.5493 m$^3$/kg, $u$ = 2967.0 kJ/kg, $h$ = 3277.0 kJ/kg). The heat added (in kJ) in the process is ______",
+          "answer": "4155,4160",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Properties of Steam"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "Consider one dimensional steady state heat conduction across a wall (as shown in figure below) of thickness 30 mm and thermal conductivity 15 W/m.K. At $x=0$, a constant heat flux, $q''=1\\times 10^5$ W/m$^2$ is applied. On the other side of the wall, heat is removed from the wall by convection with a fluid at 25°C and heat transfer coefficient of 250 W/m$^2$.K. The temperature (in °C), at $x=0$ is ______",
+          "image": "q42.png",
+          "answer": "620,630",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Conduction and Convection"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "Water flows through a pipe having an inner radius of 10 mm at the rate of 36 kg/hr at 25°C. The viscosity of water at 25°C is 0.001 kg/m.s. The Reynolds number of the flow is ______",
+          "answer": "635,638",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Reynolds Number"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "For a fully developed flow of water in a pipe having diameter 10 cm, velocity 0.1 m/s and kinematic viscosity $10^{-5}$ m$^2$/s, the value of Darcy friction factor is ______",
+          "answer": "0.06,0.07",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Pipe Flow"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "In a simple concentric shaft-bearing arrangement, the lubricant flows in the 2 mm gap between the shaft and the bearing. The flow may be assumed to be a plane Couette flow with zero pressure gradient. The diameter of the shaft is 100 mm and its tangential speed is 10 m/s. The dynamic viscosity of the lubricant is 0.1 kg/m.s. The frictional resisting force (in newton) per 100 mm length of the bearing is ______",
+          "answer": "15,16",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Couette Flow"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "The non-dimensional fluid temperature profile near the surface of a convectively cooled flat plate is given by $\\frac{T_W-T}{T_W-T_\\infty}=a+b\\frac{y}{L}+c\\left(\\frac{y}{L}\\right)^2$, where $y$ is measured perpendicular to the plate, $L$ is the plate length, and $a$, $b$ and $c$ are arbitrary constants. $T_W$ and $T_\\infty$ are wall and ambient temperatures, respectively. If the thermal conductivity of the fluid is $k$ and the wall heat flux is $q''$, the Nusselt number $Nu=\\frac{q''}{T_W-T_\\infty}\\frac{L}{k}$ is equal to",
+          "options": {
+            "A": "$a$",
+            "B": "$b$",
+            "C": "$2c$",
+            "D": "$(b+2c)$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Heat Transfer",
+          "topic": "Nusselt Number"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "In an air-standard Otto cycle, air is supplied at 0.1 MPa and 308 K. The ratio of the specific heats ($\\gamma$) and the specific gas constant ($R$) of air are 1.4 and 288.8 J/kg.K, respectively. If the compression ratio is 8 and the maximum temperature in the cycle is 2660 K, the heat (in kJ/kg) supplied to the engine is ______",
+          "answer": "1400,1420",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Otto Cycle"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "A reversible heat engine receives 2 kJ of heat from a reservoir at 1000 K and a certain amount of heat from a reservoir at 800 K. It rejects 1 kJ of heat to a reservoir at 400 K. The net work output (in kJ) of the cycle is",
+          "options": {
+            "A": "0.8",
+            "B": "1.0",
+            "C": "1.4",
+            "D": "2.0"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Heat Engines"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "An ideal reheat Rankine cycle operates between the pressure limits of 10 kPa and 8 MPa, with reheat being done at 4 MPa. The temperature of steam at the inlets of both turbines is 500°C and the enthalpy of steam is 3185 kJ/kg at the exit of the high pressure turbine and 2247 kJ/kg at the exit of low pressure turbine. The enthalpy of water at the exit from the pump is 191 kJ/kg. Use the following table for relevant data.\n\n$$\\begin{array}{|c|c|c|c|c|}\\hline \\text{Superheated} & \\text{Pressure} & v & h & s \\\\ \\text{steam} & \\text{(MPa)} & (\\text{m}^3\\text{/kg}) & \\text{(kJ/kg)} & \\text{(kJ/kg.K)} \\\\ \\text{temperature} & & & & \\\\ \\text{(°C)} & & & & \\\\ \\hline 500 & 4 & 0.08644 & 3446 & 7.0922 \\\\ \\hline 500 & 8 & 0.04177 & 3399 & 6.7266 \\\\ \\hline \\end{array}$$\n\nDisregarding the pump work, the cycle efficiency (in percentage) is ______",
+          "answer": "40,42",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Rankine Cycle"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "Jobs arrive at a facility at an average rate of 5 in an 8 hour shift. The arrival of the jobs follows Poisson distribution. The average service time of a job on the facility is 40 minutes. The service time follows exponential distribution. Idle time (in hours) at the facility per shift will be",
+          "options": {
+            "A": "$\\frac{5}{7}$",
+            "B": "$\\frac{14}{3}$",
+            "C": "$\\frac{7}{5}$",
+            "D": "$\\frac{10}{3}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Industrial Engineering",
+          "topic": "Queuing Theory"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "A metal rod of initial length $L_0$ is subjected to a drawing process. The length of the rod at any instant is given by the expression, $L(t)=L_0(1+t^2)$, where $t$ is the time in minutes. The true strain rate (in min$^{-1}$) at the end of one minute is ______",
+          "answer": "0.9,1.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "True Strain Rate"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "During pure orthogonal turning operation of a hollow cylindrical pipe, it is found that the thickness of the chip produced is 0.5 mm. The feed given to the zero degree rake angle tool is 0.2 mm/rev. The shear strain produced during the operation is ______",
+          "answer": "2.8,3.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Orthogonal Cutting"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "For the given assembly: 25 H7/g8, match Group A with Group B\n\n$$\\begin{array}{|l|l|}\\hline \\text{Group A} & \\text{Group B} \\\\ \\hline \\text{P. H} & \\text{I. Shaft Type} \\\\ \\hline \\text{Q. IT8} & \\text{II. Hole Type} \\\\ \\hline \\text{R. IT7} & \\text{III. Hole Tolerance Grade} \\\\ \\hline \\text{S. g} & \\text{IV. Shaft Tolerance Grade} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P-I, Q-III, R-IV, S-II",
+            "B": "P-I, Q-IV, R-III, S-II",
+            "C": "P-II, Q-III, R-IV, S-I",
+            "D": "P-II, Q-IV, R-III, S-I"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Limits and Fits"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "If the Taylor's tool life exponent $n$ is 0.2, and the tool changing time is 1.5 min, then the tool life (in min) for maximum production rate is ______",
+          "answer": "5.9,6.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Tool Life"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "An aluminium alloy (density 2600 kg/m$^3$) casting is to be produced. A cylindrical hole of 100 mm diameter and 100 mm length is made in the casting using sand core (density 1600 kg/m$^3$). The net buoyancy force (in newton) acting on the core is ______",
+          "answer": "7,8",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,919 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-me-2014-set-2",
+  "exam": "GATE",
+  "branch": "ME",
+  "year": 2014,
+  "set": 2,
+  "title": "GATE 2014 Mechanical Engineering, Set 2",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "ME2014.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most appropriate word from the options given below to complete the following sentence.\n\nCommunication and interpersonal skills are ______ important in their own ways.",
+          "options": {
+            "A": "each",
+            "B": "both",
+            "C": "all",
+            "D": "either"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence completion"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the options given below best completes the following sentence?\n\nShe will feel much better if she ______.",
+          "options": {
+            "A": "will get some rest",
+            "B": "gets some rest",
+            "C": "will be getting some rest",
+            "D": "is getting some rest"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence completion"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most appropriate pair of words from the options given below to complete the following sentence.\n\nShe could not ______ the thought of ______ the election to her bitter rival.",
+          "options": {
+            "A": "bear, loosing",
+            "B": "bare, loosing",
+            "C": "bear, losing",
+            "D": "bare, losing"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence completion"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "A regular die has six sides with numbers 1 to 6 marked on its sides. If a very large number of throws show the following frequencies of occurrence: 1 → 0.167; 2 → 0.167; 3 → 0.152; 4 → 0.166; 5 → 0.168; 6 → 0.180. We call this die",
+          "options": {
+            "A": "irregular",
+            "B": "biased",
+            "C": "Gaussian",
+            "D": "insufficient"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        },
+        {
+          "number": 5,
+          "type": "NUMERIC",
+          "text": "Fill in the missing number in the series.\n\n2  3  6  15  ______  157.5  630",
+          "answer": "45",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "General Aptitude",
+          "topic": "Number series"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Find the odd one in the following group\n\nQ,W,Z,B    B,H,K,M    W,C,G,J    M,S,V,X",
+          "options": {
+            "A": "Q,W,Z,B",
+            "B": "B,H,K,M",
+            "C": "W,C,G,J",
+            "D": "M,S,V,X"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Odd one out"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Lights of four colors (red, blue, green, yellow) are hung on a ladder. On every step of the ladder there are two lights. If one of the lights is red, the other light on that step will always be blue. If one of the lights on a step is green, the other light on that step will always be yellow. Which of the following statements is not necessarily correct?",
+          "options": {
+            "A": "The number of red lights is equal to the number of blue lights",
+            "B": "The number of green lights is equal to the number of yellow lights",
+            "C": "The sum of the red and green lights is equal to the sum of the yellow and blue lights",
+            "D": "The sum of the red and blue lights is equal to the sum of the green and yellow lights"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical reasoning"
+        },
+        {
+          "number": 8,
+          "type": "NUMERIC",
+          "text": "The sum of eight consecutive odd numbers is 656. The average of four consecutive even numbers is 87. What is the sum of the smallest odd number and second largest even number?",
+          "answer": "163",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "General Aptitude",
+          "topic": "Arithmetic"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "The total exports and revenues from the exports of a country are given in the two charts shown below. The pie chart for exports shows the quantity of each item exported as a percentage of the total quantity of exports. The pie chart for the revenues shows the percentage of the total revenue generated through export of each item. The total quantity of exports of all the items is 500 thousand tonnes and the total revenues are 250 crore rupees. Which item among the following has generated the maximum revenue per kg?",
+          "image": "ga-q9.png",
+          "options": {
+            "A": "Item 2",
+            "B": "Item 3",
+            "C": "Item 6",
+            "D": "Item 5"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Data interpretation"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "It takes 30 minutes to empty a half-full tank by draining it at a constant rate. It is decided to simultaneously pump water into the half-full tank while draining it. What is the rate at which water has to be pumped in so that it gets fully filled in 10 minutes?",
+          "options": {
+            "A": "4 times the draining rate",
+            "B": "3 times the draining rate",
+            "C": "2.5 times the draining rate",
+            "D": "2 times the draining rate"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Work and time"
+        }
+      ]
+    },
+    {
+      "title": "Mechanical Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "One of the eigenvectors of the matrix $\\begin{bmatrix} -5 & 2 \\\\ -9 & 6 \\end{bmatrix}$ is",
+          "options": {
+            "A": "$\\begin{Bmatrix} -1 \\\\ 1 \\end{Bmatrix}$",
+            "B": "$\\begin{Bmatrix} -2 \\\\ 9 \\end{Bmatrix}$",
+            "C": "$\\begin{Bmatrix} 2 \\\\ -1 \\end{Bmatrix}$",
+            "D": "$\\begin{Bmatrix} 1 \\\\ 1 \\end{Bmatrix}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvectors"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "$\\underset{x \\to 0}{\\text{Lt}}\\ \\left(\\frac{e^{2x}-1}{\\sin(4x)}\\right)$ is equal to",
+          "options": {
+            "A": "0",
+            "B": "0.5",
+            "C": "1",
+            "D": "2"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Limits"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Curl of vector $\\vec{F}=x^2z^2\\hat{i}-2xy^2z\\hat{j}+2y^2z^3\\hat{k}$ is",
+          "options": {
+            "A": "$(4yz^3+2xy^2)\\hat{i}+2x^2z\\hat{j}-2y^2z\\hat{k}$",
+            "B": "$(4yz^3+2xy^2)\\hat{i}-2x^2z\\hat{j}-2y^2z\\hat{k}$",
+            "C": "$2xz^2\\hat{i}-4xyz\\hat{j}+6y^2z^2\\hat{k}$",
+            "D": "$2xz^2\\hat{i}+4xyz\\hat{j}+6y^2z^2\\hat{k}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "A box contains 25 parts of which 10 are defective. Two parts are being drawn simultaneously in a random manner from the box. The probability of both the parts being good is",
+          "options": {
+            "A": "$\\frac{7}{20}$",
+            "B": "$\\frac{42}{125}$",
+            "C": "$\\frac{25}{29}$",
+            "D": "$\\frac{5}{9}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 5,
+          "type": "NUMERIC",
+          "text": "The best approximation of the minimum value attained by $\\text{e}^{-x}\\sin(100x)$ for $x \\ge 0$ is ______",
+          "answer": "-1.00,-0.94",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "A steel cube, with all faces free to deform, has Young's modulus, $E$, Poisson's ratio, $\\nu$, and coefficient of thermal expansion, $\\alpha$. The pressure (hydrostatic stress) developed within the cube, when it is subjected to a uniform increase in temperature, $\\Delta T$, is given by",
+          "options": {
+            "A": "0",
+            "B": "$\\frac{\\alpha(\\Delta T)E}{1-2\\nu}$",
+            "C": "$-\\frac{\\alpha(\\Delta T)E}{1-2\\nu}$",
+            "D": "$\\frac{\\alpha(\\Delta T)E}{3(1-2\\nu)}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Mechanics of Materials",
+          "topic": "Thermal Stress"
+        },
+        {
+          "number": 7,
+          "type": "NUMERIC",
+          "text": "A two member truss $ABC$ is shown in the figure. The force (in kN) transmitted in member $AB$ is ______",
+          "image": "q7.png",
+          "answer": "18,22",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Trusses"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "A 4-bar mechanism with all revolute pairs has link lengths $l_f$ = 20 mm, $l_{in}$ = 40 mm, $l_{co}$ = 50 mm and $l_{out}$ = 60 mm. The suffixes '$f$', '$in$', '$co$' and '$out$' denote the fixed link, the input link, the coupler and output link respectively. Which one of the following statements is true about the input and output links?",
+          "options": {
+            "A": "Both links can execute full circular motion",
+            "B": "Both links cannot execute full circular motion",
+            "C": "Only the output link cannot execute full circular motion",
+            "D": "Only the input link cannot execute full circular motion"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Four-bar Mechanism"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "In vibration isolation, which one of the following statements is NOT correct regarding Transmissibility ($T$)?",
+          "options": {
+            "A": "$T$ is nearly unity at small excitation frequencies",
+            "B": "$T$ can be always reduced by using higher damping at any excitation frequency",
+            "C": "$T$ is unity at the frequency ratio of $\\sqrt{2}$",
+            "D": "$T$ is infinity at resonance for undamped systems"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Vibration Isolation"
+        },
+        {
+          "number": 10,
+          "type": "NUMERIC",
+          "text": "In a structure subjected to fatigue loading, the minimum and maximum stresses developed in a cycle are 200 MPa and 400 MPa respectively. The value of stress amplitude (in MPa) is ______",
+          "answer": "99,101",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Fatigue Loading"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "A thin plate of uniform thickness is subject to pressure as shown in the figure below\n\nUnder the assumption of plane stress, which one of the following is correct?",
+          "image": "q11.png",
+          "options": {
+            "A": "Normal stress is zero in the $z$-direction",
+            "B": "Normal stress is tensile in the $z$-direction",
+            "C": "Normal stress is compressive in the $z$-direction",
+            "D": "Normal stress varies in the $z$-direction"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Mechanics of Materials",
+          "topic": "Plane Stress"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "For laminar forced convection over a flat plate, if the free stream velocity increases by a factor of 2, the average heat transfer coefficient",
+          "options": {
+            "A": "remains same",
+            "B": "decreases by a factor of $\\sqrt{2}$",
+            "C": "rises by a factor of $\\sqrt{2}$",
+            "D": "rises by a factor of 4"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Heat Transfer",
+          "topic": "Forced Convection"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "The thermal efficiency of an air-standard Brayton cycle in terms of pressure ratio $r_p$ and $\\gamma\\ (=c_p/c_v)$ is given by",
+          "options": {
+            "A": "$1-\\frac{1}{r_p^{\\gamma-1}}$",
+            "B": "$1-\\frac{1}{r_p^{\\gamma}}$",
+            "C": "$1-\\frac{1}{r_p^{1/\\gamma}}$",
+            "D": "$1-\\frac{1}{r_p^{(\\gamma-1)/\\gamma}}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Brayton Cycle"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "For an incompressible flow field, $\\vec{V}$, which one of the following conditions must be satisfied?",
+          "options": {
+            "A": "$\\nabla\\cdot\\vec{V}=0$",
+            "B": "$\\nabla\\times\\vec{V}=0$",
+            "C": "$(\\vec{V}\\cdot\\nabla)\\vec{V}=0$",
+            "D": "$\\frac{\\partial\\vec{V}}{\\partial t}+(\\vec{V}\\cdot\\nabla)\\vec{V}=0$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Continuity Equation"
+        },
+        {
+          "number": 15,
+          "type": "NUMERIC",
+          "text": "A pure substance at 8 MPa and 400 °C is having a specific internal energy of 2864 kJ/kg and a specific volume of 0.03432 m$^3$/kg. Its specific enthalpy (in kJ/kg) is ______",
+          "answer": "3135,3140",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Enthalpy"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "In a heat exchanger, it is observed that $\\Delta T_1=\\Delta T_2$, where $\\Delta T_1$ is the temperature difference between the two single phase fluid streams at one end and $\\Delta T_2$ is the temperature difference at the other end. This heat exchanger is",
+          "options": {
+            "A": "a condenser",
+            "B": "an evaporator",
+            "C": "a counter flow heat exchanger",
+            "D": "a parallel flow heat exchanger"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Heat Transfer",
+          "topic": "Heat Exchangers"
+        },
+        {
+          "number": 17,
+          "type": "NUMERIC",
+          "text": "The difference in pressure (in N/m$^2$) across an air bubble of diameter 0.001 m immersed in water (surface tension = 0.072 N/m) is ______",
+          "answer": "287,289",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Surface Tension"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "If there are $m$ sources and $n$ destinations in a transportation matrix, the total number of basic variables in a basic feasible solution is",
+          "options": {
+            "A": "$m+n$",
+            "B": "$m+n+1$",
+            "C": "$m+n-1$",
+            "D": "$m$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Industrial Engineering",
+          "topic": "Transportation Problem"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "A component can be produced by any of the four processes I, II, III and IV. The fixed cost and the variable cost for each of the processes are listed below. The most economical process for producing a batch of 100 pieces is\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Process} & \\text{Fixed cost} & \\text{Variable cost} \\\\ & \\text{(in Rs.)} & \\text{per piece (in Rs.)} \\\\ \\hline \\text{I} & 20 & 3 \\\\ \\hline \\text{II} & 50 & 1 \\\\ \\hline \\text{III} & 40 & 2 \\\\ \\hline \\text{IV} & 10 & 4 \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Industrial Engineering",
+          "topic": "Break-even Analysis"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "The flatness of a machine bed can be measured using",
+          "options": {
+            "A": "Vernier calipers",
+            "B": "Auto collimator",
+            "C": "Height gauge",
+            "D": "Tool maker's microscope"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metrology"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "A robot arm PQ with end coordinates P(0,0) and Q(2,5) rotates counter clockwise about P in the XY plane by 90°. The new coordinate pair of the end point Q is",
+          "options": {
+            "A": "$(-2,5)$",
+            "B": "$(-5,2)$",
+            "C": "$(-5,-2)$",
+            "D": "$(2,-5)$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Robotics"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the Machine Tools (Group A) with the probable Operations (Group B):\n\n$$\\begin{array}{|l|l|}\\hline \\text{Group A} & \\text{Group B} \\\\ \\hline \\text{P: Centre Lathe} & \\text{1: Slotting} \\\\ \\hline \\text{Q: Milling} & \\text{2: Counter-boring} \\\\ \\hline \\text{R: Grinding} & \\text{3: Knurling} \\\\ \\hline \\text{S: Drilling} & \\text{4: Dressing} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P-1, Q-2, R-4, S-3",
+            "B": "P-2, Q-1, R-4, S-3",
+            "C": "P-3, Q-1, R-4, S-2",
+            "D": "P-3, Q-4, R-2, S-1"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Machining Operations"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "The following four unconventional machining processes are available in a shop floor. The most appropriate one to drill a hole of square cross section of 6 mm $\\times$ 6 mm and 25 mm deep is",
+          "options": {
+            "A": "Abrasive Jet Machining",
+            "B": "Plasma Arc Machining",
+            "C": "Laser Beam Machining",
+            "D": "Electro Discharge Machining"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Unconventional Machining"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "The relationship between true strain ($\\varepsilon_T$) and engineering strain ($\\varepsilon_E$) in a uniaxial tension test is given as",
+          "options": {
+            "A": "$\\varepsilon_E=\\ln(1+\\varepsilon_T)$",
+            "B": "$\\varepsilon_E=\\ln(1-\\varepsilon_T)$",
+            "C": "$\\varepsilon_T=\\ln(1+\\varepsilon_E)$",
+            "D": "$\\varepsilon_T=\\ln(1-\\varepsilon_E)$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Mechanics of Materials",
+          "topic": "True Strain"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "With respect to metal working, match Group A with Group B:\n\n$$\\begin{array}{|l|l|}\\hline \\text{Group A} & \\text{Group B} \\\\ \\hline \\text{P: Defect in extrusion} & \\text{I: alligatoring} \\\\ \\hline \\text{Q: Defect in rolling} & \\text{II: scab} \\\\ \\hline \\text{R: Product of skew} & \\text{III: fish tail} \\\\ \\text{rolling} & \\\\ \\hline \\text{S: Product of rolling} & \\text{IV: seamless tube} \\\\ \\text{through cluster mill} & \\\\ \\hline & \\text{V: thin sheet with} \\\\ & \\text{tight tolerance} \\\\ \\hline & \\text{VI: semi-finished balls} \\\\ & \\text{of ball bearing} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P-II, Q-III, R-VI, S-V",
+            "B": "P-III, Q-I, R-VI, S-V",
+            "C": "P-III, Q-I, R-IV, S-VI",
+            "D": "P-I, Q-II, R-V, S-VI"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metal Forming"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "An analytic function of a complex variable $z=x+i\\ y$ is expressed as $f(z)=u(x,y)+i\\ v(x,y)$, where $i=\\sqrt{-1}$. If $u(x,y)=2\\ x\\ y$, then $v(x,y)$ must be",
+          "options": {
+            "A": "$x^2+y^2+\\text{constant}$",
+            "B": "$x^2-y^2+\\text{constant}$",
+            "C": "$-x^2+y^2+\\text{constant}$",
+            "D": "$-x^2-y^2+\\text{constant}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Analytic Functions"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "The general solution of the differential equation $\\frac{\\text{d}y}{\\text{d}x}=\\cos(x+y)$, with $c$ as a constant, is",
+          "options": {
+            "A": "$y+\\sin(x+y)=x+c$",
+            "B": "$\\tan\\left(\\frac{x+y}{2}\\right)=y+c$",
+            "C": "$\\cos\\left(\\frac{x+y}{2}\\right)=x+c$",
+            "D": "$\\tan\\left(\\frac{x+y}{2}\\right)=x+c$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 28,
+          "type": "NUMERIC",
+          "text": "Consider an unbiased cubic dice with opposite faces coloured identically and each face coloured red, blue or green such that each colour appears only two times on the dice. If the dice is thrown thrice, the probability of obtaining red colour on top face of the dice at least twice is ______",
+          "answer": "0.25,0.27",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 29,
+          "type": "NUMERIC",
+          "text": "The value of $\\int_{2.5}^{4}\\ln(x)\\ \\text{d}x$ calculated using the Trapezoidal rule with five subintervals is ______",
+          "answer": "1.74,1.76",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Integration"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "The flexural rigidity ($EI$) of a cantilever beam is assumed to be constant over the length of the beam shown in figure. If a load $P$ and bending moment $PL/2$ are applied at the free end of the beam then the value of the slope at the free end is",
+          "image": "q30.png",
+          "options": {
+            "A": "$\\frac{1}{2}\\frac{PL^2}{EI}$",
+            "B": "$\\frac{PL^2}{EI}$",
+            "C": "$\\frac{3}{2}\\frac{PL^2}{EI}$",
+            "D": "$\\frac{5}{2}\\frac{PL^2}{EI}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Mechanics of Materials",
+          "topic": "Slope and Deflection of Beams"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "A cantilever beam of length, $L$, with uniform cross-section and flexural rigidity, $EI$, is loaded uniformly by a vertical load, $w$ per unit length. The maximum vertical deflection of the beam is given by",
+          "options": {
+            "A": "$\\frac{wL^4}{8EI}$",
+            "B": "$\\frac{wL^4}{16EI}$",
+            "C": "$\\frac{wL^4}{4EI}$",
+            "D": "$\\frac{wL^4}{24EI}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Mechanics of Materials",
+          "topic": "Slope and Deflection of Beams"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "For the three bolt system shown in the figure, the bolt material has shear yield strength of 200 MPa. For a factor of safety of 2, the minimum metric specification required for the bolt is",
+          "image": "q32.png",
+          "options": {
+            "A": "M8",
+            "B": "M10",
+            "C": "M12",
+            "D": "M16"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Machine Design",
+          "topic": "Bolted Joints"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "Consider a flywheel whose mass $M$ is distributed almost equally between a heavy, ring-like rim of radius $R$ and a concentric disk-like feature of radius $R/2$. Other parts of the flywheel, such as spokes, etc, have negligible mass. The best approximation for $\\alpha$, if the moment of inertia of the flywheel about its axis of rotation is expressed as $\\alpha MR^2$, is ______",
+          "answer": "0.55,0.57",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Flywheel"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "What is the natural frequency of the spring mass system shown below? The contact between the block and the inclined plane is frictionless. The mass of the block is denoted by $m$ and the spring constants are denoted by $k_1$ and $k_2$ as shown below.",
+          "image": "q34.png",
+          "options": {
+            "A": "$\\sqrt{\\frac{k_1+k_2}{2m}}$",
+            "B": "$\\sqrt{\\frac{k_1+k_2}{4m}}$",
+            "C": "$\\sqrt{\\frac{k_1-k_2}{m}}$",
+            "D": "$\\sqrt{\\frac{k_1+k_2}{m}}$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Natural Frequency"
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "A disc clutch with a single friction surface has coefficient of friction equal to 0.3. The maximum pressure which can be imposed on the friction material is 1.5 MPa. The outer diameter of the clutch plate is 200 mm and its internal diameter is 100 mm. Assuming uniform wear theory for the clutch plate, the maximum torque (in N.m) that can be transmitted is ______",
+          "answer": "529,532",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Clutches"
+        },
+        {
+          "number": 36,
+          "type": "NUMERIC",
+          "text": "A truck accelerates up a 10° incline with a crate of 100 kg. Value of static coefficient of friction between the crate and the truck surface is 0.3. The maximum value of acceleration (in m/s$^2$) of the truck such that the crate does not slide down is ______",
+          "answer": "1.0,1.3",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Friction"
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "Maximum fluctuation of kinetic energy in an engine has been calculated to be 2600 J. Assuming that the engine runs at an average speed of 200 rpm, the polar mass moment of inertia (in kg.m$^2$) of a flywheel to keep the speed fluctuation within ±0.5% of the average speed is ______",
+          "answer": "590,595",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Flywheel"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the two states of stress as shown in configurations I and II in the figure below. From the standpoint of distortion energy (von-Mises) criterion, which one of the following statements is true?",
+          "image": "q38.png",
+          "options": {
+            "A": "I yields after II",
+            "B": "II yields after I",
+            "C": "Both yield simultaneously",
+            "D": "Nothing can be said about their relative yielding"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Machine Design",
+          "topic": "Theories of Failure"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "A rigid link PQ of length 2 m rotates about the pinned end Q with a constant angular acceleration of 12 rad/s$^2$. When the angular velocity of the link is 4 rad/s, the magnitude of the resultant acceleration (in m/s$^2$) of the end P is ______",
+          "answer": "39,41",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Acceleration Analysis"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "A spur pinion of pitch diameter 50 mm rotates at 200 rad/s and transmits 3 kW power. The pressure angle of the tooth of the pinion is 20°. Assuming that only one pair of the teeth is in contact, the total force (in newton) exerted by a tooth of the pinion on the tooth on a mating gear is ______",
+          "answer": "638,639",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Gears"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "A spherical balloon with a diameter of 10 m, shown in the figure below is used for advertisements. The balloon is filled with helium ($R_{He}$ = 2.08 kJ/kg.K) at ambient conditions of 15°C and 100 kPa. Assuming no disturbances due to wind, the maximum allowable weight (in newton) of balloon material and rope required to avoid the fall of the balloon ($R_{air}$ = 0.289 kJ/kg.K) is ______",
+          "image": "q41.png",
+          "answer": "5300,5330",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Buoyancy"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "A hemispherical furnace of 1 m radius has the inner surface (emissivity, $\\varepsilon=1$) of its roof maintained at 800 K, while its floor ($\\varepsilon=0.5$) is kept at 600 K. Stefan-Boltzmann constant is $5.668\\times 10^{-8}$ W/m$^2$.K$^4$. The net radiative heat transfer (in kW) from the roof to the floor is ______",
+          "answer": "24.0,25.2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Radiation"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "Water flows through a 10 mm diameter and 250 m long smooth pipe at an average velocity of 0.1 m/s. The density and the viscosity of water are 997 kg/m$^3$ and $855\\times 10^{-6}$ N.s/m$^2$, respectively. Assuming fully-developed flow, the pressure drop (in Pa) in the pipe is ______",
+          "answer": "6800,6900",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Pipe Flow"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "A material P of thickness 1 mm is sandwiched between two steel slabs, as shown in the figure below. A heat flux 10 kW/m$^2$ is supplied to one of the steel slabs as shown. The boundary temperatures of the slabs are indicated in the figure. Assume thermal conductivity of this steel is 10 W/m.K. Considering one-dimensional steady state heat conduction for the configuration, the thermal conductivity ($k$, in W/m.K) of material P is ______",
+          "image": "q44.png",
+          "answer": "0.09,0.11",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Conduction"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "Consider laminar flow of water over a flat plate of length 1 m. If the boundary layer thickness at a distance of 0.25 m from the leading edge of the plate is 8 mm, the boundary layer thickness (in mm), at a distance of 0.75 m, is ______",
+          "answer": "13.5,14.2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Boundary Layer"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "In an ideal Brayton cycle, atmospheric air (ratio of specific heats, $c_p/c_v$ = 1.4, specific heat at constant pressure = 1.005 kJ/kg.K) at 1 bar and 300 K is compressed to 8 bar. The maximum temperature in the cycle is limited to 1280 K. If the heat is supplied at the rate of 80 MW, the mass flow rate (in kg/s) of air required in the cycle is ______",
+          "answer": "105,112",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Brayton Cycle"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "Steam at a velocity of 10 m/s enters the impulse turbine stage with symmetrical blading having blade angle 30°. The enthalpy drop in the stage is 100 kJ. The nozzle angle is 20°. The maximum blade efficiency (in percent) is ______",
+          "answer": "85.1,89.9",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Steam Turbines"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "In a concentric counter flow heat exchanger, water flows through the inner tube at 25°C and leaves at 42°C. The engine oil enters at 100°C and flows in the annular flow passage. The exit temperature of the engine oil is 50°C. Mass flow rate of water and the engine oil are 1.5 kg/s and 1 kg/s, respectively. The specific heat of water and oil are 4178 J/kg.K and 2130 J/kg.K, respectively. The effectiveness of this heat exchanger is ______",
+          "answer": "0.65,0.67",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Heat Exchangers"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "A heat pump with refrigerant R22 is used for space heating between temperature limits of $-20$°C and 25°C. The heat required is 200 MJ/h. Assume specific heat of vapour at the time of discharge as 0.98 kJ/kg.K. Other relevant properties are given below. The enthalpy (in kJ/kg) of the refrigerant at isentropic compressor discharge is ______\n\n$$\\begin{array}{|c|c|c|c|c|c|}\\hline \\text{Saturation} & \\text{Pressure} & \\text{Specific} & & \\text{Specific} & \\\\ \\text{temperature} & & \\text{enthalpy} & & \\text{entropy} & \\\\ \\hline T_{\\text{sat}} & P & h_f & h_g & s_f & s_g \\\\ \\text{(°C)} & (\\text{MN/m}^2) & \\text{(kJ/kg)} & \\text{(kJ/kg)} & \\text{(kJ/kg.K)} & \\text{(kJ/kg.K)} \\\\ \\hline -20 & 0.2448 & 177.21 & 397.53 & 0.9139 & 1.7841 \\\\ \\hline 25 & 1.048 & 230.07 & 413.02 & 1.1047 & 1.7183 \\\\ \\hline \\end{array}$$",
+          "answer": "430,440",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Heat Pump"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "A project has four activities P, Q, R and S as shown below.\n\n$$\\begin{array}{|c|c|c|c|}\\hline \\text{Activity} & \\text{Normal} & \\text{Predecessor} & \\text{Cost slope} \\\\ & \\text{duration} & & \\text{(Rs./day)} \\\\ & \\text{(days)} & & \\\\ \\hline \\text{P} & 3 & \\text{-} & 500 \\\\ \\hline \\text{Q} & 7 & \\text{P} & 100 \\\\ \\hline \\text{R} & 4 & \\text{P} & 400 \\\\ \\hline \\text{S} & 5 & \\text{R} & 200 \\\\ \\hline \\end{array}$$\n\nThe normal cost of the project is Rs. 10,000/- and the overhead cost is Rs. 200/- per day. If the project duration has to be crashed down to 9 days, the total cost (in Rupees) of the project is ______",
+          "answer": "12490,12510",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "Project Crashing"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "Consider the following data with reference to elementary deterministic economic order quantity model\n\n$$\\begin{array}{|l|l|}\\hline \\text{Annual demand of an item} & 100000 \\\\ \\hline \\text{Unit price of the item (in Rs.)} & 10 \\\\ \\hline \\text{Inventory carrying cost per} & 1.5 \\\\ \\text{unit per year (in Rs.)} & \\\\ \\hline \\text{Unit order cost (in Rs.)} & 30 \\\\ \\hline \\end{array}$$\n\nThe total number of economic orders per year to meet the annual demand is ______",
+          "answer": "49,51",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "Inventory Control"
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "For the CNC part programming, match Group A with Group B:\n\n$$\\begin{array}{|l|l|}\\hline \\text{Group A} & \\text{Group B} \\\\ \\hline \\text{P: circular interpolation,} & \\text{I: G02} \\\\ \\text{counter clock wise} & \\\\ \\hline \\text{Q: dwell} & \\text{II: G03} \\\\ \\hline \\text{R: circular interpolation,} & \\text{III: G04} \\\\ \\text{clock wise} & \\\\ \\hline \\text{S: point to point countering} & \\text{IV: G00} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P-II, Q-III, R-I, S-IV",
+            "B": "P-I, Q-III, R-II, S-IV",
+            "C": "P-I, Q-IV, R-II, S-III",
+            "D": "P-II, Q-I, R-III, S-IV"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "CNC Programming",
+          "note": "\"countering\" in S is as printed; \"contouring\" is probably meant."
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "A mild steel plate has to be rolled in one pass such that the final plate thickness is $2/3^{\\text{rd}}$ of the initial thickness, with the entrance speed of 10 m/min and roll diameter of 500 mm. If the plate widens by 2% during rolling, the exit velocity (in m/min) is ______",
+          "answer": "14.6,14.8",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Rolling"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "A hole of 20 mm diameter is to be drilled in a steel block of 40 mm thickness. The drilling is performed at rotational speed of 400 rpm and feed rate of 0.1 mm/rev. The required approach and over run of the drill together is equal to the radius of drill. The drilling time (in minute) is",
+          "options": {
+            "A": "1.00",
+            "B": "1.25",
+            "C": "1.50",
+            "D": "1.75"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Drilling"
+        },
+        {
+          "number": 55,
+          "type": "SINGLE_CORRECT",
+          "text": "A rectangular hole of size 100 mm $\\times$ 50 mm is to be made on a 5 mm thick sheet of steel having ultimate tensile strength and shear strength of 500 MPa and 300 MPa, respectively. The hole is made by punching process. Neglecting the effect of clearance, the punching force (in kN) is",
+          "options": {
+            "A": "300",
+            "B": "450",
+            "C": "600",
+            "D": "750"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Punching"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "schemaVersion": "1.0",
+  "id": "upsc-mains-english-2023",
+  "exam": "UPSC",
+  "branch": "MAINS-ENGLISH",
+  "year": 2023,
+  "set": null,
+  "title": "UPSC Civil Services Main Examination 2023, English (Compulsory)",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 300,
+  "totalQuestions": 15,
+  "source": {
+    "site": "https://www.upsc.gov.in/archived-exam-documents/question-papers/",
+    "file": "english-compulsory-2-1.pdf",
+    "answerKey": "none"
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "text": "Read carefully the passage given below and write your answers to the questions that follow in clear, correct and concise language:\n\nIt must be emphasised that rights have corresponding duties as well as obligations. The two are correlated. Rights and duties of citizens are two sides of the same coin. The relationship between them is two fold. Firstly, society functions on the principles of reciprocity. My rights involve a duty, on the part of others to respect my rights and also a duty on my part to respect the similar rights of others. Society works on the principle of, “he who takes gives and he who gives takes”. Indeed, my right is a part and parcel of the good of other members of society and, therefore, the degree of my enjoyment of a particular right has to be conceived in terms of the similar claims of other citizens. My right is integrally related to the rights of my fellow human beings. The one cannot exist without the other. A society in which people care less for their own duties and more for their rights, sooner or later, disintegrates. In their frantic effort for the vindication of their own rights at the expense of fellow human beings, society will be reduced to the status of a jungle in which ultimately the law of might will prevail. In order that everyone enjoys his or her rights it is necessary that we recognise our obligations towards others. We cannot say that we shall be free while others will be bound with their obligations. Such a position is quite untenable and inhuman.\n\nSecondly, the logic of rights and duties also implies that if we have certain claims against the state, it is also our responsibility to contribute something towards its enrichment by doing a socially useful work. The state creates those conditions in which we can realise ourselves. In return for this, it is our duty to take advantage of these conditions and give our best to it. The best way in which we can contribute to the social stock is by following duties towards our nation, in recognising our social responsibilities and unscrupulously respecting the similar rights of others. One does not contribute only by being a son of a prime minister or a poet but by being oneself. I may not succeed in my life, but if I have given sufficient indications of sincere efforts to make such contribution, as I am capable of, my job is done. It is a duty of every one of us that we must develop our personality so as to be able to contribute our best to society. A citizen should make available valuable judgement on the various issues confronting it. One must pay one’s taxes to the state and must refrain from interfering with the similar rights of other members of society. So long as the state helps in fostering a climate conducive to happiness of the individuals, the citizens must also help it in maintaining law and order and must honestly perform their public duties. They should leave no stone unturned for strengthening their own country and if need arises must be prepared to defend it at any cost. These obligations by being reciprocal in character do not impose restrictions on the rights of individuals; rather, they give them fuller and greater reality. To think that my rights can be separated from my duties is to be guilty of gross selfishness. It is only by performing a useful function in society that we contribute towards its enrichment. A state in which citizens care more about their rights, and less about their duties remains in a precarious situation. It would lead first to anarchy and then to its disintegration. In order to preserve my right it is necessary that I must convince my fellow human beings that in granting such a right they would be enabling me to participate in the good of society. I must show, that so far as the society does not secure me this right, it derogates me from the status of a human being and my capacity to make my contribution to social welfare. It is only in the apprehension of this equation between individual’s functions and social well-being by the members of society that a true theory of rights can be constructed and society can be built on stable foundations."
+    }
+  ],
+  "sections": [
+    {
+      "title": "English (Compulsory)",
+      "instruction": "All questions are to be attempted. The number of marks carried by a question is indicated against it. Answers must be written in ENGLISH only. Word limit in questions, wherever specified, should be adhered to and if answered in much longer or shorter than the prescribed length, marks will be deducted.",
+      "questions": [
+        {
+          "number": 1,
+          "type": "DESCRIPTIVE",
+          "text": "Write an essay in about 600 words on any one of the following topics:\n\n(a) OTT and the future of Multiplexes\n(b) Global warming in an unequal world\n(c) Social media and the marketing of the self\n(d) Happiness is a state of mind",
+          "options": {},
+          "answer": null,
+          "marks": 100,
+          "negativeMarks": 0,
+          "wordLimit": 600,
+          "subject": "Essay",
+          "topic": "Essay on one of four topics"
+        },
+        {
+          "number": 2,
+          "part": "a",
+          "type": "DESCRIPTIVE",
+          "text": "What is the correlation between rights and duties?",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "Rights and duties",
+          "passage": "p1",
+          "note": "In the passage, “unscrupulously respecting” is printed so; “scrupulously” is probably meant."
+        },
+        {
+          "number": 2,
+          "part": "b",
+          "type": "DESCRIPTIVE",
+          "text": "Enumerate the duties of the state mentioned in the passage.",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "Rights and duties",
+          "passage": "p1"
+        },
+        {
+          "number": 2,
+          "part": "c",
+          "type": "DESCRIPTIVE",
+          "text": "What are the responsibilities of the citizens towards the nation?",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "Rights and duties",
+          "passage": "p1"
+        },
+        {
+          "number": 2,
+          "part": "d",
+          "type": "DESCRIPTIVE",
+          "text": "Elaborate the principle on which society works.",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "Rights and duties",
+          "passage": "p1"
+        },
+        {
+          "number": 2,
+          "part": "e",
+          "type": "DESCRIPTIVE",
+          "text": "Write the meaning of the idiom ‘leave no stone unturned’.",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "Rights and duties",
+          "passage": "p1"
+        },
+        {
+          "number": 3,
+          "type": "DESCRIPTIVE",
+          "text": "Make a précis of the following passage in about one-third of its length. Do not give a title to it. The précis should be written in your own words:\n\nLike all the sins except pride, anger is perversion, caused by pride, of something in our nature which in itself is innocent, necessary to our own existence and good. Thus, while everyone is proud in the same way; each of us is angry or lustful or envious in his own way.\n\nNatural, or innocent, anger is the necessary reaction of a creature when its survival is threatened by the attack of another creature and it cannot save itself (or its offspring) by flight. Such anger, accompanied by physiological changes, like increased secretion of adrenalin, inhibits fear so that the attacked culture is able to resist the threat to its extinction. In the case of young creatures that are not capable of looking after themselves, anger is a necessary emotion when their needs are neglected: a hungry baby does right to scream. Natural anger is a reflex reaction, not a voluntary one; it is a response to a real situation of threat and danger, and as soon as the threat is removed, the anger subsides. No animal lets the sun go down upon its wrath.\n\nAnger, even when it is sinful, has one virtue; it overcomes sloth. Anybody, like a schoolmaster, a stage director or an orchestral conductor, whose business it is to teach others to do something, knows that, on occasions, the quickest – perhaps the only – way to get those under him to do their best is to make them angry.\n\nAnger as a sin is either futile (the situation in which one finds oneself cannot or should not be changed, but must be accepted) or unnecessary (the situation could be mastered as well or better without it). Man is potentially capable of the sin of anger because he is endowed with memory – the experience of an event persists – and with the faculty of symbolization (to him, no object or event is simply itself). He becomes actually guilty of anger because he is first of all guilty of the sin of pride, of which anger is one of many possible manifestations.\n\nBecause every human being sees the world from a unique perspective, he can, and does, choose to regard himself as its centre. The sin of anger is one of our reactions to any threat, not to our existence, but to our fancy that our existence is more important than the existence of anybody or anything else. None of us wishes to be omnipotent, because the desires of each are limited. We are glad that other things and people exist with their own ways of behaving – life would be very dull if they didn’t – so long as they do not thwart our own. Similarly, we do not want others to conform with our wishes because they must – life would be very lonely if they did – but because they choose to; we want ‘devoted’ slaves.\n\nThe middle class culture in which I grew up strongly discouraged overt physical expression of anger; it was far more permissive, for example, towards gluttony, lust and avarice. In consequence, I cannot now remember ‘losing’ my temper so that I was beside myself and hardly knew what I was doing. Since childhood, at least, I have never physically assaulted anyone, thrown things or chewed the carpet. (I do, now and again, slam doors.) Nor have I often seen other people do these things. In considering anger, therefore, most of my facts are derived from introspection and may not be valid for others, or from literature, in which truth has to be subordinated to dramatic effect.\n\nIn my own case – I must leave the psychological explanation to professionals – my anger is more easily aroused by things and impersonal events than by other people. I don’t, I believe, expect others to do what I wish and am seldom angry when they don’t. I do not mind losing at cards if the other players are more skilful than I, but, if I cannot help losing because I have been dealt a poor hand, I get furious. If traffic lights fail to change obligingly to red when I wish to cross the road, I am angry; if I enter a restaurant and it is crowded, I am angry. My anger, that is to say, is most easily aroused by a situation which is (a) not to my liking, (b) one I know I cannot change and (c) one for which I can hold no human individual responsible.\n\nThis last condition is the most decisive. I like others to be on time and hate to be kept waiting, but if someone deliberately keeps me waiting because, say, he is annoyed with me or wishes to impress me with his importance, I am far less angry than I am if I know him to be unpunctual by nature. In the first case, I feel I must be partly responsible – if I had behaved otherwise in the past, he would not have kept me waiting; and I feel hopeful – perhaps I can act in the future in such a way that our relationship will change and he will be punctual next time. In the second case, I know that it is in his nature to be late for others, irrespective of their relationship, so that, in order to be on time, he would have to become another person.\n\n(885 words)",
+          "options": {},
+          "answer": null,
+          "marks": 75,
+          "negativeMarks": 0,
+          "subject": "Precis",
+          "topic": "Anger",
+          "note": "Printed “the attacked culture is able to resist” (apparently for “creature”)."
+        },
+        {
+          "number": 4,
+          "part": "a",
+          "type": "DESCRIPTIVE",
+          "text": "Rewrite the following sentences after making necessary corrections. Do not make unnecessary changes in the original sentence:\n\n(i) The book comprises of twelve chapters.\n(ii) He scarcely comes to see me now.\n(iii) If I will have time, I shall visit the art exhibition.\n(iv) He bought the book before he met me.\n(v) I found that he is guilty.\n(vi) She is senior than me in service.\n(vii) Shakespeare is Kalidasa of English literature.\n(viii) Home is place where we earn our grace.\n(ix) While I was travelling in a train, piece of luggage fell on my head.\n(x) One of the students were absent for a week.",
+          "options": {},
+          "answer": null,
+          "marks": 10,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Correction of sentences"
+        },
+        {
+          "number": 4,
+          "part": "b",
+          "type": "DESCRIPTIVE",
+          "text": "Supply the missing words:\n\n(i) The regulations apply ______ all the employees.\n(ii) Why are you afraid ______ my sister?\n(iii) The decision depends ______ the statement of the witness.\n(iv) The train will depart ______ platform number five.\n(v) You should think ______ the matter again.",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Prepositions"
+        },
+        {
+          "number": 4,
+          "part": "c",
+          "type": "DESCRIPTIVE",
+          "text": "Use the correct form of the verbs given in brackets:\n\n(i) My father ______ (be) eighty years old next Monday.\n(ii) The workmen ______ (repair) the road near our house.\n(iii) We ______ (wait) for you since yesterday.\n(iv) She ______ (read) the newspaper, when I saw her.\n(v) If water freezes, it ______ (turn) to ice.",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Verb forms"
+        },
+        {
+          "number": 4,
+          "part": "d",
+          "type": "DESCRIPTIVE",
+          "text": "Write the antonyms of the following:\n\n(i) Emigration\n(ii) Negative\n(iii) Prudence\n(iv) Infernal\n(v) Mandatory",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Antonyms"
+        },
+        {
+          "number": 5,
+          "part": "a",
+          "type": "DESCRIPTIVE",
+          "text": "Rewrite the following sentences as directed without changing the meaning:\n\n(i) Few students knew the answer ______? (Add a tag question)\n(ii) The problem is very complex. It cannot be solved easily. (Combine the sentences using ‘too’ – ‘to’)\n(iii) He lost his purse. He lost his bicycle. (Combine the sentences using ‘not only’ – ‘but also’)\n(iv) The teacher said, “something is better than nothing.” (Change into indirect speech)\n(v) Somebody stole my laptop. (Change into passive voice)\n(vi) He ran very fast. He did not want to miss the last train. (Rewrite the sentence using ‘so as’)\n(vii) Physics is the most interesting of all subjects I study. (Rewrite the sentence using comparative degree)\n(viii) My friend does not drink. He does not smoke. (Combine the sentences using ‘neither – nor’)\n(ix) Work hard. You will not succeed in life. (Rewrite the sentence using ‘unless’)\n(x) I have some duties. I must perform them. (Rewrite the sentence using an infinitive)",
+          "options": {},
+          "answer": null,
+          "marks": 10,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Transformation of sentences"
+        },
+        {
+          "number": 5,
+          "part": "b",
+          "type": "DESCRIPTIVE",
+          "text": "Use the following words to make sentences that bring out the meaning clearly. Do not change the form of the words. (No marks will be given for vague and ambiguous sentences):\n\n(i) Quarantine\n(ii) Parody\n(iii) Expedite\n(iv) Gullible\n(v) Veracity",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Words in sentences"
+        },
+        {
+          "number": 5,
+          "part": "c",
+          "type": "DESCRIPTIVE",
+          "text": "Choose the appropriate word to fill in the blanks:\n\n(i) The ______ government did not last long. (coalition / collision)\n(ii) The sun is ______ from the earth than the moon. (further / farther)\n(iii) We reached an ______ agreement. (amicable / amiable)\n(iv) His behaviour is so ______ that no one likes him. (childish / childlike)\n(v) Coarse ______ are much in demand now for reasons of health. (serials / cereals)",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Confusable words"
+        },
+        {
+          "number": 5,
+          "part": "d",
+          "type": "DESCRIPTIVE",
+          "text": "Use the following idioms/phrases in sentences of your own to bring out their meaning clearly:\n\n(i) put out\n(ii) to come to terms\n(iii) in the blues\n(iv) to go against the grain\n(v) land of milk and honey",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Idioms and phrases"
+        }
+      ]
+    }
+  ]
+}

@@ -7,6 +7,7 @@ import ExamResult from '../models/ExamResult';
 import QuestionRecord from '../models/QuestionRecord';
 import ApiError from '../../../utils/ApiError';
 import { answerKeys, isRight, optionKeys, readNumber } from '../marking';
+import { Library, placeOf } from '../../library/library.service';
 import { examOver, oid, optionsOf, paperQuestion, passagesOf, resultsOut, same, subjectOf, text } from './exam-engine.service';
 
 /**
@@ -31,10 +32,10 @@ const SIZES = [10, 20, 30, 50];
 /** Under this share of right answers a topic is one to work on. */
 const WEAK_BELOW = 75;
 
-const stateOf = (question: any, picked: string): State => (!picked ? 'skipped' : isRight(question, picked) ? 'right' : 'wrong');
+export const stateOf = (question: any, picked: string): State => (!picked ? 'skipped' : isRight(question, picked) ? 'right' : 'wrong');
 
 /** The record after one more answer. */
-const after = (record: any, state: State, picked: string, at: Date) => {
+export const after = (record: any, state: State, picked: string, at: Date) => {
   let streak = record?.streak ?? 0;
   let dueAt: Date | null = record?.dueAt ?? null;
   if (state !== 'right') {
@@ -91,6 +92,7 @@ export class Learning {
 
   private static async count(userId: Id, answers: { question: any; picked: string }[], at: Date) {
     if (!answers.length) return;
+    if (answers[0].question.lib) return Library.note(userId, answers, at);
     const records = await QuestionRecord.find({ userId, questionId: { $in: answers.map((a) => a.question._id) } });
     await QuestionRecord.bulkWrite(answers.map(({ question, picked }) => ({
       updateOne: {
@@ -103,9 +105,9 @@ export class Learning {
 
   /**
    * The questions this person may practise, each with their record if there is one:
-   * those in exams they published themselves, and those they have already answered.
+   * those in exams they published themselves, those they have already answered, and those in past papers they added.
    */
-  private static async pool(userId: Id) {
+  private static async pool(userId: Id): Promise<{ q: any; r: any }[]> {
     await Learning.catchUp(userId);
     const [own, records] = await Promise.all([
       Exam.find({ ownerId: userId, status: 'published' }).select('_id'),
@@ -116,7 +118,7 @@ export class Learning {
       $or: [{ examId: { $in: own.map((e: any) => e._id) } }, { _id: { $in: (records as any[]).map((r) => r.questionId) } }]
     });
     const byQuestion = new Map<string, any>((records as any[]).map((r) => [String(r.questionId), r]));
-    return (questions as any[]).map((q) => ({ q, r: byQuestion.get(String(q._id)) }));
+    return [...(questions as any[]).map((q) => ({ q, r: byQuestion.get(String(q._id)) })), ...(await Library.pool(userId))];
   }
 
   /** What the practice screen chooses from: how many questions there are under each subject and topic. */
@@ -160,13 +162,14 @@ export class Learning {
     }
     if (!chosen.length) throw new ApiError(404, 'There are no questions here to practise.');
     return {
-      passages: await passagesOf(chosen.map(({ q }) => q)),
+      passages: [...(await passagesOf(chosen.map(({ q }) => q).filter((q) => !q.lib))), ...(await Library.passages(chosen.map(({ q }) => q).filter((q) => q.lib)))],
       questions: chosen.map(({ q, r }) => ({ ...paperQuestion(q), subject: subjectOf(q), topic: q.topic ?? '', bookmarked: !!r?.bookmarked }))
     };
   }
 
   /** A question this person may practise or bookmark. */
   private static async mine(userId: Id, questionId: unknown) {
+    if (placeOf(questionId)) return Library.question(userId, questionId);
     await Learning.catchUp(userId);
     const question: any = await Question.findOne({ _id: oid(questionId, 'Question'), questionType: { $ne: 'DESCRIPTIVE' }, cancelled: { $ne: true } });
     if (!question) throw new ApiError(404, 'Question not found');
@@ -186,12 +189,13 @@ export class Learning {
     if (number === null) throw new ApiError(400, 'Write a number');
     const picked = question.questionType === 'NUMERIC' ? number : chosen.join(',');
     await Learning.count(userId, [{ question, picked }], new Date());
-    return { state: stateOf(question, picked), correct: answerKeys(question.correctAnswer), explanation: question.explanation ?? '' };
+    return { state: stateOf(question, picked), correct: answerKeys(question.correctAnswer), also: (question.alsoAccepted ?? []).map(answerKeys), explanation: question.explanation ?? '' };
   }
 
   static async bookmark(userId: Id, questionId: unknown, body: any) {
     const question = await Learning.mine(userId, questionId);
-    await QuestionRecord.updateOne({ userId, questionId: question._id }, { $set: { bookmarked: !!body.on } }, { upsert: true });
+    if (question.lib) await Library.bookmark(userId, question, !!body.on);
+    else await QuestionRecord.updateOne({ userId, questionId: question._id }, { $set: { bookmarked: !!body.on } }, { upsert: true });
     return { bookmarked: !!body.on };
   }
 
@@ -214,6 +218,7 @@ export class Learning {
     const since = Date.now() - 30 * DAY;
     const recent = tried.filter(({ r }) => r.lastAt.getTime() >= since && r.lastState !== 'skipped');
     const results = await ExamResult.find({ userId, examId: { $ne: null }, setAside: { $ne: true } }).select('examId');
+    const past = await Library.counts(userId);
 
     const groups: Record<string, { subject: string; topic: string; right: number; total: number }> = {};
     for (const { q, r } of tried) {
@@ -227,7 +232,7 @@ export class Learning {
     const topics = Object.values(groups).map((g) => ({ ...g, name: g.topic || g.subject, percent: Math.round((g.right / g.total) * 100) }));
     return {
       accuracy: recent.length ? Math.round((recent.filter(({ r }) => r.lastState === 'right').length / recent.length) * 100) : null,
-      attempts: results.length, exams: new Set((results as any[]).map((r) => String(r.examId))).size,
+      attempts: results.length + past.attempts, exams: new Set((results as any[]).map((r) => String(r.examId))).size + past.exams,
       tried: tried.length,
       weak: topics.filter((t) => t.percent < WEAK_BELOW).sort((a, b) => a.percent - b.percent || b.total - a.total).slice(0, 6),
       strong: topics.filter((t) => t.percent >= WEAK_BELOW).sort((a, b) => b.percent - a.percent || b.total - a.total).slice(0, 4)

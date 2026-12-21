@@ -2,7 +2,7 @@
 
 **Update this file in the same piece of work as every code change:** the phase table, the section the change touches, and one line in the change log. It describes the code as it is now, not as planned. `PROJECT_BRIEF.md` holds the product idea; where its status notes disagree with this file, this file is right.
 
-Last updated: 20 December 2026
+Last updated: 21 December 2026
 
 ## 1. Phases
 
@@ -18,6 +18,7 @@ Last updated: 20 December 2026
 | 8 | Admin and launch | Platform admin tools, error reports, Play Store | Built and checked in a browser on sample data. Not yet tried on a phone or on the real database. No store build has been made. Push notifications are not built |
 | 9 | Attendance and fees | Who was there; what a class pays, dues, payments and receipts | **Built and tested on the laptop (20 Dec 2026): server tests, and every screen used in a browser on a test server.** Fees are step 1: the money goes straight to the institution's own UPI ID and staff confirm it. Nothing is paid through the app |
 | 10 | Web app | The whole app laid out for a computer, from the same code | **Built and tested on the laptop (20 Dec 2026)**: every screen at 1440 px, a selection at 1000 px, phone width unchanged, and the production build used in Chromium by a student, a teacher, an institution and an admin. Not hosted yet; not tried in Firefox or Safari |
+| 11 | Past papers library | Official papers of known exams, ready to practise | **Built and tested on the laptop (21 Dec 2026). The papers are in Firestore; the live server does not have this code or the key yet.** People find the papers under Learn, Past papers, add them and take, practise or copy them. Uploaded: 270 papers of `papers/` (13,858 questions, 3,176 pictures): GATE CSE 2007-2026 (30), GATE DA 2024-2026 (3), GATE EC (28), EE (25), ME (33) and CE (33) 2007-2026, UPSC Civil Services Prelims GS 1 and CSAT 2014-2026 (26), and UPSC Mains (92): GS 1-4 2014-2026, Essay 2009-2026, English and Hindi 2016-2026. No optional subjects yet. GATE 2007-2011 and 2013 have no official answers, UPSC Prelims 2026 has the provisional key, and Mains has none because UPSC publishes none. |
 
 ### Phase 2: still to be tested by the owner
 Built and covered by server tests, but not yet tried by hand. The owner will test these later.
@@ -67,6 +68,13 @@ Built and covered by server tests, but not yet tried by hand. The owner will tes
 - [ ] Choose where the website is hosted and its address, then follow "Putting the web app online" in section 5
 - [ ] Look at it in Firefox and Safari, and in a window made narrower and wider
 
+### Phase 11: still to be done by the owner
+- [x] Create the Firestore database and its key, then `npm run papers:upload` (done 21 Dec 2026)
+- [ ] Give the live server the key when it is updated (section 5, "Putting the past papers in Firebase", step 4)
+- [ ] Take a GATE and a UPSC paper on a phone: pictures, code, a wide table, a written answer. Seen only in a browser so far
+- [ ] Check that GATE and UPSC papers may be republished
+- [ ] Put UPSC's final key for Prelims 2026 in when it is published, and upload again: finished attempts are marked again by themselves
+
 ### Launch checklist (Play Store)
 - [ ] Deploy the server and check `https://mindovia.onrender.com/privacy` opens
 - [ ] In Platform settings: support email, store link once the listing exists
@@ -105,6 +113,7 @@ Android, iOS, web  <--Socket.IO-- chat events         --> Brevo (email)
 | Render | Runs the server | In use, old code |
 | MongoDB | All data | In use |
 | Cloudinary | Uploaded images | In use by the backend |
+| Firebase Firestore | Past papers, read by the server only | In use since 21 Dec 2026, not yet by the live server. Free plan, no card: 1 GB, 50,000 reads a day |
 | Brevo | Email codes and messages | Code ready, no key yet |
 | Cloudflare R2 | Lecture videos | Planned, phase 6, one account |
 | Google Gemini, Google Sign-In | Nothing | Installed, not used |
@@ -370,10 +379,31 @@ Screens: `learn/my-exams`, `exam/create`, `edit`, `edit-question`, `publish`, `i
 - **Not read:** pictures (the question is marked "Needs its figure"), stacked fractions and other laid-out maths, old non-Unicode Hindi fonts, a key in a separate file.
 - Tests: `tests/import.test.ts`, with sample PDFs in `tests/papers/`.
 
+### Past papers (`papers/`)
+- One JSON file per paper with its pictures in a folder beside it; the format is in `papers/README.md`. Typed from the official PDFs; answers only from official keys, never guessed (`source.answerKey` is `official`, `provisional`, `missing`, or `none` for written papers).
+- UPSC papers are typed in English only, except the Hindi paper, which is in Hindi. Prelims answers are for booklet Series A. A question UPSC dropped is `cancelled` with no answer.
+- `node papers/tools/check.js` checks every paper: counts, marks, options, answers, pictures, and each formula with the app's own `ui/maths/layout.ts`.
+- Options must never be shuffled: some refer to another by its letter (UPSC GS 1 2017 Q91).
+
+**In the server** (`modules/library/`, routes `/library` in `routes/library.routes.ts`, tests `tests/library.test.ts`)
+- **Where they are.** Firestore: `library/catalogue` (the list), `papers/<id>`, `pictures/<id>~<file>`. Only the server reads it, over HTTPS with the key in `FIREBASE_SERVICE_ACCOUNT`, without a Firebase package (`firestore.ts`). It keeps the list for 10 minutes and papers in memory, so a popular paper costs one read. With `LIBRARY_DIR` it reads the folder `papers/` instead (development only).
+- **Adding a paper stores a link, not a copy** (`LibraryItem`: person, paper, and what practice remembers of each question). Nobody can change a paper. "Make a copy to edit" makes an ordinary private exam of the person's own. Nothing one person does reaches another.
+- **Attempts** are one small document each (`LibraryAttempt`, about 2 KB for 65 answers). They go through the same `/exams` routes and screens as other exams: ids tell them apart (`gate-cse-2026-set-1`, `lib-…`; ordinary ones are database ids).
+- **Marks.** A question dropped by UPSC counts for nothing; one cancelled by GATE gives everyone its marks. Without an official answer a question is `unkeyed`: no marks, not practised. Where a section asks for some of its questions, the best of them count. A result remembers the version of the paper, and is worked out again when an answer in it was corrected.
+- Written answers are marked by the person themselves.
+- When Firestore cannot be reached, own exams, practice and submitting go on; the paper is marked when it is back.
+- **In the app:** `learn/library.tsx`, last in Personal learning: exams, then its stages if it has any (UPSC: Prelims, Mains), its subjects, their papers. Each step is the same screen with `exam`, `stage` and `part` in its address, so Back goes one step up. A new exam or subject shows by itself once uploaded; its display name is in `EXAMS` and `BRANCHES` in `library.service.ts`. Also the Past papers tab in My exams, code blocks and wide tables that move sideways in `ui/maths/index.tsx`.
+
+| Route under `/api/library` | Does |
+|---|---|
+| `GET /` | All papers by exam and part, and which ones this person has |
+| `POST /:id` | Adds a paper (removing is `DELETE /exams/:id`, copying `POST /exams/:id/copy`) |
+| `GET /pictures/:paper/:file` | A picture, without signing in |
+
 ### Personal learning (`modules/exam/services/learning.service.ts`, routes in `routes/practice.routes.ts`, screens in `app/ui/learn/`)
 Practice, revision and progress, all worked out from one record per person per question (`QuestionRecord`): right and wrong counts, the last answer, when it is next due, and whether it is bookmarked. Written questions are left out: there is no right or wrong to count.
 - **Subject and topic.** The question editor has a Subject and a Topic field. A new question starts with those of the question before it in its section, and earlier ones are offered to tap. Everything below is grouped by them; a question without a subject can still be practised, but is in no topic.
-- **What can be practised.** Questions in the exams a person published themselves, and questions they have already answered in any exam. Nobody else's.
+- **What can be practised.** Questions in the exams a person published themselves, questions they have already answered in any exam, and those in past papers they added (if there is an official answer). Nobody else's.
 - **Counting an exam attempt.** Each learning route first counts the person's finished attempts that are not counted yet (`ExamAttempt.noted`), once. An institution exam is counted only when its marks may be seen, so revision never gives answers away early.
 - **Practice** (`practice.tsx`, then `session.tsx`). Choose a subject, topics, 10 to 50 questions, only missed ones, and a minute per question. Questions never tried come first, then the ones not seen for longest. Each answer is checked by the server at once and the right answer and the reason are shown; the answers are never sent before that.
 - **Revision** (`revision.tsx`). A missed or skipped question is due at once. Each right answer after that sends it 1, 3, 7 and 16 days away; the fifth in a row takes it out of revision. A wrong answer starts again. Tabs: due, all mistakes, bookmarks. A question is bookmarked from its solution or while practising.
@@ -400,7 +430,7 @@ Practice, revision and progress, all worked out from one record per person per q
 | `/institutions/admin/review`, `/institutions/admin/:id/decision` | Platform admin: new institutions (everything else is under `/admin`) |
 
 ### Settings (`backend/.env`, or Environment in Render)
-`MONGO_URI`, `JWT_SECRET`, `ENCRYPTION_KEY`, `BREVO_API_KEY`, `MAIL_FROM`, `CLOUDINARY_*`, `CORS_ORIGIN`, `TRUST_PROXY`, and on a developer's computer `DB_NAME`. The server does not start without the first three. See `backend/.env.example`. Never commit real values.
+`MONGO_URI`, `JWT_SECRET`, `ENCRYPTION_KEY`, `BREVO_API_KEY`, `MAIL_FROM`, `CLOUDINARY_*`, `CORS_ORIGIN`, `TRUST_PROXY`, `FIREBASE_SERVICE_ACCOUNT`, and on a developer's computer `DB_NAME`. The server does not start without the first three. See `backend/.env.example`. Never commit real values.
 
 ## 5. Run and test
 
@@ -411,10 +441,17 @@ Practice, revision and progress, all worked out from one record per person per q
 | `backend/` | `npm run db:backup` | Copies the live database into `backend/backups` (only reads; keeps the newest 14; contains personal data). Pictures are with Cloudinary and not in it |
 | `backend/` | `npm run db:restore -- <folder> <new name>` | Puts a copy into a new, empty database. Tried on 20 Dec 2026 with the real data |
 | `backend/` | `npm test` | Server tests on a temporary database |
-| `frontend/` | `npm test` | Tests of the exam answer queue, the QR code and amounts |
+| `frontend/` | `npm test` | Tests of the exam answer queue, the QR code, amounts and cutting long formulas |
 | `backend/` | `PORT=5001 BREVO_API_KEY= MAIL_FROM= npm run dev:local` | A throwaway test server: own database, emails printed, real Cloudinary. Delete `backend/.localdb` afterwards |
+| `backend/` | `npm run papers:upload` | Checks `papers/` and sends what changed to Firestore. `-- --check` only says what it would send |
 | `frontend/` | `npx expo start --go --lan` | App in the browser (port 8081) and Expo Go for SDK 56 |
 | `frontend/` | `npx expo export -p web` | Builds the website into `frontend/dist` |
+
+**Putting the past papers in Firebase**
+1. In the Firebase console: Firestore Database, Create database, Standard edition, production mode (nobody but the server gets in). The place cannot be changed later: `asia-south1` is Mumbai.
+2. Project settings, Service accounts, Generate new private key. Save the file as `backend/firebase-key.json` (git leaves it out) and put `FIREBASE_SERVICE_ACCOUNT=firebase-key.json` in `backend/.env`.
+3. `npm run papers:upload` in `backend/`. Again after every change in `papers/`.
+4. On Render, give `FIREBASE_SERVICE_ACCOUNT` the whole text of that file.
 
 **Putting the web app online**
 1. Build with `EXPO_PUBLIC_API_URL` set to the live server (`https://…/api`). `.env.local` points to the laptop, and a value given with the command wins over it.
@@ -435,6 +472,13 @@ Practice, revision and progress, all worked out from one record per person per q
 
 | Date | Change |
 |---|---|
+| 21 Dec 2026 | **GATE EC, EE, ME and CE papers, 2007 to 2026** (phase 11): 119 papers (EC 28, EE 25, ME 33, CE 33) with 7,875 questions and 2,850 pictures in `papers/gate/`. Typed, checked, uploaded and in the server's branch list. CH, IN and BT (49 papers) were typed too, but their answers were not compared with the official keys, so they are not in the project; they are kept outside it. No official answers exist for 2007 to 2011 and 2013. The checker knows the subjects of these branches and of CH and IN, and refuses `\phantom`, whose content the app would show. |
+| 21 Dec 2026 | **Options and formulas stay in their boxes.** A formula too long for its line is cut after a sign such as = or + and goes on below (`piecesOf` in `ui/maths/layout.ts`); a table that cannot be cut moves sideways inside its box; options always begin at the left. Measured with the questions and options of all 151 papers that have formulas, code or long words, at 320 and 360 wide. Tests in `frontend/tests/formulas.test.mjs`. On phones options were still too low until something was pressed: Yoga, the phone's layout engine, measures `alignItems: 'baseline'` wrongly in nested boxes. Formulas are now centred with a measured offset (`STAND`); do not use baseline alignment again. Checked with Yoga itself, 10,000 made-up options. |
+| 21 Dec 2026 | Past papers moved to the end of Personal learning and opened in steps: exam, stage (Prelims or Mains), subject, papers. |
+| 21 Dec 2026 | **Past papers in the app** (phase 11): new `modules/library`, `/api/library`, the Past papers screen, an upload to Firestore; the papers work with exams, results, practice, revision and progress. The exam screens show printed question numbers, word limits, code and wide tables; self-marking goes in halves or fives where the marks need it. |
+| 21 Dec 2026 | **UPSC Civil Services papers** (phase 11): Prelims 2014 to 2026 with UPSC's answers (26 papers) and Mains without optional subjects (92 papers) in `papers/upsc/`. The format and the checker know written answers, parts, word limits, choices and provisional keys. |
+| 21 Dec 2026 | **GATE DA papers, 2024 to 2026** (phase 11): 3 papers with official answers in `papers/gate/da/`; the checker knows the DA subjects. |
+| 21 Dec 2026 | **GATE CSE papers, 2007 to 2026** (phase 11): 30 papers as JSON with pictures in `papers/`, their format and a checker. The unused UPSC 2026 PDF was deleted from `frontend/assets`. |
 | 20 Dec 2026 | **The logo**: a pencil bent into an M, in the app, the website and all icon files. Its right leg, the pencil, draws the line under it wherever something loads; the round loaders are gone. |
 | 20 Dec 2026 | **First page and sign-in pages, livelier.** A drawn teacher and student who move (and shut their eyes while a password is typed) instead of a sample question, floating drawings, a strip of subjects, three steps from a paper to an exam, a shelf of books. The browser's own box inside fields is gone. |
 | 20 Dec 2026 | **Phase 10, the web app.** The same app laid out for wide windows: sidebar, chat list beside the chat, exam with the question list at its side, cards in columns, a landing page and sign-in layout, keys and right click. New `ui/wide.tsx`, `ui/web/`, `app/+html.tsx`; the server is unchanged. |

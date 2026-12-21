@@ -1,0 +1,1102 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-cse-2013",
+  "exam": "GATE",
+  "branch": "CSE",
+  "year": 2013,
+  "set": null,
+  "title": "GATE 2013 Computer Science and Information Technology",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "https://gate2024.iisc.ac.in/download/",
+    "file": "CS2013.pdf",
+    "answerKey": "missing"
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "text": "The following code segment is executed on a processor which allows only register operands in its instructions. Each instruction can have atmost two source operands and one destination operand. Assume that all variables are dead after this code segment.\n```\nc = a + b;\nd = c * a;\ne = c + a;\nx = c * c;\nif (x > a) {\n    y = a * a;\n}\nelse {\n    d = d * d;\n    e = e * e;\n}\n```"
+    },
+    {
+      "id": "p2",
+      "text": "The procedure given below is required to find and replace certain characters inside an input character string supplied in array A. The characters to be replaced are supplied in array oldc, while their respective replacement characters are supplied in array newc. Array A has a fixed length of five characters, while arrays oldc and newc contain three characters each. However, the procedure is flawed.\n```\nvoid find_and_replace (char *A, char *oldc, char *newc) {\n    for (int i=0; i<5; i++)\n        for (int j=0; j<3; j++)\n            if (A[i] == oldc[j]) A[i] = newc[j];\n}\n```\nThe procedure is tested with the following four test cases.\n(1) oldc = \"abc\", newc = \"dab\"\n(2) oldc = \"cde\", newc = \"bcd\"\n(3) oldc = \"bca\", newc = \"cda\"\n(4) oldc = \"abc\", newc = \"bac\""
+    },
+    {
+      "id": "p3",
+      "text": "A computer uses 46-bit virtual address, 32-bit physical address, and a three-level paged page table organization. The page table base register stores the base address of the first-level table ($T_1$), which occupies exactly one page. Each entry of $T_1$ stores the base address of a page of the second-level table ($T_2$). Each entry of $T_2$ stores the base address of a page of the third-level table ($T_3$). Each entry of $T_3$ stores a page table entry (PTE). The PTE is 32 bits in size. The processor used in the computer has a 1 MB 16-way set associative virtually indexed physically tagged cache. The cache block size is 64 bytes."
+    },
+    {
+      "id": "p4",
+      "text": "Relation $R$ has eight attributes $ABCDEFGH$. Fields of $R$ contain only atomic values.\n\n$F = \\{CH \\rightarrow G,\\ A \\rightarrow BC,\\ B \\rightarrow CFH,\\ E \\rightarrow A,\\ F \\rightarrow EG\\}$ is a set of functional dependencies (FDs) so that $F^+$ is exactly the set of FDs that hold for $R$."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Computer Science and Information Technology",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "A binary operation $\\oplus$ on a set of integers is defined as $x \\oplus y = x^2 + y^2$. Which one of the following statements is TRUE about $\\oplus$?",
+          "options": {
+            "A": "Commutative but not associative",
+            "B": "Both commutative and associative",
+            "C": "Associative but not commutative",
+            "D": "Neither commutative nor associative"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Discrete Mathematics",
+          "topic": "Binary Operations"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Suppose $p$ is the number of cars per minute passing through a certain road junction between 5 PM and 6 PM, and $p$ has a Poisson distribution with mean 3. What is the probability of observing fewer than 3 cars during any given minute in this interval?",
+          "options": {
+            "A": "$8/(2\\text{e}^3)$",
+            "B": "$9/(2\\text{e}^3)$",
+            "C": "$17/(2\\text{e}^3)$",
+            "D": "$26/(2\\text{e}^3)$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Poisson Distribution"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following does NOT equal $\\begin{vmatrix}1 & x & x^2 \\\\ 1 & y & y^2 \\\\ 1 & z & z^2\\end{vmatrix}$ ?",
+          "options": {
+            "A": "$\\begin{vmatrix}1 & x(x+1) & x+1 \\\\ 1 & y(y+1) & y+1 \\\\ 1 & z(z+1) & z+1\\end{vmatrix}$",
+            "B": "$\\begin{vmatrix}1 & x+1 & x^2+1 \\\\ 1 & y+1 & y^2+1 \\\\ 1 & z+1 & z^2+1\\end{vmatrix}$",
+            "C": "$\\begin{vmatrix}0 & x-y & x^2-y^2 \\\\ 0 & y-z & y^2-z^2 \\\\ 1 & z & z^2\\end{vmatrix}$",
+            "D": "$\\begin{vmatrix}2 & x+y & x^2+y^2 \\\\ 2 & y+z & y^2+z^2 \\\\ 1 & z & z^2\\end{vmatrix}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Determinants"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "The smallest integer that can be represented by an 8-bit number in 2’s complement form is",
+          "options": {
+            "A": "$-256$",
+            "B": "$-128$",
+            "C": "$-127$",
+            "D": "0"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Logic",
+          "topic": "Number Representation"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "In the following truth table, V = 1 if and only if the input is valid.\n$$\\begin{array}{|cccc|ccc|}\\hline & \\text{Inputs} & & & & \\text{Outputs} & \\\\ \\hline \\text{D}_0 & \\text{D}_1 & \\text{D}_2 & \\text{D}_3 & \\text{X}_0 & \\text{X}_1 & \\text{V} \\\\ \\hline 0 & 0 & 0 & 0 & \\text{x} & \\text{x} & 0 \\\\ \\hline 1 & 0 & 0 & 0 & 0 & 0 & 1 \\\\ \\hline \\text{x} & 1 & 0 & 0 & 0 & 1 & 1 \\\\ \\hline \\text{x} & \\text{x} & 1 & 0 & 1 & 0 & 1 \\\\ \\hline \\text{x} & \\text{x} & \\text{x} & 1 & 1 & 1 & 1 \\\\ \\hline \\end{array}$$\nWhat function does the truth table represent?",
+          "options": {
+            "A": "Priority encoder",
+            "B": "Decoder",
+            "C": "Multiplexer",
+            "D": "Demultiplexer"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Logic",
+          "topic": "Combinational Circuits"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following is the tightest upper bound that represents the number of swaps required to sort $n$ numbers using selection sort?",
+          "options": {
+            "A": "$O(\\log n)$",
+            "B": "$O(n)$",
+            "C": "$O(n \\log n)$",
+            "D": "$O(n^2)$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Algorithms",
+          "topic": "Selection Sort"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following is the tightest upper bound that represents the time complexity of inserting an object into a binary search tree of $n$ nodes?",
+          "options": {
+            "A": "$O(1)$",
+            "B": "$O(\\log n)$",
+            "C": "$O(n)$",
+            "D": "$O(n \\log n)$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Programming and Data Structures",
+          "topic": "Binary Search Trees"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the languages $L_1 = \\Phi$ and $L_2 = \\{a\\}$. Which one of the following represents $L_1 L_2^* \\cup L_1^*$ ?",
+          "options": {
+            "A": "$\\{\\epsilon\\}$",
+            "B": "$\\Phi$",
+            "C": "$a^*$",
+            "D": "$\\{\\epsilon, a\\}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Computation",
+          "topic": "Regular Languages"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "What is the maximum number of reduce moves that can be taken by a bottom-up parser for a grammar with no epsilon- and unit-production (i.e., of type $\\text{A} \\rightarrow \\epsilon$ and $\\text{A} \\rightarrow \\text{a}$) to parse a string with $n$ tokens?",
+          "options": {
+            "A": "$n/2$",
+            "B": "$n-1$",
+            "C": "$2n-1$",
+            "D": "$2^n$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Compiler Design",
+          "topic": "Bottom-Up Parsing",
+          "note": "The unit production is printed as A → a, with a small a."
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "A scheduling algorithm assigns priority proportional to the waiting time of a process. Every process starts with priority zero (the lowest priority). The scheduler re-evaluates the process priorities every $T$ time units and decides the next process to schedule. Which one of the following is TRUE if the processes have no I/O operations and all arrive at time zero?",
+          "options": {
+            "A": "This algorithm is equivalent to the first-come-first-serve algorithm.",
+            "B": "This algorithm is equivalent to the round-robin algorithm.",
+            "C": "This algorithm is equivalent to the shortest-job-first algorithm.",
+            "D": "This algorithm is equivalent to the shortest-remaining-time-first algorithm."
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Operating Systems",
+          "topic": "CPU Scheduling"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the problem domains in GROUP I with the solution technologies in GROUP II.\n$$\\begin{array}{ll}\\text{GROUP I} & \\text{GROUP II} \\\\ \\text{(P) Service oriented computing} & \\text{(1) Interoperability} \\\\ \\text{(Q) Heterogeneous communicating systems} & \\text{(2) BPMN} \\\\ \\text{(R) Information representation} & \\text{(3) Publish-find-bind} \\\\ \\text{(S) Process description} & \\text{(4) XML}\\end{array}$$",
+          "options": {
+            "A": "P-1, Q-2, R-3, S-4",
+            "B": "P-3, Q-4, R-2, S-1",
+            "C": "P-3, Q-1, R-4, S-2",
+            "D": "P-4, Q-3, R-2, S-1"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Software Engineering and Web Technologies",
+          "topic": "Web Services"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "The transport layer protocols used for real time multimedia, file transfer, DNS and email, respectively are",
+          "options": {
+            "A": "TCP, UDP, UDP and TCP",
+            "B": "UDP, TCP, TCP and UDP",
+            "C": "UDP, TCP, UDP and TCP",
+            "D": "TCP, UDP, TCP and UDP"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Computer Networks",
+          "topic": "Transport Layer"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "Using public key cryptography, X adds a digital signature $\\sigma$ to message M, encrypts <M, $\\sigma$>, and sends it to Y, where it is decrypted. Which one of the following sequences of keys is used for the operations?",
+          "options": {
+            "A": "Encryption: X’s private key followed by Y’s private key; Decryption: X’s public key followed by Y’s public key",
+            "B": "Encryption: X’s private key followed by Y’s public key; Decryption: X’s public key followed by Y’s private key",
+            "C": "Encryption: X’s public key followed by Y’s private key; Decryption: Y’s public key followed by X’s private key",
+            "D": "Encryption: X’s private key followed by Y’s public key; Decryption: Y’s private key followed by X’s public key"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Computer Networks",
+          "topic": "Cryptography"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Assume that source S and destination D are connected through two intermediate routers labeled R. Determine how many times each packet has to visit the network layer and the data link layer during a transmission from S to D.",
+          "image": "q14.png",
+          "options": {
+            "A": "Network layer – 4 times and Data link layer – 4 times",
+            "B": "Network layer – 4 times and Data link layer – 3 times",
+            "C": "Network layer – 4 times and Data link layer – 6 times",
+            "D": "Network layer – 2 times and Data link layer – 6 times"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Computer Networks",
+          "topic": "Layered Architecture"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "An index is clustered, if",
+          "options": {
+            "A": "it is on a set of fields that form a candidate key.",
+            "B": "it is on a set of fields that include the primary key.",
+            "C": "the data records of the file are organized in the same order as the data entries of the index.",
+            "D": "the data records of the file are organized not in the same order as the data entries of the index."
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Databases",
+          "topic": "Indexing"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "Three concurrent processes $X$, $Y$, and $Z$ execute three different code segments that access and update certain shared variables. Process $X$ executes the $P$ operation (i.e., wait) on semaphores $a$, $b$ and $c$; process $Y$ executes the $P$ operation on semaphores $b$, $c$ and $d$; process $Z$ executes the $P$ operation on semaphores $c$, $d$, and $a$ before entering the respective code segments. After completing the execution of its code segment, each process invokes the $V$ operation (i.e., signal) on its three semaphores. All semaphores are binary semaphores initialized to one. Which one of the following represents a deadlock-free order of invoking the $P$ operations by the processes?",
+          "options": {
+            "A": "$X$: $P(a)P(b)P(c)$ $\\quad$ $Y$: $P(b)P(c)P(d)$ $\\quad$ $Z$: $P(c)P(d)P(a)$",
+            "B": "$X$: $P(b)P(a)P(c)$ $\\quad$ $Y$: $P(b)P(c)P(d)$ $\\quad$ $Z$: $P(a)P(c)P(d)$",
+            "C": "$X$: $P(b)P(a)P(c)$ $\\quad$ $Y$: $P(c)P(b)P(d)$ $\\quad$ $Z$: $P(a)P(c)P(d)$",
+            "D": "$X$: $P(a)P(b)P(c)$ $\\quad$ $Y$: $P(c)P(b)P(d)$ $\\quad$ $Z$: $P(c)P(d)P(a)$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Operating Systems",
+          "topic": "Deadlock"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following statements is/are FALSE?\n1. For every non-deterministic Turing machine, there exists an equivalent deterministic Turing machine.\n2. Turing recognizable languages are closed under union and complementation.\n3. Turing decidable languages are closed under intersection and complementation.\n4. Turing recognizable languages are closed under union and intersection.",
+          "options": {
+            "A": "1 and 4 only",
+            "B": "1 and 3 only",
+            "C": "2 only",
+            "D": "3 only"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Computation",
+          "topic": "Turing Machines"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following statements are TRUE?\n1. The problem of determining whether there exists a cycle in an undirected graph is in P.\n2. The problem of determining whether there exists a cycle in an undirected graph is in NP.\n3. If a problem A is NP-Complete, there exists a non-deterministic polynomial time algorithm to solve A.",
+          "options": {
+            "A": "1, 2 and 3",
+            "B": "1 and 2 only",
+            "C": "2 and 3 only",
+            "D": "1 and 3 only"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Algorithms",
+          "topic": "Complexity Classes"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "What is the time complexity of Bellman-Ford single-source shortest path algorithm on a complete graph of $n$ vertices?",
+          "options": {
+            "A": "$\\Theta(n^2)$",
+            "B": "$\\Theta(n^2 \\log n)$",
+            "C": "$\\Theta(n^3)$",
+            "D": "$\\Theta(n^3 \\log n)$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Algorithms",
+          "topic": "Shortest Paths"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "In a $k$-way set associative cache, the cache is divided into $v$ sets, each of which consists of $k$ lines. The lines of a set are placed in sequence one after another. The lines in set $s$ are sequenced before the lines in set $(s+1)$. The main memory blocks are numbered 0 onwards. The main memory block numbered $j$ must be mapped to any one of the cache lines from",
+          "options": {
+            "A": "$(j \\text{ mod } v) * k$ to $(j \\text{ mod } v) * k + (k-1)$",
+            "B": "$(j \\text{ mod } v)$ to $(j \\text{ mod } v) + (k-1)$",
+            "C": "$(j \\text{ mod } k)$ to $(j \\text{ mod } k) + (v-1)$",
+            "D": "$(j \\text{ mod } k) * v$ to $(j \\text{ mod } k) * v + (v-1)$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Cache Mapping"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following expressions does NOT represent exclusive NOR of $x$ and $y$?",
+          "options": {
+            "A": "$xy + x'y'$",
+            "B": "$x \\oplus y'$",
+            "C": "$x' \\oplus y$",
+            "D": "$x' \\oplus y'$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Logic",
+          "topic": "Boolean Algebra"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following functions is continuous at $x = 3$?",
+          "options": {
+            "A": "$f(x) = \\begin{cases} 2, & \\text{if } x = 3 \\\\ x-1, & \\text{if } x > 3 \\\\ \\frac{x+3}{3}, & \\text{if } x < 3 \\end{cases}$",
+            "B": "$f(x) = \\begin{cases} 4, & \\text{if } x = 3 \\\\ 8-x & \\text{if } x \\ne 3 \\end{cases}$",
+            "C": "$f(x) = \\begin{cases} x+3, & \\text{if } x \\le 3 \\\\ x-4 & \\text{if } x > 3 \\end{cases}$",
+            "D": "$f(x) = \\frac{1}{x^3-27}, \\text{ if } x \\ne 3$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Continuity"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "Function $f$ is known at the following points:\n$$\\begin{array}{|l|l|l|l|l|l|l|l|l|l|l|l|}\\hline x & 0 & 0.3 & 0.6 & 0.9 & 1.2 & 1.5 & 1.8 & 2.1 & 2.4 & 2.7 & 3.0 \\\\ \\hline f(x) & 0 & 0.09 & 0.36 & 0.81 & 1.44 & 2.25 & 3.24 & 4.41 & 5.76 & 7.29 & 9.00 \\\\ \\hline \\end{array}$$\nThe value of $\\int_0^3 f(x)\\,dx$ computed using the trapezoidal rule is",
+          "options": {
+            "A": "8.983",
+            "B": "9.003",
+            "C": "9.017",
+            "D": "9.045"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Integration"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider an undirected random graph of eight vertices. The probability that there is an edge between a pair of vertices is 1/2. What is the expected number of unordered cycles of length three?",
+          "options": {
+            "A": "1/8",
+            "B": "1",
+            "C": "7",
+            "D": "8"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Discrete Mathematics",
+          "topic": "Random Graphs"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following statements is/are TRUE for undirected graphs?\nP: Number of odd degree vertices is even.\nQ: Sum of degrees of all vertices is even.",
+          "options": {
+            "A": "P only",
+            "B": "Q only",
+            "C": "Both P and Q",
+            "D": "Neither P nor Q"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Discrete Mathematics",
+          "topic": "Graph Theory"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "The line graph $L(G)$ of a simple graph $G$ is defined as follows:\n• There is exactly one vertex $v(e)$ in $L(G)$ for each edge $e$ in $G$.\n• For any two edges $e$ and $e'$ in $G$, $L(G)$ has an edge between $v(e)$ and $v(e')$, if and only if $e$ and $e'$ are incident with the same vertex in $G$.\n\nWhich of the following statements is/are TRUE?\n(P) The line graph of a cycle is a cycle.\n(Q) The line graph of a clique is a clique.\n(R) The line graph of a planar graph is planar.\n(S) The line graph of a tree is a tree.",
+          "options": {
+            "A": "P only",
+            "B": "P and R only",
+            "C": "R only",
+            "D": "P, Q and S only"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Discrete Mathematics",
+          "topic": "Line Graphs"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "What is the logical translation of the following statement?\n\n“None of my friends are perfect.”",
+          "options": {
+            "A": "$\\exists x (F(x) \\wedge \\neg P(x))$",
+            "B": "$\\exists x (\\neg F(x) \\wedge P(x))$",
+            "C": "$\\exists x (\\neg F(x) \\wedge \\neg P(x))$",
+            "D": "$\\neg \\exists x (F(x) \\wedge P(x))$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Discrete Mathematics",
+          "topic": "Predicate Logic"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following sequence of micro-operations.\nMBR $\\leftarrow$ PC\nMAR $\\leftarrow$ X\nPC $\\leftarrow$ Y\nMemory $\\leftarrow$ MBR\n\nWhich one of the following is a possible operation performed by this sequence?",
+          "options": {
+            "A": "Instruction fetch",
+            "B": "Operand fetch",
+            "C": "Conditional branch",
+            "D": "Initiation of interrupt service"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Micro-operations"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a hard disk with 16 recording surfaces (0-15) having 16384 cylinders (0-16383) and each cylinder contains 64 sectors (0-63). Data storage capacity in each sector is 512 bytes. Data are organized cylinder-wise and the addressing format is <cylinder no., surface no., sector no.>. A file of size 42797 KB is stored in the disk and the starting disk location of the file is <1200, 9, 40>. What is the cylinder number of the last sector of the file, if it is stored in a contiguous manner?",
+          "options": {
+            "A": "1281",
+            "B": "1282",
+            "C": "1283",
+            "D": "1284"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Operating Systems",
+          "topic": "Disk Management"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "The number of elements that can be sorted in $\\Theta(\\log n)$ time using heap sort is",
+          "options": {
+            "A": "$\\Theta(1)$",
+            "B": "$\\Theta(\\sqrt{\\log}\\ n)$",
+            "C": "$\\Theta\\left(\\frac{\\log n}{\\log \\log n}\\right)$",
+            "D": "$\\Theta(\\log n)$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Algorithms",
+          "topic": "Heap Sort",
+          "note": "In option B the root sign is printed over \"log\" only, not over \"log n\"."
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following function:\n```\nint unknown(int n){\n    int i, j, k=0;\n    for (i=n/2; i<=n; i++)\n        for (j=2; j<=n; j=j*2)\n            k = k + n/2;\n    return (k);\n}\n```\nThe return value of the function is",
+          "options": {
+            "A": "$\\Theta(n^2)$",
+            "B": "$\\Theta(n^2 \\log n)$",
+            "C": "$\\Theta(n^3)$",
+            "D": "$\\Theta(n^3 \\log n)$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Algorithms",
+          "topic": "Time Complexity"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following languages.\n$L_1 = \\{0^p 1^q 0^r \\mid p, q, r \\ge 0\\}$\n$L_2 = \\{0^p 1^q 0^r \\mid p, q, r \\ge 0,\\ p \\ne r\\}$\n\nWhich one of the following statements is FALSE?",
+          "options": {
+            "A": "$L_2$ is context-free.",
+            "B": "$L_1 \\cap L_2$ is context-free.",
+            "C": "Complement of $L_2$ is recursive.",
+            "D": "Complement of $L_1$ is context-free but not regular."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Computation",
+          "topic": "Context-Free Languages"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the DFA $A$ given below.\n\nWhich of the following are FALSE?\n1. Complement of $L(A)$ is context-free.\n2. $L(A) = L((11^*0+0)(0+1)^*0^*1^*)$\n3. For the language accepted by $A$, $A$ is the minimal DFA.\n4. $A$ accepts all strings over $\\{0, 1\\}$ of length at least 2.",
+          "image": "q33.png",
+          "options": {
+            "A": "1 and 3 only",
+            "B": "2 and 4 only",
+            "C": "2 and 3 only",
+            "D": "3 and 4 only"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Computation",
+          "topic": "Finite Automata"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "A shared variable $x$, initialized to zero, is operated on by four concurrent processes $W$, $X$, $Y$, $Z$ as follows. Each of the processes $W$ and $X$ reads $x$ from memory, increments by one, stores it to memory, and then terminates. Each of the processes $Y$ and $Z$ reads $x$ from memory, decrements by two, stores it to memory, and then terminates. Each process before reading $x$ invokes the $P$ operation (i.e., wait) on a counting semaphore $S$ and invokes the $V$ operation (i.e., signal) on the semaphore $S$ after storing $x$ to memory. Semaphore $S$ is initialized to two. What is the maximum possible value of $x$ after all processes complete execution?",
+          "options": {
+            "A": "$-2$",
+            "B": "$-1$",
+            "C": "1",
+            "D": "2"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Operating Systems",
+          "topic": "Semaphores"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following relational schema.\nStudents($\\underline{\\text{rollno: integer}}$, sname: string)\nCourses($\\underline{\\text{courseno: integer}}$, cname: string)\nRegistration($\\underline{\\text{rollno: integer, courseno: integer}}$, percent: real)\n\nWhich of the following queries are equivalent to this query in English?\n\n“Find the distinct names of all students who score more than 90% in the course numbered 107”\n\n(I)\n```\nSELECT DISTINCT S.sname\nFROM Students as S, Registration as R\nWHERE R.rollno=S.rollno AND R.courseno=107 AND R.percent >90\n```\n(II) $\\prod_{\\text{sname}}(\\sigma_{\\text{courseno}=107 \\wedge \\text{percent}>90}(\\text{Registration} \\bowtie \\text{Students}))$\n(III) $\\{\\text{T} \\mid \\exists \\text{S} \\in \\text{Students}, \\exists \\text{R} \\in \\text{Registration}\\ (\\text{S.rollno} = \\text{R.rollno} \\wedge$ $\\text{R.courseno} = 107 \\wedge \\text{R.percent} > 90 \\wedge \\text{T.sname} = \\text{S.sname})\\}$\n(IV) $\\{<\\text{S}_\\text{N}> \\mid \\exists \\text{S}_\\text{R} \\exists \\text{R}_\\text{P}\\ (<\\text{S}_\\text{R}, \\text{S}_\\text{N}> \\in \\text{Students} \\wedge$ $<\\text{S}_\\text{R}, 107, \\text{R}_\\text{P}> \\in \\text{Registration} \\wedge \\text{R}_\\text{P} > 90)\\}$",
+          "options": {
+            "A": "I, II, III and IV",
+            "B": "I, II and III only",
+            "C": "I, II and IV only",
+            "D": "II, III and IV only"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Databases",
+          "topic": "Relational Queries"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "Determine the maximum length of the cable (in km) for transmitting data at a rate of 500 Mbps in an Ethernet LAN with frames of size 10,000 bits. Assume the signal speed in the cable to be 2,00,000 km/s.",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "2.5",
+            "D": "5"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Computer Networks",
+          "topic": "Ethernet"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "In an IPv4 datagram, the M bit is 0, the value of HLEN is 10, the value of total length is 400 and the fragment offset value is 300. The position of the datagram, the sequence numbers of the first and the last bytes of the payload, respectively are",
+          "options": {
+            "A": "Last fragment, 2400 and 2789",
+            "B": "First fragment, 2400 and 2759",
+            "C": "Last fragment, 2400 and 2759",
+            "D": "Middle fragment, 300 and 689"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Computer Networks",
+          "topic": "IP Fragmentation"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "The following figure represents access graphs of two modules M1 and M2. The filled circles represent methods and the unfilled circles represent attributes. If method m is moved to module M2 keeping the attributes where they are, what can we say about the average cohesion and coupling between modules in the system of two modules?",
+          "image": "q38.png",
+          "options": {
+            "A": "There is no change.",
+            "B": "Average cohesion goes up but coupling is reduced.",
+            "C": "Average cohesion goes down and coupling also reduces.",
+            "D": "Average cohesion and coupling increase."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Software Engineering and Web Technologies",
+          "topic": "Cohesion and Coupling"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "A certain computation generates two arrays a and b such that a[i]=f(i) for $0 \\le i < n$ and b[i] = g (a[i] ) for $0 \\le i < n$. Suppose this computation is decomposed into two concurrent processes $X$ and $Y$ such that $X$ computes the array a and $Y$ computes the array b. The processes employ two binary semaphores $R$ and $S$, both initialized to zero. The array a is shared by the two processes. The structures of the processes are shown below.\n\nProcess $X$:\n```\nprivate i;\nfor (i=0; i<n; i++) {\n    a[i] = f(i);\n    ExitX(R, S);\n}\n```\nProcess $Y$:\n```\nprivate i;\nfor (i=0; i<n; i++) {\n    EntryY(R, S);\n    b[i] = g(a[i]);\n}\n```\nWhich one of the following represents the CORRECT implementations of ExitX and EntryY?",
+          "options": {
+            "A": "```\nExitX(R, S) {\n    P(R);\n    V(S);\n}\nEntryY(R, S) {\n    P(S);\n    V(R);\n}\n```",
+            "B": "```\nExitX(R, S) {\n    V(R);\n    V(S);\n}\nEntryY(R, S) {\n    P(R);\n    P(S);\n}\n```",
+            "C": "```\nExitX(R, S) {\n    P(S);\n    V(R);\n}\nEntryY(R, S) {\n    V(S);\n    P(R);\n}\n```",
+            "D": "```\nExitX(R, S) {\n    V(R);\n    P(S);\n}\nEntryY(R, S) {\n    V(S);\n    P(R);\n}\n```"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Operating Systems",
+          "topic": "Semaphores"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following two sets of LR(1) items of an LR(1) grammar.\n$$\\begin{array}{ll}\\text{X} \\rightarrow \\text{c.X, c/d} & \\text{X} \\rightarrow \\text{c.X, \\$} \\\\ \\text{X} \\rightarrow \\text{.cX, c/d} & \\text{X} \\rightarrow \\text{.cX, \\$} \\\\ \\text{X} \\rightarrow \\text{.d, c/d} & \\text{X} \\rightarrow \\text{.d, \\$}\\end{array}$$\nWhich of the following statements related to merging of the two sets in the corresponding LALR parser is/are FALSE?\n1. Cannot be merged since look aheads are different.\n2. Can be merged but will result in S-R conflict.\n3. Can be merged but will result in R-R conflict.\n4. Cannot be merged since goto on $c$ will lead to two different sets.",
+          "options": {
+            "A": "1 only",
+            "B": "2 only",
+            "C": "1 and 4 only",
+            "D": "1, 2, 3 and 4"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Compiler Design",
+          "topic": "LR Parsing"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following is/are undecidable?\n1. $G$ is a CFG. Is $L(G) = \\Phi$?\n2. $G$ is a CFG. Is $L(G) = \\Sigma^*$?\n3. $M$ is a Turing machine. Is $L(M)$ regular?\n4. $A$ is a DFA and $N$ is an NFA. Is $L(A) = L(N)$?",
+          "options": {
+            "A": "3 only",
+            "B": "3 and 4 only",
+            "C": "1, 2 and 3 only",
+            "D": "2 and 3 only"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Computation",
+          "topic": "Decidability"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "What is the return value of f(p,p), if the value of p is initialized to 5 before the call? Note that the first parameter is passed by reference, whereas the second parameter is passed by value.\n```\nint f (int &x, int c) {\n    c = c - 1;\n    if (c==0) return 1;\n    x = x + 1;\n    return f(x,c) * x;\n}\n```",
+          "options": {
+            "A": "3024",
+            "B": "6561",
+            "C": "55440",
+            "D": "161051"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Programming and Data Structures",
+          "topic": "Parameter Passing"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "The preorder traversal sequence of a binary search tree is 30, 20, 10, 15, 25, 23, 39, 35, 42. Which one of the following is the postorder traversal sequence of the same tree?",
+          "options": {
+            "A": "10, 20, 15, 23, 25, 35, 42, 39, 30",
+            "B": "15, 10, 25, 23, 20, 42, 35, 39, 30",
+            "C": "15, 20, 10, 23, 25, 42, 35, 39, 30",
+            "D": "15, 10, 23, 25, 20, 35, 42, 39, 30"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Programming and Data Structures",
+          "topic": "Tree Traversal"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following operation along with Enqueue and Dequeue operations on queues, where $k$ is a global parameter.\n```\nMultiDequeue(Q){\n    m = k\n    while (Q is not empty) and (m > 0) {\n        Dequeue(Q)\n        m = m - 1\n    }\n}\n```\nWhat is the worst case time complexity of a sequence of $n$ queue operations on an initially empty queue?",
+          "options": {
+            "A": "$\\Theta(n)$",
+            "B": "$\\Theta(n+k)$",
+            "C": "$\\Theta(nk)$",
+            "D": "$\\Theta(n^2)$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Algorithms",
+          "topic": "Amortized Analysis"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider an instruction pipeline with five stages without any branch prediction: Fetch Instruction (FI), Decode Instruction (DI), Fetch Operand (FO), Execute Instruction (EI) and Write Operand (WO). The stage delays for FI, DI, FO, EI and WO are 5 ns, 7 ns, 10 ns, 8 ns and 6 ns, respectively. There are intermediate storage buffers after each stage and the delay of each buffer is 1 ns. A program consisting of 12 instructions $\\text{I}_1, \\text{I}_2, \\text{I}_3, \\ldots, \\text{I}_{12}$ is executed in this pipelined processor. Instruction $\\text{I}_4$ is the only branch instruction and its branch target is $\\text{I}_9$. If the branch is taken during the execution of this program, the time (in ns) needed to complete the program is",
+          "options": {
+            "A": "132",
+            "B": "165",
+            "C": "176",
+            "D": "328"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Pipelining"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "A RAM chip has a capacity of 1024 words of 8 bits each ($1\\text{K} \\times 8$). The number of $2 \\times 4$ decoders with enable line needed to construct a $16\\text{K} \\times 16$ RAM from $1\\text{K} \\times 8$ RAM is",
+          "options": {
+            "A": "4",
+            "B": "5",
+            "C": "6",
+            "D": "7"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Logic",
+          "topic": "Decoders"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following is NOT logically equivalent to $\\neg \\exists x (\\forall y (\\alpha) \\wedge \\forall z (\\beta))$ ?",
+          "options": {
+            "A": "$\\forall x (\\exists z (\\neg \\beta) \\rightarrow \\forall y (\\alpha))$",
+            "B": "$\\forall x (\\forall z (\\beta) \\rightarrow \\exists y (\\neg \\alpha))$",
+            "C": "$\\forall x (\\forall y (\\alpha) \\rightarrow \\exists z (\\neg \\beta))$",
+            "D": "$\\forall x (\\exists y (\\neg \\alpha) \\rightarrow \\exists z (\\neg \\beta))$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Discrete Mathematics",
+          "topic": "Predicate Logic"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "Suppose the instruction set architecture of the processor has only two registers. The only allowed compiler optimization is code motion, which moves statements from one place to another while preserving correctness. What is the minimum number of spills to memory in the compiled code?",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "2",
+            "D": "3"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Compiler Design",
+          "topic": "Register Allocation",
+          "passage": "p1",
+          "note": "The shared text prints \"atmost\" as one word."
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "What is the minimum number of registers needed in the instruction set architecture of the processor to compile this code segment without any spill to memory? Do not apply any optimization other than optimizing register allocation.",
+          "options": {
+            "A": "3",
+            "B": "4",
+            "C": "5",
+            "D": "6"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Compiler Design",
+          "topic": "Register Allocation",
+          "passage": "p1"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "The tester now tests the program on all input strings of length five consisting of characters ‘a’, ‘b’, ‘c’, ‘d’ and ‘e’ with duplicates allowed. If the tester carries out this testing with the four test cases given above, how many test cases will be able to capture the flaw?",
+          "options": {
+            "A": "Only one",
+            "B": "Only two",
+            "C": "Only three",
+            "D": "All four"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Programming and Data Structures",
+          "topic": "Arrays and Strings",
+          "passage": "p2"
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "If array A is made to hold the string “abcde”, which of the above four test cases will be successful in exposing the flaw in this procedure?",
+          "options": {
+            "A": "None",
+            "B": "2 only",
+            "C": "3 and 4 only",
+            "D": "4 only"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Programming and Data Structures",
+          "topic": "Arrays and Strings",
+          "passage": "p2"
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "What is the size of a page in KB in this computer?",
+          "options": {
+            "A": "2",
+            "B": "4",
+            "C": "8",
+            "D": "16"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Operating Systems",
+          "topic": "Paging",
+          "passage": "p3"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "What is the minimum number of page colours needed to guarantee that no two synonyms map to different sets in the processor cache of this computer?",
+          "options": {
+            "A": "2",
+            "B": "4",
+            "C": "8",
+            "D": "16"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Operating Systems",
+          "topic": "Virtual Memory",
+          "passage": "p3"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "How many candidate keys does the relation $R$ have?",
+          "options": {
+            "A": "3",
+            "B": "4",
+            "C": "5",
+            "D": "6"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Databases",
+          "topic": "Candidate Keys",
+          "passage": "p4"
+        },
+        {
+          "number": 55,
+          "type": "SINGLE_CORRECT",
+          "text": "The relation R is",
+          "options": {
+            "A": "in 1NF, but not in 2NF.",
+            "B": "in 2NF, but not in 3NF.",
+            "C": "in 3NF, but not in BCNF.",
+            "D": "in BCNF."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Databases",
+          "topic": "Normal Forms",
+          "passage": "p4"
+        }
+      ]
+    },
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 56,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following options is the closest in meaning to the word given below?\n\nNadir",
+          "options": {
+            "A": "Highest",
+            "B": "Lowest",
+            "C": "Medium",
+            "D": "Integration"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Synonyms"
+        },
+        {
+          "number": 57,
+          "type": "SINGLE_CORRECT",
+          "text": "Complete the sentence:\n\nUniversalism is to particularism as diffuseness is to ______.",
+          "options": {
+            "A": "specificity",
+            "B": "neutrality",
+            "C": "generality",
+            "D": "adaptation"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Analogies"
+        },
+        {
+          "number": 58,
+          "type": "SINGLE_CORRECT",
+          "text": "What will be the maximum sum of 44, 42, 40, ...... ?",
+          "options": {
+            "A": "502",
+            "B": "504",
+            "C": "506",
+            "D": "500"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Series"
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "Were you a bird, you ______ in the sky.",
+          "options": {
+            "A": "would fly",
+            "B": "shall fly",
+            "C": "should fly",
+            "D": "shall have flown"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 60,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the grammatically INCORRECT sentence:",
+          "options": {
+            "A": "He is of Asian origin.",
+            "B": "They belonged to Africa.",
+            "C": "She is an European.",
+            "D": "They migrated from India to Australia."
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Grammar"
+        },
+        {
+          "number": 61,
+          "type": "SINGLE_CORRECT",
+          "text": "Find the sum of the expression\n$$\\frac{1}{\\sqrt{1}+\\sqrt{2}} + \\frac{1}{\\sqrt{2}+\\sqrt{3}} + \\frac{1}{\\sqrt{3}+\\sqrt{4}} + \\ldots\\ldots\\ldots + \\frac{1}{\\sqrt{80}+\\sqrt{81}}$$",
+          "options": {
+            "A": "7",
+            "B": "8",
+            "C": "9",
+            "D": "10"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Series"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "Out of all the 2-digit integers between 1 and 100, a 2-digit number has to be selected at random. What is the probability that the selected number is not divisible by 7?",
+          "options": {
+            "A": "13/90",
+            "B": "12/90",
+            "C": "78/90",
+            "D": "77/90"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        },
+        {
+          "number": 63,
+          "type": "SINGLE_CORRECT",
+          "text": "After several defeats in wars, Robert Bruce went in exile and wanted to commit suicide. Just before committing suicide, he came across a spider attempting tirelessly to have its net. Time and again, the spider failed but that did not deter it to refrain from making attempts. Such attempts by the spider made Bruce curious. Thus, Bruce started observing the near-impossible goal of the spider to have the net. Ultimately, the spider succeeded in having its net despite several failures. Such act of the spider encouraged Bruce not to commit suicide. And then, Bruce went back again and won many a battle, and the rest is history.\n\nWhich one of the following assertions is best supported by the above information?",
+          "options": {
+            "A": "Failure is the pillar of success.",
+            "B": "Honesty is the best policy.",
+            "C": "Life begins and ends with adventures.",
+            "D": "No adversity justifies giving up hope."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Verbal Reasoning"
+        },
+        {
+          "number": 64,
+          "type": "SINGLE_CORRECT",
+          "text": "A tourist covers half of his journey by train at 60 km/h, half of the remainder by bus at 30 km/h and the rest by cycle at 10 km/h. The average speed of the tourist in km/h during his entire journey is",
+          "options": {
+            "A": "36",
+            "B": "30",
+            "C": "24",
+            "D": "18"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Speed and Distance"
+        },
+        {
+          "number": 65,
+          "type": "SINGLE_CORRECT",
+          "text": "The current erection cost of a structure is Rs. 13,200. If the labour wages per day increase by 1/5 of the current wages and the working hours decrease by 1/24 of the current period, then the new cost of erection in Rs. is",
+          "options": {
+            "A": "16,500",
+            "B": "15,180",
+            "C": "11,000",
+            "D": "10,120"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Time and Work"
+        }
+      ]
+    }
+  ]
+}

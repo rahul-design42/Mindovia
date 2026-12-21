@@ -1,0 +1,914 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ce-2015-set-1",
+  "exam": "GATE",
+  "branch": "CE",
+  "year": 2015,
+  "set": 1,
+  "title": "GATE 2015 Civil Engineering, Set 1",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "CE2015.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Extreme focus on syllabus and studying for tests has become such a dominant concern of Indian students that they close their minds to anything ______ to the requirements of the exam.",
+          "options": {
+            "A": "related",
+            "B": "extraneous",
+            "C": "outside",
+            "D": "useful"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Select the pair that best expresses a relationship similar to that expressed in the pair:\n\nChildren : Pediatrician",
+          "options": {
+            "A": "Adult : Orthopaedist",
+            "B": "Females : Gynaecologist",
+            "C": "Kidney : Nephrologist",
+            "D": "Skin : Dermatologist"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Analogies"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "The Tamil version of ______ John Abraham-starrer Madras Cafe ______ cleared by the Censor Board with no cuts last week, but the film's distributors ______ no takers among the exhibitors for a release in Tamil Nadu ______ this Friday.",
+          "options": {
+            "A": "Mr., was, found, on",
+            "B": "a, was, found, at",
+            "C": "the, was, found, on",
+            "D": "a, being, find at"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Fill in the Blanks"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "If ROAD is written as URDG, then SWAN should be written as:",
+          "options": {
+            "A": "VXDQ",
+            "B": "VZDQ",
+            "C": "VZDP",
+            "D": "UXDQ"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Coding and Decoding"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "A function $f(x)$ is linear and has a value of 29 at $x = -2$ and 39 at $x = 3$. Find its value at $x = 5$.",
+          "options": {
+            "A": "59",
+            "B": "45",
+            "C": "43",
+            "D": "35"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Linear Functions"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Alexander turned his attention towards India, since he had conquered Persia.\n\nWhich one of the statements below is logically valid and can be inferred from the above sentence?",
+          "options": {
+            "A": "Alexander would not have turned his attention towards India had he not conquered Persia.",
+            "B": "Alexander was not ready to rest on his laurels, and wanted to march to India.",
+            "C": "Alexander was completely in control of his army and could command it to move towards India.",
+            "D": "Since Alexander’s kingdom extended to Indian borders after the conquest of Persia, he was keen to move further."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical Inference"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Most experts feel that in spite of possessing all the technical skills required to be a batsman of the highest order, he is unlikely to be so due to lack of requisite temperament. He was guilty of throwing away his wicket several times after working hard to lay a strong foundation. His critics pointed out that until he addressed this problem, success at the highest level will continue to elude him.\n\nWhich of the statement(s) below is/are logically valid and can be inferred from the above passage?\n\n(i) He was already a successful batsman at the highest level.\n(ii) He has to improve his temperament in order to become a great batsman.\n(iii) He failed to make many of his good starts count.\n(iv) Improving his technical skills will guarantee success.",
+          "options": {
+            "A": "(iii) and (iv)",
+            "B": "(ii) and (iii)",
+            "C": "(i), (ii) and (iii)",
+            "D": "(ii) only"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical Inference"
+        },
+        {
+          "number": 8,
+          "type": "NUMERIC",
+          "text": "The exports and imports (in crores of Rs.) of a country from the year 2000 to 2007 are given in the following bar chart. In which year is the combined percentage increase in imports and exports the highest?",
+          "image": "ga-q8.png",
+          "answer": "2006",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "General Aptitude",
+          "topic": "Data Interpretation"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most appropriate equation for the function drawn as a thick line, in the plot below.",
+          "image": "ga-q9.png",
+          "options": {
+            "A": "$x = y - |y|$",
+            "B": "$x = -(y - |y|)$",
+            "C": "$x = y + |y|$",
+            "D": "$x = -(y + |y|)$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Graphs of Functions"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "The head of a newly formed government desires to appoint five of the six selected members P, Q, R, S, T, and U to portfolios of Home, Power, Defense, Telecom, and Finance. U does not want any portfolio if S gets one of the five. R wants either Home or Finance or no portfolio. Q says that if S gets either Power or Telecom, then she must get the other one. T insists on a portfolio if P gets one.\n\nWhich is the valid distribution of portfolios?",
+          "options": {
+            "A": "P-Home, Q-Power, R-Defense, S-Telecom, T-Finance",
+            "B": "R-Home, S-Power, P-Defense, Q-Telecom, T-Finance",
+            "C": "P-Home, Q-Power, T-Defense, S-Telecom, U-Finance",
+            "D": "Q-Home, U-Power, T-Defense, R-Telecom, P-Finance"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical Reasoning"
+        }
+      ]
+    },
+    {
+      "title": "Civil Engineering",
+      "questions": [
+        {
+          "number": 11,
+          "type": "NUMERIC",
+          "text": "For what value of $p$ the following set of equations will have no solution?\n\n$$\\begin{array}{c} 2x + 3y = 5 \\\\ 3x + py = 10 \\end{array}$$",
+          "answer": "4.49,4.51",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "System of Linear Equations"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "The integral $\\int_{x_1}^{x_2} x^2 dx$ with $x_2 > x_1 > 0$ is evaluated analytically as well as numerically using a single application of the trapezoidal rule. If $I$ is the exact value of the integral obtained analytically and $J$ is the approximate value obtained using the trapezoidal rule, which of the following statements is correct about their relationship?",
+          "options": {
+            "A": "$J > I$",
+            "B": "$J < I$",
+            "C": "$J = I$",
+            "D": "Insufficient data to determine the relationship"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Integration"
+        },
+        {
+          "number": 13,
+          "type": "NUMERIC",
+          "text": "Consider the following probability mass function (p.m.f.) of a random variable $X$:\n\n$$p(x, q) = \\begin{cases} q & \\text{if } X = 0 \\\\ 1 - q & \\text{if } X = 1 \\\\ 0 & \\text{otherwise} \\end{cases}$$\n\nIf $q = 0.4$, the variance of $X$ is ______.",
+          "answer": "0.23,0.25",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability Distributions"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Workability of concrete can be measured using slump, compaction factor and Vebe time. Consider the following statements for workability of concrete:\n\n(i) As the slump increases, the Vebe time increases\n(ii) As the slump increases, the compaction factor increases\n\nWhich of the following is TRUE?",
+          "options": {
+            "A": "Both (i) and (ii) are True",
+            "B": "Both (i) and (ii) are False",
+            "C": "(i) is True and (ii) is False",
+            "D": "(i) is False and (ii) is True"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Construction Materials and Management",
+          "topic": "Workability of Concrete"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following statements for air-entrained concrete:\n\n(i) Air-entrainment reduces the water demand for a given level of workability\n(ii) Use of air-entrained concrete is required in environments where cyclic freezing and thawing is expected\n\nWhich of the following is TRUE?",
+          "options": {
+            "A": "Both (i) and (ii) are True",
+            "B": "Both (i) and (ii) are False",
+            "C": "(i) is True and (ii) is False",
+            "D": "(i) is False and (ii) is True"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Construction Materials and Management",
+          "topic": "Air-Entrained Concrete"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the singly reinforced beam shown in the figure below:\n\nAt cross-section $XX$, which of the following statements is TRUE at the limit state?",
+          "image": "q16.png",
+          "options": {
+            "A": "The variation of stress is linear and that of strain is non-linear",
+            "B": "The variation of strain is linear and that of stress is non-linear",
+            "C": "The variation of both stress and strain is linear",
+            "D": "The variation of both stress and strain is non-linear"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Reinforced Concrete Beams"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "For the beam shown below, the stiffness coefficient $K_{22}$ can be written as",
+          "image": "q17.png",
+          "options": {
+            "A": "$\\frac{6EI}{L^2}$",
+            "B": "$\\frac{12EI}{L^3}$",
+            "C": "$\\frac{3EI}{L}$",
+            "D": "$\\frac{EI}{6L^2}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Matrix Methods"
+        },
+        {
+          "number": 18,
+          "type": "NUMERIC",
+          "text": "The development length of a deformed reinforcement bar can be expressed as $(1/k)(\\phi\\sigma_\\text{s}/\\tau_\\text{bd})$. From the IS:456-2000, the value of $k$ can be calculated as ______.",
+          "answer": "6.38,6.42",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Development Length"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "For the beam shown below, the value of the support moment $M$ is ______ kN-m.",
+          "image": "q19.png",
+          "answer": "5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Indeterminate Beams"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "Two triangular wedges are glued together as shown in the following figure. The stress acting normal to the interface, $\\sigma_\\text{n}$ is ______ MPa.",
+          "image": "q20.png",
+          "answer": "0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Stress Transformation"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "A fine-grained soil has 60% (by weight) silt content. The soil behaves as semi-solid when water content is between 15% and 28%. The soil behaves fluid-like when the water content is more than 40%. The ‘Activity’ of the soil is",
+          "options": {
+            "A": "3.33",
+            "B": "0.42",
+            "C": "0.30",
+            "D": "0.20"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Soil Properties"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following statements is TRUE for the relation between discharge velocity and seepage velocity?",
+          "options": {
+            "A": "Seepage velocity is always smaller than discharge velocity",
+            "B": "Seepage velocity can never be smaller than discharge velocity",
+            "C": "Seepage velocity is equal to the discharge velocity",
+            "D": "No relation between seepage velocity and discharge velocity can be established"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Seepage"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following statements is TRUE for degree of disturbance of collected soil sample?",
+          "options": {
+            "A": "Thinner the sampler wall, lower the degree of disturbance of collected soil sample",
+            "B": "Thicker the sampler wall, lower the degree of disturbance of collected soil sample",
+            "C": "Thickness of the sampler wall and the degree of disturbance of collected soil sample are unrelated",
+            "D": "The degree of disturbance of collected soil sample is proportional to the inner diameter of the sampling tube"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Soil Sampling"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "In an unconsolidated undrained triaxial test, it is observed that an increase in cell pressure from 150 kPa to 250 kPa leads to a pore pressure increase of 80 kPa. It is further observed that, an increase of 50 kPa in deviatoric stress results in an increase of 25 kPa in the pore pressure. The value of Skempton’s pore pressure parameter $B$ is:",
+          "options": {
+            "A": "0.5",
+            "B": "0.625",
+            "C": "0.8",
+            "D": "1.0"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Triaxial Test"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following statements is NOT correct?",
+          "options": {
+            "A": "Loose sand exhibits contractive behavior upon shearing",
+            "B": "Dense sand when sheared under undrained condition, may lead to generation of negative pore pressure",
+            "C": "Black cotton soil exhibits expansive behavior",
+            "D": "Liquefaction is the phenomenon where cohesionless soil near the downstream side of dams or sheet-piles loses its shear strength due to high upward hydraulic gradient"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Shear Strength"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "In a two-dimensional steady flow field, in a certain region of the $x$-$y$ plane, the velocity component in the $x$-direction is given by $v_x = x^2$ and the density varies as $\\rho = \\frac{1}{x}$. Which of the following is a valid expression for the velocity component in the $y$-direction, $v_y$?",
+          "options": {
+            "A": "$v_y = -x/y$",
+            "B": "$v_y = x/y$",
+            "C": "$v_y = -xy$",
+            "D": "$v_y = xy$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Continuity Equation"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "For steady incompressible flow through a closed-conduit of uniform cross-section, the direction of flow will always be:",
+          "options": {
+            "A": "from higher to lower elevation",
+            "B": "from higher to lower pressure",
+            "C": "from higher to lower velocity",
+            "D": "from higher to lower piezometric head"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Pipe Flow"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "A circular pipe has a diameter of 1 m, bed slope of 1 in 1000, and Manning’s roughness coefficient equal to 0.01. It may be treated as an open channel flow when it is flowing just full, i.e., the water level just touches the crest. The discharge in this condition is denoted by $Q_{full}$. Similarly, the discharge when the pipe is flowing half-full, i.e., with a flow depth of 0.5 m, is denoted by $Q_{half}$. The ratio $Q_{full}/Q_{half}$ is:",
+          "options": {
+            "A": "1",
+            "B": "$\\sqrt{2}$",
+            "C": "2",
+            "D": "4"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Open Channel Flow"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "The two columns below show some parameters and their possible values.\n\n$$\\begin{array}{ll} \\textbf{Parameter} & \\textbf{Value} \\\\ \\text{P – Gross Command Area} & \\text{I – 100 hectares/cumec} \\\\ \\text{Q – Permanent Wilting Point} & \\text{II – 6 }^\\circ\\text{C} \\\\ \\text{R – Duty of canal water} & \\text{III – 1000 hectares} \\\\ \\text{S – Delta of wheat} & \\text{IV – 1000 cm} \\\\ & \\text{V – 40 cm} \\\\ & \\text{VI – 0.12} \\end{array}$$\n\nWhich of the following options matches the parameters and the values correctly?",
+          "options": {
+            "A": "P-I, Q-II, R-III, S-IV",
+            "B": "P-III, Q-VI, R-I, S-V",
+            "C": "P-I, Q-V, R-VI, S-II",
+            "D": "P-III, Q-II, R-V, S-IV"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Irrigation"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "Total Kjeldahl Nitrogen (TKN) concentration (mg/L as N) in domestic sewage is the sum of the concentrations of:",
+          "options": {
+            "A": "organic and inorganic nitrogen in sewage",
+            "B": "organic nitrogen and nitrate in sewage",
+            "C": "organic nitrogen and ammonia in sewage",
+            "D": "ammonia and nitrate in sewage"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Water Quality"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "Solid waste generated from an industry contains only two components, X and Y as shown in the table below\n\n$$\\begin{array}{ccc} \\textbf{Component} & \\textbf{Composition} & \\textbf{Density} \\\\ & \\textbf{(\\% weight)} & \\textbf{(kg/m}^\\textbf{3}\\textbf{)} \\\\ \\text{X} & c_1 & \\rho_1 \\\\ \\text{Y} & c_2 & \\rho_2 \\end{array}$$\n\nAssuming $(c_1 + c_2) = 100$, the composite density of the solid waste ($\\rho$) is given by:",
+          "options": {
+            "A": "$\\frac{100}{\\left(\\frac{c_1}{\\rho_1} + \\frac{c_2}{\\rho_2}\\right)}$",
+            "B": "$100\\left(\\frac{\\rho_1}{c_1} + \\frac{\\rho_2}{c_2}\\right)$",
+            "C": "$100(c_1\\rho_1 + c_2\\rho_2)$",
+            "D": "$100\\left(\\frac{\\rho_1\\rho_2}{c_1\\rho_1 + c_2\\rho_2}\\right)$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Solid Waste Management"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "The penetration value of a bitumen sample tested at $25^\\circ$C is 80. When this sample is heated to $60^\\circ$C and tested again, the needle of the penetration test apparatus penetrates the bitumen sample by $d$ mm. The value of $d$ CANNOT be less than ______ mm.",
+          "answer": "8",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Highway Materials"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following statements CANNOT be used to describe free flow speed ($u_f$) of a traffic stream?",
+          "options": {
+            "A": "$u_f$ is the speed when flow is negligible",
+            "B": "$u_f$ is the speed when density is negligible",
+            "C": "$u_f$ is affected by geometry and surface conditions of the road",
+            "D": "$u_f$ is the speed at which flow is maximum and density is optimum"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Flow"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following statements is FALSE?",
+          "options": {
+            "A": "Plumb line is along the direction of gravity",
+            "B": "Mean Sea Level (MSL) is used as a reference surface for establishing the horizontal control",
+            "C": "Mean Sea Level (MSL) is a simplification of the Geoid",
+            "D": "Geoid is an equi-potential surface of gravity"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geomatics Engineering",
+          "topic": "Geodesy"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "In a closed loop traverse of 1 km total length, the closing errors in departure and latitude are 0.3 m and 0.4 m, respectively. The relative precision of this traverse will be:",
+          "options": {
+            "A": "1: 5000",
+            "B": "1: 4000",
+            "C": "1: 3000",
+            "D": "1: 2000"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geomatics Engineering",
+          "topic": "Traversing"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "The smallest and largest Eigen values of the following matrix are:\n\n$$\\begin{bmatrix} 3 & -2 & 2 \\\\ 4 & -4 & 6 \\\\ 2 & -3 & 5 \\end{bmatrix}$$",
+          "options": {
+            "A": "1.5 and 2.5",
+            "B": "0.5 and 2.5",
+            "C": "1.0 and 3.0",
+            "D": "1.0 and 2.0"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "The quadratic equation $x^2 - 4x + 4 = 0$ is to be solved numerically, starting with the initial guess $x_0 = 3$. The Newton-Raphson method is applied once to get a new estimate and then the Secant method is applied once using the initial guess and this new estimate. The estimated value of the root after the application of the Secant method is ______.",
+          "answer": "2.32,2.34",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Methods"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following differential equation:\n\n$$x(y\\text{d}x + x\\text{d}y)\\cos\\frac{y}{x} = y(x\\text{d}y - y\\text{d}x)\\sin\\frac{y}{x}$$\n\nWhich of the following is the solution of the above equation ($c$ is an arbitrary constant)?",
+          "options": {
+            "A": "$\\frac{x}{y}\\cos\\frac{y}{x} = c$",
+            "B": "$\\frac{x}{y}\\sin\\frac{y}{x} = c$",
+            "C": "$xy\\cos\\frac{y}{x} = c$",
+            "D": "$xy\\sin\\frac{y}{x} = c$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Ordinary Differential Equations"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following complex function:\n\n$$\\text{f(z)} = \\frac{9}{(\\text{z} - 1)(\\text{z} + 2)^2}$$\n\nWhich of the following is one of the residues of the above function?",
+          "options": {
+            "A": "$-1$",
+            "B": "9/16",
+            "C": "2",
+            "D": "9"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Analysis"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "The directional derivative of the field $u(x, y, z) = x^2 - 3yz$ in the direction of the vector $(\\hat{i} + \\hat{j} - 2\\hat{k})$ at point $(2, -1, 4)$ is ______.",
+          "answer": "-5.72,-5.70",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "The composition of an air-entrained concrete is given below:\n\n$$\\begin{array}{lcr} \\text{Water} & : & 184\\ \\text{kg/m}^3 \\\\ \\text{Ordinary Portland Cement (OPC)} & : & 368\\ \\text{kg/m}^3 \\\\ \\text{Sand} & : & 606\\ \\text{kg/m}^3 \\\\ \\text{Coarse aggregate} & : & 1155\\ \\text{kg/m}^3 \\end{array}$$\n\nAssume the specific gravity of OPC, sand and coarse aggregate to be 3.14, 2.67 and 2.74, respectively. The air content is ______ liters/$\\text{m}^3$.",
+          "answer": "49.5,51.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Construction Materials and Management",
+          "topic": "Concrete Mix Design"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "A bracket plate connected to a column flange transmits a load of 100 kN as shown in the following figure. The maximum force for which the bolts should be designed is ______ kN.",
+          "image": "q42.png",
+          "answer": "155,156.3",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Bolted Connections"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "Consider the singly reinforced beam section given below (left figure). The stress block parameters for the cross-section from IS:456-2000 are also given below (right figure). The moment of resistance for the given section by the limit state method is ______ kN-m.",
+          "image": "q43.png",
+          "answer": "42,43",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Reinforced Concrete Beams"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "For formation of collapse mechanism in the following figure, the minimum value of $P_u$ is $cM_p/L$. $M_p$ and $3M_p$ denote the plastic moment capacities of beam sections as shown in this figure. The value of $c$ is ______.",
+          "image": "q44.png",
+          "answer": "3.30,3.40",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Plastic Analysis"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "A tapered circular rod of diameter varying from 20 mm to 10 mm is connected to another uniform circular rod of diameter 10 mm as shown in the following figure. Both bars are made of same material with the modulus of elasticity, $E = 2 \\times 10^5$ MPa. When subjected to a load $P = 30\\pi$ kN, the deflection at point $A$ is ______ mm.",
+          "image": "q45.png",
+          "answer": "14.5,15.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Axial Deformation"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "Two beams are connected by a linear spring as shown in the following figure. For a load $P$ as shown in the figure, the percentage of the applied load $P$ carried by the spring is ______.",
+          "image": "q46.png",
+          "answer": "25",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Deflection of Beams"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "For the 2D truss with the applied loads shown below, the strain energy in the member $XY$ is ______ kN-m. For member $XY$, assume $AE = 30$ kN, where $A$ is cross-section area and $E$ is the modulus of elasticity.",
+          "image": "q47.png",
+          "answer": "5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Trusses"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "An earth embankment is to be constructed with compacted cohesionless soil. The volume of the embankment is 5000 $\\text{m}^3$ and the target dry unit weight is 16.2 $\\text{kN/m}^3$. Three nearby sites (see figure below) have been identified from where the required soil can be transported to the construction site. The void ratios ($e$) of different sites are shown in the figure. Assume the specific gravity of soil to be 2.7 for all three sites. If the cost of transportation per km is twice the cost of excavation per $\\text{m}^3$ of borrow pits, which site would you choose as the most economic solution? (Use unit weight of water = 10 $\\text{kN/m}^3$)",
+          "image": "q48.png",
+          "options": {
+            "A": "Site $X$",
+            "B": "Site $Y$",
+            "C": "Site $Z$",
+            "D": "Any of the sites"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Earthwork"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "A water tank is to be constructed on the soil deposit shown in the figure below. A circular footing of diameter 3 m and depth of embedment 1 m has been designed to support the tank. The total vertical load to be taken by the footing is 1500 kN. Assume the unit weight of water as 10 $\\text{kN/m}^3$ and the load dispersion pattern as 2V:1H. The expected settlement of the tank due to primary consolidation of the clay layer is ______ mm.",
+          "image": "q49.png",
+          "answer": "50,55",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Consolidation"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "A 20 m thick clay layer is sandwiched between a silty sand layer and a gravelly sand layer. The layer experiences 30 mm settlement in 2 years.\n\nGiven:\n\n$$T_v = \\begin{cases} \\frac{\\pi}{4}\\left(\\frac{U}{100}\\right)^2 & \\text{for } U \\le 60\\% \\\\ 1.781 - 0.933\\log_{10}(100 - U) & \\text{for } U > 60\\% \\end{cases}$$\n\nwhere $T_v$ is the time factor and $U$ is the degree of consolidation in %.\n\nIf the coefficient of consolidation of the layer is 0.003 $\\text{cm}^2\\text{/s}$, the deposit will experience a total of 50 mm settlement in the next ______ years.",
+          "answer": "4.0,5.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Consolidation"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "A non-homogeneous soil deposit consists of a silt layer sandwiched between a fine-sand layer at top and a clay layer below. Permeability of the silt layer is 10 times the permeability of the clay layer and one-tenth of the permeability of the sand layer. Thickness of the silt layer is 2 times the thickness of the sand layer and two-third of the thickness of the clay layer. The ratio of equivalent horizontal and equivalent vertical permeability of the deposit is ______.",
+          "answer": "10.0,12.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Permeability"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "A square footing (2 m x 2 m) is subjected to an inclined point load, $P$ as shown in the figure below. The water table is located well below the base of the footing. Considering one-way eccentricity, the net safe load carrying capacity of the footing for a factor of safety of 3.0 is ______ kN.\n\nThe following factors may be used:\n\nBearing capacity factors: $N_\\text{q} = 33.3$, $N_\\gamma = 37.16$; Shape factors: $F_\\text{qs} = F_{\\gamma\\text{s}} = 1.314$; Depth factors: $F_\\text{qd} = F_{\\gamma\\text{d}} = 1.113$; Inclination factors: $F_\\text{qi} = 0.444$, $F_{\\gamma\\text{i}} = 0.02$",
+          "image": "q52.png",
+          "answer": "434,444",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Bearing Capacity"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "Two reservoirs are connected through a 930 m long, 0.3 m diameter pipe, which has a gate valve. The pipe entrance is sharp (loss coefficient = 0.5) and the valve is half-open (loss coefficient = 5.5). The head difference between the two reservoirs is 20 m. Assume the friction factor for the pipe as 0.03 and $g = 10\\ \\text{m/s}^2$. The discharge in the pipe accounting for all minor and major losses is ______ $\\text{m}^3\\text{/s}$.",
+          "answer": "0.140,0.142",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Pipe Flow"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "A hydraulic jump is formed in a 2 m wide rectangular channel which is horizontal and frictionless. The post-jump depth and velocity are 0.8 m and 1 m/s, respectively. The pre-jump velocity is ______ m/s. (use $g = 10\\ \\text{m/s}^2$)",
+          "answer": "4.75,4.85",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Hydraulic Jump"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "A short reach of a 2 m wide rectangular open channel has its bed level rising in the direction of flow at a slope of 1 in 10000. It carries a discharge of 4 $\\text{m}^3\\text{/s}$ and its Manning’s roughness coefficient is 0.01. The flow in this reach is gradually varying. At a certain section in this reach, the depth of flow was measured as 0.5 m. The rate of change of the water depth with distance, $\\text{d}y/\\text{d}x$, at this section is ______ (use $g = 10\\ \\text{m/s}^2$).",
+          "answer": "0.0031,0.0033",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Gradually Varied Flow"
+        },
+        {
+          "number": 56,
+          "type": "SINGLE_CORRECT",
+          "text": "The drag force, $F_D$, on a sphere kept in a uniform flow field depends on the diameter of the sphere, $D$; flow velocity, $V$; fluid density, $\\rho$; and dynamic viscosity, $\\mu$. Which of the following options represents the non-dimensional parameters which could be used to analyze this problem?",
+          "options": {
+            "A": "$\\frac{F_D}{VD}$ and $\\frac{\\mu}{\\rho VD}$",
+            "B": "$\\frac{F_D}{\\rho VD^2}$ and $\\frac{\\rho VD}{\\mu}$",
+            "C": "$\\frac{F_D}{\\rho V^2D^2}$ and $\\frac{\\rho VD}{\\mu}$",
+            "D": "$\\frac{F_D}{\\rho V^3D^3}$ and $\\frac{\\mu}{\\rho VD}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Water Resources Engineering",
+          "topic": "Dimensional Analysis"
+        },
+        {
+          "number": 57,
+          "type": "NUMERIC",
+          "text": "In a catchment, there are four rain-gauge stations, $P$, $Q$, $R$, and $S$. Normal annual precipitation values at these stations are 780 mm, 850 mm, 920 mm, and 980 mm, respectively. In the year 2013, stations $Q$, $R$, and $S$, were operative but $P$ was not. Using the normal ratio method, the precipitation at station $P$ for the year 2013 has been estimated as 860 mm. If the observed precipitation at stations $Q$ and $R$ for the year 2013 were 930 mm and 1010 mm, respectively; what was the observed precipitation (in mm) at station $S$ for that year?",
+          "answer": "1093,1094",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Precipitation"
+        },
+        {
+          "number": 58,
+          "type": "NUMERIC",
+          "text": "The 4-hr unit hydrograph for a catchment is given in the table below. What would be the maximum ordinate of the S-curve (in $\\text{m}^3\\text{/s}$) derived from this hydrograph?\n\n$$\\begin{array}{|c|c|}\\hline \\text{Time (hr)} & \\begin{array}{c}\\text{Unit hydrograph}\\\\ \\text{ordinate (m}^3\\text{/s)}\\end{array} \\\\ \\hline 0 & 0 \\\\ \\hline 2 & 0.6 \\\\ \\hline 4 & 3.1 \\\\ \\hline 6 & 10 \\\\ \\hline 8 & 13 \\\\ \\hline 10 & 9 \\\\ \\hline 12 & 5 \\\\ \\hline 14 & 2 \\\\ \\hline 16 & 0.7 \\\\ \\hline 18 & 0.3 \\\\ \\hline 20 & 0.2 \\\\ \\hline 22 & 0.1 \\\\ \\hline 24 & 0 \\\\ \\hline \\end{array}$$",
+          "answer": "21.9,22.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Unit Hydrograph",
+          "note": "In print the table has two rows (time above, ordinate below); it is typed as two columns here so that it fits a phone."
+        },
+        {
+          "number": 59,
+          "type": "NUMERIC",
+          "text": "The concentration of Sulfur Dioxide ($\\text{SO}_2$) in ambient atmosphere was measured as 30 $\\mu\\text{g/m}^3$. Under the same conditions, the above $\\text{SO}_2$ concentration expressed in ppm is ______.\n\nGiven: $P/(RT) = 41.6\\ \\text{mol/m}^3$; where, $P$ = Pressure; $T$ = Temperature; $R$ = universal gas constant; Molecular weight of $\\text{SO}_2$ = 64.",
+          "answer": "0.010,0.012",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Air Pollution"
+        },
+        {
+          "number": 60,
+          "type": "NUMERIC",
+          "text": "Consider a primary sedimentation tank (PST) in a water treatment plant with Surface Overflow Rate (SOR) of 40 $\\text{m}^3\\text{/m}^2\\text{/d}$. The diameter of the spherical particle which will have 90 percent theoretical removal efficiency in this tank is ______ $\\mu\\text{m}$. Assume that settling velocity of the particles in water is described by Stokes’s Law.\n\nGiven: Density of water = 1000 $\\text{kg/m}^3$; Density of particle = 2650 $\\text{kg/m}^3$; $\\text{g} = 9.81\\ \\text{m/s}^2$; Kinematic viscosity of water ($\\nu$) = $1.10 \\times 10^{-6}\\ \\text{m}^2\\text{/s}$",
+          "answer": "20.0,24.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Sedimentation"
+        },
+        {
+          "number": 61,
+          "type": "NUMERIC",
+          "text": "The acceleration-time relationship for a vehicle subjected to non-uniform acceleration is,\n\n$$\\frac{dv}{dt} = (\\alpha - \\beta v_0)e^{-\\beta t}$$\n\nwhere, $v$ is the speed in m/s, $t$ is the time in s, $\\alpha$ and $\\beta$ are parameters, and $v_0$ is the initial speed in m/s. If the accelerating behavior of a vehicle, whose driver intends to overtake a slow moving vehicle ahead, is described as,\n\n$$\\frac{dv}{dt} = (\\alpha - \\beta v)$$\n\nConsidering $\\alpha = 2\\ \\text{m/s}^2$, $\\beta = 0.05\\ \\text{s}^{-1}$ and $\\frac{dv}{dt} = 1.3\\ \\text{m/s}^2$ at $t = 3$ s, the distance (in m) travelled by the vehicle in 35 s is ______.",
+          "answer": "895,905",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Vehicle Kinematics"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "On a circular curve, the rate of superelevation is $e$. While negotiating the curve a vehicle comes to a stop. It is seen that the stopped vehicle does not slide inwards (in the radial direction). The coefficient of side friction is $f$. Which of the following is true:",
+          "options": {
+            "A": "$e \\le f$",
+            "B": "$f < e < 2f$",
+            "C": "$e \\ge 2f$",
+            "D": "none of the above"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Transportation Engineering",
+          "topic": "Superelevation"
+        },
+        {
+          "number": 63,
+          "type": "NUMERIC",
+          "text": "A sign is required to be put up asking drivers to slow down to 30 km/h before entering Zone $Y$ (see figure). On this road, vehicles require 174 m to slow down to 30 km/h (the distance of 174 m includes the distance travelled during the perception-reaction time of drivers). The sign can be read by 6/6 vision drivers from a distance of 48 m. The sign is placed at a distance of $x$ m from the start of Zone $Y$ so that even a 6/9 vision driver can slow down to 30 km/h before entering the zone. The minimum value of $x$ is ______ m.",
+          "image": "q63.png",
+          "answer": "141.84,142.32",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Signs"
+        },
+        {
+          "number": 64,
+          "type": "SINGLE_CORRECT",
+          "text": "In a survey work, three independent angles $X$, $Y$ and $Z$ were observed with weights $W_X$, $W_Y$, $W_Z$, respectively. The weight of the sum of angles $X$, $Y$ and $Z$ is given by:",
+          "options": {
+            "A": "$1/\\left(\\frac{1}{W_X} + \\frac{1}{W_Y} + \\frac{1}{W_Z}\\right)$",
+            "B": "$\\left(\\frac{1}{W_X} + \\frac{1}{W_Y} + \\frac{1}{W_Z}\\right)$",
+            "C": "$W_X + W_Y + W_Z$",
+            "D": "$W_X^2 + W_Y^2 + W_Z^2$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geomatics Engineering",
+          "topic": "Theory of Errors"
+        },
+        {
+          "number": 65,
+          "type": "SINGLE_CORRECT",
+          "text": "In a region with magnetic declination of $2^\\circ$E, the magnetic Fore bearing (FB) of a line $AB$ was measured as N$79^\\circ 50'$E. There was local attraction at $A$. To determine the correct magnetic bearing of the line, a point $O$ was selected at which there was no local attraction. The magnetic FB of line $AO$ and $OA$ were observed to be S$52^\\circ 40'$E and N$50^\\circ 20'$W, respectively. What is the true FB of line $AB$?",
+          "options": {
+            "A": "N$81^\\circ 50'$E",
+            "B": "N$82^\\circ 10'$E",
+            "C": "N$84^\\circ 10'$E",
+            "D": "N$77^\\circ 50'$E"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geomatics Engineering",
+          "topic": "Compass Surveying"
+        }
+      ]
+    }
+  ]
+}

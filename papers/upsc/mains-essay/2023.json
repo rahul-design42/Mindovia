@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "1.0",
+  "id": "upsc-mains-essay-2023",
+  "exam": "UPSC",
+  "branch": "MAINS-ESSAY",
+  "year": 2023,
+  "set": null,
+  "title": "UPSC Civil Services Main Examination 2023, Essay",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 250,
+  "totalQuestions": 8,
+  "source": {
+    "site": "https://www.upsc.gov.in/archived-exam-documents/question-papers/",
+    "file": "essay-2-1.pdf",
+    "answerKey": "none"
+  },
+  "sections": [
+    {
+      "title": "Section A",
+      "instruction": "Write two essays, choosing one topic from each of the following Sections A and B, in about 1000 – 1200 words each.",
+      "attempt": 1,
+      "questions": [
+        {
+          "number": 1,
+          "type": "DESCRIPTIVE",
+          "text": "Thinking is like a game, it does not begin unless there is an opposite team.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Thinking and opposition"
+        },
+        {
+          "number": 2,
+          "type": "DESCRIPTIVE",
+          "text": "Visionary decision-making happens at the intersection of intuition and logic.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Decision-making"
+        },
+        {
+          "number": 3,
+          "type": "DESCRIPTIVE",
+          "text": "Not all who wander are lost.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Exploration and purpose"
+        },
+        {
+          "number": 4,
+          "type": "DESCRIPTIVE",
+          "text": "Inspiration for creativity springs from the effort to look for the magical in the mundane.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Creativity"
+        }
+      ]
+    },
+    {
+      "title": "Section B",
+      "instruction": "Write two essays, choosing one topic from each of the following Sections A and B, in about 1000 – 1200 words each.",
+      "attempt": 1,
+      "questions": [
+        {
+          "number": 5,
+          "type": "DESCRIPTIVE",
+          "text": "Girls are weighed down by restrictions, boys with demands — two equally harmful disciplines.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Gender roles"
+        },
+        {
+          "number": 6,
+          "type": "DESCRIPTIVE",
+          "text": "Mathematics is the music of reason.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Mathematics and reason"
+        },
+        {
+          "number": 7,
+          "type": "DESCRIPTIVE",
+          "text": "A society that has more justice is a society that needs less charity.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Justice and charity"
+        },
+        {
+          "number": 8,
+          "type": "DESCRIPTIVE",
+          "text": "Education is what remains after one has forgotten what one has learned in school.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Education"
+        }
+      ]
+    }
+  ]
+}

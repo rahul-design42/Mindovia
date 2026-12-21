@@ -1,0 +1,956 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-me-2015-set-3",
+  "exam": "GATE",
+  "branch": "ME",
+  "year": 2015,
+  "set": 3,
+  "title": "GATE 2015 Mechanical Engineering, Set 3",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "ME2015.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the appropriate word/phrase, out of the four options given below, to complete the following sentence:\n\nApparent lifelessness ______ dormant life.",
+          "options": {
+            "A": "harbours",
+            "B": "leads to",
+            "C": "supports",
+            "D": "affects"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Fill in the blank with the correct idiom/phrase.\n\nThat boy from the town was a ______ in the sleepy village.",
+          "options": {
+            "A": "dog out of herd",
+            "B": "sheep from the heap",
+            "C": "fish out of water",
+            "D": "bird from the flock"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Idioms"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the statement where underlined word is used correctly.",
+          "options": {
+            "A": "When the teacher eludes to different authors, he is being $\\underline{\\text{elusive}}$.",
+            "B": "When the thief keeps eluding the police, he is being $\\underline{\\text{elusive}}$.",
+            "C": "Matters that are difficult to understand, identify or remember are $\\underline{\\text{allusive}}$.",
+            "D": "Mirages can be $\\underline{\\text{allusive}}$, but a better way to express them is illusory."
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Word Usage"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Tanya is older than Eric.\nCliff is older than Tanya.\nEric is older than Cliff.\n\nIf the first two statements are true, then the third statement is:",
+          "options": {
+            "A": "True",
+            "B": "False",
+            "C": "Uncertain",
+            "D": "Data insufficient"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Logical Reasoning"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Five teams have to compete in a league, with every team playing every other team exactly once, before going to the next round. How many matches will have to be held to complete the league round of matches?",
+          "options": {
+            "A": "20",
+            "B": "10",
+            "C": "8",
+            "D": "5"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Combinations"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Select the appropriate option in place of underlined part of the sentence.\n\n$\\underline{\\text{Increased productivity necessary}}$ reflects greater efforts made by the employees.",
+          "options": {
+            "A": "Increase in productivity necessary",
+            "B": "Increase productivity is necessary",
+            "C": "Increase in productivity necessarily",
+            "D": "No improvement required"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Sentence Improvement"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Given below are two statements followed by two conclusions. Assuming these statements to be true, decide which one logically follows.\n\nStatements:\nI. No manager is a leader.\nII. All leaders are executives.\n\nConclusions:\nI. No manager is an executive.\nII. No executive is a manager.",
+          "options": {
+            "A": "Only conclusion I follows.",
+            "B": "Only conclusion II follows.",
+            "C": "Neither conclusion I nor II follows.",
+            "D": "Both conclusions I and II follow."
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Syllogisms"
+        },
+        {
+          "number": 8,
+          "type": "NUMERIC",
+          "text": "In the given figure angle Q is a right angle, PS:QS = 3:1, RT:QT = 5:2 and PU:UR = 1:1. If area of triangle QTS is 20 $\\text{cm}^2$, then the area of triangle PQR in $\\text{cm}^2$ is ______.",
+          "image": "ga-q8.png",
+          "answer": "280",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "General Aptitude",
+          "topic": "Geometry"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Right triangle PQR is to be constructed in the xy - plane so that the right angle is at P and line PR is parallel to the x-axis. The x and y coordinates of P, Q, and R are to be integers that satisfy the inequalities: $-4 \\le x \\le 5$ and $6 \\le y \\le 16$. How many different triangles could be constructed with these properties?",
+          "options": {
+            "A": "110",
+            "B": "1,100",
+            "C": "9,900",
+            "D": "10,000"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Counting"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "A coin is tossed thrice. Let $X$ be the event that head occurs in each of the first two tosses. Let $Y$ be the event that a tail occurs on the third toss. Let $Z$ be the event that two tails occur in three tosses. Based on the above information, which one of the following statements is TRUE?",
+          "options": {
+            "A": "$X$ and $Y$ are not independent",
+            "B": "$Y$ and $Z$ are dependent",
+            "C": "$Y$ and $Z$ are independent",
+            "D": "$X$ and $Z$ are independent"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        }
+      ]
+    },
+    {
+      "title": "Mechanical Engineering",
+      "questions": [
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "For the given fluctuating fatigue load, the values of stress amplitude and stress ratio are respectively",
+          "image": "q11.png",
+          "options": {
+            "A": "100 MPa and 5",
+            "B": "250 MPa and 5",
+            "C": "100 MPa and 0.20",
+            "D": "250 MPa and 0.20"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Machine Design",
+          "topic": "Fatigue Loading"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "For the same material and the mass, which of the following configurations of flywheel will have maximum mass moment of inertia about the axis of rotation $OO'$ passing through the center of gravity.",
+          "options": {
+            "A": "Solid Cylinder",
+            "B": "Rimmed wheel",
+            "C": "Solid sphere",
+            "D": "Solid cube"
+          },
+          "optionImages": {
+            "A": "q12-a.png",
+            "B": "q12-b.png",
+            "C": "q12-c.png",
+            "D": "q12-d.png"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Flywheel"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "A gear train is made up of five spur gears as shown in the figure. Gear 2 is driver and gear 6 is driven member. $N_2$, $N_3$, $N_4$, $N_5$ and $N_6$ represent number of teeth on gears 2, 3, 4, 5, and 6 respectively. The gear(s) which act(s) as idler(s) is/are",
+          "image": "q13.png",
+          "options": {
+            "A": "Only 3",
+            "B": "Only 4",
+            "C": "Only 5",
+            "D": "Both 3 and 5"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Gear Trains"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "In the figure, link 2 rotates with constant angular velocity $\\omega_2$. A slider link 3 moves outwards with a constant relative velocity $V_{Q/P}$, where Q is a point on slider 3 and P is a point on link 2. The magnitude and direction of Coriolis component of acceleration is given by",
+          "image": "q14.png",
+          "options": {
+            "A": "$2\\omega_2V_{Q/P}$; direction of $V_{Q/P}$ rotated by $90^\\circ$ in the direction of $\\omega_2$",
+            "B": "$\\omega_2V_{Q/P}$; direction of $V_{Q/P}$ rotated by $90^\\circ$ in the direction of $\\omega_2$",
+            "C": "$2\\omega_2V_{Q/P}$; direction of $V_{Q/P}$ rotated by $90^\\circ$ opposite to the direction of $\\omega_2$",
+            "D": "$\\omega_2V_{Q/P}$; direction of $V_{Q/P}$ rotated by $90^\\circ$ opposite to the direction of $\\omega_2$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Coriolis Acceleration"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "The strain hardening exponent $n$ of stainless steel SS 304 with distinct yield and UTS values undergoing plastic deformation is",
+          "options": {
+            "A": "$n < 0$",
+            "B": "$n = 0$",
+            "C": "$0 < n < 1$",
+            "D": "$n = 1$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Strain Hardening"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "In a machining operation, if the generatrix and directrix both are straight lines, the surface obtained is",
+          "options": {
+            "A": "cylindrical",
+            "B": "helical",
+            "C": "plane",
+            "D": "surface of revolution"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Machining"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "In full mould (cavity-less) casting process, the pattern is made of",
+          "options": {
+            "A": "expanded polystyrene",
+            "B": "wax",
+            "C": "epoxy",
+            "D": "plaster of Paris"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "In the notation (a/b/c) : (d/e/f) for summarizing the characteristics of queueing situation, the letters ‘b’ and ‘d’ stand respectively for",
+          "options": {
+            "A": "service time distribution and queue discipline",
+            "B": "number of servers and size of calling source",
+            "C": "number of servers and queue discipline",
+            "D": "service time distribution and maximum number allowed in system"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Industrial Engineering",
+          "topic": "Queueing Theory"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "Couette flow is characterized by",
+          "options": {
+            "A": "steady, incompressible, laminar flow through a straight circular pipe",
+            "B": "fully developed turbulent flow through a straight circular pipe",
+            "C": "steady, incompressible, laminar flow between two fixed parallel plates",
+            "D": "steady, incompressible, laminar flow between one fixed plate and the other moving with a constant velocity"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Laminar Flow"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "The thermodynamic cycle shown in figure ($T$-$s$ diagram) indicates",
+          "image": "q20.png",
+          "options": {
+            "A": "reversed Carnot cycle",
+            "B": "reversed Brayton cycle",
+            "C": "vapor compression cycle",
+            "D": "vapor absorption cycle"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Refrigeration Cycles"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "The ratio of momentum diffusivity ($\\nu$) to thermal diffusivity ($\\alpha$), is called",
+          "options": {
+            "A": "Prandtl number",
+            "B": "Nusselt number",
+            "C": "Biot number",
+            "D": "Lewis number"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Heat Transfer",
+          "topic": "Dimensionless Numbers"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "Saturated vapor is condensed to saturated liquid in a condenser. The heat capacity ratio is $C_r = \\frac{C_{min}}{C_{max}}$. The effectiveness ($\\varepsilon$) of the condenser is",
+          "options": {
+            "A": "$\\frac{1 - \\exp[-NTU(1 + C_r)]}{1 + C_r}$",
+            "B": "$\\frac{1 - \\exp[-NTU(1 - C_r)]}{1 - C_r\\exp[-NTU(1 - C_r)]}$",
+            "C": "$\\frac{NTU}{1 + NTU}$",
+            "D": "$1 - \\exp(-NTU)$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Heat Transfer",
+          "topic": "Heat Exchangers"
+        },
+        {
+          "number": 23,
+          "type": "NUMERIC",
+          "text": "Using a unit step size, the value of integral $\\int_1^2 x \\ln x\\,\\mathrm{d}x$ by trapezoidal rule is ______",
+          "answer": "0.68,0.70",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Integration"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "If $P(X) = 1/4$, $P(Y) = 1/3$, and $P(X \\cap Y) = 1/12$, the value of $P(Y/X)$ is",
+          "options": {
+            "A": "$\\frac{1}{4}$",
+            "B": "$\\frac{4}{25}$",
+            "C": "$\\frac{1}{3}$",
+            "D": "$\\frac{29}{50}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Conditional Probability"
+        },
+        {
+          "number": 25,
+          "type": "NUMERIC",
+          "text": "The lowest eigenvalue of the $2 \\times 2$ matrix $\\begin{bmatrix} 4 & 2 \\\\ 1 & 3 \\end{bmatrix}$ is ______",
+          "answer": "2",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 26,
+          "type": "NUMERIC",
+          "text": "The value of $\\lim_{x \\to 0}\\left(\\frac{-\\sin x}{2\\sin x + x\\cos x}\\right)$ is ______",
+          "answer": "-0.35,-0.30",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Limits"
+        },
+        {
+          "number": 27,
+          "type": "NUMERIC",
+          "text": "A cylindrical tank with closed ends is filled with compressed air at a pressure of 500 kPa. The inner radius of the tank is 2 m, and it has wall thickness of 10 mm. The magnitude of maximum in-plane shear stress (in MPa) is ______",
+          "answer": "25",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Thin Cylinders"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "A weight of 500 N is supported by two metallic ropes as shown in the figure. The values of tensions $T_1$ and $T_2$ are respectively",
+          "image": "q28.png",
+          "options": {
+            "A": "433 N and 250 N",
+            "B": "250 N and 433 N",
+            "C": "353.5 N and 250 N",
+            "D": "250 N and 353.5 N"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mechanics",
+          "topic": "Equilibrium of Forces"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following statements are TRUE for damped vibrations?\n\nP. For a system having critical damping, the value of damping ratio is unity and system does not undergo a vibratory motion.\nQ. Logarithmic decrement method is used to determine the amount of damping in a physical system.\nR. In case of damping due to dry friction between moving surfaces resisting force of constant magnitude acts opposite to the relative motion.\nS. For the case of viscous damping, drag force is directly proportional to the square of relative velocity.",
+          "options": {
+            "A": "P and Q only",
+            "B": "P and S only",
+            "C": "P, Q and R only",
+            "D": "Q and S only"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Damped Vibration"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "A drill is positioned at point P and it has to proceed to point Q. The coordinates of point Q in the incremental system of defining position of a point in CNC part program will be",
+          "image": "q30.png",
+          "options": {
+            "A": "(3, 12)",
+            "B": "(5, 7)",
+            "C": "(7, 12)",
+            "D": "(4, 7)"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "CNC Machines"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "Which two of the following joining processes are autogeneous?\n\n(i) Diffusion welding\n(ii) Electroslag welding\n(iii) Tungsten inert gas welding\n(iv) Friction welding",
+          "options": {
+            "A": "(i) and (iv)",
+            "B": "(ii) and (iii)",
+            "C": "(ii) and (iv)",
+            "D": "(i) and (iii)"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Welding",
+          "note": "\"autogeneous\" is printed so (autogenous)."
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "Three parallel pipes connected at the two ends have flow-rates $Q_1$, $Q_2$ and $Q_3$ respectively, and the corresponding frictional head losses are $h_{L1}$, $h_{L2}$ and $h_{L3}$ respectively. The correct expressions for total flow rate ($Q$) and frictional head loss across the two ends ($h_L$) are",
+          "options": {
+            "A": "$Q = Q_1 + Q_2 + Q_3;\\quad h_L = h_{L1} + h_{L2} + h_{L3}$",
+            "B": "$Q = Q_1 + Q_2 + Q_3;\\quad h_L = h_{L1} = h_{L2} = h_{L3}$",
+            "C": "$Q = Q_1 = Q_2 = Q_3;\\quad h_L = h_{L1} + h_{L2} + h_{L3}$",
+            "D": "$Q = Q_1 = Q_2 = Q_3;\\quad h_L = h_{L1} = h_{L2} = h_{L3}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Pipe Flow"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "A rigid container of volume 0.5 $\\text{m}^3$ contains 1.0 kg of water at $120^\\circ$C ($v_f = 0.00106\\ \\text{m}^3\\text{/kg}$, $v_g = 0.8908\\ \\text{m}^3\\text{/kg}$). The state of water is",
+          "options": {
+            "A": "compressed liquid",
+            "B": "saturated liquid",
+            "C": "a mixture of saturated liquid and saturated vapor",
+            "D": "superheated vapor"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Properties of Pure Substances"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $\\phi$ be an arbitrary smooth real valued scalar function and $\\vec{V}$ be an arbitrary smooth vector valued function in a three-dimensional space. Which one of the following is an identity?",
+          "options": {
+            "A": "$\\text{Curl}\\left(\\phi\\vec{V}\\right) = \\nabla\\left(\\phi\\ \\text{Div}\\vec{V}\\right)$",
+            "B": "$\\text{Div}\\vec{V} = 0$",
+            "C": "$\\text{Div Curl}\\vec{V} = 0$",
+            "D": "$\\text{Div}\\left(\\phi\\vec{V}\\right) = \\phi\\ \\text{Div}\\vec{V}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "An air-standard Diesel cycle consists of the following processes:\n1-2: Air is compressed isentropically.\n2-3: Heat is added at constant pressure.\n3-4: Air expands isentropically to the original volume.\n4-1: Heat is rejected at constant volume.\nIf $\\gamma$ and $T$ denote the specific heat ratio and temperature, respectively, the efficiency of the cycle is",
+          "options": {
+            "A": "$1 - \\frac{T_4 - T_1}{T_3 - T_2}$",
+            "B": "$1 - \\frac{T_4 - T_1}{\\gamma(T_3 - T_2)}$",
+            "C": "$1 - \\frac{\\gamma(T_4 - T_1)}{T_3 - T_2}$",
+            "D": "$1 - \\frac{T_4 - T_1}{(\\gamma - 1)(T_3 - T_2)}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Air Standard Cycles"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of moment of inertia of the section shown in the figure about the axis-XX is",
+          "image": "q36.png",
+          "options": {
+            "A": "$8.5050 \\times 10^6\\ \\text{mm}^4$",
+            "B": "$6.8850 \\times 10^6\\ \\text{mm}^4$",
+            "C": "$7.7625 \\times 10^6\\ \\text{mm}^4$",
+            "D": "$8.5725 \\times 10^6\\ \\text{mm}^4$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mechanics",
+          "topic": "Moment of Inertia"
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "Figure shows a wheel rotating about $O_2$. Two points $A$ and $B$ located along the radius of wheel have speeds of 80 m/s and 140 m/s respectively. The distance between the points $A$ and $B$ is 300 mm. The diameter of the wheel (in mm) is ______",
+          "image": "q37.png",
+          "answer": "1390,1410",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Velocity Analysis"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "Figure shows a single degree of freedom system. The system consists of a massless rigid bar OP hinged at O and a mass $m$ at end P. The natural frequency of vibration of the system is",
+          "image": "q38.png",
+          "options": {
+            "A": "$f_n = \\frac{1}{2\\pi}\\sqrt{\\frac{k}{4m}}$",
+            "B": "$f_n = \\frac{1}{2\\pi}\\sqrt{\\frac{k}{2m}}$",
+            "C": "$f_n = \\frac{1}{2\\pi}\\sqrt{\\frac{k}{m}}$",
+            "D": "$f_n = \\frac{1}{2\\pi}\\sqrt{\\frac{2k}{m}}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Free Vibration"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "The number of degrees of freedom of the linkage shown in the figure is",
+          "image": "q39.png",
+          "options": {
+            "A": "$-3$",
+            "B": "0",
+            "C": "1",
+            "D": "2"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Degrees of Freedom"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "For ball bearings, the fatigue life $L$ measured in number of revolutions and the radial load $F$ are related by $FL^{1/3} = K$, where $K$ is a constant. It withstands a radial load of 2 kN for a life of 540 million revolutions. The load (in kN) for a life of one million revolutions is ______",
+          "answer": "15,17",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Rolling Contact Bearings"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "In a rolling operation using rolls of diameter 500 mm, if a 25 mm thick plate cannot be reduced to less than 20 mm in one pass, the coefficient of friction between the roll and the plate is ______",
+          "answer": "0.10,0.15",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Rolling"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "Ratio of solidification time of a cylindrical casting (height = radius) to that of a cubic casting of side two times the height of cylindrical casting is ______",
+          "answer": "0.5,0.6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "The annual requirement of rivets at a ship manufacturing company is 2000 kg. The rivets are supplied in units of 1 kg costing Rs. 25 each. If it costs Rs. 100 to place an order and the annual cost of carrying one unit is 9% of its purchase cost, the cycle length of the order (in days) will be ______",
+          "answer": "76,78",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "Inventory Control"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "Orthogonal turning of a mild steel tube with a tool of rake angle $10^\\circ$ is carried out at a feed of 0.14 mm/rev. If the thickness of the chip produced is 0.28 mm, the values of shear angle and shear strain will be respectively",
+          "options": {
+            "A": "$28^\\circ20'$ and 2.19",
+            "B": "$22^\\circ20'$ and 3.53",
+            "C": "$24^\\circ30'$ and 4.19",
+            "D": "$37^\\circ20'$ and 5.19"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metal Cutting"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "In a CNC milling operation, the tool has to machine the circular arc from point (20, 20) to (10, 10) at sequence number 5 of the CNC part program. If the center of the arc is at (20, 10) and the machine has incremental mode of defining position coordinates, the correct tool path command is",
+          "options": {
+            "A": "N 05 G90 G01 X−10 Y−10 R10",
+            "B": "N 05 G91 G03 X−10 Y−10 R10",
+            "C": "N 05 G90 G03 X20 Y20 R10",
+            "D": "N 05 G91 G02 X20 Y20 R10"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "CNC Machines"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "A Prandtl tube (Pitot-static tube with $C = 1$) is used to measure the velocity of water. The differential manometer reading is 10 mm of liquid column with a relative density of 10. Assuming $g = 9.8$ $\\text{m/s}^2$, the velocity of water (in m/s) is ______",
+          "answer": "1.30,1.34",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Flow Measurement"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "Refrigerant vapor enters into the compressor of a standard vapor compression cycle at $-10^\\circ$C ($h = 402$ kJ/kg) and leaves the compressor at $50^\\circ$C ($h = 432$ kJ/kg). It leaves the condenser at $30^\\circ$C ($h = 237$ kJ/kg). The COP of the cycle is ______",
+          "answer": "5.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Refrigeration Cycles"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "Steam enters a turbine at 30 bar, $300^\\circ$C ($u = 2750$ kJ/kg, $h = 2993$ kJ/kg) and exits the turbine as saturated liquid at 15 kPa ($u = 225$ kJ/kg, $h = 226$ kJ/kg). Heat loss to the surrounding is 50 kJ/kg of steam flowing through the turbine. Neglecting changes in kinetic energy and potential energy, the work output of the turbine (in kJ/kg of steam) is ______",
+          "answer": "2717",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Steam Turbines"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "Air in a room is at $35^\\circ$C and 60% relative humidity ($RH$). The pressure in the room is 0.1 MPa. The saturation pressure of water at $35^\\circ$C is 5.63 kPa. The humidity ratio of the air (in gram/kg of dry air) is ______",
+          "answer": "21.7,21.9",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Psychrometry"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "A solid sphere 1 of radius ‘$r$’ is placed inside a hollow, closed hemispherical surface 2 of radius ‘$4r$’. The shape factor $F_{2\\text{-}1}$ is",
+          "image": "q50.png",
+          "options": {
+            "A": "1/12",
+            "B": "1/2",
+            "C": "2",
+            "D": "12"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Heat Transfer",
+          "topic": "Radiation"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "The value of\n$\\int_C \\left[(3x - 8y^2)\\mathrm{d}x + (4y - 6xy)\\mathrm{d}y\\right]$, (where $C$ is the boundary of the region bounded by $x = 0$, $y = 0$ and $x + y = 1$) is ______",
+          "answer": "1.60,1.70",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Line Integrals"
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "For a given matrix $P = \\begin{bmatrix} 4 + 3i & -i \\\\ i & 4 - 3i \\end{bmatrix}$, where $i = \\sqrt{-1}$, the inverse of matrix P is",
+          "options": {
+            "A": "$\\frac{1}{24}\\begin{bmatrix} 4 - 3i & i \\\\ -i & 4 + 3i \\end{bmatrix}$",
+            "B": "$\\frac{1}{25}\\begin{bmatrix} i & 4 - 3i \\\\ 4 + 3i & -i \\end{bmatrix}$",
+            "C": "$\\frac{1}{24}\\begin{bmatrix} 4 + 3i & -i \\\\ i & 4 - 3i \\end{bmatrix}$",
+            "D": "$\\frac{1}{25}\\begin{bmatrix} 4 + 3i & -i \\\\ i & 4 - 3i \\end{bmatrix}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrix Inverse"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "Newton-Raphson method is used to find the roots of the equation, $x^3 + 2x^2 + 3x - 1 = 0$. If the initial guess is $x_0 = 1$, then the value of $x$ after $2^{\\text{nd}}$ iteration is ______",
+          "answer": "0.29,0.31",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Newton-Raphson Method"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "Laplace transform of the function $f(t)$ is given by $F(s) = L\\{f(t)\\} = \\int_0^\\infty f(t)e^{-st}\\,\\mathrm{d}t$. Laplace transform of the function shown below is given by",
+          "image": "q54.png",
+          "options": {
+            "A": "$\\frac{1 - e^{-2s}}{s}$",
+            "B": "$\\frac{1 - e^{-s}}{2s}$",
+            "C": "$\\frac{2 - 2e^{-s}}{s}$",
+            "D": "$\\frac{1 - 2e^{-s}}{s}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "A bullet spins as the shot is fired from a gun. For this purpose, two helical slots as shown in the figure are cut in the barrel. Projections A and B on the bullet engage in each of the slots.\n\nHelical slots are such that one turn of helix is completed over a distance of 0.5 m. If velocity of bullet when it exits the barrel is 20 m/s, its spinning speed in rad/s is ______",
+          "image": "q55.png",
+          "answer": "251,252",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Kinematics"
+        },
+        {
+          "number": 56,
+          "type": "NUMERIC",
+          "text": "For the overhanging beam shown in figure, the magnitude of maximum bending moment (in kN-m) is ______",
+          "image": "q56.png",
+          "answer": "40",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Shear Force and Bending Moment"
+        },
+        {
+          "number": 57,
+          "type": "NUMERIC",
+          "text": "The torque (in N-m) exerted on the crank shaft of a two stroke engine can be described as $T = 10000 + 1000\\sin 2\\theta - 1200\\cos 2\\theta$, where $\\theta$ is the crank angle as measured from inner dead center position. Assuming the resisting torque to be constant, the power (in kW) developed by the engine at 100 rpm is ______",
+          "answer": "104,105",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Turning Moment Diagram"
+        },
+        {
+          "number": 58,
+          "type": "NUMERIC",
+          "text": "A cantilever bracket is bolted to a column using three $\\text{M12} \\times 1.75$ bolts P, Q and R. The value of maximum shear stress developed in the bolt P (in MPa) is ______",
+          "image": "q58.png",
+          "answer": "332,494",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Bolted Joints"
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "A shaft of length 90 mm has a tapered portion of length 55 mm. The diameter of the taper is 80 mm at one end and 65 mm at the other. If the taper is made by tailstock set over method, the taper angle and the set over respectively are",
+          "options": {
+            "A": "$15^\\circ32'$ and 12.16 mm",
+            "B": "$18^\\circ32'$ and 15.66 mm",
+            "C": "$11^\\circ22'$ and 10.26 mm",
+            "D": "$10^\\circ32'$ and 14.46 mm"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Taper Turning"
+        },
+        {
+          "number": 60,
+          "type": "NUMERIC",
+          "text": "The dimensions of a cylindrical side riser (height = diameter) for a 25 cm $\\times$ 15 cm $\\times$ 5 cm steel casting are to be determined. For the tabulated shape factor values given below, the diameter of the riser (in cm) is ______\n$$\\begin{array}{|c|c|c|c|c|c|c|}\\hline \\text{Shape factor} & 2 & 4 & 6 & 8 & 10 & 12 \\\\ \\hline \\begin{array}{c} \\text{Riser volume/} \\\\ \\text{Casting volume} \\end{array} & 1.0 & 0.70 & 0.55 & 0.50 & 0.40 & 0.35 \\\\ \\hline \\end{array}$$",
+          "answer": "10.5,10.7",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting"
+        },
+        {
+          "number": 61,
+          "type": "SINGLE_CORRECT",
+          "text": "For the linear programming problem:\n$$\\begin{array}{ll} \\text{Maximize} & Z = 3X_1 + 2X_2 \\\\ \\text{Subject to} & \\\\ & -2X_1 + 3X_2 \\le 9 \\\\ & X_1 - 5X_2 \\ge -20 \\\\ & X_1, X_2 \\ge 0 \\end{array}$$\nThe above problem has",
+          "options": {
+            "A": "unbounded solution",
+            "B": "infeasible solution",
+            "C": "alternative optimum solution",
+            "D": "degenerate solution"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Industrial Engineering",
+          "topic": "Linear Programming"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following statements are TRUE, when the cavitation parameter $\\sigma = 0$?\n\n(i) the local pressure is reduced to vapor pressure\n(ii) cavitation starts\n(iii) boiling of liquid starts\n(iv) cavitation stops",
+          "options": {
+            "A": "(i), (ii) and (iv)",
+            "B": "only (ii) and (iii)",
+            "C": "only (i) and (iii)",
+            "D": "(i), (ii) and (iii)"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Fluid Mechanics",
+          "topic": "Cavitation"
+        },
+        {
+          "number": 63,
+          "type": "NUMERIC",
+          "text": "One side of a wall is maintained at 400 K and the other at 300 K. The rate of heat transfer through the wall is 1000 W and the surrounding temperature is $25^\\circ$C. Assuming no generation of heat within the wall, the irreversibility (in W) due to heat transfer through the wall is ______",
+          "answer": "247,249",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Irreversibility"
+        },
+        {
+          "number": 64,
+          "type": "SINGLE_CORRECT",
+          "text": "A brick wall $\\left(k = 0.9\\frac{W}{m.K}\\right)$ of thickness 0.18 m separates the warm air in a room from the cold ambient air. On a particular winter day, the outside air temperature is $-5^\\circ$C and the room needs to be maintained at $27^\\circ$C. The heat transfer coefficient associated with outside air is $20\\frac{W}{m^2K}$. Neglecting the convective resistance of the air inside the room, the heat loss, in $\\left(\\frac{W}{m^2}\\right)$, is",
+          "options": {
+            "A": "88",
+            "B": "110",
+            "C": "128",
+            "D": "160"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Heat Transfer",
+          "topic": "Heat Conduction"
+        },
+        {
+          "number": 65,
+          "type": "NUMERIC",
+          "text": "A mixture of ideal gases has the following composition by mass:\n$$\\begin{array}{|c|c|c|}\\hline \\text{N}_2 & \\text{O}_2 & \\text{CO}_2 \\\\ \\hline 60\\% & 30\\% & 10\\% \\\\ \\hline \\end{array}$$\nIf the universal gas constant is 8314 J/kmol-K, the characteristic gas constant of the mixture (in J/kg-K) is ______",
+          "answer": "274,276",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Ideal Gas Mixtures"
+        }
+      ]
+    }
+  ]
+}

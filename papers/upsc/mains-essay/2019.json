@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "1.0",
+  "id": "upsc-mains-essay-2019",
+  "exam": "UPSC",
+  "branch": "MAINS-ESSAY",
+  "year": 2019,
+  "set": null,
+  "title": "UPSC Civil Services Main Examination 2019, Essay",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 250,
+  "totalQuestions": 8,
+  "source": {
+    "site": "https://www.upsc.gov.in/archived-exam-documents/question-papers/",
+    "file": "essay-6-1.pdf",
+    "answerKey": "none"
+  },
+  "sections": [
+    {
+      "title": "Section A",
+      "instruction": "Write two essays, choosing one topic from each of the following Sections A and B, in about 1000–1200 words each.",
+      "attempt": 1,
+      "questions": [
+        {
+          "number": 1,
+          "type": "DESCRIPTIVE",
+          "text": "Wisdom finds truth",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Wisdom and truth"
+        },
+        {
+          "number": 2,
+          "type": "DESCRIPTIVE",
+          "text": "Values are not what humanity is, but what humanity ought to be",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Human values"
+        },
+        {
+          "number": 3,
+          "type": "DESCRIPTIVE",
+          "text": "Best for an individual is not necessarily best for the society",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Individual and society"
+        },
+        {
+          "number": 4,
+          "type": "DESCRIPTIVE",
+          "text": "Courage to accept and dedication to improve are two keys to success",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Success and self-improvement"
+        }
+      ]
+    },
+    {
+      "title": "Section B",
+      "instruction": "Write two essays, choosing one topic from each of the following Sections A and B, in about 1000–1200 words each.",
+      "attempt": 1,
+      "questions": [
+        {
+          "number": 5,
+          "type": "DESCRIPTIVE",
+          "text": "South Asian societies are woven not around the state, but around their plural cultures and plural identities",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "South Asian societies"
+        },
+        {
+          "number": 6,
+          "type": "DESCRIPTIVE",
+          "text": "Neglect of primary health care and education in India are reasons for its backwardness",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Health and education"
+        },
+        {
+          "number": 7,
+          "type": "DESCRIPTIVE",
+          "text": "Biased media is a real threat to Indian democracy",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Media and democracy"
+        },
+        {
+          "number": 8,
+          "type": "DESCRIPTIVE",
+          "text": "Rise of Artificial Intelligence: the threat of jobless future or better job opportunities through reskilling and upskilling",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Artificial Intelligence and jobs"
+        }
+      ]
+    }
+  ]
+}

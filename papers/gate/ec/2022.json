@@ -1,0 +1,999 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ec-2022",
+  "exam": "GATE",
+  "branch": "EC",
+  "year": 2022,
+  "set": null,
+  "title": "GATE 2022 Electronics and Communication Engineering",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2026.iitg.ac.in",
+    "file": "EC2022.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Mr. X speaks ______ Japanese ______ Chinese.",
+          "options": {
+            "A": "neither / or",
+            "B": "either / nor",
+            "C": "neither / nor",
+            "D": "also / but"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Grammar"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "A sum of money is to be distributed among P, Q, R, and S in the proportion 5 : 2 : 4 : 3, respectively.\n\nIf R gets ₹ 1000 more than S, what is the share of Q (in ₹)?",
+          "options": {
+            "A": "500",
+            "B": "1000",
+            "C": "1500",
+            "D": "2000"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Ratio and Proportion"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "A trapezium has vertices marked as P, Q, R and S (in that order anticlockwise). The side PQ is parallel to side SR.\n\nFurther, it is given that, PQ = 11 cm, QR = 4 cm, RS = 6 cm and SP = 3 cm.\n\nWhat is the shortest distance between PQ and SR (in cm)?",
+          "options": {
+            "A": "1.80",
+            "B": "2.40",
+            "C": "4.20",
+            "D": "5.76"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Geometry"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "The figure shows a grid formed by a collection of unit squares. The unshaded unit square in the grid represents a hole.\n\nWhat is the maximum number of squares without a “hole in the interior” that can be formed within the $4 \\times 4$ grid using the unit squares as building blocks?",
+          "image": "ga-q4.png",
+          "options": {
+            "A": "15",
+            "B": "20",
+            "C": "21",
+            "D": "26"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Counting"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "An art gallery engages a security guard to ensure that the items displayed are protected. The diagram below represents the plan of the gallery where the boundary walls are opaque. The location the security guard posted is identified such that all the inner space (shaded region in the plan) of the gallery is within the line of sight of the security guard.\n\nIf the security guard does not move around the posted location and has a $360^\\circ$ view, which one of the following correctly represents the set of ALL possible locations among the locations P, Q, R and S, where the security guard can be posted to watch over the entire inner space of the gallery.",
+          "image": "ga-q5.png",
+          "options": {
+            "A": "P and Q",
+            "B": "Q",
+            "C": "Q and S",
+            "D": "R and S"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Spatial Reasoning"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Mosquitoes pose a threat to human health. Controlling mosquitoes using chemicals may have undesired consequences. In Florida, authorities have used genetically modified mosquitoes to control the overall mosquito population. It remains to be seen if this novel approach has unforeseen consequences.\n\nWhich one of the following is the correct logical inference based on the information in the above passage?",
+          "options": {
+            "A": "Using chemicals to kill mosquitoes is better than using genetically modified mosquitoes because genetic engineering is dangerous",
+            "B": "Using genetically modified mosquitoes is better than using chemicals to kill mosquitoes because they do not have any side effects",
+            "C": "Both using genetically modified mosquitoes and chemicals have undesired consequences and can be dangerous",
+            "D": "Using chemicals to kill mosquitoes may have undesired consequences but it is not clear if using genetically modified mosquitoes has any negative consequence"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following inequalities.\n\n(i) $2x - 1 > 7$\n(ii) $2x - 9 < 1$\n\nWhich one of the following expressions below satisfies the above two inequalities?",
+          "options": {
+            "A": "$x \\le -4$",
+            "B": "$-4 < x \\le 4$",
+            "C": "$4 < x < 5$",
+            "D": "$x \\ge 5$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Inequalities"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Four points $\\text{P}(0, 1)$, $\\text{Q}(0, -3)$, $\\text{R}(-2, -1)$, and $\\text{S}(2, -1)$ represent the vertices of a quadrilateral.\n\nWhat is the area enclosed by the quadrilateral?",
+          "options": {
+            "A": "4",
+            "B": "$4\\sqrt{2}$",
+            "C": "8",
+            "D": "$8\\sqrt{2}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Coordinate Geometry"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "In a class of five students P, Q, R, S and T, only one student is known to have copied in the exam. The disciplinary committee has investigated the situation and recorded the statements from the students as given below.\n\nStatement of P: R has copied in the exam.\nStatement of Q: S has copied in the exam.\nStatement of R: P did not copy in the exam.\nStatement of S: Only one of us is telling the truth.\nStatement of T: R is telling the truth.\n\nThe investigating team had authentic information that S never lies.\n\nBased on the information given above, the person who has copied in the exam is",
+          "options": {
+            "A": "R",
+            "B": "P",
+            "C": "Q",
+            "D": "T"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical Reasoning"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following square with the four corners and the center marked as P, Q, R, S and T respectively.\n\nLet X, Y and Z represent the following operations:\n\nX: rotation of the square by 180 degree with respect to the S-Q axis.\nY: rotation of the square by 180 degree with respect to the P-R axis.\nZ: rotation of the square by 90 degree clockwise with respect to the axis perpendicular, going into the screen and passing through the point T.\n\nConsider the following three distinct sequences of operation (which are applied in the left to right order).\n\n(1) XYZZ\n(2) XY\n(3) ZZZZ\n\nWhich one of the following statements is correct as per the information provided above?",
+          "image": "ga-q10.png",
+          "options": {
+            "A": "The sequence of operations (1) and (2) are equivalent",
+            "B": "The sequence of operations (1) and (3) are equivalent",
+            "C": "The sequence of operations (2) and (3) are equivalent",
+            "D": "The sequence of operations (1), (2) and (3) are equivalent"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Spatial Reasoning"
+        }
+      ]
+    },
+    {
+      "title": "Electronics and Communication Engineering",
+      "questions": [
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the two-dimensional vector field $\\vec{F}(x, y) = x\\,\\vec{i} + y\\,\\vec{j}$, where $\\vec{i}$ and $\\vec{j}$ denote the unit vectors along the $x$-axis and the $y$-axis, respectively. A contour $C$ in the $x$-$y$ plane, as shown in the figure, is composed of two horizontal lines connected at the two ends by two semicircular arcs of unit radius. The contour is traversed in the counter-clockwise sense. The value of the closed path integral\n\n$$\\oint_C \\vec{F}(x, y) \\cdot (dx\\,\\vec{i} + dy\\,\\vec{j})$$\n\nis ______.",
+          "image": "q11.png",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "$8 + 2\\pi$",
+            "D": "$-1$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a system of linear equations $Ax = b$, where\n\n$$A = \\begin{bmatrix} 1 & -\\sqrt{2} & 3 \\\\ -1 & \\sqrt{2} & -3 \\end{bmatrix}, \\quad b = \\begin{bmatrix} 1 \\\\ 3 \\end{bmatrix}.$$\n\nThis system of equations admits ______.",
+          "options": {
+            "A": "a unique solution for $x$",
+            "B": "infinitely many solutions for $x$",
+            "C": "no solutions for $x$",
+            "D": "exactly two solutions for $x$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Linear Algebra"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "The current $I$ in the circuit shown is ______.",
+          "image": "q13.png",
+          "options": {
+            "A": "$1.25 \\times 10^{-3}$ A",
+            "B": "$0.75 \\times 10^{-3}$ A",
+            "C": "$-0.5 \\times 10^{-3}$ A",
+            "D": "$1.16 \\times 10^{-3}$ A"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Circuit Analysis"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the circuit shown in the figure. The current $I$ flowing through the 10 Ω resistor is ______.",
+          "image": "q14.png",
+          "options": {
+            "A": "1 A",
+            "B": "0 A",
+            "C": "0.1 A",
+            "D": "-0.1 A"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Circuit Analysis"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "The Fourier transform $X(j\\omega)$ of the signal\n\n$$x(t) = \\frac{t}{(1+t^2)^2}$$\n\nis ______.",
+          "options": {
+            "A": "$\\frac{\\pi}{2j}\\omega e^{-|\\omega|}$",
+            "B": "$\\frac{\\pi}{2}\\omega e^{-|\\omega|}$",
+            "C": "$\\frac{\\pi}{2j}e^{-|\\omega|}$",
+            "D": "$\\frac{\\pi}{2}e^{-|\\omega|}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Fourier Transform"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a long rectangular bar of direct bandgap $p$-type semiconductor. The equilibrium hole density is $10^{17}\\ \\text{cm}^{-3}$ and the intrinsic carrier concentration is $10^{10}\\ \\text{cm}^{-3}$. Electron and hole diffusion lengths are 2 μm and 1 μm, respectively.\n\nThe left side of the bar ($x = 0$) is uniformly illuminated with a laser having photon energy greater than the bandgap of the semiconductor. Excess electron-hole pairs are generated ONLY at $x = 0$ because of the laser. The steady state electron density at $x = 0$ is $10^{14}\\ \\text{cm}^{-3}$ due to laser illumination. Under these conditions and ignoring electric field, the closest approximation (among the given options) of the steady state electron density at $x = 2$ μm, is ______.",
+          "options": {
+            "A": "$0.37 \\times 10^{14}\\ \\text{cm}^{-3}$",
+            "B": "$0.63 \\times 10^{13}\\ \\text{cm}^{-3}$",
+            "C": "$3.7 \\times 10^{14}\\ \\text{cm}^{-3}$",
+            "D": "$10^{3}\\ \\text{cm}^{-3}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electronic Devices",
+          "topic": "Carrier Diffusion"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "In a non-degenerate bulk semiconductor with electron density $n = 10^{16}\\ \\text{cm}^{-3}$, the value of $E_C - E_{Fn} = 200$ meV, where $E_C$ and $E_{Fn}$ denote the bottom of the conduction band energy and electron Fermi level energy, respectively. Assume thermal voltage as 26 meV and the intrinsic carrier concentration is $10^{10}\\ \\text{cm}^{-3}$. For $n = 0.5 \\times 10^{16}\\ \\text{cm}^{-3}$, the closest approximation of the value of $(E_C - E_{Fn})$, among the given options, is ______.",
+          "options": {
+            "A": "226 meV",
+            "B": "174 meV",
+            "C": "218 meV",
+            "D": "182 meV"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electronic Devices",
+          "topic": "Carrier Concentration"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the CMOS circuit shown in the figure (substrates are connected to their respective sources). The gate width ($W$) to gate length ($L$) ratios $\\left(\\frac{W}{L}\\right)$ of the transistors are as shown. Both the transistors have the same gate oxide capacitance per unit area. For the $p$MOSFET, the threshold voltage is $-1$ V and the mobility of holes is $40\\ \\frac{\\text{cm}^2}{\\text{V.s}}$. For the $n$MOSFET, the threshold voltage is 1 V and the mobility of electrons is $300\\ \\frac{\\text{cm}^2}{\\text{V.s}}$. The steady state output voltage $V_O$ is ______.",
+          "image": "q18.png",
+          "options": {
+            "A": "equal to 0 V",
+            "B": "more than 2 V",
+            "C": "less than 2 V",
+            "D": "equal to 2 V"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "CMOS Inverter"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the 2-bit multiplexer (MUX) shown in the figure. For OUTPUT to be the XOR of C and D, the values for $A_0, A_1, A_2$, and $A_3$ are ______.",
+          "image": "q19.png",
+          "options": {
+            "A": "$A_0 = 0,\\ A_1 = 0,\\ A_2 = 1,\\ A_3 = 1$",
+            "B": "$A_0 = 1,\\ A_1 = 0,\\ A_2 = 1,\\ A_3 = 0$",
+            "C": "$A_0 = 0,\\ A_1 = 1,\\ A_2 = 1,\\ A_3 = 0$",
+            "D": "$A_0 = 1,\\ A_1 = 1,\\ A_2 = 0,\\ A_3 = 0$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "Multiplexers"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "The ideal long channel $n$MOSFET and $p$MOSFET devices shown in the circuits have threshold voltages of 1 V and $-1$ V, respectively. The MOSFET substrates are connected to their respective sources. Ignore leakage currents and assume that the capacitors are initially discharged. For the applied voltages as shown, the steady state voltages are ______.",
+          "image": "q20.png",
+          "options": {
+            "A": "$V_1 = 5$ V, $V_2 = 5$ V",
+            "B": "$V_1 = 5$ V, $V_2 = 4$ V",
+            "C": "$V_1 = 4$ V, $V_2 = 5$ V",
+            "D": "$V_1 = 4$ V, $V_2 = -5$ V"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog Circuits",
+          "topic": "MOSFET Circuits"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a closed-loop control system with unity negative feedback and $KG(s)$ in the forward path, where the gain $K = 2$. The complete Nyquist plot of the transfer function $G(s)$ is shown in the figure. Note that the Nyquist contour has been chosen to have the clockwise sense. Assume $G(s)$ has no poles on the closed right-half of the complex plane. The number of poles of the closed-loop transfer function in the closed right-half of the complex plane is ______.",
+          "image": "q21.png",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "2",
+            "D": "3"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Nyquist Plot"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "The root-locus plot of a closed-loop system with unity negative feedback and transfer function $KG(s)$ in the forward path is shown in the figure. Note that $K$ is varied from 0 to $\\infty$.\n\nSelect the transfer function $G(s)$ that results in the root-locus plot of the closed-loop system as shown in the figure.",
+          "image": "q22.png",
+          "options": {
+            "A": "$G(s) = \\frac{1}{(s+1)^5}$",
+            "B": "$G(s) = \\frac{1}{s^5+1}$",
+            "C": "$G(s) = \\frac{s-1}{(s+1)^6}$",
+            "D": "$G(s) = \\frac{s+1}{s^6+1}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Root Locus"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "The frequency response $H(f)$ of a linear time-invariant system has magnitude as shown in the figure.\n\nStatement I: The system is necessarily a pure delay system for inputs which are bandlimited to $-\\alpha \\le f \\le \\alpha$.\nStatement II: For any wide-sense stationary input process with power spectral density $S_X(f)$, the output power spectral density $S_Y(f)$ obeys $S_Y(f) = S_X(f)$ for $-\\alpha \\le f \\le \\alpha$.\n\nWhich one of the following combinations is true?",
+          "image": "q23.png",
+          "options": {
+            "A": "Statement I is correct, Statement II is correct",
+            "B": "Statement I is correct, Statement II is incorrect",
+            "C": "Statement I is incorrect, Statement II is correct",
+            "D": "Statement I is incorrect, Statement II is incorrect"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Communications",
+          "topic": "Random Processes"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "In a circuit, there is a series connection of an ideal resistor and an ideal capacitor. The conduction current (in Amperes) through the resistor is $2\\sin(t + \\pi/2)$. The displacement current (in Amperes) through the capacitor is ______.",
+          "options": {
+            "A": "$2\\sin(t)$",
+            "B": "$2\\sin(t + \\pi)$",
+            "C": "$2\\sin(t + \\pi/2)$",
+            "D": "0"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetics",
+          "topic": "Displacement Current"
+        },
+        {
+          "number": 25,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider the following partial differential equation (PDE)\n\n$$a\\frac{\\partial^2 f(x,y)}{\\partial x^2} + b\\frac{\\partial^2 f(x,y)}{\\partial y^2} = f(x,y),$$\n\nwhere $a$ and $b$ are distinct positive real numbers. Select the combination(s) of values of the real parameters $\\xi$ and $\\eta$ such that $f(x,y) = e^{(\\xi x + \\quad )}$ is a solution of the given PDE.",
+          "options": {
+            "A": "$\\xi = \\frac{1}{\\sqrt{2a}},\\ \\eta = \\frac{1}{\\sqrt{2b}}$",
+            "B": "$\\xi = \\frac{1}{\\sqrt{a}},\\ \\eta = 0$",
+            "C": "$\\xi = 0,\\ \\eta = 0$",
+            "D": "$\\xi = \\frac{1}{\\sqrt{a}},\\ \\eta = \\frac{1}{\\sqrt{b}}$"
+          },
+          "answer": "A,B",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Partial Differential Equations",
+          "note": "In the official PDF the second term of the exponent (after the plus sign) is missing: there is an empty space there, also in the text of the PDF. It is left empty here."
+        },
+        {
+          "number": 26,
+          "type": "MULTIPLE_CORRECT",
+          "text": "An ideal OPAMP circuit with a sinusoidal input is shown in the figure. The 3 dB frequency is the frequency at which the magnitude of the voltage gain decreases by 3 dB from the maximum value. Which of the options is/are correct?",
+          "image": "q26.png",
+          "options": {
+            "A": "The circuit is a low pass filter.",
+            "B": "The circuit is a high pass filter.",
+            "C": "The 3 dB frequency is 1000 rad/s.",
+            "D": "The 3 dB frequency is $\\frac{1000}{3}$ rad/s."
+          },
+          "answer": "B,C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Active Filters"
+        },
+        {
+          "number": 27,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Select the Boolean function(s) equivalent to $x + yz$, where $x, y$, and $z$ are Boolean variables, and $+$ denotes logical OR operation.",
+          "options": {
+            "A": "$x + z + xy$",
+            "B": "$(x + y)(x + z)$",
+            "C": "$x + xy + yz$",
+            "D": "$x + xz + xy$"
+          },
+          "answer": "B,C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Digital Circuits",
+          "topic": "Boolean Algebra"
+        },
+        {
+          "number": 28,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Select the correct statement(s) regarding CMOS implementation of NOT gates.",
+          "options": {
+            "A": "Noise Margin High ($NM_H$) is always equal to the Noise Margin Low ($NM_L$), irrespective of the sizing of transistors.",
+            "B": "Dynamic power consumption during switching is zero.",
+            "C": "For a logical high input under steady state, the $n$MOSFET is in the linear regime of operation.",
+            "D": "Mobility of electrons never influences the switching speed of the NOT gate."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Digital Circuits",
+          "topic": "CMOS Inverter"
+        },
+        {
+          "number": 29,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Let $H(X)$ denote the entropy of a discrete random variable $X$ taking $K$ possible distinct real values. Which of the following statements is/are necessarily true?",
+          "options": {
+            "A": "$H(X) \\le \\log_2 K$ bits",
+            "B": "$H(X) \\le H(2X)$",
+            "C": "$H(X) \\le H(X^2)$",
+            "D": "$H(X) \\le H(2^X)$"
+          },
+          "answer": "A,B,D",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Information Theory"
+        },
+        {
+          "number": 30,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider the following wave equation,\n\n$$\\frac{\\partial^2 f(x,t)}{\\partial t^2} = 10000\\frac{\\partial^2 f(x,t)}{\\partial x^2}$$\n\nWhich of the given options is/are solution(s) to the given wave equation?",
+          "options": {
+            "A": "$f(x,t) = e^{-(x-100t)^2} + e^{-(x+100t)^2}$",
+            "B": "$f(x,t) = e^{-(x-100t)} + 0.5e^{-(x+1000t)}$",
+            "C": "$f(x,t) = e^{-(x-100t)} + \\sin(x+100t)$",
+            "D": "$f(x,t) = e^{j100\\pi(-100x+t)} + e^{j100\\pi(100x+t)}$"
+          },
+          "answer": "A,C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Wave Equation"
+        },
+        {
+          "number": 31,
+          "type": "NUMERIC",
+          "text": "The bar graph shows the frequency of the number of wickets taken in a match by a bowler in her career. For example, in 17 of her matches, the bowler has taken 5 wickets each. The median number of wickets taken by the bowler in a match is ______ (rounded off to one decimal place).",
+          "image": "q31.png",
+          "answer": "4.0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability and Statistics"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "A simple closed path $C$ in the complex plane is shown in the figure. If\n\n$$\\oint_C \\frac{2^z}{z^2-1}\\,dz = -i\\pi A,$$\n\nwhere $i = \\sqrt{-1}$, then the value of $A$ is ______ (rounded off to two decimal places).",
+          "image": "q32.png",
+          "answer": "0.50",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Analysis"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "Let $x_1(t) = e^{-t}u(t)$ and $x_2(t) = u(t) - u(t-2)$, where $u(\\cdot)$ denotes the unit step function.\n\nIf $y(t)$ denotes the convolution of $x_1(t)$ and $x_2(t)$, then $\\lim_{t \\to \\infty} y(t) =$ ______ (rounded off to one decimal place).",
+          "answer": "0.0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "LTI Systems"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "An ideal MOS capacitor ($p$-type semiconductor) is shown in the figure. The MOS capacitor is under strong inversion with $V_G = 2$ V. The corresponding inversion charge density ($Q_{IN}$) is $2.2\\ \\mu\\text{C}/\\text{cm}^2$. Assume oxide capacitance per unit area as $C_{OX} = 1.7\\ \\mu\\text{F}/\\text{cm}^2$. For $V_G = 4$ V, the value of $Q_{IN}$ is ______ $\\mu\\text{C}/\\text{cm}^2$ (rounded off to one decimal place).",
+          "image": "q34.png",
+          "answer": "5.5,5.7",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "MOS Capacitor"
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "A symbol stream contains alternate QPSK and 16-QAM symbols. If symbols from this stream are transmitted at the rate of 1 mega-symbols per second, the raw (uncoded) data rate is ______ mega-bits per second (rounded off to one decimal place).",
+          "answer": "2.99,3.01",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Digital Modulation"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "The function $f(x) = 8\\log_{\\text{e}} x - x^2 + 3$ attains its minimum over the interval $[1, e]$ at $x =$ ______.\n\n(Here $\\log_{\\text{e}} x$ is the natural logarithm of $x$.)",
+          "options": {
+            "A": "2",
+            "B": "1",
+            "C": "$e$",
+            "D": "$\\frac{1+e}{2}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Calculus"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $\\alpha, \\beta$ be two non-zero real numbers and $v_1, v_2$ be two non-zero real vectors of size $3 \\times 1$. Suppose that $v_1$ and $v_2$ satisfy $v_1^T v_2 = 0$, $v_1^T v_1 = 1$, and $v_2^T v_2 = 1$. Let $A$ be the $3 \\times 3$ matrix given by:\n\n$$A = \\alpha v_1 v_1^T + \\beta v_2 v_2^T$$\n\nThe eigenvalues of $A$ are ______.",
+          "options": {
+            "A": "$0,\\ \\alpha,\\ \\beta$",
+            "B": "$0,\\ \\alpha + \\beta,\\ \\alpha - \\beta$",
+            "C": "$0,\\ \\frac{\\alpha+\\beta}{2},\\ \\sqrt{\\alpha\\beta}$",
+            "D": "$0,\\ 0,\\ \\sqrt{\\alpha^2 + \\beta^2}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Linear Algebra"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "For the circuit shown, the locus of the impedance $Z(j\\omega)$ is plotted as $\\omega$ increases from zero to infinity. The values of $R_1$ and $R_2$ are:",
+          "image": "q38.png",
+          "options": {
+            "A": "$R_1 = 2\\ \\text{k}\\Omega,\\ R_2 = 3\\ \\text{k}\\Omega$",
+            "B": "$R_1 = 5\\ \\text{k}\\Omega,\\ R_2 = 2\\ \\text{k}\\Omega$",
+            "C": "$R_1 = 5\\ \\text{k}\\Omega,\\ R_2 = 2.5\\ \\text{k}\\Omega$",
+            "D": "$R_1 = 2\\ \\text{k}\\Omega,\\ R_2 = 5\\ \\text{k}\\Omega$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Frequency Response"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the circuit shown in the figure with input $V(t)$ in volts. The sinusoidal steady state current $I(t)$ flowing through the circuit is shown graphically (where $t$ is in seconds). The circuit element $Z$ can be ______.",
+          "image": "q39.png",
+          "options": {
+            "A": "a capacitor of 1 F",
+            "B": "an inductor of 1 H",
+            "C": "a capacitor of $\\sqrt{3}$ F",
+            "D": "an inductor of $\\sqrt{3}$ H"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Sinusoidal Steady State"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider an ideal long channel $n$MOSFET (enhancement-mode) with gate length 10 μm and width 100 μm. The product of electron mobility ($\\mu_n$) and oxide capacitance per unit area ($C_{OX}$) is $\\mu_n C_{OX} = 1\\ \\text{mA}/\\text{V}^2$. The threshold voltage of the transistor is 1 V. For a gate-to-source voltage $V_{GS} = [2 - \\sin(2t)]$ V and drain-to-source voltage $V_{DS} = 1$ V (substrate connected to the source), the maximum value of the drain-to-source current is ______.",
+          "options": {
+            "A": "40 mA",
+            "B": "20 mA",
+            "C": "15 mA",
+            "D": "5 mA"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electronic Devices",
+          "topic": "MOSFET"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "For the following circuit with an ideal OPAMP, the difference between the maximum and the minimum values of the capacitor voltage ($V_c$) is ______.",
+          "image": "q41.png",
+          "options": {
+            "A": "15 V",
+            "B": "27 V",
+            "C": "13 V",
+            "D": "14 V"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog Circuits",
+          "topic": "Oscillators"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "A circuit with an ideal OPAMP is shown. The Bode plot for the magnitude (in dB) of the gain transfer function ($A_V(j\\omega) = V_{out}(j\\omega)/V_{in}(j\\omega)$) of the circuit is also provided (here, $\\omega$ is the angular frequency in rad/s). The values of $R$ and $C$ are ______.",
+          "image": "q42.png",
+          "options": {
+            "A": "$R = 3\\ \\text{k}\\Omega,\\ C = 1\\ \\mu\\text{F}$",
+            "B": "$R = 1\\ \\text{k}\\Omega,\\ C = 3\\ \\mu\\text{F}$",
+            "C": "$R = 4\\ \\text{k}\\Omega,\\ C = 1\\ \\mu\\text{F}$",
+            "D": "$R = 3\\ \\text{k}\\Omega,\\ C = 2\\ \\mu\\text{F}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog Circuits",
+          "topic": "Active Filters"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "For the circuit shown, the clock frequency is $f_0$ and the duty cycle is 25%. For the signal at the Q output of the Flip-Flop, ______.",
+          "image": "q43.png",
+          "options": {
+            "A": "frequency is $f_0/4$ and duty cycle is 50%",
+            "B": "frequency is $f_0/4$ and duty cycle is 25%",
+            "C": "frequency is $f_0/2$ and duty cycle is 50%",
+            "D": "frequency is $f_0$ and duty cycle is 25%"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "Sequential Circuits"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider an even polynomial $p(s)$ given by\n\n$$p(s) = s^4 + 5s^2 + 4 + K,$$\n\nwhere $K$ is an unknown real parameter. The complete range of $K$ for which $p(s)$ has all its roots on the imaginary axis is ______.",
+          "options": {
+            "A": "$-4 \\le K \\le \\frac{9}{4}$",
+            "B": "$-3 \\le K \\le \\frac{9}{2}$",
+            "C": "$-6 \\le K \\le \\frac{5}{4}$",
+            "D": "$-5 \\le K \\le 0$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Stability"
+        },
+        {
+          "number": 45,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider the following series:\n\n$$\\sum_{n=1}^{\\infty} \\frac{n^d}{c^n}$$\n\nFor which of the following combinations of $c, d$ values does this series converge?",
+          "options": {
+            "A": "$c = 1,\\ d = -1$",
+            "B": "$c = 2,\\ d = 1$",
+            "C": "$c = 0.5,\\ d = -10$",
+            "D": "$c = 1,\\ d = -2$"
+          },
+          "answer": "B,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Sequences and Series"
+        },
+        {
+          "number": 46,
+          "type": "MULTIPLE_CORRECT",
+          "text": "The outputs of four systems ($S_1, S_2, S_3$, and $S_4$) corresponding to the input signal $\\sin(t)$, for all time $t$, are shown in the figure.\n\nBased on the given information, which of the four systems is/are definitely NOT LTI (linear and time-invariant)?",
+          "image": "q46.png",
+          "options": {
+            "A": "$S_1$",
+            "B": "$S_2$",
+            "C": "$S_3$",
+            "D": "$S_4$"
+          },
+          "answer": "C,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "LTI Systems"
+        },
+        {
+          "number": 47,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Select the CORRECT statement(s) regarding semiconductor devices.",
+          "options": {
+            "A": "Electrons and holes are of equal density in an intrinsic semiconductor at equilibrium.",
+            "B": "Collector region is generally more heavily doped than Base region in a BJT.",
+            "C": "Total current is spatially constant in a two terminal electronic device in dark under steady state condition.",
+            "D": "Mobility of electrons always increases with temperature in Silicon beyond 300 K."
+          },
+          "answer": "A,C",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "Semiconductor Physics"
+        },
+        {
+          "number": 48,
+          "type": "MULTIPLE_CORRECT",
+          "text": "A state transition diagram with states $A, B$, and $C$, and transition probabilities $p_1, p_2, \\ldots, p_7$ is shown in the figure (e.g., $p_1$ denotes the probability of transition from state $A$ to $B$). For this state diagram, select the statement(s) which is/are universally true.",
+          "image": "q48.png",
+          "options": {
+            "A": "$p_2 + p_3 = p_5 + p_6$",
+            "B": "$p_1 + p_3 = p_4 + p_6$",
+            "C": "$p_1 + p_4 + p_7 = 1$",
+            "D": "$p_2 + p_5 + p_7 = 1$"
+          },
+          "answer": "A,C",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability and Statistics"
+        },
+        {
+          "number": 49,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider a Boolean gate (D) where the output $Y$ is related to the inputs $A$ and $B$ as, $Y = A + \\bar{B}$, where $+$ denotes logical OR operation. The Boolean inputs ‘0’ and ‘1’ are also available separately. Using instances of only D gates and inputs ‘0’ and ‘1’, ______ (select the correct option(s)).",
+          "options": {
+            "A": "NAND logic can be implemented",
+            "B": "OR logic cannot be implemented",
+            "C": "NOR logic can be implemented",
+            "D": "AND logic cannot be implemented"
+          },
+          "answer": "A,C",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Digital Circuits",
+          "topic": "Logic Gates"
+        },
+        {
+          "number": 50,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Two linear time-invariant systems with transfer functions\n\n$$G_1(s) = \\frac{10}{s^2+s+1} \\text{ and } G_2(s) = \\frac{10}{s^2+s\\sqrt{10}+10}$$\n\nhave unit step responses $y_1(t)$ and $y_2(t)$, respectively. Which of the following statements is/are true?",
+          "options": {
+            "A": "$y_1(t)$ and $y_2(t)$ have the same percentage peak overshoot.",
+            "B": "$y_1(t)$ and $y_2(t)$ have the same steady-state value.",
+            "C": "$y_1(t)$ and $y_2(t)$ have the same damped frequency of oscillation.",
+            "D": "$y_1(t)$ and $y_2(t)$ have the same 2% settling time."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Time Response"
+        },
+        {
+          "number": 51,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider an FM broadcast that employs the pre-emphasis filter with frequency response\n\n$$H_{pe}(\\omega) = 1 + \\frac{j\\omega}{\\omega_0},$$\n\nwhere $\\omega_0 = 10^4$ rad/sec.\n\nFor the network shown in the figure to act as a corresponding de-emphasis filter, the appropriate pair(s) of $(R, C)$ values is/are ______.",
+          "image": "q51.png",
+          "options": {
+            "A": "$R = 1\\ \\text{k}\\Omega,\\ C = 0.1\\ \\mu\\text{F}$",
+            "B": "$R = 2\\ \\text{k}\\Omega,\\ C = 1\\ \\mu\\text{F}$",
+            "C": "$R = 1\\ \\text{k}\\Omega,\\ C = 2\\ \\mu\\text{F}$",
+            "D": "$R = 2\\ \\text{k}\\Omega,\\ C = 0.5\\ \\mu\\text{F}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Angle Modulation"
+        },
+        {
+          "number": 52,
+          "type": "MULTIPLE_CORRECT",
+          "text": "A waveguide consists of two infinite parallel plates (perfect conductors) at a separation of $10^{-4}$ cm, with air as the dielectric. Assume the speed of light in air to be $3 \\times 10^8$ m/s. The frequency/frequencies of TM waves which can propagate in this waveguide is/are ______.",
+          "options": {
+            "A": "$6 \\times 10^{15}$ Hz",
+            "B": "$0.5 \\times 10^{12}$ Hz",
+            "C": "$8 \\times 10^{14}$ Hz",
+            "D": "$1 \\times 10^{13}$ Hz"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Waveguides",
+          "cancelled": true,
+          "note": "The official key gives marks to all (MTA)."
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "The value of the integral\n\n$$\\iint_D 3(x^2 + y^2)\\,dx\\,dy,$$\n\nwhere $D$ is the shaded triangular region shown in the diagram, is ______ (rounded off to the nearest integer).",
+          "image": "q53.png",
+          "answer": "512",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Calculus"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "A linear 2-port network is shown in Fig. (a). An ideal DC voltage source of 10 V is connected across Port 1. A variable resistance $R$ is connected across Port 2. As $R$ is varied, the measured voltage and current at Port 2 is shown in Fig. (b) as a $V_2$ versus $-I_2$ plot. Note that for $V_2 = 5$ V, $I_2 = 0$ mA, and for $V_2 = 4$ V, $I_2 = -4$ mA.\n\nWhen the variable resistance $R$ at Port 2 is replaced by the load shown in Fig. (c), the current $I_2$ is ______ mA (rounded off to one decimal place).",
+          "image": "q54.png",
+          "answer": "3.9,4.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Two-Port Networks"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "For a vector $\\overline{\\mathbf{x}} = [x[0], x[1], \\ldots, x[7]]$, the 8-point discrete Fourier transform (DFT) is denoted by $\\overline{\\mathbf{X}} = DFT(\\overline{\\mathbf{x}}) = [X[0], X[1], \\ldots, X[7]]$, where\n\n$$X[k] = \\sum_{n=0}^{7} x[n]\\exp\\left(-j\\frac{2\\pi}{8}nk\\right).$$\n\nHere, $j = \\sqrt{-1}$. If $\\overline{\\mathbf{x}} = [1, 0, 0, 0, 2, 0, 0, 0]$ and $\\overline{\\mathbf{y}} = DFT(DFT(\\overline{\\mathbf{x}}))$, then the value of $y[0]$ is ______ (rounded off to one decimal place).",
+          "answer": "7.9,8.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Discrete Fourier Transform"
+        },
+        {
+          "number": 56,
+          "type": "NUMERIC",
+          "text": "A $p$-type semiconductor with zero electric field is under illumination (low level injection) in steady state condition. Excess minority carrier density is zero at $x = \\pm 2l_n$, where $l_n = 10^{-4}$ cm is the diffusion length of electrons. Assume electronic charge, $q = -1.6 \\times 10^{-19}$ C. The profiles of photo-generation rate of carriers and the recombination rate of excess minority carriers ($R$) are shown. Under these conditions, the magnitude of the current density due to the photo-generated electrons at $x = +2l_n$ is ______ $\\text{mA}/\\text{cm}^2$ (rounded off to two decimal places).",
+          "image": "q56.png",
+          "answer": "0.57,0.61",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "Carrier Diffusion"
+        },
+        {
+          "number": 57,
+          "type": "NUMERIC",
+          "text": "A circuit and the characteristics of the diode (D) in it are shown. The ratio of the minimum to the maximum small signal voltage gain $\\frac{\\partial V_{out}}{\\partial V_{in}}$ is ______ (rounded off to two decimal places).",
+          "image": "q57.png",
+          "answer": "0.70,0.80",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Diode Circuits"
+        },
+        {
+          "number": 58,
+          "type": "NUMERIC",
+          "text": "Consider the circuit shown with an ideal OPAMP. The output voltage $V_0$ is ______ V (rounded off to two decimal places).",
+          "image": "q58.png",
+          "answer": "-0.55,-0.45",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 59,
+          "type": "NUMERIC",
+          "text": "Consider the circuit shown with an ideal long channel $n$MOSFET (enhancement-mode, substrate is connected to the source). The transistor is appropriately biased in the saturation region with $V_{GG}$ and $V_{DD}$ such that it acts as a linear amplifier. $v_i$ is the small-signal ac input voltage. $v_A$ and $v_B$ represent the small-signal voltages at the nodes A and B, respectively. The value of $\\frac{v_A}{v_B}$ is ______ (rounded off to one decimal place).",
+          "image": "q59.png",
+          "answer": "-2.1,-1.9",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "MOSFET Amplifiers"
+        },
+        {
+          "number": 60,
+          "type": "NUMERIC",
+          "text": "The block diagram of a closed-loop control system is shown in the figure. $R(s), Y(s)$, and $D(s)$ are the Laplace transforms of the time-domain signals $r(t), y(t)$, and $d(t)$, respectively. Let the error signal be defined as $e(t) = r(t) - y(t)$. Assuming the reference input $r(t) = 0$ for all $t$, the steady-state error $e(\\infty)$, due to a unit step disturbance $d(t)$, is ______ (rounded off to two decimal places).",
+          "image": "q60.png",
+          "answer": "-0.11,-0.09",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Steady-State Error"
+        },
+        {
+          "number": 61,
+          "type": "NUMERIC",
+          "text": "The transition diagram of a discrete memoryless channel with three input symbols and three output symbols is shown in the figure. The transition probabilities are as marked.\n\nThe parameter $\\alpha$ lies in the interval $[0.25, 1]$. The value of $\\alpha$ for which the capacity of this channel is maximized, is ______ (rounded off to two decimal places).",
+          "image": "q61.png",
+          "answer": "1.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Channel Capacity"
+        },
+        {
+          "number": 62,
+          "type": "NUMERIC",
+          "text": "Consider communication over a memoryless binary symmetric channel using a (7, 4) Hamming code. Each transmitted bit is received correctly with probability $(1 - \\epsilon)$, and flipped with probability $\\epsilon$. For each codeword transmission, the receiver performs minimum Hamming distance decoding, and correctly decodes the message bits if and only if the channel introduces at most one bit error.\n\nFor $\\epsilon = 0.1$, the probability that a transmitted codeword is decoded correctly is ______ (rounded off to two decimal places).",
+          "answer": "0.84,0.86",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Error Correcting Codes"
+        },
+        {
+          "number": 63,
+          "type": "NUMERIC",
+          "text": "Consider a channel over which either symbol $x_A$ or symbol $x_B$ is transmitted. Let the output of the channel $Y$ be the input to a maximum likelihood (ML) detector at the receiver. The conditional probability density functions for $Y$ given $x_A$ and $x_B$ are:\n\n$$f_{Y|x_A}(y) = e^{-(y+1)}u(y+1),$$\n\n$$f_{Y|x_B}(y) = e^{(y-1)}(1 - u(y-1)),$$\n\nwhere $u(\\cdot)$ is the standard unit step function. The probability of symbol error for this system is ______ (rounded off to two decimal places).",
+          "answer": "0.22,0.25",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Detection Theory"
+        },
+        {
+          "number": 64,
+          "type": "NUMERIC",
+          "text": "Consider a real valued source whose samples are independent and identically distributed random variables with the probability density function, $f(x)$, as shown in the figure.\n\nConsider a 1 bit quantizer that maps positive samples to value $\\alpha$ and others to value $\\beta$. If $\\alpha^*$ and $\\beta^*$ are the respective choices for $\\alpha$ and $\\beta$ that minimize the mean square quantization error, then $(\\alpha^* - \\beta^*) =$ ______ (rounded off to two decimal places).",
+          "image": "q64.png",
+          "answer": "1.15,1.18",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Quantization"
+        },
+        {
+          "number": 65,
+          "type": "NUMERIC",
+          "text": "In an electrostatic field, the electric displacement density vector, $\\vec{D}$, is given by\n\n$$\\vec{D}(x, y, z) = (x^3\\,\\vec{i} + y^3\\,\\vec{j} + xy^2\\,\\vec{k})\\ \\text{C}/\\text{m}^2,$$\n\nwhere $\\vec{i}, \\vec{j}, \\vec{k}$ are the unit vectors along $x$-axis, $y$-axis, and $z$-axis, respectively. Consider a cubical region $R$ centered at the origin with each side of length 1 m, and vertices at $(\\pm 0.5\\ \\text{m}, \\pm 0.5\\ \\text{m}, \\pm 0.5\\ \\text{m})$. The electric charge enclosed within $R$ is ______ C (rounded off to two decimal places).",
+          "answer": "0.48,0.52",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Electrostatics"
+        }
+      ]
+    }
+  ]
+}

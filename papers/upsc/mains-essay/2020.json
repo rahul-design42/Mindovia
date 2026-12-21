@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "1.0",
+  "id": "upsc-mains-essay-2020",
+  "exam": "UPSC",
+  "branch": "MAINS-ESSAY",
+  "year": 2020,
+  "set": null,
+  "title": "UPSC Civil Services Main Examination 2020, Essay",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 250,
+  "totalQuestions": 8,
+  "source": {
+    "site": "https://www.upsc.gov.in/archived-exam-documents/question-papers/",
+    "file": "essay-5-1.pdf",
+    "answerKey": "none"
+  },
+  "sections": [
+    {
+      "title": "Section A",
+      "instruction": "Write two essays, choosing one topic from each of the following Sections A and B, in about 1000–1200 words each. Word limit, as specified, should be adhered to.",
+      "attempt": 1,
+      "questions": [
+        {
+          "number": 1,
+          "type": "DESCRIPTIVE",
+          "text": "Life is long journey between human being and being humane",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Life and humanity",
+          "note": "Printed \"Life is long journey\", without \"a\"."
+        },
+        {
+          "number": 2,
+          "type": "DESCRIPTIVE",
+          "text": "Mindful manifesto is the catalyst to a tranquil self",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Mindfulness"
+        },
+        {
+          "number": 3,
+          "type": "DESCRIPTIVE",
+          "text": "Ships do not sink because of water around them, ships sink because of water that gets into them",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Inner strength"
+        },
+        {
+          "number": 4,
+          "type": "DESCRIPTIVE",
+          "text": "Simplicity is the ultimate sophistication",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Simplicity"
+        }
+      ]
+    },
+    {
+      "title": "Section B",
+      "instruction": "Write two essays, choosing one topic from each of the following Sections A and B, in about 1000–1200 words each. Word limit, as specified, should be adhered to.",
+      "attempt": 1,
+      "questions": [
+        {
+          "number": 5,
+          "type": "DESCRIPTIVE",
+          "text": "Culture is what we are, civilization is what we have",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Culture and civilization"
+        },
+        {
+          "number": 6,
+          "type": "DESCRIPTIVE",
+          "text": "There can be no social justice without economic prosperity but economic prosperity without social justice is meaningless",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Social justice and prosperity"
+        },
+        {
+          "number": 7,
+          "type": "DESCRIPTIVE",
+          "text": "Patriarchy is the least noticed yet the most significant structure of social inequality",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Patriarchy"
+        },
+        {
+          "number": 8,
+          "type": "DESCRIPTIVE",
+          "text": "Technology as the silent factor in international relations",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Technology and international relations"
+        }
+      ]
+    }
+  ]
+}

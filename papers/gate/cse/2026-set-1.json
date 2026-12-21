@@ -1,0 +1,997 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-cse-2026-set-1",
+  "exam": "GATE",
+  "branch": "CSE",
+  "year": 2026,
+  "set": 1,
+  "title": "GATE 2026 Computer Science and Information Technology, Set 1",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "https://gate2026.iitg.ac.in/QPs-answer-keys.html",
+    "file": "CS1.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "The antonym of the word protagonist is ______.",
+          "options": {
+            "A": "agnostic",
+            "B": "antagonist",
+            "C": "arsonist",
+            "D": "anarchist"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Antonyms"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The figure shows two 4-tile patterns.\n\nEither one or both of the patterns can be used any number of times and in any orientation to construct a new pattern. Which one of the options below cannot be constructed by using only these two 4-tile patterns assuming there are no overlaps among them?",
+          "image": "ga-q2.png",
+          "optionImages": {
+            "A": "ga-q2-a.png",
+            "B": "ga-q2-b.png",
+            "C": "ga-q2-c.png",
+            "D": "ga-q2-d.png"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Patterns"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a knock-out women’s badminton singles tournament where there are no ties. The loser in each game is eliminated from the tournament. Every player plays until she is defeated or remains the last undefeated player. The last undefeated player is declared the winner of the tournament. If there are 64 players in the beginning of the tournament, how many games should be played in total to declare the winner of the tournament?",
+          "options": {
+            "A": "127",
+            "B": "64",
+            "C": "63",
+            "D": "32"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Counting"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "A student needs to enroll for a minimum of 60 credits. A student cannot enroll for more than 70 credits. The credits are divided amongst project and three distinct sets of courses namely, core courses, specialization courses, and elective courses. It is compulsory for a student to enroll for exactly 15 credits of core courses and exactly 20 credits of project. In addition, a student has to enroll for a minimum of 10 credits of specialization courses. The maximum credits of elective courses that a student can enroll for is ______",
+          "options": {
+            "A": "10",
+            "B": "15",
+            "C": "20",
+            "D": "25"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Arithmetic reasoning"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "‘When the teacher is in the room, all students stand silently.’\n\nIf the above statement is true, which one of the following statements is not necessarily true?",
+          "options": {
+            "A": "If any student is not standing silently, then the teacher is not in the room.",
+            "B": "When the teacher is in the room, all students are silent.",
+            "C": "If all students are standing, then the teacher is in the room.",
+            "D": "When the teacher is in the room, all students are standing."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Logical reasoning"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Combinatorics deals with problems involving counting. For example, “How many distinct arrangements of N distinct objects in M spaces on a circle are possible?” is a typical problem in combinatorics. This kind of counting is sometimes used in the modeling of several physical phenomena. Often, in such models, the different combinatorial possibilities are assigned probability values. Assigning probabilities enables the computation of the average values of physical quantities.\n\nConsider the following statements:\nP: Combinatorics is always invoked in the modeling of physical phenomena.\nQ: Modeling some physical phenomena involves assigning probabilities to combinatorial possibilities in order to compute average values of physical quantities.\n\nBased on the passage above, what can be inferred about statements P and Q?",
+          "options": {
+            "A": "P is False and Q is False",
+            "B": "P is False and Q is True",
+            "C": "P is True and Q is False",
+            "D": "P is True and Q is True"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading comprehension"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "In Panel I of the figure below, the front view and top view of a structure are shown. Which one of the 3D structures shown in Panel II possesses the views shown in Panel I?",
+          "image": "ga-q7.png",
+          "options": {
+            "A": "(i)",
+            "B": "(ii)",
+            "C": "(iii)",
+            "D": "(iv)"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Spatial reasoning"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "For positive real numbers $S$ and $K$, the function $H_K(S)$ is defined as: $H_K(S) = \\max(S - K, 0)$. The max function is defined as:\n$$\\max(a, b) = \\begin{cases} a, & \\text{when } a > b \\\\ b, & \\text{when } a \\le b \\end{cases}$$\nThe graph below shows the plot of a function $N(S)$ versus $S$.\n\n$N(S)$ can be expressed as ______.",
+          "image": "ga-q8.png",
+          "options": {
+            "A": "$H_{10}(S) - H_{20}(S)$",
+            "B": "$H_{10}(S) - 2H_{20}(S)$",
+            "C": "$-H_{10}(S) + H_{20}(S)$",
+            "D": "$H_{15}(S) - H_{20}(S)$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Functions and graphs"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "In the 2020 summer Olympics’ Javelin throw finals, Neeraj Chopra exhibited a spectacular performance to win the gold medal. The silver medal was won by Jakub Vadlejch and the bronze medal was won by Vitezlav Vesely. There were six rounds of throws with each athlete having one throw per round. The best of all the throws of each athlete is considered for the medal. Following were the observations about the throws:\ni. The first and second rounds were dominated by Neeraj Chopra with a gold medal performance in his second throw, while the other two athletes did not have any medal winning throws in these rounds.\nii. The throws in the last round by both Jakub Vadlejch and Vitezlav Vesely were fouls and were not considered for scoring.\niii. After four rounds, Vitezlav Vesely was in the second position and could not improve upon his best throw in the succeeding rounds.\niv. In the fourth round, the throw by Jakub Vadlejch was the best in that round.\n\nIn which round did Vitezlav Vesely have his best throw?",
+          "options": {
+            "A": "Third",
+            "B": "Fourth",
+            "C": "Fifth",
+            "D": "Sixth"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical reasoning"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "An unbiased six-faced dice whose faces are marked with numbers 1, 2, 3, 4, 5, and 6 is rolled twice in succession and the number on the top face is recorded each time. The probability that the number appearing in the second roll is an integer multiple of the number appearing in the first roll is ______",
+          "options": {
+            "A": "$\\frac{1}{6}$",
+            "B": "$\\frac{5}{18}$",
+            "C": "$\\frac{7}{18}$",
+            "D": "$\\frac{5}{6}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        }
+      ]
+    },
+    {
+      "title": "Computer Science and Information Technology",
+      "questions": [
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "An urn contains one red ball and one blue ball. At each step, a ball is picked uniformly at random from the urn, and this ball together with another ball of the same color is put back in the urn. The probability that there are equal number of red and blue balls after two steps is",
+          "options": {
+            "A": "$1/4$",
+            "B": "$1/3$",
+            "C": "$1/2$",
+            "D": "$2/3$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider $4 \\times 4$ matrices with their elements from $\\{\\mathbf{0}, \\mathbf{1}\\}$. The number of such matrices with even number of $\\mathbf{1}$s in every row and every column is",
+          "options": {
+            "A": "512",
+            "B": "1025",
+            "C": "1023",
+            "D": "255"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Discrete Mathematics",
+          "topic": "Combinatorics"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "For $n > 1$, the maximum multiplicity of any eigenvalue of an $n \\times n$ matrix with elements from $\\mathbb{R}$ is",
+          "options": {
+            "A": "$n$",
+            "B": "$n - 1$",
+            "C": "$1$",
+            "D": "$n + 1$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Match each addressing mode in List I with a data element or an element of a data structure (in a high-level language) in List II:\n$$\\begin{array}{|l|l|}\\hline \\text{List I} & \\text{List II} \\\\ \\hline \\text{P. Immediate} & \\text{1. Element of an array} \\\\ \\hline \\text{Q. Indirect} & \\text{2. Pointer} \\\\ \\hline \\text{R. Base with index} & \\text{3. Element of a record} \\\\ \\hline \\text{S. Base with offset/displacement} & \\text{4. Constant} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P–4, Q–3, R–1, S–2",
+            "B": "P–4, Q–2, R–1, S–3",
+            "C": "P–1, Q–4, R–3, S–2",
+            "D": "P–2, Q–3, R–1, S–4"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Addressing modes"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a processor P whose instruction set architecture is the load-store architecture. The instruction format is such that the first operand of any instruction is the destination operand.\n\nWhich one of the following sequences of instructions corresponds to the high-level language statement Z = X + Y ?\n\nNote: X, Y, and Z are memory operands. R0, R1, and R2 are registers.",
+          "options": {
+            "A": "```\nADD Z, X, Y\n```",
+            "B": "```\nLOAD R0, X\nADD Z, R0, Y\n```",
+            "C": "```\nADD R0, X, Y\nSTORE Z, R0\n```",
+            "D": "```\nLOAD R0, X\nLOAD R1, Y\nADD R2, R0, R1\nSTORE Z, R2\n```"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Instruction set architecture"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following dependencies among the register operands of different instructions can cause a data hazard in a pipelined processor?",
+          "options": {
+            "A": "Read-after-read",
+            "B": "Read-after-write",
+            "C": "Write-after-read",
+            "D": "Write-after-write"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Pipelining"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following recurrence relations:\n\nFor all $n > 1$,\n$$T_1(n) = 4T_1\\left(\\frac{n}{2}\\right) + T_2(n)$$\n$$T_2(n) = 5T_2\\left(\\frac{n}{4}\\right) + \\Theta(\\log_2 n)$$\nAssume that for all $n \\le 1$, $T_1(n) = 1$ and $T_2(n) = 1$.\n\nWhich one of the following options is correct?",
+          "options": {
+            "A": "$T_1(n) = \\Theta(n^2)$",
+            "B": "$T_1(n) = \\Theta(n^2 \\log_2 n)$",
+            "C": "$T_1(n) = \\Theta(n^{\\log_4 5})$",
+            "D": "$T_1(n) = \\Theta(n^{\\log_4 5} \\log_2 n)$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Algorithms",
+          "topic": "Recurrence relations"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "With respect to a TCP connection between a client and a server, which one of the following statements is true?",
+          "options": {
+            "A": "The client and server use a two-way handshake mechanism before the start of data transmission",
+            "B": "The server cannot initiate closing of the connection before the client initiates closing of the connection",
+            "C": "The TCP connection is half-duplex",
+            "D": "The client and server can initiate closing of the connection at the same time"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Computer Networks",
+          "topic": "TCP"
+        },
+        {
+          "number": 19,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Which of the following statements is/are true with respect to the interaction of a web browser with a web server using HTTP 1.1?",
+          "options": {
+            "A": "HTTP 1.1 facilitates downloading multiple objects of the same webpage over the same TCP connection, if the objects are stored in the same server",
+            "B": "HTTP 1.1 facilitates downloading multiple objects of the same webpage over the same TCP connection, even if they are stored in different servers",
+            "C": "HTTP 1.1 facilitates sending a request for downloading one object without waiting for a previously requested object to be downloaded completely",
+            "D": "HTTP 1.1 facilitates downloading multiple webpages on the same server to be downloaded over a single TCP connection"
+          },
+          "answer": "A,C,D",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Computer Networks",
+          "topic": "HTTP"
+        },
+        {
+          "number": 20,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Let $n > 1$. Consider an $n \\times n$ matrix $M$ with its elements from $\\mathbb{R}$. Let the vector $(0, 1, 0, 0, \\ldots, 0) \\in \\mathbb{R}^n$ be in the null space of $M$.\n\nWhich of the following options is/are always correct?",
+          "options": {
+            "A": "Determinant of $M$ is 1",
+            "B": "Determinant of $M$ is 0",
+            "C": "Rank of $M$ is 1",
+            "D": "There are at least two non-zero vectors in the null space of $M$"
+          },
+          "answer": "B,D",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Linear algebra"
+        },
+        {
+          "number": 21,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider the following Boolean expression of a function $F$ :\n$$F(P, Q) = (\\bar{P} + Q) \\oplus (\\bar{P}Q)$$\nWhich of the following expressions is/are equivalent to $F$ ?",
+          "options": {
+            "A": "$\\overline{P \\oplus Q}$",
+            "B": "$P \\oplus Q$",
+            "C": "$\\bar{P} \\oplus Q$",
+            "D": "$\\bar{P} \\oplus \\bar{Q}$"
+          },
+          "answer": "A,C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Digital Logic",
+          "topic": "Boolean algebra"
+        },
+        {
+          "number": 22,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider the 8-bit signed integers $X$, $Y$ and $Z$ represented using the sign-magnitude form. The binary representations of $X$ and $Y$ are as follows:\n$X$: 10110100\n$Y$: 01001100\n\nWhich of the following operations to compute $Z$ result(s) in an arithmetic overflow?",
+          "options": {
+            "A": "$Z = X + Y$",
+            "B": "$Z = X - Y$",
+            "C": "$Z = -X + Y$",
+            "D": "$Z = -X - Y$"
+          },
+          "answer": "B,C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Digital Logic",
+          "topic": "Number representation"
+        },
+        {
+          "number": 23,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Let $n$ be an odd number greater than 100. Consider a binary minheap with $n$ elements stored in an array $P$ whose index starts from 1.\n\nWhich of the following indices of $P$ do/does NOT correspond to any leaf node of the minheap?",
+          "options": {
+            "A": "$\\frac{n+1}{2}$",
+            "B": "$\\frac{n-1}{2}$",
+            "C": "$\\frac{n-3}{2}$",
+            "D": "$n$"
+          },
+          "answer": "B,C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Programming and Data Structures",
+          "topic": "Heaps"
+        },
+        {
+          "number": 24,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider a hash table $P[0, 1, \\ldots, 10]$ that is initially empty. The hash table is maintained using open addressing with linear probing. The hash function used is $h(x) = (x + 7) \\bmod 11$.\n\nConsider the following sequence of insertions performed on $P$:\n$$1, 13, 22, 15, 11, 24$$\nWhich of the following positions in the hash table is/are empty after these insertions are performed?",
+          "options": {
+            "A": "0",
+            "B": "10",
+            "C": "2",
+            "D": "1"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Programming and Data Structures",
+          "topic": "Hashing"
+        },
+        {
+          "number": 25,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider the following grammar where $S$ is the start symbol, and $a$ and $b$ are terminal symbols.\n$$S \\rightarrow aSbS \\mid bS \\mid \\epsilon$$\nWhich of the following statements is/are true?",
+          "options": {
+            "A": "The grammar is ambiguous",
+            "B": "The string $abb$ has two distinct derivations in this grammar",
+            "C": "The string $abab$ has only one rightmost derivation",
+            "D": "The language generated by the grammar is undecidable"
+          },
+          "answer": "A,B,C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Theory of Computation",
+          "topic": "Context-free grammars"
+        },
+        {
+          "number": 26,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Let $M$ be a nondeterministic finite automaton (NFA) with 6 states over a finite alphabet.\n\nWhich of the following options CANNOT be the number of states in the minimal deterministic finite automaton (DFA) that is equivalent to $M$ ?",
+          "options": {
+            "A": "32",
+            "B": "65",
+            "C": "1",
+            "D": "128"
+          },
+          "answer": "B,D",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Theory of Computation",
+          "topic": "Finite automata"
+        },
+        {
+          "number": 27,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider the following C statements:\n```\nchar *str1 = \"Hello;    /* Statement S1 */\nchar *str2 = \"Hello;\";  /* Statement S2 */\nint *str3 = \"Hello\";    /* Statement S3 */\n```\nWhich of the following options is/are correct?",
+          "options": {
+            "A": "S1 and S2 have syntactic errors",
+            "B": "S2 has a lexical error and S3 has a syntactic error",
+            "C": "S1 has a lexical error and S3 has a semantic error",
+            "D": "S1 has a syntactic error and S3 has a semantic error"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Compiler Design",
+          "topic": "Phases of a compiler"
+        },
+        {
+          "number": 28,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Which of the following statements is/are true?",
+          "options": {
+            "A": "LL(1) parser uses backtracking",
+            "B": "For a grammar to be LL(1), it must be left-recursive",
+            "C": "For a grammar to be LL(1), it must be left-factored",
+            "D": "The LL(1) parsers are more powerful than the SLR parsers"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Compiler Design",
+          "topic": "Parsing"
+        },
+        {
+          "number": 29,
+          "type": "MULTIPLE_CORRECT",
+          "text": "With respect to deadlocks in an operating system, which of the following statements is/are FALSE?",
+          "options": {
+            "A": "Banker’s algorithm is used to prevent deadlocks",
+            "B": "Deadlock formation can be prevented by ensuring that the hold and wait condition is not allowed",
+            "C": "An assignment edge in a resource allocation graph is marked from a process to a resource",
+            "D": "A safe state guarantees that all processes can finish without formation of a deadlock"
+          },
+          "answer": "A,C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Operating Systems",
+          "topic": "Deadlocks"
+        },
+        {
+          "number": 30,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Let $P$, $Q$, $R$ and $S$ be the attributes of a relation in a relational schema. Let $X \\longrightarrow Y$ indicate functional dependency in the context of a relational database, where $X, Y \\subseteq \\{P, Q, R, S\\}$.\n\nWhich of the following options is/are always true?",
+          "options": {
+            "A": "If ( $\\{P, Q\\} \\longrightarrow \\{R\\}$ and $\\{P\\} \\longrightarrow \\{R\\}$ ), then $\\{Q\\} \\longrightarrow \\{R\\}$",
+            "B": "If $\\{P, Q\\} \\longrightarrow \\{R\\}$, then ( $\\{P\\} \\longrightarrow \\{R\\}$ or $\\{Q\\} \\longrightarrow \\{R\\}$ )",
+            "C": "If ( $\\{P\\} \\longrightarrow \\{R\\}$ and $\\{Q\\} \\longrightarrow \\{S\\}$ ), then $\\{P, Q\\} \\longrightarrow \\{R, S\\}$",
+            "D": "If $\\{P\\} \\longrightarrow \\{R\\}$, then $\\{P, Q\\} \\longrightarrow \\{R\\}$"
+          },
+          "answer": "C,D",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Databases",
+          "topic": "Functional dependencies"
+        },
+        {
+          "number": 31,
+          "type": "MULTIPLE_CORRECT",
+          "text": "In the context of relational database normalization, which of the following statements is/are true?",
+          "options": {
+            "A": "It is always possible to obtain a dependency-preserving 3NF decomposition of a relation",
+            "B": "It is always possible to obtain a dependency-preserving 1NF decomposition of a relation",
+            "C": "It is not always possible to obtain a dependency-preserving BCNF decomposition of a relation",
+            "D": "It is not always possible to obtain a dependency-preserving 2NF decomposition of a relation"
+          },
+          "answer": "A,B,C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Databases",
+          "topic": "Normalization"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "Consider the function $f: \\mathbb{R} \\rightarrow \\mathbb{R}$ defined as follows:\n$$f(x) = \\begin{cases} c_1 e^x - c_2 \\log_{\\mathrm{e}}\\left(\\frac{1}{x}\\right), & \\text{if } x > 0 \\\\ 3 & \\text{otherwise} \\end{cases}$$\nwhere $c_1, c_2 \\in \\mathbb{R}$.\n\nIf $f$ is continuous at $x = 0$, then $c_1 + c_2 =$ ______. (answer in integer)",
+          "answer": "3",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Continuity"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "The height of a binary tree is the number of edges in the longest path from the root to a leaf in the tree. The maximum possible height of a full binary tree with 23 nodes is ______. (answer in integer)",
+          "answer": "11",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Programming and Data Structures",
+          "topic": "Binary trees"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "Consider the following program in C:\n```\n#include <stdio.h>\n\nvoid func(int i, int j) {\n  if(i < j) {\n    int i = 0;\n    while (i < 10) {\n      j += 2;\n      i++;\n    }\n  }\n  printf(\"%d\", i);\n}\n\nint main() {\n  int i = 9, j = 10;\n  func(i, j);\n  return 0;\n}\n```\nThe output of the program is ______. (answer in integer)\n\nNote: Assume that the program compiles and runs successfully.",
+          "answer": "9",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Programming and Data Structures",
+          "topic": "Scope of variables"
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "Consider a system consisting of $k$ instances of a resource $R$, being shared by 5 processes. Assume that each process requires a maximum of two instances of resource $R$ and a process can request or release only one instance at a time. Further, a process can request the second instance of the resource only after acquiring the first instance.\n\nThe minimum value of $k$ for the system to be deadlock-free is ______. (answer in integer)",
+          "answer": "6",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Operating Systems",
+          "topic": "Deadlocks"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the real valued variables $X$, $Y$ and $Z$ represented using the IEEE 754 single-precision floating-point format. The binary representations of $X$ and $Y$ in hexadecimal notation are as follows:\n$X$: 35C00000\n$Y$: 34A00000\n\nLet $Z = X + Y$.\n\nWhich one of the following is the binary representation of $Z$, in hexadecimal notation?",
+          "options": {
+            "A": "35C80000",
+            "B": "35CC0000",
+            "C": "35E80000",
+            "D": "35EC0000"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Logic",
+          "topic": "Floating-point representation"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a 2-bit saturating up/down counter that performs the saturating up count when the input $P$ is 0, and the saturating down count when $P$ is 1. The Next State table of the counter is as shown. The counter is built as a synchronous sequential circuit using D flip-flops.\n$$\\begin{array}{|c|cc|cc|}\\hline \\text{Input} & \\text{Current} & \\text{State} & \\text{Next} & \\text{State} \\\\ \\hline P & Q_1 & Q_0 & Q_1^+ & Q_0^+ \\\\ \\hline 0 & 0 & 0 & 0 & 1 \\\\ \\hline 0 & 0 & 1 & 1 & 0 \\\\ \\hline 0 & 1 & 0 & 1 & 1 \\\\ \\hline 0 & 1 & 1 & 1 & 1 \\\\ \\hline 1 & 0 & 0 & 0 & 0 \\\\ \\hline 1 & 0 & 1 & 0 & 0 \\\\ \\hline 1 & 1 & 0 & 0 & 1 \\\\ \\hline 1 & 1 & 1 & 1 & 0 \\\\ \\hline \\end{array}$$\nWhich one of the following options corresponds to the expressions for the inputs of the D flip-flops, $D_1$ and $D_0$?",
+          "options": {
+            "A": "$D_1 = P Q_1 + \\bar{P} Q_0 + Q_1 Q_0$\n$D_0 = P Q_0 + \\bar{P} Q_1 + Q_1 \\overline{Q_0}$",
+            "B": "$D_1 = \\bar{P} Q_1 + \\bar{P} Q_0 + Q_1 Q_0$\n$D_0 = \\bar{P} \\overline{Q_0} + \\bar{P} Q_1 + Q_1 \\overline{Q_0}$",
+            "C": "$D_1 = \\bar{P} \\overline{Q_1} + \\bar{P} Q_0 + Q_1 Q_0$\n$D_0 = \\bar{P} Q_0 + \\bar{P} Q_1 + Q_1 \\overline{Q_0}$",
+            "D": "$D_1 = P \\overline{Q_1} + \\bar{P} Q_0 + Q_1 Q_0$\n$D_0 = P \\overline{Q_0} + \\bar{P} Q_1 + Q_1 \\overline{Q_0}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Logic",
+          "topic": "Sequential circuits"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "The size of the physical address space of a processor is $2^{32}$ bytes. The capacity of a cache memory unit is $2^{23}$ bytes. The cache block size is 128 bytes. The cache memory unit can be built as a direct mapped cache or as a $K$-way set-associative cache, where $K = 2^L$ and $L \\in \\{1, 2, 3\\}$. Let the length of the TAG field be $M$ bits for the direct mapped cache, and $N$ bits for the set-associative cache.\n\nWhich one of the following options is true?",
+          "options": {
+            "A": "$N = M + L$",
+            "B": "$N = M - L$",
+            "C": "$N = M + K$",
+            "D": "$N = M - K$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Cache memory"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following code snippet in C language that computes the number of nodes in a non-empty singly linked list pointed to by the pointer variable head.\n```\nstruct node{\n  int elt;\n  struct node *next;\n};\n\nint getListSize (struct node *head)\n{\n  if( E1 ) return 1;\n  return E2;\n}\n```\nWhich one of the following options gives the correct replacements for the expressions E1 and E2?",
+          "options": {
+            "A": "```\nE1: head == NULL\nE2: 1 + getListSize(head)\n```",
+            "B": "```\nE1: head->next == NULL\nE2: 1 + getListSize(head->next)\n```",
+            "C": "```\nE1: head == NULL\nE2: 1 + getListSize(head->next)\n```",
+            "D": "```\nE1: head->next == NULL\nE2: 1 + getListSize(head)\n```"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Programming and Data Structures",
+          "topic": "Linked lists"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $P$ be the set of all integers from 1 to 15. Consider any order of insertion of the elements of $P$ into a binary search tree that creates a complete binary tree.\n\nWhich one of the following elements can NEVER be the third element that is inserted?",
+          "options": {
+            "A": "4",
+            "B": "2",
+            "C": "10",
+            "D": "5"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Programming and Data Structures",
+          "topic": "Binary search trees"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $G(V, E)$ be an undirected, edge-weighted graph with integer weights. The weight of a path is the sum of the weights of the edges in that path. The length of a path is the number of edges in that path.\n\nLet $s \\in V$ be a vertex in $G$. For every $u \\in V$ and for every $k \\ge 0$, let $d_k(u)$ denote the weight of a shortest path (in terms of weight) from $s$ to $u$ of length at most $k$. If there is no path from $s$ to $u$ of length at most $k$, then $d_k(u) = \\infty$.\n\nConsider the statements:\nS1: For every $k \\ge 0$ and $u \\in V$, $d_{k+1}(u) \\le d_k(u)$.\nS2: For every $(u, v) \\in E$, if $(u, v)$ is part of a shortest path (in terms of weight) from $s$ to $v$, then for every $k \\ge 0$, $d_k(u) \\le d_k(v)$.\n\nWhich one of the following options is correct?",
+          "options": {
+            "A": "Only S1 is true",
+            "B": "Only S2 is true",
+            "C": "Both S1 and S2 are true",
+            "D": "Neither S1 nor S2 is true"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Algorithms",
+          "topic": "Shortest paths"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the control flow graph shown in the figure.\n\nWhich one of the following options correctly lists the set of redundant expressions (common subexpressions) in the basic blocks B4 and B5?\n\nNote: All the variables are integers.",
+          "image": "q42.png",
+          "options": {
+            "A": "B4: $\\{ b + i \\}$\nB5: $\\{ c + m \\}$",
+            "B": "B4: $\\{ g * k \\}$\nB5: $\\{ c + m \\}$",
+            "C": "B4: $\\{ g * k,\\ b + i \\}$\nB5: $\\{\\ \\}$",
+            "D": "B4: $\\{ g * k \\}$\nB5: $\\{\\ \\}$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Compiler Design",
+          "topic": "Code optimization"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a relational database schema with two relations $R(P, Q)$ and $S(X, Y)$.\n\nLet $E = \\{\\langle u \\rangle \\mid \\exists v\\, \\exists w\\, \\langle u, v \\rangle \\in R \\wedge \\langle v, w \\rangle \\in S\\}$ be a tuple relational calculus expression.\n\nWhich one of the following relational algebraic expressions is equivalent to $E$ ?",
+          "options": {
+            "A": "$\\Pi_P(R \\bowtie_{R.P=S.X} S)$",
+            "B": "$\\Pi_P(S \\bowtie_{S.X=R.Q} R)$",
+            "C": "$\\Pi_P(R \\bowtie_{R.P=S.Y} S)$",
+            "D": "$\\Pi_P(S \\bowtie_{S.Y=R.Q} R)$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Databases",
+          "topic": "Relational algebra and calculus"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "A TCP sender successfully establishes a connection with a TCP receiver and starts the transmission of segments. The TCP congestion control mechanism’s slow-start threshold is set to 10000 segments. Assume that the round-trip time is fixed at 1 millisecond. Assume that the sender always has data to send, the segments are numbered from 1, and no segment is lost. Let $t$ denote the time (in milliseconds) at which the transmission of segment number 2000 starts.\n\nWhich one of the following options is correct?",
+          "options": {
+            "A": "$9 \\le t < 10$",
+            "B": "$10 \\le t < 11$",
+            "C": "$11 \\le t < 12$",
+            "D": "$12 \\le t < 13$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Computer Networks",
+          "topic": "TCP congestion control"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the implementation of sliding window protocol over a lossless link, with a window size of $W$ frames, where each frame is of size 1000 bits (including header). The bandwidth of the link is 100 kbps (1k = $10^3$) and the one-way propagation delay is 100 milliseconds. Assume that processing times at the sender and receiver are zero and the transmission time of acknowledgements is also zero. Which one of the following options gives the minimum size of $W$ (in number of frames) required to achieve 100% link utilization?",
+          "options": {
+            "A": "10",
+            "B": "21",
+            "C": "20",
+            "D": "11"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Computer Networks",
+          "topic": "Sliding window protocol"
+        },
+        {
+          "number": 46,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Let $f: \\mathbb{R} \\rightarrow \\mathbb{R}$ be defined as follows:\n$$f(x) = \\left(\\frac{|x|}{2} - x\\right)\\left(x - \\frac{|x|}{2}\\right)$$\nWhich of the following statements is/are true?",
+          "options": {
+            "A": "$f$ has a local maximum",
+            "B": "$f$ has a local minimum",
+            "C": "$f'$ is continuous over $\\mathbb{R}$",
+            "D": "$f'$ is not differentiable over $\\mathbb{R}$"
+          },
+          "answer": "A,C,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Maxima and minima"
+        },
+        {
+          "number": 47,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Let $G(V, E)$ be a simple, undirected graph. A vertex cover of $G$ is a subset $V' \\subseteq V$ such that for every $(u, v) \\in E$, $u \\in V'$ or $v \\in V'$. Let the size of the smallest vertex cover in $G$ be $k$. Let $S$ be any vertex cover of size $k$.\n\nFor a vertex $v \\in V$, which of the following constraints will always ensure that $v \\in S$ ?",
+          "options": {
+            "A": "The degree of $v$ is at least $k + 1$",
+            "B": "The vertex $v$ is on a path of length $k + 1$",
+            "C": "The vertex $v$ is on a cycle of length $k + 1$",
+            "D": "The vertex $v$ is a part of a clique of size $k$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Discrete Mathematics",
+          "topic": "Graph theory"
+        },
+        {
+          "number": 48,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider a Boolean function $F$ with the following minterm expression:\n$$F(P, Q, R, S) = \\sum m\\,(1, 2, 3, 4, 5, 7, 10, 12, 13, 14)$$\nWhich of the following options is/are the minimal sum-of-products expression(s) of $F$ ?",
+          "options": {
+            "A": "$\\bar{P}S + Q\\bar{R} + \\bar{P}\\bar{Q}R + \\bar{Q}R\\bar{S}$",
+            "B": "$\\bar{P}S + Q\\bar{R} + \\bar{P}\\bar{Q}R + PR\\bar{S}$",
+            "C": "$\\bar{P}S + Q\\bar{R} + PQ\\bar{S} + PR\\bar{S}$",
+            "D": "$\\bar{P}S + Q\\bar{R} + PQ\\bar{S} + \\bar{Q}R\\bar{S}$"
+          },
+          "answer": "B,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Digital Logic",
+          "topic": "Minimization of Boolean functions"
+        },
+        {
+          "number": 49,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Let $G(V, E)$ be a simple, undirected, edge-weighted graph with unique edge weights.\n\nWhich of the following statements about the minimum spanning trees (MST) of $G$ is/are true?",
+          "options": {
+            "A": "In every cycle $C$ of $G$, the edge with the largest weight in $C$ is not in any MST",
+            "B": "In every cycle $C$ of $G$, the edge with the smallest weight in $C$ is in every MST",
+            "C": "For every vertex $v \\in V$, the edge with the largest weight incident on $v$ is not in any MST",
+            "D": "For every vertex $v \\in V$, the edge with the smallest weight incident on $v$ is in every MST"
+          },
+          "answer": "A,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Algorithms",
+          "topic": "Minimum spanning trees"
+        },
+        {
+          "number": 50,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider the following pseudocode for depth-first search (DFS) algorithm which takes a directed graph $G(V, E)$ as input, where $d[v]$ and $f[v]$ are the discovery time and finishing time, respectively, of the vertex $v \\in V$.\n```\nDFS(G):\n  unmark all v ∈ V\n  t ← 0\n  for each v ∈ V\n    if v is unmarked\n      t ← Explore(G, v, t)\n    end if\n  end for\n```\n```\nExplore(G, v, t):\n  mark v\n  t ← t + 1\n  d[v] ← t\n  for each (v, w) ∈ E\n    if w is unmarked\n      t ← Explore(G, w, t)\n    end if\n  end for\n  t ← t + 1\n  f[v] ← t\n  return t\n```\nSuppose that the input directed graph $G(V, E)$ is a directed acyclic graph (DAG).\n\nFor an edge $(u, v) \\in E$, which of the following options will NEVER be correct?",
+          "options": {
+            "A": "$d[u] < d[v] < f[v] < f[u]$",
+            "B": "$d[v] < d[u] < f[u] < f[v]$",
+            "C": "$d[v] < f[v] < d[u] < f[u]$",
+            "D": "$d[u] < d[v] < f[u] < f[v]$"
+          },
+          "answer": "B,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Algorithms",
+          "topic": "Depth-first search"
+        },
+        {
+          "number": 51,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Let $L_1$ and $L_2$ be two languages over a finite alphabet, such that $L_1 \\cap L_2$ and $L_2$ are regular languages.\n\nWhich of the following statements is/are always true?",
+          "options": {
+            "A": "$L_1$ is regular",
+            "B": "$L_1 \\cup L_2$ is regular",
+            "C": "$\\overline{L_2}$ is context-free",
+            "D": "$L_1$ is context-free"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Computation",
+          "topic": "Regular languages"
+        },
+        {
+          "number": 52,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider the following context-free grammar $G$.\n$S \\rightarrow abaABAbba$\n$A \\rightarrow aaBBAb \\mid bBabaa$\n$B \\rightarrow aBb \\mid ab$\n\nIn the above grammar, $S$ is the start symbol, $a$ and $b$ are terminal symbols, and $A$ and $B$ are non-terminal symbols.\n\nLet $L(G)$ be the language generated by the grammar $G$. For a string $s \\in L(G)$, let $n_1(s)$ be the number of $a$’s in $s$ and $n_2(s)$ be the number of $b$’s in $s$.\n\nWhich of the following statements is/are true?",
+          "options": {
+            "A": "There is a string $s \\in L(G)$ such that $n_1(s) < n_2(s)$",
+            "B": "For every string $s \\in L(G)$, $n_1(s) \\ge n_2(s)$",
+            "C": "There is a string $s \\in L(G)$ such that $n_1(s) > 2n_2(s)$",
+            "D": "For every string $s \\in L(G)$, $n_1(s) \\le 2n_2(s)$"
+          },
+          "answer": "B,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Computation",
+          "topic": "Context-free grammars"
+        },
+        {
+          "number": 53,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider the following two syntax-directed definitions SDD1 and SDD2 for type declarations.\nSDD1\n$$\\begin{array}{|l|l|}\\hline \\text{Grammar (G1)} & \\text{Semantic Rules} \\\\ \\hline D \\rightarrow T\\ V & \\begin{array}{l}D.\\mathit{type} = T.\\mathit{type} \\\\ V.\\mathit{type} = T.\\mathit{type}\\end{array} \\\\ \\hline T \\rightarrow \\mathit{int} & T.\\mathit{type} = \\mathit{int} \\\\ \\hline T \\rightarrow \\mathit{float} & T.\\mathit{type} = \\mathit{float} \\\\ \\hline V \\rightarrow V_1\\ \\mathit{id} & \\begin{array}{l}V_1.\\mathit{type} = V.\\mathit{type} \\\\ \\mathit{put}(\\mathit{id}.\\mathit{entry}, V.\\mathit{type})\\end{array} \\\\ \\hline V \\rightarrow \\mathit{id} & \\mathit{put}(\\mathit{id}.\\mathit{entry}, V.\\mathit{type}) \\\\ \\hline \\end{array}$$\nSDD2\n$$\\begin{array}{|l|l|}\\hline \\text{Grammar (G2)} & \\text{Semantic Rules} \\\\ \\hline D \\rightarrow D_1\\ \\mathit{id} & \\begin{array}{l}D.\\mathit{type} = D_1.\\mathit{type} \\\\ \\mathit{put}(\\mathit{id}.\\mathit{entry}, D_1.\\mathit{type})\\end{array} \\\\ \\hline D \\rightarrow T\\ \\mathit{id} & \\begin{array}{l}D.\\mathit{type} = T.\\mathit{type} \\\\ \\mathit{put}(\\mathit{id}.\\mathit{entry}, T.\\mathit{type})\\end{array} \\\\ \\hline T \\rightarrow \\mathit{int} & T.\\mathit{type} = \\mathit{int} \\\\ \\hline T \\rightarrow \\mathit{float} & T.\\mathit{type} = \\mathit{float} \\\\ \\hline \\end{array}$$\n$D$ is the start symbol, and $\\mathit{int}$, $\\mathit{float}$ and $\\mathit{id}$ are the three terminals. The non-terminal $V_1$ is the same as $V$ and the non-terminal $D_1$ is the same as $D$. Here, the subscript is used to differentiate the grammar symbols on the two sides of a production. The function $\\mathit{put}$ updates the symbol table with the type information for an identifier.\n\nLet P and Q be the languages specified by grammars G1 and G2, respectively.\n\nWhich of the following statements is/are true?",
+          "options": {
+            "A": "The languages P and Q are the same",
+            "B": "SDD2 is S-attributed and contains only synthesized attributes",
+            "C": "SDD1 is L-attributed and contains only inherited attributes",
+            "D": "The specifications of SDD1 and SDD2 are such that the same entries get added to the symbol table"
+          },
+          "answer": "A,B,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Compiler Design",
+          "topic": "Syntax-directed definitions"
+        },
+        {
+          "number": 54,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider a system that has a cache memory unit and a memory management unit (MMU). The address input to the cache memory is a physical address. The MMU has a translation lookaside buffer (TLB). Assume that when a page is evicted from the main memory, the corresponding blocks in the cache are marked as invalid.\n\nFor a given memory reference, which of the following sequences of events can NEVER happen?",
+          "options": {
+            "A": "TLB miss, Page table hit, Cache hit",
+            "B": "TLB hit, Page table miss, Cache hit",
+            "C": "TLB miss, Page table miss, Cache hit",
+            "D": "TLB miss, Page table miss, Cache miss"
+          },
+          "answer": "B,C",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Operating Systems",
+          "topic": "Virtual memory"
+        },
+        {
+          "number": 55,
+          "type": "MULTIPLE_CORRECT",
+          "text": "An undirected, unweighted, simple graph $G(V, E)$ is said to be 2-colorable if there exists a function $c: V \\rightarrow \\{0, 1\\}$ such that for every $(u, v) \\in E$, $c(u) \\ne c(v)$.\n\nWhich of the following statements about 2-colorable graphs is/are true?",
+          "options": {
+            "A": "If $G$ is 2-colorable, then $G$ may contain cycles of odd length",
+            "B": "If $G$ is 2-colorable, then $G$ may contain cycles of even length",
+            "C": "An optimal algorithm for testing whether $G$ is 2-colorable runs in time $\\Theta(|V| + |E|)$, if $G$ is represented as an adjacency list",
+            "D": "An optimal algorithm for testing whether $G$ is 2-colorable runs in time $\\Theta(|E| \\log |V|)$, if $G$ is represented as an adjacency list"
+          },
+          "answer": "B,C",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Algorithms",
+          "topic": "Graph colouring"
+        },
+        {
+          "number": 56,
+          "type": "MULTIPLE_CORRECT",
+          "text": "An ISP having an address block 202.16.0.0/15 assigns a block of 6000 IP addresses to a client, using the classless internet domain routing (CIDR) super-netting approach. Which of the following address blocks can be assigned by the ISP?",
+          "options": {
+            "A": "202.16.0.0/19",
+            "B": "202.17.64.0/19",
+            "C": "202.16.32.0/19",
+            "D": "202.17.24.0/19"
+          },
+          "answer": "A,B,C",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Networks",
+          "topic": "IP addressing"
+        },
+        {
+          "number": 57,
+          "type": "NUMERIC",
+          "text": "Let $G$ be an undirected graph, which is a path on 8 vertices. The number of matchings in $G$ is ______. (answer in integer)",
+          "answer": "34",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Discrete Mathematics",
+          "topic": "Graph theory"
+        },
+        {
+          "number": 58,
+          "type": "NUMERIC",
+          "text": "Let $X$ be a random variable which takes values in the set {1, 2, 3, 4, 5, 6, 7, 8}. Further, $\\Pr(X = 1) = \\Pr(X = 2) = \\Pr(X = 5) = \\Pr(X = 7) = \\frac{1}{6}$ and $\\Pr(X = 3) = \\Pr(X = 4) = \\Pr(X = 6) = \\Pr(X = 8) = \\frac{1}{12}$.\n\nThe expected value of $X$, denoted by $E[X]$, is equal to ______. (rounded off to two decimal places)",
+          "answer": "4.24,4.26",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Random variables"
+        },
+        {
+          "number": 59,
+          "type": "NUMERIC",
+          "text": "Consider a hard disk with a rotational speed of 15000 rpm. The time to move the read/write head from a track to its adjacent track is 1 millisecond. Initially, the head is on track 0. The number of sectors per track is 400. The sector size is 1024 bytes. It is necessary to transfer data from 10 randomly located sectors in each of the following tracks in the order: 5, 12 and 7.\n\nThe total time for the data transfer (in milliseconds) from the hard disk is ______. (rounded off to one decimal place)",
+          "answer": "77.3",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Operating Systems",
+          "topic": "Disk access time"
+        },
+        {
+          "number": 60,
+          "type": "NUMERIC",
+          "text": "The EX stage of a pipelined processor performs the memory read operations for LOAD instructions, and the operations for the arithmetic and logic instructions. Let $t_{EX}$ denote the time taken by the EX stage to perform the operation for an instruction. For each instruction type, the values of $t_{EX}$ and $M$ (the number of instructions of that type in a sequence of 100 instructions for a program P), are given in the table below.\n\nThe duration of the pipeline clock cycle is 1 nanosecond. Assume that the latch time for the interstage buffers in the pipeline is negligible.\n$$\\begin{array}{|l|c|c|}\\hline \\text{Instruction} & t_{EX} \\text{ in nanoseconds} & M \\\\ \\hline \\text{LOAD} & 1.8 & 15 \\\\ \\hline \\text{IMUL} & 1.5 & 10 \\\\ \\hline \\text{IDIV} & 2.5 & 5 \\\\ \\hline \\text{FADD} & 1.7 & 10 \\\\ \\hline \\text{FSUB} & 1.7 & 5 \\\\ \\hline \\text{FMUL} & 2.8 & 15 \\\\ \\hline \\text{FDIV} & 3.2 & 5 \\\\ \\hline \\text{All other instructions} & \\text{Less than } 1.0 & 35 \\\\ \\hline \\end{array}$$\nWhen program P is executed, the number of clock cycles for which the pipeline is stalled due to structural hazards in the EX stage is ______. (answer in integer)",
+          "answer": "95",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Pipelining"
+        },
+        {
+          "number": 61,
+          "type": "NUMERIC",
+          "text": "Consider the recursive functions represented by the following code segment:\n```\nint bar(int n){\n     if (n == 1) return 0;\n     else return 1 + bar(n/2);\n}\n\nint foo(int n){\n     if (n == 1) return 1;\n     else return 1 + foo(bar(n));\n}\n```\nThe smallest positive integer n for which foo(n) returns 5 is ______. (answer in integer)\n\nNote: Ignore syntax errors (if any) in the function.",
+          "answer": "65536",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Programming and Data Structures",
+          "topic": "Recursion"
+        },
+        {
+          "number": 62,
+          "type": "NUMERIC",
+          "text": "The following sequence corresponds to the preorder traversal of a binary search tree $T$:\n50, 25, 13, 40, 30, 47, 75, 60, 70, 80, 77\n\nThe position of the element 60 in the postorder traversal of $T$ is ______. (answer in integer)\n\nNote: The position begins with 1.",
+          "answer": "7",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Programming and Data Structures",
+          "topic": "Tree traversals"
+        },
+        {
+          "number": 63,
+          "type": "NUMERIC",
+          "text": "Consider the following program snippet. Assume that the program compiles and runs successfully. Further, assume that the fork() system call is always successful in creating a process.\n```\nint main () {\n   int i;\n   for (i = 0; i < 3; i++){\n      if (fork() == 0){\n        continue;\n      }\n      break;\n   }\n   printf(\"Hello!\");\n   return 0;\n}\n```\nThe total number of times that the printf statement gets executed is ______. (answer in integer)",
+          "answer": "4",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Operating Systems",
+          "topic": "Process creation"
+        },
+        {
+          "number": 64,
+          "type": "NUMERIC",
+          "text": "Consider a CPU that has to execute two types of processes. The first type, Actuators (A), requires a CPU burst of 6 seconds. The second type, Controllers (C), requires a CPU burst of 8 seconds. A new process of type A arrives at time $t$ = 10, 20, 30, 40, and 50 (in seconds). Similarly, a new process of type C arrives at time $t$ = 11, 22, 33, 44, and 55 (in seconds). The CPU scheduling policy is First Come First Serve (FCFS). The first process of type A starts running at $t = 10$ seconds. The average waiting time (in seconds) for the 10 processes is ______. (rounded off to one decimal place)",
+          "answer": "9.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Operating Systems",
+          "topic": "CPU scheduling"
+        },
+        {
+          "number": 65,
+          "type": "NUMERIC",
+          "text": "Consider a relational database schema with a relation $R(A, B, C, D)$. If $\\{A, B\\}$ and $\\{A, C\\}$ are the only two candidate keys of the relation $R$, then the number of superkeys of relation $R$ is ______. (answer in integer)",
+          "answer": "6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Databases",
+          "topic": "Keys"
+        }
+      ]
+    }
+  ]
+}

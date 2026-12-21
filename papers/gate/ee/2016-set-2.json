@@ -1,0 +1,927 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ee-2016-set-2",
+  "exam": "GATE",
+  "branch": "EE",
+  "year": 2016,
+  "set": 2,
+  "title": "GATE 2016 Electrical Engineering, Set 2",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "EE2016.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "The chairman requested the aggrieved shareholders to ______ him.",
+          "options": {
+            "A": "bare with",
+            "B": "bore with",
+            "C": "bear with",
+            "D": "bare"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Word Choice"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Identify the correct spelling out of the given options:",
+          "options": {
+            "A": "Managable",
+            "B": "Manageable",
+            "C": "Mangaeble",
+            "D": "Managible"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Spelling"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Pick the odd one out in the following:\n\n13, 23, 33, 43, 53",
+          "options": {
+            "A": "23",
+            "B": "33",
+            "C": "43",
+            "D": "53"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Odd One Out"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "R2D2 is a robot. R2D2 can repair aeroplanes. No other robot can repair aeroplanes.\n\nWhich of the following can be logically inferred from the above statements?",
+          "options": {
+            "A": "R2D2 is a robot which can only repair aeroplanes.",
+            "B": "R2D2 is the only robot which can repair aeroplanes.",
+            "C": "R2D2 is a robot which can repair only aeroplanes.",
+            "D": "Only R2D2 is a robot."
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Logical Inference"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "If $|9y - 6| = 3$, then $y^2 - 4y/3$ is ______.",
+          "options": {
+            "A": "0",
+            "B": "$+1/3$",
+            "C": "$-1/3$",
+            "D": "undefined"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Algebra"
+        },
+        {
+          "number": 6,
+          "type": "NUMERIC",
+          "text": "The following graph represents the installed capacity for cement production (in tonnes) and the actual production (in tonnes) of nine cement plants of a cement company. Capacity utilization of a plant is defined as ratio of actual production of cement to installed capacity. A plant with installed capacity of at least 200 tonnes is called a large plant and a plant with lesser capacity is called a small plant. The difference between total production of large plants and small plants, in tonnes is ______.",
+          "image": "ga-q6.png",
+          "answer": "120.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "General Aptitude",
+          "topic": "Data Interpretation"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "A poll of students appearing for masters in engineering indicated that 60 % of the students believed that mechanical engineering is a profession unsuitable for women. A research study on women with masters or higher degrees in mechanical engineering found that 99 % of such women were successful in their professions.\n\nWhich of the following can be logically inferred from the above paragraph?",
+          "options": {
+            "A": "Many students have misconceptions regarding various engineering disciplines.",
+            "B": "Men with advanced degrees in mechanical engineering believe women are well suited to be mechanical engineers.",
+            "C": "Mechanical engineering is a profession well suited for women with masters or higher degrees in mechanical engineering.",
+            "D": "The number of women pursuing higher degrees in mechanical engineering is small."
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical Inference"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Sourya committee had proposed the establishment of Sourya Institutes of Technology (SITs) in line with Indian Institutes of Technology (IITs) to cater to the technological and industrial needs of a developing country.\n\nWhich of the following can be logically inferred from the above sentence?\n\nBased on the proposal,\n(i) In the initial years, SIT students will get degrees from IIT.\n(ii) SITs will have a distinct national objective.\n(iii) SIT like institutions can only be established in consultation with IIT.\n(iv) SITs will serve technological needs of a developing country.",
+          "options": {
+            "A": "(iii) and (iv) only.",
+            "B": "(i) and (iv) only.",
+            "C": "(ii) and (iv) only.",
+            "D": "(ii) and (iii) only."
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical Inference"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Shaquille O’ Neal is a 60% career free throw shooter, meaning that he successfully makes 60 free throws out of 100 attempts on average. What is the probability that he will successfully make $\\underline{\\text{exactly}}$ 6 free throws in 10 attempts?",
+          "options": {
+            "A": "0.2508",
+            "B": "0.2816",
+            "C": "0.2934",
+            "D": "0.6000"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        },
+        {
+          "number": 10,
+          "type": "NUMERIC",
+          "text": "The numeral in the units position of $211^{870} + 146^{127} \\times 3^{424}$ is ______.",
+          "answer": "7.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "General Aptitude",
+          "topic": "Unit Digit"
+        }
+      ]
+    },
+    {
+      "title": "Electrical Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "The output expression for the Karnaugh map shown below is\n\n$$\\begin{array}{|c|c|c|c|c|}\\hline A \\backslash BC & 00 & 01 & 11 & 10 \\\\ \\hline 0 & 1 & 0 & 0 & 1 \\\\ \\hline 1 & 1 & 1 & 1 & 1 \\\\ \\hline\\end{array}$$",
+          "options": {
+            "A": "$A + \\bar{B}$",
+            "B": "$A + \\bar{C}$",
+            "C": "$\\bar{A} + \\bar{C}$",
+            "D": "$\\bar{A} + C$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Karnaugh Map"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The circuit shown below is an example of a",
+          "image": "q2.png",
+          "options": {
+            "A": "low pass filter.",
+            "B": "band pass filter.",
+            "C": "high pass filter.",
+            "D": "notch filter."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Active Filters"
+        },
+        {
+          "number": 3,
+          "type": "NUMERIC",
+          "text": "The following figure shows the connection of an ideal transformer with primary to secondary turns ratio of 1:100. The applied primary voltage is 100 V (rms), 50 Hz, AC. The rms value of the current $I$, in ampere, is ______.",
+          "image": "q3.png",
+          "answer": "9.5,10.5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Ideal Transformer"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a causal LTI system characterized by differential equation $\\frac{dy(t)}{dt} + \\frac{1}{6}y(t) = 3x(t)$. The response of the system to the input $x(t) = 3e^{-\\frac{t}{3}}u(t)$, where $u(t)$ denotes the unit step function, is",
+          "options": {
+            "A": "$9e^{-\\frac{t}{3}}u(t)$.",
+            "B": "$9e^{-\\frac{t}{6}}u(t)$.",
+            "C": "$9e^{-\\frac{t}{3}}u(t) - 6e^{-\\frac{t}{6}}u(t)$.",
+            "D": "$54e^{-\\frac{t}{6}}u(t) - 54e^{-\\frac{t}{3}}u(t)$."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Signals and Systems",
+          "topic": "LTI Systems"
+        },
+        {
+          "number": 5,
+          "type": "NUMERIC",
+          "text": "Suppose the maximum frequency in a band-limited signal $x(t)$ is 5 kHz. Then, the maximum frequency in $x(t)\\cos(2000\\pi t)$, in kHz, is ______.",
+          "answer": "6.0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Signals and Systems",
+          "topic": "Modulation"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the function $f(z) = z + z^*$ where $z$ is a complex variable and $z^*$ denotes its complex conjugate. Which one of the following is TRUE?",
+          "options": {
+            "A": "$f(z)$ is both continuous and analytic",
+            "B": "$f(z)$ is continuous but not analytic",
+            "C": "$f(z)$ is not continuous but is analytic",
+            "D": "$f(z)$ is neither continuous nor analytic"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Functions"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "A $3 \\times 3$ matrix $P$ is such that, $P^3 = P$. Then the eigenvalues of $P$ are",
+          "options": {
+            "A": "$1, 1, -1$",
+            "B": "$1, 0.5 + j0.866, 0.5 - j0.866$",
+            "C": "$1, -0.5 + j0.866, -0.5 - j0.866$",
+            "D": "$0, 1, -1$"
+          },
+          "answer": "A",
+          "alsoAccepted": [
+            "D"
+          ],
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues",
+          "note": "Official key: A;D."
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "The solution of the differential equation, for $t > 0$, $y''(t) + 2y'(t) + y(t) = 0$ with initial conditions $y(0) = 0$ and $y'(0) = 1$, is ($u(t)$ denotes the unit step function),",
+          "options": {
+            "A": "$te^{-t}u(t)$",
+            "B": "$(e^{-t} - te^{-t})u(t)$",
+            "C": "$(-e^{-t} + te^{-t})u(t)$",
+            "D": "$e^{-t}u(t)$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of the line integral\n\n$$\\int_C (2xy^2\\,dx + 2x^2y\\,dy + dz)$$\n\nalong a path joining the origin (0, 0, 0) and the point (1, 1, 1) is",
+          "options": {
+            "A": "0",
+            "B": "2",
+            "C": "4",
+            "D": "6"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Line Integrals"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $f(x)$ be a real, periodic function satisfying $f(-x) = -f(x)$. The general form of its Fourier series representation would be",
+          "options": {
+            "A": "$f(x) = a_0 + \\sum_{k=1}^{\\infty} a_k \\cos(kx)$",
+            "B": "$f(x) = \\sum_{k=1}^{\\infty} b_k \\sin(kx)$",
+            "C": "$f(x) = a_0 + \\sum_{k=1}^{\\infty} a_{2k} \\cos(kx)$",
+            "D": "$f(x) = \\sum_{k=0}^{\\infty} a_{2k+1} \\sin(2k+1)x$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Fourier Series"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "A resistance and a coil are connected in series and supplied from a single phase, 100 V, 50 Hz ac source as shown in the figure below. The rms values of plausible voltages across the resistance ($V_R$) and coil ($V_C$) respectively, in volts, are",
+          "image": "q11.png",
+          "options": {
+            "A": "65, 35",
+            "B": "50, 50",
+            "C": "60, 90",
+            "D": "60, 80"
+          },
+          "answer": null,
+          "cancelled": true,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "AC Circuits",
+          "note": "Official key: MTA (marks to all)."
+        },
+        {
+          "number": 12,
+          "type": "NUMERIC",
+          "text": "The voltage (V) and current (A) across a load are as follows.\n$v(t) = 100 \\sin(\\omega t)$,\n$i(t) = 10 \\sin(\\omega t - 60^\\circ) + 2 \\sin(3\\omega t) + 5 \\sin(5\\omega t)$.\nThe average power consumed by the load, in W, is ______.",
+          "answer": "249.0,251.0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Average Power"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "A power system with two generators is shown in the figure below. The system (generators, buses and transmission lines) is protected by six overcurrent relays $R_1$ to $R_6$. Assuming a mix of directional and nondirectional relays at appropriate locations, the remote backup relays for $R_4$ are",
+          "image": "q13.png",
+          "options": {
+            "A": "$R_1, R_2$",
+            "B": "$R_2, R_6$",
+            "C": "$R_2, R_5$",
+            "D": "$R_1, R_6$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Systems",
+          "topic": "Overcurrent Protection"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "A power system has 100 buses including 10 generator buses. For the load flow analysis using Newton-Raphson method in polar coordinates, the size of the Jacobian is",
+          "options": {
+            "A": "189 x 189",
+            "B": "100 x 100",
+            "C": "90 x 90",
+            "D": "180 x 180"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Systems",
+          "topic": "Load Flow"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "The inductance and capacitance of a 400 kV, three-phase, 50 Hz lossless transmission line are 1.6 mH/km/phase and 10 nF/km/phase respectively. The sending end voltage is maintained at 400 kV. To maintain a voltage of 400 kV at the receiving end, when the line is delivering 300 MW load, the shunt compensation required is",
+          "options": {
+            "A": "capacitive",
+            "B": "inductive",
+            "C": "resistive",
+            "D": "zero"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Systems",
+          "topic": "Shunt Compensation"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "A parallel plate capacitor filled with two dielectrics is shown in the figure below. If the electric field in the region A is 4 kV/cm, the electric field in the region B, in kV/cm, is",
+          "image": "q16.png",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "4",
+            "D": "16"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetic Fields",
+          "topic": "Dielectrics"
+        },
+        {
+          "number": 17,
+          "type": "NUMERIC",
+          "text": "A 50 MVA, 10 kV, 50 Hz, star-connected, unloaded three-phase alternator has a synchronous reactance of 1 p.u. and a sub-transient reactance of 0.2 p.u. If a 3-phase short circuit occurs close to the generator terminals, the ratio of initial and final values of the sinusoidal component of the short circuit current is ______.",
+          "answer": "4.9,5.1",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Alternator Short Circuit"
+        },
+        {
+          "number": 18,
+          "type": "NUMERIC",
+          "text": "Consider a linear time-invariant system with transfer function\n\n$$H(s) = \\frac{1}{(s+1)}$$\n\nIf the input is $\\cos(t)$ and the steady state output is $A\\cos(t + \\alpha)$, then the value of $A$ is ______.",
+          "answer": "0.69,0.72",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Frequency Response"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "A three-phase diode bridge rectifier is feeding a constant DC current of 100 A to a highly inductive load. If three-phase, 415 V, 50 Hz AC source is supplying to this bridge rectifier then the rms value of the current in each diode, in ampere, is ______.",
+          "answer": "57.0,58.0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Diode Rectifiers"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "A buck-boost DC-DC converter, shown in the figure below, is used to convert 24 V battery voltage to 36 V DC voltage to feed a load of 72 W. It is operated at 20 kHz with an inductor of 2 mH and output capacitor of 1000 µF. All devices are considered to be ideal. The peak voltage across the solid-state switch (S), in volt, is ______.",
+          "image": "q20.png",
+          "answer": "59.5,60.5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Buck-Boost Converter"
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "For the network shown in the figure below, the frequency (in rad/s) at which the maximum phase lag occurs is, ______.",
+          "image": "q21.png",
+          "answer": "0.30,0.33",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Lag Compensator"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "The direction of rotation of a single-phase capacitor run induction motor is reversed by",
+          "options": {
+            "A": "interchanging the terminals of the AC supply.",
+            "B": "interchanging the terminals of the capacitor.",
+            "C": "interchanging the terminals of the auxiliary winding.",
+            "D": "interchanging the terminals of both the windings."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical Machines",
+          "topic": "Single-Phase Induction Motor"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown below, the voltage and current sources are ideal. The voltage ($V_{out}$) across the current source, in volts, is",
+          "image": "q23.png",
+          "options": {
+            "A": "0",
+            "B": "5",
+            "C": "10",
+            "D": "20"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "Independent Sources"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "The graph associated with an electrical network has 7 branches and 5 nodes. The number of independent KCL equations and the number of independent KVL equations, respectively, are",
+          "options": {
+            "A": "2 and 5",
+            "B": "5 and 2",
+            "C": "3 and 4",
+            "D": "4 and 3"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "Network Topology"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "Two electrodes, whose cross-sectional view is shown in the figure below, are at the same potential. The maximum electric field will be at the point",
+          "image": "q25.png",
+          "options": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetic Fields",
+          "topic": "Electrostatic Field"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "The Boolean expression $\\overline{(a + \\bar{b} + c + \\bar{d}) + (b + \\bar{c})}$ simplifies to",
+          "options": {
+            "A": "1",
+            "B": "$\\overline{a.b}$",
+            "C": "$a.b$",
+            "D": "0"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Boolean Algebra"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "For the circuit shown below, taking the opamp as ideal, the output voltage $V_{out}$ in terms of the input voltages $V_1$, $V_2$ and $V_3$ is",
+          "image": "q27.png",
+          "options": {
+            "A": "$1.8V_1 + 7.2V_2 - V_3$",
+            "B": "$2V_1 + 8V_2 - 9V_3$",
+            "C": "$7.2V_1 + 1.8V_2 - V_3$",
+            "D": "$8V_1 + 2V_2 - 9V_3$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $x_1(t) \\leftrightarrow X_1(\\omega)$ and $x_2(t) \\leftrightarrow X_2(\\omega)$ be two signals whose Fourier Transforms are as shown in the figure below. In the figure, $h(t) = e^{-2|t|}$ denotes the impulse response.\n\nFor the system shown above, the minimum sampling rate required to sample $y(t)$, so that $y(t)$ can be uniquely reconstructed from its samples, is",
+          "image": "q28.png",
+          "options": {
+            "A": "$2B_1$",
+            "B": "$2(B_1 + B_2)$",
+            "C": "$4(B_1 + B_2)$",
+            "D": "$\\infty$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "Sampling"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of the integral $2\\int_{-\\infty}^{\\infty} \\left(\\frac{\\sin 2\\pi t}{\\pi t}\\right) dt$ is equal to",
+          "options": {
+            "A": "0",
+            "B": "0.5",
+            "C": "1",
+            "D": "2"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Definite Integrals"
+        },
+        {
+          "number": 30,
+          "type": "NUMERIC",
+          "text": "Let $y(x)$ be the solution of the differential equation $\\frac{d^2y}{dx^2} - 4\\frac{dy}{dx} + 4y = 0$ with initial conditions $y(0) = 0$ and $\\left.\\frac{dy}{dx}\\right|_{x=0} = 1$. Then the value of $y(1)$ is ______.",
+          "answer": "7.0,7.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 31,
+          "type": "NUMERIC",
+          "text": "The line integral of the vector field $F = 5xz\\,\\hat{i} + (3x^2 + 2y)\\,\\hat{j} + x^2z\\,\\hat{k}$ along a path from (0,0,0) to (1,1,1) parametrized by $(t, t^2, t)$ is ______.",
+          "answer": "4.40,4.45",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Line Integrals"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $P = \\begin{bmatrix} 3 & 1 \\\\ 1 & 3 \\end{bmatrix}$. Consider the set $S$ of all vectors $\\begin{pmatrix} x \\\\ y \\end{pmatrix}$ such that $a^2 + b^2 = 1$ where $\\begin{pmatrix} a \\\\ b \\end{pmatrix} = P\\begin{pmatrix} x \\\\ y \\end{pmatrix}$. Then $S$ is",
+          "options": {
+            "A": "a circle of radius $\\sqrt{10}$",
+            "B": "a circle of radius $\\frac{1}{\\sqrt{10}}$",
+            "C": "an ellipse with major axis along $\\begin{pmatrix} 1 \\\\ 1 \\end{pmatrix}$",
+            "D": "an ellipse with minor axis along $\\begin{pmatrix} 1 \\\\ 1 \\end{pmatrix}$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrices"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "Let the probability density function of a random variable, $X$, be given as:\n\n$$f_X(x) = \\frac{3}{2}e^{-3x}u(x) + ae^{4x}u(-x)$$\n\nwhere $u(x)$ is the unit step function.\n\nThen the value of '$a$' and $\\mathrm{Prob}\\{X \\le 0\\}$, respectively, are",
+          "options": {
+            "A": "$2, \\frac{1}{2}$",
+            "B": "$4, \\frac{1}{2}$",
+            "C": "$2, \\frac{1}{4}$",
+            "D": "$4, \\frac{1}{4}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability Density Function"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "The driving point input impedance seen from the source $V_S$ of the circuit shown below, in Ω, is ______.",
+          "image": "q34.png",
+          "answer": "19.5,20.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Input Impedance"
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "The $z$-parameters of the two port network shown in the figure are $z_{11} = 40\\ \\Omega$, $z_{12} = 60\\ \\Omega$, $z_{21} = 80\\ \\Omega$ and $z_{22} = 100\\ \\Omega$. The average power delivered to $R_L = 20\\ \\Omega$, in watts, is ______.",
+          "image": "q35.png",
+          "answer": "34.0,36.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Two-Port Networks",
+          "note": "Printed \"z22 = 100 Ω. .\" with two full stops; one is typed."
+        },
+        {
+          "number": 36,
+          "type": "NUMERIC",
+          "text": "In the balanced 3-phase, 50 Hz, circuit shown below, the value of inductance (L) is 10 mH. The value of the capacitance (C) for which all the line currents are zero, in millifarads, is ______.",
+          "image": "q36.png",
+          "answer": "2.9,3.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Three-Phase Circuits"
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "In the circuit shown below, the initial capacitor voltage is 4 V. Switch $S_1$ is closed at $t = 0$. The charge (in µC) lost by the capacitor from $t = 25\\ \\mu s$ to $t = 100\\ \\mu s$ is ______.",
+          "image": "q37.png",
+          "answer": "6.8,7.2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Transient Analysis"
+        },
+        {
+          "number": 38,
+          "type": "NUMERIC",
+          "text": "The single line diagram of a balanced power system is shown in the figure. The voltage magnitude at the generator internal bus is constant and 1.0 p.u. The p.u. reactances of different components in the system are also shown in the figure. The infinite bus voltage magnitude is 1.0 p.u. A three phase fault occurs at the middle of line 2.\n\nThe ratio of the maximum real power that can be transferred during the pre-fault condition to the maximum real power that can be transferred under the faulted condition is ______.",
+          "image": "q38.png",
+          "answer": "2.20,2.35",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Power System Stability"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "The open loop transfer function of a unity feedback control system is given by\n\n$$G(s) = \\frac{K(s+1)}{s(1+Ts)(1+2s)},\\quad K > 0, T > 0.$$\n\nThe closed loop system will be stable if,",
+          "options": {
+            "A": "$0 < T < \\frac{4(K+1)}{K-1}$",
+            "B": "$0 < K < \\frac{4(T+2)}{T-2}$",
+            "C": "$0 < K < \\frac{T+2}{T-2}$",
+            "D": "$0 < T < \\frac{8(K+1)}{K-1}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Stability"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "At no load condition, a 3-phase, 50 Hz, lossless power transmission line has sending-end and receiving-end voltages of 400 kV and 420 kV respectively. Assuming the velocity of traveling wave to be the velocity of light, the length of the line, in km, is ______.",
+          "answer": "294.0,298.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Transmission Line Performance"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "The power consumption of an industry is 500 kVA, at 0.8 p.f. lagging. A synchronous motor is added to raise the power factor of the industry to unity. If the power intake of the motor is 100 kW, the p.f. of the motor is ______",
+          "answer": "0.31,0.33",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Power Factor Correction"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "The flux linkage ($\\lambda$) and current ($i$) relation for an electromagnetic system is $\\lambda = (\\sqrt{i})/g$. When $i$ = 2A and $g$ (air-gap length) = 10 cm, the magnitude of mechanical force on the moving part, in N, is ______.",
+          "answer": "186.0,190.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Electromechanical Energy Conversion"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "The starting line current of a 415 V, 3-phase, delta connected induction motor is 120 A, when the rated voltage is applied to its stator winding. The starting line current at a reduced voltage of 110 V, in ampere, is ______.",
+          "answer": "31.0,33.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Induction Motor Starting"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "A single-phase, 2 kVA, 100/200 V transformer is reconnected as an auto-transformer such that its kVA rating is maximum. The new rating, in kVA, is ______.",
+          "answer": "5.9,6.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Auto-Transformers"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "A full-bridge converter supplying an RLE load is shown in figure. The firing angle of the bridge converter is $120^\\circ$. The supply voltage $v_m(t) = 200\\pi \\sin(100\\pi t)$ V, R=20 Ω, E=800 V. The inductor L is large enough to make the output current $I_L$ a smooth dc current. Switches are lossless. The real power fed back to the source, in kW, is ______.",
+          "image": "q45.png",
+          "answer": "5.9,6.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Controlled Rectifiers"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "A three-phase Voltage Source Inverter (VSI) as shown in the figure is feeding a delta connected resistive load of 30 Ω/phase. If it is fed from a 600 V battery, with $180^\\circ$ conduction of solid-state devices, the power consumed by the load, in kW, is ______.",
+          "image": "q46.png",
+          "answer": "23.0,25.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Voltage Source Inverter"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "A DC-DC boost converter, as shown in the figure below, is used to boost 360V to 400 V, at a power of 4 kW. All devices are ideal. Considering continuous inductor current, the rms current in the solid state switch (S), in ampere, is ______.",
+          "image": "q47.png",
+          "answer": "3.0,4.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Boost Converter"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "A single-phase bi-directional voltage source converter (VSC) is shown in the figure below. All devices are ideal. It is used to charge a battery at 400 V with power of 5 kW from a source $V_s$ = 220 V (rms), 50 Hz sinusoidal AC mains at unity p.f. If its AC side interfacing inductor is 5 mH and the switches are operated at 20 kHz, then the phase shift ($\\delta$) between AC mains voltage ($V_s$) and fundamental AC rms VSC voltage ($V_{C1}$), in degree, is ______.",
+          "image": "q48.png",
+          "answer": "9.1,9.3",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Voltage Source Converter"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a linear time invariant system $\\dot{x} = Ax$, with initial condition $x(0)$ at $t = 0$. Suppose $\\alpha$ and $\\beta$ are eigenvectors of (2 x 2) matrix $A$ corresponding to distinct eigenvalues $\\lambda_1$ and $\\lambda_2$ respectively. Then the response $x(t)$ of the system due to initial condition $x(0) = \\alpha$ is",
+          "options": {
+            "A": "$e^{\\lambda_1 t}\\alpha$",
+            "B": "$e^{\\lambda_2 t}\\beta$",
+            "C": "$e^{\\lambda_2 t}\\alpha$",
+            "D": "$e^{\\lambda_1 t}\\alpha + e^{\\lambda_2 t}\\beta$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "State-Space Analysis"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "A second-order real system has the following properties:\na) the damping ratio $\\zeta = 0.5$ and undamped natural frequency $\\omega_n = 10$ rad/s,\nb) the steady state value of the output, to a unit step input, is 1.02.\nThe transfer function of the system is",
+          "options": {
+            "A": "$\\frac{1.02}{s^2 + 5s + 100}$",
+            "B": "$\\frac{102}{s^2 + 10s + 100}$",
+            "C": "$\\frac{100}{s^2 + 10s + 100}$",
+            "D": "$\\frac{102}{s^2 + 5s + 100}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Second-Order Systems"
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "Three single-phase transformers are connected to form a delta-star three-phase transformer of 110 kV/ 11 kV. The transformer supplies at 11 kV a load of 8 MW at 0.8 p.f. lagging to a nearby plant. Neglect the transformer losses. The ratio of phase currents in delta side to star side is",
+          "options": {
+            "A": "$1 : 10\\sqrt{3}$",
+            "B": "$10\\sqrt{3} : 1$",
+            "C": "$1 : 10$",
+            "D": "$\\sqrt{3} : 10$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical Machines",
+          "topic": "Three-Phase Transformers"
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "The gain at the breakaway point of the root locus of a unity feedback system with open loop transfer function $G(s) = \\frac{Ks}{(s-1)(s-4)}$ is",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "5",
+            "D": "9"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Root Locus"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "Two identical unloaded generators are connected in parallel as shown in the figure. Both the generators are having positive, negative and zero sequence impedances of j0.4 p.u., j0.3 p.u. and j0.15 p.u., respectively. If the pre-fault voltage is 1 p.u., for a line-to-ground (L-G) fault at the terminals of the generators, the fault current, in p.u., is ______.",
+          "image": "q53.png",
+          "answer": "5.5,6.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Fault Analysis"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "An energy meter, having meter constant of 1200 revolutions/kWh, makes 20 revolutions in 30 seconds for a constant load. The load, in kW, is ______.",
+          "answer": "1.9,2.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Energy Meters"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "A rotating conductor of 1 m length is placed in a radially outward (about the z-axis) magnetic flux density (B) of 1 Tesla as shown in figure below. Conductor is parallel to and at 1 m distance from the z-axis. The speed of the conductor in r.p.m. required to induce a voltage of 1 V across it, should be ______.",
+          "image": "q55.png",
+          "answer": "9.4,9.7",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetic Fields",
+          "topic": "Motional EMF"
+        }
+      ]
+    }
+  ]
+}

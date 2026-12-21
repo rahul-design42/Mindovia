@@ -1,0 +1,956 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ce-2024-set-1",
+  "exam": "GATE",
+  "branch": "CE",
+  "year": 2024,
+  "set": 1,
+  "title": "GATE 2024 Civil Engineering, Set 1",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2026.iitg.ac.in",
+    "file": "2024_CE124S3.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "If ‘→’ denotes increasing order of intensity, then the meaning of the words [simmer → seethe → smolder] is analogous to [break → raze → ______ ].\n\nWhich one of the given options is appropriate to fill the blank?",
+          "options": {
+            "A": "obfuscate",
+            "B": "obliterate",
+            "C": "fracture",
+            "D": "fissure"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Analogies"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "In a locality, the houses are numbered in the following way:\n\nThe house-numbers on one side of a road are consecutive odd integers starting from 301, while the house-numbers on the other side of the road are consecutive even numbers starting from 302. The total number of houses is the same on both sides of the road.\n\nIf the difference of the sum of the house-numbers between the two sides of the road is 27, then the number of houses on each side of the road is",
+          "options": {
+            "A": "27",
+            "B": "52",
+            "C": "54",
+            "D": "26"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Series"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "For positive integers $p$ and $q$, with $\\frac{p}{q} \\ne 1$, $\\left(\\frac{p}{q}\\right)^{\\frac{p}{q}} = p^{\\left(\\frac{p}{q} - 1\\right)}$. Then,",
+          "options": {
+            "A": "$q^p = p^q$",
+            "B": "$q^p = p^{2q}$",
+            "C": "$\\sqrt{q} = \\sqrt{p}$",
+            "D": "$\\sqrt[p]{q} = \\sqrt[q]{p}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Indices"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the given options is a possible value of $x$ in the following sequence?\n\n$$3, 7, 15, x, 63, 127, 255$$",
+          "options": {
+            "A": "35",
+            "B": "40",
+            "C": "45",
+            "D": "31"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Number Series"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "On a given day, how many times will the second-hand and the minute-hand of a clock cross each other during the clock time 12:05:00 hours to 12:55:00 hours?",
+          "options": {
+            "A": "51",
+            "B": "49",
+            "C": "50",
+            "D": "55"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Clocks"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "In the given text, the blanks are numbered (i)−(iv). Select the best match for all the blanks.\n\nFrom the ancient Athenian arena to the modern Olympic stadiums, athletics ___(i)___ the potential for a spectacle. The crowd ___(ii)___ with bated breath as the Olympian artist twists his body, stretching the javelin behind him. Twelve strides in, he begins to cross-step. Six cross-steps ___(iii)___ in an abrupt stop on his left foot. As his body ___(iv)___ like a door turning on a hinge, the javelin is launched skyward at a precise angle.",
+          "options": {
+            "A": "(i) hold (ii) waits (iii) culminates (iv) pivot",
+            "B": "(i) holds (ii) wait (iii) culminates (iv) pivot",
+            "C": "(i) hold (ii) wait (iii) culminate (iv) pivots",
+            "D": "(i) holds (ii) waits (iii) culminate (iv) pivots"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Three distinct sets of indistinguishable twins are to be seated at a circular table that has 8 identical chairs. Unique seating arrangements are defined by the relative positions of the people.\n\nHow many unique seating arrangements are possible such that each person is sitting next to their twin?",
+          "options": {
+            "A": "12",
+            "B": "14",
+            "C": "10",
+            "D": "28"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Circular Arrangements"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "The chart given below compares the Installed Capacity (MW) of four power generation technologies, T1, T2, T3, and T4, and their Electricity Generation (MWh) in a time of 1000 hours (h).\n\nThe Capacity Factor of a power generation technology is:\n\n$$\\text{Capacity Factor} = \\frac{\\text{Electricity Generation (MWh)}}{\\text{Installed Capacity (MW)} \\times 1000\\ \\text{(h)}}$$\n\nWhich one of the given technologies has the highest Capacity Factor?",
+          "image": "ga-q8.png",
+          "options": {
+            "A": "T1",
+            "B": "T2",
+            "C": "T3",
+            "D": "T4"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Data Interpretation"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "In the 4 × 4 array shown below, each cell of the first three columns has either a cross (X) or a number, as per the given rule.\n\n$$\\begin{array}{|c|c|c|c|}\\hline 1 & 1 & 2 & \\\\ \\hline 2 & \\text{X} & 3 & \\\\ \\hline 2 & \\text{X} & 4 & \\\\ \\hline 1 & 2 & \\text{X} & \\\\ \\hline \\end{array}$$\n\nRule: The number in a cell represents the count of crosses around its immediate neighboring cells (left, right, top, bottom, diagonals).\n\nAs per this rule, the maximum number of crosses possible in the empty column is",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "2",
+            "D": "3"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical Reasoning"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "During a half-moon phase, the Earth-Moon-Sun form a right triangle. If the Moon-Earth-Sun angle at this half-moon phase is measured to be $89.85^\\circ$, the ratio of the Earth-Sun and Earth-Moon distances is closest to",
+          "options": {
+            "A": "328",
+            "B": "382",
+            "C": "238",
+            "D": "283"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Trigonometry"
+        }
+      ]
+    },
+    {
+      "title": "Civil Engineering",
+      "questions": [
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "The smallest positive root of the equation\n\n$$x^5 - 5x^4 - 10x^3 + 50x^2 + 9x - 45 = 0$$\n\nlies in the range",
+          "options": {
+            "A": "$0 < x \\le 2$",
+            "B": "$2 < x \\le 4$",
+            "C": "$6 \\le x \\le 8$",
+            "D": "$10 \\le x \\le 100$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Roots of Equations"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "The second-order differential equation in an unknown function $u : u(x, y)$ is defined as\n\n$$\\frac{\\partial^2 u}{\\partial x^2} = 2$$\n\nAssuming $g : g(x)$, $f : f(y)$, and $h : h(y)$, the general solution of the above differential equation is",
+          "options": {
+            "A": "$u = x^2 + f(y) + g(x)$",
+            "B": "$u = x^2 + x\\,f(y) + h(y)$",
+            "C": "$u = x^2 + x\\,f(y) + g(x)$",
+            "D": "$u = x^2 + f(y) + y\\,g(x)$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Partial Differential Equations"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "The probability that a student passes only in Mathematics is $\\frac{1}{3}$. The probability that the student passes only in English is $\\frac{4}{9}$. The probability that the student passes in both of these subjects is $\\frac{1}{6}$. The probability that the student will pass in at least one of these two subjects is",
+          "options": {
+            "A": "$\\frac{17}{18}$",
+            "B": "$\\frac{11}{18}$",
+            "C": "$\\frac{14}{18}$",
+            "D": "$\\frac{1}{18}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "The three-dimensional state of stress at a point is given by\n\n$$\\sigma = \\begin{pmatrix} 10 & 0 & 0 \\\\ 0 & 40 & 0 \\\\ 0 & 0 & 0 \\end{pmatrix}\\ \\text{MPa.}$$\n\nThe maximum shear stress at the point is",
+          "options": {
+            "A": "20 MPa",
+            "B": "15 MPa",
+            "C": "5 MPa",
+            "D": "25 MPa"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "State of Stress"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "Concrete of characteristic strength 30 MPa is required. If 40 specimens of concrete cubes are to be tested, the minimum number of specimens having at least 30 MPa strength should be",
+          "options": {
+            "A": "35",
+            "B": "37",
+            "C": "38",
+            "D": "39"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Construction Materials and Management",
+          "topic": "Characteristic Strength of Concrete"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the statements P and Q.\n\nP: Client’s Preliminary Estimate is used for budgeting costs toward the end of planning and design phase.\n\nQ: Client’s Detailed Estimate is used for controlling costs during the execution of the project.\n\nWhich one of the following options is CORRECT?",
+          "options": {
+            "A": "Both P and Q are TRUE",
+            "B": "P is TRUE and Q is FALSE",
+            "C": "Both P and Q are FALSE",
+            "D": "P is FALSE and Q is TRUE"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Construction Materials and Management",
+          "topic": "Cost Estimation"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "The following figure shows the arrangement of formwork for casting a cantilever RC beam.\n\nThe correct sequence of removing the Shores/Props is",
+          "image": "q17.png",
+          "options": {
+            "A": "S1→S2→S3→S4→S5",
+            "B": "S5→S4→S3→S2→S1",
+            "C": "S3→S2→S4→S1→S5",
+            "D": "S3→S4→S2→S5→S1"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Construction Materials and Management",
+          "topic": "Formwork"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "A 2 m wide strip footing is founded at a depth of 1.5 m below the ground level in a homogeneous pure clay bed. The clay bed has unit cohesion of 40 kPa. Due to seasonal fluctuations of water table from peak summer to peak monsoon period, the net ultimate bearing capacity of the footing, as per Terzaghi’s theory, will",
+          "options": {
+            "A": "remain the same",
+            "B": "decrease",
+            "C": "increase",
+            "D": "become zero"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Bearing Capacity"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the statements P and Q.\n\nP: Soil particles formed by mechanical weathering, and close to their origin are generally subrounded.\n\nQ: Activity of the clay physically signifies its swell potential.\n\nWhich one of the following options is CORRECT?",
+          "options": {
+            "A": "Both P and Q are TRUE",
+            "B": "P is TRUE and Q is FALSE",
+            "C": "Both P and Q are FALSE",
+            "D": "P is FALSE and Q is TRUE"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Origin and Properties of Soils"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "The number of degrees of freedom for a natural open channel flow with a mobile bed is",
+          "options": {
+            "A": "2",
+            "B": "3",
+            "C": "4",
+            "D": "5"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Open Channel Flow"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "The following table gives various components of Municipal Solid Waste (MSW) and a list of treatment/separation techniques.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Component of MSW} & \\text{Treatment/separation technique} \\\\ \\hline \\text{P - Ferrous metals} & \\text{i - Incineration} \\\\ \\text{Q - Aluminum and copper} & \\text{ii - Rapid composting} \\\\ \\text{R - Food waste} & \\text{iii - Eddy current separator} \\\\ \\text{S - Cardboard} & \\text{iv - Magnetic separator} \\\\ \\hline \\end{array}$$\n\nThe CORRECT match is",
+          "options": {
+            "A": "P-iii, Q-iv, R-i, S-ii",
+            "B": "P-iv, Q-iii, R-ii, S-i",
+            "C": "P-iii, Q-iv, R-ii, S-i",
+            "D": "P-iv, Q-iii, R-i, S-ii"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Solid Waste Management"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "A car is travelling at a speed of 60 km/hr on a section of a National Highway having a downward gradient of 2%. The driver of the car suddenly observes a stopped vehicle on the car path at a distance 130 m ahead, and applies brake. If the brake efficiency is 60%, coefficient of friction is 0.7, driver’s reaction time is 2.5 s, and acceleration due to gravity is 9.81 $\\text{m/s}^2$, the distance (in meters) required by the driver to bring the car to a safe stop lies in the range",
+          "options": {
+            "A": "126 to 130",
+            "B": "41 to 45",
+            "C": "33 to 37",
+            "D": "75 to 79"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Stopping Sight Distance"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "As per the International Civil Aviation Organization (ICAO), the basic runway length is increased by $x$ (%) for every $y$ (m) raise in elevation from the Mean Sea Level (MSL). The values of $x$ and $y$, respectively, are",
+          "options": {
+            "A": "7% and 300 m",
+            "B": "5% and 200 m",
+            "C": "4% and 500 m",
+            "D": "10% and 1000 m"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Airport Runway Length"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following statements related to bitumen is FALSE?",
+          "options": {
+            "A": "Kinematic viscosity is a measure of resistance to the flow of molten bitumen under gravity.",
+            "B": "Softer grade bitumen possesses higher softening point than hard grade bitumen.",
+            "C": "Flash point of bitumen is the lowest temperature at which application of a test flame causes vapours of the bitumen to catch an instant fire in the form of flash under specified test conditions.",
+            "D": "Ductility test is carried out on bitumen to test its adhesive property and ability to stretch."
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Bitumen"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "If the number of sides resulting in a closed traverse is increased from three to four, the sum of the interior angles increases by",
+          "options": {
+            "A": "$90^\\circ$",
+            "B": "$180^\\circ$",
+            "C": "$270^\\circ$",
+            "D": "$360^\\circ$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geomatics Engineering",
+          "topic": "Traversing"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "A surveyor observes a zenith angle of $93^\\circ\\ 00'\\ 00''$ during a theodolite survey. The corresponding vertical angle is",
+          "options": {
+            "A": "$-\\ 03^\\circ\\ 00'\\ 00''$",
+            "B": "$+\\ 03^\\circ\\ 00'\\ 00''$",
+            "C": "$-\\ 87^\\circ\\ 00'\\ 00''$",
+            "D": "$+\\ 87^\\circ\\ 00'\\ 00''$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geomatics Engineering",
+          "topic": "Theodolite Survey"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "Among the following statements relating the fundamental lines of a transit theodolite, which one is CORRECT?",
+          "options": {
+            "A": "The line of collimation must be perpendicular to the horizontal axis at its intersection with the vertical axis.",
+            "B": "The axis of altitude level must be perpendicular to the line of collimation.",
+            "C": "The axis of plate level must lie in a plane parallel to the vertical axis.",
+            "D": "The Vernier of vertical circle must read zero when the line of collimation is vertical."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geomatics Engineering",
+          "topic": "Theodolite Adjustments"
+        },
+        {
+          "number": 28,
+          "type": "MULTIPLE_CORRECT",
+          "text": "For the following partial differential equation,\n\n$$x\\frac{\\partial^2 f}{\\partial x^2} + y\\frac{\\partial^2 f}{\\partial y^2} = \\frac{x^2 + y^2}{2}$$\n\nwhich of the following option(s) is/are CORRECT?",
+          "options": {
+            "A": "elliptic for $x > 0$ and $y > 0$",
+            "B": "parabolic for $x > 0$ and $y > 0$",
+            "C": "elliptic for $x = 0$ and $y > 0$",
+            "D": "hyperbolic for $x < 0$ and $y > 0$"
+          },
+          "answer": "A,D",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Partial Differential Equations"
+        },
+        {
+          "number": 29,
+          "type": "MULTIPLE_CORRECT",
+          "text": "The elements that DO NOT increase the strength of structural steel are",
+          "options": {
+            "A": "Carbon",
+            "B": "Manganese",
+            "C": "Sulphur",
+            "D": "Chlorine"
+          },
+          "answer": "C,D",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Construction Materials and Management",
+          "topic": "Structural Steel"
+        },
+        {
+          "number": 30,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider a balanced doubly-reinforced concrete section. If the material and other sectional properties remain unchanged, for which of the following cases will the section becomes under-reinforced?",
+          "options": {
+            "A": "Area of tension reinforcement is increased.",
+            "B": "Area of compression reinforcement is increased.",
+            "C": "Area of tension reinforcement is decreased.",
+            "D": "Area of compression reinforcement is decreased."
+          },
+          "answer": "B,C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Doubly Reinforced Sections",
+          "note": "Printed so: \"will the section becomes under-reinforced\"."
+        },
+        {
+          "number": 31,
+          "type": "MULTIPLE_CORRECT",
+          "text": "The primary air pollutant(s) is/are",
+          "options": {
+            "A": "Sulphur dioxide",
+            "B": "Lead",
+            "C": "Ozone",
+            "D": "Sulphuric acid"
+          },
+          "answer": "A,B",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Air Pollution"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "Consider the data of $f(x)$ given in the table.\n\n$$\\begin{array}{|c|c|c|c|}\\hline i & 0 & 1 & 2 \\\\ \\hline x_i & 1 & 2 & 3 \\\\ \\hline f(x_i) & 0 & 0.3010 & 0.4771 \\\\ \\hline \\end{array}$$\n\nThe value of $f(1.5)$ estimated using second-order Newton’s interpolation formula is ______ (rounded off to 2 decimal places).",
+          "answer": "0.16,0.18",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Interpolation"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "The plane frame shown in the figure has fixed support at joint A, hinge support at joint F, and roller support at joint I. In the figure, A to I indicate joints of the frame.\n\nIf the axial deformations are neglected, the degree of kinematic indeterminacy is ______ (in integer).",
+          "image": "q33.png",
+          "answer": "9",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Kinematic Indeterminacy"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "An embankment is constructed with soil by maintaining the degree of saturation as 75% during compaction. The specific gravity of soil is 2.68 and the moisture content is 17% during compaction. Consider the unit weight of water as 10 $\\text{kN/m}^3$. The dry unit weight (in $\\text{kN/m}^3$) of the compacted soil is ______ (rounded off to 2 decimal places).",
+          "answer": "16.60,16.80",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Phase Relationships"
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "A 30 cm diameter well fully penetrates an unconfined aquifer of saturated thickness 20 m with hydraulic conductivity of 10 m/day. Under the steady pumping rate for a long time, the drawdowns in two observation wells located at 10 m and 100 m from the pumping well are 5 m and 1 m, respectively. The corresponding pumping rate (in $\\text{m}^3\\text{/day}$) from the well is ______ (rounded off to 2 decimal places).",
+          "answer": "1852.00,1858.00",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Well Hydraulics"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "What are the eigenvalues of the matrix $\\begin{bmatrix} 2 & 1 & 1 \\\\ 1 & 4 & 1 \\\\ 1 & 1 & 2 \\end{bmatrix}$ ?",
+          "options": {
+            "A": "$1, 2, 5$",
+            "B": "$1, 3, 4$",
+            "C": "$-5, 1, 2$",
+            "D": "$-5, -1, 2$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "A vector field $\\vec{p}$ and a scalar field $r$ are given by\n\n$$\\vec{p} = (2x^2 - 3xy + z^2)\\,\\hat{i} + (2y^2 - 3yz + x^2)\\,\\hat{j} + (2z^2 - 3xz + x^2)\\,\\hat{k}$$\n\n$$r = 6x^2 + 4y^2 - z^2 - 9xyz - 2xy + 3xz - yz$$\n\nConsider the statements P and Q.\n\nP: Curl of the gradient of the scalar field $r$ is a null vector.\n\nQ: Divergence of curl of the vector field $\\vec{p}$ is zero.\n\nWhich one of the following options is CORRECT?",
+          "options": {
+            "A": "Both P and Q are FALSE",
+            "B": "P is TRUE and Q is FALSE",
+            "C": "P is FALSE and Q is TRUE",
+            "D": "Both P and Q are TRUE"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "Find the correct match between the plane stress states and the Mohr’s circles.",
+          "image": "q38.png",
+          "options": {
+            "A": "(P)-(III); (Q)-(IV); (R)-(I); (S)-(II)",
+            "B": "(P)-(III); (Q)-(II); (R)-(I); (S)-(IV)",
+            "C": "(P)-(I); (Q)-(IV); (R)-(III); (S)-(II)",
+            "D": "(P)-(I); (Q)-(II); (R)-(III); (S)-(IV)"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Mohr's Circle"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "The beam shown in the figure is subjected to a uniformly distributed downward load of intensity $q$ between supports A and B.\n\nConsidering the upward reactions as positive, the support reactions are",
+          "image": "q39.png",
+          "options": {
+            "A": "$\\text{R}_\\text{A} = \\frac{ql}{2}$; $\\text{R}_\\text{B} = \\frac{5ql}{2}$; $\\text{R}_\\text{C} = -\\,ql$",
+            "B": "$\\text{R}_\\text{A} = -\\,ql$; $\\text{R}_\\text{B} = \\frac{5ql}{2}$; $\\text{R}_\\text{C} = \\frac{ql}{2}$",
+            "C": "$\\text{R}_\\text{A} = -\\frac{ql}{2}$; $\\text{R}_\\text{B} = \\frac{5ql}{2}$; $\\text{R}_\\text{C} = 0$",
+            "D": "$\\text{R}_\\text{A} = \\frac{ql}{2}$; $\\text{R}_\\text{B} = ql$; $\\text{R}_\\text{C} = \\frac{ql}{2}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Beams"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "A homogeneous shaft PQR with fixed supports at both ends is subjected to a torsional moment T at point Q, as shown in the figure. The polar moments of inertia of the portions PQ and QR of the shaft with circular cross-sections are $\\text{J}_1$ and $\\text{J}_2$, respectively. The torsional moment reactions at the supports P and R are $\\text{T}_\\text{P}$ and $\\text{T}_\\text{R}$, respectively.\n\n(Figure NOT to scale)\n\nIf $\\text{T}_\\text{P}/\\text{T}_\\text{R} = 4$ and $\\text{J}_1/\\text{J}_2 = 2$, the ratio of the lengths $\\text{L}_1/\\text{L}_2$ is",
+          "image": "q40.png",
+          "options": {
+            "A": "0.50",
+            "B": "0.25",
+            "C": "4.00",
+            "D": "2.00"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Torsion"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "A vertical smooth rigid retaining wall is supporting horizontal ground with dry cohesionless backfill having a friction angle of $30^\\circ$. The inclinations of failure planes with respect to the major principal plane for Rankine’s active and passive earth pressure conditions, respectively, are",
+          "options": {
+            "A": "$30^\\circ$ and $30^\\circ$",
+            "B": "$60^\\circ$ and $60^\\circ$",
+            "C": "$30^\\circ$ and $60^\\circ$",
+            "D": "$60^\\circ$ and $30^\\circ$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Earth Pressure"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "A flow velocity field $\\vec{V} : \\vec{V}(x, y)$ for a fluid is represented by\n\n$$\\vec{V} = 3\\,\\hat{i} + (5x)\\,\\hat{j}$$\n\nIn the context of the fluid and the flow, which one of the following statements is CORRECT?",
+          "options": {
+            "A": "The fluid is incompressible and the flow is rotational.",
+            "B": "The fluid is incompressible and the flow is irrotational.",
+            "C": "The fluid is compressible and the flow is rotational.",
+            "D": "The fluid is compressible and the flow is irrotational."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Water Resources Engineering",
+          "topic": "Fluid Kinematics"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "For assessing the compliance with the emissions standards of incineration plants, a correction needs to be applied to the measured concentrations of air pollutants. The emission standard (based on 11% Oxygen) for HCl is 50 $\\text{mg/Nm}^3$ and the measured concentrations of HCl and Oxygen in flue gas are 42 $\\text{mg/Nm}^3$ and 13%, respectively.\n\nAssuming 21% Oxygen in air, the CORRECT statement is:",
+          "options": {
+            "A": "No compliance, as the corrected HCl emission is greater than the emission standard.",
+            "B": "Compliance is there, as the corrected HCl emission is lesser than the emission standard.",
+            "C": "Compliance is there, as there is no need to apply the correction since Oxygen is greater than 11% and HCl emission is lesser than the emission standard.",
+            "D": "No compliance, as the Oxygen is greater than 11% in the flue gas."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environmental Engineering",
+          "topic": "Air Pollution"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "The free mean speed is 60 km/hr on a given road. The average space headway at jam density on this road is 8 m. For a linear speed-density relationship, the maximum flow (in veh/hr/lane) expected on the road is",
+          "options": {
+            "A": "1875",
+            "B": "938",
+            "C": "2075",
+            "D": "1038"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Flow"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "A map is prepared with a scale of 1:1000 and a contour interval of 1 m. If the distance between two adjacent contours on the map is 10 mm, the slope of the ground between the adjacent contours is",
+          "options": {
+            "A": "30%",
+            "B": "10%",
+            "C": "35%",
+            "D": "40%"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geomatics Engineering",
+          "topic": "Contouring"
+        },
+        {
+          "number": 46,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Which of the following statement(s) is/are CORRECT?",
+          "options": {
+            "A": "Swell potential of soil decreases with an increase in the shrinkage limit.",
+            "B": "Both loose and dense sands with different initial void ratios can attain similar void ratio at large strain during shearing.",
+            "C": "Among the several corrections to be applied to the SPT-N value, the dilatancy correction is applied before all other corrections.",
+            "D": "In electrical resistivity tomography, the depth of current penetration is half of the spacing between the electrodes."
+          },
+          "answer": "A,B",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Soil Properties and Site Investigation"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "The return period of a large earthquake for a given region is 200 years. Assuming that earthquake occurrence follows Poisson’s distribution, the probability that it will be exceeded at least once in 50 years is ______ % (rounded off to the nearest integer).",
+          "answer": "21,23",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Poisson Distribution"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "A 2 m × 2 m tank of 3 m height has inflow, outflow and stirring mechanisms. Initially, the tank was half-filled with fresh water. At $t = 0$, an inflow of a salt solution of concentration 5 $\\text{g/m}^3$ at the rate of 2 litre/s and an outflow of the well stirred mixture at the rate of 1 litre/s are initiated. This process can be modelled using the following differential equation:\n\n$$\\frac{dm}{dt} + \\frac{m}{6000 + t} = 0.01$$\n\nwhere $m$ is the mass (grams) of the salt at time $t$ (seconds). The mass of the salt (in grams) in the tank at 75% of its capacity is ______ (rounded off to 2 decimal places).",
+          "answer": "24.50,25.50",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Ordinary Differential Equations"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "The plane truss shown in the figure has 13 joints and 22 members. The truss is made of a homogeneous, prismatic, linearly elastic material. All members have identical axial rigidity. A to M indicate the joints of the truss. The truss has pin supports at joints A and L and roller support at joint K. The truss is subjected to a 10 kN vertically downward force at joint H and a 10 kN horizontal force in the rightward direction at joint B as shown.\n\n(Figure NOT to scale)\n\nThe magnitude of the reaction (in kN) at the pin support L is ______ (rounded off to 1 decimal place).",
+          "image": "q49.png",
+          "answer": "7.0,8.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Trusses"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "An inverted T-shaped concrete beam (B1) in the figure, with centroidal axis X − X, is subjected to an effective prestressing force of 1000 kN acting at the bottom kern point of the beam cross-section. Also consider an identical concrete beam (B2) with the same grade of concrete but without any prestressing force.\n\n(Figure NOT to scale)\n\nThe additional cracking moment (in kN.m) that can be carried by beam B1 in comparison to beam B2 is ______ (rounded off to the nearest integer).",
+          "image": "q50.png",
+          "answer": "299,301",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Prestressed Concrete"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "The initial cost of an equipment is Rs. 1,00,000. Its salvage value at the end of accounting life of 5 years is Rs. 10,000. The difference in depreciation (in Rs.) computed using ‘double-declining balance method’ and ‘straight line method’ of depreciation in Year-2 is ______ (in positive integer).",
+          "answer": "6000",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Construction Materials and Management",
+          "topic": "Depreciation"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "A slab panel with an effective depth of 250 mm is reinforced with 0.2% main reinforcement using 8 mm diameter steel bars. The uniform center-to-center spacing (in mm) at which the 8 mm diameter bars are placed in the slab panel is ______ (rounded off to the nearest integer).",
+          "answer": "99,102",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Slabs"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "The total primary consolidation settlement ($S_c$) of a building constructed on a 10 m thick saturated clay layer is estimated to be 50 mm. After 300 days of the construction of the building, primary consolidation settlement was reported as 10 mm. The additional time (in days) required to achieve 50% of $S_c$ will be ______ (rounded off to the nearest integer).",
+          "answer": "1550,1600",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Consolidation"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "An infinite slope is made up of cohesionless soil with seepage parallel to and up to the sloping surface. The angle of slope is $30^\\circ$ with respect to horizontal ground surface. The unit weights of the saturated soil and water are 20 $\\text{kN/m}^3$ and 10 $\\text{kN/m}^3$, respectively.\n\nThe minimum angle of shearing resistance of the soil (in degrees) for the critically stable condition of the slope is ______ (rounded off to the nearest integer).",
+          "answer": "48,50",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Slope Stability"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "A soil sample was consolidated at a cell pressure of 20 kPa and a back pressure of 10 kPa for 24 hours during a consolidated undrained (CU) triaxial test. The cell pressure was increased to 30 kPa on the next day and it resulted in the development of pore water pressure of 1 kPa. The soil sample failed when the axial stress was gradually increased to 50 kPa. The pore water pressure at failure was recorded as 21 kPa. The value of Skempton’s pore pressure parameter $B$ for the soil sample is ______ (rounded off to 2 decimal places).",
+          "answer": "0.09,0.11",
+          "alsoAccepted": [
+            "0.55,0.65"
+          ],
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Pore Pressure Parameters",
+          "note": "The official key accepts \"0.09 to 0.11 OR 0.55 to 0.65\"."
+        },
+        {
+          "number": 56,
+          "type": "NUMERIC",
+          "text": "The ordinates of a 1-hour unit hydrograph (UH) are given below.\n\n$$\\begin{array}{|c|c|}\\hline \\text{Time (hours)} & \\text{Ordinates of 1-hour UH (m}^3\\text{/s)} \\\\ \\hline 0 & 0 \\\\ \\hline 1 & 13 \\\\ \\hline 2 & 50 \\\\ \\hline 3 & 80 \\\\ \\hline 4 & 95 \\\\ \\hline 5 & 85 \\\\ \\hline 6 & 55 \\\\ \\hline 7 & 35 \\\\ \\hline 8 & 15 \\\\ \\hline 9 & 10 \\\\ \\hline 10 & 3 \\\\ \\hline 11 & 0 \\\\ \\hline \\end{array}$$\n\nThese ordinates are used to derive a 3-hour UH. The peak discharge (in $\\text{m}^3\\text{/s}$) for the derived 3-hour UH is ______ (rounded off to the nearest integer).",
+          "answer": "86,88",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Unit Hydrograph",
+          "note": "In print the ordinates stand in two tables of two rows each (hours 0 to 5 and 6 to 11); they are typed as one table of two columns here so that it fits a phone."
+        },
+        {
+          "number": 57,
+          "type": "NUMERIC",
+          "text": "A standard round bottom triangular canal section as shown in the figure has a bed slope of 1 in 200. Consider the Chezy’s coefficient as 150 $\\text{m}^{1/2}\\text{/s}$.\n\n(Figure NOT to scale)\n\nThe normal depth of flow, $y$ (in meters) for carrying a discharge of 20 $\\text{m}^3\\text{/s}$ is ______ (rounded off to 2 decimal places).",
+          "image": "q57.png",
+          "answer": "1.09,1.12",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Uniform Flow in Channels"
+        },
+        {
+          "number": 58,
+          "type": "NUMERIC",
+          "text": "A spillway has unit discharge of 7.5 $\\text{m}^3\\text{/s/m}$. The flow depth at the downstream horizontal apron is 0.5 m. The tail water depth (in meters) required to form a hydraulic jump is ______ (rounded off to 2 decimal places).",
+          "answer": "4.40,4.70",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Hydraulic Jump"
+        },
+        {
+          "number": 59,
+          "type": "NUMERIC",
+          "text": "A 5 m × 5 m closed tank of 10 m height contains water and oil, and is connected to an overhead water reservoir as shown in the figure. Use $\\gamma_w = 10\\ \\text{kN/m}^3$ and Specific gravity of oil = 0.8.\n\n(Figure NOT to scale)\n\nThe total force (in kN) due to pressure on the side PQR of the tank is ______ (rounded off to the nearest integer).",
+          "image": "q59.png",
+          "answer": "5575,5585",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Hydrostatic Forces"
+        },
+        {
+          "number": 60,
+          "type": "NUMERIC",
+          "text": "Activated carbon is used to remove a pollutant from wastewater in a mixed batch reactor, which follows first-order reaction kinetics.\n\nAt a reaction rate of 0.38 /day, the time (in days) required to remove the pollutant by 95% is ______ (rounded off to 1 decimal place).",
+          "answer": "7.8,8.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Reaction Kinetics"
+        },
+        {
+          "number": 61,
+          "type": "NUMERIC",
+          "text": "A water treatment plant treats 25 MLD water with a natural alkalinity of 4.0 mg/L (as $\\text{CaCO}_3$). It is estimated that, during coagulation of this water, 450 kg/day of calcium bicarbonate ($\\text{Ca(HCO}_3)_2$) is required based on the alum dosage.\n\nConsider the atomic weights as: Ca-40, H-1, C-12, O-16.\n\nThe quantity of pure quick lime, CaO (in kg) required for this process per day is ______ (rounded off to 2 decimal places).",
+          "answer": "99,100",
+          "alsoAccepted": [
+            "154,156"
+          ],
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Coagulation",
+          "note": "The official key accepts \"99 to 100 OR 154 to 156\"."
+        },
+        {
+          "number": 62,
+          "type": "NUMERIC",
+          "text": "The number of trains and their corresponding speeds for a curved Broad Gauge section with 437 m radius, are\n\n• 20 trains travel at a speed of 40 km/hr\n• 15 trains travel at a speed of 50 km/hr\n• 12 trains travel at a speed of 60 km/hr\n• 8 trains travel at a speed of 70 km/hr\n• 3 trains travel at a speed of 80 km/hr\n\nIf the gauge (center-to-center distance between the rail heads) is taken as 1750 mm, the required equilibrium cant (in mm) will be ______ (rounded off to the nearest integer).",
+          "answer": "86,90",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Railway Cant"
+        },
+        {
+          "number": 63,
+          "type": "NUMERIC",
+          "text": "The figure presents the trajectories of six vehicles within a time-space domain. The number in the parentheses represents unique identification of each vehicle.\n\n(Figure NOT to scale)\n\nThe mean speed (in km/hr) of the vehicles in the entire time-space domain is ______ (rounded off to the nearest integer).",
+          "image": "q63.png",
+          "answer": "52,58",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Flow"
+        },
+        {
+          "number": 64,
+          "type": "NUMERIC",
+          "text": "The following data is obtained from an axle load survey at a site:\n\nAverage rear axle load = 12000 kg\nNumber of commercial vehicles = 800 per day\n\nThe pavement at this site would be reconstructed over a period of 5 years from the date of survey. The design life of the reconstructed pavement is 15 years. Use the standard axle load as 8160 kg and the annual average vehicle growth rate as 4.0%. Assume that Equivalent Wheel Load Factor (EWLF) and Vehicle Damage Factor (VDF) are equal.\n\nThe cumulative standard axle (in msa) for the pavement design is ______ (rounded off to 2 decimal places).",
+          "answer": null,
+          "cancelled": true,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Pavement Design",
+          "note": "The official key gives marks to all (MTA)."
+        },
+        {
+          "number": 65,
+          "type": "NUMERIC",
+          "text": "A bird is resting on a point P at a height of 8 m above the Mean Sea Level (MSL). Upon hearing a loud noise, the bird flies parallel to the ground surface and reaches a point Q which is located at a height of 3 m above MSL. The ground surface has a falling gradient of 1 in 2. Ignoring the effects of curvature and refraction, the horizontal distance (in meters) between points P and Q is ______ (in integer).",
+          "answer": "10",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geomatics Engineering",
+          "topic": "Gradients"
+        }
+      ]
+    }
+  ]
+}

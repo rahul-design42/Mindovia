@@ -16,6 +16,9 @@ import path from 'path';
   process.env.MONGO_URI = db.getUri('mindovia');
   process.env.DB_NAME = ''; // not the one .env names
   process.env.NODE_ENV = 'development';
+  // Past papers straight from the project, without Firebase.
+  process.env.FIREBASE_SERVICE_ACCOUNT = '';
+  process.env.LIBRARY_DIR = '../papers';
   process.env.PORT = process.env.PORT || '5000';
   process.env.JWT_SECRET = process.env.JWT_SECRET || 'local-development-only';
   process.env.ENCRYPTION_KEY = process.env.ENCRYPTION_KEY || '0'.repeat(64);

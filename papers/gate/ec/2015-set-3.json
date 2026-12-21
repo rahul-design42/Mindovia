@@ -1,0 +1,908 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ec-2015-set-3",
+  "exam": "GATE",
+  "branch": "EC",
+  "year": 2015,
+  "set": 3,
+  "title": "GATE 2015 Electronics and Communication Engineering, Set 3",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "EC2015.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most appropriate word from the options given below to complete the following sentence.\n\nIf the athlete had wanted to come first in the race, he ______ several hours every day.",
+          "options": {
+            "A": "should practise",
+            "B": "should have practised",
+            "C": "practised",
+            "D": "should be practising"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence completion"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most suitable one word substitute for the following expression:\n\nConnotation of a road or way",
+          "options": {
+            "A": "Pertinacious",
+            "B": "Viaticum",
+            "C": "Clandestine",
+            "D": "Ravenous"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "One word substitutes"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the correct verb to fill in the blank below:\n\nLet us ______.",
+          "options": {
+            "A": "introvert",
+            "B": "alternate",
+            "C": "atheist",
+            "D": "altruist"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence completion"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Find the missing sequence in the letter series below:\nA, CD, GHI, ?, UVWXY",
+          "options": {
+            "A": "LMN",
+            "B": "MNO",
+            "C": "MNOP",
+            "D": "NOPQ"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Letter series"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "If $x > y > 1$, which of the following $\\underline{\\text{must}}$ be true?\n\ni. $\\ln x > \\ln y$\nii. $e^x > e^y$\niii. $y^x > x^y$\niv. $\\cos x > \\cos y$",
+          "options": {
+            "A": "(i) and (ii)",
+            "B": "(i) and (iii)",
+            "C": "(iii) and (iv)",
+            "D": "(ii) and (iv)"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Inequalities"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Ram and Shyam shared a secret and promised to each other that it would remain between them. Ram expressed himself in one of the following ways as given in the choices below. Identify the correct way as per standard English.",
+          "options": {
+            "A": "It would remain between you and me.",
+            "B": "It would remain between I and you.",
+            "C": "It would remain between you and I.",
+            "D": "It would remain with me."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Grammar"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "In the following question, the first and the last sentence of the passage are in order and numbered 1 and 6. The rest of the passage is split into 4 parts and numbered as 2, 3, 4, and 5. These 4 parts are not arranged in proper order. Read the sentences and arrange them in a logical sequence to make a passage and choose the correct sequence from the given options.\n\n1. On Diwali, the family rises early in the morning.\n2. The whole family, including the young and the old enjoy doing this.\n3. Children let off fireworks later in the night with their friends.\n4. At sunset, the lamps are lit and the family performs various rituals.\n5. Father, mother, and children visit relatives and exchange gifts and sweets.\n6. Houses look so pretty with lighted lamps all around.",
+          "options": {
+            "A": "2,5,3,4",
+            "B": "5,2,4,3",
+            "C": "3,5,4,2",
+            "D": "4,5,2,3"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Sentence ordering"
+        },
+        {
+          "number": 8,
+          "type": "NUMERIC",
+          "text": "From a circular sheet of paper of radius 30 cm, a sector of 10% area is removed. If the remaining part is used to make a conical surface, then the ratio of the radius and height of the cone is ______.",
+          "answer": "1.9,2.2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "General Aptitude",
+          "topic": "Mensuration"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "$\\log\\tan 1^\\circ + \\log\\tan 2^\\circ + \\ldots + \\log\\tan 89^\\circ$ is....",
+          "options": {
+            "A": "$1$",
+            "B": "$1/\\sqrt{2}$",
+            "C": "$0$",
+            "D": "$-1$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logarithms"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Ms. X will be in Bagdogra from 01/05/2014 to 20/05/2014 and from 22/05/2014 to 31/05/2014. On the morning of 21/05/2014, she will reach Kochi via Mumbai.\n\nWhich one of the statements below is logically valid and can be inferred from the above sentences?",
+          "options": {
+            "A": "Ms. X will be in Kochi for one day, only in May.",
+            "B": "Ms. X will be in Kochi for only one day in May.",
+            "C": "Ms. X will be only in Kochi for one day in May.",
+            "D": "Only Ms. X will be in Kochi for one day in May."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical reasoning"
+        }
+      ]
+    },
+    {
+      "title": "Electronics and Communication Engineering",
+      "questions": [
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "For $A = \\begin{bmatrix} 1 & \\tan x \\\\ -\\tan x & 1 \\end{bmatrix}$, the determinant of $A^T A^{-1}$ is",
+          "options": {
+            "A": "$\\sec^2 x$",
+            "B": "$\\cos 4x$",
+            "C": "$1$",
+            "D": "$0$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Determinants"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "The contour on the $x$-$y$ plane, where the partial derivative of $x^2+y^2$ with respect to $y$ is equal to the partial derivative of $6y+4x$ with respect to $x$, is",
+          "options": {
+            "A": "$y = 2$",
+            "B": "$x = 2$",
+            "C": "$x+y = 4$",
+            "D": "$x-y = 0$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Partial Derivatives"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "If $C$ is a circle of radius $r$ with centre $z_0$, in the complex $z$-plane and if $n$ is a non-zero integer, then $\\oint_C \\frac{dz}{(z-z_0)^{n+1}}$ equals",
+          "options": {
+            "A": "$2\\pi nj$",
+            "B": "$0$",
+            "C": "$\\frac{nj}{2\\pi}$",
+            "D": "$2\\pi n$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Integration"
+        },
+        {
+          "number": 14,
+          "type": "NUMERIC",
+          "text": "Consider the function $g(t) = e^{-t}\\sin(2\\pi t)u(t)$ where $u(t)$ is the unit step function. The area under $g(t)$ is ______.",
+          "answer": "0.14,0.16",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 15,
+          "type": "NUMERIC",
+          "text": "The value of $\\sum_{n=0}^{\\infty} n\\left(\\frac{1}{2}\\right)^n$ is ______.",
+          "answer": "2",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Series"
+        },
+        {
+          "number": 16,
+          "type": "NUMERIC",
+          "text": "For the circuit shown in the figure, the Thevenin equivalent voltage (in Volts) across terminals a-b is ______.",
+          "image": "q16.png",
+          "answer": "10",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Thevenin and Norton"
+        },
+        {
+          "number": 17,
+          "type": "NUMERIC",
+          "text": "In the circuit shown, the voltage $V_X$ (in Volts) is ______.",
+          "image": "q17.png",
+          "answer": "7.95,8.05",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Dependent Sources"
+        },
+        {
+          "number": 18,
+          "type": "NUMERIC",
+          "text": "At very high frequencies, the peak output voltage $V_0$ (in Volts) is ______.",
+          "image": "q18.png",
+          "answer": "0.49,0.51",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "AC Circuits"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following processes is preferred to form the gate dielectric ($\\text{SiO}_2$) of MOSFETs ?",
+          "options": {
+            "A": "Sputtering",
+            "B": "Molecular beam epitaxy",
+            "C": "Wet oxidation",
+            "D": "Dry oxidation"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electronic Devices",
+          "topic": "IC Fabrication"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "If the base width in a bipolar junction transistor is doubled, which one of the following statements will be TRUE?",
+          "options": {
+            "A": "Current gain will increase.",
+            "B": "Unity gain frequency will increase.",
+            "C": "Emitter-base junction capacitance will increase.",
+            "D": "Early Voltage will increase."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electronic Devices",
+          "topic": "BJT"
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "In the circuit shown in the figure, the BJT has a current gain ($\\beta$) of 50. For an emitter-base voltage $V_{EB}$ = 600 mV, the emitter-collector voltage $V_{EC}$ (in Volts) is ______.",
+          "image": "q21.png",
+          "answer": "2",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "BJT Biasing"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "In the circuit shown using an ideal opamp, the 3-dB cut-off frequency (in Hz) is ______.",
+          "image": "q22.png",
+          "answer": "159,160",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Active Filters"
+        },
+        {
+          "number": 23,
+          "type": "NUMERIC",
+          "text": "In the circuit shown, assume that diodes $D_1$ and $D_2$ are ideal. In the steady state condition, the average voltage $V_{ab}$ (in Volts) across the 0.5 $\\mu$F capacitor is ______.",
+          "image": "q23.png",
+          "answer": "100",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Diode Circuits"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "The circuit shown consists of J-K flip-flops, each with an active low asynchronous reset ($\\overline{R_d}$ input). The counter corresponding to this circuit is",
+          "image": "q24.png",
+          "options": {
+            "A": "a modulo-5 binary up counter",
+            "B": "a modulo-6 binary down counter",
+            "C": "a modulo-5 binary down counter",
+            "D": "a modulo-6 binary up counter"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "Counters"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown, diodes $D_1$, $D_2$ and $D_3$ are ideal, and the inputs $E_1$, $E_2$ and $E_3$ are “0 V” for logic ‘0’ and “10 V” for logic ‘1’. What logic gate does the circuit represent?",
+          "image": "q25.png",
+          "options": {
+            "A": "3-input OR gate",
+            "B": "3-input NOR gate",
+            "C": "3-input AND gate",
+            "D": "3-input XOR gate"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "Logic Gates"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following 8085 microprocessor programs correctly calculates the product of two 8-bit numbers stored in registers B and C?",
+          "options": {
+            "A": "```\n      MVI A, 00H\n      JNZ LOOP\n      CMP C\nLOOP  DCR B\n      HLT\n```",
+            "B": "```\n      MVI A, 00H\n      CMP C\nLOOP  DCR B\n      JNZ LOOP\n      HLT\n```",
+            "C": "```\n      MVI A, 00H\nLOOP  ADD C\n      DCR B\n      JNZ LOOP\n      HLT\n```",
+            "D": "```\n      MVI A, 00H\n      ADD C\n      JNZ LOOP\nLOOP  INR B\n      HLT\n```"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "Microprocessors"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "The impulse response of an LTI system can be obtained by",
+          "options": {
+            "A": "differentiating the unit ramp response",
+            "B": "differentiating the unit step response",
+            "C": "integrating the unit ramp response",
+            "D": "integrating the unit step response"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "LTI Systems"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a four-point moving average filter defined by the equation $y[n] = \\sum_{i=0}^{3} \\alpha_i\\,x[n-i]$. The condition on the filter coefficients that results in a null at zero frequency is",
+          "options": {
+            "A": "$\\alpha_1 = \\alpha_2 = 0;\\ \\alpha_0 = -\\alpha_3$",
+            "B": "$\\alpha_1 = \\alpha_2 = 1;\\ \\alpha_0 = -\\alpha_3$",
+            "C": "$\\alpha_0 = \\alpha_3 = 0;\\ \\alpha_1 = \\alpha_2$",
+            "D": "$\\alpha_1 = \\alpha_2 = 0;\\ \\alpha_0 = \\alpha_3$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Digital Filters"
+        },
+        {
+          "number": 29,
+          "type": "NUMERIC",
+          "text": "Consider the Bode plot shown in the figure. Assume that all the poles and zeros are real-valued.\n\nThe value of $f_H - f_L$ (in Hz) is ______.",
+          "image": "q29.png",
+          "answer": "8970",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Bode Plot"
+        },
+        {
+          "number": 30,
+          "type": "NUMERIC",
+          "text": "The phase margin (in degrees) of the system $G(s) = \\frac{10}{s(s+10)}$ is ______.",
+          "answer": "84.0,84.5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Phase Margin"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "The transfer function of a first-order controller is given as\n$$G_C(s) = \\frac{K(s+a)}{s+b}$$\nwhere $K, a$ and $b$ are positive real numbers. The condition for this controller to act as a phase lead compensator is",
+          "options": {
+            "A": "$a < b$",
+            "B": "$a > b$",
+            "C": "$K < ab$",
+            "D": "$K > ab$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Compensators"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "The modulation scheme commonly used for transmission from GSM mobile terminals is",
+          "options": {
+            "A": "4-QAM",
+            "B": "16-PSK",
+            "C": "Walsh-Hadamard orthogonal codes",
+            "D": "Gaussian Minimum Shift Keying (GMSK)"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Communications",
+          "topic": "Digital Modulation"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "A message signal $m(t) = A_m\\sin(2\\pi f_m t)$ is used to modulate the phase of a carrier $A_c\\cos(2\\pi f_c t)$ to get the modulated signal $y(t) = A_c\\cos(2\\pi f_c t + m(t))$. The bandwidth of $y(t)$",
+          "options": {
+            "A": "depends on $A_m$ but not on $f_m$",
+            "B": "depends on $f_m$ but not on $A_m$",
+            "C": "depends on both $A_m$ and $f_m$",
+            "D": "does not depend on $A_m$ or $f_m$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Communications",
+          "topic": "Angle Modulation"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "The directivity of an antenna array can be increased by adding more antenna elements, as a larger number of elements",
+          "options": {
+            "A": "improves the radiation efficiency",
+            "B": "increases the effective area of the antenna",
+            "C": "results in a better impedance matching",
+            "D": "allows more power to be transmitted by the antenna"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetics",
+          "topic": "Antennas"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "A coaxial cable is made of two brass conductors. The spacing between the conductors is filled with Teflon $(\\varepsilon'_r = 2.1, \\tan\\delta = 0)$. Which one of the following circuits can represent the lumped element model of a small piece of this cable having length $\\Delta z$?",
+          "optionImages": {
+            "A": "q35-a.png",
+            "B": "q35-b.png",
+            "C": "q35-c.png",
+            "D": "q35-d.png"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetics",
+          "topic": "Transmission Lines"
+        },
+        {
+          "number": 36,
+          "type": "NUMERIC",
+          "text": "The Newton-Raphson method is used to solve the equation $f(x) = x^3 - 5x^2 + 6x - 8 = 0$. Taking the initial guess as $x = 5$, the solution obtained at the end of the first iteration is ______.",
+          "answer": "4.25,4.35",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Methods"
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "A fair die with faces {1, 2, 3, 4, 5, 6} is thrown repeatedly till ‘3’ is observed for the first time. Let $X$ denote the number of times the die is thrown. The expected value of $X$ is ______.",
+          "answer": "6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Expectation"
+        },
+        {
+          "number": 38,
+          "type": "NUMERIC",
+          "text": "Consider the differential equation\n$$\\frac{d^2x(t)}{dt^2} + 3\\frac{dx(t)}{dt} + 2x(t) = 0.$$\nGiven $x(0) = 20$ and $x(1) = 10/e$, where $e = 2.718$, the value of $x(2)$ is ______.",
+          "answer": "0.83,0.88",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "A vector field $\\mathbf{D} = 2\\rho^2\\,\\mathbf{a}_\\rho + z\\,\\mathbf{a}_z$ exists inside a cylindrical region enclosed by the surfaces $\\rho = 1, z = 0$ and $z = 5$. Let $S$ be the surface bounding this cylindrical region. The surface integral of this field on $S$ $\\left(\\oiint_S \\mathbf{D}.\\mathbf{ds}\\right)$ is ______.",
+          "answer": "78,79",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "In the circuit shown, the current $I$ flowing through the 50 $\\Omega$ resistor will be zero if the value of capacitor C (in $\\mu$F) is ______.",
+          "image": "q40.png",
+          "answer": "20",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Resonance"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "The ABCD parameters of the following 2-port network are",
+          "image": "q41.png",
+          "options": {
+            "A": "$\\begin{bmatrix} 3.5+j2 & 20.5 \\\\ 20.5 & 3.5-j2 \\end{bmatrix}$",
+            "B": "$\\begin{bmatrix} 3.5+j2 & 30.5 \\\\ 0.5 & 3.5-j2 \\end{bmatrix}$",
+            "C": "$\\begin{bmatrix} 10 & 2+j0 \\\\ 2+j0 & 10 \\end{bmatrix}$",
+            "D": "$\\begin{bmatrix} 7+j4 & 0.5 \\\\ 30.5 & 7-j4 \\end{bmatrix}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Two-Port Networks"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "A network is described by the state model as\n$$\\begin{array}{l} \\dot{x}_1 = 2x_1 - x_2 + 3u \\\\ \\dot{x}_2 = -4x_2 - u \\\\ y = 3x_1 - 2x_2 \\end{array}$$\nThe transfer function $H(s) \\left(= \\frac{Y(s)}{U(s)}\\right)$ is",
+          "options": {
+            "A": "$\\frac{11s+35}{(s-2)(s+4)}$",
+            "B": "$\\frac{11s-35}{(s-2)(s+4)}$",
+            "C": "$\\frac{11s+38}{(s-2)(s+4)}$",
+            "D": "$\\frac{11s-38}{(s-2)(s+4)}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "State Space"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "The electric field profile in the depletion region of a p-n junction in equilibrium is shown in the figure. Which one of the following statements is NOT TRUE?",
+          "image": "q43.png",
+          "options": {
+            "A": "The left side of the junction is n-type and the right side is p-type",
+            "B": "Both the n-type and p-type depletion regions are uniformly doped",
+            "C": "The potential difference across the depletion region is 700 mV",
+            "D": "If the p-type region has a doping concentration of $10^{15}\\ \\text{cm}^{-3}$, then the doping concentration in the n-type region will be $10^{16}\\ \\text{cm}^{-3}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electronic Devices",
+          "topic": "PN Junction"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "The current in an enhancement mode NMOS transistor biased in saturation mode was measured to be 1 mA at a drain-source voltage of 5 V. When the drain-source voltage was increased to 6 V while keeping gate-source voltage same, the drain current increased to 1.02 mA. Assume that drain to source saturation voltage is much smaller than the applied drain-source voltage. The channel length modulation parameter $\\lambda$ (in $V^{-1}$) is ______.",
+          "answer": "0.018,0.026",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "MOSFET"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "An npn BJT having reverse saturation current $I_S = 10^{-15}\\ \\text{A}$ is biased in the forward active region with $V_{BE}$ = 700 mV. The thermal voltage ($V_T$) is 25 mV and the current gain ($\\beta$) may vary from 50 to 150 due to manufacturing variations. The maximum emitter current (in $\\mu$A) is ______.",
+          "answer": "1465,1485",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "BJT"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "A three bit pseudo random number generator is shown. Initially the value of output $Y \\equiv Y_2\\,Y_1\\,Y_0$ is set to 111. The value of output $Y$ after three clock cycles is",
+          "image": "q46.png",
+          "options": {
+            "A": "000",
+            "B": "001",
+            "C": "010",
+            "D": "100"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "Sequential Circuits"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "A universal logic gate can implement any Boolean function by connecting sufficient number of them appropriately. Three gates are shown.\n\nWhich one of the following statements is TRUE?",
+          "image": "q47.png",
+          "options": {
+            "A": "Gate 1 is a universal gate.",
+            "B": "Gate 2 is a universal gate.",
+            "C": "Gate 3 is a universal gate.",
+            "D": "None of the gates shown is a universal gate."
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "Logic Gates"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "An SR latch is implemented using TTL gates as shown in the figure. The set and reset pulse inputs are provided using the push-button switches. It is observed that the circuit fails to work as desired. The SR latch can be made functional by changing",
+          "image": "q48.png",
+          "options": {
+            "A": "NOR gates to NAND gates",
+            "B": "inverters to buffers",
+            "C": "NOR gates to NAND gates and inverters to buffers",
+            "D": "5 V to ground"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "Latches and Flip-Flops"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "In the circuit shown, assume that the opamp is ideal. If the gain ($v_o/v_{in}$) is $-12$, the value of R (in k$\\Omega$) is ______.",
+          "image": "q49.png",
+          "answer": "1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "In the circuit shown, both the enhancement mode NMOS transistors have the following characteristics: $k_n = \\mu_n C_{ox}(W/L) = 1\\ mA/V^2$; $V_{TN} = 1V$. Assume that the channel length modulation parameter $\\lambda$ is zero and body is shorted to source. The minimum supply voltage $V_{DD}$ (in volts) needed to ensure that transistor $M_1$ operates in saturation mode of operation is ______.",
+          "image": "q50.png",
+          "answer": "2.9,3.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "MOSFET Circuits"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "In the circuit shown, assume that the diodes $D_1$ and $D_2$ are ideal. The average value of voltage $V_{ab}$ (in Volts), across terminals ‘a’ and ‘b’ is ______.",
+          "image": "q51.png",
+          "answer": "4.85,5.15",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Diode Circuits"
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "Suppose $x[n]$ is an absolutely summable discrete-time signal. Its z-transform is a rational function with two poles and two zeroes. The poles are at $z = \\pm 2j$. Which one of the following statements is TRUE for the signal $x[n]$?",
+          "options": {
+            "A": "It is a finite duration signal.",
+            "B": "It is a causal signal.",
+            "C": "It is a non-causal signal.",
+            "D": "It is a periodic signal."
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Z-Transform"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "A realization of a stable discrete time system is shown in the figure. If the system is excited by a unit step sequence input $x[n]$, the response $y[n]$ is",
+          "image": "q53.png",
+          "options": {
+            "A": "$4\\left(-\\frac{1}{3}\\right)^n u[n] - 5\\left(-\\frac{2}{3}\\right)^n u[n]$",
+            "B": "$5\\left(-\\frac{2}{3}\\right)^n u[n] - 3\\left(-\\frac{1}{3}\\right)^n u[n]$",
+            "C": "$5\\left(\\frac{1}{3}\\right)^n u[n] - 5\\left(\\frac{2}{3}\\right)^n u[n]$",
+            "D": "$5\\left(\\frac{2}{3}\\right)^n u[n] - 5\\left(\\frac{1}{3}\\right)^n u[n]$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Z-Transform"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "Let $\\tilde{x}[n] = 1 + \\cos\\left(\\frac{\\pi n}{8}\\right)$ be a periodic signal with period 16. Its DFS coefficients are defined by $a_k = \\frac{1}{16}\\sum_{n=0}^{15}\\tilde{x}[n]\\exp(-j\\frac{\\pi}{8}kn)$ for all $k$. The value of the coefficient $a_{31}$ is ______.",
+          "answer": "0.48,0.52",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Discrete Fourier Series"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "Consider a continuous-time signal defined as\n$$x(t) = \\left(\\frac{\\sin(\\pi t/2)}{(\\pi t/2)}\\right) * \\sum_{n=-\\infty}^{\\infty}\\delta(t-10n)$$\nwhere ‘$*$’ denotes the convolution operation and $t$ is in seconds. The Nyquist sampling rate (in samples/sec) for $x(t)$ is ______.",
+          "answer": "0.39,0.41",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Sampling"
+        },
+        {
+          "number": 56,
+          "type": "NUMERIC",
+          "text": "The position control of a DC servo-motor is given in the figure. The values of the parameters are $K_T = 1\\ \\text{N-m/A}$, $R_a = 1\\ \\Omega$, $L_a = 0.1\\ \\text{H}$, $J = 5\\ \\text{kg-m}^2$, $B = 1\\ \\text{N-m/(rad/sec)}$ and $K_b = 1\\ \\text{V/(rad/sec)}$. The steady-state position response (in radians) due to unit impulse disturbance torque $T_d$ is ______.",
+          "image": "q56.png",
+          "answer": "-0.51,-0.49",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Steady-State Response"
+        },
+        {
+          "number": 57,
+          "type": "NUMERIC",
+          "text": "For the system shown in the figure, $s = -2.75$ lies on the root locus if $K$ is ______.",
+          "image": "q57.png",
+          "answer": "0.29,0.31",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Root Locus"
+        },
+        {
+          "number": 58,
+          "type": "NUMERIC",
+          "text": "The characteristic equation of an LTI system is given by $F(s) = s^5 + 2s^4 + 3s^3 + 6s^2 - 4s - 8 = 0$. The number of roots that lie strictly in the left half $s$-plane is ______.",
+          "answer": "2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Routh-Hurwitz Criterion"
+        },
+        {
+          "number": 59,
+          "type": "NUMERIC",
+          "text": "Two sequences $x_1[n]$ and $x_2[n]$ have the same energy. Suppose $x_1[n] = \\alpha\\,0.5^n\\,u[n]$, where $\\alpha$ is a positive real number and $u[n]$ is the unit step sequence. Assume\n$$x_2[n] = \\begin{cases} \\sqrt{1.5} & \\text{for } n = 0, 1 \\\\ 0 & \\text{otherwise.} \\end{cases}$$\nThen the value of $\\alpha$ is ______.",
+          "answer": "1.49,1.51",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Signal Energy"
+        },
+        {
+          "number": 60,
+          "type": "NUMERIC",
+          "text": "The variance of the random variable $X$ with probability density function $f(x) = \\frac{1}{2}|x|e^{-|x|}$ is ______.",
+          "answer": "6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Random Variables"
+        },
+        {
+          "number": 61,
+          "type": "SINGLE_CORRECT",
+          "text": "The complex envelope of the bandpass signal $x(t) = -\\sqrt{2}\\left(\\frac{\\sin(\\pi t/5)}{\\pi t/5}\\right)\\sin(\\pi t - \\frac{\\pi}{4})$, centered about $f = \\frac{1}{2}$ Hz, is",
+          "options": {
+            "A": "$\\left(\\frac{\\sin(\\pi t/5)}{\\pi t/5}\\right)e^{j\\frac{\\pi}{4}}$",
+            "B": "$\\left(\\frac{\\sin(\\pi t/5)}{\\pi t/5}\\right)e^{-j\\frac{\\pi}{4}}$",
+            "C": "$\\sqrt{2}\\left(\\frac{\\sin(\\pi t/5)}{\\pi t/5}\\right)e^{j\\frac{\\pi}{4}}$",
+            "D": "$\\sqrt{2}\\left(\\frac{\\sin(\\pi t/5)}{\\pi t/5}\\right)e^{-j\\frac{\\pi}{4}}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Communications",
+          "topic": "Bandpass Signals"
+        },
+        {
+          "number": 62,
+          "type": "NUMERIC",
+          "text": "A random binary wave $y(t)$ is given by\n$$y(t) = \\sum_{n=-\\infty}^{\\infty} X_n\\,p(t-nT-\\phi)$$\nwhere $p(t) = u(t)-u(t-T)$, $u(t)$ is the unit step function and $\\phi$ is an independent random variable with uniform distribution in $[0, T]$. The sequence $\\{X_n\\}$ consists of independent and identically distributed binary valued random variables with $P\\{X_n = +1\\} = P\\{X_n = -1\\} = 0.5$ for each $n$.\n\nThe value of the autocorrelation $R_{yy}\\left(\\frac{3T}{4}\\right) \\triangleq E\\left[y(t)y\\left(t-\\frac{3T}{4}\\right)\\right]$ equals ______.",
+          "answer": "0.24,0.26",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Random Processes"
+        },
+        {
+          "number": 63,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the 3 m long lossless air-filled transmission line shown in the figure. It has a characteristic impedance of $120\\pi\\ \\Omega$, is terminated by a short circuit, and is excited with a frequency of 37.5 MHz. What is the nature of the input impedance ($Z_{in}$)?",
+          "image": "q63.png",
+          "options": {
+            "A": "Open",
+            "B": "Short",
+            "C": "Inductive",
+            "D": "Capacitive"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetics",
+          "topic": "Transmission Lines"
+        },
+        {
+          "number": 64,
+          "type": "NUMERIC",
+          "text": "A 200 m long transmission line having parameters shown in the figure is terminated into a load $R_L$. The line is connected to a 400 V source having source resistance $R_S$ through a switch, which is closed at $t = 0$. The transient response of the circuit at the input of the line ($z = 0$) is also drawn in the figure. The value of $R_L$ (in $\\Omega$) is ______.",
+          "image": "q64.png",
+          "answer": "29,31",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Transmission Lines"
+        },
+        {
+          "number": 65,
+          "type": "NUMERIC",
+          "text": "A coaxial capacitor of inner radius 1 mm and outer radius 5 mm has a capacitance per unit length of 172 pF/m. If the ratio of outer radius to inner radius is doubled, the capacitance per unit length (in pF/m) is ______.",
+          "answer": "120.0,120.4",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Capacitance"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1022 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ce-2009",
+  "exam": "GATE",
+  "branch": "CE",
+  "year": 2009,
+  "set": null,
+  "title": "GATE 2009 Civil Engineering",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 60,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "CE2009.pdf",
+    "answerKey": "missing"
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "text": "Examine the test arrangement and the soil properties given below:",
+      "image": "p1.png"
+    },
+    {
+      "id": "p2",
+      "text": "Following chemical species were reported for water sample from a well :\n\n$$\\begin{array}{|l|c|}\\hline \\text{Species} & \\text{Concentration} \\\\ & \\text{(milli equivalent/L)} \\\\ \\hline \\text{Chloride } (\\text{Cl}^-) & 15 \\\\ \\hline \\text{Sulphate } (\\text{SO}_4^{2-}) & 15 \\\\ \\hline \\text{Carbonate } (\\text{CO}_3^{2-}) & 05 \\\\ \\hline \\text{Bicarbonate } (\\text{HCO}_3^-) & 30 \\\\ \\hline \\text{Calcium } (\\text{Ca}^{2+}) & 12 \\\\ \\hline \\text{Magnesium } (\\text{Mg}^{2+}) & 18 \\\\ \\hline \\text{pH} & 8.5 \\\\ \\hline \\end{array}$$"
+    },
+    {
+      "id": "p3",
+      "text": "One hour triangular unit hydrograph of a watershed has the peak discharge of 60 m$^3$/sec.cm at 10 hours and time base of 30 hours. The $\\phi$ index is 0.4 cm per hour and base flow is 15 m$^3$/sec."
+    },
+    {
+      "id": "p4",
+      "text": "In the cantilever beam PQR shown in figure below, the segment PQ has flexural rigidity $EI$ and the segment QR has infinite flexural rigidity.",
+      "image": "p4.png"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Civil Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "A square matrix B is skew-symmetric if",
+          "options": {
+            "A": "$B^T = -B$",
+            "B": "$B^T = B$",
+            "C": "$B^{-1} = B$",
+            "D": "$B^{-1} = B^T$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrices"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "For a scalar function $f(x, y, z) = x^2 + 3y^2 + 2z^2$, the gradient at the point P (1, 2, –1) is",
+          "options": {
+            "A": "$2\\vec{i} + 6\\vec{j} + 4\\vec{k}$",
+            "B": "$2\\vec{i} + 12\\vec{j} - 4\\vec{k}$",
+            "C": "$2\\vec{i} + 12\\vec{j} + 4\\vec{k}$",
+            "D": "$\\sqrt{56}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "The analytic function $f(z) = \\frac{z-1}{z^2+1}$ has singularities at",
+          "options": {
+            "A": "1 and –1",
+            "B": "1 and $i$",
+            "C": "1 and $-i$",
+            "D": "$i$ and $-i$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Variables"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "A thin walled cylindrical pressure vessel having a radius of 0.5 m and wall thickness of 25 mm is subjected to an internal pressure of 700 kPa. The hoop stress developed is",
+          "options": {
+            "A": "14 MPa",
+            "B": "1.4 MPa",
+            "C": "0.14 MPa",
+            "D": "0.014 MPa"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Pressure Vessels"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "The modulus of rupture of concrete in terms of its characteristic cube compressive strength ($f_{ck}$) in MPa according to IS 456:2000 is",
+          "options": {
+            "A": "$5000 f_{ck}$",
+            "B": "$0.7 f_{ck}$",
+            "C": "$5000\\sqrt{f_{ck}}$",
+            "D": "$0.7\\sqrt{f_{ck}}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Reinforced Concrete"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "In the theory of plastic bending of beams, the ratio of plastic moment to yield moment is called",
+          "options": {
+            "A": "shape factor",
+            "B": "plastic section modulus",
+            "C": "modulus of resilience",
+            "D": "rigidity modulus"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Plastic Analysis"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "For limit state of collapse, the partial safety factors recommended by IS 456:2000 for estimating the design strength of concrete and reinforcing steel are respectively",
+          "options": {
+            "A": "1.15 and 1.5",
+            "B": "1.0 and 1.0",
+            "C": "1.5 and 1.15",
+            "D": "1.5 and 1.0"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Reinforced Concrete"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "The point within the cross sectional plane of a beam through which the resultant of the external loading on the beam has to pass through to ensure pure bending without twisting of the cross-section of the beam is called",
+          "options": {
+            "A": "moment centre",
+            "B": "centroid",
+            "C": "shear centre",
+            "D": "elastic center"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Shear Centre"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "The square root of the ratio of moment of inertia of the cross section to its cross sectional area is called",
+          "options": {
+            "A": "second moment of area",
+            "B": "slenderness ratio",
+            "C": "section modulus",
+            "D": "radius of gyration"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Section Properties"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Deposit with flocculated structure is formed when",
+          "options": {
+            "A": "clay particles settle on sea bed",
+            "B": "clay particles settle on fresh water lake bed",
+            "C": "sand particles settle on river bed",
+            "D": "sand particles settle on sea bed"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Soil Structure"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "Dilatancy correction is required when a strata is",
+          "options": {
+            "A": "cohesive and saturated and also has N value of SPT > 15",
+            "B": "saturated silt/fine sand and N value of SPT <10 after the overburden correction",
+            "C": "saturated silt/fine sand and N value of SPT >15 after the overburden correction",
+            "D": "coarse sand under dry condition and N value of SPT <10 after the overburden correction"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Standard Penetration Test"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "A precast concrete pile is driven with a 50 kN hammer falling through a height of 1.0 m with an efficiency of 0.6. The set value observed is 4 mm per blow and the combined temporary compression of the pile, cushion and the ground is 6 mm. As per Modified Hiley Formula, the ultimate resistance of the pile is",
+          "options": {
+            "A": "3000 kN",
+            "B": "4285.7 kN",
+            "C": "8333 kN",
+            "D": "11905 kN"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Pile Foundations"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "Direct step method of computation for gradually varied flow is",
+          "options": {
+            "A": "applicable to non-prismatic channels",
+            "B": "applicable to prismatic channels",
+            "C": "applicable to both prismatic and non-prismatic channels",
+            "D": "not applicable to both prismatic and non-prismatic channels"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Gradually Varied Flow"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "The relationship among specific yield (S$_y$), specific retention (S$_r$) and porosity ($\\eta$) of an aquifer is",
+          "options": {
+            "A": "$S_y = S_r + \\eta$",
+            "B": "$S_y = S_r - \\eta$",
+            "C": "$S_y = \\eta - S_r$",
+            "D": "$S_y = S_r + 2\\eta$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Groundwater"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "The depth of flow in an alluvial channel is 1.5 m. If critical velocity ratio is 1.1 and Manning's $n$ is 0.018, the critical velocity of the channel as per Kennedy's method is",
+          "options": {
+            "A": "0.713 m/s",
+            "B": "0.784 m/s",
+            "C": "0.879 m/s",
+            "D": "1.108 m/s"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Alluvial Canals"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "The reference pressure used in the determination of sound pressure level is",
+          "options": {
+            "A": "20 $\\mu$Pa",
+            "B": "20 db",
+            "C": "10 $\\mu$Pa",
+            "D": "10 db"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Noise Pollution"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "Particulate matter (fly ash) carried in effluent gases from the furnaces burning fossil fuels are better removed by",
+          "options": {
+            "A": "Cotton bag house filter",
+            "B": "Electrostatic precipitator (ESP)",
+            "C": "Cyclone",
+            "D": "Wet scrubber"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Air Pollution Control"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of lateral friction or side friction used in the design of horizontal curve as per Indian Roads Congress guidelines is",
+          "options": {
+            "A": "0.40",
+            "B": "0.35",
+            "C": "0.24",
+            "D": "0.15"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Geometric Design"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "During a CBR test, the load sustained by a remolded soil specimen at 5.0 mm penetration is 50 kg. The CBR value of the soil will be",
+          "options": {
+            "A": "10.0 %",
+            "B": "5.0 %",
+            "C": "3.6 %",
+            "D": "2.4 %"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Subgrade Soil Tests"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "In quadrantal bearing system, bearing of a line varies from",
+          "options": {
+            "A": "0° to 360°",
+            "B": "0° to 180°",
+            "C": "0° to 90°",
+            "D": "0° N to 90° S"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geomatics Engineering",
+          "topic": "Bearings"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "For a scalar function $f(x, y, z) = x^2 + 3y^2 + 2z^2$, the directional derivative at the point P (1, 2, –1) in the direction of a vector $\\vec{i} - \\vec{j} + 2\\vec{k}$ is",
+          "options": {
+            "A": "–18",
+            "B": "$-3\\sqrt{6}$",
+            "C": "$3\\sqrt{6}$",
+            "D": "18"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of the integral $\\int_C \\frac{\\cos(2\\pi z)}{(2z-1)(z-3)}dz$ (where C is a closed curve given by $|z| = 1$) is",
+          "options": {
+            "A": "$-\\pi i$",
+            "B": "$\\frac{\\pi i}{5}$",
+            "C": "$\\frac{2\\pi i}{5}$",
+            "D": "$\\pi i$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Variables"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "Solution of the differential equation $3y\\frac{dy}{dx} + 2x = 0$ represents a family of",
+          "options": {
+            "A": "ellipses",
+            "B": "circles",
+            "C": "parabolas",
+            "D": "hyperbolas"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "Laplace transform for the function $f(x) = \\cosh(ax)$ is",
+          "options": {
+            "A": "$\\frac{a}{s^2-a^2}$",
+            "B": "$\\frac{s}{s^2-a^2}$",
+            "C": "$\\frac{a}{s^2+a^2}$",
+            "D": "$\\frac{s}{s^2+a^2}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "In the solution of the following set of linear equations by Gauss elimination using partial pivoting\n\n$5x + y + 2z = 34;$ $4y - 3z = 12;$ and $10x - 2y + z = -4;$\n\nthe pivots for elimination of $x$ and $y$ are",
+          "options": {
+            "A": "10 and 4",
+            "B": "10 and 2",
+            "C": "5 and 4",
+            "D": "5 and – 4"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Methods"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "The standard normal probability function can be approximated as\n\n$$F(x_N) = \\frac{1}{1 + \\exp\\left(-1.7255\\, x_N |x_N|^{0.12}\\right)}$$\n\nwhere $x_N$ = standard normal deviate. If mean and standard deviation of annual precipitation are 102 cm and 27 cm respectively, the probability that the annual precipitation will be between 90 cm and 102 cm is",
+          "options": {
+            "A": "66.7 %",
+            "B": "50.0 %",
+            "C": "33.3 %",
+            "D": "16.7 %"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following statements:\n\nI. On a principal plane, only normal stress acts.\nII. On a principal plane, both normal and shear stresses act.\nIII. On a principal plane, only shear stress acts.\nIV. Isotropic state of stress is independent of frame of reference.\n\nThe TRUE statements are",
+          "options": {
+            "A": "I and IV",
+            "B": "II",
+            "C": "II and IV",
+            "D": "II and III"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Principal Stresses"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "The degree of static indeterminacy of a rigidly jointed frame in a horizontal plane and subjected to vertical loads only, as shown in figure below, is",
+          "image": "q28.png",
+          "options": {
+            "A": "6",
+            "B": "4",
+            "C": "3",
+            "D": "1"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Static Indeterminacy"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "A 12 mm thick plate is connected to two 8 mm thick plates, on either side through a 16 mm diameter power driven field rivet as shown in the figure below. Assuming permissible shear stress as 90 MPa and permissible bearing stress as 270 MPa in the rivet, the rivet value of the joint is",
+          "image": "q29.png",
+          "options": {
+            "A": "56.70 kN",
+            "B": "43.29 kN",
+            "C": "36.19 kN",
+            "D": "21.65 kN"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Riveted Connections"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "A hollow circular shaft has an outer diameter of 100 mm and a wall thickness of 25 mm. The allowable shear stress in the shaft is 125 MPa. The maximum torque the shaft can transmit is",
+          "options": {
+            "A": "46 kN m",
+            "B": "24.5 kN m",
+            "C": "23 kN m",
+            "D": "11.5 kN m"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Torsion"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following statements for a compression member :\n\nI. The elastic critical stress in compression increases with decrease in slenderness ratio.\nII. The effective length depends on the boundary conditions at its ends.\nIII. The elastic critical stress in compression is independent of the slenderness ratio.\nIV. The ratio of the effective length to its radius of gyration is called as slenderness ratio.\n\nThe TRUE statements are",
+          "options": {
+            "A": "II and III",
+            "B": "III and IV",
+            "C": "II, III and IV",
+            "D": "I, II and IV"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Compression Members"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "Group I gives the shear force diagrams and Group II gives the diagrams of beams with supports and loading. Match the Group I with Group II.",
+          "image": "q32.png",
+          "options": {
+            "A": "P-3, Q-1, R-2, S-4",
+            "B": "P-3, Q-4, R-2, S-1",
+            "C": "P-2, Q-1, R-4, S-3",
+            "D": "P-2, Q-4, R-3, S-4"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Shear Force Diagrams",
+          "note": "Option D gives 4 for both Q and S; printed so."
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "A rectangular concrete beam of width 120 mm and depth 200 mm is prestressed by pretensioning to a force of 150 kN at an eccentricity of 20 mm. The cross sectional area of the prestressing steel is 187.5 mm$^2$. Take modulus of elasticity of steel and concrete as $2.1 \\times 10^5$ MPa and $3.0 \\times 10^4$ MPa respectively. The percentage loss of stress in the prestressing steel due to elastic deformation of concrete is",
+          "options": {
+            "A": "8.75",
+            "B": "6.125",
+            "C": "4.81",
+            "D": "2.19"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Prestressed Concrete"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "Column I gives a list of test methods for evaluating properties of concrete and Column II gives the list of properties.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Column I} & \\text{Column II} \\\\ \\hline \\text{P. Resonant} & \\text{1. Tensile strength} \\\\ \\text{frequency test} & \\\\ \\hline \\text{Q. Rebound} & \\text{2. Dynamic modulus} \\\\ \\text{hammer test} & \\text{of elasticity} \\\\ \\hline \\text{R. Split cylinder} & \\text{3. Workability} \\\\ \\text{test} & \\\\ \\hline \\text{S. Compacting} & \\text{4. Compressive} \\\\ \\text{factor test} & \\text{strength} \\\\ \\hline \\end{array}$$\n\nThe correct match of the test with the property is",
+          "options": {
+            "A": "P-2, Q-4, R-1, S-3",
+            "B": "P-2, Q-1, R-4, S-3",
+            "C": "P-2, Q-4, R-3, S-1",
+            "D": "P-4, Q-3, R-1, S-2"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Construction Materials and Management",
+          "topic": "Concrete Tests"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "The laboratory test results of a soil sample are given below:\n\nPercentage finer than 4.75 mm = 60\nPercentage finer than 0.075 mm = 30\nLiquid Limit = 35 %\nPlastic Limit = 27 %\n\nThe soil classification is",
+          "options": {
+            "A": "GM",
+            "B": "SM",
+            "C": "GC",
+            "D": "ML–MI"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Soil Classification"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "A plate load test is carried out on a 300 mm × 300 mm plate placed at 2 m below the ground level to determine the bearing capacity of a 2 m × 2 m footing placed at same depth of 2 m on a homogeneous sand deposit extending 10 m below ground. The ground water table is 3 m below the ground level. Which of the following factors $\\underline{\\text{does not}}$ require a correction to the bearing capacity determined based on the load test ?",
+          "options": {
+            "A": "Absence of the overburden pressure during the test",
+            "B": "Size of the plate is much smaller than the footing size",
+            "C": "Influence of the ground water table",
+            "D": "Settlement is recorded only over a limited period of one or two days"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Plate Load Test"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "Water flows through a 100 mm diameter pipe with a velocity of 0.015 m/sec. If the kinematic viscosity of water is $1.13 \\times 10^{-6}$ m$^2$/sec, the friction factor of the pipe material is",
+          "options": {
+            "A": "0.0015",
+            "B": "0.032",
+            "C": "0.037",
+            "D": "0.048"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Water Resources Engineering",
+          "topic": "Flow in Pipes"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "A rectangular open channel of width 4.5 m is carrying a discharge of 100 m$^3$/sec. The critical depth of the channel is",
+          "options": {
+            "A": "7.09 m",
+            "B": "3.69 m",
+            "C": "2.16 m",
+            "D": "1.31 m"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Water Resources Engineering",
+          "topic": "Critical Flow"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "Water ($\\gamma_w$ = 9.879 kN/m$^3$) flows with a flow rate of 0.3 m$^3$/sec through a pipe AB of 10 m length and of uniform cross section. The end 'B' is above end 'A' and the pipe makes an angle of 30° to the horizontal. For a pressure of 12 kN/m$^2$ at the end 'B', the corresponding pressure at the end 'A' is",
+          "options": {
+            "A": "12.0 kN/m$^2$",
+            "B": "17.0 kN/m$^2$",
+            "C": "56.4 kN/m$^2$",
+            "D": "61.4 kN/m$^2$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Water Resources Engineering",
+          "topic": "Bernoulli's Equation"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "An agricultural land of 437 ha is to be irrigated for a particular crop. The base period of the crop is 90 days and the total depth of water required by the crop is 105 cm. If a rainfall of 15 cm occurs during the base period, the duty of irrigation water is",
+          "options": {
+            "A": "437 ha/cumec",
+            "B": "486 ha/cumec",
+            "C": "741 ha/cumec",
+            "D": "864 ha/cumec"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Water Resources Engineering",
+          "topic": "Irrigation"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "$$\\begin{array}{|l|l|}\\hline \\text{Column I} & \\text{Column II} \\\\ \\hline \\text{P. Coriolis effect} & \\text{1. Rotation of earth} \\\\ \\hline \\text{Q. Fumigation} & \\text{2. Lapse rate and} \\\\ & \\text{vertical temperature} \\\\ & \\text{profile} \\\\ \\hline \\text{R. Ozone layer} & \\text{3. Inversion} \\\\ \\hline \\text{S. Maximum} & \\text{4. Dobson} \\\\ \\text{mixing depth} & \\\\ \\text{(mixing height)} & \\\\ \\hline \\end{array}$$\n\nThe correct match of Column I with Column II is",
+          "options": {
+            "A": "P-2, Q-1, R-4, S-3",
+            "B": "P-2, Q-1, R-3, S-4",
+            "C": "P-1, Q-3, R-2, S-4",
+            "D": "P-1, Q-3, R-4, S-2"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environmental Engineering",
+          "topic": "Air Pollution"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "A horizontal flow primary clarifier treats wastewater in which 10%, 60% and 30% of particles have settling velocities of 0.1 mm/s, 0.2 mm/s, and 1.0 mm/s respectively. What would be the total percentage of particles removed if clarifier operates at a Surface Overflow Rate (SOR) of 43.2 m$^3$/m$^2$.d ?",
+          "options": {
+            "A": "43 %",
+            "B": "56 %",
+            "C": "86 %",
+            "D": "100 %"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environmental Engineering",
+          "topic": "Sedimentation"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "An aerobic reactor receives wastewater at a flow rate of 500 m$^3$/d having a COD of 2000 mg/L. The effluent COD is 400 mg/L. Assuming that wastewater contains 80% biodegradable waste, the daily volume of methane produced by the reactor is",
+          "options": {
+            "A": "0.224 m$^3$",
+            "B": "0.280 m$^3$",
+            "C": "224 m$^3$",
+            "D": "280 m$^3$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environmental Engineering",
+          "topic": "Wastewater Treatment",
+          "note": "\"An aerobic reactor\" is printed so; methane is produced by an anaerobic reactor."
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "$$\\begin{array}{|l|l|}\\hline \\text{Column I} & \\text{Column II} \\\\ \\hline \\text{P. Grit chamber} & \\text{1. Zone settling} \\\\ \\hline \\text{Q. Secondary} & \\text{2. Stoke's law} \\\\ \\text{settling tank} & \\\\ \\hline \\text{R. Activated} & \\text{3. Aerobic} \\\\ \\text{sludge process} & \\\\ \\hline \\text{S. Trickling filter} & \\text{4. Contact} \\\\ & \\text{stabilisation} \\\\ \\hline \\end{array}$$\n\nThe correct match of Column I with Column II is",
+          "options": {
+            "A": "P-1, Q-2, R-3, S-4",
+            "B": "P-2, Q-1, R-3, S-4",
+            "C": "P-1, Q-2, R-4, S-3",
+            "D": "P-2, Q-1, R-4, S-3"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environmental Engineering",
+          "topic": "Wastewater Treatment"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following stress combinations are appropriate in identifying the critical condition for the design of concrete pavements ?\n\n$$\\begin{array}{|l|l|}\\hline \\text{Type of Stress} & \\text{Location} \\\\ \\hline \\text{P. Load} & \\text{1. Corner} \\\\ \\hline \\text{Q. Temperature} & \\text{2. Edge} \\\\ \\hline & \\text{3. Interior} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P-2, Q-3",
+            "B": "P-1, Q-3",
+            "C": "P-3, Q-1",
+            "D": "P-2, Q-2"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Transportation Engineering",
+          "topic": "Rigid Pavements"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "A crest vertical curve joins two gradients of +3% and –2% for a design speed of 80 km/h and the corresponding stopping sight distance of 120 m. The height of driver's eye and the object above the road surface are 1.20 m and 0.15 m respectively. The curve length (which is less than stopping sight distance) to be provided is",
+          "options": {
+            "A": "120 m",
+            "B": "152 m",
+            "C": "163 m",
+            "D": "240 m"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Transportation Engineering",
+          "topic": "Geometric Design"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "On a specific highway, the speed-density relationship follows the Greenberg's model $[v = v_f \\ln(k_j/k)]$, where $v_f$ and $k_j$ are the free flow speed and jam density respectively. When the highway is operating at capacity, the density obtained as per this model is",
+          "options": {
+            "A": "$e.k_j$",
+            "B": "$k_j$",
+            "C": "$k_j/2$",
+            "D": "$k_j/e$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Flow"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "A three-phase traffic signal at an intersection is designed for flows shown in the figure below. There are six groups of flows identified by the numbers 1 through 6. Among these 1, 3, 4, and 6 are through flows and, 2 and 5 are right turning. Which phasing scheme is $\\underline{\\text{not feasible}}$ ?\n\n$$\\begin{array}{|c|c|c|c|}\\hline \\text{Combination} & \\text{Phase} & \\text{Phase} & \\text{Phase} \\\\ \\text{choice} & \\text{I} & \\text{II} & \\text{III} \\\\ \\hline \\text{P} & 1, 4 & 2, 5 & 3, 6 \\\\ \\hline \\text{Q} & 1, 2 & 4, 5 & 3, 6 \\\\ \\hline \\text{R} & 2, 5 & 1, 3 & 4, 6 \\\\ \\hline \\text{S} & 1, 4 & 2, 6 & 3, 5 \\\\ \\hline \\end{array}$$",
+          "image": "q48.png",
+          "options": {
+            "A": "P",
+            "B": "Q",
+            "C": "R",
+            "D": "S"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Signals"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "The magnetic bearing of a line AB was N 59° 30′ W in the year 1967, when the declination was 4° 10′ E. If the present declination is 3° W, the whole circle bearing of the line is",
+          "options": {
+            "A": "299° 20′",
+            "B": "307° 40′",
+            "C": "293° 20′",
+            "D": "301° 40′"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geomatics Engineering",
+          "topic": "Bearings"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "Determine the correctness or otherwise of the following Assertion [a] and the Reason [r] :\n\nAssertion [a]: Curvature correction must be applied when the sights are long.\n\nReason [r]: Line of collimation is not a level line but is tangential to the level line.",
+          "options": {
+            "A": "Both [a] and [r] are true and [r] is the correct reason for [a].",
+            "B": "Both [a] and [r] are true but [r] is not the correct reason for [a].",
+            "C": "Both [a] and [r] are false.",
+            "D": "[a] is false but [r] is true."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geomatics Engineering",
+          "topic": "Levelling"
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "The maximum pressure that can be applied with a factor of safety of 3 through the concrete block, ensuring no bearing capacity failure in soil using Terzaghi's bearing capacity equation without considering the shape factor, depth factor and inclination factor is",
+          "options": {
+            "A": "26.67 kPa",
+            "B": "60 kPa",
+            "C": "90 kPa",
+            "D": "120 kPa"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Bearing Capacity",
+          "passage": "p1"
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "The maximum resistance offered by the soil through skin friction while pulling out the pile from the ground is",
+          "options": {
+            "A": "104.9 kN",
+            "B": "209.8 kN",
+            "C": "236 kN",
+            "D": "472 kN"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Pile Foundations",
+          "passage": "p1"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "Total hardness in mg/L as CaCO$_3$ is",
+          "options": {
+            "A": "1500",
+            "B": "2000",
+            "C": "3000",
+            "D": "5000"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environmental Engineering",
+          "topic": "Water Quality",
+          "passage": "p2"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "Alkalinity present in the water in mg/L as CaCO$_3$ is",
+          "options": {
+            "A": "250",
+            "B": "1500",
+            "C": "1750",
+            "D": "5000"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environmental Engineering",
+          "topic": "Water Quality",
+          "passage": "p2"
+        },
+        {
+          "number": 55,
+          "type": "SINGLE_CORRECT",
+          "text": "The catchment area of the watershed is",
+          "options": {
+            "A": "3.24 km$^2$",
+            "B": "32.4 km$^2$",
+            "C": "324 km$^2$",
+            "D": "3240 km$^2$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Water Resources Engineering",
+          "topic": "Unit Hydrograph",
+          "passage": "p3"
+        },
+        {
+          "number": 56,
+          "type": "SINGLE_CORRECT",
+          "text": "If there is rainfall of 5.4 cm in 1 hour, the ordinate of the flood hydrograph at 15$^{\\text{th}}$ hour is",
+          "options": {
+            "A": "225 m$^3$/sec",
+            "B": "240 m$^3$/sec",
+            "C": "249 m$^3$/sec",
+            "D": "258 m$^3$/sec"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Water Resources Engineering",
+          "topic": "Unit Hydrograph",
+          "passage": "p3"
+        },
+        {
+          "number": 57,
+          "type": "SINGLE_CORRECT",
+          "text": "The deflection and slope of the beam at 'Q' are respectively",
+          "options": {
+            "A": "$\\frac{5WL^3}{6EI}$ and $\\frac{3WL^2}{2EI}$",
+            "B": "$\\frac{WL^3}{3EI}$ and $\\frac{WL^2}{2EI}$",
+            "C": "$\\frac{WL^3}{2EI}$ and $\\frac{WL^2}{EI}$",
+            "D": "$\\frac{WL^3}{3EI}$ and $\\frac{3WL^2}{2EI}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Deflection of Beams",
+          "passage": "p4"
+        },
+        {
+          "number": 58,
+          "type": "SINGLE_CORRECT",
+          "text": "The deflection of the beam at 'R' is",
+          "options": {
+            "A": "$\\frac{8WL^3}{EI}$",
+            "B": "$\\frac{5WL^3}{6EI}$",
+            "C": "$\\frac{7WL^3}{3EI}$",
+            "D": "$\\frac{8WL^3}{6EI}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Deflection of Beams",
+          "passage": "p4"
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "A saturated undisturbed sample from a clay strata has moisture content of 22.22% and specific weight of 2.7. Assuming $\\gamma_w$ = 10 kN/m$^3$, the void ratio and the saturated unit weight of the clay, respectively are",
+          "options": {
+            "A": "0.6 and 16.875 kN/m$^3$",
+            "B": "0.3 and 20.625 kN/m$^3$",
+            "C": "0.6 and 20.625 kN/m$^3$",
+            "D": "0.3 and 16.975 kN/m$^3$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Phase Relations",
+          "note": "\"specific weight of 2.7\" is printed so (specific gravity)."
+        },
+        {
+          "number": 60,
+          "type": "SINGLE_CORRECT",
+          "text": "Using the properties of the clay layer derived from the above question, the consolidation settlement of the same clay layer under a square footing (neglecting its self weight) with additional data shown in the figure below (assume the stress distribution as 1H:2V from the edge of the footing and $\\gamma_w$ = 10 kN/m$^3$) is",
+          "image": "q60.png",
+          "options": {
+            "A": "32.78 mm",
+            "B": "61.75 mm",
+            "C": "79.5 mm",
+            "D": "131.13 mm"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Consolidation",
+          "note": "Linked with Q.59, which is \"the above question\"."
+        }
+      ]
+    }
+  ]
+}

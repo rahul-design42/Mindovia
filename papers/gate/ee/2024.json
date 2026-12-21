@@ -1,0 +1,967 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ee-2024",
+  "exam": "GATE",
+  "branch": "EE",
+  "year": 2024,
+  "set": null,
+  "title": "GATE 2024 Electrical Engineering",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2026.iitg.ac.in",
+    "file": "2024_EE24S8.pdf",
+    "answerKey": "official"
+  },
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "If ‘→’ denotes increasing order of intensity, then the meaning of the words\n\n[talk → shout → scream] is analogous to [please → ______ → pander].\n\nWhich one of the given options is appropriate to fill the blank?",
+          "options": {
+            "A": "flatter",
+            "B": "flutter",
+            "C": "fritter",
+            "D": "frizzle"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Verbal Analogy"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "P and Q have been allotted a hostel room with two beds, a study table, and an almirah. P is an avid bird-watcher and wants to sit at the table and watch birds outside the window. Q does not mind that as long as his bed is close to the ceiling fan.\n\nWhich one of the following arrangements suits them the most?",
+          "optionImages": {
+            "A": "ga-q2-a.png",
+            "B": "ga-q2-b.png",
+            "C": "ga-q2-c.png",
+            "D": "ga-q2-d.png"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Arrangements"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "The decimal number system uses the characters 0, 1, 2, …, 8, 9, and the octal number system uses the characters 0, 1, 2, …, 6, 7.\n\nFor example, the decimal number 12 ($= 1 \\times 10^1 + 2 \\times 10^0$) is expressed as 14 ($= 1 \\times 8^1 + 4 \\times 8^0$) in the octal number system.\n\nThe decimal number 108 in the octal number system is",
+          "options": {
+            "A": "168",
+            "B": "108",
+            "C": "150",
+            "D": "154"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Number Systems"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "A shopkeeper buys shirts from a producer and sells them at 20% profit. A customer has to pay ₹3,186.00 including 18% taxes, per shirt. At what price did the shopkeeper buy each shirt from the producer?",
+          "options": {
+            "A": "₹2,500.00",
+            "B": "₹1,975.40",
+            "C": "₹2,250.00",
+            "D": "₹2,548.80"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Profit and Loss"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "If, for non-zero real variables $x, y$, and real parameter $a > 1$,\n\n$$x : y = (a + 1) : (a - 1),$$\n\nthen, the ratio $(x^2 - y^2) : (x^2 + y^2)$ is",
+          "options": {
+            "A": "$2a : (a^2 + 1)$",
+            "B": "$a : (a^2 + 1)$",
+            "C": "$2a : (a^2 - 1)$",
+            "D": "$a : (a^2 - 1)$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Ratio and Proportion"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "In the given text, the blanks are numbered (i)−(iv). Select the best match for all the blanks.\n\nFollowing a row ___(i)___ the shopkeeper ___(ii)___ the price of a frying pan, the cook stood ___(iii)___ a row to withdraw cash ___(iv)___ the ATM booth.",
+          "options": {
+            "A": "(i) with (ii) over (iii) at (iv) with",
+            "B": "(i) at (ii) over (iii) over (iv) in",
+            "C": "(i) with (ii) over (iii) in (iv) at",
+            "D": "(i) over (ii) with (iii) over (iv) at"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Prepositions"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "In the following figure,\n\nCD = 5 cm, BE = 10 cm, AE = 12 cm,\n\n∠DAB = ∠DCB, and ∠DAE = ∠DBC = 90°\n\nPoints AFCD create a rhombus.\n\nThe length of BF (in cm) is",
+          "image": "ga-q7.png",
+          "options": {
+            "A": "3",
+            "B": "2",
+            "C": "4",
+            "D": "6"
+          },
+          "answer": null,
+          "cancelled": true,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Plane Geometry",
+          "note": "Marks to all in the official key."
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "The chart below shows the data of the number of cars bought by Millennials and Gen X people in a country from the year 2010 to 2020 as well as the yearly fuel consumption of the country (in Million liters).\n\nConsidering the data presented in the chart, which one of the following options is true?",
+          "image": "ga-q8.png",
+          "options": {
+            "A": "The percentage increase in fuel consumption from 2010 to 2015 is more than the percentage increase in fuel consumption from 2015 to 2020.",
+            "B": "The increase in the number of Millennial car buyers from 2015 to 2020 is less than the decrease in the number of Gen X car buyers from 2010 to 2015.",
+            "C": "The increase in the number of Millennial car buyers from 2010 to 2015 is more than the decrease in the number of Gen X car buyers from 2010 to 2015.",
+            "D": "The decrease in the number of Gen X car buyers from 2015 to 2020 is more than the increase in the number of Millennial car buyers from 2010 to 2015."
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Data Interpretation",
+          "note": "The legend of the chart spells \"Millenials\", as printed."
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "The assembly shown below has three teethed circular objects (Pinions) and two teethed flat objects (Racks), which are perfectly mating with each other. Pinions can only rotate clockwise or anti-clockwise staying at its own center. Racks can translate towards the left (←) or the right (→) direction.\n\nIf the object A (Rack) is translating towards the right (→) direction, the correct statement among the following is",
+          "image": "ga-q9.png",
+          "options": {
+            "A": "Object B translates towards the right direction.",
+            "B": "Object B translates towards the left direction.",
+            "C": "Object R rotates in the anticlockwise direction.",
+            "D": "Object Q rotates in the clockwise direction."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Gears and Rotation"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "A surveyor has to measure the horizontal distance from her position to a distant reference point C. Using her position as the center, a 200 m horizontal line segment is drawn with the two endpoints A and B. Points A, B, and C are not collinear. Each of the angles ∠CAB and ∠CBA are measured as 87.8°. The distance (in m) of the reference point C from her position is nearest to",
+          "options": {
+            "A": "2603",
+            "B": "2606",
+            "C": "2306",
+            "D": "2063"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Trigonometry"
+        }
+      ]
+    },
+    {
+      "title": "Electrical Engineering",
+      "questions": [
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following matrices has an inverse?",
+          "options": {
+            "A": "$\\begin{bmatrix} 1 & 4 & 8 \\\\ 0 & 4 & 2 \\\\ 0.5 & 2 & 4 \\end{bmatrix}$",
+            "B": "$\\begin{bmatrix} 1 & 2 & 3 \\\\ 2 & 4 & 6 \\\\ 3 & 2 & 9 \\end{bmatrix}$",
+            "C": "$\\begin{bmatrix} 1 & 4 & 8 \\\\ 0 & 4 & 2 \\\\ 1 & 2 & 4 \\end{bmatrix}$",
+            "D": "$\\begin{bmatrix} 1 & 4 & 8 \\\\ 0 & 4 & 2 \\\\ 3 & 12 & 24 \\end{bmatrix}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Invertible Matrices"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "The number of junctions in the circuit is",
+          "image": "q12.png",
+          "options": {
+            "A": "6",
+            "B": "7",
+            "C": "8",
+            "D": "9"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "Network Topology"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "All the elements in the circuit are ideal. The power delivered by the 10 V source in watts is",
+          "image": "q13.png",
+          "options": {
+            "A": "0",
+            "B": "50",
+            "C": "100",
+            "D": "dependent on the value of $\\alpha$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "Network Analysis"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "The circuit shown in the figure with the switch $S$ open, is in steady state. After the switch $S$ is closed, the time constant of the circuit in seconds is",
+          "image": "q14.png",
+          "options": {
+            "A": "1.25",
+            "B": "0",
+            "C": "1",
+            "D": "1.5"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "Time Constant"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "Suppose signal $y(t)$ is obtained by the time-reversal of signal $x(t)$, i.e., $y(t) = x(-t)$, $-\\infty < t < \\infty$. Which one of the following options is always true for the convolution of $x(t)$ and $y(t)$?",
+          "options": {
+            "A": "It is an even signal.",
+            "B": "It is an odd signal.",
+            "C": "It is a causal signal.",
+            "D": "It is an anti-causal signal."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Signals and Systems",
+          "topic": "Convolution"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "If $u(t)$ is the unit step function, then the region of convergence (ROC) of the Laplace transform of the signal\n\n$$x(t) = e^{t^2}[u(t - 1) - u(t - 10)]$$\n\nis",
+          "options": {
+            "A": "$-\\infty < \\text{Re}(s) < \\infty$",
+            "B": "$\\text{Re}(s) \\ge 10$",
+            "C": "$\\text{Re}(s) \\le 1$",
+            "D": "$1 \\le \\text{Re}(s) \\le 10$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Signals and Systems",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "A three phase, 50 Hz, 6 pole induction motor runs at 960 rpm. The stator copper loss, core loss, and the rotational loss of the motor can be neglected. The percentage efficiency of the motor is",
+          "options": {
+            "A": "92",
+            "B": "94",
+            "C": "96",
+            "D": "98"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical Machines",
+          "topic": "Induction Motor Efficiency"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following options represents possible voltage polarities in a single phase two winding transformer? Here, $V_p$ is the applied primary voltage, $E_p$ is the induced primary voltage, $V_s$ is the open circuit secondary voltage, and $E_s$ is the induced secondary voltage.",
+          "optionImages": {
+            "A": "q18-a.png",
+            "B": "q18-b.png",
+            "C": "q18-c.png",
+            "D": "q18-d.png"
+          },
+          "answer": null,
+          "cancelled": true,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical Machines",
+          "topic": "Transformer Polarity",
+          "note": "Marks to all in the official key."
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "The figure shows the single line diagram of a 4-bus power network. Branches $b_1$, $b_2$, $b_3$, and $b_4$ have impedances $4z$, $z$, $2z$, and $4z$ per-unit (pu), respectively, where $z = r + jx$, with $r > 0$ and $x > 0$. The current drawn from each load bus (marked as arrows) is equal to $I$ pu, where $I \\ne 0$. If the network is to operate with minimum loss, the branch that should be opened is",
+          "image": "q19.png",
+          "options": {
+            "A": "$b_1$",
+            "B": "$b_2$",
+            "C": "$b_3$",
+            "D": "$b_4$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Systems",
+          "topic": "Distribution Network Loss"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "For the block-diagram shown in the figure, the transfer function $\\frac{C(s)}{R(s)}$ is",
+          "image": "q20.png",
+          "options": {
+            "A": "$\\frac{G(s)}{1 + 2G(s)}$",
+            "B": "$-\\frac{G(s)}{1 + 2G(s)}$",
+            "C": "$\\frac{G(s)}{1 - 2G(s)}$",
+            "D": "$-\\frac{G(s)}{1 - 2G(s)}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Block Diagram Reduction"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the standard second-order system of the form $\\frac{\\omega_n^2}{s^2 + 2\\zeta\\omega_n s + \\omega_n^2}$ with the poles $p$ and $p^*$ having negative real parts. The pole locations are also shown in the figure. Now consider two such second-order systems as defined below:\n\nSystem 1: $\\omega_n$ = 3 rad/sec and $\\theta$ = 60°\nSystem 2: $\\omega_n$ = 1 rad/sec and $\\theta$ = 70°\n\nWhich one of the following statements is correct?",
+          "image": "q21.png",
+          "options": {
+            "A": "Settling time of System 1 is more than that of System 2.",
+            "B": "Settling time of System 2 is more than that of System 1.",
+            "C": "Settling times of both the systems are the same.",
+            "D": "Settling time cannot be computed from the given information."
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Second-Order Systems"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the cascaded system as shown in the figure. Neglecting the faster component of the transient response, which one of the following options is a first-order pole-only approximation such that the steady-state values of the unit step responses of the original and the approximated systems are same?",
+          "image": "q22.png",
+          "options": {
+            "A": "$\\frac{1}{s + 1}$",
+            "B": "$\\frac{2}{s + 1}$",
+            "C": "$\\frac{1}{s + 20}$",
+            "D": "$\\frac{2}{s + 20}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Dominant Pole Approximation"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "The table lists two instrument transformers and their features:\n\n$$\\begin{array}{|l|l|}\\hline \\textbf{Instrument} & \\textbf{Features} \\\\ \\textbf{Transformers} & \\\\ \\hline & \\text{P) Primary is connected} \\\\ & \\text{in parallel to the grid} \\\\ \\hline \\text{X) Current} & \\text{Q) Open circuited} \\\\ \\text{Transformer (CT)} & \\text{secondary is not desirable} \\\\ \\hline \\text{Y) Potential} & \\text{R) Primary current is} \\\\ \\text{Transformer (PT)} & \\text{the line current} \\\\ \\hline & \\text{S) Secondary burden affects} \\\\ & \\text{the primary current} \\\\ \\hline \\end{array}$$\n\nThe correct matching of the two columns is",
+          "options": {
+            "A": "X matches with P and Q; Y matches with R and S.",
+            "B": "X matches with P and R; Y matches with Q and S.",
+            "C": "X matches with Q and R; Y matches with P and S.",
+            "D": "X matches with Q and S; Y matches with P and R."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Instrument Transformers"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "Simplified form of the Boolean function\n\n$$F(P, Q, R, S) = \\bar{P}\\bar{Q} + \\bar{P}QS + P\\bar{Q}\\bar{R}\\bar{S} + P\\bar{Q}R\\bar{S}$$\n\nis",
+          "options": {
+            "A": "$\\bar{P}S + \\bar{Q}\\bar{S}$",
+            "B": "$\\bar{P}\\bar{Q} + \\bar{Q}\\bar{S}$",
+            "C": "$\\bar{P}Q + R\\bar{S}$",
+            "D": "$P\\bar{S} + Q\\bar{R}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Boolean Simplification"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit, the present value of $Z$ is 1. Neglecting the delay in the combinatorial circuit, the values of $S$ and $Z$, respectively, after the application of the clock will be",
+          "image": "q25.png",
+          "options": {
+            "A": "$S = 0, Z = 0$",
+            "B": "$S = 0, Z = 1$",
+            "C": "$S = 1, Z = 0$",
+            "D": "$S = 1, Z = 1$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Sequential Circuits"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "To obtain the Boolean function $F(X, Y) = X\\bar{Y} + \\bar{X}$, the inputs $PQRS$ in the figure should be",
+          "image": "q26.png",
+          "options": {
+            "A": "1010",
+            "B": "1110",
+            "C": "0110",
+            "D": "0001"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Multiplexers"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "If the following switching devices have similar power ratings, which one of them is the fastest?",
+          "options": {
+            "A": "SCR",
+            "B": "GTO",
+            "C": "IGBT",
+            "D": "Power MOSFET"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Electronics",
+          "topic": "Power Semiconductor Switches"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "A single-phase triac based AC voltage controller feeds a series RL load. The input AC supply is 230 V, 50 Hz. The values of R and L are 10 Ω and 18.37 mH, respectively. The minimum triggering angle of the triac to obtain controllable output voltage is",
+          "options": {
+            "A": "15°",
+            "B": "30°",
+            "C": "45°",
+            "D": "60°"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Electronics",
+          "topic": "AC Voltage Controller"
+        },
+        {
+          "number": 29,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Let $X$ be a discrete random variable that is uniformly distributed over the set $\\{-10, -9, \\cdots, 0, \\cdots, 9, 10\\}$. Which of the following random variables is/are uniformly distributed?",
+          "options": {
+            "A": "$X^2$",
+            "B": "$X^3$",
+            "C": "$(X - 5)^2$",
+            "D": "$(X + 10)^2$"
+          },
+          "answer": "B,D",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Random Variables"
+        },
+        {
+          "number": 30,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Which of the following complex functions is/are analytic on the complex plane?",
+          "options": {
+            "A": "$f(z) = j\\text{Re}(z)$",
+            "B": "$f(z) = \\text{Im}(z)$",
+            "C": "$f(z) = e^{|z|}$",
+            "D": "$f(z) = z^2 - z$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Analytic Functions"
+        },
+        {
+          "number": 31,
+          "type": "NUMERIC",
+          "text": "Consider the complex function $f(z) = \\cos z + e^{z^2}$. The coefficient of $z^5$ in the Taylor series expansion of $f(z)$ about the origin is ______ (rounded off to 1 decimal place).",
+          "answer": "0.0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Taylor Series"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "The sum of the eigenvalues of the matrix A = $\\begin{bmatrix} 1 & 2 \\\\ 3 & 4 \\end{bmatrix}^2$ is ______ (rounded off to the nearest integer).",
+          "answer": "29",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "Let $X(\\omega)$ be the Fourier transform of the signal\n\n$$x(t) = e^{-t^4}\\cos t, \\quad -\\infty < t < \\infty.$$\n\nThe value of the derivative of $X(\\omega)$ at $\\omega = 0$ is ______ (rounded off to 1 decimal place).",
+          "answer": "0.0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Signals and Systems",
+          "topic": "Fourier Transform"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "The incremental cost curves of two generators (Gen A and Gen B) in a plant supplying a common load are shown in the figure. If the incremental cost of supplying the common load is Rs. 7400 per MWh, then the common load in MW is ______ (rounded off to the nearest integer).",
+          "image": "q34.png",
+          "answer": "35",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Economic Load Dispatch",
+          "note": "The same figure is printed twice in the paper; the larger one is used."
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "A forced commutated thyristorized step-down chopper is shown in the figure. Neglect the ON-state drop across the power devices. Assume that the capacitor is initially charged to 50 V with the polarity shown in the figure. The load current ($I_L$) can be assumed to be constant at 10 A. Initially, $\\text{Th}_{\\text{M}}$ is ON and $\\text{Th}_{\\text{A}}$ is OFF. The turn-off time available to $\\text{Th}_{\\text{M}}$ in microseconds, when $\\text{Th}_{\\text{A}}$ is triggered, is ______ (rounded off to the nearest integer).",
+          "image": "q35.png",
+          "answer": "50",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Forced Commutation"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a vector $\\bar{u} = 2\\hat{x} + \\hat{y} + 2\\hat{z}$, where $\\hat{x}, \\hat{y}, \\hat{z}$ represent unit vectors along the coordinate axes $x, y, z$ respectively. The directional derivative of the function $f(x, y, z) = 2\\ln(xy) + \\ln(yz) + 3\\ln(xz)$ at the point $(x, y, z) = (1, 1, 1)$ in the direction of $\\bar{u}$ is",
+          "options": {
+            "A": "0",
+            "B": "$\\frac{7}{5\\sqrt{2}}$",
+            "C": "7",
+            "D": "21"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Directional Derivative"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "The input $x(t)$ and the output $y(t)$ of a system are related as\n\n$$y(t) = e^{-t}\\int_{-\\infty}^{t} e^{\\tau}\\, x(\\tau)\\, d\\tau, \\quad -\\infty < t < \\infty.$$\n\nThe system is",
+          "options": {
+            "A": "nonlinear.",
+            "B": "linear and time-invariant.",
+            "C": "linear but not time-invariant.",
+            "D": "noncausal."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "System Properties"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the discrete-time systems $T_1$ and $T_2$ defined as follows:\n\n$$\\{T_1x\\}[n] = x[0] + x[1] + \\cdots + x[n]$$\n\n$$\\{T_2x\\}[n] = x[0] + \\frac{1}{2}x[1] + \\cdots + \\frac{1}{2^n}x[n]$$\n\nWhich one of the following statements is true?",
+          "options": {
+            "A": "$T_1$ and $T_2$ are BIBO stable.",
+            "B": "$T_1$ and $T_2$ are not BIBO stable.",
+            "C": "$T_1$ is BIBO stable but $T_2$ is not BIBO stable.",
+            "D": "$T_1$ is not BIBO stable but $T_2$ is BIBO stable."
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "BIBO Stability"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "If the $Z$-transform of a finite-duration discrete-time signal $x[n]$ is $X(z)$, then the $Z$-transform of the signal $y[n] = x[2n]$ is",
+          "options": {
+            "A": "$Y(z) = X(z^2)$",
+            "B": "$Y(z) = \\frac{1}{2}\\left[X(z^{-1/2}) + X(-z^{-1/2})\\right]$",
+            "C": "$Y(z) = \\frac{1}{2}\\left[X(z^{1/2}) + X(-z^{1/2})\\right]$",
+            "D": "$Y(z) = \\frac{1}{2}\\left[X(z^{2}) + X(-z^{2})\\right]$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "Z-Transform"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "A 3-phase, 11 kV, 10 MVA synchronous generator is connected to an inductive load of power factor $(\\sqrt{3}/2)$ via a lossless line with a per-phase inductive reactance of 5 Ω. The per-phase synchronous reactance of the generator is 30 Ω with negligible armature resistance. If the generator is producing the rated current at the rated voltage, then the power factor at the terminal of the generator is",
+          "options": {
+            "A": "0.63 lagging.",
+            "B": "0.87 lagging.",
+            "C": "0.63 leading.",
+            "D": "0.87 leading."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical Machines",
+          "topic": "Synchronous Generator"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "For the three-bus lossless power network shown in the figure, the voltage magnitudes at all the buses are equal to 1 per unit (pu), and the differences of the voltage phase angles are very small. The line reactances are marked in the figure, where $\\alpha, \\beta, \\gamma$, and $x$ are strictly positive. The bus injections $P_1$ and $P_2$ are in pu. If $P_1 = mP_2$, where $m > 0$, and the real power flow from bus 1 to bus 2 is 0 pu, then which one of the following options is correct?",
+          "image": "q41.png",
+          "options": {
+            "A": "$\\gamma = m\\beta$",
+            "B": "$\\beta = m\\gamma$",
+            "C": "$\\alpha = m\\gamma$",
+            "D": "$\\alpha = m\\beta$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Systems",
+          "topic": "DC Load Flow"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "A BJT biasing circuit is shown in the figure, where $V_{BE}$ = 0.7 V and $\\beta$ = 100. The Quiescent Point values of $V_{CE}$ and $I_C$ are respectively",
+          "image": "q42.png",
+          "options": {
+            "A": "4.6 V and 2.46 mA",
+            "B": "3.5 V and 2.46 mA",
+            "C": "2.61 V and 3.13 mA",
+            "D": "4.6 V and 3.13 mA"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "BJT Biasing",
+          "note": "The same figure is printed twice in the paper; the larger one is used."
+        },
+        {
+          "number": 43,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Let $f(t)$ be a real-valued function whose second derivative is positive for $-\\infty < t < \\infty$. Which of the following statements is/are always true?",
+          "options": {
+            "A": "$f(t)$ has at least one local minimum.",
+            "B": "$f(t)$ cannot have two distinct local minima.",
+            "C": "$f(t)$ has at least one local maximum.",
+            "D": "The minimum value of $f(t)$ cannot be negative."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 44,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider the function $f(t) = (\\max(0, t))^2$ for $-\\infty < t < \\infty$, where $\\max(a, b)$ denotes the maximum of $a$ and $b$. Which of the following statements is/are true?",
+          "options": {
+            "A": "$f(t)$ is not differentiable.",
+            "B": "$f(t)$ is differentiable and its derivative is continuous.",
+            "C": "$f(t)$ is differentiable but its derivative is not continuous.",
+            "D": "$f(t)$ and its derivative are differentiable."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Differentiability"
+        },
+        {
+          "number": 45,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Which of the following differential equations is/are nonlinear?",
+          "options": {
+            "A": "$t\\,x(t) + \\frac{dx(t)}{dt} = t^2e^t, \\quad x(0) = 0$",
+            "B": "$\\frac{1}{2}e^t + x(t)\\frac{dx(t)}{dt} = 0, \\quad x(0) = 0$",
+            "C": "$x(t)\\cos t - \\frac{dx(t)}{dt}\\sin t = 1, \\quad x(0) = 0$",
+            "D": "$x(t) + e^{\\left(\\frac{dx(t)}{dt}\\right)} = 1, \\quad x(0) = 0$"
+          },
+          "answer": "B,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 46,
+          "type": "MULTIPLE_CORRECT",
+          "text": "For a two-phase network, the phase voltages $V_p$ and $V_q$ are to be expressed in terms of sequence voltages $V_\\alpha$ and $V_\\beta$ as $\\begin{bmatrix} V_p \\\\ V_q \\end{bmatrix} = \\mathbf{S}\\begin{bmatrix} V_\\alpha \\\\ V_\\beta \\end{bmatrix}$. The possible option(s) for matrix $\\mathbf{S}$ is/are",
+          "options": {
+            "A": "$\\begin{bmatrix} 1 & 1 \\\\ 1 & -1 \\end{bmatrix}$",
+            "B": "$\\begin{bmatrix} 1 & 1 \\\\ 1 & 1 \\end{bmatrix}$",
+            "C": "$\\begin{bmatrix} 1 & 1 \\\\ 1 & 0 \\end{bmatrix}$",
+            "D": "$\\begin{bmatrix} -1 & 1 \\\\ 1 & 1 \\end{bmatrix}$"
+          },
+          "answer": "A,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Sequence Components"
+        },
+        {
+          "number": 47,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Which of the following options is/are correct for the Automatic Generation Control (AGC) and Automatic Voltage Regulator (AVR) installed with synchronous generators?",
+          "options": {
+            "A": "AGC response has a local effect on frequency while AVR response has a global effect on voltage.",
+            "B": "AGC response has a global effect on frequency while AVR response has a local effect on voltage.",
+            "C": "AGC regulates the field current of the synchronous generator while AVR regulates the generator’s mechanical power input.",
+            "D": "AGC regulates the generator’s mechanical power input while AVR regulates the field current of the synchronous generator."
+          },
+          "answer": "B,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "AGC and AVR"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "Two passive two-port networks $\\mathbf{P}$ and $\\mathbf{Q}$ are connected as shown in the figure. The impedance matrix of network $\\mathbf{P}$ is $Z_{\\mathbf{P}} = \\begin{bmatrix} 40\\ \\Omega & 60\\ \\Omega \\\\ 80\\ \\Omega & 100\\ \\Omega \\end{bmatrix}$. The admittance matrix of network $\\mathbf{Q}$ is $Y_{\\mathbf{Q}} = \\begin{bmatrix} 5\\ \\text{S} & -2.5\\ \\text{S} \\\\ -2.5\\ \\text{S} & 1\\ \\text{S} \\end{bmatrix}$. Let the ABCD matrix of the two-port network $\\mathbf{R}$ in the figure be $\\begin{bmatrix} \\alpha & \\beta \\\\ \\gamma & \\delta \\end{bmatrix}$. The value of $\\beta$ in Ω is ______ (rounded off to 2 decimal places).",
+          "image": "q48.png",
+          "answer": "-19.90,-19.70",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Two-Port Networks"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "For the circuit shown in the figure, the source frequency is 5000 rad/sec. The mutual inductance between the magnetically coupled inductors is 5 mH with their self inductances being 125 mH and 1 mH. The Thevenin’s impedance, $Z_{th}$, between the terminals $P$ and $Q$ in Ω is ______ (rounded off to 2 decimal places).",
+          "image": "q49.png",
+          "answer": "5.32,5.34",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Coupled Circuits"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "In the circuit shown, $Z_1 = 50\\angle -90^\\circ$ Ω and $Z_2 = 200\\angle -30^\\circ$ Ω. It is supplied by a three phase 400 V source with the phase sequence being R-Y-B. Assume the watt meters $W_1$ and $W_2$ to be ideal. The magnitude of the difference between the readings of $W_1$ and $W_2$ in watts is ______ (rounded off to 2 decimal places).",
+          "image": "q50.png",
+          "answer": "692,693",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Two-Wattmeter Method"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "In the $(x, y, z)$ coordinate system, three point-charges $Q$, $Q$, and $\\alpha Q$ are located in free space at $(-1, 0, 0)$, $(1, 0, 0)$, and $(0, -1, 0)$, respectively. The value of $\\alpha$ for the electric field to be zero at (0, 0.5, 0) is ______ (rounded off to 1 decimal place).",
+          "answer": "-1.7,-1.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetic Fields",
+          "topic": "Electric Field of Point Charges"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "The given equation represents a magnetic field strength $\\bar{H}(r, \\theta, \\phi)$ in the spherical coordinate system, in free space. Here, $\\hat{r}$ and $\\hat{\\theta}$ represent the unit vectors along $r$ and $\\theta$, respectively. The value of $P$ in the equation should be ______ (rounded off to the nearest integer).\n\n$$\\bar{H}(r, \\theta, \\phi) = \\frac{1}{r^3}\\left(\\hat{r}P\\cos\\theta + \\hat{\\theta}\\sin\\theta\\right)$$",
+          "answer": "2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetic Fields",
+          "topic": "Magnetic Field"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "If the energy of a continuous-time signal $x(t)$ is $E$ and the energy of the signal $2x(2t - 1)$ is $cE$, then $c$ is ______ (rounded off to 1 decimal place).",
+          "answer": "2.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Signals and Systems",
+          "topic": "Energy of Signals"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "A 3-phase star connected slip ring induction motor has the following parameters referred to the stator:\n\n$R_s$ = 3 Ω, $X_s$ = 2 Ω, $X_r'$ = 2 Ω, $R_r'$ = 2.5 Ω\n\nThe per phase stator to rotor effective turns ratio is 3:1. The rotor winding is also star connected. The magnetizing reactance and core loss of the motor can be neglected. To have maximum torque at starting, the value of the extra resistance in ohms (referred to the rotor side) to be connected in series with each phase of the rotor winding is ______ (rounded off to 2 decimal places).",
+          "answer": "0.26,0.29",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Induction Motor Torque"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "A 5 kW, 220 V DC shunt motor has 0.5 Ω armature resistance including brushes. The motor draws a no-load current of 3 A. The field current is constant at 1 A. Assuming that the core and rotational losses are constant and independent of the load, the current (in amperes) drawn by the motor while delivering the rated load, for the best possible efficiency, is ______ (rounded off to 2 decimal places).",
+          "answer": "27.19,27.39",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "DC Motor Efficiency"
+        },
+        {
+          "number": 56,
+          "type": "NUMERIC",
+          "text": "The single line diagram of a lossless system is shown in the figure. The system is operating in steady-state at a stable equilibrium point with the power output of the generator being $P_{max}\\sin\\delta$, where $\\delta$ is the load angle and the mechanical power input is $0.5P_{max}$. A fault occurs on line 2 such that the power output of the generator is less than $0.5P_{max}$ during the fault. After the fault is cleared by opening line 2, the power output of the generator is $\\{P_{max}/\\sqrt{2}\\}\\sin\\delta$. If the critical fault clearing angle is $\\pi/2$ radians, the accelerating area on the power angle curve is ______ times $P_{max}$ (rounded off to 2 decimal places).",
+          "image": "q56.png",
+          "answer": "0.10,0.12",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Transient Stability"
+        },
+        {
+          "number": 57,
+          "type": "NUMERIC",
+          "text": "Consider the closed-loop system shown in the figure with\n\n$$G(s) = \\frac{K(s^2 - 2s + 2)}{(s^2 + 2s + 5)}.$$\n\nThe root locus for the closed-loop system is to be drawn for $0 \\le K < \\infty$. The angle of departure (between 0° and 360°) of the root locus branch drawn from the pole $(-1 + j2)$, in degrees, is ______ (rounded off to the nearest integer).",
+          "image": "q57.png",
+          "answer": "4,8",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Root Locus"
+        },
+        {
+          "number": 58,
+          "type": "NUMERIC",
+          "text": "Consider the stable closed-loop system shown in the figure. The asymptotic Bode magnitude plot of $G(s)$ has a constant slope of −20 dB/decade at least till 100 rad/sec with the gain crossover frequency being 10 rad/sec. The asymptotic Bode phase plot remains constant at −90° at least till $\\omega$ = 10 rad/sec. The steady-state error of the closed-loop system for a unit ramp input is ______ (rounded off to 2 decimal places).",
+          "image": "q58.png",
+          "answer": "0.09,0.11",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Steady-State Error"
+        },
+        {
+          "number": 59,
+          "type": "NUMERIC",
+          "text": "Consider the stable closed-loop system shown in the figure. The magnitude and phase values of the frequency response of $G(s)$ are given in the table. The value of the gain $K_I$ (> 0) for a 50° phase margin is ______ (rounded off to 2 decimal places).\n\n$$\\begin{array}{|c|c|c|}\\hline \\omega \\text{ in} & \\text{Magnitude} & \\text{Phase in} \\\\ \\text{rad/sec} & \\text{in dB} & \\text{degrees} \\\\ \\hline 0.5 & -7 & -40 \\\\ \\hline 1.0 & -10 & -80 \\\\ \\hline 2.0 & -18 & -130 \\\\ \\hline 10.0 & -40 & -200 \\\\ \\hline \\end{array}$$",
+          "image": "q59.png",
+          "answer": "1.11,1.13",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Phase Margin"
+        },
+        {
+          "number": 60,
+          "type": "NUMERIC",
+          "text": "In the given circuit, the diodes are ideal. The current $I$ through the diode $D1$ in milliamperes is ______ (rounded off to two decimal places).",
+          "image": "q60.png",
+          "answer": "1.64,1.70",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Diode Circuits",
+          "note": "The same figure is printed twice in the paper; the larger one is used."
+        },
+        {
+          "number": 61,
+          "type": "NUMERIC",
+          "text": "A difference amplifier is shown in the figure. Assume the op-amp to be ideal. The CMRR (in dB) of the difference amplifier is ______ (rounded off to 2 decimal places).",
+          "image": "q61.png",
+          "answer": "39.50,41.50",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Difference Amplifier"
+        },
+        {
+          "number": 62,
+          "type": "NUMERIC",
+          "text": "A single-phase half-controlled bridge converter supplies an inductive load with ripple free load current. The triggering angle of the converter is 60°. The ratio of the rms value of the fundamental component of the input current to the rms value of the total input current of the bridge is ______ (rounded off to 3 decimal places).",
+          "answer": "0.940,0.970",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Controlled Rectifiers"
+        },
+        {
+          "number": 63,
+          "type": "NUMERIC",
+          "text": "A single-phase full bridge voltage source inverter (VSI) feeds a purely inductive load. The inverter output voltage is a square wave in 180° conduction mode. The fundamental frequency of the output voltage is 50 Hz. If the DC input voltage of the inverter is 100 V and the value of the load inductance is 20 mH, the peak-to-peak load current in amperes is ______ (rounded off to the nearest integer).",
+          "answer": "50",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Voltage Source Inverter"
+        },
+        {
+          "number": 64,
+          "type": "NUMERIC",
+          "text": "In the DC-DC converter shown in the figure, the current through the inductor is continuous. The switching frequency is 500 Hz. The voltage ($V_o$) across the load is assumed to be constant and ripple free. The peak inductor current in amperes is ______ (rounded off to the nearest integer).",
+          "image": "q64.png",
+          "answer": "13",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "DC-DC Converters"
+        },
+        {
+          "number": 65,
+          "type": "NUMERIC",
+          "text": "A single-phase full-controlled thyristor converter bridge is used for regenerative braking of a separately excited DC motor with the following specifications:\n\n$$\\begin{array}{|l|l|}\\hline \\text{Rated armature voltage} & \\text{210 V} \\\\ \\hline \\text{Rated armature current} & \\text{10 A} \\\\ \\hline \\text{Rated speed} & \\text{1200 rpm} \\\\ \\hline \\text{Armature resistance} & 1\\ \\Omega \\\\ \\hline \\text{Input to the converter} & \\text{240 V} \\\\ \\text{bridge} & \\text{at 50 Hz} \\\\ \\hline \\end{array}$$\n\nThe armature of the DC motor is fed from the full-controlled bridge and the field current is kept constant.\n\nAssume that the motor is running at 600 rpm and the armature terminals of the motor are suitably reversed for regenerative braking. If the armature current of the motor is to be maintained at the rated value, the triggering angle of the converter bridge in degrees should be ______ (rounded off to 2 decimal places).",
+          "answer": "113.00,116.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Converter-Fed DC Drives",
+          "note": "The sentence \"The armature of the DC motor is fed ... constant.\" is printed as the last row of the table, across both columns."
+        }
+      ]
+    }
+  ]
+}

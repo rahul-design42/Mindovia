@@ -1,0 +1,926 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ec-2015-set-1",
+  "exam": "GATE",
+  "branch": "EC",
+  "year": 2015,
+  "set": 1,
+  "title": "GATE 2015 Electronics and Communication Engineering, Set 1",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "EC2015.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most appropriate word from the options given below to complete the following sentence.\n\nThe principal presented the chief guest with a ______, as token of appreciation.",
+          "options": {
+            "A": "momento",
+            "B": "memento",
+            "C": "momentum",
+            "D": "moment"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence completion"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the appropriate word/phrase, out of the four options given below, to complete the following sentence:\n\nFrogs ______.",
+          "options": {
+            "A": "croak",
+            "B": "roar",
+            "C": "hiss",
+            "D": "patter"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence completion"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the word most similar in meaning to the given word:\n\nEduce",
+          "options": {
+            "A": "Exert",
+            "B": "Educate",
+            "C": "Extract",
+            "D": "Extend"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Synonyms"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Operators $\\square$, $\\Diamond$ and $\\rightarrow$ are defined by: $a \\mathbin{\\square} b = \\frac{a-b}{a+b}$; $a \\mathbin{\\Diamond} b = \\frac{a+b}{a-b}$; $a \\rightarrow b = ab$.\nFind the value of $(66 \\mathbin{\\square} 6) \\rightarrow (66 \\mathbin{\\Diamond} 6)$.",
+          "options": {
+            "A": "$-2$",
+            "B": "$-1$",
+            "C": "$1$",
+            "D": "$2$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Functions"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "If $\\log_x (5/7) = -1/3$, then the value of $x$ is",
+          "options": {
+            "A": "$343/125$",
+            "B": "$125/343$",
+            "C": "$-25/49$",
+            "D": "$-49/25$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Logarithms"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "The following question presents a sentence, part of which is underlined. Beneath the sentence you find four ways of phrasing the underlined part. Following the requirements of the standard written English, select the answer that produces the most effective sentence.\n\nTuberculosis, together with its effects, $\\underline{\\text{ranks one of the}}$ $\\underline{\\text{leading causes}}$ $\\underline{\\text{of death}}$ in India.",
+          "options": {
+            "A": "ranks as one of the leading causes of death",
+            "B": "rank as one of the leading causes of death",
+            "C": "has the rank of one of the leading causes of death",
+            "D": "are one of the leading causes of death"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Sentence correction"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Read the following paragraph and choose the correct statement.\n\nClimate change has reduced human security and threatened human well being. An ignored reality of human progress is that human security largely depends upon environmental security. But on the contrary, human progress seems contradictory to environmental security. To keep up both at the required level is a challenge to be addressed by one and all. One of the ways to curb the climate change may be suitable scientific innovations, while the other may be the Gandhian perspective on small scale progress with focus on sustainability.",
+          "options": {
+            "A": "Human progress and security are positively associated with environmental security.",
+            "B": "Human progress is contradictory to environmental security.",
+            "C": "Human security is contradictory to environmental security.",
+            "D": "Human progress depends upon environmental security."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading comprehension"
+        },
+        {
+          "number": 8,
+          "type": "NUMERIC",
+          "text": "Fill in the missing value",
+          "image": "ga-q8.png",
+          "answer": "3",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "General Aptitude",
+          "topic": "Number patterns"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "A cube of side 3 units is formed using a set of smaller cubes of side 1 unit. Find the proportion of the number of faces of the smaller cubes visible to those which are NOT visible.",
+          "options": {
+            "A": "1 : 4",
+            "B": "1 : 3",
+            "C": "1 : 2",
+            "D": "2 : 3"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Mensuration"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Humpty Dumpty sits on a wall every day while having lunch. The wall sometimes breaks. A person sitting on the wall falls if the wall breaks.\n\nWhich one of the statements below is logically valid and can be inferred from the above sentences?",
+          "options": {
+            "A": "Humpty Dumpty always falls while having lunch",
+            "B": "Humpty Dumpty does not fall sometimes while having lunch",
+            "C": "Humpty Dumpty never falls during dinner",
+            "D": "When Humpty Dumpty does not sit on the wall, the wall does not break"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical reasoning"
+        }
+      ]
+    },
+    {
+      "title": "Electronics and Communication Engineering",
+      "questions": [
+        {
+          "number": 11,
+          "type": "NUMERIC",
+          "text": "Consider a system of linear equations:\n$$\\begin{array}{l} x-2y+3z=-1, \\\\ x-3y+4z=1, \\text{ and} \\\\ -2x+4y-6z=k. \\end{array}$$\nThe value of $k$ for which the system has infinitely many solutions is ______.",
+          "answer": "2",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Linear Equations"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "A function $f(x)=1-x^2+x^3$ is defined in the closed interval $[-1,1]$. The value of $x$, in the open interval $(-1,1)$ for which the mean value theorem is satisfied, is",
+          "options": {
+            "A": "$-1/2$",
+            "B": "$-1/3$",
+            "C": "$1/3$",
+            "D": "$1/2$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Mean Value Theorem"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "Suppose $A$ and $B$ are two independent events with probabilities $P(A) \\ne 0$ and $P(B) \\ne 0$. Let $\\overline{A}$ and $\\overline{B}$ be their complements. Which one of the following statements is FALSE?",
+          "options": {
+            "A": "$P(A \\cap B) = P(A)P(B)$",
+            "B": "$P(A|B) = P(A)$",
+            "C": "$P(A \\cup B) = P(A) + P(B)$",
+            "D": "$P(\\overline{A} \\cap \\overline{B}) = P(\\overline{A})P(\\overline{B})$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $z=x+iy$ be a complex variable. Consider that contour integration is performed along the unit circle in anticlockwise direction. Which one of the following statements is NOT TRUE?",
+          "options": {
+            "A": "The residue of $\\frac{z}{z^2-1}$ at $z=1$ is 1/2",
+            "B": "$\\oint_C z^2 dz = 0$",
+            "C": "$\\frac{1}{2\\pi i} \\oint_C \\frac{1}{z} dz = 1$",
+            "D": "$\\overline{z}$ (complex conjugate of $z$) is an analytical function"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Analysis"
+        },
+        {
+          "number": 15,
+          "type": "NUMERIC",
+          "text": "The value of $p$ such that the vector $\\begin{bmatrix} 1 \\\\ 2 \\\\ 3 \\end{bmatrix}$ is an eigenvector of the matrix $\\begin{bmatrix} 4 & 1 & 2 \\\\ p & 2 & 1 \\\\ 14 & -4 & 10 \\end{bmatrix}$ is ______.",
+          "answer": "16.5,17.5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 16,
+          "type": "NUMERIC",
+          "text": "In the circuit shown, at resonance, the amplitude of the sinusoidal voltage (in Volts) across the capacitor is ______.",
+          "image": "q16.png",
+          "answer": "24,26",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Resonance"
+        },
+        {
+          "number": 17,
+          "type": "NUMERIC",
+          "text": "In the network shown in the figure, all resistors are identical with $R = 300\\ \\Omega$. The resistance $R_{ab}$ (in $\\Omega$) of the network is ______.",
+          "image": "q17.png",
+          "answer": "99.5,100.5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Equivalent Resistance"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "In the given circuit, the values of $V_1$ and $V_2$ respectively are",
+          "image": "q18.png",
+          "options": {
+            "A": "5 V, 25 V",
+            "B": "10 V, 30 V",
+            "C": "15 V, 35 V",
+            "D": "0 V, 20 V"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Kirchhoff Laws"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "A region of negative differential resistance is observed in the current voltage characteristics of a silicon PN junction if",
+          "options": {
+            "A": "both the P-region and the N-region are heavily doped",
+            "B": "the N-region is heavily doped compared to the P-region",
+            "C": "the P-region is heavily doped compared to the N-region",
+            "D": "an intrinsic silicon region is inserted between the P-region and the N-region"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electronic Devices",
+          "topic": "PN Junction"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "A silicon sample is uniformly doped with donor type impurities with a concentration of $10^{16}\\ /\\text{cm}^3$. The electron and hole mobilities in the sample are $1200\\ \\text{cm}^2/\\text{V-s}$ and $400\\ \\text{cm}^2/\\text{V-s}$ respectively. Assume complete ionization of impurities. The charge of an electron is $1.6 \\times 10^{-19}\\ \\text{C}$. The resistivity of the sample (in $\\Omega$-cm) is ______.",
+          "answer": "0.50,0.54",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "Carrier Transport"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "For the circuit with ideal diodes shown in the figure, the shape of the output ($v_{out}$) for the given sine wave input ($v_{in}$) will be",
+          "image": "q21.png",
+          "optionImages": {
+            "A": "q21-a.png",
+            "B": "q21-b.png",
+            "C": "q21-c.png",
+            "D": "q21-d.png"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog Circuits",
+          "topic": "Diode Circuits"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "In the circuit shown below, the Zener diode is ideal and the Zener voltage is 6 V. The output voltage $V_o$ (in volts) is ______.",
+          "image": "q22.png",
+          "answer": "5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Voltage Regulators"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown, the switch SW is thrown from position $A$ to position $B$ at time $t = 0$. The energy (in $\\mu$J) taken from the 3 V source to charge the 0.1 $\\mu$F capacitor from 0 V to 3 V is",
+          "image": "q23.png",
+          "options": {
+            "A": "0.3",
+            "B": "0.45",
+            "C": "0.9",
+            "D": "3"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Transient Analysis"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "In an 8085 microprocessor, the shift registers which store the result of an addition and the overflow bit are, respectively",
+          "options": {
+            "A": "B and F",
+            "B": "A and F",
+            "C": "H and F",
+            "D": "A and C"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "Microprocessors"
+        },
+        {
+          "number": 25,
+          "type": "NUMERIC",
+          "text": "A 16 Kb (=16,384 bit) memory array is designed as a square with an aspect ratio of one (number of rows is equal to the number of columns). The minimum number of address lines needed for the row decoder is ______.",
+          "answer": "7",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Digital Circuits",
+          "topic": "Memories"
+        },
+        {
+          "number": 26,
+          "type": "NUMERIC",
+          "text": "Consider a four bit D to A converter. The analog value corresponding to digital signals of values 0000 and 0001 are 0 V and 0.0625 V respectively. The analog value (in Volts) corresponding to the digital signal 1111 is ______.",
+          "answer": "0.93,0.94",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Digital Circuits",
+          "topic": "Data Converters"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "The result of the convolution $x(-t) * \\delta(-t-t_0)$ is",
+          "options": {
+            "A": "$x(t+t_0)$",
+            "B": "$x(t-t_0)$",
+            "C": "$x(-t+t_0)$",
+            "D": "$x(-t-t_0)$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Convolution"
+        },
+        {
+          "number": 28,
+          "type": "NUMERIC",
+          "text": "The waveform of a periodic signal $x(t)$ is shown in the figure.\n\nA signal $g(t)$ is defined by $g(t) = x\\left(\\frac{t-1}{2}\\right)$. The average power of $g(t)$ is ______.",
+          "image": "q28.png",
+          "answer": "2",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Signal Power"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "Negative feedback in a closed-loop control system DOES NOT",
+          "options": {
+            "A": "reduce the overall gain",
+            "B": "reduce bandwidth",
+            "C": "improve disturbance rejection",
+            "D": "reduce sensitivity to parameter variation"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Feedback"
+        },
+        {
+          "number": 30,
+          "type": "NUMERIC",
+          "text": "A unity negative feedback system has the open-loop transfer function $G(s) = \\frac{K}{s(s+1)(s+3)}$. The value of the gain $K$ (>0) at which the root locus crosses the imaginary axis is ______.",
+          "answer": "12",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Root Locus"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "The polar plot of the transfer function $G(s) = \\frac{10(s+1)}{s+10}$ for $0 \\le \\omega < \\infty$ will be in the",
+          "options": {
+            "A": "first quadrant",
+            "B": "second quadrant",
+            "C": "third quadrant",
+            "D": "fourth quadrant"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Polar Plot"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "A sinusoidal signal of 2 kHz frequency is applied to a delta modulator. The sampling rate and step-size $\\Delta$ of the delta modulator are 20,000 samples per second and 0.1 V, respectively. To prevent slope overload, the maximum amplitude of the sinusoidal signal (in Volts) is",
+          "options": {
+            "A": "$\\frac{1}{2\\pi}$",
+            "B": "$\\frac{1}{\\pi}$",
+            "C": "$\\frac{2}{\\pi}$",
+            "D": "$\\pi$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Communications",
+          "topic": "Delta Modulation"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the signal $s(t) = m(t)\\cos(2\\pi f_c t) + \\hat{m}(t)\\sin(2\\pi f_c t)$ where $\\hat{m}(t)$ denotes the Hilbert transform of $m(t)$ and the bandwidth of $m(t)$ is very small compared to $f_c$. The signal $s(t)$ is a",
+          "options": {
+            "A": "high-pass signal",
+            "B": "low-pass signal",
+            "C": "band-pass signal",
+            "D": "double sideband suppressed carrier signal"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Communications",
+          "topic": "Single Sideband Modulation"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a straight, infinitely long, current carrying conductor lying on the $z$-axis. Which one of the following plots (in linear scale) qualitatively represents the dependence of $H_\\phi$ on $r$, where $H_\\phi$ is the magnitude of the azimuthal component of magnetic field outside the conductor and $r$ is the radial distance from the conductor?",
+          "optionImages": {
+            "A": "q34-a.png",
+            "B": "q34-b.png",
+            "C": "q34-c.png",
+            "D": "q34-d.png"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetics",
+          "topic": "Magnetostatics"
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "The electric field component of a plane wave traveling in a lossless dielectric medium is given by $\\vec{E}(z,t) = \\hat{a}_y 2\\cos\\left(10^8 t - \\frac{z}{\\sqrt{2}}\\right)$ V/m. The wavelength (in m) for the wave is ______.",
+          "answer": "8.85,8.92",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Plane Waves"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "The solution of the differential equation $\\frac{d^2y}{dt^2} + 2\\frac{dy}{dt} + y = 0$ with $y(0) = y'(0) = 1$ is",
+          "options": {
+            "A": "$(2-t)e^{t}$",
+            "B": "$(1+2t)e^{-t}$",
+            "C": "$(2+t)e^{-t}$",
+            "D": "$(1-2t)e^{t}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "A vector $\\vec{P}$ is given by $\\vec{P} = x^3 y\\,\\vec{a}_x - x^2 y^2\\,\\vec{a}_y - x^2 yz\\,\\vec{a}_z$. Which one of the following statements is TRUE?",
+          "options": {
+            "A": "$\\vec{P}$ is solenoidal, but not irrotational",
+            "B": "$\\vec{P}$ is irrotational, but not solenoidal",
+            "C": "$\\vec{P}$ is neither solenoidal nor irrotational",
+            "D": "$\\vec{P}$ is both solenoidal and irrotational"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following graphs describes the function $f(x) = e^{-x}(x^2+x+1)$?",
+          "optionImages": {
+            "A": "q38-a.png",
+            "B": "q38-b.png",
+            "C": "q38-c.png",
+            "D": "q38-d.png"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Curve Sketching"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "The maximum area (in square units) of a rectangle whose vertices lie on the ellipse $x^2+4y^2=1$ is ______.",
+          "answer": "0.95,1.05",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "The damping ratio of a series $RLC$ circuit can be expressed as",
+          "options": {
+            "A": "$\\frac{R^2C}{2L}$",
+            "B": "$\\frac{2L}{R^2C}$",
+            "C": "$\\frac{R}{2}\\sqrt{\\frac{C}{L}}$",
+            "D": "$\\frac{2}{R}\\sqrt{\\frac{L}{C}}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "RLC Circuits"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "In the circuit shown, switch SW is closed at $t = 0$. Assuming zero initial conditions, the value of $v_c(t)$ (in Volts) at $t = 1$ sec is ______.",
+          "image": "q41.png",
+          "answer": "2.48,2.58",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Transient Analysis"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "In the given circuit, the maximum power (in Watts) that can be transferred to the load $R_L$ is ______.",
+          "image": "q42.png",
+          "answer": "1.6,1.7",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Maximum Power Transfer"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "The built-in potential of an abrupt p-n junction is 0.75 V. If its junction capacitance ($C_J$) at a reverse bias ($V_R$) of 1.25 V is 5 pF, the value of $C_J$ (in pF) when $V_R$ = 7.25 V is ______.",
+          "answer": "2.4,2.6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "PN Junction"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "A MOSFET in saturation has a drain current of 1 mA for $V_{DS}$ = 0.5 V. If the channel length modulation coefficient is $0.05\\ \\text{V}^{-1}$, the output resistance (in k$\\Omega$) of the MOSFET is ______.",
+          "answer": "19,21",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "MOSFET"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "For a silicon diode with long P and N regions, the accepter and donor impurity concentrations are $1 \\times 10^{17}\\ \\text{cm}^{-3}$ and $1 \\times 10^{15}\\ \\text{cm}^{-3}$, respectively. The lifetimes of electrons in P region and holes in N region are both 100 $\\mu$s. The electron and hole diffusion coefficients are $49\\ \\text{cm}^2/\\text{s}$ and $36\\ \\text{cm}^2/\\text{s}$, respectively. Assume $kT/q$ = 26 mV, the intrinsic carrier concentration is $1 \\times 10^{10}\\ \\text{cm}^{-3}$, and $q = 1.6 \\times 10^{-19}\\ \\text{C}$. When a forward voltage of 208 mV is applied across the diode, the hole current density (in $\\text{nA/cm}^2$) injected from P region to N region is ______.",
+          "answer": "28,30",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "PN Junction",
+          "note": "\"accepter\" is printed so."
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "The Boolean expression $F(X,Y,Z) = \\overline{X}Y\\overline{Z} + X\\overline{Y}\\,\\overline{Z} + XY\\overline{Z} + XYZ$ converted into the canonical product of sum (POS) form is",
+          "options": {
+            "A": "$(X+Y+Z)(X+Y+\\overline{Z})(X+\\overline{Y}+\\overline{Z})(\\overline{X}+Y+\\overline{Z})$",
+            "B": "$(X+\\overline{Y}+Z)(\\overline{X}+Y+\\overline{Z})(\\overline{X}+\\overline{Y}+Z)(\\overline{X}+\\overline{Y}+\\overline{Z})$",
+            "C": "$(X+Y+Z)(\\overline{X}+Y+\\overline{Z})(X+\\overline{Y}+Z)(\\overline{X}+\\overline{Y}+\\overline{Z})$",
+            "D": "$(X+\\overline{Y}+\\overline{Z})(\\overline{X}+Y+Z)(\\overline{X}+\\overline{Y}+Z)(X+Y+Z)$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "Boolean Algebra"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "All the logic gates shown in the figure have a propagation delay of 20 ns. Let $A = C = 0$ and $B = 1$ until time $t = 0$. At $t = 0$, all the inputs flip (i.e., $A = C = 1$ and $B = 0$) and remain in that state. For $t > 0$, output $Z = 1$ for a duration (in ns) of",
+          "image": "q47.png",
+          "answer": "40",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Digital Circuits",
+          "topic": "Logic Gates",
+          "note": "No blank is printed at the end of the question."
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "A 3-input majority gate is defined by the logic function $M(a,b,c) = ab+bc+ca$. Which one of the following gates is represented by the function $M(\\overline{M(a,b,c)}, M(a,b,\\overline{c}), c)$?",
+          "options": {
+            "A": "3-input NAND gate",
+            "B": "3-input XOR gate",
+            "C": "3-input NOR gate",
+            "D": "3-input XNOR gate"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "Logic Gates"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "For the NMOSFET in the circuit shown, the threshold voltage is $V_{th}$, where $V_{th} > 0$. The source voltage $V_{SS}$ is varied from 0 to $V_{DD}$. Neglecting the channel length modulation, the drain current $I_D$ as a function of $V_{SS}$ is represented by",
+          "image": "q49.png",
+          "optionImages": {
+            "A": "q49-a.png",
+            "B": "q49-b.png",
+            "C": "q49-c.png",
+            "D": "q49-d.png"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electronic Devices",
+          "topic": "MOSFET"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "In the circuit shown, assume that the opamp is ideal. The bridge output voltage $V_0$ (in mV) for $\\delta = 0.05$ is ______.",
+          "image": "q50.png",
+          "answer": "249,251",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "The circuit shown in the figure has an ideal opamp. The oscillation frequency and the condition to sustain the oscillations, respectively, are",
+          "image": "q51.png",
+          "options": {
+            "A": "$\\frac{1}{CR}$ and $R_1 = R_2$",
+            "B": "$\\frac{1}{CR}$ and $R_1 = 4R_2$",
+            "C": "$\\frac{1}{2CR}$ and $R_1 = R_2$",
+            "D": "$\\frac{1}{2CR}$ and $R_1 = 4R_2$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog Circuits",
+          "topic": "Oscillators"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "In the circuit shown, $I_1$ = 80 mA and $I_2$ = 4 mA. Transistors $T_1$ and $T_2$ are identical. Assume that the thermal voltage $V_T$ is 26 mV at 27 °C. At 50 °C, the value of the voltage $V_{12} = V_1 - V_2$ (in mV) is ______.",
+          "image": "q52.png",
+          "answer": "83.5,84.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "BJT Circuits"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "Two sequences $[a, b, c]$ and $[A, B, C]$ are related as,\n$$\\begin{bmatrix} A \\\\ B \\\\ C \\end{bmatrix} = \\begin{bmatrix} 1 & 1 & 1 \\\\ 1 & W_3^{-1} & W_3^{-2} \\\\ 1 & W_3^{-2} & W_3^{-4} \\end{bmatrix} \\begin{bmatrix} a \\\\ b \\\\ c \\end{bmatrix}$$\nwhere $W_3 = e^{j\\frac{2\\pi}{3}}$.\n\nIf another sequence $[p, q, r]$ is derived as,\n$$\\begin{bmatrix} p \\\\ q \\\\ r \\end{bmatrix} = \\begin{bmatrix} 1 & 1 & 1 \\\\ 1 & W_3^{1} & W_3^{2} \\\\ 1 & W_3^{2} & W_3^{4} \\end{bmatrix} \\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & W_3^{2} & 0 \\\\ 0 & 0 & W_3^{4} \\end{bmatrix} \\begin{bmatrix} A/3 \\\\ B/3 \\\\ C/3 \\end{bmatrix},$$\nthen the relationship between the sequences $[p, q, r]$ and $[a, b, c]$ is",
+          "options": {
+            "A": "$[p,q,r]=[b,a,c]$",
+            "B": "$[p,q,r]=[b,c,a]$",
+            "C": "$[p,q,r]=[c,a,b]$",
+            "D": "$[p,q,r]=[c,b,a]$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Discrete Fourier Transform"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "For the discrete-time system shown in the figure, the poles of the system transfer function are located at",
+          "image": "q54.png",
+          "options": {
+            "A": "$2, 3$",
+            "B": "$\\frac{1}{2}, 3$",
+            "C": "$\\frac{1}{2}, \\frac{1}{3}$",
+            "D": "$2, \\frac{1}{3}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Z-Transform"
+        },
+        {
+          "number": 55,
+          "type": "SINGLE_CORRECT",
+          "text": "The pole-zero diagram of a causal and stable discrete-time system is shown in the figure. The zero at the origin has multiplicity 4. The impulse response of the system is $h[n]$. If $h[0] = 1$, we can conclude",
+          "image": "q55.png",
+          "options": {
+            "A": "$h[n]$ is real for all $n$",
+            "B": "$h[n]$ is purely imaginary for all $n$",
+            "C": "$h[n]$ is real for only even $n$",
+            "D": "$h[n]$ is purely imaginary for only odd $n$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Z-Transform"
+        },
+        {
+          "number": 56,
+          "type": "NUMERIC",
+          "text": "The open-loop transfer function of a plant in a unity feedback configuration is given as $G(s) = \\frac{K(s+4)}{(s+8)(s^2-9)}$. The value of the gain $K(>0)$ for which $-1+j2$ lies on the root locus is ______.",
+          "answer": "25,26",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Root Locus"
+        },
+        {
+          "number": 57,
+          "type": "NUMERIC",
+          "text": "A lead compensator network includes a parallel combination of $R$ and $C$ in the feed-forward path. If the transfer function of the compensator is $G_c(s) = \\frac{s+2}{s+4}$, the value of $RC$ is ______.",
+          "answer": "0.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Compensators"
+        },
+        {
+          "number": 58,
+          "type": "SINGLE_CORRECT",
+          "text": "A plant transfer function is given as $G(s) = \\left(K_P + \\frac{K_I}{s}\\right)\\frac{1}{s(s+2)}$. When the plant operates in a unity feedback configuration, the condition for the stability of the closed loop system is",
+          "options": {
+            "A": "$K_P > \\frac{K_I}{2} > 0$",
+            "B": "$2K_I > K_P > 0$",
+            "C": "$2K_I < K_P$",
+            "D": "$2K_I > K_P$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Stability"
+        },
+        {
+          "number": 59,
+          "type": "NUMERIC",
+          "text": "The input $X$ to the Binary Symmetric Channel (BSC) shown in the figure is ‘1’ with probability 0.8. The cross-over probability is 1/7. If the received bit $Y = 0$, the conditional probability that ‘1’ was transmitted is ______.",
+          "image": "q59.png",
+          "answer": "0.39,0.41",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Digital Communication"
+        },
+        {
+          "number": 60,
+          "type": "NUMERIC",
+          "text": "The transmitted signal in a GSM system is of 200 kHz bandwidth and 8 users share a common bandwidth using TDMA. If at a given time 12 users are talking in a cell, the total bandwidth of the signal received by the base station of the cell will be at least (in kHz) ______.",
+          "answer": "400",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Multiple Access"
+        },
+        {
+          "number": 61,
+          "type": "NUMERIC",
+          "text": "In the system shown in Figure (a), $m(t)$ is a low-pass signal with bandwidth $W$ Hz. The frequency response of the band-pass filter $H(f)$ is shown in Figure (b). If it is desired that the output signal $z(t) = 10x(t)$, the maximum value of $W$ (in Hz) should be strictly less than ______.",
+          "image": "q61.png",
+          "answer": "349,350",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Amplitude Modulation"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "A source emits bit 0 with probability $\\frac{1}{3}$ and bit 1 with probability $\\frac{2}{3}$. The emitted bits are communicated to the receiver. The receiver decides for either 0 or 1 based on the received value $R$. It is given that the conditional density functions of $R$ are as\n$$f_{R|0}(r) = \\begin{cases} \\frac{1}{4}, & -3 \\le x \\le 1, \\\\ 0, & \\text{otherwise}, \\end{cases}$$\nand\n$$f_{R|1}(r) = \\begin{cases} \\frac{1}{6}, & -1 \\le x \\le 5, \\\\ 0, & \\text{otherwise}. \\end{cases}$$\nThe minimum decision error probability is",
+          "options": {
+            "A": "$0$",
+            "B": "$1/12$",
+            "C": "$1/9$",
+            "D": "$1/6$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Communications",
+          "topic": "Digital Communication",
+          "note": "The functions are of r, but the limits are printed with x."
+        },
+        {
+          "number": 63,
+          "type": "SINGLE_CORRECT",
+          "text": "The longitudinal component of the magnetic field inside an air-filled rectangular waveguide made of a perfect electric conductor is given by the following expression\n$$H_z(x,y,z,t) = 0.1\\cos(25\\pi x)\\cos(30.3\\,\\pi y)\\cos(12\\pi \\times 10^9 t - \\beta z)\\ (A/m)$$\nThe cross-sectional dimensions of the waveguide are given as $a = 0.08\\ m$ and $b = 0.033\\ m$. The mode of propagation inside the waveguide is",
+          "options": {
+            "A": "$TM_{12}$",
+            "B": "$TM_{21}$",
+            "C": "$TE_{21}$",
+            "D": "$TE_{12}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetics",
+          "topic": "Waveguides"
+        },
+        {
+          "number": 64,
+          "type": "NUMERIC",
+          "text": "The electric field intensity of a plane wave traveling in free space is given by the following expression\n$$\\mathbf{E}(x,t) = \\mathbf{a}_y\\,24\\,\\pi \\cos(\\omega t - k_0 x)\\ (\\text{V/m})$$\nIn this field, consider a square area 10 cm x 10 cm on a plane $x+y=1$. The total time-averaged power (in mW) passing through the square area is ______.",
+          "answer": "53,54",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Poynting Vector"
+        },
+        {
+          "number": 65,
+          "type": "NUMERIC",
+          "text": "Consider a uniform plane wave with amplitude ($E_0$) of 10 V/m and 1.1 GHz frequency travelling in air, and incident normally on a dielectric medium with complex relative permittivity ($\\varepsilon_r$) and permeability ($\\mu_r$) as shown in the figure.\n\nThe magnitude of the transmitted electric field component (in V/m) after it has travelled a distance of 10 cm inside the dielectric region is ______.",
+          "image": "q65.png",
+          "answer": "0.08,0.12",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Plane Waves"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "schemaVersion": "1.0",
+  "id": "upsc-mains-english-2024",
+  "exam": "UPSC",
+  "branch": "MAINS-ENGLISH",
+  "year": 2024,
+  "set": null,
+  "title": "UPSC Civil Services Main Examination 2024, English (Compulsory)",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 300,
+  "totalQuestions": 15,
+  "source": {
+    "site": "https://www.upsc.gov.in/exam-documents/question-papers/",
+    "file": "english-compulsory-1-1.pdf",
+    "answerKey": "none"
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "text": "Read carefully the passage given below and write your answers to the questions that follow in clear, correct and concise language:\n\nBritish rule in India was a relationship of economic and political domination between an imperial power and its colony. It was based on conquest, consolidated after several wars and followed economic policies designed to serve British interests. Both the parties knew it was unequal, exploitative and based on force. As such it raised moral questions and needed justification. Their self-respect, sense of morality and morale required the British to convince themselves that they were right to rule over India. In order to ensure its orderly and continued existence and secure the co-operation and support of the Indians without whom they simply could not run the country, they also needed to convince their subjects that British rule was in their ‘real’ interest. It was, of course, possible for them to justify it to themselves in one way and to their subjects in another. However, they knew that such a strategy was open to the charge of inconsistency, even hypocrisy, and inherently precarious.\n\nIn order to achieve the dual objective of justifying their rule to themselves and their subjects in a single and consistent language, the British needed to show that they had something to give to the Indians which the latter badly needed, were unable to acquire unaided and was so precious as to compensate for whatever economic and political price they were required to pay. The logic of justification required a perfect match between British gifts and Indian needs, the British strength and the Indian deficiency. Following the fashion of the time the British wrapped their gifts in the language of civilisation, which had latterly replaced Christianity as the unifying principle in Europe, taken over its universalist and proselytising mission and built up an ambiguous and uneasy relationship with it. Although modern civilisation was a co-operative European product, the British role in its creation and dissemination was considerable. They were one of the first to industrialise themselves, more or less to recast their religion, ways of life and thought and major political, economic and other institutions in the light of the dominant liberal culture and to roam all over the world as if possessed by its inherently restless and universal spirit. They claimed to ‘represent’ or ‘embody’ it to a greater degree than any other country and saw themselves as its transcendentally or historically accredited ‘vehicle’.\n\nSince their civilisation had in their view attained the highest possible level of human existence and cultivated capacities which all men qua men ought to develop, they had no doubt that it was universally desirable. All societies had a common destiny and destination, namely to become civilised in the British way and were to achieve this destiny by the same route. Hence the more ‘advanced’ among them, that is, those whose journey had brought them closer to the universal destination, provided the models for and had the moral duty to guide those who had not yet started, became stuck, were proceeding in a wrong direction or at an extremely slow pace. The British could not show that they represented the highest level of civilisation without so defining it that it broadly corresponded to their own ways of life and thought. Like all ideological systems they abstracted, reified and absolutised the distinctive features of their ways of life and thought and presented them as a universal norm for evaluating all societies, including their own. Their facts became values for others, an illicit logical move lying at the heart of every ideology. Other societies were therefore always deficient whereas the British was necessarily more or less perfect.\n\nThe British argued that they had brought to India the unique and most precious gift of civilisation. Since this civilisation was deemed to be universally desirable, India obviously needed it. All they had to do was show that India lacked it and was unable to acquire it unaided. Unlike some of the other British colonies India had a well-developed literati tradition, a long history of civic life and considerable philosophical, artistic, scientific and other achievements. Since these were supposed to be some of the indices of civilisation, obviously it could not be contemptuously dismissed as uncivilised. Some British writers and leaders did so dismiss it; most, however, acknowledged its great achievements, but contended that they were all in the past and did not redeem its contemporary degeneration. Its social structure and practices were oppressive, unjust and sometimes inhuman; its religions were incomprehensible, replete with meaningless rituals, polytheist, lacking a single authoritative text, and not really religions in the ‘proper’ sense of the term; its modes of thought were ‘mystical and mythological’ and largely irrational; and its people were emotional, excitable, undisciplined, unambitious, lacking in self-control, unreliable and very like women and children. The British view of India did, of course, change over time, largely as a result of their increased knowledge of its past and the changes in their conceptions of themselves and the yardsticks they employed. Throughout their rule, however, they continued to think of it as neither wholly uncivilised nor fully civilised but ‘semi-civilised’ or ‘only half-civilised’, and of the Indians as a moderately talented people who needed to be disciplined, guided and trained in the ways of civilisation."
+    }
+  ],
+  "sections": [
+    {
+      "title": "English (Compulsory)",
+      "instruction": "All questions are to be attempted. The number of marks carried by a question is indicated against it. Answers must be written in ENGLISH only. Word limit in questions, wherever specified, should be adhered to and if answered in much longer or shorter than the prescribed length, marks will be deducted.",
+      "questions": [
+        {
+          "number": 1,
+          "type": "DESCRIPTIVE",
+          "text": "Write an essay in about 600 words on any one of the following topics:\n(a) Paper books are more attractive than their electronic formats.\n(b) Ethics in sports.\n(c) War as a policy instrument for nations today.\n(d) There is no place like home.",
+          "options": {},
+          "answer": null,
+          "marks": 100,
+          "negativeMarks": 0,
+          "wordLimit": 600,
+          "subject": "Essay",
+          "topic": "Essay on one of four topics"
+        },
+        {
+          "number": 2,
+          "part": "a",
+          "type": "DESCRIPTIVE",
+          "text": "Enumerate the agenda of the British rule in India.",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "British rule in India",
+          "passage": "p1"
+        },
+        {
+          "number": 2,
+          "part": "b",
+          "type": "DESCRIPTIVE",
+          "text": "Comment on the role of the British in spreading the idea of modern civilization.",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "British rule in India",
+          "passage": "p1"
+        },
+        {
+          "number": 2,
+          "part": "c",
+          "type": "DESCRIPTIVE",
+          "text": "Explain the statement “..... their civilization, in their view attained the highest possible level of human existence .....”",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "British rule in India",
+          "passage": "p1"
+        },
+        {
+          "number": 2,
+          "part": "d",
+          "type": "DESCRIPTIVE",
+          "text": "What made the British think that they gave India a precious gift of civilization?",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "British rule in India",
+          "passage": "p1"
+        },
+        {
+          "number": 2,
+          "part": "e",
+          "type": "DESCRIPTIVE",
+          "text": "According to the passage, the British changed their views about India over a period of time. Why?",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "British rule in India",
+          "passage": "p1"
+        },
+        {
+          "number": 3,
+          "type": "DESCRIPTIVE",
+          "text": "Make a précis of the following passage in about one-third of its length. Do not give or suggest a title to it. The précis should be written in your own words:\n\nThe mad rat race among nations over the globe for development jeopardised the health of man itself. Progress in agriculture and industry is taken a general criterion of development of any country. This craze resulted into unlimited exploitation of every bit of natural resource. The splendid plentifulness of nature is a heritage that should be conserved for future generations and not be spoiled.\n\nSuch activities of man had adverse effect on all forms of living organisms in the biosphere. The earth planet alongwith the atmosphere (air, land, water) that sustains life is called the biosphere. Biosphere extends into about 7 km of the earth surface itself, downward into the ocean to depths of about 10·67 km and vertically into the air to about 10 km, where life is found to exist.\n\nUnlimited exploitation of nature by man disturbed the delicate ecological balance between living and non-living component of the biosphere. The unfavorable conditions created by man himself threatened the survival not only of man himself but also other living organisms. The number of the species likely to become rare, threatened, endangered or near extinction in the Red Data Book of the IUCN is increasing with time. It is very common to find warnings at public places, reading as “Air unfit for breathing”, “Water unfit for drinking”, “Do not eat fish caught here” and so on.\n\nIndia today is one of the first ten industrialised countries of the world. Today we have a good industrial infrastructure in core industries like metals, chemicals, fertilisers, petroleum, food etc. What has come out of these? Pesticides, detergents, plastics, solvents, fuels, paints, dyes, food additives etc. are some examples. Due to progress in atomic energy, there has also been an increase in radioactivity in the biosphere. Besides these, there are a number of industrial effluents and emissions particularly poisonous gases in the atmosphere. Mining activities also added to this problem particularly as solid waste.\n\nThus, pollution is a necessary evil of all development. Due to lack of development of a culture of pollution control, there has resulted a heavy backlog of gaseous, liquid and solid pollution in our country. It is to be cleaned. Thus pollution control in our country is a recent environmental concern. Not only in India, but in developed Western World also, pollution is a scare-word. Pollution is a man-made problem, mainly of effluent countries. The developed countries have been in a mad race to exploit every bit of natural resource to convert them into goods for their comfort, and to export them to needy developing world. In doing so, the industrialised countries dump lot of materials in their environment which becomes polluted. In one way pollution has been in fact “exported” to developing countries.\n\nWhat is pollution? Pollution is an undesirable change in the physical, chemical or biological characteristics of air, water and soil that may harmfully affect the life or create a potential health hazard of any living organism. Pollution is thus direct or indirect change in any component of the biosphere that is harmful to the living component(s), and in particular undesirable for man, affecting adversely the industrial progress, cultural and natural assets or general environment.\n\nWhat are pollutants? Any substance which causes pollution is called a pollutant. A pollutant may thus include any chemical or geochemical (dust, sediment, grit etc.) substance, biotic component or its product, or physical factor (heat) that is released intentionally by man into the environment in such a concentration that may have adverse harmful or unpleasant effects. A pollutant has also been defined as “any solid, liquid or gaseous substance present in such concentration as may be or tend to be injurious to the environment”. Pollutants are the residues of things we make, use and throw away. There are many sources of such pollutants. The lakes and rivers are polluted by wastes from chemical and other factories, and the air by gases of automobile exhausts, industries, thermal power plants etc.\n\nThere has grown up a serious concern all over the world about the rivers turning murky, fish rotting on sea shores, trees withering, cities choking with foul air, toxic chemicals being cycled into food stuffs and disease epidemics appearing so frequently.\n\n(697 words approximately)",
+          "options": {},
+          "answer": null,
+          "marks": 75,
+          "negativeMarks": 0,
+          "subject": "Precis",
+          "topic": "Pollution and development",
+          "note": "Printed “mainly of effluent countries” (for “affluent”) and “is taken a general criterion” (“as” is missing)."
+        },
+        {
+          "number": 4,
+          "part": "a",
+          "type": "DESCRIPTIVE",
+          "text": "Rewrite the following sentences after making necessary corrections. Do not make unnecessary changes in the original sentence.\n(i) Little learning is dangerous thing.\n(ii) You are requested to kindly grant me leave.\n(iii) Could you please advised me what I should do.\n(iv) I envied he his success.\n(v) If people feel good of coming to work, they will work better.\n(vi) How terribly sad?\n(vii) Spanish is more widely used outside of Europe. (Add a question tag)\n(viii) He played the piano one night in the village hall.\n(ix) Many a men has succumbed to this temptation.\n(x) If she gets the right grades, she’d go to university.",
+          "options": {},
+          "answer": null,
+          "marks": 10,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Correction of sentences"
+        },
+        {
+          "number": 4,
+          "part": "b",
+          "type": "DESCRIPTIVE",
+          "text": "Supply the missing words:\n(i) Don’t walk __________ the grass.\n(ii) I lived in Uttarakhand __________ five years.\n(iii) He stood tall __________ all his friends in the college.\n(iv) The cat jumped __________ the well to escape from the dog.\n(v) She walked __________ the forest to reach her village.",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Missing words"
+        },
+        {
+          "number": 4,
+          "part": "c",
+          "type": "DESCRIPTIVE",
+          "text": "Use the correct form of the verb given in brackets:\n(i) Two plus two __________ four. (make)\n(ii) We need rain, the garden __________ so dry. (be)\n(iii) She __________ with a baby girl last week. (bless, passive voice)\n(iv) I just __________ even talking to him. (bear)\n(v) __________ you just shut up for a minute! (can)",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Verb forms"
+        },
+        {
+          "number": 4,
+          "part": "d",
+          "type": "DESCRIPTIVE",
+          "text": "Write the antonyms of the following:\n(i) Optimist\n(ii) Gall\n(iii) Zest\n(iv) Profit\n(v) Quick",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Antonyms",
+          "note": "(ii) The last letter is broken in the scan and looks like “Gali”; read as “Gall”, as the same break turns “pollution” into “poliution” on page 4."
+        },
+        {
+          "number": 5,
+          "part": "a",
+          "type": "DESCRIPTIVE",
+          "text": "Rewrite the following sentences as directed without changing the meaning:\n(i) The mangoes are too cheap to be good. (Remove ‘too’)\n(ii) The French surrendered Quebec to the English in 1759. (Change the Voice)\n(iii) Mumbai is richer than most other cities in India. (Use superlative degree)\n(iv) What though we happen to be late? (Change to Assertive)\n(v) He betrayed his country, and this was to his eternal disgrace. (Change to simple sentence)\n(vi) I spent two days in Cox’s Bazar. It is one of the most attractive spots in Bangladesh. (Combine by using a phrase in opposition)\n(vii) The soldiers arrived. The mob dispersed. (Combine by using a Nominative Absolute Construction)\n(viii) Newton discovered that the force of gravitation made apples fall. (Sequences of Tenses)\n(ix) Rama said to Arjuna, ‘Go away’. (Use indirect speech)\n(x) Everyone should do his duty. (Concord)",
+          "options": {},
+          "answer": null,
+          "marks": 10,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Transformation of sentences",
+          "note": "(vi) Printed “a phrase in opposition” (for “apposition”)."
+        },
+        {
+          "number": 5,
+          "part": "b",
+          "type": "DESCRIPTIVE",
+          "text": "Use the following words to make sentences that bring out the meaning clearly. Do not change the form of the words. (No marks will be given for vague and ambiguous sentences)\n(i) Speculate\n(ii) Inquisitive\n(iii) Forbearance\n(iv) Nocturnal\n(v) Ineffectually",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Words in sentences"
+        },
+        {
+          "number": 5,
+          "part": "c",
+          "type": "DESCRIPTIVE",
+          "text": "Choose the appropriate word to fill in the blanks:\n(i) The terrorists made it known that tourists would be __________. (target/targeted)\n(ii) I’ll see you __________ six. (round/around)\n(iii) How much would it cost to re-lay the lawns? It’ll cost __________. (thousand/thousands)\n(iv) She was forced to have her baby __________. (adopted/adapted)\n(v) My responsibilities were to organise the campaign, co-ordinate the regional branches, __________ for volunteers, and raise funds. (canvas/canvass)",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Choice of words"
+        },
+        {
+          "number": 5,
+          "part": "d",
+          "type": "DESCRIPTIVE",
+          "text": "Use the following idioms/phrases in sentences of your own to bring out their meaning clearly.\n(i) knock off\n(ii) bite off more than one can chew\n(iii) fair and square\n(iv) by the skin of your teeth\n(v) easier said than done",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Idioms and phrases"
+        }
+      ]
+    }
+  ]
+}

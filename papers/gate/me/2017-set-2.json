@@ -1,0 +1,897 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-me-2017-set-2",
+  "exam": "GATE",
+  "branch": "ME",
+  "year": 2017,
+  "set": 2,
+  "title": "GATE 2017 Mechanical Engineering, Set 2",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "ME2-2017.pdf",
+    "answerKey": "official"
+  },
+  "sections": [
+    {
+      "title": "Mechanical Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "NUMERIC",
+          "text": "Two coins are tossed simultaneously. The probability (upto two decimal points accuracy) of getting at least one head is ______",
+          "answer": "0.75",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 2,
+          "type": "NUMERIC",
+          "text": "The divergence of the vector $-y\\,\\mathbf{i} + x\\,\\mathbf{j}$ is ______",
+          "answer": "0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 3,
+          "type": "NUMERIC",
+          "text": "The determinant of a $2 \\times 2$ matrix is 50. If one eigenvalue of the matrix is 10, the other eigenvalue is ______",
+          "answer": "5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "A sample of 15 data is as follows: 17, 18, 17, 17, 13, 18, 5, 5, 6, 7, 8, 9, 20, 17, 3. The mode of the data is",
+          "options": {
+            "A": "4",
+            "B": "13",
+            "C": "17",
+            "D": "20"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Statistics"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "The Laplace transform of $te^t$ is",
+          "options": {
+            "A": "$\\frac{s}{(s+1)^2}$",
+            "B": "$\\frac{1}{(s-1)^2}$",
+            "C": "$\\frac{1}{(s+1)^2}$",
+            "D": "$\\frac{s}{s-1}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "A mass $m$ is attached to two identical springs having spring constant $k$ as shown in the figure. The natural frequency $\\omega$ of this single degree of freedom system is",
+          "image": "q6.png",
+          "options": {
+            "A": "$\\sqrt{\\frac{2k}{m}}$",
+            "B": "$\\sqrt{\\frac{k}{m}}$",
+            "C": "$\\sqrt{\\frac{k}{2m}}$",
+            "D": "$\\sqrt{\\frac{4k}{m}}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Free Vibration"
+        },
+        {
+          "number": 7,
+          "type": "NUMERIC",
+          "text": "The state of stress at a point is $\\sigma_x = \\sigma_y = \\sigma_z = \\tau_{xz} = \\tau_{zx} = \\tau_{yz} = \\tau_{zy} = 0$ and $\\tau_{xy} = \\tau_{yx} = 50\\ \\text{MPa}$. The maximum normal stress (in MPa) at that point is ______",
+          "answer": "49.9,50.1",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "State of Stress"
+        },
+        {
+          "number": 8,
+          "type": "NUMERIC",
+          "text": "For a loaded cantilever beam of uniform cross-section, the bending moment (in N·mm) along the length is $M(x) = 5x^2 + 10x$, where $x$ is the distance (in mm) measured from the free end of the beam. The magnitude of shear force (in N) in the cross-section at $x = 10$ mm is ______",
+          "answer": "110",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Shear Force and Bending Moment"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "A cantilever beam of length $L$ and flexural modulus $EI$ is subjected to a point load $P$ at the free end. The elastic strain energy stored in the beam due to bending (neglecting transverse shear) is",
+          "options": {
+            "A": "$\\frac{P^2L^3}{6EI}$",
+            "B": "$\\frac{P^2L^3}{3EI}$",
+            "C": "$\\frac{PL^3}{3EI}$",
+            "D": "$\\frac{PL^3}{6EI}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Mechanics of Materials",
+          "topic": "Strain Energy"
+        },
+        {
+          "number": 10,
+          "type": "NUMERIC",
+          "text": "A steel bar is held by two fixed supports as shown in the figure and is subjected to an increase of temperature $\\Delta T = 100$ °C. If the coefficient of thermal expansion and Young’s modulus of elasticity of steel are $11 \\times 10^{-6}$ /°C and 200 GPa, respectively, the magnitude of thermal stress (in MPa) induced in the bar is ______",
+          "image": "q10.png",
+          "answer": "218,222",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Thermal Stress"
+        },
+        {
+          "number": 11,
+          "type": "NUMERIC",
+          "text": "A machine component made of a ductile material is subjected to a variable loading with $\\sigma_{\\min} = -50\\ \\text{MPa}$ and $\\sigma_{\\max} = 50\\ \\text{MPa}$. If the corrected endurance limit and the yield strength for the material are $\\sigma_e^{\\prime} = 100\\ \\text{MPa}$ and $\\sigma_y = 300\\ \\text{MPa}$, respectively, the factor of safety is ______",
+          "answer": "1.99,2.01",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Fatigue"
+        },
+        {
+          "number": 12,
+          "type": "NUMERIC",
+          "text": "In a slider-crank mechanism, the lengths of the crank and the connecting rod are 100 mm and 160 mm, respectively. The crank is rotating with an angular velocity of 10 radian/s counter-clockwise. The magnitude of linear velocity (in m/s) of the piston at the instant corresponding to the configuration shown in the figure is ______",
+          "image": "q12.png",
+          "answer": "0.99,1.01",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Slider-Crank Mechanism"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following statements is TRUE?",
+          "options": {
+            "A": "Both Pelton and Francis turbines are impulse turbines.",
+            "B": "Francis turbine is a reaction turbine but Kaplan turbine is an impulse turbine.",
+            "C": "Francis turbine is an axial-flow reaction turbine.",
+            "D": "Kaplan turbine is an axial-flow reaction turbine."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Hydraulic Turbines"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "A mass $m$ of a perfect gas at pressure $p_1$ and volume $V_1$ undergoes an isothermal process. The final pressure is $p_2$ and volume is $V_2$. The work done on the system is considered positive. If $R$ is the gas constant and $T$ is the temperature, then the work done in the process is",
+          "options": {
+            "A": "$p_1V_1 \\ln\\frac{V_2}{V_1}$",
+            "B": "$-p_1V_1 \\ln\\frac{p_1}{p_2}$",
+            "C": "$RT \\ln\\frac{V_2}{V_1}$",
+            "D": "$-mRT \\ln\\frac{p_2}{p_1}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Isothermal Process"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "If a mass of moist air contained in a closed metallic vessel is heated, then its",
+          "options": {
+            "A": "relative humidity decreases",
+            "B": "relative humidity increases",
+            "C": "specific humidity increases",
+            "D": "specific humidity decreases"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Psychrometrics"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "For the stability of a floating body the",
+          "options": {
+            "A": "centre of buoyancy must coincide with the centre of gravity",
+            "B": "centre of buoyancy must be above the centre of gravity",
+            "C": "centre of gravity must be above the centre of buoyancy",
+            "D": "metacentre must be above the centre of gravity"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Buoyancy and Stability"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a laminar flow at zero incidence over a flat plate. The shear stress at the wall is denoted by $\\tau_w$. The axial positions $x_1$ and $x_2$ on the plate are measured from the leading edge in the direction of flow. If $x_2 > x_1$, then",
+          "options": {
+            "A": "$\\left. \\tau_w \\right|_{x_1} = \\left. \\tau_w \\right|_{x_2} = 0$",
+            "B": "$\\left. \\tau_w \\right|_{x_1} = \\left. \\tau_w \\right|_{x_2} \\ne 0$",
+            "C": "$\\left. \\tau_w \\right|_{x_1} > \\left. \\tau_w \\right|_{x_2}$",
+            "D": "$\\left. \\tau_w \\right|_{x_1} < \\left. \\tau_w \\right|_{x_2}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Boundary Layer"
+        },
+        {
+          "number": 18,
+          "type": "NUMERIC",
+          "text": "The heat loss from a fin is 6 W. The effectiveness and efficiency of the fin are 3 and 0.75, respectively. The heat loss (in W) from the fin, keeping the entire fin surface at base temperature, is ______",
+          "answer": "7.9,8.1",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Fins"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "The emissive power of a blackbody is $P$. If its absolute temperature is doubled, the emissive power becomes",
+          "options": {
+            "A": "$2\\ P$",
+            "B": "$4\\ P$",
+            "C": "$8\\ P$",
+            "D": "$16\\ P$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Heat Transfer",
+          "topic": "Radiation"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following statements is TRUE for the ultrasonic machining (USM) process?",
+          "options": {
+            "A": "In USM, the tool vibrates at subsonic frequency.",
+            "B": "USM does not employ magnetostrictive transducer.",
+            "C": "USM is an excellent process for machining ductile materials.",
+            "D": "USM often uses a slurry comprising abrasive-particles and water."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Unconventional Machining"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "The crystal structure of aluminium is",
+          "options": {
+            "A": "body-centred cubic",
+            "B": "face-centred cubic",
+            "C": "close-packed hexagonal",
+            "D": "body-centred tetragonal"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Crystal Structure"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "Given the atomic weight of Fe is 56 and that of C is 12, the weight percentage of carbon in cementite ($\\text{Fe}_3\\text{C}$) is ______",
+          "answer": "6.3,7.0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Iron-Carbon System"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "For a single server with Poisson arrival and exponential service time, the arrival rate is 12 per hour. Which one of the following service rates will provide a steady state finite queue length?",
+          "options": {
+            "A": "6 per hour",
+            "B": "10 per hour",
+            "C": "12 per hour",
+            "D": "24 per hour"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Industrial Engineering",
+          "topic": "Queuing Theory"
+        },
+        {
+          "number": 24,
+          "type": "NUMERIC",
+          "text": "The standard deviation of linear dimensions P and Q are 3 μm and 4 μm, respectively. When assembled, the standard deviation (in μm) of the resulting linear dimension (P+Q) is ______",
+          "answer": "5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Tolerance Analysis"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "It is desired to make a product having T-shaped cross-section from a rectangular aluminium block. Which one of the following processes is expected to provide the highest strength of the product?",
+          "options": {
+            "A": "Welding",
+            "B": "Casting",
+            "C": "Metal forming",
+            "D": "Machining"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Manufacturing Processes"
+        },
+        {
+          "number": 26,
+          "type": "NUMERIC",
+          "text": "The surface integral $\\iint_S \\mathbf{F} \\cdot \\mathbf{n}\\ \\text{d}S$ over the surface $S$ of the sphere $x^2 + y^2 + z^2 = 9$, where $\\mathbf{F} = (x + y)\\mathbf{i} + (x + z)\\mathbf{j} + (y + z)\\mathbf{k}$ and $\\mathbf{n}$ is the unit outward surface normal, yields ______",
+          "answer": "225,227",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 27,
+          "type": "NUMERIC",
+          "text": "Consider the differential equation $3y^{\\prime\\prime}(x) + 27y(x) = 0$ with initial conditions $y(0) = 0$ and $y^{\\prime}(0) = 2000$. The value of $y$ at $x = 1$ is ______",
+          "answer": "93,95",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 28,
+          "type": "NUMERIC",
+          "text": "Consider the matrix $\\mathbf{A} = \\begin{bmatrix} 50 & 70 \\\\ 70 & 80 \\end{bmatrix}$ whose eigenvectors corresponding to eigenvalues $\\lambda_1$ and $\\lambda_2$ are $\\mathbf{x}_1 = \\begin{bmatrix} 70 \\\\ \\lambda_1 - 50 \\end{bmatrix}$ and $\\mathbf{x}_2 = \\begin{bmatrix} \\lambda_2 - 80 \\\\ 70 \\end{bmatrix}$, respectively. The value of $\\mathbf{x}_1^{\\text{T}} \\mathbf{x}_2$ is ______",
+          "answer": "0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvectors"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "If $f(z) = (x^2 + ay^2) + ibxy$ is a complex analytic function of $z = x + iy$, where $i = \\sqrt{-1}$, then",
+          "options": {
+            "A": "$a = -1, b = -1$",
+            "B": "$a = -1, b = 2$",
+            "C": "$a = 1, b = 2$",
+            "D": "$a = 2, b = 2$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Analysis"
+        },
+        {
+          "number": 30,
+          "type": "NUMERIC",
+          "text": "Block 2 slides outward on link 1 at a uniform velocity of 6 m/s as shown in the figure. Link 1 is rotating at a constant angular velocity of 20 radian/s counterclockwise. The magnitude of the total acceleration (in $\\text{m/s}^2$) of point P of the block with respect to fixed point O is ______",
+          "image": "q30.png",
+          "answer": "243,244",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Acceleration in Mechanisms"
+        },
+        {
+          "number": 31,
+          "type": "NUMERIC",
+          "text": "The radius of gyration of a compound pendulum about the point of suspension is 100 mm. The distance between the point of suspension and the centre of mass is 250 mm. Considering the acceleration due to gravity as 9.81 $\\text{m/s}^2$, the natural frequency (in radian/s) of the compound pendulum is ______",
+          "answer": "15,16",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Compound Pendulum"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "A gear train shown in the figure consists of gears P, Q, R and S. Gear Q and gear R are mounted on the same shaft. All the gears are mounted on parallel shafts and the number of teeth of P, Q, R and S are 24, 45, 30 and 80, respectively. Gear P is rotating at 400 rpm. The speed (in rpm) of the gear S is ______",
+          "image": "q32.png",
+          "answer": "119,121",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Gear Trains"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "A helical compression spring made of a wire of circular cross-section is subjected to a compressive load. The maximum shear stress induced in the cross-section of the wire is 24 MPa. For the same compressive load, if both the wire diameter and the mean coil diameter are doubled, the maximum shear stress (in MPa) induced in the cross-section of the wire is ______",
+          "answer": "6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Springs"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "Three masses are connected to a rotating shaft supported on bearings A and B as shown in the figure. The system is in a space where the gravitational effect is absent. Neglect the mass of shaft and rods connecting the masses. For $m_1 = 10$ kg, $m_2 = 5$ kg and $m_3 = 2.5$ kg and for a shaft angular speed of 1000 radian/s, the magnitude of the bearing reaction (in N) at location B is ______",
+          "image": "q34.png",
+          "answer": "0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Balancing"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "A steel plate, connected to a fixed channel using three identical bolts A, B and C, carries a load of 6 kN as shown in the figure. Considering the effect of direct load and moment, the magnitude of resultant shear force (in kN) on bolt C is",
+          "image": "q35.png",
+          "options": {
+            "A": "13",
+            "B": "15",
+            "C": "17",
+            "D": "30"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Machine Design",
+          "topic": "Bolted Joints"
+        },
+        {
+          "number": 36,
+          "type": "NUMERIC",
+          "text": "A single-plate clutch has a friction disc with inner and outer radii of 20 mm and 40 mm, respectively. The friction lining in the disc is made in such a way that the coefficient of friction $\\mu$ varies radially as $\\mu = 0.01r$, where $r$ is in mm. The clutch needs to transmit a friction torque of 18.85 kN·mm. As per uniform pressure theory, the pressure (in MPa) on the disc is ______",
+          "answer": "0.49,0.51",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Clutches"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "The principal stresses at a point in a critical section of a machine component are $\\sigma_1 = 60$ MPa, $\\sigma_2 = 5$ MPa and $\\sigma_3 = -40$ MPa. For the material of the component, the tensile yield strength is $\\sigma_y = 200$ MPa. According to the maximum shear stress theory, the factor of safety is",
+          "options": {
+            "A": "1.67",
+            "B": "2.00",
+            "C": "3.60",
+            "D": "4.00"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Machine Design",
+          "topic": "Theories of Failure"
+        },
+        {
+          "number": 38,
+          "type": "NUMERIC",
+          "text": "The rod PQ of length $L = \\sqrt{2}$ m, and uniformly distributed mass of $M = 10$ kg, is released from rest at the position shown in the figure. The ends slide along the frictionless faces OP and OQ. Assume acceleration due to gravity, g = 10 $\\text{m/s}^2$. The mass moment of inertia of the rod about its centre of mass and an axis perpendicular to the plane of the figure is $(ML^2/12)$. At this instant, the magnitude of angular acceleration (in $\\text{radian/s}^2$) of the rod is ______",
+          "image": "q38.png",
+          "answer": "7.25,7.75",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Rigid Body Dynamics"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "The arrangement shown in the figure measures the velocity $V$ of a gas of density 1 $\\text{kg/m}^3$ flowing through a pipe. The acceleration due to gravity is 9.81 $\\text{m/s}^2$. If the manometric fluid is water (density 1000 $\\text{kg/m}^3$) and the velocity $V$ is 20 m/s, the differential head $h$ (in mm) between the two arms of the manometer is ______",
+          "image": "q39.png",
+          "answer": "19,21",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Flow Measurement"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "A 60 mm-diameter water jet strikes a plate containing a hole of 40 mm diameter as shown in the figure. Part of the jet passes through the hole horizontally, and the remaining is deflected vertically. The density of water is 1000 $\\text{kg/m}^3$. If velocities are as indicated in the figure, the magnitude of horizontal force (in N) required to hold the plate is ______",
+          "image": "q40.png",
+          "answer": "627,629",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Impact of Jets"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "For the laminar flow of water over a sphere, the drag coefficient $C_F$ is defined as $C_F = F / (\\rho U^2 D^2)$, where $F$ is the drag force, $\\rho$ is the fluid density, $U$ is the fluid velocity and $D$ is the diameter of the sphere. The density of water is 1000 $\\text{kg/m}^3$. When the diameter of the sphere is 100 mm and the fluid velocity is 2 m/s, the drag coefficient is 0.5. If water now flows over another sphere of diameter 200 mm under dynamically similar conditions, the drag force (in N) on this sphere is ______",
+          "answer": "19.9,20.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Dimensional Analysis"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "In the Rankine cycle for a steam power plant the turbine entry and exit enthalpies are 2803 kJ/kg and 1800 kJ/kg, respectively. The enthalpies of water at pump entry and exit are 121 kJ/kg and 124 kJ/kg, respectively. The specific steam consumption (in kg/kW.h) of the cycle is ______",
+          "answer": "3.5,3.7",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Rankine Cycle"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "A calorically perfect gas (specific heat at constant pressure 1000 J/kg·K) enters and leaves a gas turbine with the same velocity. The temperatures of the gas at turbine entry and exit are 1100 K and 400 K, respectively. The power produced is 4.6 MW and heat escapes at the rate of 300 kJ/s through the turbine casing. The mass flow rate of the gas (in kg/s) through the turbine is",
+          "options": {
+            "A": "6.14",
+            "B": "7.00",
+            "C": "7.50",
+            "D": "8.00"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Thermodynamics and Applications",
+          "topic": "First Law of Thermodynamics"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "One kg of an ideal gas (gas constant $R$ = 287 J/kg·K) undergoes an irreversible process from state-1 (1 bar, 300 K) to state-2 (2 bar, 300 K). The change in specific entropy $(s_2 - s_1)$ of the gas (in J/kg·K) in the process is ______",
+          "answer": "-201,-197",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Entropy"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "The volume and temperature of air (assumed to be an ideal gas) in a closed vessel is 2.87 $\\text{m}^3$ and 300 K, respectively. The gauge pressure indicated by a manometer fitted to the wall of the vessel is 0.5 bar. If the gas constant of air is $R$ = 287 J/kg·K and the atmospheric pressure is 1 bar, the mass of air (in kg) in the vessel is",
+          "options": {
+            "A": "1.67",
+            "B": "3.33",
+            "C": "5.00",
+            "D": "6.66"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Ideal Gases"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "In a counter-flow heat exchanger, water is heated at the rate of 1.5 kg/s from 40 °C to 80 °C by an oil entering at 120 °C and leaving at 60 °C. The specific heats of water and oil are 4.2 kJ/kg·K and 2 kJ/kg·K, respectively. The overall heat transfer coefficient is 400 $\\text{W/m}^2 \\cdot \\text{K}$. The required heat transfer surface area (in $\\text{m}^2$) is",
+          "options": {
+            "A": "0.104",
+            "B": "0.022",
+            "C": "10.4",
+            "D": "21.84"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Heat Transfer",
+          "topic": "Heat Exchangers"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "A metal ball of diameter 60 mm is initially at 220 °C. The ball is suddenly cooled by an air jet of 20 °C. The heat transfer coefficient is 200 $\\text{W/m}^2 \\cdot \\text{K}$. The specific heat, thermal conductivity and density of the metal ball are 400 J/kg·K, 400 W/m·K and 9000 $\\text{kg/m}^3$, respectively. The ball temperature (in °C) after 90 seconds will be approximately",
+          "options": {
+            "A": "141",
+            "B": "163",
+            "C": "189",
+            "D": "210"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Heat Transfer",
+          "topic": "Unsteady Conduction"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "A product made in two factories, P and Q, is transported to two destinations, R and S. The per unit costs of transportation (in Rupees) from factories to destinations are as per the following matrix:\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Factory} \\backslash \\text{Destination} & \\text{R} & \\text{S} \\\\ \\hline \\text{P} & 10 & 7 \\\\ \\hline \\text{Q} & 3 & 4 \\\\ \\hline \\end{array}$$\n\nFactory P produces 7 units and factory Q produces 9 units of the product. Each destination requires 8 units. If the north-west corner method provides the total transportation cost as $X$ (in Rupees) and the optimized (the minimum) total transportation cost is $Y$ (in Rupees), then $(X - Y)$, in Rupees, is",
+          "options": {
+            "A": "0",
+            "B": "15",
+            "C": "35",
+            "D": "105"
+          },
+          "answer": null,
+          "cancelled": true,
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Industrial Engineering",
+          "topic": "Transportation Problem",
+          "note": "The official key says \"Mark to all\". The first cell of the table is printed with a diagonal line between \"Factory\" and \"Destination\"; it is typed with a backslash."
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "A project starts with activity A and ends with activity F. The precedence relation and durations of the activities are as per the following table:\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Activity} & \\text{Immediate} & \\text{Duration} \\\\ & \\text{predecessor} & \\text{(days)} \\\\ \\hline \\text{A} & - & 4 \\\\ \\hline \\text{B} & \\text{A} & 3 \\\\ \\hline \\text{C} & \\text{A} & 7 \\\\ \\hline \\text{D} & \\text{B} & 14 \\\\ \\hline \\text{E} & \\text{C} & 4 \\\\ \\hline \\text{F} & \\text{D, E} & 9 \\\\ \\hline \\end{array}$$\n\nThe minimum project completion time (in days) is ______",
+          "answer": "30",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "Project Scheduling"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "A rod of length 20 mm is stretched to make a rod of length 40 mm. Subsequently, it is compressed to make a rod of final length 10 mm. Consider the longitudinal tensile strain as positive and compressive strain as negative. The total true longitudinal strain in the rod is",
+          "options": {
+            "A": "$-0.5$",
+            "B": "$-0.69$",
+            "C": "$-0.75$",
+            "D": "$-1.0$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Materials and Manufacturing",
+          "topic": "True Strain"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "Maximize $Z = 5x_1 + 3x_2$,\nsubject to\n$x_1 + 2x_2 \\le 10$,\n$x_1 - x_2 \\le 8$,\n$x_1, x_2 \\ge 0$.\n\nIn the starting Simplex tableau, $x_1$ and $x_2$ are non-basic variables and the value of $Z$ is zero. The value of $Z$ in the next Simplex tableau is ______",
+          "answer": "40",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "Linear Programming"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "A strip of 120 mm width and 8 mm thickness is rolled between two 300 mm-diameter rolls to get a strip of 120 mm width and 7.2 mm thickness. The speed of the strip at the exit is 30 m/min. There is no front or back tension. Assuming uniform roll pressure of 200 MPa in the roll bite and 100% mechanical efficiency, the minimum total power (in kW) required to drive the two rolls is ______",
+          "answer": "8.5,10.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Rolling"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "A cylindrical pin of $25^{+0.020}_{+0.010}$ mm diameter is electroplated. Plating thickness is $2.0^{\\pm 0.005}$ mm. Neglecting the gauge tolerance, the diameter (in mm, $\\underline{\\text{up to 3 decimal points accuracy}}$) of the GO ring gauge to inspect the plated pin is ______",
+          "answer": "29.03",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Limits and Gauges"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "During the turning of a 20 mm-diameter steel bar at a spindle speed of 400 rpm, a tool life of 20 minute is obtained. When the same bar is turned at 200 rpm, the tool life becomes 60 minute. Assume that Taylor’s tool life equation is valid. When the bar is turned at 300 rpm, the tool life (in minute) is approximately",
+          "options": {
+            "A": "25",
+            "B": "32",
+            "C": "40",
+            "D": "50"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Materials and Manufacturing",
+          "topic": "Tool Life"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "In an orthogonal machining with a tool of 9° orthogonal rake angle, the uncut chip thickness is 0.2 mm. The chip thickness fluctuates between 0.25 mm and 0.4 mm. The ratio of the maximum shear angle to the minimum shear angle during machining is ______",
+          "answer": "1.45,1.53",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metal Cutting"
+        }
+      ]
+    },
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 56,
+          "type": "SINGLE_CORRECT",
+          "text": "The ways in which this game can be played ______ potentially infinite.",
+          "options": {
+            "A": "is",
+            "B": "is being",
+            "C": "are",
+            "D": "are being"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Grammar"
+        },
+        {
+          "number": 57,
+          "type": "SINGLE_CORRECT",
+          "text": "If you choose plan P, you will have to ______ plan Q, as these two are mutually ______.",
+          "options": {
+            "A": "forgo, exclusive",
+            "B": "forget, inclusive",
+            "C": "accept, exhaustive",
+            "D": "adopt, intrusive"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 58,
+          "type": "SINGLE_CORRECT",
+          "text": "If $a$ and $b$ are integers and $a - b$ is even, which of the following must always be even?",
+          "options": {
+            "A": "$ab$",
+            "B": "$a^2 + b^2 + 1$",
+            "C": "$a^2 + b + 1$",
+            "D": "$ab - b$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Number Theory"
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "A couple has 2 children. The probability that both children are boys if the older one is a boy is",
+          "options": {
+            "A": "1/4",
+            "B": "1/3",
+            "C": "1/2",
+            "D": "1"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        },
+        {
+          "number": 60,
+          "type": "SINGLE_CORRECT",
+          "text": "P looks at Q while Q looks at R. P is married, R is not. The number of pairs of people in which a married person is looking at an unmarried person is",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "2",
+            "D": "Cannot be determined"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Logical Reasoning"
+        },
+        {
+          "number": 61,
+          "type": "SINGLE_CORRECT",
+          "text": "“If you are looking for a history of India, or for an account of the rise and fall of the British Raj, or for the reason of the cleaving of the subcontinent into two mutually antagonistic parts and the effects this mutilation will have in the respective sections, and ultimately on Asia, you will not find it in these pages; for though I have spent a lifetime in the country, I lived too near the seat of events, and was too intimately associated with the actors, to get the perspective needed for the impartial recording of these matters.”\n\nWhich of the following is closest in meaning to ‘cleaving’?",
+          "options": {
+            "A": "deteriorating",
+            "B": "arguing",
+            "C": "departing",
+            "D": "splitting"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "X bullocks and Y tractors take 8 days to plough a field. If we halve the number of bullocks and double the number of tractors, it takes 5 days to plough the same field. How many days will it take X bullocks alone to plough the field?",
+          "options": {
+            "A": "30",
+            "B": "35",
+            "C": "40",
+            "D": "45"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Time and Work"
+        },
+        {
+          "number": 63,
+          "type": "SINGLE_CORRECT",
+          "text": "There are 4 women P, Q, R, S, and 5 men V, W, X, Y, Z in a group. We are required to form pairs each consisting of one woman and one man. P is not to be paired with Z, and Y must necessarily be paired with someone. In how many ways can 4 such pairs be formed?",
+          "options": {
+            "A": "74",
+            "B": "76",
+            "C": "78",
+            "D": "80"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Permutations and Combinations"
+        },
+        {
+          "number": 64,
+          "type": "SINGLE_CORRECT",
+          "text": "All people in a certain island are either ‘Knights’ or ‘Knaves’ and each person knows every other person’s identity. Knights NEVER lie, and knaves ALWAYS lie.\n\nP says “Both of us are knights”. Q says “None of us are knaves”.\n\nWhich one of the following can be logically inferred from the above?",
+          "options": {
+            "A": "Both P and Q are knights",
+            "B": "P is a knight; Q is a knave",
+            "C": "Both P and Q are knaves",
+            "D": "The identities of P, Q cannot be determined"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Logical Reasoning"
+        },
+        {
+          "number": 65,
+          "type": "SINGLE_CORRECT",
+          "text": "In the graph below, the concentration of a particular pollutant in a lake is plotted over (alternate) days of a month in winter (average temperature 10 °C) and a month in summer (average temperature 30 °C).\n\nConsider the following statements based on the data shown above:\n\ni. Over the given months, the difference between the maximum and the minimum pollutant concentrations is the same in both winter and summer.\nii. There are at least four days in the summer month such that the pollutant concentrations on those days are within 1 ppm of the pollutant concentrations on the corresponding days in the winter month.\n\nWhich one of the following options is correct?",
+          "image": "ga-q65.png",
+          "options": {
+            "A": "Only i",
+            "B": "Only ii",
+            "C": "Both i and ii",
+            "D": "Neither i nor ii"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Data Interpretation"
+        }
+      ]
+    }
+  ]
+}

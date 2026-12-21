@@ -1,0 +1,935 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ee-2019",
+  "exam": "GATE",
+  "branch": "EE",
+  "year": 2019,
+  "set": null,
+  "title": "GATE 2019 Electrical Engineering",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2026.iitg.ac.in",
+    "file": "EE2019.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "I am not sure if the bus that has been booked will be able to ______ all the students.",
+          "options": {
+            "A": "sit",
+            "B": "deteriorate",
+            "C": "fill",
+            "D": "accommodate"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The passengers were angry ______ the airline staff about the delay.",
+          "options": {
+            "A": "on",
+            "B": "about",
+            "C": "with",
+            "D": "towards"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Prepositions"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "The missing number in the given sequence 343, 1331, ______, 4913 is",
+          "options": {
+            "A": "3375",
+            "B": "2744",
+            "C": "2197",
+            "D": "4096"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Number Series"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "It takes two hours for a person X to mow the lawn. Y can mow the same lawn in four hours. How long (in minutes) will it take X and Y, if they work together to mow the lawn?",
+          "options": {
+            "A": "60",
+            "B": "80",
+            "C": "90",
+            "D": "120"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Time and Work"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Newspapers are a constant source of delight and recreation for me. The ______ trouble is that I read ______ many of them.",
+          "options": {
+            "A": "even, quite",
+            "B": "even, too",
+            "C": "only, quite",
+            "D": "only, too"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "How many integers are there between 100 and 1000 all of whose digits are even?",
+          "options": {
+            "A": "60",
+            "B": "80",
+            "C": "100",
+            "D": "90"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Counting"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "The ratio of the number of boys and girls who participated in an examination is 4:3. The total percentage of candidates who passed the examination is 80 and the percentage of girls who passed is 90. The percentage of boys who passed is ______.",
+          "options": {
+            "A": "55.50",
+            "B": "72.50",
+            "C": "80.50",
+            "D": "90.00"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Percentages"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "An award-winning study by a group of researchers suggests that men are as prone to buying on impulse as women but women feel more guilty about shopping.\n\nWhich one of the following statements can be inferred from the given text?",
+          "options": {
+            "A": "Some men and women indulge in buying on impulse",
+            "B": "All men and women indulge in buying on impulse",
+            "C": "Few men and women indulge in buying on impulse",
+            "D": "Many men and women indulge in buying on impulse"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Given two sets X = {1, 2, 3} and Y = {2, 3, 4}, we construct a set Z of all possible fractions where the numerators belong to set X and the denominators belong to set Y. The product of elements having minimum and maximum values in the set Z is ______.",
+          "options": {
+            "A": "1/12",
+            "B": "1/8",
+            "C": "1/6",
+            "D": "3/8"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Fractions"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider five people – Mita, Ganga, Rekha, Lakshmi and Sana. Ganga is taller than both Rekha and Lakshmi. Lakshmi is taller than Sana. Mita is taller than Ganga.\nWhich of the following conclusions are true?\n\n1. Lakshmi is taller than Rekha\n2. Rekha is shorter than Mita\n3. Rekha is taller than Sana\n4. Sana is shorter than Ganga",
+          "options": {
+            "A": "1 and 3",
+            "B": "3 only",
+            "C": "2 and 4",
+            "D": "1 only"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical Deduction"
+        }
+      ]
+    },
+    {
+      "title": "Electrical Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "The inverse Laplace transform of $H(s) = \\frac{s+3}{s^2+2s+1}$ for $t \\geq 0$ is",
+          "options": {
+            "A": "$3te^{-t} + e^{-t}$",
+            "B": "$3e^{-t}$",
+            "C": "$2te^{-t} + e^{-t}$",
+            "D": "$4te^{-t} + e^{-t}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Signals and Systems",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "$M$ is a $2 \\times 2$ matrix with eigenvalues 4 and 9. The eigenvalues of $M^2$ are",
+          "options": {
+            "A": "4 and 9",
+            "B": "2 and 3",
+            "C": "-2 and -3",
+            "D": "16 and 81"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "The partial differential equation\n\n$$\\frac{\\partial^2 u}{\\partial t^2} - c^2 \\left( \\frac{\\partial^2 u}{\\partial x^2} + \\frac{\\partial^2 u}{\\partial y^2} \\right) = 0;\\ \\text{where } c \\neq 0$$\n\nis known as",
+          "options": {
+            "A": "heat equation",
+            "B": "wave equation",
+            "C": "Poisson’s equation",
+            "D": "Laplace equation"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Partial Differential Equations"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following functions is analytic in the region $|z| \\leq 1$?",
+          "options": {
+            "A": "$\\frac{z^2-1}{z}$",
+            "B": "$\\frac{z^2-1}{z+2}$",
+            "C": "$\\frac{z^2-1}{z-0.5}$",
+            "D": "$\\frac{z^2-1}{z+j0.5}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Analytic Functions"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "The mean-square of a zero-mean random process is $\\frac{kT}{C}$, where $k$ is Boltzmann’s constant, $T$ is the absolute temperature, and $C$ is a capacitance. The standard deviation of the random process is",
+          "options": {
+            "A": "$\\frac{kT}{C}$",
+            "B": "$\\sqrt{\\frac{kT}{C}}$",
+            "C": "$\\frac{C}{kT}$",
+            "D": "$\\frac{\\sqrt{kT}}{C}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Random Processes"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "A system transfer function is $H(s) = \\frac{a_1 s^2 + b_1 s + c_1}{a_2 s^2 + b_2 s + c_2}$. If $a_1 = b_1 = 0$, and all other coefficients are positive, the transfer function represents a",
+          "options": {
+            "A": "low pass filter",
+            "B": "high pass filter",
+            "C": "band pass filter",
+            "D": "notch filter"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Signals and Systems",
+          "topic": "Filters"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "The symbols, $a$ and $T$, represent positive quantities, and $u(t)$ is the unit step function. Which one of the following impulse responses is NOT the output of a causal linear time-invariant system?",
+          "options": {
+            "A": "$e^{+at}u(t)$",
+            "B": "$e^{-a(t+T)}u(t)$",
+            "C": "$1 + e^{-at}u(t)$",
+            "D": "$e^{-a(t-T)}u(t)$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Signals and Systems",
+          "topic": "LTI Systems"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "A 5 kVA, 50 V/100 V, single-phase transformer has a secondary terminal voltage of 95 V when loaded. The regulation of the transformer is",
+          "options": {
+            "A": "4.5%",
+            "B": "9%",
+            "C": "5%",
+            "D": "1%"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical Machines",
+          "topic": "Transformers"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "A six-pulse thyristor bridge rectifier is connected to a balanced three-phase, 50 Hz AC source. Assuming that the DC output current of the rectifier is constant, the lowest harmonic component in the AC input current is",
+          "options": {
+            "A": "100 Hz",
+            "B": "150 Hz",
+            "C": "250 Hz",
+            "D": "300 Hz"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Electronics",
+          "topic": "Rectifiers"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "The parameter of an equivalent circuit of a three-phase induction motor affected by reducing the rms value of the supply voltage at the rated frequency is",
+          "options": {
+            "A": "rotor resistance",
+            "B": "rotor leakage reactance",
+            "C": "magnetizing reactance",
+            "D": "stator resistance"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical Machines",
+          "topic": "Induction Motors"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "A three-phase synchronous motor draws 200 A from the line at unity power factor at rated load. Considering the same line voltage and load, the line current at a power factor of 0.5 leading is",
+          "options": {
+            "A": "100 A",
+            "B": "200 A",
+            "C": "300 A",
+            "D": "400 A"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical Machines",
+          "topic": "Synchronous Machines"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown below, the switch is closed at $t = 0$. The value of $\\theta$ in degrees which will give the maximum value of DC offset of the current at the time of switching is",
+          "image": "q12.png",
+          "options": {
+            "A": "60",
+            "B": "$-45$",
+            "C": "90",
+            "D": "$-30$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "Transients"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "The output response of a system is denoted as $y(t)$, and its Laplace transform is given by\n\n$$Y(s) = \\frac{10}{s(s^2+s+100\\sqrt{2})}.$$\n\nThe steady state value of $y(t)$ is",
+          "options": {
+            "A": "$\\frac{1}{10\\sqrt{2}}$",
+            "B": "$10\\sqrt{2}$",
+            "C": "$\\frac{1}{100\\sqrt{2}}$",
+            "D": "$100\\sqrt{2}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Steady State Response"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "The open loop transfer function of a unity feedback system is given by\n\n$$G(s) = \\frac{\\pi e^{-0.25s}}{s}.$$\n\nIn $G(s)$ plane, the Nyquist plot of $G(s)$ passes through the negative real axis at the point",
+          "options": {
+            "A": "$(-0.5, j0)$",
+            "B": "$(-0.75, j0)$",
+            "C": "$(-1.25, j0)$",
+            "D": "$(-1.5, j0)$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Nyquist Plot"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "The characteristic equation of a linear time-invariant (LTI) system is given by\n\n$$\\Delta(s) = s^4 + 3s^3 + 3s^2 + s + k = 0.$$\n\nThe system is BIBO stable if",
+          "options": {
+            "A": "$0 < k < \\frac{12}{9}$",
+            "B": "$k > 3$",
+            "C": "$0 < k < \\frac{8}{9}$",
+            "D": "$k > 6$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Routh-Hurwitz Criterion"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "Given, $V_{gs}$ is the gate-source voltage, $V_{ds}$ is the drain source voltage, and $V_{th}$ is the threshold voltage of an enhancement type NMOS transistor, the conditions for transistor to be biased in saturation are",
+          "options": {
+            "A": "$V_{gs} < V_{th};\\ V_{ds} \\geq V_{gs} - V_{th}$",
+            "B": "$V_{gs} > V_{th};\\ V_{ds} \\geq V_{gs} - V_{th}$",
+            "C": "$V_{gs} > V_{th};\\ V_{ds} \\leq V_{gs} - V_{th}$",
+            "D": "$V_{gs} < V_{th};\\ V_{ds} \\leq V_{gs} - V_{th}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "MOSFET"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "A current controlled current source (CCCS) has an input impedance of 10 Ω and output impedance of 100 kΩ. When this CCCS is used in a negative feedback closed loop with a loop gain of 9, the closed loop output impedance is",
+          "options": {
+            "A": "10 Ω",
+            "B": "100 Ω",
+            "C": "100 kΩ",
+            "D": "1000 kΩ"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Feedback Amplifiers"
+        },
+        {
+          "number": 18,
+          "type": "NUMERIC",
+          "text": "If $f = 2x^3 + 3y^2 + 4z$, the value of line integral $\\int_C \\text{grad} f \\cdot d\\mathbf{r}$ evaluated over contour $C$ formed by the segments (-3, -3, 2)→(2, -3, 2)→(2, 6, 2)→(2, 6, -1) is ______.",
+          "answer": "139",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Line Integrals"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "The current $I$ flowing in the circuit shown below in amperes (round off to one decimal place) is ______.",
+          "image": "q19.png",
+          "answer": "1.3,1.5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Dependent Sources"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "A co-axial cylindrical capacitor shown in Figure (i) has dielectric with relative permittivity $\\varepsilon_{r1} = 2$. When one-fourth portion of the dielectric is replaced with another dielectric of relative permittivity $\\varepsilon_{r2}$, as shown in Figure (ii), the capacitance is doubled. The value of $\\varepsilon_{r2}$ is ______.",
+          "image": "q20.png",
+          "answer": "9,11",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electromagnetic Fields",
+          "topic": "Capacitance"
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "The $Y_{bus}$ matrix of a two-bus power system having two identical parallel lines connected between them in pu is given as\n\n$$Y_{bus} = \\begin{bmatrix} -j8 & j20 \\\\ j20 & -j8 \\end{bmatrix}.$$\n\nThe magnitude of the series reactance of each line in pu (round off up to one decimal place) is ______.",
+          "answer": "0.095,0.105",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Bus Admittance Matrix"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "Five alternators each rated 5 MVA, 13.2 kV with 25% of reactance on its own base are connected in parallel to a busbar. The short-circuit level in MVA at the busbar is ______.",
+          "answer": "100",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Fault Analysis"
+        },
+        {
+          "number": 23,
+          "type": "NUMERIC",
+          "text": "The total impedance of the secondary winding, leads, and burden of a 5 A CT is 0.01 Ω. If the fault current is 20 times the rated primary current of the CT, the VA output of the CT is ______.",
+          "answer": "100",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Current Transformers"
+        },
+        {
+          "number": 24,
+          "type": "NUMERIC",
+          "text": "The rank of the matrix, $M = \\begin{bmatrix} 0 & 1 & 1 \\\\ 1 & 0 & 1 \\\\ 1 & 1 & 0 \\end{bmatrix}$, is ______.",
+          "answer": "3",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Rank of a Matrix"
+        },
+        {
+          "number": 25,
+          "type": "NUMERIC",
+          "text": "The output voltage of a single-phase full bridge voltage source inverter is controlled by unipolar PWM with one pulse per half cycle. For the fundamental rms component of output voltage to be 75% of DC voltage, the required pulse width in degrees (round off up to one decimal place) is ______.",
+          "answer": "111.0,115.0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Inverters"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a $2 \\times 2$ matrix $M = [v_1 \\quad v_2]$, where, $v_1$ and $v_2$ are the column vectors. Suppose $M^{-1} = \\begin{bmatrix} u_1^T \\\\ u_2^T \\end{bmatrix}$, where $u_1^T$ and $u_2^T$ are the row vectors. Consider the following statements:\n\nStatement 1: $u_1^T v_1 = 1$ and $u_2^T v_2 = 1$\nStatement 2: $u_1^T v_2 = 0$ and $u_2^T v_1 = 0$\n\nWhich of the following options is correct?",
+          "options": {
+            "A": "Statement 1 is true and statement 2 is false",
+            "B": "Statement 2 is true and statement 1 is false",
+            "C": "Both the statements are true",
+            "D": "Both the statements are false"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrix Inverse"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "The closed loop line integral\n\n$$\\oint_{|z|=5} \\frac{z^3+z^2+8}{z+2}\\, dz$$\n\nevaluated counter-clockwise, is",
+          "options": {
+            "A": "$+8j\\pi$",
+            "B": "$-8j\\pi$",
+            "C": "$-4j\\pi$",
+            "D": "$+4j\\pi$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Integration"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "A periodic function $f(t)$, with a period of $2\\pi$, is represented as its Fourier series,\n\n$$f(t) = a_0 + \\sum_{n=1}^{\\infty} a_n \\cos nt + \\sum_{n=1}^{\\infty} b_n \\sin nt.$$\n\nIf\n\n$$f(t) = \\begin{cases} A \\sin t, & 0 \\leq t \\leq \\pi \\\\ 0, & \\pi < t < 2\\pi \\end{cases},$$\n\nthe Fourier series coefficients $a_1$ and $b_1$ of $f(t)$ are",
+          "options": {
+            "A": "$a_1 = \\frac{A}{\\pi};\\ b_1 = 0$",
+            "B": "$a_1 = \\frac{A}{2};\\ b_1 = 0$",
+            "C": "$a_1 = 0;\\ b_1 = A/\\pi$",
+            "D": "$a_1 = 0;\\ b_1 = \\frac{A}{2}$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "Fourier Series"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "The asymptotic Bode magnitude plot of a minimum phase transfer function $G(s)$ is shown below.\n\nConsider the following two statements.\n\nStatement I: Transfer function $G(s)$ has three poles and one zero.\nStatement II: At very high frequency ($\\omega \\to \\infty$), the phase angle $\\angle G(j\\omega) = -\\frac{3\\pi}{2}$.\n\nWhich one of the following options is correct?",
+          "image": "q29.png",
+          "options": {
+            "A": "Statement I is true and statement II is false.",
+            "B": "Statement I is false and statement II is true.",
+            "C": "Both the statements are true.",
+            "D": "Both the statements are false."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Bode Plot"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "The transfer function of a phase lead compensator is given by\n\n$$D(s) = \\frac{3\\left(s+\\frac{1}{3T}\\right)}{\\left(s+\\frac{1}{T}\\right)}.$$\n\nThe frequency (in rad/sec), at which $\\angle D(j\\omega)$ is maximum, is",
+          "options": {
+            "A": "$\\sqrt{\\frac{3}{T^2}}$",
+            "B": "$\\sqrt{\\frac{1}{3T^2}}$",
+            "C": "$\\sqrt{3T}$",
+            "D": "$\\sqrt{3T^2}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Compensators"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a state-variable model of a system\n\n$$\\begin{bmatrix} \\dot{x}_1 \\\\ \\dot{x}_2 \\end{bmatrix} = \\begin{bmatrix} 0 & 1 \\\\ -\\alpha & -2\\beta \\end{bmatrix} \\begin{bmatrix} x_1 \\\\ x_2 \\end{bmatrix} + \\begin{bmatrix} 0 \\\\ \\alpha \\end{bmatrix} r$$\n\n$$y = [1 \\quad 0] \\begin{bmatrix} x_1 \\\\ x_2 \\end{bmatrix}$$\n\nwhere $y$ is the output, and $r$ is the input. The damping ratio $\\xi$ and the undamped natural frequency $\\omega_n$ (rad/sec) of the system are given by",
+          "options": {
+            "A": "$\\xi = \\frac{\\beta}{\\sqrt{\\alpha}};\\ \\omega_n = \\sqrt{\\alpha}$",
+            "B": "$\\xi = \\sqrt{\\alpha};\\ \\omega_n = \\frac{\\beta}{\\sqrt{\\alpha}}$",
+            "C": "$\\xi = \\frac{\\sqrt{\\alpha}}{\\beta};\\ \\omega_n = \\sqrt{\\beta}$",
+            "D": "$\\xi = \\sqrt{\\beta};\\ \\omega_n = \\sqrt{\\alpha}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "State Space Analysis"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "A moving coil instrument having a resistance of 10 Ω, gives a full-scale deflection when the current is 10 mA. What should be the value of the series resistance, so that it can be used as a voltmeter for measuring potential difference up to 100 V?",
+          "options": {
+            "A": "9 Ω",
+            "B": "99 Ω",
+            "C": "990 Ω",
+            "D": "9990 Ω"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Moving Coil Instruments"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "The enhancement type MOSFET in the circuit below operates according to the square law. $\\mu_n C_{ox} = 100\\ \\mu\\text{A}/\\text{V}^2$, the threshold voltage ($V_T$) is 500 mV. Ignore channel length modulation. The output voltage $V_{out}$ is",
+          "image": "q33.png",
+          "options": {
+            "A": "100 mV",
+            "B": "500 mV",
+            "C": "600 mV",
+            "D": "2 V"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "MOSFET"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit below, the operational amplifier is ideal. If $V_1$ = 10 mV and $V_2$ = 50 mV, the output voltage ($V_{out}$) is",
+          "image": "q34.png",
+          "options": {
+            "A": "100 mV",
+            "B": "400 mV",
+            "C": "500 mV",
+            "D": "600 mV"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "The output expression for the Karnaugh map shown below is\n\n$$\\begin{array}{|c|c|c|c|c|}\\hline RS \\backslash PQ & 00 & 01 & 11 & 10 \\\\ \\hline 00 & 0 & 1 & 1 & 0 \\\\ \\hline 01 & 1 & 1 & 1 & 1 \\\\ \\hline 11 & 1 & 1 & 1 & 1 \\\\ \\hline 10 & 0 & 0 & 0 & 0 \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "$Q\\overline{R} + S$",
+            "B": "$Q\\overline{R} + \\overline{S}$",
+            "C": "$QR + S$",
+            "D": "$QR + \\overline{S}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Karnaugh Map"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown below, X and Y are digital inputs, and Z is a digital output. The equivalent circuit is a",
+          "image": "q36.png",
+          "options": {
+            "A": "NAND gate",
+            "B": "NOR gate",
+            "C": "XOR gate",
+            "D": "XNOR gate"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Logic Gates"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "A DC-DC buck converter operates in continuous conduction mode. It has 48 V input voltage, and it feeds a resistive load of 24 Ω. The switching frequency of the converter is 250 Hz. If switch-on duration is 1 ms, the load power is",
+          "options": {
+            "A": "6 W",
+            "B": "12 W",
+            "C": "24 W",
+            "D": "48 W"
+          },
+          "answer": "A",
+          "alsoAccepted": [
+            "C"
+          ],
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Electronics",
+          "topic": "DC-DC Converters",
+          "note": "The official key is \"A OR C\"."
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "The line currents of a three-phase four wire system are square waves with amplitude of 100 A. These three currents are phase shifted by 120° with respect to each other. The rms value of neutral current is",
+          "options": {
+            "A": "0 A",
+            "B": "$\\frac{100}{\\sqrt{3}}$ A",
+            "C": "100 A",
+            "D": "300 A"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electric Circuits",
+          "topic": "Three-Phase Circuits"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "If $\\mathbf{A} = 2x\\mathbf{i} + 3y\\mathbf{j} + 4z\\mathbf{k}$ and $u = x^2 + y^2 + z^2$, then $\\text{div}(u\\mathbf{A})$ at (1, 1, 1) is ______.",
+          "answer": "45",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "The probability of a resistor being defective is 0.02. There are 50 such resistors in a circuit. The probability of two or more defective resistors in the circuit (round off to two decimal places) is ______.",
+          "answer": "0.25,0.27",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "A 0.1 μF capacitor charged to 100 V is discharged through a 1 kΩ resistor. The time in ms (round off to two decimal places) required for the voltage across the capacitor to drop to 1 V is ______.",
+          "answer": "0.45,0.47",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Transients"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "The current $I$ flowing in the circuit shown below in amperes is ______.",
+          "image": "q42.png",
+          "answer": "0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Network Theorems"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "The voltage across and the current through a load are expressed as follows\n\n$$v(t) = -170 \\sin\\left(377t - \\frac{\\pi}{6}\\right)\\ \\text{V}$$\n\n$$i(t) = 8 \\cos\\left(377t + \\frac{\\pi}{6}\\right)\\ \\text{A}$$\n\nThe average power in watts (round off to one decimal place) consumed by the load is ______.",
+          "answer": "585.0,590.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "AC Power"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "The magnetic circuit shown below has uniform cross-sectional area and air gap of 0.2 cm. The mean path length of the core is 40 cm. Assume that leakage and fringing fluxes are negligible. When the core relative permeability is assumed to be infinite, the magnetic flux density computed in the air gap is 1 tesla. With same Ampere-turns, if the core relative permeability is assumed to be 1000 (linear), the flux density in tesla (round off to three decimal places) calculated in the air gap is ______.",
+          "image": "q44.png",
+          "answer": "0.820,0.850",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetic Fields",
+          "topic": "Magnetic Circuits"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "A single-phase transformer of rating 25 kVA, supplies a 12 kW load at power factor of 0.6 lagging. The additional load at unity power factor in kW (round off to two decimal places) that may be added before this transformer exceeds its rated kVA is ______.",
+          "answer": "7.10,7.30",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Transformers"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "A 220 V DC shunt motor takes 3 A at no-load. It draws 25 A when running at full-load at 1500 rpm. The armature and shunt resistances are 0.5 Ω and 220 Ω, respectively. The no-load speed in rpm (round off to two decimal places) is ______.",
+          "answer": "1564.00,1596.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "DC Machines"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "A delta-connected, 3.7 kW, 400 V(line), three-phase, 4-pole, 50-Hz squirrel-cage induction motor has the following equivalent circuit parameters per phase referred to the stator: $R_1 = 5.39\\ \\Omega$, $R_2 = 5.72\\ \\Omega$, $X_1 = X_2 = 8.22\\ \\Omega$. Neglect shunt branch in the equivalent circuit. The starting line current in amperes (round off to two decimal places) when it is connected to a 100 V (line), 10 Hz, three-phase AC source is ______.",
+          "answer": "13.00,16.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Induction Motors"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "A 220 V (line), three-phase, Y-connected, synchronous motor has a synchronous impedance of $(0.25 + j2.5)$ Ω/phase. The motor draws the rated current of 10 A at 0.8 pf leading. The rms value of line-to-line internal voltage in volts (round off to two decimal places) is ______.",
+          "answer": "240.00,250.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Synchronous Machines"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "A three-phase 50 Hz, 400 kV transmission line is 300 km long. The line inductance is 1 mH/km per phase, and the capacitance is 0.01 μF/km per phase. The line is under open circuit condition at the receiving end and energized with 400 kV at the sending end, the receiving end line voltage in kV (round off to two decimal places) will be ______.",
+          "answer": "414.00,423.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Transmission Lines"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "A 30 kV, 50 Hz, 50 MVA generator has the positive, negative, and zero sequence reactances of 0.25 pu, 0.15 pu, and 0.05 pu, respectively. The neutral of the generator is grounded with a reactance so that the fault current for a bolted LG fault and that of a bolted three-phase fault at the generator terminal are equal. The value of grounding reactance in ohms (round off to one decimal place) is ______.",
+          "answer": "1.7,1.9",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Fault Analysis"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "In the single machine infinite bus system shown below, the generator is delivering the real power of 0.8 pu at 0.8 power factor lagging to the infinite bus. The power angle of the generator in degrees (round off to one decimal place) is ______.",
+          "image": "q51.png",
+          "answer": "19.0,22.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Power System Stability"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "In a 132 kV system, the series inductance up to the point of circuit breaker location is 50 mH. The shunt capacitance at the circuit breaker terminal is 0.05 μF. The critical value of resistance in ohms required to be connected across the circuit breaker contacts which will give no transient oscillation is ______.",
+          "answer": "500",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Circuit Breakers"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "In a DC-DC boost converter, the duty ratio is controlled to regulate the output voltage at 48 V. The input DC voltage is 24 V. The output power is 120 W. The switching frequency is 50 kHz. Assume ideal components and a very large output filter capacitor. The converter operates at the boundary between continuous and discontinuous conduction modes. The value of the boost inductor (in μH) is ______.",
+          "answer": "24",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "DC-DC Converters"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "A fully-controlled three-phase bridge converter is working from a 415 V, 50 Hz AC supply. It is supplying constant current of 100 A at 400 V to a DC load. Assume large inductive smoothing and neglect overlap. The rms value of the AC line current in amperes (round off to two decimal places) is ______.",
+          "answer": "81.00,82.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Rectifiers"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "A single-phase fully-controlled thyristor converter is used to obtain an average voltage of 180 V with 10 A constant current to feed a DC load. It is fed from single-phase AC supply of 230 V, 50 Hz. Neglect the source impedance. The power factor (round off to two decimal places) of AC mains is ______.",
+          "answer": "0.75,0.80",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Rectifiers"
+        }
+      ]
+    }
+  ]
+}

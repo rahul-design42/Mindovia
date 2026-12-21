@@ -1,0 +1,1117 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ce-2012",
+  "exam": "GATE",
+  "branch": "CE",
+  "year": 2012,
+  "set": null,
+  "title": "GATE 2012 Civil Engineering",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "CE2012.pdf",
+    "answerKey": "official"
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "text": "The flow net around a sheet pile wall is shown in the sketch. The properties of the soil are: permeability coefficient = 0.09 m/day (isotropic), specific gravity = 2.70 and void ratio = 0.85. The sheet pile wall and the bottom of the soil are impermeable.",
+      "image": "p1.png"
+    },
+    {
+      "id": "p2",
+      "text": "An activated sludge system (sketched below) is operating at equilibrium with the following information. Wastewater related data: flow rate = 500 m$^3$/hour, influent BOD = 150 mg/L, effluent BOD = 10 mg/L. Aeration tank related data: hydraulic retention time = 8 hours, mean-cell-residence time = 240 hours, volume = 4000 m$^3$, mixed liquor suspended solids = 2000 mg/L.",
+      "image": "p2.png"
+    },
+    {
+      "id": "p3",
+      "text": "The cross-section at mid-span of a beam at the edge of a slab is shown in the sketch. A portion of the slab is considered as the effective flange width for the beam. The grades of concrete and reinforcing steel are M25 and Fe415, respectively. The total area of reinforcing bars ($A_s$) is 4000 mm$^2$. At the ultimate limit state, $x_u$ denotes the depth of the neutral axis from the top fibre. Treat the section as under-reinforced and flanged ($x_u$ > 100 mm).",
+      "image": "p3.png"
+    },
+    {
+      "id": "p4",
+      "text": "The drainage area of a watershed is 50 km$^2$. The $\\phi$ index is 0.5 cm/hour and the base flow at the outlet is 10 m$^3$/s. One hour unit hydrograph (unit depth = 1 cm) of the watershed is triangular in shape with a time base of 15 hours. The peak ordinate occurs at 5 hours."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Civil Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "The estimate of $\\int_{0.5}^{1.5} \\frac{\\mathrm{d}x}{x}$ obtained using Simpson’s rule with three-point function evaluation exceeds the exact value by",
+          "options": {
+            "A": "0.235",
+            "B": "0.068",
+            "C": "0.024",
+            "D": "0.012"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Integration"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The annual precipitation data of a city is normally distributed with mean and standard deviation as 1000 mm and 200 mm, respectively. The probability that the annual precipitation will be more than 1200 mm is",
+          "options": {
+            "A": "< 50%",
+            "B": "50%",
+            "C": "75%",
+            "D": "100%"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Normal Distribution"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "The infinite series $1 + x + \\frac{x^2}{2!} + \\frac{x^3}{3!} + \\frac{x^4}{4!} + \\ldots$ corresponds to",
+          "options": {
+            "A": "$\\sec x$",
+            "B": "$\\mathrm{e}^x$",
+            "C": "$\\cos x$",
+            "D": "$1 + \\sin^2 x$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Series"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "The Poisson’s ratio is defined as",
+          "options": {
+            "A": "$\\left|\\frac{\\text{axial stress}}{\\text{lateral stress}}\\right|$",
+            "B": "$\\left|\\frac{\\text{lateral strain}}{\\text{axial strain}}\\right|$",
+            "C": "$\\left|\\frac{\\text{lateral stress}}{\\text{axial stress}}\\right|$",
+            "D": "$\\left|\\frac{\\text{axial strain}}{\\text{lateral strain}}\\right|$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Elastic Constants"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "The following statements are related to bending of beams:\n\nI The slope of the bending moment diagram is equal to the shear force.\nII The slope of the shear force diagram is equal to the load intensity.\nIII The slope of the curvature is equal to the flexural rotation.\nIV The second derivative of the deflection is equal to the curvature.\n\nThe only FALSE statement is",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Bending of Beams"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "If a small concrete cube is submerged deep in still water in such a way that the pressure exerted on all faces of the cube is $p$, then the maximum shear stress developed inside the cube is",
+          "options": {
+            "A": "0",
+            "B": "$\\frac{p}{2}$",
+            "C": "$p$",
+            "D": "$2p$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "State of Stress"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "As per IS 456:2000, in the Limit State Design of a flexural member, the strain in reinforcing bars under tension at ultimate state should not be less than",
+          "options": {
+            "A": "$\\frac{f_y}{E_s}$",
+            "B": "$\\frac{f_y}{E_s} + 0.002$",
+            "C": "$\\frac{f_y}{1.15E_s}$",
+            "D": "$\\frac{f_y}{1.15E_s} + 0.002$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Limit State Design"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following is categorised as a long-term loss of prestress in a prestressed concrete member?",
+          "options": {
+            "A": "Loss due to elastic shortening",
+            "B": "Loss due to friction",
+            "C": "Loss due to relaxation of strands",
+            "D": "Loss due to anchorage slip"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Prestressed Concrete"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "In a steel plate with bolted connections, the rupture of the net section is a mode of failure under",
+          "options": {
+            "A": "tension",
+            "B": "compression",
+            "C": "flexure",
+            "D": "shear"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Bolted Connections"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "The ratio of the theoretical critical buckling load for a column with fixed ends to that of another column with the same dimensions and material, but with pinned ends, is equal to",
+          "options": {
+            "A": "0.5",
+            "B": "1.0",
+            "C": "2.0",
+            "D": "4.0"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Buckling of Columns"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "The effective stress friction angle of a saturated, cohesionless soil is 38°. The ratio of shear stress to normal effective stress on the failure plane is",
+          "options": {
+            "A": "0.781",
+            "B": "0.616",
+            "C": "0.488",
+            "D": "0.438"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Shear Strength"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "Two series of compaction tests were performed in the laboratory on an inorganic clayey soil employing two different levels of compaction energy per unit volume of soil. With regard to the above tests, the following two statements are made.\n\nI The optimum moisture content is expected to be more for the tests with higher energy.\nII The maximum dry density is expected to be more for the tests with higher energy.\n\nThe CORRECT option evaluating the above statements is",
+          "options": {
+            "A": "Only I is TRUE",
+            "B": "Only II is TRUE",
+            "C": "Both I and II are TRUE",
+            "D": "Neither I nor II is TRUE"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Compaction"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "As per the Indian Standard soil classification system, a sample of silty clay with liquid limit of 40% and plasticity index of 28% is classified as",
+          "options": {
+            "A": "CH",
+            "B": "CI",
+            "C": "CL",
+            "D": "CL-ML"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Soil Classification"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "A smooth rigid retaining wall moves as shown in the sketch causing the backfill material to fail. The backfill material is homogeneous and isotropic, and obeys the Mohr-Coulomb failure criterion. The major principal stress is",
+          "image": "q14.png",
+          "options": {
+            "A": "parallel to the wall face and acting downwards",
+            "B": "normal to the wall face",
+            "C": "oblique to the wall face acting downwards",
+            "D": "oblique to the wall face acting upwards"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Earth Pressure"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "An embankment is to be constructed with a granular soil (bulk unit weight = 20 kN/m$^3$) on a saturated clayey silt deposit (undrained shear strength = 25 kPa). Assuming undrained general shear failure and bearing capacity factor of 5.7, the maximum height (in m) of the embankment at the point of failure is",
+          "options": {
+            "A": "7.1",
+            "B": "5.0",
+            "C": "4.5",
+            "D": "2.5"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Bearing Capacity"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "A trapezoidal channel is 10.0 m wide at the base and has a side slope of 4 horizontal to 3 vertical. The bed slope is 0.002. The channel is lined with smooth concrete (Manning’s $n$ = 0.012). The hydraulic radius (in m) for a depth of flow of 3.0 m is",
+          "options": {
+            "A": "20.0",
+            "B": "3.5",
+            "C": "3.0",
+            "D": "2.1"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Open Channel Flow"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "A rectangular open channel of width 5.0 m is carrying a discharge of 100 m$^3$/s. The Froude number of the flow is 0.8. The depth of flow (in m) in the channel is",
+          "options": {
+            "A": "4",
+            "B": "5",
+            "C": "16",
+            "D": "20"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Froude Number"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "The circular water pipes shown in the sketch are flowing full. The velocity of flow (in m/s) in the branch pipe “R” is",
+          "image": "q18.png",
+          "options": {
+            "A": "3",
+            "B": "4",
+            "C": "5",
+            "D": "6"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Pipe Flow"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "The ratio of actual evapo-transpiration to potential evapo-transpiration is in the range",
+          "options": {
+            "A": "0.0 to 0.4",
+            "B": "0.6 to 0.9",
+            "C": "0.0 to 1.0",
+            "D": "1.0 to 2.0"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Evapotranspiration"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "A sample of domestic sewage is digested with silver sulphate, sulphuric acid, potassium dichromate and mercuric sulphate in chemical oxygen demand (COD) test. The digested sample is then titrated with standard ferrous ammonium sulphate (FAS) to determine the un-reacted amount of",
+          "options": {
+            "A": "mercuric sulphate",
+            "B": "potassium dichromate",
+            "C": "silver sulphate",
+            "D": "sulphuric acid"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Chemical Oxygen Demand"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "Assertion [a]: At a manhole, the crown of the outgoing sewer should not be higher than the crown of the incoming sewer.\n\nReason [r]: Transition from a larger diameter incoming sewer to a smaller diameter outgoing sewer at a manhole should not be made.\n\nThe CORRECT option evaluating the above statements is :",
+          "options": {
+            "A": "Both [a] and [r] are true and [r] is the correct reason for [a]",
+            "B": "Both [a] and [r] are true but [r] is not the correct reason for [a]",
+            "C": "Both [a] and [r] are false",
+            "D": "[a] is true but [r] is false"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Sewer Design"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "Two major roads with two lanes each are crossing in an urban area to form an un-controlled intersection. The number of conflict points when both roads are one-way is “X” and when both roads are two-way is “Y”. The ratio of X to Y is",
+          "options": {
+            "A": "0.25",
+            "B": "0.33",
+            "C": "0.50",
+            "D": "0.75"
+          },
+          "answer": null,
+          "cancelled": true,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Conflict Points",
+          "note": "The official key gives \"Marks to All\"."
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "Two bitumen samples “X” and “Y” have softening points 45°C and 60°C, respectively. Consider the following statements:\n\nI Viscosity of “X” will be higher than that of “Y” at the same temperature.\nII Penetration value of “X” will be lesser than that of “Y” under standard conditions.\n\nThe CORRECT option evaluating the above statements is",
+          "options": {
+            "A": "Both I and II are TRUE",
+            "B": "I is FALSE and II is TRUE",
+            "C": "Both I and II are FALSE",
+            "D": "I is TRUE and II is FALSE"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Bitumen"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "Road roughness is measured using",
+          "options": {
+            "A": "Benkelman beam",
+            "B": "Bump integrator",
+            "C": "Dynamic cone penetrometer",
+            "D": "Falling weight deflectometer"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Pavement Evaluation"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following errors can be eliminated by reciprocal measurements in differential leveling?\n\nI Error due to earth’s curvature\nII Error due to atmospheric refraction",
+          "options": {
+            "A": "Both I and II",
+            "B": "I only",
+            "C": "II only",
+            "D": "Neither I nor II"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geomatics Engineering",
+          "topic": "Levelling"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "The error in $\\left.\\frac{\\mathrm{d}}{\\mathrm{d}x} f(x)\\right|_{x=x_0}$ for a continuous function estimated with $h$ = 0.03 using the central difference formula $\\left.\\frac{\\mathrm{d}}{\\mathrm{d}x} f(x)\\right|_{x=x_0} \\approx \\frac{f(x_0 + h) - f(x_0 - h)}{2h}$, is $2 \\times 10^{-3}$. The values of $x_0$ and $f(x_0)$ are 19.78 and 500.01, respectively. The corresponding error in the central difference estimate for $h$ = 0.02 is approximately",
+          "options": {
+            "A": "$1.3 \\times 10^{-4}$",
+            "B": "$3.0 \\times 10^{-4}$",
+            "C": "$4.5 \\times 10^{-4}$",
+            "D": "$9.0 \\times 10^{-4}$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Differentiation"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "In an experiment, positive and negative values are equally likely to occur. The probability of obtaining at most one negative value in five trials is",
+          "options": {
+            "A": "$\\frac{1}{32}$",
+            "B": "$\\frac{2}{32}$",
+            "C": "$\\frac{3}{32}$",
+            "D": "$\\frac{6}{32}$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Binomial Distribution"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "The eigenvalues of matrix $\\begin{bmatrix} 9 & 5 \\\\ 5 & 8 \\end{bmatrix}$ are",
+          "options": {
+            "A": "-2.42 and 6.86",
+            "B": "3.48 and 13.53",
+            "C": "4.70 and 6.86",
+            "D": "6.86 and 9.50"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues",
+          "note": "The upper edges of the matrix brackets are cut off in print."
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "For the parallelogram OPQR shown in the sketch, $\\overrightarrow{\\mathrm{OP}} = a\\hat{i} + b\\hat{j}$ and $\\overrightarrow{\\mathrm{OR}} = c\\hat{i} + d\\hat{j}$. The area of the parallelogram is",
+          "image": "q29.png",
+          "options": {
+            "A": "$ad - bc$",
+            "B": "$ac + bd$",
+            "C": "$ad + bc$",
+            "D": "$ab - cd$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Algebra"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "The solution of the ordinary differential equation $\\frac{\\mathrm{d}y}{\\mathrm{d}x} + 2y = 0$ for the boundary condition, $y$ = 5 at $x$ = 1 is",
+          "options": {
+            "A": "$y = e^{-2x}$",
+            "B": "$y = 2e^{-2x}$",
+            "C": "$y = 10.95\\,e^{-2x}$",
+            "D": "$y = 36.95\\,e^{-2x}$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "A simply supported beam is subjected to a uniformly distributed load of intensity $w$ per unit length, on half of the span from one end. The length of the span and the flexural stiffness are denoted as $l$ and $EI$, respectively. The deflection at mid-span of the beam is",
+          "options": {
+            "A": "$\\frac{5}{6144} \\frac{wl^4}{EI}$",
+            "B": "$\\frac{5}{768} \\frac{wl^4}{EI}$",
+            "C": "$\\frac{5}{384} \\frac{wl^4}{EI}$",
+            "D": "$\\frac{5}{192} \\frac{wl^4}{EI}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Deflection of Beams"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "The sketch shows a column with a pin at the base and rollers at the top. It is subjected to an axial force $P$ and a moment $M$ at mid-height. The reaction(s) at R is/are",
+          "image": "q32.png",
+          "options": {
+            "A": "a vertical force equal to $P$",
+            "B": "a vertical force equal to $P/2$",
+            "C": "a vertical force equal to $P$ and a horizontal force equal to $M/h$",
+            "D": "a vertical force equal to $P/2$ and a horizontal force equal to $M/h$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Support Reactions"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "A concrete beam prestressed with a parabolic tendon is shown in the sketch. The eccentricity of the tendon is measured from the centroid of the cross-section. The applied prestressing force at service is 1620 kN. The uniformly distributed load of 45 kN/m includes the self-weight.\n\nThe stress (in N/mm$^2$) in the bottom fibre at mid-span is",
+          "image": "q33.png",
+          "options": {
+            "A": "tensile 2.90",
+            "B": "compressive 2.90",
+            "C": "tensile 4.32",
+            "D": "compressive 4.32"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Prestressed Concrete"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "A symmetric frame PQR consists of two inclined members PQ and QR, connected at ‘Q’ with a rigid joint, and hinged at ‘P’ and ‘R’. The horizontal length PR is $l$. If a weight $W$ is suspended at ‘Q’, the bending moment at ‘Q’ is",
+          "options": {
+            "A": "$\\frac{Wl}{2}$",
+            "B": "$\\frac{Wl}{4}$",
+            "C": "$\\frac{Wl}{8}$",
+            "D": "zero"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Frames"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "Two plates are connected by fillet welds of size 10 mm and subjected to tension, as shown in the sketch. The thickness of each plate is 12 mm. The yield stress and the ultimate tensile stress of steel are 250 MPa and 410 MPa, respectively. The welding is done in the workshop ($\\gamma_{\\mathrm{mw}}$ = 1.25). As per the Limit State Method of IS 800:2007, the minimum length (rounded off to the nearest higher multiple of 5 mm) of each weld to transmit a force $P$ equal to 270 kN is",
+          "image": "q35.png",
+          "options": {
+            "A": "100 mm",
+            "B": "105 mm",
+            "C": "110 mm",
+            "D": "115 mm"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Welded Connections"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "Two soil specimens with identical geometric dimensions were subjected to falling head permeability tests in the laboratory under identical conditions. The fall of water head was measured after an identical time interval. The ratio of initial to final water heads for the test involving the first specimen was 1.25. If the coefficient of permeability of the second specimen is 5-times that of the first, the ratio of initial to final water heads in the test involving the second specimen is",
+          "options": {
+            "A": "3.05",
+            "B": "3.80",
+            "C": "4.00",
+            "D": "6.25"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Permeability"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "A layer of normally consolidated, saturated silty clay of 1 m thickness is subjected to one dimensional consolidation under a pressure increment of 20 kPa. The properties of the soil are: specific gravity = 2.7, natural moisture content = 45%, compression index = 0.45, and recompression index = 0.05. The initial average effective stress within the layer is 100 kPa. Assuming Terzaghi’s theory to be applicable, the primary consolidation settlement (rounded off to the nearest mm) is",
+          "options": {
+            "A": "2 mm",
+            "B": "9 mm",
+            "C": "14 mm",
+            "D": "16 mm"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Consolidation"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "Steady state seepage is taking place through a soil element at $Q$, 2 m below the ground surface immediately downstream of the toe of an earthen dam as shown in the sketch. The water level in a piezometer installed at $P$, 500 mm above $Q$, is at the ground surface. The water level in a piezometer installed at $R$, 500 mm below $Q$, is 100 mm above the ground surface. The bulk saturated unit weight of the soil is 18 kN/m$^3$ and the unit weight of water is 9.81 kN/m$^3$. The vertical effective stress (in kPa) at $Q$ is",
+          "image": "q38.png",
+          "options": {
+            "A": "14.42",
+            "B": "15.89",
+            "C": "16.38",
+            "D": "18.34"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Effective Stress"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "The top width and the depth of flow in a triangular channel were measured as 4 m and 1 m, respectively. The measured velocities on the centre line at the water surface, 0.2 m and 0.8 m below the surface are 0.7 m/s, 0.6 m/s and 0.4 m/s, respectively. Using two-point method of velocity measurement, the discharge (in m$^3$/s) in the channel is",
+          "options": {
+            "A": "1.4",
+            "B": "1.2",
+            "C": "1.0",
+            "D": "0.8"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Water Resources Engineering",
+          "topic": "Streamflow Measurement"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "Group I contains parameters and Group II lists methods/instruments.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Group I} & \\text{Group II} \\\\ \\hline \\text{P. Streamflow velocity} & \\text{1. Anemometer} \\\\ \\hline \\text{Q. Evapo-transpiration rate} & \\text{2. Penman’s method} \\\\ \\hline \\text{R. Infiltration rate} & \\text{3. Horton’s method} \\\\ \\hline \\text{S. Wind velocity} & \\text{4. Current meter} \\\\ \\hline \\end{array}$$\n\nThe CORRECT match of Group I with Group II is",
+          "options": {
+            "A": "P – 1, Q – 2, R – 3, S – 4",
+            "B": "P – 4, Q – 3, R – 2, S – 1",
+            "C": "P – 4, Q – 2, R – 3, S – 1",
+            "D": "P – 1, Q – 3, R – 2, S – 4"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Water Resources Engineering",
+          "topic": "Hydrologic Measurements"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "Wheat crop requires 55 cm of water during 120 days of base period. The total rainfall during this period is 100 mm. Assume the irrigation efficiency to be 60%. The area (in ha) of the land which can be irrigated with a canal flow of 0.01 m$^3$/s is",
+          "options": {
+            "A": "13.82",
+            "B": "18.85",
+            "C": "23.04",
+            "D": "230.40"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Water Resources Engineering",
+          "topic": "Irrigation"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "A water sample has a pH of 9.25. The concentration of hydroxyl ions in the water sample is",
+          "options": {
+            "A": "$10^{-9.25}$ moles/L",
+            "B": "$10^{-4.75}$ mmoles/L",
+            "C": "0.302 mg/L",
+            "D": "3.020 mg/L"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environmental Engineering",
+          "topic": "Water Chemistry"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "A town is required to treat 4.2 m$^3$/min of raw water for daily domestic supply. Flocculating particles are to be produced by chemical coagulation. A column analysis indicated that an overflow rate of 0.2 mm/s will produce satisfactory particle removal in a settling basin at a depth of 3.5 m. The required surface area (in m$^2$) for settling is",
+          "options": {
+            "A": "210",
+            "B": "350",
+            "C": "1728",
+            "D": "21000"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environmental Engineering",
+          "topic": "Sedimentation"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "A pavement designer has arrived at a design traffic of 100 million standard axles for a newly developing national highway as per IRC:37 guidelines using the following data: design life = 15 years, commercial vehicle count before pavement construction = 4500 vehicles/day, annual traffic growth rate = 8%. The vehicle damage factor used in the calculation was",
+          "options": {
+            "A": "1.53",
+            "B": "2.24",
+            "C": "3.66",
+            "D": "4.14"
+          },
+          "answer": null,
+          "cancelled": true,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Transportation Engineering",
+          "topic": "Pavement Design",
+          "note": "The official key gives \"Marks to All\"."
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "The following data are related to a horizontal curved portion of a two-lane highway: length of curve = 200 m, radius of curve = 300 m and width of pavement = 7.5 m. In order to provide a stopping sight distance (SSD) of 80 m, the set back distance (in m) required from the centre line of the inner lane of the pavement is",
+          "options": {
+            "A": "2.54",
+            "B": "4.55",
+            "C": "7.10",
+            "D": "7.96"
+          },
+          "answer": null,
+          "cancelled": true,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Transportation Engineering",
+          "topic": "Set Back Distance",
+          "note": "The official key gives \"Marks to All\"."
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "A two-lane urban road with one-way traffic has a maximum capacity of 1800 vehicles/hour. Under the jam condition, the average length occupied by the vehicles is 5.0 m. The speed versus density relationship is linear. For a traffic volume of 1000 vehicles/hour, the density (in vehicles/km) is",
+          "options": {
+            "A": "52",
+            "B": "58",
+            "C": "67",
+            "D": "75"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Flow"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "The horizontal distance between two stations P and Q is 100 m. The vertical angles from P and Q to the top of a vertical tower at T are 3° and 5° above horizontal, respectively. The vertical angles from P and Q to the base of the tower are 0.1° and 0.5° below horizontal, respectively. Stations P, Q and the tower are in the same vertical plane with P and Q being on the same side of T. Neglecting earth’s curvature and atmospheric refraction, the height (in m) of the tower is",
+          "options": {
+            "A": "6.972",
+            "B": "12.387",
+            "C": "12.540",
+            "D": "128.745"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geomatics Engineering",
+          "topic": "Trigonometric Levelling"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "The seepage loss (in m$^3$ per day per unit length of the wall) of water is",
+          "options": {
+            "A": "0.33",
+            "B": "0.38",
+            "C": "0.43",
+            "D": "0.54"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Flow Nets",
+          "passage": "p1"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "The factor of safety against the occurrence of piping failure is",
+          "options": {
+            "A": "3.55",
+            "B": "2.93",
+            "C": "2.60",
+            "D": "0.39"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Piping",
+          "passage": "p1"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "The food-to-biomass (F/M) ratio (in kg BOD per kg biomass per day) for the aeration tank is",
+          "options": {
+            "A": "0.015",
+            "B": "0.210",
+            "C": "0.225",
+            "D": "0.240"
+          },
+          "answer": null,
+          "cancelled": true,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environmental Engineering",
+          "topic": "Activated Sludge Process",
+          "passage": "p2",
+          "note": "The official key gives \"Marks to All\"."
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "The mass (in kg/day) of solids wasted from the system is",
+          "options": {
+            "A": "24000",
+            "B": "1000",
+            "C": "800",
+            "D": "33"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environmental Engineering",
+          "topic": "Activated Sludge Process",
+          "passage": "p2"
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of $x_u$ (in mm) computed as per the Limit State Method of IS 456:2000 is",
+          "options": {
+            "A": "200.0",
+            "B": "223.3",
+            "C": "236.3",
+            "D": "273.6"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Flanged Beams",
+          "passage": "p3"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "The ultimate moment capacity (in kNm) of the section, as per the Limit State Method of IS 456:2000 is",
+          "options": {
+            "A": "475.2",
+            "B": "717.0",
+            "C": "756.4",
+            "D": "762.5"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Flanged Beams",
+          "passage": "p3"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "The peak ordinate (in m$^3$/s/cm) of the unit hydrograph is",
+          "options": {
+            "A": "10.00",
+            "B": "18.52",
+            "C": "37.03",
+            "D": "185.20"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Water Resources Engineering",
+          "topic": "Unit Hydrograph",
+          "passage": "p4"
+        },
+        {
+          "number": 55,
+          "type": "SINGLE_CORRECT",
+          "text": "For a storm of depth of 5.5 cm and duration of 1 hour, the peak ordinate (in m$^3$/s) of the hydrograph is",
+          "options": {
+            "A": "55.00",
+            "B": "82.60",
+            "C": "92.60",
+            "D": "102.60"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Unit Hydrograph",
+          "passage": "p4"
+        }
+      ]
+    },
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 56,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most appropriate alternative from the options given below to complete the following sentence:\n\nDespite several ______ the mission succeeded in its attempt to resolve the conflict.",
+          "options": {
+            "A": "attempts",
+            "B": "setbacks",
+            "C": "meetings",
+            "D": "delegations"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 57,
+          "type": "SINGLE_CORRECT",
+          "text": "The cost function for a product in a firm is given by $5q^2$, where $q$ is the amount of production. The firm can sell the product at a market price of ₹ 50 per unit. The number of units to be produced by the firm such that the profit is maximized is",
+          "options": {
+            "A": "5",
+            "B": "10",
+            "C": "15",
+            "D": "25"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 58,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most appropriate alternative from the options given below to complete the following sentence:\n\nSuresh’s dog is the one ______ was hurt in the stampede.",
+          "options": {
+            "A": "that",
+            "B": "which",
+            "C": "who",
+            "D": "whom"
+          },
+          "answer": null,
+          "cancelled": true,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion",
+          "note": "The official key gives \"Marks to All\"."
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the grammatically INCORRECT sentence:",
+          "options": {
+            "A": "They gave us the money back less the service charges of Three Hundred rupees.",
+            "B": "This country’s expenditure is not less than that of Bangladesh.",
+            "C": "The committee initially asked for a funding of Fifty Lakh rupees, but later settled for a lesser sum.",
+            "D": "This country’s expenditure on educational reforms is very less."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Grammar"
+        },
+        {
+          "number": 60,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following options is the closest in meaning to the word given below?\n\nMitigate",
+          "options": {
+            "A": "Diminish",
+            "B": "Divulge",
+            "C": "Dedicate",
+            "D": "Denote"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 61,
+          "type": "SINGLE_CORRECT",
+          "text": "A political party orders an arch for the entrance to the ground in which the annual convention is being held. The profile of the arch follows the equation $y = 2x - 0.1x^2$ where $y$ is the height of the arch in meters. The maximum possible height of the arch is",
+          "options": {
+            "A": "8 meters",
+            "B": "10 meters",
+            "C": "12 meters",
+            "D": "14 meters"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "Wanted Temporary, Part-time persons for the post of Field Interviewer to conduct personal interviews to collect and collate economic data. Requirements: High School-pass, must be available for Day, Evening and Saturday work. Transportation paid, expenses reimbursed.\n\nWhich one of the following is the best inference from the above advertisement?",
+          "options": {
+            "A": "Gender-discriminatory",
+            "B": "Xenophobic",
+            "C": "Not designed to make the post attractive",
+            "D": "Not gender-discriminatory"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical Inference"
+        },
+        {
+          "number": 63,
+          "type": "SINGLE_CORRECT",
+          "text": "Given the sequence of terms, AD CG FK JP, the next term is",
+          "options": {
+            "A": "OV",
+            "B": "OW",
+            "C": "PV",
+            "D": "PW"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Letter Series"
+        },
+        {
+          "number": 64,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following assertions are CORRECT?\n\nP: Adding 7 to each entry in a list adds 7 to the mean of the list\nQ: Adding 7 to each entry in a list adds 7 to the standard deviation of the list\nR: Doubling each entry in a list doubles the mean of the list\nS: Doubling each entry in a list leaves the standard deviation of the list unchanged",
+          "options": {
+            "A": "P, Q",
+            "B": "Q, R",
+            "C": "P, R",
+            "D": "R, S"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Averages"
+        },
+        {
+          "number": 65,
+          "type": "SINGLE_CORRECT",
+          "text": "An automobile plant contracted to buy shock absorbers from two suppliers X and Y. X supplies 60% and Y supplies 40% of the shock absorbers. All shock absorbers are subjected to a quality test. The ones that pass the quality test are considered reliable. Of X’s shock absorbers, 96% are reliable. Of Y’s shock absorbers, 72% are reliable.\n\nThe probability that a randomly chosen shock absorber, which is found to be reliable, is made by Y is",
+          "options": {
+            "A": "0.288",
+            "B": "0.334",
+            "C": "0.667",
+            "D": "0.720"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        }
+      ]
+    }
+  ]
+}

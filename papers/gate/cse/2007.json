@@ -1,0 +1,1437 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-cse-2007",
+  "exam": "GATE",
+  "branch": "CSE",
+  "year": 2007,
+  "set": null,
+  "title": "GATE 2007 Computer Science and Information Technology",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 150,
+  "totalQuestions": 85,
+  "source": {
+    "site": "https://gate2024.iisc.ac.in/download/",
+    "file": "CS2007.pdf",
+    "answerKey": "missing"
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "text": "Consider the following program segment. Here R1, R2 and R3 are the general purpose registers.\n$$\\begin{array}{lllc} & \\text{Instruction} & \\text{Operation} & \\text{Instruction size (no. of words)} \\\\ & \\text{MOV R1, (3000)} & \\text{R1} \\leftarrow \\text{M[3000]} & 2 \\\\ \\text{LOOP:} & \\text{MOV R2, (R3)} & \\text{R2} \\leftarrow \\text{M[R3]} & 1 \\\\ & \\text{ADD R2, R1} & \\text{R2} \\leftarrow \\text{R1} + \\text{R2} & 1 \\\\ & \\text{MOV (R3), R2} & \\text{M[R3]} \\leftarrow \\text{R2} & 1 \\\\ & \\text{INC R3} & \\text{R3} \\leftarrow \\text{R3} + 1 & 1 \\\\ & \\text{DEC R1} & \\text{R1} \\leftarrow \\text{R1} - 1 & 1 \\\\ & \\text{BNZ LOOP} & \\text{Branch on not zero} & 2 \\\\ & \\text{HALT} & \\text{Stop} & 1\\end{array}$$\nAssume that the content of memory location 3000 is 10 and the content of the register R3 is 2000. The content of each of the memory locations from 2000 to 2010 is 100. The program is loaded from the memory location 1000. All the numbers are in decimal."
+    },
+    {
+      "id": "p2",
+      "text": "Consider the following Finite State Automaton:",
+      "image": "p2.png"
+    },
+    {
+      "id": "p3",
+      "text": "Suppose the letters $a,b,c,d,e,f$ have probabilities $\\frac{1}{2},\\frac{1}{4},\\frac{1}{8},\\frac{1}{16},\\frac{1}{32},\\frac{1}{32}$, respectively."
+    },
+    {
+      "id": "p4",
+      "text": "Consider the CFG with $\\{S,A,B\\}$ as the non-terminal alphabet, $\\{a,b\\}$ as the terminal alphabet, S as the start symbol and the following set of production rules:\n$$\\begin{array}{ll}S \\rightarrow aB & S \\rightarrow bA \\\\ B \\rightarrow b & A \\rightarrow a \\\\ B \\rightarrow bS & A \\rightarrow aS \\\\ B \\rightarrow aBB & A \\rightarrow bAA\\end{array}$$"
+    },
+    {
+      "id": "p5",
+      "text": "Consider a machine with a byte addressable main memory of $2^{16}$ bytes. Assume that a direct mapped data cache consisting of 32 lines of 64 bytes each is used in the system. A $50 \\times 50$ two-dimensional array of bytes is stored in the main memory starting from memory location 1100H. Assume that the data cache is initially empty. The complete array is accessed twice. Assume that the contents of the data cache do not change in between the two accesses."
+    },
+    {
+      "id": "p6",
+      "text": "A process has been allocated 3 page frames. Assume that none of the pages of the process are available in the memory initially. The process makes the following sequence of page references (reference string): 1, 2, 1, 3, 7, 4, 5, 6, 3, 1"
+    },
+    {
+      "id": "p7",
+      "text": "Suppose that a robot is placed on the Cartesian plane. At each step it is allowed to move either one unit up or one unit right, i.e., if it is at $(i,j)$ then it can move to either $(i+1,j)$ or $(i,j+1)$."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Computer Science and Information Technology",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following two statements about the function $f(x)=|x|$:\nP. $f(x)$ is continuous for all real values of $x$\nQ. $f(x)$ is differentiable for all real values of $x$\nWhich of the following is TRUE?",
+          "options": {
+            "A": "P is true and Q is false.",
+            "B": "P is false and Q is true.",
+            "C": "Both P and Q are true.",
+            "D": "Both P and Q are false."
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Engineering Mathematics",
+          "topic": "Continuity and Differentiability"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Let S be a set of $n$ elements. The number of ordered pairs in the largest and the smallest equivalence relations on S are",
+          "options": {
+            "A": "$n$ and $n$",
+            "B": "$n^2$ and $n$",
+            "C": "$n^2$ and 0",
+            "D": "$n$ and 1"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Discrete Mathematics",
+          "topic": "Equivalence Relations"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "What is the maximum number of different Boolean functions involving $n$ Boolean variables?",
+          "options": {
+            "A": "$n^2$",
+            "B": "$2^n$",
+            "C": "$2^{2^n}$",
+            "D": "$2^{n^2}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Digital Logic",
+          "topic": "Boolean Functions"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Let G be the non-planar graph with the minimum possible number of edges. Then G has",
+          "options": {
+            "A": "9 edges and 5 vertices",
+            "B": "9 edges and 6 vertices",
+            "C": "10 edges and 5 vertices",
+            "D": "10 edges and 6 vertices"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Discrete Mathematics",
+          "topic": "Planar Graphs"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the DAG with $V = \\{1,2,3,4,5,6\\}$, shown below.\nWhich of the following is NOT a topological ordering?",
+          "image": "q5.png",
+          "options": {
+            "A": "1 2 3 4 5 6",
+            "B": "1 3 2 4 5 6",
+            "C": "1 3 2 4 6 5",
+            "D": "3 2 4 1 6 5"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Algorithms",
+          "topic": "Topological Sorting"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following problems is undecidable?",
+          "options": {
+            "A": "Membership problem for CFGs.",
+            "B": "Ambiguity problem for CFGs.",
+            "C": "Finiteness problem for FSAs.",
+            "D": "Equivalence problem for FSAs."
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Theory of Computation",
+          "topic": "Decidability"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following is TRUE?",
+          "options": {
+            "A": "Every subset of a regular set is regular.",
+            "B": "Every finite subset of a non-regular set is regular.",
+            "C": "The union of two non-regular sets is not regular.",
+            "D": "Infinite union of finite sets is regular."
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Theory of Computation",
+          "topic": "Regular Languages"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "How many 3-to-8 line decoders with an enable input are needed to construct a 6-to-64 line decoder without using any other logic gates?",
+          "options": {
+            "A": "7",
+            "B": "8",
+            "C": "9",
+            "D": "10"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Digital Logic",
+          "topic": "Decoders"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following Boolean function of four variables:\n$$f(w,x,y,z)=\\sum(1,3,4,6,9,11,12,14)$$\nThe function is",
+          "options": {
+            "A": "independent of one variable.",
+            "B": "independent of two variables.",
+            "C": "independent of three variables.",
+            "D": "dependent on all the variables."
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Digital Logic",
+          "topic": "Boolean Functions"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a 4-way set associative cache consisting of 128 lines with a line size of 64 words. The CPU generates a 20-bit address of a word in main memory. The number of bits in the TAG, LINE and WORD fields are respectively:",
+          "options": {
+            "A": "9, 6, 5",
+            "B": "7, 7, 6",
+            "C": "7, 5, 8",
+            "D": "9, 5, 6"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Cache Memory"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a disk pack with 16 surfaces, 128 tracks per surface and 256 sectors per track. 512 bytes of data are stored in a bit serial manner in a sector. The capacity of the disk pack and the number of bits required to specify a particular sector in the disk are respectively:",
+          "options": {
+            "A": "256 Mbyte, 19 bits",
+            "B": "256 Mbyte, 28 bits",
+            "C": "512 Mbyte, 20 bits",
+            "D": "64 Gbyte, 28 bits"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Operating Systems",
+          "topic": "Disk Capacity"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "The height of a binary tree is the maximum number of edges in any root to leaf path. The maximum number of nodes in a binary tree of height $h$ is:",
+          "options": {
+            "A": "$2^h-1$",
+            "B": "$2^{h-1}-1$",
+            "C": "$2^{h+1}-1$",
+            "D": "$2^{h+1}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Programming and Data Structures",
+          "topic": "Binary Trees"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "The maximum number of binary trees that can be formed with three unlabeled nodes is:",
+          "options": {
+            "A": "1",
+            "B": "5",
+            "C": "4",
+            "D": "3"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Programming and Data Structures",
+          "topic": "Binary Trees"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following sorting algorithms has the lowest worst-case complexity?",
+          "options": {
+            "A": "Merge sort",
+            "B": "Bubble sort",
+            "C": "Quick sort",
+            "D": "Selection sort"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Algorithms",
+          "topic": "Sorting"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following segment of C-code:\n```\nint j, n;\n  j = 1;\n  while (j <= n)\n      j = j*2;\n```\nThe number of comparisons made in the execution of the loop for any $n > 0$ is:",
+          "options": {
+            "A": "$\\lceil \\log_2 n \\rceil + 1$",
+            "B": "$n$",
+            "C": "$\\lceil \\log_2 n \\rceil$",
+            "D": "$\\lfloor \\log_2 n \\rfloor + 1$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Algorithms",
+          "topic": "Time Complexity"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "Group 1 contains some CPU scheduling algorithms and Group 2 contains some applications. Match entries in Group 1 to entries in Group 2.\n$$\\begin{array}{ll}\\textbf{Group 1} & \\textbf{Group 2} \\\\ \\text{P. Gang Scheduling} & \\text{1. Guaranteed Scheduling} \\\\ \\text{Q. Rate Monotonic Scheduling} & \\text{2. Real-time Scheduling} \\\\ \\text{R. Fair Share Scheduling} & \\text{3. Thread Scheduling}\\end{array}$$",
+          "options": {
+            "A": "P-3; Q-2; R-1",
+            "B": "P-1; Q-2; R-3",
+            "C": "P-2; Q-3; R-1",
+            "D": "P-1; Q-3; R-2"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Operating Systems",
+          "topic": "CPU Scheduling"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following statements about user level threads and kernel level threads. Which one of the following statements is FALSE?",
+          "options": {
+            "A": "Context switch time is longer for kernel level threads than for user level threads.",
+            "B": "User level threads do not need any hardware support.",
+            "C": "Related kernel level threads can be scheduled on different processors in a multi-processor system.",
+            "D": "Blocking one kernel level thread blocks all related threads."
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Operating Systems",
+          "topic": "Threads"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following is a top-down parser?",
+          "options": {
+            "A": "Recursive descent parser.",
+            "B": "Operator precedence parser.",
+            "C": "An LR(k) parser.",
+            "D": "An LALR(k) parser."
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Compiler Design",
+          "topic": "Parsing"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "In Ethernet when Manchester encoding is used, the bit rate is:",
+          "options": {
+            "A": "Half the baud rate.",
+            "B": "Twice the baud rate.",
+            "C": "Same as the baud rate.",
+            "D": "None of the above."
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Computer Networks",
+          "topic": "Manchester Encoding"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following uses UDP as the transport protocol?",
+          "options": {
+            "A": "HTTP",
+            "B": "Telnet",
+            "C": "DNS",
+            "D": "SMTP"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Computer Networks",
+          "topic": "Transport Layer"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "How many different non-isomorphic Abelian groups of order 4 are there?",
+          "options": {
+            "A": "2",
+            "B": "3",
+            "C": "4",
+            "D": "5"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Discrete Mathematics",
+          "topic": "Group Theory"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $\\textit{Graph}(x)$ be a predicate which denotes that $x$ is a graph. Let $\\textit{Connected}(x)$ be a predicate which denotes that $x$ is connected. Which of the following first order logic sentences DOES NOT represent the statement: “Not every graph is connected”?",
+          "options": {
+            "A": "$\\neg \\forall x\\,(\\textit{Graph}(x) \\Rightarrow \\textit{Connected}(x))$",
+            "B": "$\\exists x\\,(\\textit{Graph}(x) \\wedge \\neg \\textit{Connected}(x))$",
+            "C": "$\\neg \\forall x\\,(\\neg \\textit{Graph}(x) \\vee \\textit{Connected}(x))$",
+            "D": "$\\forall x\\,(\\textit{Graph}(x) \\Rightarrow \\neg \\textit{Connected}(x))$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Discrete Mathematics",
+          "topic": "First Order Logic"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following graphs has an Eulerian circuit?",
+          "options": {
+            "A": "Any $k$-regular graph where $k$ is an even number.",
+            "B": "A complete graph on 90 vertices.",
+            "C": "The complement of a cycle on 25 vertices.",
+            "D": "None of the above."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Discrete Mathematics",
+          "topic": "Eulerian Graphs"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "Suppose we uniformly and randomly select a permutation from the $20!$ permutations of $1,2,3,\\ldots,20$. What is the probability that 2 appears at an earlier position than any other even number in the selected permutation?",
+          "options": {
+            "A": "$\\frac{1}{2}$",
+            "B": "$\\frac{1}{10}$",
+            "C": "$\\frac{9!}{20!}$",
+            "D": "None of the above."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $A$ be a $4 \\times 4$ matrix with eigenvalues $-5,-2,1,4$. Which of the following is an eigenvalue of $\\begin{bmatrix} A & I \\\\ I & A \\end{bmatrix}$, where $I$ is the $4 \\times 4$ identity matrix?",
+          "options": {
+            "A": "$-5$",
+            "B": "$-7$",
+            "C": "2",
+            "D": "1"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the set $S=\\{a,b,c,d\\}$. Consider the following 4 partitions $\\pi_1,\\pi_2,\\pi_3,\\pi_4$ on S: $\\pi_1=\\{\\overline{abcd}\\}$, $\\pi_2=\\{\\overline{ab},\\overline{cd}\\}$, $\\pi_3=\\{\\overline{abc},\\overline{d}\\}$, $\\pi_4=\\{\\overline{a},\\overline{b},\\overline{c},\\overline{d}\\}$. Let $\\prec$ be the partial order on the set of partitions $S'=\\{\\pi_1,\\pi_2,\\pi_3,\\pi_4\\}$ defined as follows: $\\pi_i \\prec \\pi_j$ if and only if $\\pi_i$ refines $\\pi_j$. The poset digram for $(S',\\prec)$ is",
+          "optionImages": {
+            "A": "q26-a.png",
+            "B": "q26-b.png",
+            "C": "q26-c.png",
+            "D": "q26-d.png"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Discrete Mathematics",
+          "topic": "Posets",
+          "note": "\"digram\" (for \"diagram\") is printed so."
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the set of (column) vectors defined by $X=\\{x \\in R^3 \\mid x_1+x_2+x_3=0$, where $x^T=[x_1,x_2,x_3]^T\\}$. Which of the following is TRUE?",
+          "options": {
+            "A": "$\\{[1,-1,0]^T,[1,0,-1]^T\\}$ is a basis for the subspace X.",
+            "B": "$\\{[1,-1,0]^T,[1,0,-1]^T\\}$ is a linearly independent set, but it does not span X and therefore is not a basis of X.",
+            "C": "X is not a subspace of $R^3$.",
+            "D": "None of the above."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Spaces",
+          "note": "The T appears on both sides of \"x^T = [x1,x2,x3]^T\" in print; one of them is probably a printing mistake."
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the series $x_{n+1}=\\frac{x_n}{2}+\\frac{9}{8x_n}$, $x_0=0.5$ obtained from the Newton-Raphson method. The series converges to",
+          "options": {
+            "A": "1.5",
+            "B": "$\\sqrt{2}$",
+            "C": "1.6",
+            "D": "1.4"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Newton-Raphson Method"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "A minimum state deterministic finite automaton accepting the language $L=\\{w \\mid w \\in \\{0,1\\}^*$, number of 0s and 1s in $w$ are divisible by 3 and 5, respectively$\\}$ has",
+          "options": {
+            "A": "15 states",
+            "B": "11 states",
+            "C": "10 states",
+            "D": "9 states"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Theory of Computation",
+          "topic": "Finite Automata"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "The language $L=\\{0^i 2 1^i \\mid i \\ge 0\\}$ over the alphabet $\\{0, 1, 2\\}$ is",
+          "options": {
+            "A": "not recursive.",
+            "B": "is recursive and is a deterministic CFL.",
+            "C": "is a regular language.",
+            "D": "is not a deterministic CFL but a CFL."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Theory of Computation",
+          "topic": "Context Free Languages",
+          "note": "The word \"is\" is printed both at the end of the question and at the start of options B, C and D."
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following languages is regular?",
+          "options": {
+            "A": "$\\{ww^R \\mid w \\in \\{0,1\\}^+\\}$",
+            "B": "$\\{ww^Rx \\mid x,w \\in \\{0,1\\}^+\\}$",
+            "C": "$\\{wxw^R \\mid x,w \\in \\{0,1\\}^+\\}$",
+            "D": "$\\{xww^R \\mid x,w \\in \\{0,1\\}^+\\}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Theory of Computation",
+          "topic": "Regular Languages"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $f(w,x,y,z)=\\sum(0,4,5,7,8,9,13,15)$. Which of the following expressions are NOT equivalent to $f$?\n(P) $x'y'z'+w'xy'+wy'z+xz$\n(Q) $w'y'z'+wx'y'+xz$\n(R) $w'y'z'+wx'y'+xyz+xy'z$\n(S) $x'y'z'+wx'y'+w'y$",
+          "options": {
+            "A": "P only",
+            "B": "Q and S",
+            "C": "R and S",
+            "D": "S only"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Digital Logic",
+          "topic": "Boolean Functions"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "Define the connective $*$ for the Boolean variables $X$ and $Y$ as: $X*Y=XY+X'Y'$. Let $Z=X*Y$. Consider the following expressions $P$, $Q$ and $R$.\n$P:\\ X=Y*Z$\n$Q:\\ Y=X*Z$\n$R:\\ X*Y*Z=1$\nWhich of the following is TRUE?",
+          "options": {
+            "A": "Only $P$ and $Q$ are valid.",
+            "B": "Only $Q$ and $R$ are valid.",
+            "C": "Only $P$ and $R$ are valid.",
+            "D": "All $P$, $Q$, $R$ are valid."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Digital Logic",
+          "topic": "Boolean Algebra"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "Suppose only one multiplexer and one inverter are allowed to be used to implement any Boolean function of $n$ variables. What is the minimum size of the multiplexer needed?",
+          "options": {
+            "A": "$2^n$ line to 1 line",
+            "B": "$2^{n+1}$ line to 1 line",
+            "C": "$2^{n-1}$ line to 1 line",
+            "D": "$2^{n-2}$ line to 1 line"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Digital Logic",
+          "topic": "Multiplexers"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "In a look-ahead carry generator, the carry generate function $G_i$ and the carry propagate function $P_i$ for inputs $A_i$ and $B_i$ are given by:\n$P_i=A_i \\oplus B_i$ and $G_i=A_iB_i$\nThe expressions for the sum bit $S_i$ and the carry bit $C_{i+1}$ of the look-ahead carry adder are given by:\n$S_i=P_i \\oplus C_i$ and $C_{i+1}=G_i+P_iC_i$, where $C_0$ is the input carry.\nConsider a two-level logic implementation of the look-ahead carry generator. Assume that all $P_i$ and $G_i$ are available for the carry generator circuit and that the AND and OR gates can have any number of inputs. The number of AND gates and OR gates needed to implement the look-ahead carry generator for a 4-bit adder with $S_3$, $S_2$, $S_1$, $S_0$ and $C_4$ as its outputs are respectively:",
+          "options": {
+            "A": "6, 3",
+            "B": "10, 4",
+            "C": "6, 4",
+            "D": "10, 5"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Digital Logic",
+          "topic": "Carry Look-ahead Adder"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "The control signal functions of a 4-bit binary counter are given below (where X is “don’t care”):\n$$\\begin{array}{|c|c|c|c|c|}\\hline \\text{Clear} & \\text{Clock} & \\text{Load} & \\text{Count} & \\text{Function} \\\\ \\hline 1 & \\text{X} & \\text{X} & \\text{X} & \\text{Clear to 0} \\\\ \\hline 0 & \\text{X} & 0 & 0 & \\text{No change} \\\\ \\hline 0 & \\uparrow & 1 & \\text{X} & \\text{Load input} \\\\ \\hline 0 & \\uparrow & 0 & 1 & \\text{Count next} \\\\ \\hline \\end{array}$$\nThe counter is connected as follows:\nAssume that the counter and gate delays are negligible. If the counter starts at 0, then it cycles through the following sequence:",
+          "image": "q36.png",
+          "options": {
+            "A": "0, 3, 4",
+            "B": "0, 3, 4, 5",
+            "C": "0, 1, 2, 3, 4",
+            "D": "0, 1, 2, 3, 4, 5"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Digital Logic",
+          "topic": "Counters"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a pipelined processor with the following four stages:\nIF: Instruction Fetch\nID: Instruction Decode and Operand Fetch\nEX: Execute\nWB: Write Back\nThe IF, ID and WB stages take one clock cycle each to complete the operation. The number of clock cycles for the EX stage depends on the instruction. The ADD and SUB instructions need 1 clock cycle and the MUL instruction needs 3 clock cycles in the EX stage. Operand forwarding is used in the pipelined processor. What is the number of clock cycles taken to complete the following sequence of instructions?\n$$\\begin{array}{lll}\\text{ADD} & \\text{R2, R1, R0} & \\text{R2} \\leftarrow \\text{R1} + \\text{R0} \\\\ \\text{MUL} & \\text{R4, R3, R2} & \\text{R4} \\leftarrow \\text{R3} * \\text{R2} \\\\ \\text{SUB} & \\text{R6, R5, R4} & \\text{R6} \\leftarrow \\text{R5} - \\text{R4}\\end{array}$$",
+          "options": {
+            "A": "7",
+            "B": "8",
+            "C": "10",
+            "D": "14"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Pipelining"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "The following postfix expression with single digit operands is evaluated using a stack:\n```\n8 2 3 ^ / 2 3 * + 5 1 * -\n```\nNote that ^ is the exponentiation operator. The top two elements of the stack after the first * is evaluated are:",
+          "options": {
+            "A": "6,1",
+            "B": "5,7",
+            "C": "3,2",
+            "D": "1,5"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Programming and Data Structures",
+          "topic": "Stacks"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "The inorder and preorder traversal of a binary tree are\nd b e a f c g and a b d e c f g, respectively.\nThe postorder traversal of the binary tree is",
+          "options": {
+            "A": "d e b f g c a",
+            "B": "e d b g f c a",
+            "C": "e d b f g c a",
+            "D": "d e f g b c a"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Programming and Data Structures",
+          "topic": "Tree Traversal"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a hash table of size seven, with starting index zero, and a hash function $(3x+4) \\bmod 7$. Assuming the hash table is initially empty, which of the following is the contents of the table when the sequence 1,3,8,10 is inserted into the table using closed hashing? Note that – denotes an empty location in the table.",
+          "options": {
+            "A": "8,–,–,–,–,–,10",
+            "B": "1,8,10,–,–,–,3",
+            "C": "1,–,–,–,–,–,3",
+            "D": "1,10,8,–,–,–,3"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Programming and Data Structures",
+          "topic": "Hashing"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "In an unweighted, undirected connected graph, the shortest path from a node S to every other node is computed most efficiently, in terms of time complexity, by",
+          "options": {
+            "A": "Dijkstra’s algorithm starting from S.",
+            "B": "Warshall’s algorithm.",
+            "C": "performing a DFS starting from S.",
+            "D": "performing a BFS starting from S."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Algorithms",
+          "topic": "Shortest Paths"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following C function:\n```\nint f(int n)\n{static int r=0;\n if (n <= 0) return 1;\n if (n > 3)\n    {r = n;\n     return f(n-2)+2;\n    }\n return f(n-1)+r;\n}\n```\nWhat is the value of f(5)?",
+          "options": {
+            "A": "5",
+            "B": "7",
+            "C": "9",
+            "D": "18"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Programming and Data Structures",
+          "topic": "Recursion"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "A complete $n$-ary tree is a tree in which each node has $n$ children or no children. Let $I$ be the number of internal nodes and $L$ be the number of leaves in a complete $n$-ary tree. If $L=41$, and $I=10$, what is the value of $n$?",
+          "options": {
+            "A": "3",
+            "B": "4",
+            "C": "5",
+            "D": "6"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Programming and Data Structures",
+          "topic": "Trees"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "In the following C function, let $n \\ge m$.\n```\nint gcd(n,m)\n{\n   if(n%m == 0) return m;\n   n = n%m;\n   return gcd(m,n);\n}\n```\nHow many recursive calls are made by this function?",
+          "options": {
+            "A": "$\\Theta(\\log_2 n)$",
+            "B": "$\\Omega(n)$",
+            "C": "$\\Theta(\\log_2 \\log_2 n)$",
+            "D": "$\\Theta(\\sqrt{n})$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Algorithms",
+          "topic": "Time Complexity"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "What is the time complexity of the following recursive function:\n```\nint DoSomething (int n){\n   if (n <= 2)\n      return 1;\n   else\n      return(DoSomething(floor(sqrt(n))) + n);\n}\n```",
+          "options": {
+            "A": "$\\Theta(n^2)$",
+            "B": "$\\Theta(n \\log_2 n)$",
+            "C": "$\\Theta(\\log_2 n)$",
+            "D": "$\\Theta(\\log_2 \\log_2 n)$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Algorithms",
+          "topic": "Recurrences"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following C program segment where CellNode represents a node in a binary tree:\n```\nstruct CellNode {\n  struct CellNode *leftChild;\n  int element;\n  struct CellNode *rightChild;\n};\nint GetValue(struct CellNode *ptr) {\n  int value = 0;\n  if (ptr != NULL) {\n    if ((ptr->leftChild == NULL) &&\n          (ptr->rightChild == NULL))\n      value = 1;\n    else\n      value = value + GetValue(ptr->leftChild)\n                    + GetValue(ptr->rightChild);\n  }\n  return(value);\n}\n```\nThe value returned by GetValue when a pointer to the root of a binary tree is passed as its argument is:",
+          "options": {
+            "A": "the number of nodes in the tree.",
+            "B": "the number of internal nodes in the tree.",
+            "C": "the number of leaf nodes in the tree.",
+            "D": "the height of the tree."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Programming and Data Structures",
+          "topic": "Binary Trees"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the process of inserting an element into a Max Heap, where the Max Heap is represented by an array. Suppose we perform a binary search on the path from the new leaf to the root to find the position for the newly inserted element, the number of comparisons performed is:",
+          "options": {
+            "A": "$\\Theta(\\log_2 n)$",
+            "B": "$\\Theta(\\log_2 \\log_2 n)$",
+            "C": "$\\Theta(n)$",
+            "D": "$\\Theta(n \\log_2 n)$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Programming and Data Structures",
+          "topic": "Heaps"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following is TRUE about formulae in Conjunctive Normal Form?",
+          "options": {
+            "A": "For any formula, there is a truth assignment for which at least half the clauses evaluate to true.",
+            "B": "For any formula, there is a truth assignment for which all the clauses evaluate to true.",
+            "C": "There is a formula such that for each truth assignment, at most one-fourth of the clauses evaluate to true.",
+            "D": "None of the above."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Discrete Mathematics",
+          "topic": "Propositional Logic"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $w$ be the minimum weight among all edge weights in an undirected connected graph. Let $e$ be a specific edge of weight $w$. Which of the following is FALSE?",
+          "options": {
+            "A": "There is a minimum spanning tree containing $e$.",
+            "B": "If $e$ is not in a minimum spanning tree $T$, then in the cycle formed by adding $e$ to $T$, all edges have the same weight.",
+            "C": "Every minimum spanning tree has an edge of weight $w$.",
+            "D": "$e$ is present in every minimum spanning tree."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Algorithms",
+          "topic": "Minimum Spanning Trees"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "An array of $n$ numbers is given, where $n$ is an even number. The maximum as well as the minimum of these $n$ numbers needs to be determined. Which of the following is TRUE about the number of comparisons needed?",
+          "options": {
+            "A": "At least $2n-c$ comparisons, for some constant $c$, are needed.",
+            "B": "At most $1.5n-2$ comparisons are needed.",
+            "C": "At least $n \\log_2 n$ comparisons are needed.",
+            "D": "None of the above."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Algorithms",
+          "topic": "Divide and Conquer"
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following C code segment:\n```\nint IsPrime(n)\n{\n  int i,n;\n  for(i=2;i <= sqrt(n);i++)\n    if(n%i == 0)\n      {printf(\"Not Prime\\n\"); return 0;}\n  return 1;\n}\n```\nLet $T(n)$ denote the number of times the for loop is executed by the program on input $n$. Which of the following is TRUE?",
+          "options": {
+            "A": "$T(n)=O(\\sqrt{n})$ and $T(n)=\\Omega(\\sqrt{n})$",
+            "B": "$T(n)=O(\\sqrt{n})$ and $T(n)=\\Omega(1)$",
+            "C": "$T(n)=O(n)$ and $T(n)=\\Omega(\\sqrt{n})$",
+            "D": "None of the above."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Algorithms",
+          "topic": "Time Complexity",
+          "note": "n is printed both as the parameter and in \"int i,n;\" inside the function."
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the grammar with non-terminals $N=\\{S,C,S_1\\}$, terminals $T=\\{a,b,i,t,e\\}$, with S as the start symbol, and the following set of rules:\n$S \\rightarrow iCtSS_1 \\mid a$\n$S_1 \\rightarrow eS \\mid \\varepsilon$\n$C \\rightarrow b$\nThe grammar is NOT LL(1) because:",
+          "options": {
+            "A": "it is left recursive.",
+            "B": "it is right recursive.",
+            "C": "it is ambiguous.",
+            "D": "it is not context-free."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Compiler Design",
+          "topic": "LL(1) Grammars"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following two statements:\nP: Every regular grammar is LL(1)\nQ: Every regular set has a LR(1) grammar\nWhich of the following is TRUE?",
+          "options": {
+            "A": "Both P and Q are true.",
+            "B": "P is true and Q is false.",
+            "C": "P is false and Q is true.",
+            "D": "Both P and Q are false."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Compiler Design",
+          "topic": "Parsing"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "In a simplified computer the instructions are:\nOP $R_j,R_i$ - Performs $R_j$ OP $R_i$ and stores the result in register $R_i$.\nOP $m,R_i$ - Performs $val$ OP $R_i$ and stores the result in $R_i$. $val$ denotes the content of memory location $m$.\nMOV $m,R_i$ - Moves the content of memory location $m$ to register $R_i$.\nMOV $R_i,m$ - Moves the content of register $R_i$ to memory location $m$.\nThe computer has only two registers, and OP is either ADD or SUB. Consider the following basic block:\n$t_1=a+b$\n$t_2=c+d$\n$t_3=e-t_2$\n$t_4=t_1-t_3$\nAssume that all operands are initially in memory. The final value of the computation should be in memory. What is the minimum number of MOV instructions in the code generated for this basic block?",
+          "options": {
+            "A": "2",
+            "B": "3",
+            "C": "5",
+            "D": "6"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Compiler Design",
+          "topic": "Code Generation"
+        },
+        {
+          "number": 55,
+          "type": "SINGLE_CORRECT",
+          "text": "An operating system uses Shortest Remaining Time first (SRT) process scheduling algorithm. Consider the arrival times and execution times for the following processes:\n$$\\begin{array}{ccc}\\text{Process} & \\text{Execution time} & \\text{Arrival time} \\\\ \\text{P1} & 20 & 0 \\\\ \\text{P2} & 25 & 15 \\\\ \\text{P3} & 10 & 30 \\\\ \\text{P4} & 15 & 45\\end{array}$$\nWhat is the total waiting time for process P2?",
+          "options": {
+            "A": "5",
+            "B": "15",
+            "C": "40",
+            "D": "55"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Operating Systems",
+          "topic": "CPU Scheduling"
+        },
+        {
+          "number": 56,
+          "type": "SINGLE_CORRECT",
+          "text": "A virtual memory system uses First In First Out (FIFO) page replacement policy and allocates a fixed number of frames to a process. Consider the following statements:\nP: Increasing the number of page frames allocated to a process sometimes increases the page fault rate.\nQ: Some programs do not exhibit locality of reference.\nWhich one of the following is TRUE?",
+          "options": {
+            "A": "Both P and Q are true, and Q is the reason for P.",
+            "B": "Both P and Q are true, but Q is not the reason for P.",
+            "C": "P is false, but Q is true.",
+            "D": "Both P and Q are false."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Operating Systems",
+          "topic": "Page Replacement"
+        },
+        {
+          "number": 57,
+          "type": "SINGLE_CORRECT",
+          "text": "A single processor system has three resource types X, Y, and Z, which are shared by three processes. There are 5 units of each resource type. Consider the following scenario, where the column alloc denotes the number of units of each resource type allocated to each process, and the column request denotes the number of units of each resource type requested by a process in order to complete execution. Which of these processes will finish LAST?\n$$\\begin{array}{|ccc|}\\hline & \\textit{alloc} & \\textit{request} \\\\ & \\text{X Y Z} & \\text{X Y Z} \\\\ \\text{P0} & \\text{1 2 1} & \\text{1 0 3} \\\\ \\text{P1} & \\text{2 0 1} & \\text{0 1 2} \\\\ \\text{P2} & \\text{2 2 1} & \\text{1 2 0} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P0",
+            "B": "P1",
+            "C": "P2",
+            "D": "None of the above, since the system is in a deadlock."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Operating Systems",
+          "topic": "Deadlock"
+        },
+        {
+          "number": 58,
+          "type": "SINGLE_CORRECT",
+          "text": "Two processes, P1 and P2, need to access a critical section of code. Consider the following synchronization construct used by the processes:\n```\n/* P1 */\nwhile (true) {\n   wants1 = true;\n   while (wants2==true);\n   /* Critical\n      Section */\n   wants1=false;\n}\n/* Remainder section */\n```\n```\n/* P2 */\nwhile (true) {\n   wants2 = true;\n   while (wants1==true);\n   /* Critical\n      Section */\n   wants2=false;\n}\n/* Remainder section */\n```\nHere, wants1 and wants2 are shared variables, which are initialized to false. Which one of the following statements is TRUE about the above construct?",
+          "options": {
+            "A": "It does not ensure mutual exclusion.",
+            "B": "It does not ensure bounded waiting.",
+            "C": "It requires that processes enter the critical section in strict alternation.",
+            "D": "It does not prevent deadlocks, but ensures mutual exclusion."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Operating Systems",
+          "topic": "Process Synchronization"
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "Information about a collection of students is given by the relation studInfo($\\underline{\\text{studId}}$, name, sex). The relation enroll($\\underline{\\text{studId, courseId}}$) gives which student has enrolled for (or taken) what course(s). Assume that every course is taken by at least one male and at least one female student. What does the following relational algebra expression represent?\n$$\\Pi_{\\text{courseId}}((\\Pi_{\\text{studId}}(\\sigma_{\\text{sex = “female”}}(\\text{studInfo})) \\times \\Pi_{\\text{courseId}}(\\text{enroll})) - \\text{enroll})$$",
+          "options": {
+            "A": "Courses in which all the female students are enrolled.",
+            "B": "Courses in which a proper subset of female students are enrolled.",
+            "C": "Courses in which only male students are enrolled.",
+            "D": "None of the above."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Databases",
+          "topic": "Relational Algebra"
+        },
+        {
+          "number": 60,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the relation employee($\\underline{\\text{name}}$, sex, supervisorName) with name as the key. supervisorName gives the name of the supervisor of the employee under consideration. What does the following Tuple Relational Calculus query produce?\n$$\\begin{array}{l}\\{\\text{e.name} \\mid \\text{employee(e)} \\wedge \\\\ \\quad (\\forall \\text{x})[\\neg\\, \\text{employee(x)} \\vee \\text{x.supervisorName} \\ne \\text{e.name} \\vee \\text{x.sex} = \\text{“male”}]\\}\\end{array}$$",
+          "options": {
+            "A": "Names of employees with a male supervisor.",
+            "B": "Names of employees with no immediate male subordinates.",
+            "C": "Names of employees with no immediate female subordinates.",
+            "D": "Names of employees with a female supervisor."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Databases",
+          "topic": "Tuple Relational Calculus"
+        },
+        {
+          "number": 61,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the table employee($\\underline{\\text{empId}}$, name, department, salary) and the two queries $Q_1$, $Q_2$ below. Assuming that department 5 has more than one employee, and we want to find the employees who get higher salary than anyone in the department 5, which one of the statements is TRUE for any arbitrary employee table?\n$Q_1$:\n```\nSelect e.empId\nFrom employee e\nWhere not exists\n   (Select * From employee s Where s.department = \"5\" and s.salary >= e.salary)\n```\n$Q_2$:\n```\nSelect e.empId\nFrom employee e\nWhere e.salary > Any\n   ( Select distinct salary From employee s Where s.department = \"5\")\n```",
+          "options": {
+            "A": "$Q_1$ is the correct query.",
+            "B": "$Q_2$ is the correct query.",
+            "C": "Both $Q_1$ and $Q_2$ produce the same answer.",
+            "D": "Neither $Q_1$ nor $Q_2$ is the correct query."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Databases",
+          "topic": "SQL"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following statements is FALSE?",
+          "options": {
+            "A": "Any relation with two attributes is in BCNF.",
+            "B": "A relation in which every key has only one attribute is in 2NF.",
+            "C": "A prime attribute can be transitively dependent on a key in a 3NF relation.",
+            "D": "A prime attribute can be transitively dependent on a key in a BCNF relation."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Databases",
+          "topic": "Normalization"
+        },
+        {
+          "number": 63,
+          "type": "SINGLE_CORRECT",
+          "text": "The order of a leaf node in a $B^+$-tree is the maximum number of (value, data record pointer) pairs it can hold. Given that the block size is 1K bytes, data record pointer is 7 bytes long, the value field is 9 bytes long and a block pointer is 6 bytes long, what is the order of the leaf node?",
+          "options": {
+            "A": "63",
+            "B": "64",
+            "C": "67",
+            "D": "68"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Databases",
+          "topic": "B+ Trees"
+        },
+        {
+          "number": 64,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following schedules involving two transactions. Which one of the following statements is TRUE?\n$S_1:\\ r_1(X);\\ r_1(Y);\\ r_2(X);\\ r_2(Y);\\ w_2(Y);\\ w_1(X)$\n$S_2:\\ r_1(X);\\ r_2(X);\\ r_2(Y);\\ w_2(Y);\\ r_1(Y);\\ w_1(X)$",
+          "options": {
+            "A": "Both $S_1$ and $S_2$ are conflict serializable.",
+            "B": "$S_1$ is conflict serializable and $S_2$ is not conflict serializable.",
+            "C": "$S_1$ is not conflict serializable and $S_2$ is conflict serializable.",
+            "D": "Both $S_1$ and $S_2$ are not conflict serializable."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Databases",
+          "topic": "Serializability"
+        },
+        {
+          "number": 65,
+          "type": "SINGLE_CORRECT",
+          "text": "There are $n$ stations in a slotted LAN. Each station attempts to transmit with a probability $p$ in each time slot. What is the probability that ONLY one station transmits in a given time slot?",
+          "options": {
+            "A": "$np(1-p)^{n-1}$",
+            "B": "$(1-p)^{n-1}$",
+            "C": "$p(1-p)^{n-1}$",
+            "D": "$1-(1-p)^{n-1}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Computer Networks",
+          "topic": "Medium Access Control"
+        },
+        {
+          "number": 66,
+          "type": "SINGLE_CORRECT",
+          "text": "In a token ring network the transmission speed is $10^7$ bps and the propagation speed is 200 metres/μs. The 1-bit delay in this network is equivalent to:",
+          "options": {
+            "A": "500 metres of cable.",
+            "B": "200 metres of cable.",
+            "C": "20 metres of cable.",
+            "D": "50 metres of cable."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Computer Networks",
+          "topic": "Token Ring"
+        },
+        {
+          "number": 67,
+          "type": "SINGLE_CORRECT",
+          "text": "The address of a class B host is to be split into subnets with a 6-bit subnet number. What is the maximum number of subnets and the maximum number of hosts in each subnet?",
+          "options": {
+            "A": "62 subnets and 262142 hosts.",
+            "B": "64 subnets and 262142 hosts.",
+            "C": "62 subnets and 1022 hosts.",
+            "D": "64 subnets and 1024 hosts."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Computer Networks",
+          "topic": "Subnetting"
+        },
+        {
+          "number": 68,
+          "type": "SINGLE_CORRECT",
+          "text": "The message 11001001 is to be transmitted using the CRC polynomial $x^3+1$ to protect it from errors. The message that should be transmitted is:",
+          "options": {
+            "A": "11001001000",
+            "B": "11001001011",
+            "C": "11001010",
+            "D": "110010010011"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Computer Networks",
+          "topic": "Error Detection"
+        },
+        {
+          "number": 69,
+          "type": "SINGLE_CORRECT",
+          "text": "The distance between two stations $M$ and $N$ is $L$ kilometres. All frames are $K$ bits long. The propagation delay per kilometre is $t$ seconds. Let $R$ bits/second be the channel capacity. Assuming that processing delay is negligible, the minimum number of bits for the sequence number field in a frame for maximum utilization, when the sliding window protocol is used, is:",
+          "options": {
+            "A": "$\\left\\lceil \\log_2 \\frac{2LtR+2K}{K} \\right\\rceil$",
+            "B": "$\\left\\lceil \\log_2 \\frac{2LtR}{K} \\right\\rceil$",
+            "C": "$\\left\\lceil \\log_2 \\frac{2LtR+K}{K} \\right\\rceil$",
+            "D": "$\\left\\lceil \\log_2 \\frac{2LtR+K}{2K} \\right\\rceil$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Computer Networks",
+          "topic": "Sliding Window Protocol"
+        },
+        {
+          "number": 70,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the following:\n$$\\begin{array}{ll}\\text{P. SMTP} & \\text{1. Application layer} \\\\ \\text{Q. BGP} & \\text{2. Transport layer} \\\\ \\text{R. TCP} & \\text{3. Data link layer} \\\\ \\text{S. PPP} & \\text{4. Network layer} \\\\ & \\text{5. Physical layer}\\end{array}$$",
+          "options": {
+            "A": "P-2, Q-1, R-3, S-5",
+            "B": "P-1, Q-4, R-2, S-3",
+            "C": "P-1, Q-4, R-2, S-5",
+            "D": "P-2, Q-4, R-1, S-3"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Computer Networks",
+          "topic": "Protocol Layers"
+        },
+        {
+          "number": 71,
+          "type": "SINGLE_CORRECT",
+          "text": "Assume that the memory is word addressable. The number of memory references for accessing the data in executing the program completely is",
+          "options": {
+            "A": "10",
+            "B": "11",
+            "C": "20",
+            "D": "21"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Machine Instructions",
+          "passage": "p1"
+        },
+        {
+          "number": 72,
+          "type": "SINGLE_CORRECT",
+          "text": "Assume that the memory is word addressable. After the execution of this program, the content of memory location 2010 is",
+          "options": {
+            "A": "100",
+            "B": "101",
+            "C": "102",
+            "D": "110"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Machine Instructions",
+          "passage": "p1"
+        },
+        {
+          "number": 73,
+          "type": "SINGLE_CORRECT",
+          "text": "Assume that the memory is byte addressable and the word size is 32 bits. If an interrupt occurs during the execution of the instruction “INC R3”, what return address will be pushed on to the stack?",
+          "options": {
+            "A": "1005",
+            "B": "1020",
+            "C": "1024",
+            "D": "1040"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Interrupts",
+          "passage": "p1"
+        },
+        {
+          "number": 74,
+          "type": "SINGLE_CORRECT",
+          "text": "The language accepted by this automaton is given by the regular expression",
+          "options": {
+            "A": "$b^*ab^*ab^*ab^*$",
+            "B": "$(a+b)^*$",
+            "C": "$b^*a(a+b)^*$",
+            "D": "$b^*ab^*ab^*$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Theory of Computation",
+          "topic": "Regular Expressions",
+          "passage": "p2"
+        },
+        {
+          "number": 75,
+          "type": "SINGLE_CORRECT",
+          "text": "The minimum state automaton equivalent to the above FSA has the following number of states",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Theory of Computation",
+          "topic": "Finite Automata",
+          "passage": "p2"
+        },
+        {
+          "number": 76,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following is the Huffman code for the letters $a,b,c,d,e,f$?",
+          "options": {
+            "A": "0,10,110,1110,11110,11111",
+            "B": "11,10,011,010,001,000",
+            "C": "11,10,01,001,0001,0000",
+            "D": "110,100,010,000,001,111"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Algorithms",
+          "topic": "Huffman Coding",
+          "passage": "p3"
+        },
+        {
+          "number": 77,
+          "type": "SINGLE_CORRECT",
+          "text": "What is the average length of the correct answer to Q.76?",
+          "options": {
+            "A": "3",
+            "B": "2.1875",
+            "C": "2.25",
+            "D": "1.9375"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Algorithms",
+          "topic": "Huffman Coding",
+          "passage": "p3"
+        },
+        {
+          "number": 78,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following strings is generated by the grammar?",
+          "options": {
+            "A": "$aaaabb$",
+            "B": "$aabbbb$",
+            "C": "$aabbab$",
+            "D": "$abbbba$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Theory of Computation",
+          "topic": "Context Free Grammars",
+          "passage": "p4"
+        },
+        {
+          "number": 79,
+          "type": "SINGLE_CORRECT",
+          "text": "For the correct answer string to Q.78, how many derivation trees are there?",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Computation",
+          "topic": "Context Free Grammars",
+          "passage": "p4"
+        },
+        {
+          "number": 80,
+          "type": "SINGLE_CORRECT",
+          "text": "How many data cache misses will occur in total?",
+          "options": {
+            "A": "48",
+            "B": "50",
+            "C": "56",
+            "D": "59"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Cache Memory",
+          "passage": "p5"
+        },
+        {
+          "number": 81,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following lines of the data cache will be replaced by new blocks in accessing the array for the second time?",
+          "options": {
+            "A": "line 4 to line 11",
+            "B": "line 4 to line 12",
+            "C": "line 0 to line 7",
+            "D": "line 0 to line 8"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Cache Memory",
+          "passage": "p5"
+        },
+        {
+          "number": 82,
+          "type": "SINGLE_CORRECT",
+          "text": "If optimal page replacement policy is used, how many page faults occur for the above reference string?",
+          "options": {
+            "A": "7",
+            "B": "8",
+            "C": "9",
+            "D": "10"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Operating Systems",
+          "topic": "Page Replacement",
+          "passage": "p6"
+        },
+        {
+          "number": 83,
+          "type": "SINGLE_CORRECT",
+          "text": "Least Recently Used (LRU) page replacement policy is a practical approximation to optimal page replacement. For the above reference string, how many more page faults occur with LRU than with the optimal page replacement policy?",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "2",
+            "D": "3"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Operating Systems",
+          "topic": "Page Replacement",
+          "passage": "p6"
+        },
+        {
+          "number": 84,
+          "type": "SINGLE_CORRECT",
+          "text": "How many distinct paths are there for the robot to reach the point $(10,10)$ starting from the initial position $(0,0)$?",
+          "options": {
+            "A": "$\\binom{20}{10}$",
+            "B": "$2^{20}$",
+            "C": "$2^{10}$",
+            "D": "None of the above"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Discrete Mathematics",
+          "topic": "Combinatorics",
+          "passage": "p7"
+        },
+        {
+          "number": 85,
+          "type": "SINGLE_CORRECT",
+          "text": "Suppose that the robot is not allowed to traverse the line segment from $(4,4)$ to $(5,4)$. With this constraint, how many distinct paths are there for the robot to reach $(10,10)$ starting from $(0,0)$?",
+          "options": {
+            "A": "$2^9$",
+            "B": "$2^{19}$",
+            "C": "$\\binom{8}{4} \\times \\binom{11}{5}$",
+            "D": "$\\binom{20}{10}-\\binom{8}{4} \\times \\binom{11}{5}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Discrete Mathematics",
+          "topic": "Combinatorics",
+          "passage": "p7"
+        }
+      ]
+    }
+  ]
+}

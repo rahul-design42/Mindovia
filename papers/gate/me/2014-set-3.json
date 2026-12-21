@@ -1,0 +1,920 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-me-2014-set-3",
+  "exam": "GATE",
+  "branch": "ME",
+  "year": 2014,
+  "set": 3,
+  "title": "GATE 2014 Mechanical Engineering, Set 3",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "ME2014.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "“India is a country of rich heritage and cultural diversity.”\n\nWhich one of the following facts best supports the claim made in the above sentence?",
+          "options": {
+            "A": "India is a union of 28 states and 7 union territories.",
+            "B": "India has a population of over 1.1 billion.",
+            "C": "India is home to 22 official languages and thousands of dialects.",
+            "D": "The Indian cricket team draws players from over ten states."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Critical Reasoning"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of one U.S. dollar is 65 Indian Rupees today, compared to 60 last year. The Indian Rupee has ______.",
+          "options": {
+            "A": "depressed",
+            "B": "depreciated",
+            "C": "appreciated",
+            "D": "stabilized"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "'Advice' is ______.",
+          "options": {
+            "A": "a verb",
+            "B": "a noun",
+            "C": "an adjective",
+            "D": "both a verb and a noun"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Parts of Speech"
+        },
+        {
+          "number": 4,
+          "type": "NUMERIC",
+          "text": "The next term in the series 81, 54, 36, 24, … is ______",
+          "answer": "16",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "General Aptitude",
+          "topic": "Number Series"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "In which of the following options will the expression $P < M$ be definitely true?",
+          "options": {
+            "A": "$M < R > P > S$",
+            "B": "$M > S < P < F$",
+            "C": "$Q < M < F = P$",
+            "D": "$P = A < R < M$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Inequalities"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Find the next term in the sequence: 7G, 11K, 13M, ___",
+          "options": {
+            "A": "15Q",
+            "B": "17Q",
+            "C": "15P",
+            "D": "17P"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Series"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "The multi-level $\\underline{\\text{hierarchical}}$ pie chart shows the population of animals in a reserve forest. The correct conclusions from $\\underline{\\text{this}}$ information are:\n\n(i) Butterflies are birds\n(ii) There are more tigers in this forest than red ants\n(iii) All reptiles in this forest are either snakes or crocodiles\n(iv) Elephants are the largest mammals in this forest",
+          "image": "ga-q7.png",
+          "options": {
+            "A": "(i) and (ii) only",
+            "B": "(i), (ii), (iii) and (iv)",
+            "C": "(i), (iii) and (iv) only",
+            "D": "(i), (ii) and (iii) only"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Data Interpretation"
+        },
+        {
+          "number": 8,
+          "type": "NUMERIC",
+          "text": "A man can row at 8 km per hour in still water. If it takes him thrice as long to row upstream, as to row downstream, then find the stream velocity in km per hour.",
+          "answer": "4",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "General Aptitude",
+          "topic": "Boats and Streams"
+        },
+        {
+          "number": 9,
+          "type": "NUMERIC",
+          "text": "A firm producing air purifiers sold 200 units in 2012. The following pie chart presents the share of raw material, labour, energy, plant & machinery, and transportation costs in the total manufacturing cost of the firm in 2012. The expenditure on labour in 2012 is Rs. 4,50,000. In 2013, the raw material expenses increased by 30% and all other expenses increased by 20%. If the company registered a profit of Rs. 10 lakhs in 2012, at what price (in Rs.) was each air purifier sold?",
+          "image": "ga-q9.png",
+          "answer": "20000",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "General Aptitude",
+          "topic": "Data Interpretation"
+        },
+        {
+          "number": 10,
+          "type": "NUMERIC",
+          "text": "A batch of one hundred bulbs is inspected by testing four randomly chosen bulbs. The batch is rejected if even one of the bulbs is defective. A batch typically has five defective bulbs. The probability that the current batch is accepted is ______",
+          "answer": "0.80,0.82",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        }
+      ]
+    },
+    {
+      "title": "Mechanical Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a $3 \\times 3$ real symmetric matrix $S$ such that two of its eigenvalues are $a \\neq 0, b \\neq 0$ with respective eigenvectors $\\begin{bmatrix} x_1 \\\\ x_2 \\\\ x_3 \\end{bmatrix}$, $\\begin{bmatrix} y_1 \\\\ y_2 \\\\ y_3 \\end{bmatrix}$. If $a \\neq b$ then $x_1 y_1 + x_2 y_2 + x_3 y_3$ equals",
+          "options": {
+            "A": "$a$",
+            "B": "$b$",
+            "C": "$ab$",
+            "D": "$0$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues and Eigenvectors"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "If a function is continuous at a point,",
+          "options": {
+            "A": "the limit of the function may not exist at the point",
+            "B": "the function must be derivable at the point",
+            "C": "the limit of the function at the point tends to infinity",
+            "D": "the limit must exist at the point and the value of limit should be same as the value of the function at that point"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Continuity"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Divergence of the vector field $x^2 z\\,\\hat{i} + x y\\,\\hat{j} - y z^2\\,\\hat{k}$ at $(1, -1, 1)$ is",
+          "options": {
+            "A": "0",
+            "B": "3",
+            "C": "5",
+            "D": "6"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 4,
+          "type": "NUMERIC",
+          "text": "A group consists of equal number of men and women. Of this group 20% of the men and 50% of the women are unemployed. If a person is selected at random from this group, the probability of the selected person being employed is ______",
+          "answer": "0.64,0.66",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 5,
+          "type": "NUMERIC",
+          "text": "The definite integral $\\int_1^3 \\frac{1}{x}\\,\\mathrm{d}x$ is evaluated using Trapezoidal rule with a step size of 1. The correct answer is ______",
+          "answer": "1.1,1.2",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Integration"
+        },
+        {
+          "number": 6,
+          "type": "NUMERIC",
+          "text": "A rotating steel shaft is supported at the ends. It is subjected to a point load at the center. The maximum bending stress developed is 100 MPa. If the yield, ultimate and corrected endurance strength of the shaft material are 300 MPa, 500 MPa and 200 MPa, respectively, then the factor of safety for the shaft is ______",
+          "answer": "1.9,2.1",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Fatigue Strength"
+        },
+        {
+          "number": 7,
+          "type": "NUMERIC",
+          "text": "Two solid circular shafts of radii $R_1$ and $R_2$ are subjected to same torque. The maximum shear stresses developed in the two shafts are $\\tau_1$ and $\\tau_2$. If $R_1/R_2 = 2$, then $\\tau_2/\\tau_1$ is ______",
+          "answer": "7.9,8.1",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Torsion"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a single degree-of-freedom system with viscous damping excited by a harmonic force. At resonance, the phase angle (in degree) of the displacement with respect to the exciting force is",
+          "options": {
+            "A": "0",
+            "B": "45",
+            "C": "90",
+            "D": "135"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Forced Vibration"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "A mass $m_1$ of 100 kg travelling with a uniform velocity of 5 m/s along a line collides with a stationary mass $m_2$ of 1000 kg. After the collision, both the masses travel together with the same velocity. The coefficient of restitution is",
+          "options": {
+            "A": "0.6",
+            "B": "0.1",
+            "C": "0.01",
+            "D": "0"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mechanics",
+          "topic": "Collisions"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of following is $\\underline{\\text{NOT}}$ correct?",
+          "options": {
+            "A": "Intermediate principal stress is ignored when applying the maximum principal stress theory",
+            "B": "The maximum shear stress theory gives the most accurate results amongst all the failure theories",
+            "C": "As per the maximum strain energy theory, failure occurs when the strain energy per unit volume exceeds a critical value",
+            "D": "As per the maximum distortion energy theory, failure occurs when the distortion energy per unit volume exceeds a critical value"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Mechanics of Materials",
+          "topic": "Theories of Failure"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "Gear 2 rotates at 1200 rpm in counter clockwise direction and engages with Gear 3. Gear 3 and Gear 4 are mounted on the same shaft. Gear 5 engages with Gear 4. The numbers of teeth on Gears 2, 3, 4 and 5 are 20, 40, 15 and 30, respectively. The angular speed of Gear 5 is",
+          "image": "q11.png",
+          "options": {
+            "A": "300 rpm counterclockwise",
+            "B": "300 rpm clockwise",
+            "C": "4800 rpm counterclockwise",
+            "D": "4800 rpm clockwise"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Gear Trains"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a long cylindrical tube of inner and outer radii, $r_i$ and $r_o$, respectively, length, $L$ and thermal conductivity, $k$. Its inner and outer surfaces are maintained at $T_i$ and $T_o$, respectively ($T_i > T_o$). Assuming one-dimensional steady state heat conduction in the radial direction, the thermal resistance in the wall of the tube is",
+          "options": {
+            "A": "$\\frac{1}{2\\pi k L}\\ln\\left(\\frac{r_i}{r_o}\\right)$",
+            "B": "$\\frac{L}{2\\pi r_i k}$",
+            "C": "$\\frac{1}{2\\pi k L}\\ln\\left(\\frac{r_o}{r_i}\\right)$",
+            "D": "$\\frac{1}{4\\pi k L}\\ln\\left(\\frac{r_o}{r_i}\\right)$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Heat Transfer",
+          "topic": "Conduction"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following pairs of equations describes an irreversible heat engine?",
+          "options": {
+            "A": "$\\oint \\delta Q > 0$ and $\\oint \\frac{\\delta Q}{T} < 0$",
+            "B": "$\\oint \\delta Q < 0$ and $\\oint \\frac{\\delta Q}{T} < 0$",
+            "C": "$\\oint \\delta Q > 0$ and $\\oint \\frac{\\delta Q}{T} > 0$",
+            "D": "$\\oint \\delta Q < 0$ and $\\oint \\frac{\\delta Q}{T} > 0$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Clausius Inequality"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the turbulent flow of a fluid through a circular pipe of diameter, $D$. Identify the correct pair of statements.\n\nI. The fluid is well-mixed\nII. The fluid is unmixed\nIII. $\\mathrm{Re}_D < 2300$\nIV. $\\mathrm{Re}_D > 2300$",
+          "options": {
+            "A": "I, III",
+            "B": "II, IV",
+            "C": "II, III",
+            "D": "I, IV"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Turbulent Flow"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "For a gas turbine power plant, identify the correct pair of statements.\n\nP. Smaller in size compared to steam power plant for same power output\nQ. Starts quickly compared to steam power plant\nR. Works on the principle of Rankine cycle\nS. Good compatibility with solid fuel",
+          "options": {
+            "A": "P, Q",
+            "B": "R, S",
+            "C": "Q, R",
+            "D": "P, S"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Gas Turbine Power Plant"
+        },
+        {
+          "number": 16,
+          "type": "NUMERIC",
+          "text": "A source at a temperature of 500 K provides 1000 kJ of heat. The temperature of environment is 27°C. The maximum useful work (in kJ) that can be obtained from the heat source is ______",
+          "answer": "399,401",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Availability"
+        },
+        {
+          "number": 17,
+          "type": "NUMERIC",
+          "text": "A sample of moist air at a total pressure of 85 kPa has a dry bulb temperature of 30°C (saturation vapour pressure of water = 4.24 kPa). If the air sample has a relative humidity of 65%, the absolute humidity (in gram) of water vapour per kg of dry air is ______",
+          "answer": "19,22",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Psychrometry"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "The process utilizing mainly thermal energy for removing material is",
+          "options": {
+            "A": "Ultrasonic Machining",
+            "B": "Electrochemical Machining",
+            "C": "Abrasive Jet Machining",
+            "D": "Laser Beam Machining"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Unconventional Machining"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "The actual sales of a product in different months of a particular year are given below:\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{September} & \\text{October} & \\text{November} \\\\ \\hline 180 & 280 & 250 \\\\ \\hline \\end{array}$$\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{December} & \\text{January} & \\text{February} \\\\ \\hline 190 & 240 & ? \\\\ \\hline \\end{array}$$\n\nThe forecast of the sales, using the 4-month moving average method, for the month of February is ______",
+          "answer": "239,241",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "Forecasting",
+          "note": "The table is printed as one table of six columns; it is split into two of three columns for narrow screens."
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "A straight turning operation is carried out using a single point cutting tool on an AISI 1020 steel rod. The feed is 0.2 mm/rev and the depth of cut is 0.5 mm. The tool has a side cutting edge angle of 60°. The uncut chip thickness (in mm) is ______",
+          "answer": "0.08,0.12",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metal Cutting"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "A minimal spanning tree in network flow models involves",
+          "options": {
+            "A": "all the nodes with cycle/loop allowed",
+            "B": "all the nodes with cycle/loop not allowed",
+            "C": "shortest path between start and end nodes",
+            "D": "all the nodes with directed arcs"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Industrial Engineering",
+          "topic": "Network Models"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the casting defects (Group A) with the probable causes (Group B):\n\n$$\\begin{array}{|l|l|}\\hline \\text{Group A} & \\text{Group B} \\\\ \\hline \\text{P: Hot tears} & \\text{1: Improper fusion of two} \\\\ & \\text{streams of liquid metal} \\\\ \\hline \\text{Q: Shrinkage} & \\text{2: Low permeability of the} \\\\ & \\text{sand mould} \\\\ \\hline \\text{R: Blow holes} & \\text{3: Volumetric contraction both} \\\\ & \\text{in liquid and solid stage} \\\\ \\hline \\text{S: Cold Shut} & \\text{4: Differential cooling rate} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P-1, Q-3, R-2, S-4",
+            "B": "P-4, Q-3, R-2, S-1",
+            "C": "P-3, Q-4, R-2, S-1",
+            "D": "P-1, Q-2, R-4, S-3"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting Defects"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "Cutting tool is much harder than the workpiece. Yet the tool wears out during the tool-work interaction, because",
+          "options": {
+            "A": "extra hardness is imparted to the workpiece due to coolant used",
+            "B": "oxide layers on the workpiece surface impart extra hardness to it",
+            "C": "extra hardness is imparted to the workpiece due to severe rate of strain",
+            "D": "vibration is induced in the machine tool"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Tool Wear"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "The stress-strain curve for mild steel is shown in the figure given below. Choose the correct option referring to both figure and table.\n\n$$\\begin{array}{|c|l|}\\hline \\text{Point on} & \\text{Description of the point} \\\\ \\text{the graph} &  \\\\ \\hline P & \\text{1. Upper Yield Point} \\\\ \\hline Q & \\text{2. Ultimate Tensile Strength} \\\\ \\hline R & \\text{3. Proportionality Limit} \\\\ \\hline S & \\text{4. Elastic Limit} \\\\ \\hline T & \\text{5. Lower Yield Point} \\\\ \\hline U & \\text{6. Failure} \\\\ \\hline \\end{array}$$",
+          "image": "q24.png",
+          "options": {
+            "A": "P-1, Q-2, R-3, S-4, T-5, U-6",
+            "B": "P-3, Q-1, R-4, S-2, T-6, U-5",
+            "C": "P-3, Q-4, R-1, S-5, T-2, U-6",
+            "D": "P-4, Q-1, R-5, S-2, T-3, U-6"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Mechanics of Materials",
+          "topic": "Stress-Strain Curve"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "The hot tearing in a metal casting is due to",
+          "options": {
+            "A": "high fluidity",
+            "B": "high melt temperature",
+            "C": "wide range of solidification temperature",
+            "D": "low coefficient of thermal expansion"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting Defects"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "An analytic function of a complex variable $z = x + i\\,y$ is expressed as $f(z) = u(x, y) + i\\,v(x, y)$, where $i = \\sqrt{-1}$. If $u(x, y) = x^2 - y^2$, then expression for $v(x, y)$ in terms of $x$, $y$ and a general constant $c$ would be",
+          "options": {
+            "A": "$xy + c$",
+            "B": "$\\frac{x^2 + y^2}{2} + c$",
+            "C": "$2xy + c$",
+            "D": "$\\frac{(x - y)^2}{2} + c$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Analytic Functions"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider two solutions $x(t) = x_1(t)$ and $x(t) = x_2(t)$ of the differential equation\n\n$\\frac{\\mathrm{d}^2 x(t)}{\\mathrm{d}t^2} + x(t) = 0, t > 0$, such that $x_1(0) = 1$, $\\left.\\frac{\\mathrm{d}x_1(t)}{\\mathrm{d}t}\\right|_{t=0} = 0$, $x_2(0) = 0$, $\\left.\\frac{\\mathrm{d}x_2(t)}{\\mathrm{d}t}\\right|_{t=0} = 1$.\n\nThe Wronskian $W(t) = \\begin{vmatrix} x_1(t) & x_2(t) \\\\ \\frac{\\mathrm{d}x_1(t)}{\\mathrm{d}t} & \\frac{\\mathrm{d}x_2(t)}{\\mathrm{d}t} \\end{vmatrix}$ at $t = \\pi/2$ is",
+          "options": {
+            "A": "1",
+            "B": "$-1$",
+            "C": "0",
+            "D": "$\\pi/2$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "A machine produces 0, 1 or 2 defective pieces in a day with associated probability of 1/6, 2/3 and 1/6, respectively. The mean value and the variance of the number of defective pieces produced by the machine in a day, respectively, are",
+          "options": {
+            "A": "1 and 1/3",
+            "B": "1/3 and 1",
+            "C": "1 and 4/3",
+            "D": "1/3 and 4/3"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Random Variables"
+        },
+        {
+          "number": 29,
+          "type": "NUMERIC",
+          "text": "The real root of the equation $5x - 2\\cos x - 1 = 0$ (up to two decimal accuracy) is ______",
+          "answer": "0.53,0.56",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Methods"
+        },
+        {
+          "number": 30,
+          "type": "NUMERIC",
+          "text": "A drum brake is shown in the figure. The drum is rotating in anticlockwise direction. The coefficient of friction between drum and shoe is 0.2. The dimensions shown in the figure are in mm. The braking torque (in N.m) for the brake shoe is ______",
+          "image": "q30.png",
+          "answer": "63,65",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Brakes"
+        },
+        {
+          "number": 31,
+          "type": "NUMERIC",
+          "text": "A body of mass ($M$) 10 kg is initially stationary on a 45° inclined plane as shown in figure. The coefficient of dynamic friction between the body and the plane is 0.5. The body slides down the plane and attains a velocity of 20 m/s. The distance travelled (in meter) by the body along the plane is ______",
+          "image": "q31.png",
+          "answer": "56,59",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Friction"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a simply supported beam of length, $50h$, with a rectangular cross-section of depth, $h$, and width, $2h$. The beam carries a vertical point load, $P$, at its mid-point. The ratio of the maximum shear stress to the maximum bending stress in the beam is",
+          "options": {
+            "A": "0.02",
+            "B": "0.10",
+            "C": "0.05",
+            "D": "0.01"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Mechanics of Materials",
+          "topic": "Stresses in Beams"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "The damping ratio of a single degree of freedom spring-mass-damper system with mass of 1 kg, stiffness 100 N/m and viscous damping coefficient of 25 N.s/m is ______",
+          "answer": "1.24,1.26",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Damped Vibration"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "An annular disc has a mass $m$, inner radius $R$ and outer radius $2R$. The disc rolls on a flat surface without slipping. If the velocity of the center of mass is $v$, the kinetic energy of the disc is",
+          "options": {
+            "A": "$\\frac{9}{16}mv^2$",
+            "B": "$\\frac{11}{16}mv^2$",
+            "C": "$\\frac{13}{16}mv^2$",
+            "D": "$\\frac{15}{16}mv^2$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mechanics",
+          "topic": "Rolling Motion"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "A force P is applied at a distance x from the end of the beam as shown in the figure. What would be the value of x so that the displacement at ‘A’ is equal to zero?",
+          "image": "q35.png",
+          "options": {
+            "A": "0.5L",
+            "B": "0.25L",
+            "C": "0.33L",
+            "D": "0.66L"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Mechanics of Materials",
+          "topic": "Deflection of Beams"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a rotating disk cam and a translating roller follower with zero offset. Which one of the following pitch curves, parameterized by $t$, lying in the interval 0 to $2\\pi$, is associated with the maximum translation of the follower during one full rotation of the cam rotating about the center at $(x, y) = (0, 0)$ ?",
+          "options": {
+            "A": "$x(t) = \\cos t,\\ y(t) = \\sin t$",
+            "B": "$x(t) = \\cos t,\\ y(t) = 2\\sin t$",
+            "C": "$x(t) = \\frac{1}{2} + \\cos t,\\ y(t) = 2\\sin t$",
+            "D": "$x(t) = \\frac{1}{2} + \\cos t,\\ y(t) = \\sin t$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Cams"
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "A four-wheel vehicle of mass 1000 kg moves uniformly in a straight line with the wheels revolving at 10 rad/s. The wheels are identical, each with a radius of 0.2 m. Then a constant braking torque is applied to all the wheels and the vehicle experiences a uniform deceleration. For the vehicle to stop in 10 s, the braking torque (in N.m) on each wheel is ______",
+          "answer": "9,11",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Dynamics"
+        },
+        {
+          "number": 38,
+          "type": "NUMERIC",
+          "text": "A slider-crank mechanism with crank radius 60 mm and connecting rod length 240 mm is shown in figure. The crank is rotating with a uniform angular speed of 10 rad/s, counter clockwise. For the given configuration, the speed (in m/s) of the slider is ______",
+          "image": "q38.png",
+          "answer": "0.54,0.68",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Slider-Crank Mechanism"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "Consider an objective function $Z(x_1, x_2) = 3x_1 + 9x_2$ and the constraints\n\n$x_1 + x_2 \\leq 8,$\n$x_1 + 2x_2 \\leq 4,$\n$x_1 \\geq 0, x_2 \\geq 0.$\n\nThe maximum value of the objective function is ______",
+          "answer": "17,19",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "Linear Programming"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "A mass-spring-dashpot system with mass $m$ = 10 kg, spring constant $k$ = 6250 N/m is excited by a harmonic excitation of $10\\cos(25t)$ N. At the steady state, the vibration amplitude of the mass is 40 mm. The damping coefficient ($c$, in N.s/m) of the dashpot is ______",
+          "image": "q40.png",
+          "answer": "9,11",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Forced Vibration"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "A certain amount of an ideal gas is initially at a pressure $p_1$ and temperature $T_1$. First, it undergoes a constant pressure process 1-2 such that $T_2 = 3T_1/4$. Then, it undergoes a constant volume process 2-3 such that $T_3 = T_1/2$. The ratio of the final volume to the initial volume of the ideal gas is",
+          "options": {
+            "A": "0.25",
+            "B": "0.75",
+            "C": "1.0",
+            "D": "1.5"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Ideal Gas Processes"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "An amount of 100 kW of heat is transferred through a wall in steady state. One side of the wall is maintained at 127°C and the other side at 27°C. The entropy generated (in W/K) due to the heat transfer through the wall is ______",
+          "answer": "80,85",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Entropy Generation"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "A siphon is used to drain water from a large tank as shown in the figure below. Assume that the level of water is maintained constant. Ignore frictional effect due to viscosity and losses at entry and exit. At the exit of the siphon, the velocity of water is",
+          "image": "q43.png",
+          "options": {
+            "A": "$\\sqrt{2g(\\mathrm{Z}_\\mathrm{Q} - \\mathrm{Z}_\\mathrm{R})}$",
+            "B": "$\\sqrt{2g(\\mathrm{Z}_\\mathrm{P} - \\mathrm{Z}_\\mathrm{R})}$",
+            "C": "$\\sqrt{2g(\\mathrm{Z}_\\mathrm{O} - \\mathrm{Z}_\\mathrm{R})}$",
+            "D": "$\\sqrt{2g\\mathrm{Z}_\\mathrm{Q}}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Fluid Mechanics",
+          "topic": "Bernoulli Equation"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "Heat transfer through a composite wall is shown in figure. Both the sections of the wall have equal thickness ($l$). The conductivity of one section is $k$ and that of the other is $2k$. The left face of the wall is at 600 K and the right face is at 300 K.\n\nThe interface temperature $T_i$ (in K) of the composite wall is ______",
+          "image": "q44.png",
+          "answer": "399,401",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Conduction"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "A fluid of dynamic viscosity $2 \\times 10^{-5}$ kg/m.s and density 1 kg/m$^3$ flows with an average velocity of 1 m/s through a long duct of rectangular (25 mm × 15 mm) cross-section. Assuming laminar flow, the pressure drop (in Pa) in the fully developed region per meter length of the duct is ______",
+          "answer": "1.7,2.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Laminar Flow"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "At the inlet of an axial impulse turbine rotor, the blade linear speed is 25 m/s, the magnitude of absolute velocity is 100 m/s and the angle between them is 25°. The relative velocity and the axial component of velocity remain the same between the inlet and outlet of the blades. The blade inlet and outlet velocity triangles are shown in the figure. Assuming no losses, the specific work (in J/kg) is ______",
+          "image": "q46.png",
+          "answer": "3250,3300",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Turbomachinery"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "A solid sphere of radius $r_1$ = 20 mm is placed concentrically inside a hollow sphere of radius $r_2$ = 30 mm as shown in the figure.\n\nThe view factor $F_{21}$ for radiation heat transfer is",
+          "image": "q47.png",
+          "options": {
+            "A": "$\\frac{2}{3}$",
+            "B": "$\\frac{4}{9}$",
+            "C": "$\\frac{8}{27}$",
+            "D": "$\\frac{9}{4}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Heat Transfer",
+          "topic": "Radiation View Factor"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "A double-pipe counter-flow heat exchanger transfers heat between two water streams. Tube side water at 19 liter/s is heated from 10°C to 38°C. Shell side water at 25 liter/s is entering at 46°C. Assume constant properties of water; density is 1000 kg/m$^3$ and specific heat is 4186 J/kg.K. The LMTD (in °C) is ______",
+          "answer": "10.8,11.2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Heat Exchangers"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "A diesel engine has a compression ratio of 17 and cut-off takes place at 10% of the stroke. Assuming ratio of specific heats ($\\gamma$) as 1.4, the air-standard efficiency (in percent) is ______",
+          "answer": "58,62",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Diesel Cycle"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the given project network, where numbers along various activities represent the normal time. The free float on activity 4-6 and the project duration, respectively, are",
+          "image": "q50.png",
+          "options": {
+            "A": "2, 13",
+            "B": "0, 13",
+            "C": "$-2$, 13",
+            "D": "2, 12"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Industrial Engineering",
+          "topic": "PERT and CPM"
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "A manufacturer can produce 12000 bearings per day. The manufacturer received an order of 8000 bearings per day from a customer. The cost of holding a bearing in stock is Rs. 0.20 per month. Setup cost per production run is Rs. 500. Assuming 300 working days in a year, the frequency of production run should be",
+          "options": {
+            "A": "4.5 days",
+            "B": "4.5 months",
+            "C": "6.8 days",
+            "D": "6.8 months"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Industrial Engineering",
+          "topic": "Inventory Control"
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "A cylindrical blind riser with diameter $d$ and height $h$, is placed on the top of the mold cavity of a closed type sand mold as shown in the figure. If the riser is of constant volume, then the rate of solidification in the riser is the least when the ratio $h:d$ is",
+          "image": "q52.png",
+          "options": {
+            "A": "1:2",
+            "B": "2:1",
+            "C": "1:4",
+            "D": "4:1"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Riser Design"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "The diameter of a recessed ring was measured by using two spherical balls of diameter $\\mathrm{d}_2$=60 mm and $\\mathrm{d}_1$=40 mm as shown in the figure.\n\nThe distance $\\mathrm{H}_2$=35.55 mm and $\\mathrm{H}_1$=20.55 mm. The diameter (D, in mm) of the ring gauge is ______",
+          "image": "q53.png",
+          "answer": "92,94",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metrology"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "Which pair of following statements is correct for orthogonal cutting using a single-point cutting tool?\n\nP. Reduction in friction angle increases cutting force\nQ. Reduction in friction angle decreases cutting force\nR. Reduction in friction angle increases chip thickness\nS. Reduction in friction angle decreases chip thickness",
+          "options": {
+            "A": "P and R",
+            "B": "P and S",
+            "C": "Q and R",
+            "D": "Q and S"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metal Cutting"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "For spot welding of two steel sheets (base metal) each of 3 mm thickness, welding current of 10000 A is applied for 0.2 s. The heat dissipated to the base metal is 1000 J. Assuming that the heat required for melting 1 mm$^3$ volume of steel is 20 J and interfacial contact resistance between sheets is 0.0002 $\\Omega$, the volume (in mm$^3$) of weld nugget is ______",
+          "answer": "140,160",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Welding"
+        }
+      ]
+    }
+  ]
+}

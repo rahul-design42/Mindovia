@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "1.0",
+  "id": "upsc-mains-essay-2013",
+  "exam": "UPSC",
+  "branch": "MAINS-ESSAY",
+  "year": 2013,
+  "set": null,
+  "title": "UPSC Civil Services Main Examination 2013, Essay",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 250,
+  "totalQuestions": 4,
+  "source": {
+    "site": "https://vajiramandravi.com/upsc-previous-year-papers/",
+    "file": "UPSC_Essay_Question_Paper_2013_435d19bff1.pdf",
+    "answerKey": "none"
+  },
+  "sections": [
+    {
+      "title": "Essay",
+      "instruction": "Write an essay on any one of the following topics in not more than 2500 words.",
+      "attempt": 1,
+      "questions": [
+        {
+          "number": 1,
+          "type": "DESCRIPTIVE",
+          "text": "Be the change you want to see in others — Gandhiji.",
+          "options": {},
+          "answer": null,
+          "marks": 250,
+          "negativeMarks": 0,
+          "wordLimit": 2500,
+          "subject": "Essay",
+          "topic": "Being the change"
+        },
+        {
+          "number": 2,
+          "type": "DESCRIPTIVE",
+          "text": "Is the Colonial mentality hindering India’s success?",
+          "options": {},
+          "answer": null,
+          "marks": 250,
+          "negativeMarks": 0,
+          "wordLimit": 2500,
+          "subject": "Essay",
+          "topic": "Colonial mentality"
+        },
+        {
+          "number": 3,
+          "type": "DESCRIPTIVE",
+          "text": "GDP (Gross Domestic Product) along with GDH (Gross Domestic Happiness) would be the right indices for judging the well-being of a country.",
+          "options": {},
+          "answer": null,
+          "marks": 250,
+          "negativeMarks": 0,
+          "wordLimit": 2500,
+          "subject": "Essay",
+          "topic": "GDP and happiness"
+        },
+        {
+          "number": 4,
+          "type": "DESCRIPTIVE",
+          "text": "Science and Technology is the panacea for the growth and security of the nation.",
+          "options": {},
+          "answer": null,
+          "marks": 250,
+          "negativeMarks": 0,
+          "wordLimit": 2500,
+          "subject": "Essay",
+          "topic": "Science and technology"
+        }
+      ]
+    }
+  ]
+}

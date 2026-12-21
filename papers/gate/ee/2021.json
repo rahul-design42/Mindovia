@@ -1,0 +1,912 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ee-2021",
+  "exam": "GATE",
+  "branch": "EE",
+  "year": 2021,
+  "set": null,
+  "title": "GATE 2021 Electrical Engineering",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2026.iitg.ac.in",
+    "file": "EE2021.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "The people ______ were at the demonstration were from all sections of society.",
+          "options": {
+            "A": "whose",
+            "B": "which",
+            "C": "who",
+            "D": "whom"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Grammar"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "A transparent square sheet shown above is folded along the dotted line. The folded sheet will look like ______.",
+          "image": "ga-q2.png",
+          "optionImages": {
+            "A": "ga-q2-a.png",
+            "B": "ga-q2-b.png",
+            "C": "ga-q2-c.png",
+            "D": "ga-q2-d.png"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Paper Folding"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "For a regular polygon having 10 sides, the interior angle between the sides of the polygon, in degrees, is:",
+          "options": {
+            "A": "396",
+            "B": "324",
+            "C": "216",
+            "D": "144"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Geometry"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following numbers is exactly divisible by $\\left(11^{13}+1\\right)$?",
+          "options": {
+            "A": "$11^{26}+1$",
+            "B": "$11^{33}+1$",
+            "C": "$11^{39}-1$",
+            "D": "$11^{52}-1$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Divisibility"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Oasis is to sand as island is to ______\n\nWhich one of the following options maintains a similar logical relation in the above sentence?",
+          "options": {
+            "A": "Stone",
+            "B": "Land",
+            "C": "Water",
+            "D": "Mountain"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Verbal Analogy"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "The importance of sleep is often overlooked by students when they are preparing for exams. Research has consistently shown that sleep deprivation greatly reduces the ability to recall the material learnt. Hence, cutting down on sleep to study longer hours can be counterproductive.\n\nWhich one of the following statements is the CORRECT inference from the above passage?",
+          "options": {
+            "A": "Sleeping well alone is enough to prepare for an exam. Studying has lesser benefit.",
+            "B": "Students are efficient and are not wrong in thinking that sleep is a waste of time.",
+            "C": "If a student is extremely well prepared for an exam, he needs little or no sleep.",
+            "D": "To do well in an exam, adequate sleep must be part of the preparation."
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Inference"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "In the figure shown above, each inside square is formed by joining the midpoints of the sides of the next larger square. The area of the smallest square (shaded) as shown, in cm$^2$ is:",
+          "image": "ga-q7.png",
+          "options": {
+            "A": "12.50",
+            "B": "6.25",
+            "C": "3.125",
+            "D": "1.5625"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Geometry"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $X$ be a continuous random variable denoting the temperature measured. The range of temperature is [0, 100] degree Celsius and let the probability density function of $X$ be $f(x) = 0.01$ for $0 \\le X \\le 100$.\n\nThe mean of $X$ is ______",
+          "options": {
+            "A": "2.5",
+            "B": "5.0",
+            "C": "25.0",
+            "D": "50.0"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "The number of students passing or failing in an exam for a particular subject are presented in the bar chart above. Students who pass the exam cannot appear for the exam again. Students who fail the exam in the first attempt must appear for the exam in the following year. Students always pass the exam in their second attempt.\n\nThe number of students who took the exam for the first time in the year 2 and the year 3 respectively, are ______.",
+          "image": "ga-q9.png",
+          "options": {
+            "A": "65 and 53",
+            "B": "60 and 50",
+            "C": "55 and 53",
+            "D": "55 and 48"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Data Interpretation"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Seven cars P, Q, R, S, T, U and V are parked in a row not necessarily in that order. The cars T and U should be parked next to each other. The cars S and V also should be parked next to each other, whereas P and Q cannot be parked next to each other. Q and S must be parked next to each other. R is parked to the immediate right of V. T is parked to the left of U.\n\nBased on the above statements, the only INCORRECT option given below is:",
+          "options": {
+            "A": "There are two cars parked in between Q and V.",
+            "B": "Q and R are not parked together.",
+            "C": "V is the only car parked in between S and R.",
+            "D": "Car P is parked at the extreme end."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Seating Arrangement"
+        }
+      ]
+    },
+    {
+      "title": "Electrical Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $p$ and $q$ be real numbers such that $p^2+q^2=1$. The eigenvalues of the matrix $\\begin{bmatrix}p & q \\\\ q & -p\\end{bmatrix}$ are",
+          "options": {
+            "A": "1 and 1",
+            "B": "1 and -1",
+            "C": "$j$ and $-j$",
+            "D": "$pq$ and $-pq$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $p(z)=z^3+(1+j)z^2+(2+j)z+3$, where $z$ is a complex number. Which one of the following is true?",
+          "options": {
+            "A": "$\\text{conjugate}\\{p(z)\\}=p(\\text{conjugate}\\{z\\})$ for all $z$",
+            "B": "The sum of the roots of $p(z)=0$ is a real number",
+            "C": "The complex roots of the equation $p(z)=0$ come in conjugate pairs",
+            "D": "All the roots cannot be real"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Polynomials"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $f(x)$ be a real-valued function such that $f'(x_0)=0$ for some $x_0\\in(0,1)$, and $f''(x)>0$ for all $x\\in(0,1)$. Then $f(x)$ has",
+          "options": {
+            "A": "no local minimum in (0, 1)",
+            "B": "one local maximum in (0, 1)",
+            "C": "exactly one local minimum in (0, 1)",
+            "D": "two distinct local minima in (0, 1)"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "For the network shown, the equivalent Thevenin voltage and Thevenin impedance as seen across terminals ‘ab’ is",
+          "image": "q4.png",
+          "options": {
+            "A": "10 V in series with 12 Ω",
+            "B": "65 V in series with 15 Ω",
+            "C": "50 V in series with 2 Ω",
+            "D": "35 V in series with 2 Ω"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "Thevenin Equivalent"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following vector functions represents a magnetic field $\\vec{\\mathrm{B}}$? ($\\hat{\\mathrm{x}}$, $\\hat{\\mathrm{y}}$, and $\\hat{\\mathrm{z}}$ are unit vectors along x-axis, y-axis, and z-axis, respectively)",
+          "options": {
+            "A": "$10x\\hat{\\mathrm{x}}+20y\\hat{\\mathrm{y}}-30z\\hat{\\mathrm{z}}$",
+            "B": "$10y\\hat{\\mathrm{x}}+20x\\hat{\\mathrm{y}}-10z\\hat{\\mathrm{z}}$",
+            "C": "$10z\\hat{\\mathrm{x}}+20y\\hat{\\mathrm{y}}-30x\\hat{\\mathrm{z}}$",
+            "D": "$10x\\hat{\\mathrm{x}}-30z\\hat{\\mathrm{y}}+20y\\hat{\\mathrm{z}}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetic Fields",
+          "topic": "Magnetic Field"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "If the input $x(t)$ and output $y(t)$ of a system are related as $y(t)=\\max(0,x(t))$, then the system is",
+          "options": {
+            "A": "linear and time-variant",
+            "B": "linear and time-invariant",
+            "C": "non-linear and time-variant",
+            "D": "non-linear and time-invariant"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Signals and Systems",
+          "topic": "System Properties"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Two discrete-time linear time-invariant systems with impulse responses $h_1[n]=\\delta[n-1]+\\delta[n+1]$ and $h_2[n]=\\delta[n]+\\delta[n-1]$ are connected in cascade, where $\\delta[n]$ is the Kronecker delta. The impulse response of the cascaded system is",
+          "options": {
+            "A": "$\\delta[n-2]+\\delta[n+1]$",
+            "B": "$\\delta[n-1]\\delta[n]+\\delta[n+1]\\delta[n-1]$",
+            "C": "$\\delta[n-2]+\\delta[n-1]+\\delta[n]+\\delta[n+1]$",
+            "D": "$\\delta[n]\\delta[n-1]+\\delta[n-2]\\delta[n+1]$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Signals and Systems",
+          "topic": "Impulse Response"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the table given:\n\n$$\\begin{array}{|l|l|l|}\\hline \\text{Constructional} & \\text{Machine type} & \\text{Mitigation} \\\\ \\text{feature} & & \\\\ \\hline \\text{(P) Damper bars} & \\text{(S) Induction} & \\text{(X) Hunting} \\\\ & \\text{motor} & \\\\ \\hline \\text{(Q) Skewed} & \\text{(T) Transformer} & \\text{(Y) Magnetic} \\\\ \\text{rotor slots} & & \\text{locking} \\\\ \\hline \\text{(R) Compensating} & \\text{(U) Synchronous} & \\text{(Z) Armature} \\\\ \\text{winding} & \\text{machine} & \\text{reaction} \\\\ \\hline & \\text{(V) DC machine} & \\\\ \\hline\\end{array}$$\n\nThe correct combination that relates the constructional feature, machine type and mitigation is",
+          "options": {
+            "A": "P-V-X, Q-U-Z, R-T-Y",
+            "B": "P-U-X, Q-S-Y, R-V-Z",
+            "C": "P-T-Y, Q-V-Z, R-S-X",
+            "D": "P-U-X, Q-V-Y, R-T-Z"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical Machines",
+          "topic": "Machine Construction"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a power system consisting of $N$ number of buses. Buses in this power system are categorized into slack bus, PV buses and PQ buses for load flow study. The number of PQ buses is $N_L$. The balanced Newton-Raphson method is used to carry out load flow study in polar form. $H$, $S$, $M$, and $R$ are sub-matrices of the Jacobian matrix $J$ as shown below:\n\n$\\begin{bmatrix}\\Delta P \\\\ \\Delta Q\\end{bmatrix}=J\\begin{bmatrix}\\Delta\\delta \\\\ \\Delta V\\end{bmatrix}$, where $J=\\begin{bmatrix}H & S \\\\ M & R\\end{bmatrix}$\n\nThe dimension of the sub-matrix $M$ is",
+          "options": {
+            "A": "$N_L\\times(N-1)$",
+            "B": "$(N-1)\\times(N-1-N_L)$",
+            "C": "$N_L\\times(N-1+N_L)$",
+            "D": "$(N-1)\\times(N-1+N_L)$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Systems",
+          "topic": "Load Flow"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Two generators have cost functions $F_1$ and $F_2$. Their incremental-cost characteristics are\n\n$$\\frac{dF_1}{dP_1}=40+0.2P_1$$\n\n$$\\frac{dF_2}{dP_2}=32+0.4P_2$$\n\nThey need to deliver a combined load of 260 MW. Ignoring the network losses, for economic operation, the generations $P_1$ and $P_2$ (in MW) are",
+          "options": {
+            "A": "$P_1=P_2=130$",
+            "B": "$P_1=160,\\ P_2=100$",
+            "C": "$P_1=140,\\ P_2=120$",
+            "D": "$P_1=120,\\ P_2=140$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Systems",
+          "topic": "Economic Dispatch"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "For the closed-loop system shown, the transfer function $\\frac{\\mathrm{E(s)}}{\\mathrm{R(s)}}$ is",
+          "image": "q11.png",
+          "options": {
+            "A": "$\\frac{\\mathrm{G}}{1+\\mathrm{GH}}$",
+            "B": "$\\frac{\\mathrm{GH}}{1+\\mathrm{GH}}$",
+            "C": "$\\frac{1}{1+\\mathrm{GH}}$",
+            "D": "$\\frac{1}{1+\\mathrm{G}}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Block Diagrams"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "Inductance is measured by",
+          "options": {
+            "A": "Schering bridge",
+            "B": "Maxwell bridge",
+            "C": "Kelvin bridge",
+            "D": "Wien bridge"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Bridges"
+        },
+        {
+          "number": 13,
+          "type": "NUMERIC",
+          "text": "Suppose the circles $x^2+y^2=1$ and $(x-1)^2+(y-1)^2=r^2$ intersect each other orthogonally at the point $(u,v)$. Then $u+v=$ ______.",
+          "answer": "1",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Coordinate Geometry"
+        },
+        {
+          "number": 14,
+          "type": "NUMERIC",
+          "text": "In the given circuit, the value of capacitor C that makes current $\\mathrm{I}=0$ is ______ µF.",
+          "image": "q14.png",
+          "answer": "20.00",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "AC Circuits"
+        },
+        {
+          "number": 15,
+          "type": "NUMERIC",
+          "text": "Two single-core power cables have total conductor resistances of 0.7 Ω and 0.5 Ω, respectively, and their insulation resistances (between core and sheath) are 600 MΩ and 900 MΩ, respectively. When the two cables are joined in series, the ratio of insulation resistance to conductor resistance is ______ $\\times 10^6$.",
+          "answer": "300",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Cables"
+        },
+        {
+          "number": 16,
+          "type": "NUMERIC",
+          "text": "In the given circuit, for voltage $\\mathrm{V_y}$ to be zero, the value of β should be ______. (Round off to 2 decimal places).",
+          "image": "q16.png",
+          "answer": "-3.30,-3.20",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Dependent Sources"
+        },
+        {
+          "number": 17,
+          "type": "NUMERIC",
+          "text": "A 1 $\\mu$C point charge is held at the origin of a cartesian coordinate system. If a second point charge of 10 $\\mu$C is moved from (0, 10, 0) to (5, 5, 5) and subsequently to (5, 0, 0), then the total work done is ______ mJ. (Round off to 2 decimal places).\n\nTake $\\frac{1}{4\\pi\\varepsilon_o}=9\\times10^9$ in SI units. All coordinates are in meters.",
+          "answer": "8.90,9.10",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electromagnetic Fields",
+          "topic": "Electrostatic Work"
+        },
+        {
+          "number": 18,
+          "type": "NUMERIC",
+          "text": "The power input to a 500 V, 50 Hz, 6-pole, 3-phase induction motor running at 975 RPM is 40 kW. The total stator losses are 1 kW. If the total friction and windage losses are 2.025 kW, then the efficiency is ______%.",
+          "answer": "89.50,90.50",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Induction Motor"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "An alternator with internal voltage of $1\\angle\\delta_1$ p.u and synchronous reactance of 0.4 p.u is connected by a transmission line of reactance 0.1 p.u to a synchronous motor having synchronous reactance 0.35 p.u and internal voltage of $0.85\\angle\\delta_2$ p.u. If the real power supplied by the alternator is 0.866 p.u, then $\\left(\\delta_1-\\delta_2\\right)$ is ______ degrees. (Round off to 2 decimal places.)\n\n(Machines are of non-salient type. Neglect resistances.)",
+          "answer": "59.00,61.00",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Power Angle"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "The Bode magnitude plot for the transfer function $\\frac{\\mathrm{V_o(s)}}{\\mathrm{V_i(s)}}$ of the circuit is as shown. The value of R is ______ Ω. (Round off to 2 decimal places.)",
+          "image": "q20.png",
+          "answer": "0.09,0.11",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Bode Plot",
+          "note": "In the printed figure the last label of the frequency axis is cut off: only \"1\" is visible."
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "A signal generator having a source resistance of 50 Ω is set to generate a 1 kHz sinewave. Open circuit terminal voltage is 10 V peak-to-peak. Connecting a capacitor across the terminals reduces the voltage to 8 V peak-to-peak. The value of this capacitor is ______ $\\mu$F. (Round off to 2 decimal places.)",
+          "answer": "2.30,2.50",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Source Loading"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "A 16-bit synchronous binary up-counter is clocked with a frequency $f_{\\mathrm{CLK}}$. The two most significant bits are OR-ed together to form an output Y. Measurements show that Y is periodic, and the duration for which Y remains high in each period is 24 ms. The clock frequency $f_{\\mathrm{CLK}}$ is ______ MHz.\n\n(Round off to 2 decimal places.)",
+          "answer": "2.00,2.10",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Counters"
+        },
+        {
+          "number": 23,
+          "type": "NUMERIC",
+          "text": "In the BJT circuit shown, beta of the PNP transistor is 100. Assume $V_{\\mathrm{BE}}=-0.7$ V. The voltage across $\\mathrm{R_C}$ will be 5 V when $\\mathrm{R_2}$ is ______ kΩ.\n\n(Round off to 2 decimal places.)",
+          "image": "q23.png",
+          "answer": "16.70,17.70",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Analog and Digital Electronics",
+          "topic": "BJT Biasing"
+        },
+        {
+          "number": 24,
+          "type": "NUMERIC",
+          "text": "In the circuit shown, the input $\\mathrm{V_i}$ is a sinusoidal AC voltage having an RMS value of $230\\ \\mathrm{V}\\pm 20\\%$. The worst-case peak-inverse voltage seen across any diode is ______ V. (Round off to 2 decimal places.)",
+          "image": "q24.png",
+          "answer": "389,391",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Diode Rectifiers"
+        },
+        {
+          "number": 25,
+          "type": "NUMERIC",
+          "text": "In the circuit shown, a 5 V Zener diode is used to regulate the voltage across load $\\mathrm{R_0}$. The input is an unregulated DC voltage with a minimum value of 6 V and a maximum value of 8 V. The value of $\\mathrm{R_S}$ is 6 Ω. The Zener diode has a maximum rated power dissipation of 2.5 W. Assuming the Zener diode to be ideal, the minimum value of $\\mathrm{R_0}$ is ______ Ω.",
+          "image": "q25.png",
+          "answer": "29.00,31.00",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Zener Regulator"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "In the open interval $(0,1)$, the polynomial $p(x)=x^4-4x^3+2$ has",
+          "options": {
+            "A": "two real roots",
+            "B": "one real root",
+            "C": "three real roots",
+            "D": "no real roots"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Roots of Polynomials"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "Suppose the probability that a coin toss shows “head” is $p$, where $0<p<1$. The coin is tossed repeatedly until the first “head” appears. The expected number of tosses required is",
+          "options": {
+            "A": "$p/(1-p)$",
+            "B": "$(1-p)/p$",
+            "C": "$1/p$",
+            "D": "$1/p^2$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Expected Value"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $(-1-j)$, $(3-j)$, $(3+j)$ and $(-1+j)$ be the vertices of a rectangle $C$ in the complex plane. Assuming that $C$ is traversed in counter-clockwise direction, the value of the contour integral $\\oint_C\\frac{dz}{z^2(z-4)}$ is",
+          "options": {
+            "A": "$j\\pi/2$",
+            "B": "0",
+            "C": "$-j\\pi/8$",
+            "D": "$j\\pi/16$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Contour Integration"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit, switch ‘S’ is in the closed position for a very long time. If the switch is opened at time $\\mathrm{t}=0$, then $\\mathrm{i_L(t)}$ in amperes, for $\\mathrm{t}\\ge 0$ is",
+          "image": "q29.png",
+          "options": {
+            "A": "$8e^{-10\\mathrm{t}}$",
+            "B": "10",
+            "C": "$8+2e^{-10\\mathrm{t}}$",
+            "D": "$10(1-e^{-2\\mathrm{t}})$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electric Circuits",
+          "topic": "Transients"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "The input impedance, $Z_{in}(s)$, for the network shown is",
+          "image": "q30.png",
+          "options": {
+            "A": "$\\frac{23s^2+46s+20}{4s+5}$",
+            "B": "$6s+4$",
+            "C": "$7s+4$",
+            "D": "$\\frac{25s^2+46s+20}{4s+5}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electric Circuits",
+          "topic": "Coupled Circuits"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "The causal signal with z-transform $z^2(z-a)^{-2}$ is\n\n($u[n]$ is the unit step signal)",
+          "options": {
+            "A": "$a^{2n}u[n]$",
+            "B": "$(n+1)a^n u[n]$",
+            "C": "$n^{-1}a^n u[n]$",
+            "D": "$n^2a^n u[n]$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "Z-Transform"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $f(t)$ be an even function, i.e. $f(-t)=f(t)$ for all $t$. Let the Fourier transform of $f(t)$ be defined as $F(\\omega)=\\int\\limits_{-\\infty}^{\\infty}f(t)e^{-j\\omega t}dt$. Suppose $\\frac{dF(\\omega)}{d\\omega}=-\\omega F(\\omega)$ for all $\\omega$, and $F(0)=1$. Then",
+          "options": {
+            "A": "$f(0)<1$",
+            "B": "$f(0)>1$",
+            "C": "$f(0)=1$",
+            "D": "$f(0)=0$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "Fourier Transform"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "In a single-phase transformer, the total iron loss is 2500 W at nominal voltage of 440 V and frequency 50 Hz. The total iron loss is 850 W at 220 V and 25 Hz. Then, at nominal voltage and frequency, the hysteresis loss and eddy current loss respectively are",
+          "options": {
+            "A": "1600 W and 900 W",
+            "B": "900 W and 1600 W",
+            "C": "250 W and 600 W",
+            "D": "600 W and 250 W"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical Machines",
+          "topic": "Transformer Losses"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "In the figure shown, self-impedances of the two transmission lines are 1.5j p.u each, and $\\mathrm{Z_m}$ = 0.5j p.u is the mutual impedance. Bus voltages shown in the figure are in p.u. Given that $\\delta>0$, the maximum steady-state real power that can be transferred in p.u from Bus-1 to Bus-2 is",
+          "image": "q34.png",
+          "options": {
+            "A": "$|\\mathrm{E}||\\mathrm{V}|$",
+            "B": "$\\frac{|\\mathrm{E}||\\mathrm{V}|}{2}$",
+            "C": "$2|\\mathrm{E}||\\mathrm{V}|$",
+            "D": "$\\frac{3|\\mathrm{E}||\\mathrm{V}|}{2}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Systems",
+          "topic": "Power Transfer"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "A 3-Bus network is shown. Consider generators as ideal voltage sources. If rows 1, 2 and 3 of the $\\mathrm{Y_{Bus}}$ matrix correspond to Bus 1, 2 and 3, respectively, then $\\mathrm{Y_{Bus}}$ of the network is",
+          "image": "q35.png",
+          "options": {
+            "A": "$\\begin{bmatrix}-4\\mathrm{j} & \\mathrm{j} & \\mathrm{j} \\\\ \\mathrm{j} & -4\\mathrm{j} & \\mathrm{j} \\\\ \\mathrm{j} & \\mathrm{j} & -4\\mathrm{j}\\end{bmatrix}$",
+            "B": "$\\begin{bmatrix}-4\\mathrm{j} & 2\\mathrm{j} & 2\\mathrm{j} \\\\ 2\\mathrm{j} & -4\\mathrm{j} & 2\\mathrm{j} \\\\ 2\\mathrm{j} & 2\\mathrm{j} & -4\\mathrm{j}\\end{bmatrix}$",
+            "C": "$\\begin{bmatrix}-\\frac{3}{4}\\mathrm{j} & \\frac{1}{4}\\mathrm{j} & \\frac{1}{4}\\mathrm{j} \\\\ \\frac{1}{4}\\mathrm{j} & -\\frac{3}{4}\\mathrm{j} & \\frac{1}{4}\\mathrm{j} \\\\ \\frac{1}{4}\\mathrm{j} & \\frac{1}{4}\\mathrm{j} & -\\frac{3}{4}\\mathrm{j}\\end{bmatrix}$",
+            "D": "$\\begin{bmatrix}-\\frac{1}{2}\\mathrm{j} & \\frac{1}{4}\\mathrm{j} & \\frac{1}{4}\\mathrm{j} \\\\ \\frac{1}{4}\\mathrm{j} & -\\frac{1}{2}\\mathrm{j} & \\frac{1}{4}\\mathrm{j} \\\\ \\frac{1}{4}\\mathrm{j} & \\frac{1}{4}\\mathrm{j} & -\\frac{1}{2}\\mathrm{j}\\end{bmatrix}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Systems",
+          "topic": "Bus Admittance Matrix"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "Suppose $I_A$, $I_B$ and $I_C$ are a set of unbalanced current phasors in a three-phase system. The phase-B zero-sequence current $I_{B0}=0.1\\angle0^\\circ$ p.u. If phase-A current $I_A=1.1\\angle0^\\circ$ p.u and phase-C current $I_C=(1\\angle120^\\circ+0.1)$ p.u, then $I_B$ in p.u is",
+          "options": {
+            "A": "$1\\angle240^\\circ-0.1\\angle0^\\circ$",
+            "B": "$1.1\\angle240^\\circ-0.1\\angle0^\\circ$",
+            "C": "$1.1\\angle-120^\\circ+0.1\\angle0^\\circ$",
+            "D": "$1\\angle-120^\\circ+0.1\\angle0^\\circ$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Systems",
+          "topic": "Symmetrical Components"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "A counter is constructed with three D flip-flops. The input-output pairs are named ($\\mathrm{D_0}$, $\\mathrm{Q_0}$), ($\\mathrm{D_1}$, $\\mathrm{Q_1}$), and ($\\mathrm{D_2}$, $\\mathrm{Q_2}$), where the subscript 0 denotes the least significant bit. The output sequence is desired to be the Gray-code sequence 000, 001, 011, 010, 110, 111, 101, and 100, repeating periodically. Note that the bits are listed in the $\\mathrm{Q_2\\ Q_1\\ Q_0}$ format. The combinational logic expression for $\\mathrm{D_1}$ is",
+          "options": {
+            "A": "$\\mathrm{Q_2Q_1Q_0}$",
+            "B": "$\\mathrm{Q_2Q_0+Q_1\\overline{Q}_0}$",
+            "C": "$\\mathrm{\\overline{Q}_2Q_0+Q_1\\overline{Q}_0}$",
+            "D": "$\\mathrm{Q_2Q_1+\\overline{Q}_2\\overline{Q}_1}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Sequential Circuits"
+        },
+        {
+          "number": 38,
+          "type": "NUMERIC",
+          "text": "Let $\\mathbf{A}$ be a $10\\times10$ matrix such that $\\mathbf{A}^5$ is a null matrix, and let $\\mathbf{I}$ be the $10\\times10$ identity matrix. The determinant of $\\mathbf{A}+\\mathbf{I}$ is ______.",
+          "answer": "1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Determinants"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "A three-phase balanced voltage is applied to the load shown. The phase sequence is RYB. The ratio $\\frac{|\\mathrm{I_B}|}{|\\mathrm{I_R}|}$ is ______.",
+          "image": "q39.png",
+          "answer": "1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Three-Phase Circuits"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "In the given circuit, for maximum power to be delivered to $\\mathrm{R_L}$, its value should be ______ Ω.\n\n(Round off to 2 decimal places.)",
+          "image": "q40.png",
+          "answer": "1.40,1.42",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Maximum Power Transfer"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "One coulomb of point charge moving with a uniform velocity $10\\ \\hat{\\mathrm{x}}$ m/s enters the region $x\\ge0$ having a magnetic flux density $\\vec{B}=(10y\\hat{\\mathrm{x}}+10x\\hat{\\mathrm{y}}+10\\hat{\\mathrm{z}})$ T. The magnitude of force on the charge at $x=0^+$ is ______ N.\n\n($\\hat{\\mathrm{x}}$, $\\hat{\\mathrm{y}}$, and $\\hat{\\mathrm{z}}$ are unit vectors along x-axis, y-axis, and z-axis, respectively.)",
+          "answer": "100",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetic Fields",
+          "topic": "Lorentz Force"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "Consider a large parallel plate capacitor. The gap $d$ between the two plates is filled entirely with a dielectric slab of relative permittivity 5. The plates are initially charged to a potential difference of $V$ volts and then disconnected from the source. If the dielectric slab is pulled out completely, then the ratio of the new electric field $E_2$ in the gap to the original electric field $E_1$ is ______.",
+          "answer": "5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetic Fields",
+          "topic": "Capacitance"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "Consider a continuous-time signal $x(t)$ defined by $x(t)=0$ for $|t|>1$, and $x(t)=1-|t|$ for $|t|\\le1$. Let the Fourier transform of $x(t)$ be defined as $X(\\omega)=\\int\\limits_{-\\infty}^{\\infty}x(t)e^{-j\\omega t}dt$. The maximum magnitude of $X(\\omega)$ is ______.",
+          "answer": "1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Signals and Systems",
+          "topic": "Fourier Transform"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "A belt-driven DC shunt generator running at 300 RPM delivers 100 kW to a 200 V DC grid. It continues to run as a motor when the belt breaks, taking 10 kW from the DC grid. The armature resistance is 0.025 Ω, field resistance is 50 Ω, and brush drop is 2 V. Ignoring armature reaction, the speed of the motor is ______ RPM. (Round off to 2 decimal places.)",
+          "answer": "273.00,277.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "DC Machines"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "An 8-pole, 50 Hz, three-phase, slip-ring induction motor has an effective rotor resistance of 0.08 Ω per phase. Its speed at maximum torque is 650 RPM. The additional resistance per phase that must be inserted in the rotor to achieve maximum torque at start is ______ Ω. (Round off to 2 decimal places.) Neglect magnetizing current and stator leakage impedance. Consider equivalent circuit parameters referred to stator.",
+          "answer": "0.50,0.54",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Induction Motor"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "Consider a closed-loop system as shown. $\\mathrm{G_p(s)}=\\frac{14.4}{\\mathrm{s(1+0.1s)}}$ is the plant transfer function and $\\mathrm{G_c(s)}=1$ is the compensator. For a unit-step input, the output response has damped oscillations. The damped natural frequency is ______ rad/s. (Round off to 2 decimal places.)",
+          "image": "q46.png",
+          "answer": "10.80,11.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Time Response"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "In the given figure, plant $\\mathrm{G_p(s)}=\\frac{2.2}{\\mathrm{(1+0.1s)(1+0.4s)(1+1.2s)}}$ and compensator $\\mathrm{G_c(s)}=\\mathrm{K}\\left(\\frac{\\mathrm{1+T_1s}}{\\mathrm{1+T_2s}}\\right)$. The external disturbance input is D(s). It is desired that when the disturbance is a unit step, the steady-state error should not exceed 0.1 unit. The minimum value of K is ______.\n\n(Round off to 2 decimal places.)",
+          "image": "q47.png",
+          "answer": "9.50,9.60",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Steady-State Error"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "The waveform shown in solid line is obtained by clipping a full-wave rectified sinusoid (shown dashed). The ratio of the RMS value of the full-wave rectified waveform to the RMS value of the clipped waveform is ______.\n\n(Round off to 2 decimal places.)",
+          "image": "q48.png",
+          "answer": "1.20,1.23",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Signals and Systems",
+          "topic": "RMS Value"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "The state space representation of a first-order system is given as\n\n$$\\dot{x}=-x+u$$\n\n$$y=x$$\n\nwhere, $x$ is the state variable, $u$ is the control input and $y$ is the controlled output. Let $u=-\\mathrm{K}x$ be the control law, where K is the controller gain. To place a closed-loop pole at $-2$, the value of K is ______.",
+          "answer": "1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "State Space"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "An air-core radio-frequency transformer as shown has a primary winding and a secondary winding. The mutual inductance M between the windings of the transformer is ______ $\\mu$H.\n\n(Round off to 2 decimal places.)",
+          "image": "q50.png",
+          "answer": "50.00,52.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Mutual Inductance"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "A 100 Hz square wave, switching between 0 V and 5 V, is applied to a CR high-pass filter circuit as shown. The output voltage waveform across the resistor is 6.2 V peak-to-peak. If the resistance R is 820 Ω, then the value C is ______ $\\mu$F.\n\n(Round off to 2 decimal places.)",
+          "image": "q51.png",
+          "answer": "12.30,12.60",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog and Digital Electronics",
+          "topic": "RC Filters"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "A CMOS Schmitt-trigger inverter has a low output level of 0 V and a high output level of 5 V. It has input thresholds of 1.6 V and 2.4 V. The input capacitance and output resistance of the Schmitt-trigger are negligible. The frequency of the oscillator shown is ______ Hz.\n\n(Round off to 2 decimal places.)",
+          "image": "q52.png",
+          "answer": "3150.00,3170.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Schmitt Trigger Oscillator"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "Consider the boost converter shown. Switch Q is operating at 25 kHz with a duty cycle of 0.6. Assume the diode and switch to be ideal. Under steady-state condition, the average resistance $\\mathrm{R_{in}}$ as seen by the source is ______ Ω.\n\n(Round off to 2 decimal places.)",
+          "image": "q53.png",
+          "answer": "1.55,1.65",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Boost Converter"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "Consider the buck-boost converter shown. Switch Q is operating at 25 kHz and 0.75 duty-cycle. Assume diode and switch to be ideal. Under steady-state condition, the average current flowing through the inductor is ______ A.",
+          "image": "q54.png",
+          "answer": "24",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Buck-Boost Converter"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "A single-phase full-bridge inverter fed by a 325 V DC produces a symmetric quasi-square waveform across ‘ab’ as shown. To achieve a modulation index of 0.8, the angle θ expressed in degrees should be ______.\n\n(Round off to 2 decimal places.)\n\n(Modulation index is defined as the ratio of the peak of the fundamental component of $\\mathrm{v_{ab}}$ to the applied DC value.)",
+          "image": "q55.png",
+          "answer": "50.00,52.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Inverters"
+        }
+      ]
+    }
+  ]
+}

@@ -14,6 +14,7 @@ import QuestionRecord from '../modules/exam/models/QuestionRecord';
 import Exam from '../modules/exam/models/Exam';
 import ExamAttempt from '../modules/exam/models/ExamAttempt';
 import { ExamEngine } from '../modules/exam/services/exam-engine.service';
+import { Library } from '../modules/library/library.service';
 import { AttendanceService } from '../services/attendance.service';
 import { FeesService } from '../services/fees.service';
 import { forgetPerson } from '../modules/chat/chat.service';
@@ -54,6 +55,7 @@ export const runPermanentDeletionJob = async () => {
         await Notification.deleteMany({ userId: user._id });
         await Block.deleteMany({ $or: [{ blockerId: user._id }, { blockedUserId: user._id }] });
         await QuestionRecord.deleteMany({ userId: user._id });
+        await Library.forget(user._id);
 
         await EducatorProfile.deleteMany({ userId: user._id });
         // What they wrote and sent in chats, and the homework they handed in, with the files.

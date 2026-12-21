@@ -1,0 +1,933 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ce-2014-set-2",
+  "exam": "GATE",
+  "branch": "CE",
+  "year": 2014,
+  "set": 2,
+  "title": "GATE 2014 Civil Engineering, Set 2",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "CE2014.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most appropriate word from the options given below to complete the following sentence.\n\nA person suffering from Alzheimer’s disease ______ short-term memory loss.",
+          "options": {
+            "A": "experienced",
+            "B": "has experienced",
+            "C": "is experiencing",
+            "D": "experiences"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Verb Forms"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most appropriate word from the options given below to complete the following sentence.\n\n______ is the key to their happiness; they are satisfied with what they have.",
+          "options": {
+            "A": "Contentment",
+            "B": "Ambition",
+            "C": "Perseverance",
+            "D": "Hunger"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following options is the closest in meaning to the sentence below?\n\n“As a woman, I have no country.”",
+          "options": {
+            "A": "Women have no country.",
+            "B": "Women are not citizens of any country.",
+            "C": "Women’s solidarity knows no national boundaries.",
+            "D": "Women of all countries have equal legal rights."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Meaning"
+        },
+        {
+          "number": 4,
+          "type": "NUMERIC",
+          "text": "In any given year, the probability of an earthquake greater than Magnitude 6 occurring in the Garhwal Himalayas is 0.04. The average time between successive occurrences of such earthquakes is ______ years.",
+          "answer": "25",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "The population of a new city is 5 million and is growing at 20% annually. How many years would it take to double at this growth rate?",
+          "options": {
+            "A": "3-4 years",
+            "B": "4-5 years",
+            "C": "5-6 years",
+            "D": "6-7 years"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Growth Rate"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "In a group of four children, Som is younger to Riaz. Shiv is elder to Ansu. Ansu is youngest in the group. Which of the following statements is/are required to find the eldest child in the group?\n\nStatements\n1. Shiv is younger to Riaz.\n2. Shiv is elder to Som.",
+          "options": {
+            "A": "Statement 1by itself determines the eldest child.",
+            "B": "Statement 2 by itself determines the eldest child.",
+            "C": "Statements 1 and 2 are both required to determine the eldest child.",
+            "D": "Statements 1 and 2 are not sufficient to determine the eldest child."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Data Sufficiency",
+          "note": "Option A: “1by” is printed without a space."
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Moving into a world of big data will require us to change our thinking about the merits of exactitude. To apply the conventional mindset of measurement to the digital, connected world of the twenty-first century is to miss a crucial point. As mentioned earlier, the obsession with exactness is an artefact of the information-deprived analog era. When data was sparse, every data point was critical, and thus great care was taken to avoid letting any point bias the analysis.\nFrom “BIG DATA” Viktor Mayer-Schonberger and Kenneth Cukier\n\nThe $\\underline{\\text{main}}$ point of the paragraph is:",
+          "options": {
+            "A": "The twenty-first century is a digital world",
+            "B": "Big data is obsessed with exactness",
+            "C": "Exactitude is not critical in dealing with big data",
+            "D": "Sparse data leads to a bias in the analysis"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "The total exports and revenues from the exports of a country are given in the two pie charts below. The pie chart for exports shows the quantity of each item as a percentage of the total quantity of exports. The pie chart for the revenues shows the percentage of the total revenue generated through export of each item. The total quantity of exports of all the items is 5 lakh tonnes and the total revenues are 250 crore rupees. What is the ratio of the revenue generated through export of Item 1 per kilogram to the revenue generated through export of Item 4 per kilogram?",
+          "image": "ga-q8.png",
+          "options": {
+            "A": "1:2",
+            "B": "2:1",
+            "C": "1:4",
+            "D": "4:1"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Data Interpretation"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "X is 1 km northeast of Y. Y is 1 km southeast of Z. W is 1 km west of Z. P is 1 km south of W. Q is 1 km east of P. What is the distance between X and Q in km?",
+          "options": {
+            "A": "1",
+            "B": "$\\sqrt{2}$",
+            "C": "$\\sqrt{3}$",
+            "D": "2"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Directions"
+        },
+        {
+          "number": 10,
+          "type": "NUMERIC",
+          "text": "10% of the population in a town is $\\text{HIV}^+$. A new diagnostic kit for HIV detection is available; this kit correctly identifies $\\text{HIV}^+$ individuals 95% of the time, and $\\text{HIV}^-$ individuals 89% of the time. A particular patient is tested using this kit and is found to be positive. The probability that the individual is actually positive is ______",
+          "answer": "0.48,0.49",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "General Aptitude",
+          "topic": "Conditional Probability"
+        }
+      ]
+    },
+    {
+      "title": "Civil Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "A fair (unbiased) coin was tossed four times in succession and resulted in the following outcomes: (i) Head, (ii) Head, (iii) Head, (iv) Head. The probability of obtaining a 'Tail' when the coin is tossed again is",
+          "options": {
+            "A": "0",
+            "B": "$\\frac{1}{2}$",
+            "C": "$\\frac{4}{5}$",
+            "D": "$\\frac{1}{5}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 2,
+          "type": "NUMERIC",
+          "text": "The determinant of matrix $\\begin{bmatrix} 0 & 1 & 2 & 3 \\\\ 1 & 0 & 3 & 0 \\\\ 2 & 3 & 0 & 1 \\\\ 3 & 0 & 1 & 2 \\end{bmatrix}$ is ______",
+          "answer": "88",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Determinants"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "$z = \\frac{2 - 3i}{-5 + i}$ can be expressed as",
+          "options": {
+            "A": "$-0.5 - 0.5i$",
+            "B": "$-0.5 + 0.5i$",
+            "C": "$0.5 - 0.5i$",
+            "D": "$0.5 + 0.5i$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Numbers"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "The integrating factor for the differential equation $\\frac{dP}{dt} + k_2 P = k_1 L_o e^{-k_1 t}$ is",
+          "options": {
+            "A": "$e^{-k_1 t}$",
+            "B": "$e^{-k_2 t}$",
+            "C": "$e^{k_1 t}$",
+            "D": "$e^{k_2 t}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "If {x} is a continuous, real valued random variable defined over the interval $(-\\infty, +\\infty)$ and its occurrence is defined by the density function given as: $f(x) = \\frac{1}{\\sqrt{2\\pi} * b} e^{-\\frac{1}{2} \\left( \\frac{x - a}{b} \\right)^2}$ where '$a$' and '$b$' are the statistical attributes of the random variable {$x$}. The value of the integral $\\int_{-\\infty}^{a} \\frac{1}{\\sqrt{2\\pi} * b} e^{-\\frac{1}{2} \\left( \\frac{x - a}{b} \\right)^2} dx$ is",
+          "options": {
+            "A": "1",
+            "B": "0.5",
+            "C": "$\\pi$",
+            "D": "$\\frac{\\pi}{2}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Normal Distribution"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Group I contains representative stress-strain curves as shown in the figure, while Group II gives the list of materials. Match the stress-strain curves with the corresponding materials.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Group I} & \\text{Group II} \\\\ \\hline \\text{P. Curve J} & \\text{1. Cement paste} \\\\ \\hline \\text{Q. Curve K} & \\text{2. Coarse aggregate} \\\\ \\hline \\text{R. Curve L} & \\text{3. Concrete} \\\\ \\hline \\end{array}$$",
+          "image": "q6.png",
+          "options": {
+            "A": "P - 1; Q - 3; R - 2",
+            "B": "P - 2; Q - 3; R - 1",
+            "C": "P - 3; Q - 1; R - 2",
+            "D": "P - 3; Q - 2; R - 1"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Construction Materials and Management",
+          "topic": "Stress-Strain Curves"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "The first moment of area about the axis of bending for a beam cross-section is",
+          "options": {
+            "A": "moment of inertia",
+            "B": "section modulus",
+            "C": "shape factor",
+            "D": "polar moment of inertia"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Section Properties"
+        },
+        {
+          "number": 8,
+          "type": "NUMERIC",
+          "text": "Polar moment of inertia ($I_\\text{p}$), in cm$^4$, of a rectangular section having width, $b$ = 2 cm and depth, $d$ = 6 cm is ______",
+          "answer": "40.00",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Section Properties"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "The target mean strength $f_{cm}$ for concrete mix design obtained from the characteristic strength $f_{ck}$ and standard deviation $\\sigma$, as defined in IS:456-2000, is",
+          "options": {
+            "A": "$f_{ck} + 1.35\\sigma$",
+            "B": "$f_{ck} + 1.45\\sigma$",
+            "C": "$f_{ck} + 1.55\\sigma$",
+            "D": "$f_{ck} + 1.65\\sigma$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Construction Materials and Management",
+          "topic": "Concrete Mix Design"
+        },
+        {
+          "number": 10,
+          "type": "NUMERIC",
+          "text": "The flexural tensile strength of M25 grade of concrete, in N/mm$^2$, as per IS:456-2000 is ______",
+          "answer": "3.5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Flexural Strength"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "The modulus of elasticity, $E = 5000\\sqrt{f_\\text{ck}}$ where $f_\\text{ck}$ is the characteristic compressive strength of concrete, specified in IS:456-2000 is based on",
+          "options": {
+            "A": "tangent modulus",
+            "B": "initial tangent modulus",
+            "C": "secant modulus",
+            "D": "chord modulus"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Modulus of Elasticity"
+        },
+        {
+          "number": 12,
+          "type": "NUMERIC",
+          "text": "The static indeterminacy of the two-span continuous beam with an internal hinge, shown below, is ______",
+          "image": "q12.png",
+          "answer": "0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Static Indeterminacy"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "As per Indian Standard Soil Classification System (IS: 1498 - 1970), an expression for A-line is",
+          "options": {
+            "A": "$I_p = 0.73 (w_L - 20)$",
+            "B": "$I_p = 0.70 (w_L - 20)$",
+            "C": "$I_p = 0.73 (w_L - 10)$",
+            "D": "$I_p = 0.70 (w_L - 10)$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Soil Classification"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "The clay mineral primarily governing the swelling behavior of Black Cotton soil is",
+          "options": {
+            "A": "Halloysite",
+            "B": "Illite",
+            "C": "Kaolinite",
+            "D": "Montmorillonite"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Clay Minerals"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "The contact pressure for a rigid footing resting on clay at the centre and the edges are respectively",
+          "options": {
+            "A": "maximum and zero",
+            "B": "maximum and minimum",
+            "C": "zero and maximum",
+            "D": "minimum and maximum"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Contact Pressure"
+        },
+        {
+          "number": 16,
+          "type": "NUMERIC",
+          "text": "A certain soil has the following properties: $G_s = 2.71$, $n$ = 40% and $w$ = 20%. The degree of saturation of the soil (rounded off to the nearest percent) is ______",
+          "answer": "81.0,81.5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Phase Relations"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "A plane flow has velocity components $u = \\frac{x}{T_1}$, $v = -\\frac{y}{T_2}$ and $w = 0$ along $x$, $y$ and $z$ directions respectively, where $T_1 \\; (\\ne 0)$ and $T_2 \\; (\\ne 0)$ are constants having the dimension of time. The given flow is incompressible if",
+          "options": {
+            "A": "$T_1 = -T_2$",
+            "B": "$T_1 = -\\frac{T_2}{2}$",
+            "C": "$T_1 = \\frac{T_2}{2}$",
+            "D": "$T_1 = T_2$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Continuity Equation"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "Group I lists a few devices while Group II provides information about their uses. Match the devices with their corresponding use.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Group I} & \\text{Group II} \\\\ \\hline \\text{P. Anemometer} & \\text{1. Capillary potential of} \\\\ & \\text{soil water} \\\\ \\hline \\text{Q. Hygrometer} & \\text{2. Fluid velocity at a} \\\\ & \\text{specific point in the} \\\\ & \\text{flow stream} \\\\ \\hline \\text{R. Pitot Tube} & \\text{3. Water vapour content} \\\\ & \\text{of air} \\\\ \\hline \\text{S. Tensiometer} & \\text{4. Wind speed} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P - 1; Q -2; R - 3; S - 4",
+            "B": "P - 2; Q - 1; R - 4; S- 3",
+            "C": "P - 4; Q - 2; R - 1; S - 3",
+            "D": "P - 4; Q - 3; R - 2; S - 1"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Measuring Devices"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "An isolated 3-h rainfall event on a small catchment produces a hydrograph peak and point of inflection on the falling limb of the hydrograph at 7 hours and 8.5 hours respectively, after the start of the rainfall. Assuming, no losses and no base flow contribution, the time of concentration (in hours) for this catchment is approximately",
+          "options": {
+            "A": "8.5",
+            "B": "7.0",
+            "C": "6.5",
+            "D": "5.5"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Time of Concentration"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "The Muskingum model of routing a flood through a stream reach is expressed as $O_2 = K_0 I_2 + K_1 I_1 + K_2 O_1$, where $K_0$, $K_1$ and $K_2$ are the routing coefficients for the concerned reach, $I_1$ and $I_2$ are the inflows to the reach, and $O_1$ and $O_2$ are the outflows from the reach corresponding to time steps 1 and 2 respectively. The sum of $K_0$, $K_1$ and $K_2$ of the model is",
+          "options": {
+            "A": "$-1$",
+            "B": "$-0.5$",
+            "C": "0.5",
+            "D": "1"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Flood Routing"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "The dominating microorganisms in an activated sludge process reactor are",
+          "options": {
+            "A": "aerobic heterotrophs",
+            "B": "anaerobic heterotrophs",
+            "C": "autotrophs",
+            "D": "phototrophs"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Activated Sludge Process"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "The two air pollution control devices that are usually used to remove very fine particles from the flue gas are",
+          "options": {
+            "A": "Cyclone and Venturi Scrubber",
+            "B": "Cyclone and Packed Scrubber",
+            "C": "Electrostatic Precipitator and Fabric Filter",
+            "D": "Settling Chamber and Tray Scrubber"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Air Pollution Control"
+        },
+        {
+          "number": 23,
+          "type": "NUMERIC",
+          "text": "The average spacing between vehicles in a traffic stream is 50 m, then the density (in veh/km) of the stream is ______",
+          "answer": "20.0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Density"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "A road is being designed for a speed of 110 km/hr on a horizontal curve with a super elevation of 8%. If the coefficient of side friction is 0.10, the minimum radius of the curve (in m) required for safe vehicular movement is",
+          "options": {
+            "A": "115.0",
+            "B": "152.3",
+            "C": "264.3",
+            "D": "528.5"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Horizontal Curves"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "The survey carried out to delineate natural features, such as hills, rivers, forests and man-made features, such as towns, villages, buildings, roads, transmission lines and canals is classified as",
+          "options": {
+            "A": "engineering survey",
+            "B": "geological survey",
+            "C": "land survey",
+            "D": "topographic survey"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geomatics Engineering",
+          "topic": "Types of Survey"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "The expression $\\lim_{\\alpha \\to 0} \\frac{x^\\alpha - 1}{\\alpha}$ is equal to",
+          "options": {
+            "A": "$\\log x$",
+            "B": "0",
+            "C": "$x \\log x$",
+            "D": "$\\infty$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Limits"
+        },
+        {
+          "number": 27,
+          "type": "NUMERIC",
+          "text": "An observer counts 240 veh/h at a specific highway location. Assume that the vehicle arrival at the location is Poisson distributed, the probability of having one vehicle arriving over a 30-second time interval is ______",
+          "answer": "0.25,0.28",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Poisson Arrivals"
+        },
+        {
+          "number": 28,
+          "type": "NUMERIC",
+          "text": "The rank of the matrix $\\begin{bmatrix} 6 & 0 & 4 & 4 \\\\ -2 & 14 & 8 & 18 \\\\ 14 & -14 & 0 & -10 \\end{bmatrix}$ is ______",
+          "answer": "2.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Rank of a Matrix"
+        },
+        {
+          "number": 29,
+          "type": "NUMERIC",
+          "text": "Water is flowing at a steady rate through a homogeneous and saturated horizontal soil strip of 10 m length. The strip is being subjected to a constant water head ($H$) of 5 m at the beginning and 1 m at the end. If the governing equation of flow in the soil strip is $\\frac{d^2 H}{dx^2} = 0$ (where $x$ is the distance along the soil strip), the value of $H$ (in m) at the middle of the strip is ______",
+          "answer": "3.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Seepage"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "The values of axial stress ($\\sigma$) in kN/m$^2$, bending moment ($M$) in kNm, and shear force ($V$) in kN acting at point P for the arrangement shown in the figure are respectively",
+          "image": "q30.png",
+          "options": {
+            "A": "1000, 75 and 25",
+            "B": "1250, 150 and 50",
+            "C": "1500, 225 and 75",
+            "D": "1750, 300 and 100"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Beam Stresses"
+        },
+        {
+          "number": 31,
+          "type": "NUMERIC",
+          "text": "The beam of an overall depth 250 mm (shown below) is used in a building subjected to two different thermal environments. The temperatures at the top and bottom surfaces of the beam are 36°C and 72°C respectively. Considering coefficient of thermal expansion ($\\alpha$) as $1.50 \\times 10^{-5}$ per °C, the vertical deflection of the beam (in mm) at its mid-span due to temperature gradient is ______",
+          "image": "q31.png",
+          "answer": "2.38,2.45",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Thermal Deflection"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "The axial load (in kN) in the member PQ for the arrangement/assembly shown in the figure given below is ______",
+          "image": "q32.png",
+          "answer": "50.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Indeterminate Structures"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "Considering the symmetry of a rigid frame as shown below, the magnitude of the bending moment (in kNm) at P (preferably using the moment distribution method) is",
+          "image": "q33.png",
+          "options": {
+            "A": "170",
+            "B": "172",
+            "C": "176",
+            "D": "178"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Moment Distribution"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "A prismatic beam (as shown below) has plastic moment capacity of $M_p$, then the collapse load $P$ of the beam is",
+          "image": "q34.png",
+          "options": {
+            "A": "$\\frac{2 M_p}{L}$",
+            "B": "$\\frac{4 M_p}{L}$",
+            "C": "$\\frac{6 M_p}{L}$",
+            "D": "$\\frac{8 M_p}{L}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Plastic Analysis"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "The tension (in kN) in a 10 m long cable, shown in the figure, neglecting its self-weight is",
+          "image": "q35.png",
+          "options": {
+            "A": "120",
+            "B": "75",
+            "C": "60",
+            "D": "45"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Cables"
+        },
+        {
+          "number": 36,
+          "type": "NUMERIC",
+          "text": "For the state of stresses (in MPa) shown in the figure below, the maximum shear stress (in MPa) is ______",
+          "image": "q36.png",
+          "answer": "5.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "State of Stress"
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "An infinitely long slope is made up of a $c$-$\\varphi$ soil having the properties: cohesion ($c$) = 20 kPa, and dry unit weight ($\\gamma_d$) = 16 kN/m$^3$. The angle of inclination and critical height of the slope are 40° and 5 m, respectively. To maintain the limiting equilibrium, the angle of internal friction of the soil (in degrees) is ______",
+          "answer": "21.0,23.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Slope Stability"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "Group I enlists in-situ field tests carried out for soil exploration, while Group II provides a list of parameters for sub-soil strength characterization. Match the type of tests with the characterization parameters.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Group I} & \\text{Group II} \\\\ \\hline \\text{P. Pressuremeter} & \\text{1. Menard’s} \\\\ \\text{Test (PMT)} & \\text{modulus } (E_m) \\\\ \\hline \\text{Q. Static Cone} & \\text{2. Number of} \\\\ \\text{Penetration Test} & \\text{blows } (N) \\\\ \\text{(SCPT)} & \\\\ \\hline \\text{R. Standard} & \\text{3. Skin} \\\\ \\text{Penetration Test} & \\text{resistance } (f_c) \\\\ \\text{(SPT)} & \\\\ \\hline \\text{S. Vane Shear} & \\text{4. Undrained} \\\\ \\text{Test (VST)} & \\text{cohesion } (c_u) \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P - 1; Q - 3; R - 2; S - 4",
+            "B": "P - 1; Q - 2; R - 3; S - 4",
+            "C": "P - 2; Q - 3; R - 4; S - 1",
+            "D": "P - 4; Q - 1; R - 2; S - 3"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Field Tests"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "A single vertical friction pile of diameter 500 mm and length 20 m is subjected to a vertical compressive load. The pile is embedded in a homogeneous sandy stratum where: angle of internal friction ($\\varphi$) = 30°, dry unit weight ($\\gamma_d$) = 20 kN/m$^3$ and angle of wall friction ($\\delta$) = $2\\varphi/3$. Considering the coefficient of lateral earth pressure ($K$) = 2.7 and the bearing capacity factor ($N_q$) = 25, the ultimate bearing capacity of the pile (in kN) is ______",
+          "answer": "6150,6190",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Pile Foundations"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "A circular raft foundation of 20 m diameter and 1.6 m thick is provided for a tank that applies a bearing pressure of 110 kPa on sandy soil with Young's modulus, $E_s'$ = 30 MPa and Poisson's ratio, $\\upsilon_s = 0.3$. The raft is made of concrete ($E_c$ = 30 GPa and $\\upsilon_c = 0.15$). Considering the raft as rigid, the elastic settlement (in mm) is",
+          "options": {
+            "A": "50.96",
+            "B": "53.36",
+            "C": "63.72",
+            "D": "66.71"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Settlement"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "A horizontal nozzle of 30 mm diameter discharges a steady jet of water into the atmosphere at a rate of 15 litres per second. The diameter of inlet to the nozzle is 100 mm. The jet impinges normal to a flat stationary plate held close to the nozzle end. Neglecting air friction and considering the density of water as 1000 kg/m$^3$, the force exerted by the jet (in N) on the plate is ______",
+          "answer": "318,319",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Impact of Jets"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "A venturimeter having a throat diameter of 0.1 m is used to estimate the flow rate of a horizontal pipe having a diameter of 0.2 m. For an observed pressure difference of 2 m of water head and coefficient of discharge equal to unity, assuming that the energy losses are negligible, the flow rate (in m$^3$/s) through the pipe is approximately equal to",
+          "options": {
+            "A": "0.500",
+            "B": "0.150",
+            "C": "0.050",
+            "D": "0.015"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Water Resources Engineering",
+          "topic": "Venturimeter"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "A rectangular channel of 2.5 m width is carrying a discharge of 4 m$^3$/s. Considering that acceleration due to gravity as 9.81 m/s$^2$, the velocity of flow (in m/s) corresponding to the critical depth (at which the specific energy is minimum) is ______",
+          "answer": "2.45,2.55",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Critical Flow"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "Irrigation water is to be provided to a crop in a field to bring the moisture content of the soil from the existing 18% to the field capacity of the soil at 28%. The effective root zone of the crop is 70 cm. If the densities of the soil and water are 1.3 g/cm$^3$ and 1.0 g/cm$^3$ respectively, the depth of irrigation water (in mm) required for irrigating the crop is ______",
+          "answer": "91",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Irrigation"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "With reference to a standard Cartesian (x, y) plane, the parabolic velocity distribution profile of fully developed laminar flow in x-direction between two parallel, stationary and identical plates that are separated by distance, h, is given by the expression\n\n$$u = -\\frac{h^2}{8\\mu} \\frac{dp}{dx} \\left[ 1 - 4 \\left( \\frac{y}{h} \\right)^2 \\right]$$\n\nIn this equation, the y = 0 axis lies equidistant between the plates at a distance h/2 from the two plates, p is the pressure variable and µ is the dynamic viscosity term. The maximum and average velocities are, respectively",
+          "options": {
+            "A": "$u_{max} = -\\frac{h^2}{8\\mu} \\frac{dp}{dx}$ and $u_{average} = \\frac{2}{3} u_{max}$",
+            "B": "$u_{max} = \\frac{h^2}{8\\mu} \\frac{dp}{dx}$ and $u_{average} = \\frac{2}{3} u_{max}$",
+            "C": "$u_{max} = -\\frac{h^2}{8\\mu} \\frac{dp}{dx}$ and $u_{average} = \\frac{3}{8} u_{max}$",
+            "D": "$u_{max} = \\frac{h^2}{8\\mu} \\frac{dp}{dx}$ and $u_{average} = \\frac{3}{8} u_{max}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Water Resources Engineering",
+          "topic": "Laminar Flow"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "A suspension of sand like particles in water with particles of diameter 0.10 mm and below is flowing into a settling tank at 0.10 m$^3$/s. Assume g = 9.81 m/s$^2$, specific gravity of particles = 2.65, and kinematic viscosity of water = $1.0105 \\times 10^{-2}$ cm$^2$/s. The minimum surface area (in m$^2$) required for this settling tank to remove particles of size 0.06 mm and above with 100% efficiency is ______",
+          "answer": "31.0,32.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Settling Tank"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "A surface water treatment plant operates round the clock with a flow rate of 35 m$^3$/min. The water temperature is 15 °C and jar testing indicated an alum dosage of 25 mg/l with flocculation at a $Gt$ value of $4 \\times 10^4$ producing optimal results. The alum quantity required for 30 days (in kg) of operation of the plant is ______",
+          "answer": "37800",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Alum Dosage"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "An effluent at a flow rate of 2670 m$^3$/d from a sewage treatment plant is to be disinfected. The laboratory data of disinfection studies with a chlorine dosage of 15 mg/l yield the model $N_t = N_o e^{-0.145t}$ where $N_t$ = number of micro-organisms surviving at time $t$ (in min.) and $N_o$ = number of micro-organisms present initially (at $t = 0$). The volume of disinfection unit (in m$^3$) required to achieve a 98% kill of micro-organisms is ______",
+          "answer": "49.0,51.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Disinfection"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "A waste water stream (flow = 2 m$^3$/s, ultimate BOD = 90 mg/l) is joining a small river (flow = 12 m$^3$/s, ultimate BOD = 5 mg/l). Both water streams get mixed up instantaneously. Cross-sectional area of the river is 50 m$^2$. Assuming the de-oxygenation rate constant, $\\text{k}'$ = 0.25/day, the BOD (in mg/l) of the river water, 10 km downstream of the mixing point is",
+          "options": {
+            "A": "1.68",
+            "B": "12.63",
+            "C": "15.46",
+            "D": "1.37"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environmental Engineering",
+          "topic": "BOD of a River"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "In a Marshall sample, the bulk specific gravity of mix and aggregates are 2.324 and 2.546 respectively. The sample includes 5% of bitumen (by total weight of mix) of specific gravity 1.10. The theoretical maximum specific gravity of mix is 2.441. The void filled with bitumen (VFB) in the Marshall sample (in %) is ______",
+          "answer": "62,66",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Bituminous Mix Design"
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "A student riding a bicycle on a 5 km one-way street takes 40 minutes to reach home. The student stopped for 15 minutes during this ride. 60 vehicles overtook the student (assume the number of vehicles overtaken by the student is zero) during the ride and 45 vehicles while the student stopped. The speed of vehicle stream on that road (in km/hr) is",
+          "options": {
+            "A": "7.5",
+            "B": "12",
+            "C": "40",
+            "D": "60"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Stream Speed"
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "On a section of a highway the speed-density relationship is linear and is given by $v = [80 - \\frac{2}{3}k]$; where $v$ is in km/h and $k$ is in veh/km. The capacity (in veh/h) of this section of the highway would be",
+          "options": {
+            "A": "1200",
+            "B": "2400",
+            "C": "4800",
+            "D": "9600"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Flow"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "A pre-timed four phase signal has critical lane flow rate for the first three phases as 200, 187 and 210 veh/hr with saturation flow rate of 1800 veh/hr/lane for all phases. The lost time is given as 4 seconds for each phase. If the cycle length is 60 seconds, the effective green time (in seconds) of the fourth phase is ______",
+          "answer": "14.0,18.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Signal Design"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "A tacheometer was placed at point P to estimate the horizontal distances PQ and PR. The corresponding stadia intercepts with the telescope kept horizontal, are 0.320 m and 0.210 m, respectively. The $\\angle$QPR is measured to be 61° 30' 30\". If the stadia multiplication constant = 100 and stadia addition constant = 0.10 m, the horizontal distance (in m) between the points Q and R is ______",
+          "image": "q54.png",
+          "answer": "28.0,29.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geomatics Engineering",
+          "topic": "Tacheometry"
+        },
+        {
+          "number": 55,
+          "type": "SINGLE_CORRECT",
+          "text": "The chainage of the intersection point of two straights is 1585.60 m and the angle of intersection is 140°. If the radius of a circular curve is 600.00 m, the tangent distance (in m) and length of the curve (in m), respectively are",
+          "options": {
+            "A": "418.88 and 1466.08",
+            "B": "218.38 and 1648.49",
+            "C": "218.38 and 418.88",
+            "D": "418.88 and 218.38"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Transportation Engineering",
+          "topic": "Horizontal Curves"
+        }
+      ]
+    }
+  ]
+}

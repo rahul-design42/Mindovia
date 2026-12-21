@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "1.0",
+  "id": "upsc-mains-essay-2015",
+  "exam": "UPSC",
+  "branch": "MAINS-ESSAY",
+  "year": 2015,
+  "set": null,
+  "title": "UPSC Civil Services Main Examination 2015, Essay",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 250,
+  "totalQuestions": 8,
+  "source": {
+    "site": "https://vajiramandravi.com/upsc-previous-year-papers/",
+    "file": "UPSC_Essay_Question_Paper_2015_80f0f57333.pdf",
+    "answerKey": "none"
+  },
+  "sections": [
+    {
+      "title": "Section A",
+      "instruction": "Write two essays, choosing one from each of the following Sections A and B, in about 1000-1200 words each.",
+      "attempt": 1,
+      "questions": [
+        {
+          "number": 1,
+          "type": "DESCRIPTIVE",
+          "text": "Lending hands to someone is better than giving a dole.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Help and self-reliance"
+        },
+        {
+          "number": 2,
+          "type": "DESCRIPTIVE",
+          "text": "Quick but steady wins the race.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Speed and steadiness"
+        },
+        {
+          "number": 3,
+          "type": "DESCRIPTIVE",
+          "text": "Character of an institution is reflected in its leader.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Leadership and institutions"
+        },
+        {
+          "number": 4,
+          "type": "DESCRIPTIVE",
+          "text": "Education without values, as useful as it is, seems rather to make a man more clever devil.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Education and values",
+          "note": "Printed “a man more clever devil”; probably “a man a more clever devil” is meant."
+        }
+      ]
+    },
+    {
+      "title": "Section B",
+      "instruction": "Write two essays, choosing one from each of the following Sections A and B, in about 1000-1200 words each.",
+      "attempt": 1,
+      "questions": [
+        {
+          "number": 1,
+          "type": "DESCRIPTIVE",
+          "text": "Technology cannot replace manpower.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Technology and manpower"
+        },
+        {
+          "number": 2,
+          "type": "DESCRIPTIVE",
+          "text": "Crisis faced in India – moral or economic.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Moral and economic crisis"
+        },
+        {
+          "number": 3,
+          "type": "DESCRIPTIVE",
+          "text": "Dreams which should not let India sleep.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "National aspirations"
+        },
+        {
+          "number": 4,
+          "type": "DESCRIPTIVE",
+          "text": "Can capitalism bring inclusive growth?",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Capitalism and inclusive growth"
+        }
+      ]
+    }
+  ]
+}

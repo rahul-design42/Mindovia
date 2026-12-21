@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.0",
+  "id": "upsc-mains-essay-2011",
+  "exam": "UPSC",
+  "branch": "MAINS-ESSAY",
+  "year": 2011,
+  "set": null,
+  "title": "UPSC Civil Services Main Examination 2011, Essay",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 200,
+  "totalQuestions": 4,
+  "source": {
+    "site": "https://vajiramandravi.com/upsc-previous-year-papers/",
+    "file": "UPSC_Essay_Question_Paper_2011_a1bd8c526e.pdf",
+    "answerKey": "none"
+  },
+  "sections": [
+    {
+      "title": "Essay",
+      "instruction": "Write an essay on any one of the following topics. Examiners will pay special attention to the candidate’s grasp of his/her material, its relevance to the subject chosen, and to his/her ability to think constructively and to present his/her ideas concisely, logically and effectively.",
+      "attempt": 1,
+      "questions": [
+        {
+          "number": 1,
+          "type": "DESCRIPTIVE",
+          "text": "Creation of smaller states and the consequent administrative, economic and developmental implications",
+          "options": {},
+          "answer": null,
+          "marks": 200,
+          "negativeMarks": 0,
+          "subject": "Essay",
+          "topic": "Smaller states",
+          "note": "Specks on the scan after the last word; a printed full stop there cannot be ruled out. Topics 3 and 4 and the Hindi version have none."
+        },
+        {
+          "number": 2,
+          "type": "DESCRIPTIVE",
+          "text": "Does Indian cinema shape our popular culture or merely reflect it?",
+          "options": {},
+          "answer": null,
+          "marks": 200,
+          "negativeMarks": 0,
+          "subject": "Essay",
+          "topic": "Indian cinema and popular culture"
+        },
+        {
+          "number": 3,
+          "type": "DESCRIPTIVE",
+          "text": "Credit-based higher education system—status, opportunities and challenges",
+          "options": {},
+          "answer": null,
+          "marks": 200,
+          "negativeMarks": 0,
+          "subject": "Essay",
+          "topic": "Credit-based higher education"
+        },
+        {
+          "number": 4,
+          "type": "DESCRIPTIVE",
+          "text": "In the Indian context, both human intelligence and technical intelligence are crucial in combating terrorism",
+          "options": {},
+          "answer": null,
+          "marks": 200,
+          "negativeMarks": 0,
+          "subject": "Essay",
+          "topic": "Intelligence and terrorism"
+        }
+      ]
+    }
+  ]
+}

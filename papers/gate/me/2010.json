@@ -1,0 +1,1116 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-me-2010",
+  "exam": "GATE",
+  "branch": "ME",
+  "year": 2010,
+  "set": null,
+  "title": "GATE 2010 Mechanical Engineering",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "ME2010.pdf",
+    "answerKey": "missing"
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "text": "In a steam power plant operating on the Rankine cycle, steam enters the turbine at 4 MPa, $350\\,^\\circ\\text{C}$ and exits at a pressure of 15 kPa. Then it enters the condenser and exits as saturated water. Next, a pump feeds back the water to the boiler. The adiabatic efficiency of the turbine is 90%. The thermodynamic states of water and steam are given in the table.\n\n$$\\begin{array}{|c|c|}\\hline \\text{State} & \\text{Steam: 4 MPa, }350\\,^\\circ\\text{C} \\\\ \\hline \\text{h (kJ kg}^{-1}\\text{)} & 3092.5 \\\\ \\hline \\text{s (kJ kg}^{-1}\\text{ K}^{-1}\\text{)} & 6.5821 \\\\ \\hline \\text{v (m}^3\\text{ kg}^{-1}\\text{)} & 0.06645 \\\\ \\hline \\end{array}$$\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{State} & \\text{Water: 15 kPa} & \\text{Water: 15 kPa} \\\\ \\hline \\text{h (kJ kg}^{-1}\\text{)} & \\text{h}_f=225.94 & \\text{h}_g=2599.1 \\\\ \\hline \\text{s (kJ kg}^{-1}\\text{ K}^{-1}\\text{)} & s_f=0.7549 & s_g=8.0085 \\\\ \\hline \\text{v (m}^3\\text{ kg}^{-1}\\text{)} & \\text{v}_f=0.001014 & \\text{v}_g=10.02 \\\\ \\hline \\end{array}$$\n\nh is specific enthalpy, s is specific entropy and v the specific volume; subscripts f and g denote saturated liquid state and saturated vapour state."
+    },
+    {
+      "id": "p2",
+      "text": "Four jobs are to be processed on a machine as per data listed in the table.\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Job} & \\text{Processing time (in days)} & \\text{Due date} \\\\ \\hline 1 & 4 & 6 \\\\ \\hline 2 & 7 & 9 \\\\ \\hline 3 & 2 & 19 \\\\ \\hline 4 & 8 & 17 \\\\ \\hline \\end{array}$$"
+    },
+    {
+      "id": "p3",
+      "text": "A massless beam has a loading pattern as shown in the figure. The beam is of rectangular cross-section with a width of 30 mm and height of 100 mm.",
+      "image": "p3.png"
+    },
+    {
+      "id": "p4",
+      "text": "In shear cutting operation, a sheet of 5 mm thickness is cut along a length of 200 mm. The cutting blade is 400 mm long (see figure) and zero-shear (S = 0) is provided on the edge. The ultimate shear strength of the sheet is 100 MPa and penetration to thickness ratio is 0.2. Neglect friction.",
+      "image": "p4.png"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Mechanical Engineering",
+      "instruction": "Q.26 – Q.55 carry two marks each. Note: All length dimensions shown in the figures are in mm (unless otherwise specified). Figures are not drawn to scale.",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "The parabolic arc $y=\\sqrt{x}$, $1\\le x\\le 2$ is revolved around the $x$-axis. The volume of the solid of revolution is",
+          "options": {
+            "A": "$\\pi/4$",
+            "B": "$\\pi/2$",
+            "C": "$3\\pi/4$",
+            "D": "$3\\pi/2$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Volume of Revolution"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The Blasius equation, $\\frac{d^3f}{d\\eta^3}+\\frac{f}{2}\\frac{d^2f}{d\\eta^2}=0$, is a",
+          "options": {
+            "A": "second order nonlinear ordinary differential equation",
+            "B": "third order nonlinear ordinary differential equation",
+            "C": "third order linear ordinary differential equation",
+            "D": "mixed order nonlinear ordinary differential equation"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of the integral $\\int_{-\\infty}^{\\infty}\\frac{dx}{1+x^2}$ is",
+          "options": {
+            "A": "$-\\pi$",
+            "B": "$-\\pi/2$",
+            "C": "$\\pi/2$",
+            "D": "$\\pi$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Definite Integrals",
+          "note": "The lower limit of the integral is not readable in the official scan; it was completed from another printed copy of the paper."
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "The modulus of the complex number $\\left(\\frac{3+4i}{1-2i}\\right)$ is",
+          "options": {
+            "A": "5",
+            "B": "$\\sqrt{5}$",
+            "C": "$1/\\sqrt{5}$",
+            "D": "1/5"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Numbers"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "The function $y=|2-3x|$",
+          "options": {
+            "A": "is continuous $\\forall\\ x\\in R$ and differentiable $\\forall\\ x\\in R$",
+            "B": "is continuous $\\forall\\ x\\in R$ and differentiable $\\forall\\ x\\in R$ except at x = 3/2",
+            "C": "is continuous $\\forall\\ x\\in R$ and differentiable $\\forall\\ x\\in R$ except at x = 2/3",
+            "D": "is continuous $\\forall\\ x\\in R$ except at x = 3 and differentiable $\\forall\\ x\\in R$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Continuity and Differentiability"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Mobility of a statically indeterminate structure is",
+          "options": {
+            "A": "$\\le -1$",
+            "B": "0",
+            "C": "1",
+            "D": "$\\ge 2$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Mobility"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "There are two points P and Q on a planar rigid body. The relative velocity between the two points",
+          "options": {
+            "A": "should always be along PQ",
+            "B": "can be oriented along any direction",
+            "C": "should always be perpendicular to PQ",
+            "D": "should be along QP when the body undergoes pure translation"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Relative Velocity"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "The state of plane-stress at a point is given by $\\sigma_x=-200$ MPa, $\\sigma_y=100$ MPa and $\\tau_{xy}=100$ MPa. The maximum shear stress (in MPa) is",
+          "options": {
+            "A": "111.8",
+            "B": "150.1",
+            "C": "180.3",
+            "D": "223.6"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Mechanics of Materials",
+          "topic": "Plane Stress",
+          "note": "The subscript of the first sigma is not readable in the official scan; it was completed from another printed copy of the paper."
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following statements is INCORRECT",
+          "options": {
+            "A": "Grashof's rule states that for a planar crank-rocker four bar mechanism, the sum of the shortest and longest link lengths cannot be less than the sum of the remaining two link lengths.",
+            "B": "Inversions of a mechanism are created by fixing different links one at a time.",
+            "C": "Geneva mechanism is an intermittent motion device.",
+            "D": "Gruebler's criterion assumes mobility of a planar mechanism to be one."
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Planar Mechanisms"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "The natural frequency of a spring-mass system on earth is $\\omega_n$. The natural frequency of this system on the moon ($g_{moon}=g_{earth}/6$) is",
+          "options": {
+            "A": "$\\omega_n$",
+            "B": "$0.408\\,\\omega_n$",
+            "C": "$0.204\\,\\omega_n$",
+            "D": "$0.167\\,\\omega_n$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Natural Frequency",
+          "note": "The subscripts of the two g are badly smudged in the scan; they are read as \"moon\" and \"earth\", the words used in the sentence."
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "Tooth interference in an external involute spur gear pair can be reduced by",
+          "options": {
+            "A": "decreasing center distance between gear pair",
+            "B": "decreasing module",
+            "C": "decreasing pressure angle",
+            "D": "increasing number of gear teeth"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Gear Interference"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "For the stability of a floating body, under the influence of gravity alone, which of the following is TRUE?",
+          "options": {
+            "A": "Metacentre should be below centre of gravity.",
+            "B": "Metacentre should be above centre of gravity.",
+            "C": "Metacentre and centre of gravity must lie on the same horizontal line.",
+            "D": "Metacentre and centre of gravity must lie on the same vertical line."
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Stability of Floating Bodies"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "The maximum velocity of a one-dimensional incompressible fully developed viscous flow, between two fixed parallel plates, is $6\\text{ ms}^{-1}$. The mean velocity (in $\\text{ms}^{-1}$) of the flow is",
+          "options": {
+            "A": "2",
+            "B": "3",
+            "C": "4",
+            "D": "5"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Viscous Flow"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "A phenomenon is modeled using $n$ dimensional variables with $k$ primary dimensions. The number of non-dimensional variables is",
+          "options": {
+            "A": "$k$",
+            "B": "$n$",
+            "C": "$n-k$",
+            "D": "$n+k$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Dimensional Analysis"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "A turbo-charged four-stroke direct injection diesel engine has a displacement volume of $0.0259\\text{ m}^3$ (25.9 litres). The engine has an output of 950 kW at 2200 rpm. The mean effective pressure (in MPa) is closest to",
+          "options": {
+            "A": "2",
+            "B": "1",
+            "C": "0.2",
+            "D": "0.1"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "IC Engines"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "One kilogram of water at room temperature is brought into contact with a high temperature thermal reservoir. The entropy change of the universe is",
+          "options": {
+            "A": "equal to entropy change of the reservoir",
+            "B": "equal to entropy change of water",
+            "C": "equal to zero",
+            "D": "always positive"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Entropy"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "A hydraulic turbine develops 1000 kW power for a head of 40 m. If the head is reduced to 20 m, the power developed (in kW) is",
+          "options": {
+            "A": "177",
+            "B": "354",
+            "C": "500",
+            "D": "707"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Hydraulic Turbines"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "The material property which depends only on the basic crystal structure is",
+          "options": {
+            "A": "fatigue strength",
+            "B": "work hardening",
+            "C": "fracture strength",
+            "D": "elastic constant"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Material Properties"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "In a gating system, the ratio 1: 2 : 4 represents",
+          "options": {
+            "A": "sprue base area : runner area : ingate area",
+            "B": "pouring basin area : ingate area : runner area",
+            "C": "sprue base area : ingate area : casting area",
+            "D": "runner area : ingate area : casting area"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "A shaft has a dimension, $\\phi 35^{-0.009}_{-0.025}$. The respective values of fundamental deviation and tolerance are",
+          "options": {
+            "A": "$-0.025,\\ \\pm 0.008$",
+            "B": "$-0.025,\\ 0.016$",
+            "C": "$-0.009,\\ \\pm 0.008$",
+            "D": "$-0.009,\\ 0.016$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Limits and Tolerances"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "In a CNC program block, N002 G02 G91 X40 Z40 ..., G02 and G91 refer to",
+          "options": {
+            "A": "circular interpolation in counterclockwise direction and incremental dimension",
+            "B": "circular interpolation in counterclockwise direction and absolute dimension",
+            "C": "circular interpolation in clockwise direction and incremental dimension",
+            "D": "circular interpolation in clockwise direction and absolute dimension"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "CNC Machining"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "The demand and forecast for February are 12000 and 10275, respectively. Using single exponential smoothening method (smoothening coefficient = 0.25), forecast for the month of March is",
+          "options": {
+            "A": "431",
+            "B": "9587",
+            "C": "10706",
+            "D": "11000"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Industrial Engineering",
+          "topic": "Forecasting"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "Little's law is a relationship between",
+          "options": {
+            "A": "stock level and lead time in an inventory system",
+            "B": "waiting time and length of the queue in a queuing system",
+            "C": "number of machines and job due dates in a scheduling problem",
+            "D": "uncertainty in the activity time and project completion time"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Industrial Engineering",
+          "topic": "Queuing Theory"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "Vehicle manufacturing assembly line is an example of",
+          "options": {
+            "A": "product layout",
+            "B": "process layout",
+            "C": "manual layout",
+            "D": "fixed layout"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Industrial Engineering",
+          "topic": "Plant Layout"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "Simplex method of solving linear programming problem uses",
+          "options": {
+            "A": "all the points in the feasible region",
+            "B": "only the corner points of the feasible region",
+            "C": "intermediate points within the infeasible region",
+            "D": "only the interior points in the feasible region"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Industrial Engineering",
+          "topic": "Linear Programming"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "Torque exerted on a flywheel over a cycle is listed in the table. Flywheel energy (in J per unit cycle) using Simpson's rule is\n\n$$\\begin{array}{|c|c|c|c|c|c|c|c|}\\hline \\text{Angle (degree)} & 0 & 60 & 120 & 180 & 240 & 300 & 360 \\\\ \\hline \\text{Torque (N m)} & 0 & 1066 & -323 & 0 & 323 & -355 & 0 \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "542",
+            "B": "993",
+            "C": "1444",
+            "D": "1986"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Integration"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "One of the eigen vectors of the matrix $A=\\begin{bmatrix}2&2\\\\1&3\\end{bmatrix}$ is",
+          "options": {
+            "A": "$\\left\\{\\begin{matrix}2\\\\-1\\end{matrix}\\right\\}$",
+            "B": "$\\left\\{\\begin{matrix}2\\\\1\\end{matrix}\\right\\}$",
+            "C": "$\\left\\{\\begin{matrix}4\\\\1\\end{matrix}\\right\\}$",
+            "D": "$\\left\\{\\begin{matrix}1\\\\-1\\end{matrix}\\right\\}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvectors"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "Velocity vector of a flow field is given as $\\vec{V}=2xy\\hat{i}-x^2z\\hat{j}$. The vorticity vector at (1, 1, 1) is",
+          "options": {
+            "A": "$4\\hat{i}-\\hat{j}$",
+            "B": "$4\\hat{i}-\\hat{k}$",
+            "C": "$\\hat{i}-4\\hat{j}$",
+            "D": "$\\hat{i}-4\\hat{k}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Fluid Mechanics",
+          "topic": "Vorticity",
+          "note": "The mark above V is only a dot in the scan; it is typed as a vector arrow because the sentence calls V a vector. The hats above k are also broken."
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "The Laplace transform of a function $f(t)$ is $\\frac{1}{s^2(s+1)}$. The function $f(t)$ is",
+          "options": {
+            "A": "$t-1+e^{-t}$",
+            "B": "$t+1+e^{-t}$",
+            "C": "$-1+e^{-t}$",
+            "D": "$2t+e^{t}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "A box contains 2 washers, 3 nuts and 4 bolts. Items are drawn from the box at random one at a time without replacement. The probability of drawing 2 washers first followed by 3 nuts and subsequently the 4 bolts is",
+          "options": {
+            "A": "2/315",
+            "B": "1/630",
+            "C": "1/1260",
+            "D": "1/2520"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "A band brake having band-width of 80 mm, drum diameter of 250 mm, coefficient of friction of 0.25 and angle of wrap of 270 degrees is required to exert a friction torque of 1000 N m. The maximum tension (in kN) developed in the band is",
+          "options": {
+            "A": "1.88",
+            "B": "3.56",
+            "C": "6.12",
+            "D": "11.56"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Machine Design",
+          "topic": "Band Brake"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "A bracket (shown in figure) is rigidly mounted on wall using four rivets. Each rivet is 6 mm in diameter and has an effective length of 12 mm.\n\nDirect shear stress (in MPa) in the most heavily loaded rivet is",
+          "image": "q32.png",
+          "options": {
+            "A": "4.4",
+            "B": "8.8",
+            "C": "17.6",
+            "D": "35.2"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Machine Design",
+          "topic": "Riveted Joints",
+          "note": "Printed above Q.26: \"All length dimensions shown in the figures are in mm (unless otherwise specified). Figures are not drawn to scale.\""
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "A mass $m$ attached to a spring is subjected to a harmonic force as shown in figure. The amplitude of the forced motion is observed to be 50 mm. The value of $m$ (in kg) is",
+          "image": "q33.png",
+          "options": {
+            "A": "0.1",
+            "B": "1.0",
+            "C": "0.3",
+            "D": "0.5"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Forced Vibration"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "For the epicyclic gear arrangement shown in the figure, $\\omega_2=100$ rad/s clockwise (CW) and $\\omega_{arm}=80$ rad/s counter clockwise (CCW). The angular velocity $\\omega_5$ (in rad/s) is",
+          "image": "q34.png",
+          "options": {
+            "A": "0",
+            "B": "70 CW",
+            "C": "140 CCW",
+            "D": "140 CW"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Epicyclic Gear Trains",
+          "note": "The subscript of the angular velocity asked for is not readable in the official scan; it was completed from another printed copy of the paper."
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "A lightly loaded full journal bearing has journal diameter of 50 mm, bush bore of 50.05 mm and bush length of 20 mm. If rotational speed of journal is 1200 rpm and average viscosity of liquid lubricant is 0.03 Pa s, the power loss (in W) will be",
+          "options": {
+            "A": "37",
+            "B": "74",
+            "C": "118",
+            "D": "237"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Machine Design",
+          "topic": "Journal Bearing"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "For the configuration shown, the angular velocity of link AB is 10 rad/s counterclockwise. The magnitude of the relative sliding velocity (in $\\text{m s}^{-1}$) of slider B with respect to rigid link CD is",
+          "image": "q36.png",
+          "options": {
+            "A": "0",
+            "B": "0.86",
+            "C": "1.25",
+            "D": "2.50"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Velocity Analysis",
+          "note": "Printed above Q.26: \"All length dimensions shown in the figures are in mm (unless otherwise specified). Figures are not drawn to scale.\""
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "A smooth pipe of diameter 200 mm carries water. The pressure in the pipe at section S1 (elevation: 10 m) is 50 kPa. At section S2 (elevation: 12 m) the pressure is 20 kPa and velocity is $2\\text{ ms}^{-1}$. Density of water is $1000\\text{ kgm}^{-3}$ and acceleration due to gravity is $9.8\\text{ ms}^{-2}$. Which of the following is TRUE",
+          "options": {
+            "A": "flow is from S1 to S2 and head loss is 0.53 m",
+            "B": "flow is from S2 to S1 and head loss is 0.53 m",
+            "C": "flow is from S1 to S2 and head loss is 1.06 m",
+            "D": "flow is from S2 to S1 and head loss is 1.06 m"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Fluid Mechanics",
+          "topic": "Bernoulli Equation"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the following\n\n$$\\begin{array}{|l|l|}\\hline \\text{P: Compressible flow} & \\text{U: Reynolds number} \\\\ \\hline \\text{Q: Free surface flow} & \\text{V: Nusselt number} \\\\ \\hline \\text{R: Boundary layer flow} & \\text{W: Weber number} \\\\ \\hline \\text{S: Pipe flow} & \\text{X: Froude number} \\\\ \\hline \\text{T: Heat convection} & \\text{Y: Mach number} \\\\ \\hline & \\text{Z: Skin friction coefficient} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P-U; Q-X; R-V; S-Z; T-W",
+            "B": "P-W; Q-X; R-Z; S-U; T-V",
+            "C": "P-Y; Q-W; R-Z; S-U; T-X",
+            "D": "P-Y; Q-W; R-Z; S-U; T-V"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Fluid Mechanics",
+          "topic": "Dimensionless Numbers"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "A mono-atomic ideal gas ($\\gamma=1.67$, molecular weight = 40) is compressed adiabatically from 0.1 MPa, 300 K to 0.2 MPa. The universal gas constant is $8.314\\text{ kJ kmol}^{-1}\\text{ K}^{-1}$. The work of compression of the gas (in $\\text{kJ kg}^{-1}$) is",
+          "options": {
+            "A": "29.7",
+            "B": "19.9",
+            "C": "13.3",
+            "D": "0"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Adiabatic Compression"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following two processes:\n\na. A heat source at 1200 K loses 2500 kJ of heat to a sink at 800 K\nb. A heat source at 800 K loses 2000 kJ of heat to a sink at 500 K\n\nWhich of the following statements is true?",
+          "options": {
+            "A": "Process I is more irreversible than Process II",
+            "B": "Process II is more irreversible than Process I",
+            "C": "Irreversibility associated in both the processes are equal",
+            "D": "Both the processes are reversible"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Irreversibility",
+          "note": "Printed so: the processes are lettered a and b, but the options call them Process I and Process II."
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "A fin has 5 mm diameter and 100 mm length. The thermal conductivity of fin material is $400\\text{ Wm}^{-1}\\text{ K}^{-1}$. One end of the fin is maintained at $130\\,^\\circ\\text{C}$ and its remaining surface is exposed to ambient air at $30\\,^\\circ\\text{C}$. If the convective heat transfer coefficient is $40\\text{ Wm}^{-2}\\text{ K}^{-1}$, the heat loss (in W) from the fin is",
+          "options": {
+            "A": "0.08",
+            "B": "5.0",
+            "C": "7.0",
+            "D": "7.8"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Heat Transfer",
+          "topic": "Fins"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "A moist air sample has dry bulb temperature of $30\\,^\\circ\\text{C}$ and specific humidity of 11.5 g water vapour per kg dry air. Assume molecular weight of air as 28.93. If the saturation vapour pressure of water at $30\\,^\\circ\\text{C}$ is 4.24 kPa and the total pressure is 90 kPa, then the relative humidity (in %) of air sample is",
+          "options": {
+            "A": "50.5",
+            "B": "38.5",
+            "C": "56.5",
+            "D": "68.5"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Psychrometrics"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "Two pipes of inner diameter 100 mm and outer diameter 110 mm each are joined by flash-butt welding using 30 V power supply. At the interface, 1 mm of material melts from each pipe which has a resistance of $42.4\\ \\Omega$. If the unit melt energy is $64.4\\text{ MJ m}^{-3}$, then time required for welding (in s) is",
+          "options": {
+            "A": "1",
+            "B": "5",
+            "C": "10",
+            "D": "20"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Welding"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "For tool A, Taylor's tool life exponent (n) is 0.45 and constant (K) is 90. Similarly for tool B, n = 0.3 and K = 60. The cutting speed (in m/min) above which tool A will have a higher tool life than tool B is",
+          "options": {
+            "A": "26.7",
+            "B": "42.5",
+            "C": "80.7",
+            "D": "142.9"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Tool Life"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "A taper hole is inspected using a CMM, with a probe of 2 mm diameter. At a height, Z = 10 mm from the bottom, 5 points are touched and a diameter of circle (not compensated for probe size) is obtained as 20 mm. Similarly, a 40 mm diameter is obtained at a height Z = 40 mm. The smaller diameter (in mm) of hole at Z = 0 is",
+          "image": "q45.png",
+          "options": {
+            "A": "13.334",
+            "B": "15.334",
+            "C": "15.442",
+            "D": "15.542"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metrology",
+          "note": "Printed so: the text says Z = 10 mm, but the figure is marked Z = 20."
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "Annual demand for window frames is 10000. Each frame costs Rs. 200 and ordering cost is Rs. 300 per order. Inventory holding cost is Rs. 40 per frame per year. The supplier is willing to offer 2% discount if the order quantity is 1000 or more, and 4% if order quantity is 2000 or more. If the total cost is to be minimized, the retailer should",
+          "options": {
+            "A": "order 200 frames every time",
+            "B": "accept 2% discount",
+            "C": "accept 4% discount",
+            "D": "order Economic Order Quantity"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Industrial Engineering",
+          "topic": "Inventory Control"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "The project activities, precedence relationships and durations are described in the table. The critical path of the project is\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Activity} & \\text{Precedence} & \\text{Duration (in days)} \\\\ \\hline \\text{P} & \\text{-} & 3 \\\\ \\hline \\text{Q} & \\text{-} & 4 \\\\ \\hline \\text{R} & \\text{P} & 5 \\\\ \\hline \\text{S} & \\text{Q} & 5 \\\\ \\hline \\text{T} & \\text{R, S} & 7 \\\\ \\hline \\text{U} & \\text{R, S} & 5 \\\\ \\hline \\text{V} & \\text{T} & 2 \\\\ \\hline \\text{W} & \\text{U} & 10 \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P-R-T-V",
+            "B": "Q-S-T-V",
+            "C": "P-R-U-W",
+            "D": "Q-S-U-W"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Industrial Engineering",
+          "topic": "CPM"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "The net work output ($\\text{kJ kg}^{-1}$) of the cycle is",
+          "options": {
+            "A": "498",
+            "B": "775",
+            "C": "860",
+            "D": "957"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Rankine Cycle",
+          "passage": "p1",
+          "note": "The printed table of the common data has all three properties side by side; it is typed as two tables to fit a phone. The subscripts g of s and v are blots in the scan; they are read as g because the text under the table names only the subscripts f and g."
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "Heat supplied ($\\text{kJ kg}^{-1}$) to the cycle is",
+          "options": {
+            "A": "2372",
+            "B": "2576",
+            "C": "2863",
+            "D": "3092"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Rankine Cycle",
+          "passage": "p1"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "If the Earliest Due Date (EDD) rule is used to sequence the jobs, the number of jobs delayed is",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Industrial Engineering",
+          "topic": "Sequencing",
+          "passage": "p2"
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "Using the Shortest Processing Time (SPT) rule, total tardiness is",
+          "options": {
+            "A": "0",
+            "B": "2",
+            "C": "6",
+            "D": "8"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Industrial Engineering",
+          "topic": "Sequencing",
+          "passage": "p2"
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "The maximum bending moment occurs at",
+          "options": {
+            "A": "Location B",
+            "B": "2675 mm to the right of A",
+            "C": "2500 mm to the right of A",
+            "D": "3225 mm to the right of A"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Mechanics of Materials",
+          "topic": "Bending Moment",
+          "passage": "p3",
+          "note": "Printed above Q.26: \"All length dimensions shown in the figures are in mm (unless otherwise specified). Figures are not drawn to scale.\""
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "The maximum magnitude of bending stress (in MPa) is given by",
+          "options": {
+            "A": "60.0",
+            "B": "67.5",
+            "C": "200.0",
+            "D": "225.0"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Bending Stress",
+          "passage": "p3",
+          "note": "Printed above Q.26: \"All length dimensions shown in the figures are in mm (unless otherwise specified). Figures are not drawn to scale.\""
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "Assuming force vs displacement curve to be rectangular, the work done (in J) is",
+          "options": {
+            "A": "100",
+            "B": "200",
+            "C": "250",
+            "D": "300"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Shearing",
+          "passage": "p4"
+        },
+        {
+          "number": 55,
+          "type": "SINGLE_CORRECT",
+          "text": "A shear of 20 mm (S = 20 mm) is now provided on the blade. Assuming force vs displacement curve to be trapezoidal, the maximum force (in kN) exerted is",
+          "options": {
+            "A": "5",
+            "B": "10",
+            "C": "20",
+            "D": "40"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Shearing",
+          "passage": "p4"
+        }
+      ]
+    },
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 56,
+          "type": "SINGLE_CORRECT",
+          "text": "25 persons are in a room. 15 of them play hockey, 17 of them play football and 10 of them play both hockey and football. Then the number of persons playing neither hockey nor football is:",
+          "options": {
+            "A": "2",
+            "B": "17",
+            "C": "13",
+            "D": "3"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sets"
+        },
+        {
+          "number": 57,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most appropriate word from the options given below to complete the following sentence:\n\nIf we manage to ______ our natural resources, we would leave a better planet for our children.",
+          "options": {
+            "A": "uphold",
+            "B": "restrain",
+            "C": "cherish",
+            "D": "conserve"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 58,
+          "type": "SINGLE_CORRECT",
+          "text": "The question below consists of a pair of related words followed by four pairs of words. Select the pair that best expresses the relation in the original pair.\n\nUnemployed : Worker",
+          "options": {
+            "A": "fallow : land",
+            "B": "unaware : sleeper",
+            "C": "wit : jester",
+            "D": "renovated : house"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Verbal Analogy"
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following options is the closest in meaning to the word below:\n\nCircuitous",
+          "options": {
+            "A": "cyclic",
+            "B": "indirect",
+            "C": "confusing",
+            "D": "crooked"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 60,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most appropriate word from the options given below to complete the following sentence:\n\nHis rather casual remarks on politics ______ his lack of seriousness about the subject.",
+          "options": {
+            "A": "masked",
+            "B": "belied",
+            "C": "betrayed",
+            "D": "suppressed"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 61,
+          "type": "SINGLE_CORRECT",
+          "text": "Hari (H), Gita (G), Irfan (I) and Saira (S) are siblings (i.e. brothers and sisters). All were born on $1^{\\text{st}}$ January. The age difference between any two successive siblings (that is born one after another) is less than 3 years. Given the following facts:\n\ni. Hari's age + Gita's age > Irfan's age + Saira's age.\nii. The age difference between Gita and Saira is 1 year. However, Gita is not the oldest and Saira is not the youngest.\niii. There are no twins.\n\nIn what order were they born (oldest first)?",
+          "options": {
+            "A": "HSIG",
+            "B": "SGHI",
+            "C": "IGSH",
+            "D": "IHSG"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical Reasoning"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "5 skilled workers can build a wall in 20 days; 8 semi-skilled workers can build a wall in 25 days; 10 unskilled workers can build a wall in 30 days. If a team has 2 skilled, 6 semi-skilled and 5 unskilled workers, how long will it take to build the wall?",
+          "options": {
+            "A": "20 days",
+            "B": "18 days",
+            "C": "16 days",
+            "D": "15 days"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Time and Work"
+        },
+        {
+          "number": 63,
+          "type": "SINGLE_CORRECT",
+          "text": "Modern warfare has changed from large scale clashes of armies to suppression of civilian populations. Chemical agents that do their work silently appear to be suited to such warfare; and regretfully, there exist people in military establishments who think that chemical agents are useful tools for their cause.\n\nWhich of the following statements best sums up the meaning of the above passage:",
+          "options": {
+            "A": "Modern warfare has resulted in civil strife.",
+            "B": "Chemical agents are useful in modern warfare.",
+            "C": "Use of chemical agents in warfare would be undesirable.",
+            "D": "People in military establishments like to use chemical agents in war."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        },
+        {
+          "number": 64,
+          "type": "SINGLE_CORRECT",
+          "text": "Given digits 2, 2, 3, 3, 3, 4, 4, 4, 4 how many distinct 4 digit numbers greater than 3000 can be formed?",
+          "options": {
+            "A": "50",
+            "B": "51",
+            "C": "52",
+            "D": "54"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Permutations"
+        },
+        {
+          "number": 65,
+          "type": "SINGLE_CORRECT",
+          "text": "If 137 + 276 = 435 how much is 731 + 672?",
+          "options": {
+            "A": "534",
+            "B": "1403",
+            "C": "1623",
+            "D": "1513"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Number Systems"
+        }
+      ]
+    }
+  ]
+}

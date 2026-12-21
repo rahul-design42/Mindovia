@@ -1,0 +1,918 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-cse-2016-set-1",
+  "exam": "GATE",
+  "branch": "CSE",
+  "year": 2016,
+  "set": 1,
+  "title": "GATE 2016 Computer Science and Information Technology, Set 1",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "https://gate2024.iisc.ac.in/download/",
+    "file": "CS2016.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Out of the following four sentences, select the most suitable sentence with respect to grammar and usage.",
+          "options": {
+            "A": "I will not leave the place until the minister does not meet me.",
+            "B": "I will not leave the place until the minister doesn’t meet me.",
+            "C": "I will not leave the place until the minister meet me.",
+            "D": "I will not leave the place until the minister meets me."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Grammar"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "A rewording of something written or spoken is a ______.",
+          "options": {
+            "A": "paraphrase",
+            "B": "paradox",
+            "C": "paradigm",
+            "D": "paraffin"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Archimedes said, “Give me a lever long enough and a fulcrum on which to place it, and I will move the world.”\n\nThe sentence above is an example of a ______ statement.",
+          "options": {
+            "A": "figurative",
+            "B": "collateral",
+            "C": "literal",
+            "D": "figurine"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "If ‘relftaga’ means carefree, ‘otaga’ means careful and ‘fertaga’ means careless, which of the following could mean ‘aftercare’?",
+          "options": {
+            "A": "zentaga",
+            "B": "tagafer",
+            "C": "tagazen",
+            "D": "relffer"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Coding and decoding"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "A cube is built using 64 cubic blocks of side one unit. After it is built, one cubic block is removed from every corner of the cube. The resulting surface area of the body (in square units) after the removal is ______.",
+          "options": {
+            "A": "56",
+            "B": "64",
+            "C": "72",
+            "D": "96"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Surface area"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "A shaving set company sells 4 different types of razors, Elegance, Smooth, Soft and Executive. Elegance sells at Rs. 48, Smooth at Rs. 63, Soft at Rs. 78 and Executive at Rs. 173 per piece. The table below shows the numbers of each razor sold in each quarter of a year.\n\n$$\\begin{array}{|c|l|l|l|l|}\\hline \\text{Quarter} \\setminus \\text{Product} & \\text{Elegance} & \\text{Smooth} & \\text{Soft} & \\text{Executive} \\\\ \\hline \\text{Q1} & 27300 & 20009 & 17602 & 9999 \\\\ \\hline \\text{Q2} & 25222 & 19392 & 18445 & 8942 \\\\ \\hline \\text{Q3} & 28976 & 22429 & 19544 & 10234 \\\\ \\hline \\text{Q4} & 21012 & 18229 & 16595 & 10109 \\\\ \\hline \\end{array}$$\n\nWhich product contributes the greatest fraction to the revenue of the company in that year?",
+          "options": {
+            "A": "Elegance",
+            "B": "Executive",
+            "C": "Smooth",
+            "D": "Soft"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Data interpretation"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Indian currency notes show the denomination indicated in at least seventeen languages. If this is not an indication of the nation’s diversity, nothing else is.\n\nWhich of the following can be logically inferred from the above sentences?",
+          "options": {
+            "A": "India is a country of exactly seventeen languages.",
+            "B": "Linguistic pluralism is the only indicator of a nation’s diversity.",
+            "C": "Indian currency notes have sufficient space for all the Indian languages.",
+            "D": "Linguistic pluralism is strong evidence of India’s diversity."
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical inference"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following statements relating to the level of poker play of four players P, Q, R and S.\n\nI. P always beats Q\nII. R always beats S\nIII. S loses to P only sometimes\nIV. R always loses to Q\n\nWhich of the following can be logically inferred from the above statements?\n\n(i) P is likely to beat all the three other players\n(ii) S is the absolute worst player in the set",
+          "options": {
+            "A": "(i) only",
+            "B": "(ii) only",
+            "C": "(i) and (ii)",
+            "D": "neither (i) nor (ii)"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical inference"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "If $f(x) = 2x^7 + 3x - 5$, which of the following is a factor of $f(x)$?",
+          "options": {
+            "A": "$(x^3+8)$",
+            "B": "$(x-1)$",
+            "C": "$(2x-5)$",
+            "D": "$(x+1)$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Polynomials"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "In a process, the number of cycles to failure decreases exponentially with an increase in load. At a load of 80 units, it takes 100 cycles for failure. When the load is halved, it takes 10000 cycles for failure. The load for which the failure will happen in 5000 cycles is ______.",
+          "options": {
+            "A": "40.00",
+            "B": "46.02",
+            "C": "60.01",
+            "D": "92.02"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Exponential decay"
+        }
+      ]
+    },
+    {
+      "title": "Computer Science and Information Technology",
+      "questions": [
+        {
+          "number": 1,
+          "type": "NUMERIC",
+          "text": "Let $p, q, r, s$ represent the following propositions.\n\n$p$: $x \\in \\{8, 9, 10, 11, 12\\}$\n$q$: $x$ is a composite number\n$r$: $x$ is a perfect square\n$s$: $x$ is a prime number\n\nThe integer $x \\geq 2$ which satisfies $\\neg((p \\Rightarrow q) \\wedge (\\neg r \\vee \\neg s))$ is ______.",
+          "answer": "11",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Discrete Mathematics",
+          "topic": "Propositional logic"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $a_n$ be the number of $n$-bit strings that do NOT contain two consecutive 1s. Which one of the following is the recurrence relation for $a_n$?",
+          "options": {
+            "A": "$a_n = a_{n-1} + 2a_{n-2}$",
+            "B": "$a_n = a_{n-1} + a_{n-2}$",
+            "C": "$a_n = 2a_{n-1} + a_{n-2}$",
+            "D": "$a_n = 2a_{n-1} + 2a_{n-2}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Discrete Mathematics",
+          "topic": "Recurrence relations"
+        },
+        {
+          "number": 3,
+          "type": "NUMERIC",
+          "text": "$\\displaystyle\\lim_{x \\to 4} \\frac{\\sin(x-4)}{x-4} =$ ______.",
+          "answer": "1",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Limits"
+        },
+        {
+          "number": 4,
+          "type": "NUMERIC",
+          "text": "A probability density function on the interval $[a, 1]$ is given by $1/x^2$ and outside this interval the value of the function is zero. The value of $a$ is ______.",
+          "answer": "0.5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability density function"
+        },
+        {
+          "number": 5,
+          "type": "NUMERIC",
+          "text": "Two eigenvalues of a $3 \\times 3$ real matrix $P$ are $(2 + \\sqrt{-1})$ and 3. The determinant of $P$ is ______.",
+          "answer": "15",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the Boolean operator # with the following properties:\n$x \\# 0 = x$, $x \\# 1 = \\bar{x}$, $x \\# x = 0$ and $x \\# \\bar{x} = 1$. Then $x \\# y$ is equivalent to",
+          "options": {
+            "A": "$x\\bar{y} + \\bar{x}y$",
+            "B": "$x\\bar{y} + \\bar{x}\\bar{y}$",
+            "C": "$\\bar{x}y + xy$",
+            "D": "$xy + \\bar{x}\\bar{y}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Logic",
+          "topic": "Boolean algebra"
+        },
+        {
+          "number": 7,
+          "type": "NUMERIC",
+          "text": "The 16-bit 2’s complement representation of an integer is 1111 1111 1111 0101; its decimal representation is ______.",
+          "answer": "-11",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Digital Logic",
+          "topic": "Number representation"
+        },
+        {
+          "number": 8,
+          "type": "NUMERIC",
+          "text": "We want to design a synchronous counter that counts the sequence 0-1-0-2-0-3 and then repeats. The minimum number of J-K flip-flops required to implement this counter is ______.",
+          "answer": "3,4",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Digital Logic",
+          "topic": "Counters"
+        },
+        {
+          "number": 9,
+          "type": "NUMERIC",
+          "text": "A processor can support a maximum memory of 4 GB, where the memory is word-addressable (a word consists of two bytes). The size of the address bus of the processor is at least ______ bits.",
+          "answer": "31",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Memory addressing"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "A queue is implemented using an array such that ENQUEUE and DEQUEUE operations are performed efficiently. Which one of the following statements is CORRECT ($n$ refers to the number of items in the queue)?",
+          "options": {
+            "A": "Both operations can be performed in $O(1)$ time",
+            "B": "At most one operation can be performed in $O(1)$ time but the worst case time for the other operation will be $\\Omega(n)$",
+            "C": "The worst case time complexity for both operations will be $\\Omega(n)$",
+            "D": "Worst case time complexity for both operations will be $\\Omega(\\log n)$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Programming and Data Structures",
+          "topic": "Queues"
+        },
+        {
+          "number": 11,
+          "type": "NUMERIC",
+          "text": "Consider the following directed graph:\n\nThe number of different topological orderings of the vertices of the graph is ______.",
+          "image": "q11.png",
+          "answer": "6",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Algorithms",
+          "topic": "Topological sort"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following C program.\n\n```\nvoid f(int, short);\nvoid main()\n{\n    int i = 100;\n    short s = 12;\n    short *p = &s;\n    __________ ;    // call to f()\n}\n```\n\nWhich one of the following expressions, when placed in the blank above, will NOT result in a type checking error?",
+          "options": {
+            "A": "f(s,*s)",
+            "B": "i = f(i,s)",
+            "C": "f(i,*s)",
+            "D": "f(i,*p)"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Programming and Data Structures",
+          "topic": "Functions and pointers"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "The worst case running times of Insertion sort, Merge sort and Quick sort, respectively, are:",
+          "options": {
+            "A": "$\\Theta(n \\log n)$, $\\Theta(n \\log n)$, and $\\Theta(n^2)$",
+            "B": "$\\Theta(n^2)$, $\\Theta(n^2)$, and $\\Theta(n \\log n)$",
+            "C": "$\\Theta(n^2)$, $\\Theta(n \\log n)$, and $\\Theta(n \\log n)$",
+            "D": "$\\Theta(n^2)$, $\\Theta(n \\log n)$, and $\\Theta(n^2)$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Algorithms",
+          "topic": "Sorting"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $G$ be a weighted connected undirected graph with distinct positive edge weights. If every edge weight is increased by the same value, then which of the following statements is/are TRUE?\n\nP: Minimum spanning tree of $G$ does not change\nQ: Shortest path between any pair of vertices does not change",
+          "options": {
+            "A": "P only",
+            "B": "Q only",
+            "C": "Neither P nor Q",
+            "D": "Both P and Q"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Algorithms",
+          "topic": "Minimum spanning tree"
+        },
+        {
+          "number": 15,
+          "type": "NUMERIC",
+          "text": "Consider the following C program.\n\n```\n#include<stdio.h>\nvoid mystery(int *ptra, int *ptrb) {\n    int *temp;\n    temp = ptrb;\n    ptrb = ptra;\n    ptra = temp;\n}\nint main() {\n    int a=2016, b=0, c=4, d=42;\n    mystery(&a, &b);\n    if (a < c)\n        mystery(&c, &a);\n    mystery(&a, &d);\n    printf(\"%d\\n\", a);\n}\n```\n\nThe output of the program is ______.",
+          "answer": "2016",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Programming and Data Structures",
+          "topic": "Pointers"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following languages is generated by the given grammar?\n\n$$S \\longrightarrow aS \\mid bS \\mid \\varepsilon$$",
+          "options": {
+            "A": "$\\{a^n b^m \\mid n, m \\geq 0\\}$",
+            "B": "$\\{w \\in \\{a, b\\}^* \\mid w \\text{ has equal number of a’s and b’s}\\}$",
+            "C": "$\\{a^n \\mid n \\geq 0\\} \\cup \\{b^n \\mid n \\geq 0\\} \\cup \\{a^n b^n \\mid n \\geq 0\\}$",
+            "D": "$\\{a, b\\}^*$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Computation",
+          "topic": "Regular grammars"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following decision problems are undecidable?\n\nI. Given NFAs $N_1$ and $N_2$, is $L(N_1) \\cap L(N_2) = \\Phi$?\nII. Given a CFG $G = (N, \\Sigma, P, S)$ and a string $x \\in \\Sigma^*$, does $x \\in L(G)$?\nIII. Given CFGs $G_1$ and $G_2$, is $L(G_1) = L(G_2)$?\nIV. Given a TM $M$, is $L(M) = \\Phi$?",
+          "options": {
+            "A": "I and IV only",
+            "B": "II and III only",
+            "C": "III and IV only",
+            "D": "II and IV only"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Computation",
+          "topic": "Decidability"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following regular expressions represents the language: the set of all binary strings having two consecutive 0s and two consecutive 1s?",
+          "options": {
+            "A": "$(0+1)^*0011(0+1)^* + (0+1)^*1100(0+1)^*$",
+            "B": "$(0+1)^*(00(0+1)^*11 + 11(0+1)^*00)(0+1)^*$",
+            "C": "$(0+1)^*00(0+1)^* + (0+1)^*11(0+1)^*$",
+            "D": "$00(0+1)^*11 + 11(0+1)^*00$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Computation",
+          "topic": "Regular expressions"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "Consider the following code segment.\n\n```\nx = u - t;\ny = x * v;\nx = y + w;\ny = t - z;\ny = x * y;\n```\n\nThe minimum number of total variables required to convert the above code segment to static single assignment form is ______.",
+          "answer": "10",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Compiler Design",
+          "topic": "Static single assignment"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider an arbitrary set of CPU-bound processes with unequal CPU burst lengths submitted at the same time to a computer system. Which one of the following process scheduling algorithms would minimize the average waiting time in the ready queue?",
+          "options": {
+            "A": "Shortest remaining time first",
+            "B": "Round-robin with time quantum less than the shortest CPU burst",
+            "C": "Uniform random",
+            "D": "Highest priority first with priority proportional to CPU burst length"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Operating Systems",
+          "topic": "CPU scheduling"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following is NOT a superkey in a relational schema with attributes $V, W, X, Y, Z$ and primary key $VY$?",
+          "options": {
+            "A": "$VXYZ$",
+            "B": "$VWXZ$",
+            "C": "$VWXY$",
+            "D": "$VWXYZ$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Databases",
+          "topic": "Keys"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following is NOT a part of the ACID properties of database transactions?",
+          "options": {
+            "A": "Atomicity",
+            "B": "Consistency",
+            "C": "Isolation",
+            "D": "Deadlock-freedom"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Databases",
+          "topic": "Transactions"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "A database of research articles in a journal uses the following schema.\n\n(VOLUME, NUMBER, STARTPAGE, ENDPAGE, TITLE, YEAR, PRICE)\n\nThe primary key is (VOLUME, NUMBER, STARTPAGE, ENDPAGE) and the following functional dependencies exist in the schema.\n\n(VOLUME, NUMBER, STARTPAGE, ENDPAGE) $\\rightarrow$ TITLE\n(VOLUME, NUMBER) $\\rightarrow$ YEAR\n(VOLUME, NUMBER, STARTPAGE, ENDPAGE) $\\rightarrow$ PRICE\n\nThe database is redesigned to use the following schemas.\n\n(VOLUME, NUMBER, STARTPAGE, ENDPAGE, TITLE, PRICE)\n(VOLUME, NUMBER, YEAR)\n\nWhich is the weakest normal form that the new database satisfies, but the old one does not?",
+          "options": {
+            "A": "1NF",
+            "B": "2NF",
+            "C": "3NF",
+            "D": "BCNF"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Databases",
+          "topic": "Normal forms"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following protocols is NOT used to resolve one form of address to another one?",
+          "options": {
+            "A": "DNS",
+            "B": "ARP",
+            "C": "DHCP",
+            "D": "RARP"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Computer Networks",
+          "topic": "Address resolution"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following is/are example(s) of stateful application layer protocols?\n\n(i) HTTP\n(ii) FTP\n(iii) TCP\n(iv) POP3",
+          "options": {
+            "A": "(i) and (ii) only",
+            "B": "(ii) and (iii) only",
+            "C": "(ii) and (iv) only",
+            "D": "(iv) only"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Computer Networks",
+          "topic": "Application layer protocols"
+        },
+        {
+          "number": 26,
+          "type": "NUMERIC",
+          "text": "The coefficient of $x^{12}$ in $(x^3 + x^4 + x^5 + x^6 + \\cdots)^3$ is ______.",
+          "answer": "10",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Discrete Mathematics",
+          "topic": "Generating functions"
+        },
+        {
+          "number": 27,
+          "type": "NUMERIC",
+          "text": "Consider the recurrence relation $a_1 = 8$, $a_n = 6n^2 + 2n + a_{n-1}$. Let $a_{99} = K \\times 10^4$. The value of $K$ is ______.",
+          "answer": "197.9,198.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Discrete Mathematics",
+          "topic": "Recurrence relations"
+        },
+        {
+          "number": 28,
+          "type": "NUMERIC",
+          "text": "A function $f : \\mathbb{N}^+ \\rightarrow \\mathbb{N}^+$, defined on the set of positive integers $\\mathbb{N}^+$, satisfies the following properties:\n\n$$\\begin{array}{ll} f(n) = f(n/2) & \\text{if } n \\text{ is even} \\\\ f(n) = f(n+5) & \\text{if } n \\text{ is odd} \\end{array}$$\n\nLet $R = \\{i \\mid \\exists j : f(j) = i\\}$ be the set of distinct values that $f$ takes. The maximum possible size of $R$ is ______.",
+          "answer": "2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Discrete Mathematics",
+          "topic": "Functions"
+        },
+        {
+          "number": 29,
+          "type": "NUMERIC",
+          "text": "Consider the following experiment.\n\nStep 1. Flip a fair coin twice.\nStep 2. If the outcomes are (TAILS, HEADS) then output $Y$ and stop.\nStep 3. If the outcomes are either (HEADS, HEADS) or (HEADS, TAILS), then output $N$ and stop.\nStep 4. If the outcomes are (TAILS, TAILS), then go to Step 1.\n\nThe probability that the output of the experiment is $Y$ is (up to two decimal places) ______.",
+          "answer": "0.33,0.34",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the two cascaded 2-to-1 multiplexers as shown in the figure.\n\nThe minimal sum of products form of the output $X$ is",
+          "image": "q30.png",
+          "options": {
+            "A": "$\\bar{P}\\bar{Q} + PQR$",
+            "B": "$\\bar{P}Q + QR$",
+            "C": "$PQ + \\bar{P}\\bar{Q}R$",
+            "D": "$\\bar{Q}\\bar{R} + PQR$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Logic",
+          "topic": "Multiplexers"
+        },
+        {
+          "number": 31,
+          "type": "NUMERIC",
+          "text": "The size of the data count register of a DMA controller is 16 bits. The processor needs to transfer a file of 29,154 kilobytes from disk to main memory. The memory is byte addressable. The minimum number of times the DMA controller needs to get the control of the system bus from the processor to transfer the file from the disk to main memory is ______.",
+          "answer": "456",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Organization and Architecture",
+          "topic": "DMA"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "The stage delays in a 4-stage pipeline are 800, 500, 400 and 300 picoseconds. The first stage (with delay 800 picoseconds) is replaced with a functionally equivalent design involving two stages with respective delays 600 and 350 picoseconds. The throughput increase of the pipeline is ______ percent.",
+          "answer": "33,34",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Pipelining"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a carry lookahead adder for adding two $n$-bit integers, built using gates of fan-in at most two. The time to perform addition using this adder is",
+          "options": {
+            "A": "$\\Theta(1)$",
+            "B": "$\\Theta(\\log(n))$",
+            "C": "$\\Theta(\\sqrt{n})$",
+            "D": "$\\Theta(n)$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Logic",
+          "topic": "Adders"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "The following function computes the maximum value contained in an integer array p[] of size n (n >= 1).\n\n```\nint max(int *p, int n) {\n    int a=0, b=n-1;\n\n    while (__________) {\n        if (p[a] <= p[b]) { a = a+1; }\n        else              { b = b-1; }\n    }\n\n    return p[a];\n}\n```\n\nThe missing loop condition is",
+          "options": {
+            "A": "a != n",
+            "B": "b != 0",
+            "C": "b > (a + 1)",
+            "D": "b != a"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Programming and Data Structures",
+          "topic": "Arrays"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "What will be the output of the following C program?\n\n```\nvoid count(int n){\n    static int d=1;\n\n    printf(\"%d \", n);\n    printf(\"%d \", d);\n    d++;\n    if(n>1) count(n-1);\n    printf(\"%d \", d);\n}\n\nvoid main(){\n    count(3);\n}\n```",
+          "options": {
+            "A": "3 1 2 2 1 3 4 4 4",
+            "B": "3 1 2 1 1 1 2 2 2",
+            "C": "3 1 2 2 1 3 4",
+            "D": "3 1 2 1 1 1 2"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Programming and Data Structures",
+          "topic": "Recursion and static variables"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "What will be the output of the following pseudo-code when parameters are passed by reference and dynamic scoping is assumed?\n\n```\na=3;\nvoid n(x) {x = x * a; print(x);}\nvoid m(y) {a = 1; a = y - a; n(a); print(a);}\nvoid main() {m(a);}\n```",
+          "options": {
+            "A": "6, 2",
+            "B": "6, 6",
+            "C": "4, 2",
+            "D": "4, 4"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Programming and Data Structures",
+          "topic": "Parameter passing and scoping"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "An operator delete($i$) for a binary heap data structure is to be designed to delete the item in the $i$-th node. Assume that the heap is implemented in an array and $i$ refers to the $i$-th index of the array. If the heap tree has depth $d$ (number of edges on the path from the root to the farthest leaf), then what is the time complexity to re-fix the heap efficiently after the removal of the element?",
+          "options": {
+            "A": "$O(1)$",
+            "B": "$O(d)$ but not $O(1)$",
+            "C": "$O(2^d)$ but not $O(d)$",
+            "D": "$O(d2^d)$ but not $O(2^d)$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Programming and Data Structures",
+          "topic": "Heaps"
+        },
+        {
+          "number": 38,
+          "type": "NUMERIC",
+          "text": "Consider the weighted undirected graph with 4 vertices, where the weight of edge $\\{i, j\\}$ is given by the entry $W_{ij}$ in the matrix $W$.\n\n$$W = \\begin{bmatrix} 0 & 2 & 8 & 5 \\\\ 2 & 0 & 5 & 8 \\\\ 8 & 5 & 0 & x \\\\ 5 & 8 & x & 0 \\end{bmatrix}$$\n\nThe largest possible integer value of $x$, for which at least one shortest path between some pair of vertices will contain the edge with weight $x$ is ______.",
+          "answer": "12",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Algorithms",
+          "topic": "Shortest paths"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "Let $G$ be a complete undirected graph on 4 vertices, having 6 edges with weights being 1, 2, 3, 4, 5, and 6. The maximum possible weight that a minimum weight spanning tree of $G$ can have is ______.",
+          "answer": "7",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Algorithms",
+          "topic": "Minimum spanning tree"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "$G = (V, E)$ is an undirected simple graph in which each edge has a distinct weight, and $e$ is a particular edge of $G$. Which of the following statements about the minimum spanning trees (MSTs) of $G$ is/are TRUE?\n\nI. If $e$ is the lightest edge of some cycle in $G$, then every MST of $G$ includes $e$\nII. If $e$ is the heaviest edge of some cycle in $G$, then every MST of $G$ excludes $e$",
+          "options": {
+            "A": "I only",
+            "B": "II only",
+            "C": "both I and II",
+            "D": "neither I nor II"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Algorithms",
+          "topic": "Minimum spanning tree"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "Let $Q$ denote a queue containing sixteen numbers and $S$ be an empty stack. Head($Q$) returns the element at the head of the queue $Q$ without removing it from $Q$. Similarly Top($S$) returns the element at the top of $S$ without removing it from $S$. Consider the algorithm given below.\n\n```\nwhile Q is not Empty do\n    if S is Empty OR Top(S) ≤ Head(Q) then\n        x := Dequeue(Q);\n        Push(S, x);\n    else\n        x := Pop(S);\n        Enqueue(Q, x);\n    end\nend\n```\n\nThe maximum possible number of iterations of the while loop in the algorithm is ______.",
+          "answer": "256",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Programming and Data Structures",
+          "topic": "Stacks and queues"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following context-free grammars:\n\n$G_1$: $S \\rightarrow aS \\mid B$, $B \\rightarrow b \\mid bB$\n$G_2$: $S \\rightarrow aA \\mid bB$, $A \\rightarrow aA \\mid B \\mid \\varepsilon$, $B \\rightarrow bB \\mid \\varepsilon$\n\nWhich one of the following pairs of languages is generated by $G_1$ and $G_2$, respectively?",
+          "options": {
+            "A": "$\\{a^m b^n \\mid m > 0 \\text{ or } n > 0\\}$ and $\\{a^m b^n \\mid m > 0 \\text{ and } n > 0\\}$",
+            "B": "$\\{a^m b^n \\mid m > 0 \\text{ and } n > 0\\}$ and $\\{a^m b^n \\mid m > 0 \\text{ or } n \\geq 0\\}$",
+            "C": "$\\{a^m b^n \\mid m \\geq 0 \\text{ or } n > 0\\}$ and $\\{a^m b^n \\mid m > 0 \\text{ and } n > 0\\}$",
+            "D": "$\\{a^m b^n \\mid m \\geq 0 \\text{ and } n > 0\\}$ and $\\{a^m b^n \\mid m > 0 \\text{ or } n > 0\\}$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Computation",
+          "topic": "Context-free grammars"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the transition diagram of a PDA given below with input alphabet $\\Sigma = \\{a, b\\}$ and stack alphabet $\\Gamma = \\{X, Z\\}$. $Z$ is the initial stack symbol. Let $L$ denote the language accepted by the PDA.\n\nWhich one of the following is TRUE?",
+          "image": "q43.png",
+          "options": {
+            "A": "$L = \\{a^n b^n \\mid n \\geq 0\\}$ and is not accepted by any finite automata",
+            "B": "$L = \\{a^n \\mid n \\geq 0\\} \\cup \\{a^n b^n \\mid n \\geq 0\\}$ and is not accepted by any deterministic PDA",
+            "C": "$L$ is not accepted by any Turing machine that halts on every input",
+            "D": "$L = \\{a^n \\mid n \\geq 0\\} \\cup \\{a^n b^n \\mid n \\geq 0\\}$ and is deterministic context-free"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Computation",
+          "topic": "Pushdown automata"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $X$ be a recursive language and $Y$ be a recursively enumerable but not recursive language. Let $W$ and $Z$ be two languages such that $\\overline{Y}$ reduces to $W$, and $Z$ reduces to $\\overline{X}$ (reduction means the standard many-one reduction). Which one of the following statements is TRUE?",
+          "options": {
+            "A": "$W$ can be recursively enumerable and $Z$ is recursive.",
+            "B": "$W$ can be recursive and $Z$ is recursively enumerable.",
+            "C": "$W$ is not recursively enumerable and $Z$ is recursive.",
+            "D": "$W$ is not recursively enumerable and $Z$ is not recursive."
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Computation",
+          "topic": "Reductions"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "The attributes of three arithmetic operators in some programming language are given below.\n\n$$\\begin{array}{|c|c|c|c|}\\hline \\text{Operator} & \\text{Precedence} & \\text{Associativity} & \\text{Arity} \\\\ \\hline + & \\text{High} & \\text{Left} & \\text{Binary} \\\\ \\hline - & \\text{Medium} & \\text{Right} & \\text{Binary} \\\\ \\hline * & \\text{Low} & \\text{Left} & \\text{Binary} \\\\ \\hline \\end{array}$$\n\nThe value of the expression $2 - 5 + 1 - 7 * 3$ in this language is ______.",
+          "answer": "9",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Compiler Design",
+          "topic": "Operator precedence and associativity"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following Syntax Directed Translation Scheme (SDTS), with non-terminals {S, A} and terminals {a, b}.\n\n$$\\begin{array}{clll} \\text{S} & \\longrightarrow & \\text{aA} & \\{\\text{ print 1 }\\} \\\\ \\text{S} & \\longrightarrow & \\text{a} & \\{\\text{ print 2 }\\} \\\\ \\text{A} & \\longrightarrow & \\text{Sb} & \\{\\text{ print 3 }\\} \\end{array}$$\n\nUsing the above SDTS, the output printed by a bottom-up parser, for the input aab is:",
+          "options": {
+            "A": "1 3 2",
+            "B": "2 2 3",
+            "C": "2 3 1",
+            "D": "syntax error"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Compiler Design",
+          "topic": "Syntax directed translation"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "Consider a computer system with 40-bit virtual addressing and page size of sixteen kilobytes. If the computer system has a one-level page table per process and each page table entry requires 48 bits, then the size of the per-process page table is ______ megabytes.",
+          "answer": "384",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Operating Systems",
+          "topic": "Paging"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "Consider a disk queue with requests for I/O to blocks on cylinders 47, 38, 121, 191, 87, 11, 92, 10. The C-LOOK scheduling algorithm is used. The head is initially at cylinder number 63, moving towards larger cylinder numbers on its servicing pass. The cylinders are numbered from 0 to 199. The total head movement (in number of cylinders) incurred while servicing these requests is ______.",
+          "answer": "346",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Operating Systems",
+          "topic": "Disk scheduling"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "Consider a computer system with ten physical page frames. The system is provided with an access sequence $(a_1, a_2, \\ldots, a_{20}, a_1, a_2, \\ldots, a_{20})$, where each $a_i$ is a distinct virtual page number. The difference in the number of page faults between the last-in-first-out page replacement policy and the optimal page replacement policy is ______.",
+          "answer": "1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Operating Systems",
+          "topic": "Page replacement"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following proposed solution for the critical section problem. There are $n$ processes: $P_0 \\ldots P_{n-1}$. In the code, function pmax returns an integer not smaller than any of its arguments. For all $i$, t[i] is initialized to zero.\n\nCode for $P_i$:\n\n```\ndo {\n    c[i]=1; t[i] = pmax(t[0],...,t[n-1])+1; c[i]=0;\n    for every j ≠ i in {0,...,n-1} {\n        while (c[j]);\n        while (t[j] != 0 && t[j]<=t[i]);\n    }\n    Critical Section;\n    t[i]=0;\n    Remainder Section;\n} while (true);\n```\n\nWhich one of the following is TRUE about the above solution?",
+          "options": {
+            "A": "At most one process can be in the critical section at any time",
+            "B": "The bounded wait condition is satisfied",
+            "C": "The progress condition is satisfied",
+            "D": "It cannot cause a deadlock"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Operating Systems",
+          "topic": "Process synchronization"
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following two phase locking protocol. Suppose a transaction $T$ accesses (for read or write operations), a certain set of objects $\\{O_1, \\ldots, O_k\\}$. This is done in the following manner:\n\nStep 1. $T$ acquires exclusive locks to $O_1, \\ldots, O_k$ in increasing order of their addresses.\nStep 2. The required operations are performed.\nStep 3. All locks are released.\n\nThis protocol will",
+          "options": {
+            "A": "guarantee serializability and deadlock-freedom",
+            "B": "guarantee neither serializability nor deadlock-freedom",
+            "C": "guarantee serializability but not deadlock-freedom",
+            "D": "guarantee deadlock-freedom but not serializability"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Databases",
+          "topic": "Concurrency control"
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider that B wants to send a message $m$ that is digitally signed to A. Let the pair of private and public keys for A and B be denoted by $K_x^-$ and $K_x^+$ for $x = A, B$, respectively. Let $K_x(m)$ represent the operation of encrypting $m$ with a key $K_x$ and $H(m)$ represent the message digest. Which one of the following indicates the CORRECT way of sending the message $m$ along with the digital signature to A?",
+          "options": {
+            "A": "$\\{m, K_B^+(H(m))\\}$",
+            "B": "$\\{m, K_B^-(H(m))\\}$",
+            "C": "$\\{m, K_A^-(H(m))\\}$",
+            "D": "$\\{m, K_A^+(m)\\}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Computer Networks",
+          "topic": "Digital signatures"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "An IP datagram of size 1000 bytes arrives at a router. The router has to forward this packet on a link whose MTU (maximum transmission unit) is 100 bytes. Assume that the size of the IP header is 20 bytes.\n\nThe number of fragments that the IP datagram will be divided into for transmission is ______.",
+          "answer": "13",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Networks",
+          "topic": "IP fragmentation"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "For a host machine that uses the token bucket algorithm for congestion control, the token bucket has a capacity of 1 megabyte and the maximum output rate is 20 megabytes per second. Tokens arrive at a rate to sustain output at a rate of 10 megabytes per second. The token bucket is currently full and the machine needs to send 12 megabytes of data. The minimum time required to transmit the data is ______ seconds.",
+          "answer": "1.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Networks",
+          "topic": "Token bucket"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "A sender uses the Stop-and-Wait ARQ protocol for reliable transmission of frames. Frames are of size 1000 bytes and the transmission rate at the sender is 80 Kbps (1Kbps = 1000 bits/second). Size of an acknowledgement is 100 bytes and the transmission rate at the receiver is 8 Kbps. The one-way propagation delay is 100 milliseconds.\n\nAssuming no frame is lost, the sender throughput is ______ bytes/second.",
+          "answer": "2500",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Networks",
+          "topic": "Stop-and-Wait ARQ"
+        }
+      ]
+    }
+  ]
+}

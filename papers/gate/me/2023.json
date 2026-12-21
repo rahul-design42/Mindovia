@@ -1,0 +1,956 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-me-2023",
+  "exam": "GATE",
+  "branch": "ME",
+  "year": 2023,
+  "set": null,
+  "title": "GATE 2023 Mechanical Engineering",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2026.iitg.ac.in",
+    "file": "ME2023.pdf",
+    "answerKey": "official"
+  },
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "He did not manage to fix the car himself, so he ______ in the garage.",
+          "options": {
+            "A": "got it fixed",
+            "B": "getting it fixed",
+            "C": "gets fixed",
+            "D": "got fixed"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Verb Forms"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Planting : Seed : : Raising : ______\n\n(By word meaning)",
+          "options": {
+            "A": "Child",
+            "B": "Temperature",
+            "C": "Height",
+            "D": "Lift"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Verbal Analogy"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "A certain country has 504 universities and 25951 colleges. These are categorised into Grades I, II, and III as shown in the given pie charts.\n\nWhat is the percentage, correct to one decimal place, of higher education institutions (colleges and universities) that fall into Grade III?",
+          "image": "ga-q3.png",
+          "options": {
+            "A": "22.7",
+            "B": "23.7",
+            "C": "15.0",
+            "D": "66.8"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Data Interpretation"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "The minute-hand and second-hand of a clock cross each other ______ times between 09:15:00 AM and 09:45:00 AM on a day.",
+          "options": {
+            "A": "30",
+            "B": "15",
+            "C": "29",
+            "D": "31"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Clocks"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "The symbols ○, *, △, and □ are to be filled, one in each box, as shown below.\n\nThe rules for filling in the four symbols are as follows.\n\n1) Every row and every column must contain each of the four symbols.\n2) Every 2×2 square delineated by bold lines must contain each of the four symbols.\n\nWhich symbol will occupy the box marked with ‘?’ in the partially filled figure?",
+          "image": "ga-q5.png",
+          "options": {
+            "A": "○",
+            "B": "*",
+            "C": "△",
+            "D": "□"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Logical Puzzle"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "In a recently held parent-teacher meeting, the teachers had very few complaints about Ravi. After all, Ravi was a hardworking and kind student. Incidentally, almost all of Ravi’s friends at school were hardworking and kind too. But the teachers drew attention to Ravi’s complete lack of interest in sports. The teachers believed that, along with some of his friends who showed similar disinterest in sports, Ravi needed to engage in some sports for his overall development.\n\nBased only on the information provided above, which one of the following statements can be logically inferred with certainty?",
+          "options": {
+            "A": "All of Ravi’s friends are hardworking and kind.",
+            "B": "No one who is not a friend of Ravi is hardworking and kind.",
+            "C": "None of Ravi’s friends are interested in sports.",
+            "D": "Some of Ravi’s friends are hardworking and kind."
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical Inference"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following inequalities\n\n$$p^2 - 4q < 4$$\n\n$$3p + 2q < 6$$\n\nwhere $p$ and $q$ are positive integers.\n\nThe value of $(p + q)$ is ______.",
+          "options": {
+            "A": "2",
+            "B": "1",
+            "C": "3",
+            "D": "4"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Inequalities"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the sentence sequences in the given options creates a coherent narrative?\n\n(i) I could not bring myself to knock.\n(ii) There was a murmur of unfamiliar voices coming from the big drawing room and the door was firmly shut.\n(iii) The passage was dark for a bit, but then it suddenly opened into a bright kitchen.\n(iv) I decided I would rather wander down the passage.",
+          "options": {
+            "A": "(iv), (i), (iii), (ii)",
+            "B": "(iii), (i), (ii), (iv)",
+            "C": "(ii), (i), (iv), (iii)",
+            "D": "(i), (iii), (ii), (iv)"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Sentence Ordering"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "How many pairs of sets (S,T) are possible among the subsets of {1, 2, 3, 4, 5, 6} that satisfy the condition that S is a subset of T?",
+          "options": {
+            "A": "729",
+            "B": "728",
+            "C": "665",
+            "D": "664"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Sets"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "An opaque pyramid (shown below), with a square base and isosceles faces, is suspended in the path of a parallel beam of light, such that its shadow is cast on a screen oriented perpendicular to the direction of the light beam. The pyramid can be reoriented in any direction within the light beam. Under these conditions, which one of the shadows P, Q, R, and S is NOT possible?",
+          "image": "ga-q10.png",
+          "options": {
+            "A": "P",
+            "B": "Q",
+            "C": "R",
+            "D": "S"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Spatial Reasoning"
+        }
+      ]
+    },
+    {
+      "title": "Mechanical Engineering",
+      "questions": [
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "A machine produces a defective component with a probability of 0.015. The number of defective components in a packed box containing 200 components produced by the machine follows a Poisson distribution. The mean and the variance of the distribution are",
+          "options": {
+            "A": "3 and 3, respectively",
+            "B": "$\\sqrt{3}$ and $\\sqrt{3}$, respectively",
+            "C": "0.015 and 0.015, respectively",
+            "D": "3 and 9, respectively"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Poisson Distribution"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "The figure shows the plot of a function over the interval [-4, 4]. Which one of the options given CORRECTLY identifies the function?",
+          "image": "q12.png",
+          "options": {
+            "A": "$|2 - x|$",
+            "B": "$|2 - |x||$",
+            "C": "$|2 + |x||$",
+            "D": "$2 - |x|$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Functions and Graphs"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "With reference to the Economic Order Quantity (EOQ) model, which one of the options given is correct?",
+          "image": "q13.png",
+          "options": {
+            "A": "Curve P1: Total cost, Curve P2: Holding cost, Curve P3: Setup cost, and Curve P4: Production cost.",
+            "B": "Curve P1: Holding cost, Curve P2: Setup cost, Curve P3: Production cost, and Curve P4: Total cost.",
+            "C": "Curve P1: Production cost, Curve P2: Holding cost, Curve P3: Total cost, and Curve P4: Setup cost.",
+            "D": "Curve P1: Total cost, Curve P2: Production cost, Curve P3: Holding cost, and Curve P4: Setup cost."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Industrial Engineering",
+          "topic": "Economic Order Quantity"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the options given represents the feasible region of the linear programming model:\n\n$$\\text{Maximize } 45X_1 + 60X_2$$\n\n$$X_1 \\le 45$$\n\n$$X_2 \\le 50$$\n\n$$10X_1 + 10X_2 \\ge 600$$\n\n$$25X_1 + 5X_2 \\le 750$$",
+          "image": "q14.png",
+          "options": {
+            "A": "Region P",
+            "B": "Region Q",
+            "C": "Region R",
+            "D": "Region S"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Industrial Engineering",
+          "topic": "Linear Programming"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "A cuboidal part has to be accurately positioned first, arresting six degrees of freedom and then clamped in a fixture, to be used for machining. Locating pins in the form of cylinders with hemi-spherical tips are to be placed on the fixture for positioning. Four different configurations of locating pins are proposed as shown. Which one of the options given is correct?",
+          "image": "q15.png",
+          "options": {
+            "A": "Configuration P1 arrests 6 degrees of freedom, while Configurations P2 and P4 are over-constrained and Configuration P3 is under-constrained.",
+            "B": "Configuration P2 arrests 6 degrees of freedom, while Configurations P1 and P3 are over-constrained and Configuration P4 is under-constrained.",
+            "C": "Configuration P3 arrests 6 degrees of freedom, while Configurations P2 and P4 are over-constrained and Configuration P1 is under-constrained.",
+            "D": "Configuration P4 arrests 6 degrees of freedom, while Configurations P1 and P3 are over-constrained and Configuration P2 is under-constrained."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Jigs and Fixtures"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "The effective stiffness of a cantilever beam of length $L$ and flexural rigidity $EI$ subjected to a transverse tip load W is",
+          "image": "q16.png",
+          "options": {
+            "A": "$\\frac{3EI}{L^3}$",
+            "B": "$\\frac{2EI}{L^3}$",
+            "C": "$\\frac{L^3}{2EI}$",
+            "D": "$\\frac{L^3}{3EI}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Mechanics of Materials",
+          "topic": "Deflection of Beams"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "The options show frames consisting of rigid bars connected by pin joints. Which one of the frames is non-rigid?",
+          "optionImages": {
+            "A": "q17-a.png",
+            "B": "q17-b.png",
+            "C": "q17-c.png",
+            "D": "q17-d.png"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mechanics",
+          "topic": "Trusses and Frames"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "The S-N curve from a fatigue test for steel is shown. Which one of the options gives the endurance limit?",
+          "image": "q18.png",
+          "options": {
+            "A": "$S_{ut}$",
+            "B": "$S_2$",
+            "C": "$S_3$",
+            "D": "$S_4$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Machine Design",
+          "topic": "Fatigue"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "Air (density = 1.2 $\\text{kg/m}^3$, kinematic viscosity = $1.5 \\times 10^{-5}$ $\\text{m}^2\\text{/s}$) flows over a flat plate with a free-stream velocity of 2 m/s. The wall shear stress at a location 15 mm from the leading edge is $\\tau_w$. What is the wall shear stress at a location 30 mm from the leading edge?",
+          "options": {
+            "A": "$\\tau_w / 2$",
+            "B": "$\\sqrt{2}\\, \\tau_w$",
+            "C": "$2\\, \\tau_w$",
+            "D": "$\\tau_w / \\sqrt{2}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Boundary Layer"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider an isentropic flow of air (ratio of specific heats = 1.4) through a duct as shown in the figure.\n\nThe variations in the flow across the cross-section are negligible. The flow conditions at Location 1 are given as follows:\n\n$$P_1 = 100 \\text{ kPa}, \\; \\rho_1 = 1.2 \\text{ kg/m}^3, \\; u_1 = 400 \\text{ m/s}$$\n\nThe duct cross-sectional area at Location 2 is given by $\\text{A}_2 = 2\\text{A}_1$, where $\\text{A}_1$ denotes the duct cross-sectional area at Location 1. Which one of the given statements about the velocity $u_2$ and pressure $P_2$ at Location 2 is TRUE?",
+          "image": "q20.png",
+          "options": {
+            "A": "$u_2 < u_1, \\; P_2 < P_1$",
+            "B": "$u_2 < u_1, \\; P_2 > P_1$",
+            "C": "$u_2 > u_1, \\; P_2 < P_1$",
+            "D": "$u_2 > u_1, \\; P_2 > P_1$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Compressible Flow"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider incompressible laminar flow of a constant property Newtonian fluid in an isothermal circular tube. The flow is steady with fully-developed temperature and velocity profiles. The Nusselt number for this flow depends on",
+          "options": {
+            "A": "neither the Reynolds number nor the Prandtl number",
+            "B": "both the Reynolds and Prandtl numbers",
+            "C": "the Reynolds number but not the Prandtl number",
+            "D": "the Prandtl number but not the Reynolds number"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Heat Transfer",
+          "topic": "Internal Convection"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "A heat engine extracts heat ($Q_\\text{H}$) from a thermal reservoir at a temperature of 1000 K and rejects heat ($Q_\\text{L}$) to a thermal reservoir at a temperature of 100 K, while producing work ($W$). Which one of the combinations of [$Q_\\text{H}$, $Q_\\text{L}$ and $W$] given is allowed?",
+          "options": {
+            "A": "$Q_\\text{H}$ = 2000 J, $Q_\\text{L}$ = 500 J, $W$ = 1000 J",
+            "B": "$Q_\\text{H}$ = 2000 J, $Q_\\text{L}$ = 750 J, $W$ = 1250 J",
+            "C": "$Q_\\text{H}$ = 6000 J, $Q_\\text{L}$ = 500 J, $W$ = 5500 J",
+            "D": "$Q_\\text{H}$ = 6000 J, $Q_\\text{L}$ = 600 J, $W$ = 5500 J"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Second Law of Thermodynamics"
+        },
+        {
+          "number": 23,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Two surfaces P and Q are to be joined together. In which of the given joining operation(s), there is no melting of the two surfaces P and Q for creating the joint?",
+          "options": {
+            "A": "Arc welding",
+            "B": "Brazing",
+            "C": "Adhesive bonding",
+            "D": "Spot welding"
+          },
+          "answer": "B,C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Joining Processes"
+        },
+        {
+          "number": 24,
+          "type": "MULTIPLE_CORRECT",
+          "text": "A beam is undergoing pure bending as shown in the figure. The stress ($\\sigma$)-strain ($\\varepsilon$) curve for the material is also given. The yield stress of the material is $\\sigma_Y$. Which of the option(s) given represent(s) the bending stress distribution at cross-section AA after plastic yielding?",
+          "image": "q24.png",
+          "optionImages": {
+            "A": "q24-a.png",
+            "B": "q24-b.png",
+            "C": "q24-c.png",
+            "D": "q24-d.png"
+          },
+          "answer": "C,D",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Plastic Bending"
+        },
+        {
+          "number": 25,
+          "type": "MULTIPLE_CORRECT",
+          "text": "In a metal casting process to manufacture parts, both patterns and moulds provide shape by dictating where the material should or should not go. Which of the option(s) given correctly describe(s) the mould and the pattern?",
+          "options": {
+            "A": "Mould walls indicate boundaries within which the molten part material is allowed, while pattern walls indicate boundaries of regions where mould material is not allowed.",
+            "B": "Moulds can be used to make patterns.",
+            "C": "Pattern walls indicate boundaries within which the molten part material is allowed, while mould walls indicate boundaries of regions where mould material is not allowed.",
+            "D": "Patterns can be used to make moulds."
+          },
+          "answer": "A,B,D",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting"
+        },
+        {
+          "number": 26,
+          "type": "MULTIPLE_CORRECT",
+          "text": "The principal stresses at a point P in a solid are 70 MPa, −70 MPa and 0. The yield stress of the material is 100 MPa. Which prediction(s) about material failure at P is/are CORRECT?",
+          "options": {
+            "A": "Maximum normal stress theory predicts that the material fails",
+            "B": "Maximum shear stress theory predicts that the material fails",
+            "C": "Maximum normal stress theory predicts that the material does not fail",
+            "D": "Maximum shear stress theory predicts that the material does not fail"
+          },
+          "answer": "B,C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Theories of Failure"
+        },
+        {
+          "number": 27,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Which of the plot(s) shown is/are valid Mohr’s circle representations of a plane stress state in a material? (The center of each circle is indicated by O.)",
+          "image": "q27.png",
+          "options": {
+            "A": "M1",
+            "B": "M2",
+            "C": "M3",
+            "D": "M4"
+          },
+          "answer": "A,C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Mohr’s Circle"
+        },
+        {
+          "number": 28,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider a laterally insulated rod of length L and constant thermal conductivity. Assuming one-dimensional heat conduction in the rod, which of the following steady-state temperature profile(s) can occur without internal heat generation?",
+          "optionImages": {
+            "A": "q28-a.png",
+            "B": "q28-b.png",
+            "C": "q28-c.png",
+            "D": "q28-d.png"
+          },
+          "answer": "A,B",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Conduction"
+        },
+        {
+          "number": 29,
+          "type": "NUMERIC",
+          "text": "Two meshing spur gears 1 and 2 with diametral pitch of 8 teeth per mm and an angular velocity ratio $|\\omega_2|/|\\omega_1| = 1/4$, have their centers 30 mm apart. The number of teeth on the driver (gear 1) is ______.\n\n(Answer in integer)",
+          "image": "q29.png",
+          "answer": "95.999,96.001",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Gears"
+        },
+        {
+          "number": 30,
+          "type": "NUMERIC",
+          "text": "The figure shows a block of mass $m$ = 20 kg attached to a pair of identical linear springs, each having a spring constant $k$ = 1000 N/m. The block oscillates on a frictionless horizontal surface. Assuming free vibrations, the time taken by the block to complete ten oscillations is ______ seconds. (Rounded off to two decimal places)\n\nTake $\\pi = 3.14$.",
+          "image": "q30.png",
+          "answer": "6.27,6.29",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Free Vibrations"
+        },
+        {
+          "number": 31,
+          "type": "NUMERIC",
+          "text": "A vector field\n\n$$\\mathbf{B}(x, y, z) = x\\, \\hat{\\imath} + y\\, \\hat{\\jmath} - 2z\\, \\hat{\\text{k}}$$\n\nis defined over a conical region having height $h = 2$, base radius $r = 3$ and axis along $z$, as shown in the figure. The base of the cone lies in the $x$-$y$ plane and is centered at the origin.\n\nIf $\\mathbf{n}$ denotes the unit outward normal to the curved surface $S$ of the cone, the value of the integral\n\n$$\\int_S \\mathbf{B} \\cdot \\mathbf{n}\\, dS$$\n\nequals ______. (Answer in integer)",
+          "image": "q31.png",
+          "answer": "-0.001,0.001",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "A linear transformation maps a point $(x, y)$ in the plane to the point $(\\hat{x}, \\hat{y})$ according to the rule\n\n$$\\hat{x} = 3y, \\quad \\hat{y} = 2x.$$\n\nThen, the disc $x^2 + y^2 \\le 1$ gets transformed to a region with an area equal to ______. (Rounded off to two decimals)\n\nUse $\\pi = 3.14$.",
+          "answer": "18.80,18.90",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Linear Transformation"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "The value of $k$ that makes the complex-valued function\n\n$$f(z) = e^{-kx} (\\cos 2y - i \\sin 2y)$$\n\nanalytic, where $z = x + iy$, is ______.\n\n(Answer in integer)",
+          "answer": "1.999,2.001",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Analysis"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "The braking system shown in the figure uses a belt to slow down a pulley rotating in the clockwise direction by the application of a force $\\mathbf{P}$. The belt wraps around the pulley over an angle $\\alpha = 270$ degrees. The coefficient of friction between the belt and the pulley is 0.3. The influence of centrifugal forces on the belt is negligible.\n\nDuring braking, the ratio of the tensions $\\text{T}_1$ to $\\text{T}_2$ in the belt is equal to ______. (Rounded off to two decimal places)\n\nTake $\\pi = 3.14$.",
+          "image": "q34.png",
+          "answer": "4.05,4.15",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Belts and Brakes"
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "Consider a counter-flow heat exchanger with the inlet temperatures of two fluids (1 and 2) being $\\text{T}_{1,\\text{ in}}$ = 300 K and $\\text{T}_{2,\\text{ in}}$ = 350 K. The heat capacity rates of the two fluids are $\\text{C}_1$ = 1000 W/K and $\\text{C}_2$ = 400 W/K, and the effectiveness of the heat exchanger is 0.5. The actual heat transfer rate is ______ kW.\n\n(Answer in integer)",
+          "answer": "9.999,10.001",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Heat Exchangers"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the options given is the inverse Laplace transform of $\\frac{1}{s^3 - s}$?\n\n$u(t)$ denotes the unit-step function.",
+          "options": {
+            "A": "$\\left(-1 + \\frac{1}{2}e^{-t} + \\frac{1}{2}e^{t}\\right)u(t)$",
+            "B": "$\\left(\\frac{1}{3}e^{-t} - e^{t}\\right)u(t)$",
+            "C": "$\\left(-1 + \\frac{1}{2}e^{-(t-1)} + \\frac{1}{2}e^{(t-1)}\\right)u(t - 1)$",
+            "D": "$\\left(-1 - \\frac{1}{2}e^{-(t-1)} - \\frac{1}{2}e^{(t-1)}\\right)u(t - 1)$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "A spherical ball weighing 2 kg is dropped from a height of 4.9 m onto an immovable rigid block as shown in the figure. If the collision is perfectly elastic, what is the momentum vector of the ball (in kg m/s) just after impact?\n\nTake the acceleration due to gravity to be $g = 9.8 \\text{ m/s}^2$. Options have been rounded off to one decimal place.",
+          "image": "q37.png",
+          "options": {
+            "A": "$19.6\\, \\hat{\\boldsymbol{\\imath}}$",
+            "B": "$19.6\\, \\hat{\\boldsymbol{\\jmath}}$",
+            "C": "$17.0\\, \\hat{\\boldsymbol{\\imath}} + 9.8\\, \\hat{\\boldsymbol{\\jmath}}$",
+            "D": "$9.8\\, \\hat{\\boldsymbol{\\imath}} + 17.0\\, \\hat{\\boldsymbol{\\jmath}}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mechanics",
+          "topic": "Impact"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "The figure shows a wheel rolling without slipping on a horizontal plane with angular velocity $\\omega_1$. A rigid bar PQ is pinned to the wheel at P while the end Q slides on the floor.\n\nWhat is the angular velocity $\\omega_2$ of the bar PQ?",
+          "image": "q38.png",
+          "options": {
+            "A": "$\\omega_2 = 2\\omega_1$",
+            "B": "$\\omega_2 = \\omega_1$",
+            "C": "$\\omega_2 = 0.5\\omega_1$",
+            "D": "$\\omega_2 = 0.25\\omega_1$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Velocity Analysis"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "A beam of length $L$ is loaded in the $xy$−plane by a uniformly distributed load, and by a concentrated tip load parallel to the $z$−axis, as shown in the figure. The resulting bending moment distributions about the $y$ and the $z$ axes are denoted by $M_y$ and $M_z$, respectively.\n\nWhich one of the options given depicts qualitatively CORRECT variations of $M_y$ and $M_z$ along the length of the beam?",
+          "image": "q39.png",
+          "optionImages": {
+            "A": "q39-a.png",
+            "B": "q39-b.png",
+            "C": "q39-c.png",
+            "D": "q39-d.png"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Mechanics of Materials",
+          "topic": "Bending Moment Diagrams"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "The figure shows a thin-walled open-top cylindrical vessel of radius $r$ and wall thickness $t$. The vessel is held along the brim and contains a constant-density liquid to height $h$ from the base. Neglect atmospheric pressure, the weight of the vessel and bending stresses in the vessel walls.\n\nWhich one of the plots depicts qualitatively CORRECT dependence of the magnitudes of axial wall stress ($\\sigma_1$) and circumferential wall stress ($\\sigma_2$) on $y$?",
+          "image": "q40.png",
+          "optionImages": {
+            "A": "q40-a.png",
+            "B": "q40-b.png",
+            "C": "q40-c.png",
+            "D": "q40-d.png"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Mechanics of Materials",
+          "topic": "Thin Cylinders"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following statements is FALSE?",
+          "options": {
+            "A": "For an ideal gas, the enthalpy is independent of pressure.",
+            "B": "For a real gas going through an adiabatic reversible process, the process equation is given by $PV^{\\gamma}$ = constant, where $P$ is the pressure, $V$ is the volume and $\\gamma$ is the ratio of the specific heats of the gas at constant pressure and constant volume.",
+            "C": "For an ideal gas undergoing a reversible polytropic process $PV^{1.5}$ = constant, the equation connecting the pressure, volume and temperature of the gas at any point along the process is $\\frac{P}{R} = \\frac{mT}{V}$, where $R$ is the gas constant and $m$ is the mass of the gas.",
+            "D": "Any real gas behaves as an ideal gas at sufficiently low pressure or sufficiently high temperature."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Ideal and Real Gases"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a fully adiabatic piston-cylinder arrangement as shown in the figure. The piston is massless and cross-sectional area of the cylinder is $A$. The fluid inside the cylinder is air (considered as a perfect gas), with $\\gamma$ being the ratio of the specific heat at constant pressure to the specific heat at constant volume for air. The piston is initially located at a position $L_1$. The initial pressure of the air inside the cylinder is $P_1 \\gg P_0$, where $P_0$ is the atmospheric pressure. The stop $S_1$ is instantaneously removed and the piston moves to the position $L_2$, where the equilibrium pressure of air inside the cylinder is $P_2 \\gg P_0$.\n\nWhat is the work done by the piston on the atmosphere during this process?",
+          "image": "q42.png",
+          "options": {
+            "A": "0",
+            "B": "$P_0 A(L_2 - L_1)$",
+            "C": "$P_1 A L_1 \\ln \\frac{L_1}{L_2}$",
+            "D": "$\\frac{(P_2 L_2 - P_1 L_1)A}{(1 - \\gamma)}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Work and Heat"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "A cylindrical rod of length $h$ and diameter $d$ is placed inside a cubic enclosure of side length $L$. $S$ denotes the inner surface of the cube. The view-factor $F_{S-S}$ is",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "$\\frac{(\\pi dh + \\pi d^2/2)}{6L^2}$",
+            "D": "$1 - \\frac{(\\pi dh + \\pi d^2/2)}{6L^2}$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Heat Transfer",
+          "topic": "Radiation"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "In an ideal orthogonal cutting experiment (see figure), the cutting speed V is 1 m/s, the rake angle of the tool $\\alpha$ = 5°, and the shear angle, $\\phi$, is known to be 45°.\n\nApplying the ideal orthogonal cutting model, consider two shear planes PQ and RS close to each other. As they approach the thin shear zone (shown as a thick line in the figure), plane RS gets sheared with respect to PQ (point R1 shears to R2, and S1 shears to S2).\n\nAssuming that the perpendicular distance between PQ and RS is $\\delta$ = 25 μm, what is the value of shear strain rate (in $\\text{s}^{-1}$) that the material undergoes at the shear zone?",
+          "image": "q44.png",
+          "options": {
+            "A": "$1.84 \\times 10^4$",
+            "B": "$5.20 \\times 10^4$",
+            "C": "$0.71 \\times 10^4$",
+            "D": "$1.30 \\times 10^4$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metal Cutting"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "A CNC machine has one of its linear positioning axes as shown in the figure, consisting of a motor rotating a lead screw, which in turn moves a nut horizontally on which a table is mounted. The motor moves in discrete rotational steps of 50 steps per revolution. The pitch of the screw is 5 mm and the total horizontal traverse length of the table is 100 mm. What is the total number of controllable locations at which the table can be positioned on this axis?",
+          "image": "q45.png",
+          "options": {
+            "A": "5000",
+            "B": "2",
+            "C": "1000",
+            "D": "200"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "CNC Machines"
+        },
+        {
+          "number": 46,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Cylindrical bars P and Q have identical lengths and radii, but are composed of different linear elastic materials. The Young’s modulus and coefficient of thermal expansion of Q are twice the corresponding values of P. Assume the bars to be perfectly bonded at the interface, and their weights to be negligible.\n\nThe bars are held between rigid supports as shown in the figure and the temperature is raised by $\\Delta T$. Assume that the stress in each bar is homogeneous and uniaxial. Denote the magnitudes of stress in P and Q by $\\sigma_1$ and $\\sigma_2$, respectively.\n\nWhich of the statement(s) given is/are CORRECT?",
+          "image": "q46.png",
+          "options": {
+            "A": "The interface between P and Q moves to the left after heating",
+            "B": "The interface between P and Q moves to the right after heating",
+            "C": "$\\sigma_1 < \\sigma_2$",
+            "D": "$\\sigma_1 = \\sigma_2$"
+          },
+          "answer": "A,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Thermal Stresses"
+        },
+        {
+          "number": 47,
+          "type": "MULTIPLE_CORRECT",
+          "text": "A very large metal plate of thickness $d$ and thermal conductivity $k$ is cooled by a stream of air at temperature $T_\\infty$ = 300 K with a heat transfer coefficient $h$, as shown in the figure. The centerline temperature of the plate is $T_\\text{P}$. In which of the following case(s) can the lumped parameter model be used to study the heat transfer in the metal plate?",
+          "image": "q47.png",
+          "options": {
+            "A": "$h$ = 10 $\\text{Wm}^{-2}\\text{K}^{-1}$, $k$ = 100 $\\text{Wm}^{-1}\\text{K}^{-1}$, $d$ = 1 mm, $T_\\text{P}$ = 350 K",
+            "B": "$h$ = 100 $\\text{Wm}^{-2}\\text{K}^{-1}$, $k$ = 100 $\\text{Wm}^{-1}\\text{K}^{-1}$, $d$ = 1 m, $T_\\text{P}$ = 325 K",
+            "C": "$h$ = 100 $\\text{Wm}^{-2}\\text{K}^{-1}$, $k$ = 1000 $\\text{Wm}^{-1}\\text{K}^{-1}$, $d$ = 1 mm, $T_\\text{P}$ = 325 K",
+            "D": "$h$ = 1000 $\\text{Wm}^{-2}\\text{K}^{-1}$, $k$ = 1 $\\text{Wm}^{-1}\\text{K}^{-1}$, $d$ = 1 m, $T_\\text{P}$ = 350 K"
+          },
+          "answer": "A,C",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Lumped System Analysis"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "The smallest perimeter that a rectangle with area of 4 square units can have is ______ units.\n\n(Answer in integer)",
+          "answer": "7.999,8.001",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "Consider the second-order linear ordinary differential equation\n\n$$x^2 \\frac{d^2y}{dx^2} + x \\frac{dy}{dx} - y = 0, \\quad x \\ge 1$$\n\nwith the initial conditions\n\n$$y(x = 1) = 6, \\quad \\left.\\frac{dy}{dx}\\right|_{x=1} = 2.$$\n\nThe value of $y$ at $x$ = 2 equals ______.\n\n(Answer in integer)",
+          "answer": "8.999,9.001",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "The initial value problem\n\n$$\\frac{dy}{dt} + 2y = 0, \\quad y(0) = 1$$\n\nis solved numerically using the forward Euler’s method with a constant and positive time step of $\\Delta t$.\n\nLet $y_n$ represent the numerical solution obtained after $n$ steps. The condition $|y_{n+1}| \\le |y_n|$ is satisfied if and only if $\\Delta t$ does not exceed ______.\n\n(Answer in integer)",
+          "answer": "0.999,1.001",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Methods"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "The atomic radius of a hypothetical face-centered cubic (FCC) metal is $(\\sqrt{2}/10)$ nm. The atomic weight of the metal is 24.092 g/mol. Taking Avogadro’s number to be $6.023 \\times 10^{23}$ atoms/mol, the density of the metal is ______ $\\text{kg/m}^3$.\n\n(Answer in integer)",
+          "answer": "2490,2510",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Crystal Structure"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "A steel sample with 1.5 wt.% carbon (no other alloying elements present) is slowly cooled from 1100 °C to just below the eutectoid temperature (723 °C). A part of the iron-cementite phase diagram is shown in the figure. The ratio of the pro-eutectoid cementite content to the total cementite content in the microstructure that develops just below the eutectoid temperature is ______.\n\n(Rounded off to two decimal places)",
+          "image": "q52.png",
+          "answer": "0.53,0.55",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Phase Diagrams"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "A part, produced in high volumes, is dimensioned as shown. The machining process making this part is known to be statistically in control based on sampling data. The sampling data shows that D1 follows a normal distribution with a mean of 20 mm and a standard deviation of 0.3 mm, while D2 follows a normal distribution with a mean of 35 mm and a standard deviation of 0.4 mm. An inspection of dimension C is carried out in a sufficiently large number of parts.\n\nTo be considered under six-sigma process control, the upper limit of dimension C should be ______ mm.\n\n(Rounded off to one decimal place)",
+          "image": "q53.png",
+          "answer": "16.4,16.6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Tolerance Analysis"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "A coordinate measuring machine (CMM) is used to determine the distance between Surface SP and Surface SQ of an approximately cuboidal shaped part. Surface SP is declared as the datum as per the engineering drawing used for manufacturing this part. The CMM is used to measure four points P1, P2, P3, P4 on Surface SP, and four points Q1, Q2, Q3, Q4 on Surface SQ as shown. A regression procedure is used to fit the necessary planes.\n\nThe distance between the two fitted planes is ______ mm.\n\n(Answer in integer)",
+          "image": "q54.png",
+          "answer": "4.999,5.001",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metrology and Inspection"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "A solid part (see figure) of polymer material is to be fabricated by additive manufacturing (AM) in square-shaped layers starting from the bottom of the part working upwards. The nozzle diameter of the AM machine is $a/10$ mm and the nozzle follows a linear serpentine path parallel to the sides of the square layers with a feed rate of $a/5$ mm/min.\n\nIgnore any tool path motions other than those involved in adding material, and any other delays between layers or the serpentine scan lines.\n\nThe time taken to fabricate this part is ______ minutes.\n\n(Answer in integer)",
+          "image": "q55.png",
+          "answer": null,
+          "cancelled": true,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Additive Manufacturing",
+          "note": "Marks to all in the official key."
+        },
+        {
+          "number": 56,
+          "type": "NUMERIC",
+          "text": "An optical flat is used to measure the height difference between a reference slip gauge A and a slip gauge B. Upon viewing via the optical flat using a monochromatic light of wavelength 0.5 μm, 12 fringes were observed over a length of 15 mm of gauge B. If the gauges are placed 45 mm apart, the height difference of the gauges is ______ μm.\n\n(Answer in integer)",
+          "image": "q56.png",
+          "answer": "8.999,9.001",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metrology and Inspection"
+        },
+        {
+          "number": 57,
+          "type": "NUMERIC",
+          "text": "Ignoring the small elastic region, the true stress ($\\sigma$) – true strain ($\\varepsilon$) variation of a material beyond yielding follows the equation $\\sigma = 400\\varepsilon^{0.3}$ MPa. The engineering ultimate tensile strength value of this material is ______ MPa.\n\n(Rounded off to one decimal place)",
+          "answer": "206.0,207.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "True Stress and Strain"
+        },
+        {
+          "number": 58,
+          "type": "NUMERIC",
+          "text": "The area moment of inertia about the y-axis of a linearly tapered section shown in the figure is ______ $\\text{m}^4$.\n\n(Answer in integer)",
+          "image": "q58.png",
+          "answer": "3023.999,3024.001",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Moment of Inertia"
+        },
+        {
+          "number": 59,
+          "type": "NUMERIC",
+          "text": "A cylindrical bar has a length $L = 5\\ m$ and cross section area $S = 10\\ m^2$. The bar is made of a linear elastic material with a density $\\rho = 2700 \\text{ kg/m}^3$ and Young’s modulus $\\text{E} = 70 \\text{ GPa}$. The bar is suspended as shown in the figure and is in a state of uniaxial tension due to its self-weight.\n\nThe elastic strain energy stored in the bar equals ______ J. (Rounded off to two decimal places)\n\nTake the acceleration due to gravity as $g = 9.8 \\text{ m/s}^2$.",
+          "image": "q59.png",
+          "answer": "2.00,2.16",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Strain Energy"
+        },
+        {
+          "number": 60,
+          "type": "NUMERIC",
+          "text": "A cylindrical transmission shaft of length 1.5 m and diameter 100 mm is made of a linear elastic material with a shear modulus of 80 GPa. While operating at 500 rpm, the angle of twist across its length is found to be 0.5 degrees.\n\nThe power transmitted by the shaft at this speed is ______ kW. (Rounded off to two decimal places)\n\nTake $\\pi = 3.14$.",
+          "answer": "237,240",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Torsion"
+        },
+        {
+          "number": 61,
+          "type": "NUMERIC",
+          "text": "Consider a mixture of two ideal gases, X and Y, with molar masses $\\bar{M}_\\text{X}$ = 10 kg/kmol and $\\bar{M}_\\text{Y}$ = 20 kg/kmol, respectively, in a container. The total pressure in the container is 100 kPa, the total volume of the container is 10 $\\text{m}^3$ and the temperature of the contents of the container is 300 K. If the mass of gas-X in the container is 2 kg, then the mass of gas-Y in the container is ______ kg. (Rounded off to one decimal place)\n\nAssume that the universal gas constant is 8314 $\\text{J kmol}^{-1}\\text{K}^{-1}$.",
+          "answer": "3.9,4.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Gas Mixtures"
+        },
+        {
+          "number": 62,
+          "type": "NUMERIC",
+          "text": "The velocity field of a certain two-dimensional flow is given by\n\n$$\\mathbf{V}(x, y) = k(x\\hat{\\imath} - y\\hat{\\jmath})$$\n\nwhere $k = 2 \\text{ s}^{-1}$. The coordinates $x$ and $y$ are in meters. Assume gravitational effects to be negligible.\n\nIf the density of the fluid is 1000 $\\text{kg/m}^3$ and the pressure at the origin is 100 kPa, the pressure at the location (2 m, 2 m) is ______ kPa.\n\n(Answer in integer)",
+          "answer": "83.999,84.001",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Bernoulli’s Equation"
+        },
+        {
+          "number": 63,
+          "type": "NUMERIC",
+          "text": "Consider a unidirectional fluid flow with the velocity field given by\n\n$$\\mathbf{V}(x, y, z, t) = u(x, t)\\, \\hat{\\imath}$$\n\nwhere $u(0, t) = 1$. If the spatially homogeneous density field varies with time $t$ as\n\n$$\\rho(t) = 1 + 0.2e^{-t}$$\n\nthe value of $u(2, 1)$ is ______. (Rounded off to two decimal places)\n\nAssume all quantities to be dimensionless.",
+          "answer": "1.10,1.20",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Continuity Equation"
+        },
+        {
+          "number": 64,
+          "type": "NUMERIC",
+          "text": "The figure shows two fluids held by a hinged gate. The atmospheric pressure is $\\text{P}_\\text{a}$ = 100 kPa. The moment per unit width about the base of the hinge is ______ kNm/m. (Rounded off to one decimal place)\n\nTake the acceleration due to gravity to be g = 9.8 $\\text{m/s}^2$.",
+          "image": "q64.png",
+          "answer": "55.9,58.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Hydrostatic Forces"
+        },
+        {
+          "number": 65,
+          "type": "NUMERIC",
+          "text": "An explosion at time $t$ = 0 releases energy $E$ at the origin in a space filled with a gas of density $\\rho$. Subsequently, a hemispherical blast wave propagates radially outwards as shown in the figure.\n\nLet $R$ denote the radius of the front of the hemispherical blast wave. The radius $R$ follows the relationship $R = k\\, t^a E^b \\rho^c$, where $k$ is a dimensionless constant. The value of exponent $a$ is ______.\n\n(Rounded off to one decimal place)",
+          "image": "q65.png",
+          "answer": "0.39,0.41",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Dimensional Analysis"
+        }
+      ]
+    }
+  ]
+}

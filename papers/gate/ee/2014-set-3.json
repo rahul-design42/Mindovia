@@ -1,0 +1,991 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ee-2014-set-3",
+  "exam": "GATE",
+  "branch": "EE",
+  "year": 2014,
+  "set": 3,
+  "title": "GATE 2014 Electrical Engineering, Set 3",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "EE2014.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "$\\underset{\\text{I}}{\\underline{\\text{While trying to collect}}}$ an envelope $\\underset{\\text{II}}{\\underline{\\text{from under the table}}}$, $\\underset{\\text{III}}{\\underline{\\text{Mr. X fell down}}}$ and $\\underset{\\text{IV}}{\\underline{\\text{was losing consciousness}}}$.\n\nWhich one of the above underlined parts of the sentence is NOT appropriate?",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Error spotting"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "If she ______ how to calibrate the instrument, she ______ done the experiment.",
+          "options": {
+            "A": "knows, will have",
+            "B": "knew, had",
+            "C": "had known, could have",
+            "D": "should have known, would have"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence completion"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the word that is opposite in meaning to the word “coherent”.",
+          "options": {
+            "A": "sticky",
+            "B": "well-connected",
+            "C": "rambling",
+            "D": "friendly"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Antonyms"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Which number does not belong in the series below?\n\n2, 5, 10, 17, 26, 37, 50, 64",
+          "options": {
+            "A": "17",
+            "B": "37",
+            "C": "64",
+            "D": "26"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Number series"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "The table below has question-wise data on the performance of students in an examination. The marks for each question are also listed. There is no negative or partial marking in the examination.\n$$\\begin{array}{|c|c|c|c|c|}\\hline \\text{Q No.} & \\text{Marks} & \\text{Answered} & \\text{Answered} & \\text{Not} \\\\  &  & \\text{Correctly} & \\text{Wrongly} & \\text{Attempted} \\\\ \\hline 1 & 2 & 21 & 17 & 6 \\\\ \\hline 2 & 3 & 15 & 27 & 2 \\\\ \\hline 3 & 2 & 23 & 18 & 3 \\\\ \\hline \\end{array}$$\nWhat is the average of the marks obtained by the class in the examination?",
+          "options": {
+            "A": "1.34",
+            "B": "1.74",
+            "C": "3.02",
+            "D": "3.91"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Data interpretation"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "A dance programme is scheduled for 10.00 a.m. Some students are participating in the programme and they need to come an hour earlier than the start of the event. These students should be accompanied by a parent. Other students and parents should come in time for the programme. The instruction you think that is appropriate for this is",
+          "options": {
+            "A": "Students should come at 9.00 a.m. and parents should come at 10.00 a.m.",
+            "B": "Participating students should come at 9.00 a.m. accompanied by a parent, and other parents and students should come by 10.00 a.m.",
+            "C": "Students who are not participating should come by 10.00 a.m. and they should not bring their parents. Participating students should come at 9.00 a.m.",
+            "D": "Participating students should come before 9.00 a.m. Parents who accompany them should come at 9.00 a.m. All others should come at 10.00 a.m."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical reasoning"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "By the beginning of the 20th century, several hypotheses were being proposed, suggesting a paradigm shift in our understanding of the universe. However, the clinching evidence was provided by experimental measurements of the position of a star which was directly behind our sun.\n\nWhich of the following inference(s) may be drawn from the above passage?\n\n(i) Our understanding of the universe changes based on the positions of stars\n(ii) Paradigm shifts usually occur at the beginning of centuries\n(iii) Stars are important objects in the universe\n(iv) Experimental evidence was important in confirming this paradigm shift",
+          "options": {
+            "A": "(i), (ii) and (iv)",
+            "B": "(iii) only",
+            "C": "(i) and (iv)",
+            "D": "(iv) only"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Inference from a passage"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "The Gross Domestic Product (GDP) in Rupees grew at 7% during 2012-2013. For international comparison, the GDP is compared in US Dollars (USD) after conversion based on the market exchange rate. During the period 2012-2013 the exchange rate for the USD increased from Rs. 50/ USD to Rs. 60/ USD. India’s GDP in USD during the period 2012-2013",
+          "options": {
+            "A": "increased by 5 %",
+            "B": "decreased by 13%",
+            "C": "decreased by 20%",
+            "D": "decreased by 11%"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Percentages"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "The ratio of male to female students in a college for five years is plotted in the following line graph. If the number of female students in 2011 and 2012 is equal, what is the ratio of male students in 2012 to male students in 2011?",
+          "image": "ga-q9.png",
+          "options": {
+            "A": "1:1",
+            "B": "2:1",
+            "C": "1.5:1",
+            "D": "2.5:1"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Data interpretation"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the equation: $(7526)_8-(Y)_8=(4364)_8$, where $(X)_N$ stands for $X$ to the base $N$. Find $Y$.",
+          "options": {
+            "A": "1634",
+            "B": "1737",
+            "C": "3142",
+            "D": "3162"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Number systems"
+        }
+      ]
+    },
+    {
+      "title": "Electrical Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Two matrices $A$ and $B$ are given below:\n$$A=\\begin{bmatrix}p & q\\\\r & s\\end{bmatrix};\\quad B=\\begin{bmatrix}p^2+q^2 & pr+qs\\\\pr+qs & r^2+s^2\\end{bmatrix}$$\nIf the rank of matrix $A$ is $N$, then the rank of matrix $B$ is",
+          "options": {
+            "A": "$N/2$",
+            "B": "$N-1$",
+            "C": "$N$",
+            "D": "$2N$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Rank of a matrix"
+        },
+        {
+          "number": 2,
+          "type": "NUMERIC",
+          "text": "A particle, starting from origin at $t=0$ s, is traveling along $x$-axis with velocity\n$$\\mathbf{v}=\\frac{\\pi}{2}\\cos\\left(\\frac{\\pi}{2}t\\right)\\text{ m/s}$$\nAt $t=3$ s, the difference between the distance covered by the particle and the magnitude of displacement from the origin is ______.",
+          "answer": "2",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Calculus"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $\\nabla\\cdot(f\\mathbf{v})=x^2y+y^2z+z^2x$, where $f$ and $\\mathbf{v}$ are scalar and vector fields respectively. If $\\mathbf{v}=y\\mathbf{i}+z\\mathbf{j}+x\\mathbf{k}$, then $\\mathbf{v}\\cdot\\nabla f$ is",
+          "options": {
+            "A": "$x^2y+y^2z+z^2x$",
+            "B": "$2xy+2yz+2zx$",
+            "C": "$x+y+z$",
+            "D": "0"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector calculus"
+        },
+        {
+          "number": 4,
+          "type": "NUMERIC",
+          "text": "Lifetime of an electric bulb is a random variable with density $f(x)=kx^2$, where $x$ is measured in years. If the minimum and maximum lifetimes of bulb are 1 and 2 years respectively, then the value of $k$ is ______.",
+          "answer": "0.4,0.5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability density function"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "A function $f(t)$ is shown in the figure.\n\nThe Fourier transform $F(\\omega)$ of $f(t)$ is",
+          "image": "q5.png",
+          "options": {
+            "A": "real and even function of $\\omega$.",
+            "B": "real and odd function of $\\omega$.",
+            "C": "imaginary and odd function of $\\omega$.",
+            "D": "imaginary and even function of $\\omega$."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Signals and Systems",
+          "topic": "Fourier transform"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "The line $A$ to neutral voltage is $10\\angle 15^\\circ$ V for a balanced three phase star-connected load with phase sequence $ABC$. The voltage of line $B$ with respect to line $C$ is given by",
+          "options": {
+            "A": "$10\\sqrt{3}\\angle 105^\\circ$ V",
+            "B": "$10\\angle 105^\\circ$ V",
+            "C": "$10\\sqrt{3}\\angle -75^\\circ$ V",
+            "D": "$-10\\sqrt{3}\\angle 90^\\circ$ V"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "Three phase circuits"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "A hollow metallic sphere of radius $r$ is kept at potential of 1 Volt. The total electric flux coming out of the concentric spherical surface of radius $R$ ($>r$) is",
+          "options": {
+            "A": "$4\\pi\\varepsilon_0r$",
+            "B": "$4\\pi\\varepsilon_0r^2$",
+            "C": "$4\\pi\\varepsilon_0R$",
+            "D": "$4\\pi\\varepsilon_0R^2$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetic Fields",
+          "topic": "Gauss's law"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "The driving point impedance $Z(s)$ for the circuit shown below is",
+          "image": "q8.png",
+          "options": {
+            "A": "$\\frac{s^4+3s^2+1}{s^3+2s}$",
+            "B": "$\\frac{s^4+2s^2+4}{s^2+2}$",
+            "C": "$\\frac{s^2+1}{s^4+s^2+1}$",
+            "D": "$\\frac{s^3+1}{s^4+s^2+1}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "Driving point impedance"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "A signal is represented by\n$$x(t)=\\begin{cases}1 & |t|<1\\\\0 & |t|>1\\end{cases}$$\nThe Fourier transform of the convolved signal $y(t)=x(2t)*x(t/2)$ is",
+          "options": {
+            "A": "$\\frac{4}{\\omega^2}\\sin\\left(\\frac{\\omega}{2}\\right)\\sin(2\\omega)$",
+            "B": "$\\frac{4}{\\omega^2}\\sin\\left(\\frac{\\omega}{2}\\right)$",
+            "C": "$\\frac{4}{\\omega^2}\\sin(2\\omega)$",
+            "D": "$\\frac{4}{\\omega^2}\\sin^2\\omega$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Signals and Systems",
+          "topic": "Fourier transform"
+        },
+        {
+          "number": 10,
+          "type": "NUMERIC",
+          "text": "For the signal $f(t)=3\\sin 8\\pi t+6\\sin 12\\pi t+\\sin 14\\pi t$, the minimum sampling frequency (in Hz) satisfying the Nyquist criterion is ______.",
+          "answer": "14",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Signals and Systems",
+          "topic": "Sampling theorem"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "In a synchronous machine, hunting is predominantly damped by",
+          "options": {
+            "A": "mechanical losses in the rotor",
+            "B": "iron losses in the rotor",
+            "C": "copper losses in the stator",
+            "D": "copper losses in the rotor"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical Machines",
+          "topic": "Synchronous machines"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "A single phase induction motor is provided with capacitor and centrifugal switch in series with auxiliary winding. The switch is expected to operate at a speed of 0.7 Ns, but due to malfunctioning the switch fails to operate. The torque-speed characteristic of the motor is represented by",
+          "optionImages": {
+            "A": "q12-a.png",
+            "B": "q12-b.png",
+            "C": "q12-c.png",
+            "D": "q12-d.png"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical Machines",
+          "topic": "Single phase induction motor"
+        },
+        {
+          "number": 13,
+          "type": "NUMERIC",
+          "text": "The no-load speed of a 230 V separately excited dc motor is 1400 rpm. The armature resistance drop and the brush drop are neglected. The field current is kept constant at rated value. The torque of the motor in Nm for an armature current of 8 A is ______.",
+          "answer": "12.45,12.65",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "DC motors"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "In a long transmission line with $r,l,g$ and $c$ are the resistance, inductance, shunt conductance and capacitance per unit length, respectively, the condition for distortionless transmission is",
+          "options": {
+            "A": "$rc=lg$",
+            "B": "$r=\\sqrt{l/c}$",
+            "C": "$rg=lc$",
+            "D": "$g=\\sqrt{c/l}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Systems",
+          "topic": "Transmission lines"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "For a fully transposed transmission line",
+          "options": {
+            "A": "positive, negative and zero sequence impedances are equal",
+            "B": "positive and negative sequence impedances are equal",
+            "C": "zero and positive sequence impedances are equal",
+            "D": "negative and zero sequence impedances are equal"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Systems",
+          "topic": "Sequence impedances"
+        },
+        {
+          "number": 16,
+          "type": "NUMERIC",
+          "text": "A 183-bus power system has 150 PQ buses and 32 PV buses. In the general case, to obtain the load flow solution using Newton-Raphson method in polar coordinates, the minimum number of simultaneous equations to be solved is ______.",
+          "answer": "332",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Load flow"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "The signal flow graph of a system is shown below. $U(s)$ is the input and $C(s)$ is the output.\n\nAssuming, $h_1=b_1$ and $h_0=b_0-b_1a_1$, the input-output transfer function, $G(s)=\\frac{C(s)}{U(s)}$ of the system is given by",
+          "image": "q17.png",
+          "options": {
+            "A": "$G(s)=\\frac{b_0s+b_1}{s^2+a_0s+a_1}$",
+            "B": "$G(s)=\\frac{a_1s+a_0}{s^2+b_1s+b_0}$",
+            "C": "$G(s)=\\frac{b_1s+b_0}{s^2+a_1s+a_0}$",
+            "D": "$G(s)=\\frac{a_0s+a_1}{s^2+b_0s+b_1}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Signal flow graph"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "A single-input single-output feedback system has forward transfer function $G(s)$ and feedback transfer function $H(s)$. It is given that $|G(s)H(s)|<1$. Which of the following is true about the stability of the system?",
+          "options": {
+            "A": "The system is always stable",
+            "B": "The system is stable if all zeros of $G(s)H(s)$ are in left half of the $s$-plane",
+            "C": "The system is stable if all poles of $G(s)H(s)$ are in left half of the $s$-plane",
+            "D": "It is not possible to say whether or not the system is stable from the information given"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Stability"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "An LPF wattmeter of power factor 0.2 is having three voltage settings 300 V, 150 V and 75 V, and two current settings 5 A and 10 A. The full scale reading is 150. If the wattmeter is used with 150 V voltage setting and 10 A current setting, the multiplying factor of the wattmeter is ______.",
+          "answer": "2",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Wattmeters"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "The two signals S1 and S2, shown in figure, are applied to Y and X deflection plates of an oscilloscope.\n\nThe waveform displayed on the screen is",
+          "image": "q20.png",
+          "optionImages": {
+            "A": "q20-a.png",
+            "B": "q20-b.png",
+            "C": "q20-c.png",
+            "D": "q20-d.png"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Oscilloscope"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "A state diagram of a logic gate which exhibits a delay in the output is shown in the figure, where X is the don’t care condition, and Q is the output representing the state.\n\nThe logic gate represented by the state diagram is",
+          "image": "q21.png",
+          "options": {
+            "A": "XOR",
+            "B": "OR",
+            "C": "AND",
+            "D": "NAND"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "State diagram"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "An operational-amplifier circuit is shown in the figure.\n\nThe output of the circuit for a given input $v_i$ is",
+          "image": "q22.png",
+          "options": {
+            "A": "$-\\left(\\frac{R_2}{R_1}\\right)v_i$",
+            "B": "$-\\left(1+\\frac{R_2}{R_1}\\right)v_i$",
+            "C": "$\\left(1+\\frac{R_2}{R_1}\\right)v_i$",
+            "D": "$+V_{sat}$ or $-V_{sat}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Operational amplifiers"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "In 8085A microprocessor, the operation performed by the instruction LHLD $2100_H$ is",
+          "options": {
+            "A": "$(H)\\leftarrow 21_H,\\quad (L)\\leftarrow 00_H$",
+            "B": "$(H)\\leftarrow M(2100_H),\\quad (L)\\leftarrow M(2101_H)$",
+            "C": "$(H)\\leftarrow M(2101_H),\\quad (L)\\leftarrow M(2100_H)$",
+            "D": "$(H)\\leftarrow 00_H,\\quad (L)\\leftarrow 21_H$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "8085 instructions"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "A non-ideal voltage source $V_s$ has an internal impedance of $Z_s$. If a purely resistive load is to be chosen that maximizes the power transferred to the load, its value must be",
+          "options": {
+            "A": "0",
+            "B": "real part of $Z_s$",
+            "C": "magnitude of $Z_s$",
+            "D": "complex conjugate of $Z_s$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "Maximum power transfer"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "The torque-speed characteristics of motor ($T_M$) and load ($T_L$) for two cases are shown in the figures (a) and (b). The load torque is equal to motor torque at points P, Q, R and S\n\nThe stable operating points are",
+          "image": "q25.png",
+          "options": {
+            "A": "P and R",
+            "B": "P and S",
+            "C": "Q and R",
+            "D": "Q and S"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical Machines",
+          "topic": "Torque-speed characteristics"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "Integration of the complex function $f(z)=\\frac{z^2}{z^2-1}$, in the counterclockwise direction, around $|z-1|=1$, is",
+          "options": {
+            "A": "$-\\pi i$",
+            "B": "0",
+            "C": "$\\pi i$",
+            "D": "$2\\pi i$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex integration"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "The mean thickness and variance of silicon steel laminations are 0.2 mm and 0.02 respectively. The varnish insulation is applied on both the sides of the laminations. The mean thickness of one side insulation and its variance are 0.1 mm and 0.01 respectively. If the transformer core is made using 100 such varnish coated laminations, the mean thickness and variance of the core respectively are",
+          "options": {
+            "A": "30 mm and 0.22",
+            "B": "30 mm and 2.44",
+            "C": "40 mm and 2.44",
+            "D": "40 mm and 0.24"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability and statistics"
+        },
+        {
+          "number": 28,
+          "type": "NUMERIC",
+          "text": "The function $f(x)=e^x-1$ is to be solved using Newton-Raphson method. If the initial value of $x_0$ is taken as 1.0, then the absolute error observed at 2nd iteration is ______.",
+          "answer": "0.05,0.07",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical methods"
+        },
+        {
+          "number": 29,
+          "type": "NUMERIC",
+          "text": "The Norton’s equivalent source in amperes as seen into the terminals X and Y is ______.",
+          "image": "q29.png",
+          "answer": "2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Norton's theorem",
+          "note": "The Ω signs of the figure are missing glyphs (empty boxes) when the PDF is drawn; they were put back into the picture from the character codes of the PDF itself."
+        },
+        {
+          "number": 30,
+          "type": "NUMERIC",
+          "text": "The power delivered by the current source, in the figure, is ______.",
+          "image": "q30.png",
+          "answer": "3",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Power in circuit elements"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "A perfectly conducting metal plate is placed in x-y plane in a right handed coordinate system. A charge of $+32\\pi\\varepsilon_o\\sqrt{2}$ columbs is placed at coordinate (0, 0, 2). $\\epsilon_o$ is the permittivity of free space. Assume $\\hat{i},\\hat{j},\\hat{k}$ to be unit vectors along x, y and z axes respectively. At the coordinate $(\\sqrt{2},\\sqrt{2},0)$, the electric field vector $\\vec{E}$ (Newtons/Columb) will be",
+          "image": "q31.png",
+          "options": {
+            "A": "$2\\sqrt{2}\\,\\hat{k}$",
+            "B": "$-2\\,\\hat{k}$",
+            "C": "$2\\,\\hat{k}$",
+            "D": "$-2\\sqrt{2}\\,\\hat{k}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetic Fields",
+          "topic": "Method of images",
+          "note": "\"columbs\" and \"Columb\" are printed so."
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "A series $RLC$ circuit is observed at two frequencies. At $\\omega_1=1$ krad/s, we note that source voltage $V_1=100\\angle 0^\\circ$ V results in a current $I_1=0.03\\angle 31^\\circ$ A. At $\\omega_2=2$ krad/s, the source voltage $V_2=100\\angle 0^\\circ$ V results in a current $I_2=2\\angle 0^\\circ$ A. The closest values for $R,L,C$ out of the following options are",
+          "options": {
+            "A": "$R=50$ Ω; $L=25$ mH; $C=10$ µF;",
+            "B": "$R=50$ Ω; $L=10$ mH; $C=25$ µF;",
+            "C": "$R=50$ Ω; $L=50$ mH; $C=5$ µF;",
+            "D": "$R=50$ Ω; $L=5$ mH; $C=50$ µF;"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electric Circuits",
+          "topic": "RLC circuits"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "A continuous-time LTI system with system function $H(\\omega)$ has the following pole-zero plot. For this system, which of the alternatives is TRUE?",
+          "image": "q33.png",
+          "options": {
+            "A": "$|H(0)|>|H(\\omega)|;\\ |\\omega|>0$",
+            "B": "$|H(\\omega)|$ has multiple maxima, at $\\omega_1$ and $\\omega_2$",
+            "C": "$|H(0)|<|H(\\omega)|;\\ |\\omega|>0$",
+            "D": "$|H(\\omega)|=\\text{constant};\\ -\\infty<\\omega<\\infty$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "Pole-zero plot"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "A sinusoid $x(t)$ of unknown frequency is sampled by an impulse train of period 20 ms. The resulting sample train is next applied to an ideal lowpass filter with a cutoff at 25 Hz. The filter output is seen to be a sinusoid of frequency 20 Hz. This means that $x(t)$ has a frequency of",
+          "options": {
+            "A": "10 Hz",
+            "B": "60 Hz",
+            "C": "30 Hz",
+            "D": "90 Hz"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "Sampling theorem"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "A differentiable non constant even function $x(t)$ has a derivative $y(t)$, and their respective Fourier Transforms are $X(\\omega)$ and $Y(\\omega)$. Which of the following statements is TRUE?",
+          "options": {
+            "A": "$X(\\omega)$ and $Y(\\omega)$ are both real.",
+            "B": "$X(\\omega)$ is real and $Y(\\omega)$ is imaginary.",
+            "C": "$X(\\omega)$ and $Y(\\omega)$ are both imaginary.",
+            "D": "$X(\\omega)$ is imaginary and $Y(\\omega)$ is real."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "Fourier transform"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "An open circuit test is performed on 50 Hz transformer, using variable frequency source and keeping V/f ratio constant, to separate its eddy current and hysteresis losses. The variation of core loss/frequency as function of frequency is shown in the figure\n\nThe hysteresis and eddy current losses of the transformer at 25 Hz respectively are",
+          "image": "q36.png",
+          "options": {
+            "A": "250 W and 2.5 W",
+            "B": "250 W and 62.5W",
+            "C": "312.5 W and 62.5 W",
+            "D": "312.5 W and 250 W"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical Machines",
+          "topic": "Transformer losses"
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "A non-salient pole synchronous generator having synchronous reactance of 0.8 pu is supplying 1 pu power to a unity power factor load at a terminal voltage of 1.1 pu. Neglecting the armature resistance, the angle of the voltage behind the synchronous reactance with respect to the angle of the terminal voltage in degrees is ______.",
+          "answer": "32.4,34.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Synchronous generator"
+        },
+        {
+          "number": 38,
+          "type": "NUMERIC",
+          "text": "A separately excited 300 V DC shunt motor under no load runs at 900 rpm drawing an armature current of 2 A. The armature resistance is 0.5 Ω and leakage inductance is 0.01 H. When loaded, the armature current is 15 A. Then the speed in rpm is ______",
+          "answer": "879,881",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "DC motors"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "The load shown in the figure absorbs 4 kW at a power factor of 0.89 lagging.\n\nAssuming the transformer to be ideal, the value of the reactance X to improve the input power factor to unity is ______.",
+          "image": "q39.png",
+          "answer": "23,24",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Power factor correction"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "The parameters measured for a 220V/110V, 50 Hz, single-phase transformer are:\n\nSelf inductance of primary winding = 45 mH\nSelf inductance of secondary winding = 30 mH\nMutual inductance between primary and secondary windings = 20 mH\n\nUsing the above parameters, the leakage ($L_{l1}$, $L_{l2}$) and magnetizing ($L_m$) inductances as referred to primary side in the equivalent circuit respectively, are",
+          "options": {
+            "A": "5mH, 20mH and 40mH",
+            "B": "5mH, 80mH and 40mH",
+            "C": "25mH, 10mH and 20mH",
+            "D": "45mH, 30mH and 20mH"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical Machines",
+          "topic": "Transformer equivalent circuit"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "For a 400 km long transmission line, the series impedance is (0.0 + j0.5) Ω/km and the shunt admittance is (0.0 + j5.0) µmho/km. The magnitude of the series impedance (in Ω) of the equivalent π circuit of the transmission line is ______.",
+          "answer": "186,188",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Transmission lines"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "The complex power consumed by a constant-voltage load is given by $(P_1+jQ_1)$, where, $1\\text{ kW}\\le P_1\\le 1.5\\text{ kW}$ and $0.5\\text{ kVAR}\\le Q_1\\le 1\\text{ kVAR}$.\nA compensating shunt capacitor is chosen such that $|Q|\\le 0.25\\text{ kVAR}$, where $Q$ is the net reactive power consumed by the capacitor-load combination. The reactive power (in kVAR) supplied by the capacitor is ______.",
+          "answer": "0.75",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Reactive power compensation"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "The figure shows the single line diagram of a single machine infinite bus system.\n\nThe inertia constant of the synchronous generator $H=5$ MW-s/MVA. Frequency is 50 Hz. Mechanical power is 1 pu. The system is operating at the stable equilibrium point with rotor angle $\\delta$ equal to $30^\\circ$. A three phase short circuit fault occurs at a certain location on one of the circuits of the double circuit transmission line. During fault, electrical power in pu is $P_{max}\\sin\\delta$. If the values of $\\delta$ and $d\\delta/dt$ at the instant of fault clearing are $45^\\circ$ and 3.762 radian/s respectively, then $P_{max}$ (in pu) is ______.",
+          "image": "q43.png",
+          "answer": "0.22,0.24",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Transient stability"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "The block diagram of a system is shown in the figure\n\nIf the desired transfer function of the system is\n$$\\frac{C(s)}{R(s)}=\\frac{s}{s^2+s+1}$$\nthen $G(s)$ is",
+          "image": "q44.png",
+          "options": {
+            "A": "1",
+            "B": "$s$",
+            "C": "$1/s$",
+            "D": "$\\frac{-s}{s^3+s^2-s-2}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Block diagram"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the system described by following state space equations\n$$\\begin{bmatrix}\\dot{x}_1\\\\\\dot{x}_2\\end{bmatrix}=\\begin{bmatrix}0 & 1\\\\-1 & -1\\end{bmatrix}\\begin{bmatrix}x_1\\\\x_2\\end{bmatrix}+\\begin{bmatrix}0\\\\1\\end{bmatrix}u;$$\n$$y=\\begin{bmatrix}1 & 0\\end{bmatrix}\\begin{bmatrix}x_1\\\\x_2\\end{bmatrix}$$\nIf $u$ is unit step input, then the steady state error of the system is",
+          "options": {
+            "A": "0",
+            "B": "1/2",
+            "C": "2/3",
+            "D": "1"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "State space analysis"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "The magnitude Bode plot of a network is shown in the figure\n\nThe maximum phase angle $\\phi_m$ and the corresponding gain $G_m$ respectively, are",
+          "image": "q46.png",
+          "options": {
+            "A": "$-30^\\circ$ and 1.73dB",
+            "B": "$-30^\\circ$ and 4.77dB",
+            "C": "$+30^\\circ$ and 4.77dB",
+            "D": "$+30^\\circ$ and 1.73dB"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Bode plot"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "A periodic waveform observed across a load is represented by\n$$V(t)=\\begin{cases}1+\\sin\\omega t & 0\\le\\omega t<6\\pi\\\\-1+\\sin\\omega t & 6\\pi\\le\\omega t<12\\pi\\end{cases}$$\nThe measured value, using moving iron voltmeter connected across the load, is",
+          "options": {
+            "A": "$\\sqrt{\\frac{3}{2}}$",
+            "B": "$\\sqrt{\\frac{2}{3}}$",
+            "C": "$\\frac{3}{2}$",
+            "D": "$\\frac{2}{3}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Moving iron instruments"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "In the bridge circuit shown, the capacitors are loss free. At balance, the value of capacitance $C_1$ in microfarad is ______.",
+          "image": "q48.png",
+          "answer": "0.3",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Bridges",
+          "note": "The Ω, ω and µ signs of the figure are missing glyphs (empty boxes) when the PDF is drawn; they were put back into the picture from the character codes of the PDF itself."
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "Two monoshot multivibrators, one positive edge triggered ($M_1$) and another negative edge triggered ($M_2$), are connected as shown in figure\n\nThe monoshots $M_1$ and $M_2$ when triggered produce pulses of width $T_1$ and $T_2$ respectively, where $T_1>T_2$. The steady state output voltage $v_o$ of the circuit is",
+          "image": "q49.png",
+          "optionImages": {
+            "A": "q49-a.png",
+            "B": "q49-b.png",
+            "C": "q49-c.png",
+            "D": "q49-d.png"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Multivibrators"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "The transfer characteristic of the Op-amp circuit shown in figure is",
+          "image": "q50.png",
+          "optionImages": {
+            "A": "q50-a.png",
+            "B": "q50-b.png",
+            "C": "q50-c.png",
+            "D": "q50-d.png"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Precision rectifier"
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "A 3-bit gray counter is used to control the output of the multiplexer as shown in the figure. The initial state of the counter is $000_2$. The output is pulled high. The output of the circuit follows the sequence",
+          "image": "q51.png",
+          "options": {
+            "A": "$I_0,1,1,I_1,I_3,1,1,I_2$",
+            "B": "$I_0,1,I_1,1,I_2,1,I_3,1$",
+            "C": "$1,I_0,1,I_1,I_2,1,I_3,1$",
+            "D": "$I_0,I_1,I_2,I_3,I_0,I_1,I_2,I_3$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Multiplexers"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "A hysteresis type TTL inverter is used to realize an oscillator in the circuit shown in the figure.\n\nIf the lower and upper trigger level voltages are 0.9 V and 1.7 V, the period (in ms), for which output is LOW, is ______.",
+          "image": "q52.png",
+          "answer": "0.62,0.66",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Oscillators"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "A three-phase fully controlled bridge converter is fed through star-delta transformer as shown in the figure.\n\nThe converter is operated at a firing angle of $30^\\circ$. Assuming the load current ($I_0$) to be virtually constant at 1 p.u. and transformer to be an ideal one, the input phase current waveform is",
+          "image": "q53.png",
+          "optionImages": {
+            "A": "q53-a.png",
+            "B": "q53-b.png",
+            "C": "q53-c.png",
+            "D": "q53-d.png"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Electronics",
+          "topic": "Controlled rectifiers"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "A diode circuit feeds an ideal inductor as shown in the figure. Given $v_s=100\\sin(\\omega t)$ V, where $\\omega=100\\pi$ rad/s, and L = 31.83 mH. The initial value of inductor current is zero. Switch S is closed at t = 2.5 ms. The peak value of inductor current $i_L$ (in A) in the first cycle is ______.",
+          "image": "q54.png",
+          "answer": "16.6,17.4",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Diode circuits"
+        },
+        {
+          "number": 55,
+          "type": "SINGLE_CORRECT",
+          "text": "A single-phase voltage source inverter shown in figure is feeding power to a load. The triggering pulses of the devices are also shown in the figure.\n\nIf the load current is sinusoidal and is zero at $0,\\pi,2\\pi\\ldots$, the node voltage $V_{AO}$ has the waveform",
+          "image": "q55.png",
+          "optionImages": {
+            "A": "q55-a.png",
+            "B": "q55-b.png",
+            "C": "q55-c.png",
+            "D": "q55-d.png"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Electronics",
+          "topic": "Inverters"
+        }
+      ]
+    }
+  ]
+}

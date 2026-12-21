@@ -1,0 +1,219 @@
+{
+  "schemaVersion": "1.0",
+  "id": "upsc-mains-english-2018",
+  "exam": "UPSC",
+  "branch": "MAINS-ENGLISH",
+  "year": 2018,
+  "set": null,
+  "title": "UPSC Civil Services Main Examination 2018, English (Compulsory)",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 300,
+  "totalQuestions": 15,
+  "source": {
+    "site": "https://www.upsc.gov.in/archived-exam-documents/question-papers/",
+    "file": "english-16-1.pdf",
+    "answerKey": "none"
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "text": "Read carefully the passage given below and write your answers to the Questions that follow in clear, correct and concise language:\n\nIt is often said that the Ghaznavid and Ghurid soldiers regarded death in a war against infidels as martyrdom in the cause of Islam. But it is more likely that the real draw was the attraction of plunder, the likes of which they had not seen in campaigns in more arid lands. For Indian Commanders, apart from plunder, battles incorporated the niceties of a sport with its own rules of play. Immortalizing the heroism of kings in battle, the poets and bards emphasized the rules of war and chivalry. To apply the chivalric code in minor campaigns may have relieved the tedium of war, but the campaigns against the Ghurids were of an entirely different nature and this may not have been realized initially. Notions of honour and devotion were often placed above expediency, and gradually the astrologically determined auspicious moment for attack took precedence over strategy and tactics. Inflated claims to valour, such as the hero who could defeat a thousand warriors simultaneously, began to enter the rhetoric of courtly literature.\n\nThe organization of Indian armies added to their weakness. Each army had as its permanent core the standing army, but many of the soldiers were local levies or soldiers supplied by Samantas where this was part of the latter’s obligation to the suzerain. In addition, mercenaries were a visible section of the armies of these times. Such a collection of soldiers had not always been trained to fight as a consolidated army. It was possibly also the dispersed character of the army that gave it a license to plunder indiscriminately. Villagers were harassed and looted by armies on the march, particularly if the campaign coincided with the harvesting of the crop, as it often did. For peasants and merchants, war was a nightmare that disrupted the routine of earning a livelihood. Laying waste vast tracts of inhabited and cultivated land, merely because it was part of the enemy’s territory, was a proud boast attributed to Prithviraja Chauhan on defeating the Chandella ruler.\n\nHistorians have sometimes commented, perhaps more from hindsight, on why Indian rulers did not make a conjoint effort through the centuries to defend the North-Western passes. Time and again invaders came through these passes, yet little was done to prevent this, the defence of the region lying arbitrarily in the hands of the local rulers. It appears the construction of a series of fortifications along the passes was not thought feasible. Perhaps the need for defence was not given priority, the area being viewed as a natural frontier. Alternatively, given the mountainous terrain, the only routes for pastoralists and caravan were through the passes and it was therefore thought better to leave them open. The local kings and chiefs who controlled the passes derived an income from this trade. There would have been familiarity too with those coming across the passes and therefore a slow recognition that sometimes friendliness had turned into hostility. The effectiveness of mountains as a frontier was also thwarted by the many occasions when the Punjab was conquered from across the borders or was involved in the politics of Afghanistan and Central Asia. This closeness militated against a properly focused perspective on political developments across the borderlands and in Central Asia.\n\nInvasions by outsiders are known in many parts of the world: the Huns attacking Rome, the Arabs invading Spain or the Spanish and Portuguese conquering Latin America. The potentialities of invasions were recognised only in Hindsight. These invasions were mounted by alien peoples who were little known, if at all, to the societies they invaded. But the Turks had been a contiguous people, familiar from trade in horses and other commodities and from the Turkish mercenaries employed in some Indian Armies. However, the historical scene in Central Asia and West Asia had now changed, with new political ambitions after the rise of Islam. For the rulers of Northern India, to recognize this would have required an understanding of a wider range of politics beyond the areas enclosed by the immediate frontiers. This does not appear to have been an Indian concern. Indians who travelled to different parts of Asia on a variety of assignments wrote little about what they observed, remaining silent on the politics of other lands. It was almost as if the exterior landscape was irrelevant. Political interests therefore tended to be parochial. This marks a striking contrast to the world of the Chinese and the Arabs, both made aware of distant places through the detailed accounts of travellers and traders. The Arabs had a fascination for the geography of other lands and the Chinese were wary of happenings in their neighbourhood in Central Asia.\n\nAlberuni, in the opening chapter of his book, suggests other reasons for this lack of recording observations concerning the wider perception of the world, which one may or may not agree with: “The Hindus believe that there is no country but theirs, no nation like theirs, no king like theirs, no religion like theirs, no science like theirs ....... . They are by nature niggardly in communicating what they know, and they take the greatest possible care to withhold it from men of another caste from among their own people, still more of course from any foreigner”."
+    }
+  ],
+  "sections": [
+    {
+      "title": "English (Compulsory)",
+      "instruction": "All questions are to be attempted. Answers must be written in ENGLISH only. Word limit in questions, wherever specified, should be adhered to and if answered in much longer or shorter than the prescribed length, marks will be deducted.",
+      "questions": [
+        {
+          "number": 1,
+          "type": "DESCRIPTIVE",
+          "text": "Write an essay in about 600 words on any one of the following topics:\n(a) Impact of westernization on the Indian Family\n(b) Literature Mirrors Society\n(c) Women in Indian Politics\n(d) Rural Urban divide in India",
+          "options": {},
+          "answer": null,
+          "marks": 100,
+          "negativeMarks": 0,
+          "wordLimit": 600,
+          "subject": "Essay",
+          "topic": "Essay"
+        },
+        {
+          "number": 2,
+          "part": "a",
+          "type": "DESCRIPTIVE",
+          "text": "What was the nature of campaigns against Ghurids?",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "Reading passage",
+          "passage": "p1",
+          "note": "In the passage, printed “pastoralists and caravan” (“caravans” expected) and “only in Hindsight” with a capital H."
+        },
+        {
+          "number": 2,
+          "part": "b",
+          "type": "DESCRIPTIVE",
+          "text": "According to the passage “the Indian rulers did not find it necessary to fortify the North-Western Pass”. Why?",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "Reading passage",
+          "passage": "p1"
+        },
+        {
+          "number": 2,
+          "part": "c",
+          "type": "DESCRIPTIVE",
+          "text": "Explain the statement “The potentialities of invasions were recognised only in hindsight”.",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "Reading passage",
+          "passage": "p1"
+        },
+        {
+          "number": 2,
+          "part": "d",
+          "type": "DESCRIPTIVE",
+          "text": "Give your critical observations on Alberuni’s comments on Hindus.",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "Reading passage",
+          "passage": "p1"
+        },
+        {
+          "number": 2,
+          "part": "e",
+          "type": "DESCRIPTIVE",
+          "text": "Enumerate the major view points of the given passage.",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "Reading passage",
+          "passage": "p1"
+        },
+        {
+          "number": 3,
+          "type": "DESCRIPTIVE",
+          "text": "Make a Précis of the following passage in about one-third of its length. Do not give a title to it. The Précis should be written in your own words:\n\nThe Renaissance in India was not like the Renaissance in Europe. It was not a return to India of the past. It was essentially a matter of spirit which produced striking changes in the realm of religion, society and culture along with a demand for natural regeneration. There arose a new self-consciousness among the people of India. The soul of India began to unfold itself and break the shackles of the past. It is maintained that the Renaissance in India stirred the Indian soul to its very depths and Modern India owes everything to the Renaissance which was followed by reformation movements all over India. It also paved the way to national regeneration. The spirit of Renaissance and the subsequent reform movements affected almost all the aspects of national life. There were new developments in religious, social and political life. There were new trends in the fields of education, literature, fine arts and science.\n\nThe view of Sir Jadunath Sarkar is that the Indian Renaissance was at first an intellectual awakening which profoundly affected our literature, education thought and art. In the next succeeding generation, it became a moral force and reformed the Indian society and religion. In the third generation it brought about the economic modernisation of India and ultimately political emancipation.\n\nIn his book entitled, “The Renaissance in India”, Sri Aurobindo has attempted an analysis of the Renaissance in India. He points out that the eighteenth and early nineteenth centuries in India were periods of political decline, defeat and anarchy which practically killed the creative spirit in religion and art. India began to imitate Europe and forgot her own achievements in the past. However, the life-breath of the nation moved as a subordinate undercurrent in the religious movements of Bengal and Punjab, in the political aspirations of Maharashtra and the literary activity of Bengal.\n\nSri Aurobindo points out that the Renaissance in India in the nineteenth century had three aspects. In the first place, it aimed at a recovery of the old spiritual gospel contained in the sacred books of the country. The researches of European Indologists helped the people in the West and India to understand and appreciate the achievements of the Indians in the past. Philosophers and thinkers like Schopenhauer, Emerson, Thoreau and Royce highly praised India’s wisdom in the past. Indian saints and mystic leaders in India also helped the same process. Secondly, this re-invigorated spirituality inspired fresh activity in the fields of philosophy, literature, art etc. Thirdly, an attempt was made to deal in an original way with modern problems in the light of the new inspiration.\n\nSri Aurobindo did not compare the Indian Renaissance with the European Renaissance of the fifteenth century. He compared it with the Celtic Renaissance when Ireland wanted to go back to the older culture after a long period of British domination. In his analysis of the Indian Renaissance, Sri Aurobindo put great emphasis on the recovery of the spiritual tradition and heritage of the past. According to him, the establishment of new religious sects in India was a central event in the Indian Renaissance. The Brahmo Samaj, the Arya Samaj, Ramkrishna Paramhans and Vivekananda, the neo-Vaishnavism of Bengal and the Renaissance in Islam tried to go back to the past and recover the light of old wisdom. Sri Aurobindo referred to the cosmopolitanism, eclecticism, religious rationalism and logic of the Brahmo Samaj. Of all the leaders of the Renaissance in India, Dayananda appealed most to Sri Aurobindo. He considered him as a unique personality which created a Vigorous Aryan manhood in India. Aurobindo found a national instinct in the reliance of Dayananda on Vedic wisdom. To quote Aurobindo, Dayananda “brings back an old Aryan element into the national character”. Aurobindo gave credit to the Theosophical Society for getting some recognition in the West for some of the psychic, occult and esoteric achievements of the old Hindus. According to Aurobindo, Ramkrishna Paramhans was “the man who had the greatest influence and has done the most to regenerate Bengal”. Vivekananda proclaimed to the world that India was awake not only to exist but also to conquer. In India itself, Vivekananda was a leader who wanted “preservation by reconstruction”. Aurobindo also referred to the achievements of J. C. Bose and Rabindranath Tagore in the field of Indian Renaissance. Aurobindo believed that the spiritual and intellectual advance of India was bound to come. To quote him, “The Renaissance in India is as inevitable as the rising of tomorrow’s Sun and the Renaissance of a great nation of three hundred millions with so peculiar a temperament, such unique traditions and ideas of life, so powerful an intelligence and so great a mass of potential energies cannot but be one of the most formidable phenomena of the modern world.” (795 words)",
+          "options": {},
+          "answer": null,
+          "marks": 75,
+          "negativeMarks": 0,
+          "subject": "Precis",
+          "topic": "Précis writing",
+          "note": "Printed “education thought and art”; a comma after “education” seems to be missing. Also printed “a demand for natural regeneration” (later “national regeneration”)."
+        },
+        {
+          "number": 4,
+          "part": "a",
+          "type": "DESCRIPTIVE",
+          "text": "Rewrite the following sentences after making necessary corrections. Do not make unnecessary changes in the original sentence:\n(i) He died with fever.\n(ii) Ram acted with my proposal.\n(iii) She Quarreled against me over the property issue.\n(iv) Be careful for your mother’s health.\n(v) A Sikh, tall than any of his comrades, rushed forward.\n(vi) They cheated each another.\n(vii) Old father looks to his children.\n(viii) Many a man have been ruined by speculation.\n(ix) Let him and I go together.\n(x) The priest was very kind for all of us.",
+          "options": {},
+          "answer": null,
+          "marks": 10,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Correction of sentences",
+          "note": "Item (iii): “Quarreled” is printed with a capital Q."
+        },
+        {
+          "number": 4,
+          "part": "b",
+          "type": "DESCRIPTIVE",
+          "text": "Supply the missing words:\n(i) The boy cannot cope ________ the pressure in the school.\n(ii) Do not take law ________ your own hands.\n(iii) The criminal was whisked ________ to the court.\n(iv) I want to push ________ as soon as I finish my work.\n(v) The girl ________ into depression two years ago.",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Missing words"
+        },
+        {
+          "number": 4,
+          "part": "c",
+          "type": "DESCRIPTIVE",
+          "text": "Use the correct forms of the verbs in brackets:\n(i) Her path was ________ with flowers. (strew)\n(ii) He had ________ his speech before we arrived. (begin)\n(iii) The book has ________ the test of time. (stand)\n(iv) Recently the price of petrol has ________ up. (go)\n(v) The old beggar was ________ by a mad dog. (bite)",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Verb forms"
+        },
+        {
+          "number": 4,
+          "part": "d",
+          "type": "DESCRIPTIVE",
+          "text": "Write the antonyms of the following:\n(i) Sagacious\n(ii) Attenuate\n(iii) Bawdy\n(iv) Dormant\n(v) Dunce",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Antonyms"
+        },
+        {
+          "number": 5,
+          "part": "a",
+          "type": "DESCRIPTIVE",
+          "text": "Rewrite the following sentences as directed without changing the meaning:\n(i) Rabi said, “I’ll eat rice for lunch today”. (Change into an indirect speech)\n(ii) The man was running the shop for long. (Change into passive voice)\n(iii) He was in Delhi. He did not meet his friend. (Rewrite by using ‘though’)\n(iv) I landed at the airport. It started raining. (Rewrite by using ‘no sooner’)\n(v) Though we were under the British rule we had a rich cultural heritage. (Change into a simple sentence)\n(vi) India can change only when education is reached to all. (Use ‘unless’)\n(vii) People in a developing country are both rich and poor. (Rewrite by using ‘either’ and ‘or’)\n(viii) If you work hard you will achieve success. (Rewrite by using ‘in order to’)\n(ix) Most of the corrupt politicians do not find themselves in Jail. (Change into a complex sentence)\n(x) He is old. He cannot climb stairs. (Rewrite by using ‘too’)",
+          "options": {},
+          "answer": null,
+          "marks": 10,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Transformation of sentences"
+        },
+        {
+          "number": 5,
+          "part": "b",
+          "type": "DESCRIPTIVE",
+          "text": "Use the following words to make sentences that bring out their meaning clearly. Do not change the form of the words: (No marks will be given for vague and ambiguous sentences):\n(i) Mandatory\n(ii) Dilemma\n(iii) Petrified\n(iv) Obfuscate\n(v) Diligent",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Words in sentences"
+        },
+        {
+          "number": 5,
+          "part": "c",
+          "type": "DESCRIPTIVE",
+          "text": "Choose the appropriate word to fill in the blanks:\n(i) The terrorists ________ fear in the minds of the people. (install / instil)\n(ii) The boys ________ to the words of their teacher. (return / retort)\n(iii) Ever since the dictator’s ________ has arrived people are suffering. (rain / reign)\n(iv) It is almost ________ to suggest that he does not lie. (ascertain / ascetic)\n(v) An individual’s life is just a ________ to the grand history of mankind. (preclude / prelude)",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Confusing words"
+        },
+        {
+          "number": 5,
+          "part": "d",
+          "type": "DESCRIPTIVE",
+          "text": "Use the following idioms / phrases in sentences of your own to bring out their meaning clearly. Do not change the form of the words:\n(i) Through Thick and Thin\n(ii) Sitting on the fence\n(iii) Threw Cold Water\n(iv) Foot the bill\n(v) Chapter and Verse",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Idioms and phrases"
+        }
+      ]
+    }
+  ]
+}

@@ -41,7 +41,7 @@ const GRACE_MS = 5000; // an answer sent just before the end may arrive just aft
 
 type Id = mongoose.Types.ObjectId | string;
 export const same = (a: unknown, b: unknown) => String(a) === String(b);
-const round2 = (n: number) => Math.round(n * 100) / 100;
+export const round2 = (n: number) => Math.round(n * 100) / 100;
 export const oid = (value: unknown, what = 'Exam') => {
   if (!mongoose.isValidObjectId(value)) throw new ApiError(404, `${what} not found`);
   return String(value);
@@ -152,24 +152,27 @@ export const optionsOf = (q: any, keys: string[] = optionKeys(q)) =>
 export const subjectOf = (q: any) => (q.subject && q.subject !== 'Unclassified' ? String(q.subject) : '');
 
 /** A question as the editor and the solutions see it. */
-const fullQuestion = (q: any, keys?: string[]) => ({
+export const fullQuestion = (q: any, keys?: string[]) => ({
   ...paperQuestion(q, keys),
-  correct: answerKeys(q.correctAnswer),
+  correct: answerKeys(q.correctAnswer), also: (q.alsoAccepted ?? []).map(answerKeys),
   explanation: q.explanation ?? '', modelAnswer: q.modelAnswer ?? '', subject: subjectOf(q), topic: q.topic ?? '', doubts: q.doubts ?? [],
-  cancelled: !!q.cancelled, corrected: !!q.keyChanges?.length
+  cancelled: !!q.cancelled, dropped: !!q.dropped, corrected: !!q.keyChanges?.length
 });
 
 /** A question as a student sees it during the exam: nothing that gives the answer away. */
 export const paperQuestion = (q: any, keys?: string[]) => ({
   _id: q._id, sectionId: q.sectionId, type: q.questionType, text: q.questionText, image: pictureOut(q.image), passageId: q.passageId ?? null,
-  options: optionsOf(q, keys), marks: q.marks ?? 0, negativeMarks: q.negativeMarks ?? 0, partial: !!q.partial
+  options: optionsOf(q, keys), marks: q.marks ?? 0, negativeMarks: q.negativeMarks ?? 0, partial: !!q.partial,
+  // The number printed in a past paper, and how long a written answer may be.
+  label: q.label ?? null, wordLimit: q.wordLimit ?? null
 });
 
+export const passagesOut = (list: any[]) => list.map((p) => ({ _id: p._id, text: p.text, image: pictureOut(p.image) }));
 /** The passages these questions are about. */
 export const passagesOf = async (questions: any[]) => {
   const ids = [...new Set(questions.filter((q) => q.passageId).map((q) => String(q.passageId)))];
   if (!ids.length) return [];
-  return (await Passage.find({ _id: { $in: ids } }).sort({ createdAt: 1 })).map((p: any) => ({ _id: p._id, text: p.text, image: pictureOut(p.image) }));
+  return passagesOut(await Passage.find({ _id: { $in: ids } }).sort({ createdAt: 1 }));
 };
 
 /** Sections in order, each with its questions in order. */
@@ -219,7 +222,7 @@ const readQuestion = (body: any, sent: Sent = {}, had?: any) => {
     return file;
   };
   const image = body.image === 'new' ? arrived('image') : body.image === 'keep' ? had?.image : undefined;
-  const questionText = text(body.text, 5000);
+  const questionText = text(body.text, 10000);
   if (!questionText && !image) throw new ApiError(400, 'Write the question');
   const marks = Number(body.marks);
   if (!(marks > 0 && marks <= 100)) throw new ApiError(400, 'Marks must be between 0 and 100');
@@ -415,6 +418,8 @@ export class ExamEngine {
     if (!question) throw new ApiError(404, 'Question not found');
     const before: string[] = question.files ?? [];
     const data = readQuestion(body, sent, question);
+    // A second right answer belongs to the first: with another one it means nothing.
+    if (question.alsoAccepted && (data.questionType !== question.questionType || data.correctAnswer !== question.correctAnswer)) question.alsoAccepted = undefined;
     // A request that says nothing about the passage leaves it as it is.
     const passageId = body.passage === undefined ? question.passageId : await savePassage(exam._id, body.passage, sent ?? {});
     question.set({ ...data, passageId, doubts: undefined });
@@ -430,7 +435,11 @@ export class ExamEngine {
     const exam = await draftExam(examId, userId);
     const question: any = await Question.findOne({ _id: oid(questionId, 'Question'), examId: exam._id });
     if (!question) throw new ApiError(404, 'Question not found');
-    if (body.correct !== undefined) question.correctAnswer = keyFrom(question, body.correct);
+    if (body.correct !== undefined) {
+      const correct = keyFrom(question, body.correct);
+      if (correct !== question.correctAnswer) question.alsoAccepted = undefined;
+      question.correctAnswer = correct;
+    }
     if (body.checked) question.doubts = undefined;
     await question.save();
     return fullQuestion(question);
@@ -575,7 +584,7 @@ export class ExamEngine {
         await Question.insertMany(mine.map((q: any, i: number) => ({
           examId: exam._id, sectionId: section._id, order: i, status: 'draft', questionType: q.questionType, questionText: q.questionText,
           options: q.options, image: q.image, optionImages: q.optionImages, files: q.files, partial: q.partial, passageId: passages.get(String(q.passageId)),
-          correctAnswer: q.correctAnswer, marks: q.marks, negativeMarks: q.negativeMarks,
+          correctAnswer: q.correctAnswer, alsoAccepted: q.alsoAccepted, wordLimit: q.wordLimit, marks: q.marks, negativeMarks: q.negativeMarks,
           explanation: q.explanation, modelAnswer: q.modelAnswer, evaluationType: q.evaluationType, subject: q.subject, topic: q.topic, doubts: q.doubts
         })));
       }
@@ -893,6 +902,7 @@ export class ExamEngine {
     await Exam.updateOne({ _id: exam._id }, { remarking: true });
     await Question.updateOne({ _id: question._id }, {
       $set: { cancelled: to.cancelled, ...(to.correct ? { correctAnswer: to.correct } : {}) },
+      ...(to.correct !== from.correct ? { $unset: { alsoAccepted: 1 } } : {}),
       $push: { keyChanges: { by: userId, at: new Date(), from, to } }
     });
     await Exam.updateOne({ _id: exam._id }, { $inc: { keyVersion: 1 } });

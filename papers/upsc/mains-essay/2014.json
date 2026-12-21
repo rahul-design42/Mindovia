@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "1.0",
+  "id": "upsc-mains-essay-2014",
+  "exam": "UPSC",
+  "branch": "MAINS-ESSAY",
+  "year": 2014,
+  "set": null,
+  "title": "UPSC Civil Services Main Examination 2014, Essay",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 250,
+  "totalQuestions": 8,
+  "source": {
+    "site": "https://vajiramandravi.com/upsc-previous-year-papers/",
+    "file": "UPSC_Essay_Question_Paper_2014_ebd75eeb43.pdf",
+    "answerKey": "none"
+  },
+  "sections": [
+    {
+      "title": "Section A",
+      "instruction": "Write two essays, choosing one from each of the Sections A and B, in about 1000–1200 words each.",
+      "attempt": 1,
+      "questions": [
+        {
+          "number": 1,
+          "type": "DESCRIPTIVE",
+          "text": "With greater power comes greater responsibility.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Power and responsibility"
+        },
+        {
+          "number": 2,
+          "type": "DESCRIPTIVE",
+          "text": "Is the growing level of competition good for the youth?",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Competition and youth"
+        },
+        {
+          "number": 3,
+          "type": "DESCRIPTIVE",
+          "text": "Are the standardized tests good measure of academic ability or progress?",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Standardized tests",
+          "note": "Printed 'good measure', without 'a'."
+        },
+        {
+          "number": 4,
+          "type": "DESCRIPTIVE",
+          "text": "Words are sharper than the two-edged sword.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Power of words"
+        }
+      ]
+    },
+    {
+      "title": "Section B",
+      "instruction": "Write two essays, choosing one from each of the Sections A and B, in about 1000–1200 words each.",
+      "attempt": 1,
+      "questions": [
+        {
+          "number": 1,
+          "type": "DESCRIPTIVE",
+          "text": "Was it the policy paralysis or the paralysis of implementation which slowed the growth of our country?",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Policy paralysis"
+        },
+        {
+          "number": 2,
+          "type": "DESCRIPTIVE",
+          "text": "Is sting operation an invasion on privacy?",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Sting operations and privacy",
+          "note": "Printed 'an invasion on privacy'."
+        },
+        {
+          "number": 3,
+          "type": "DESCRIPTIVE",
+          "text": "Fifty Golds in Olympics: Can this be a reality for India?",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "India at the Olympics"
+        },
+        {
+          "number": 4,
+          "type": "DESCRIPTIVE",
+          "text": "Tourism: Can this be the next big thing for India?",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Tourism"
+        }
+      ]
+    }
+  ]
+}

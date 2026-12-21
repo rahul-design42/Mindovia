@@ -1,0 +1,937 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-me-2018-set-2",
+  "exam": "GATE",
+  "branch": "ME",
+  "year": 2018,
+  "set": 2,
+  "title": "GATE 2018 Mechanical Engineering, Set 2",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "ME2-2018.pdf",
+    "answerKey": "official"
+  },
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "“The dress ______ her so well that they all immediately ______ her on her appearance.”\n\nThe words that best fill the blanks in the above sentence are",
+          "options": {
+            "A": "complemented, complemented",
+            "B": "complimented, complemented",
+            "C": "complimented, complimented",
+            "D": "complemented, complimented"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "“The judge’s standing in the legal community, though shaken by false allegations of wrongdoing, remained ______.”\n\nThe word that best fills the blank in the above sentence is",
+          "options": {
+            "A": "undiminished",
+            "B": "damaged",
+            "C": "illegal",
+            "D": "uncertain"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Find the missing group of letters in the following series:\nBC, FGH, LMNO, ______",
+          "options": {
+            "A": "UVWXY",
+            "B": "TUVWX",
+            "C": "STUVW",
+            "D": "RSTUV"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Letter Series"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "The perimeters of a circle, a square and an equilateral triangle are equal. Which one of the following statements is true?",
+          "options": {
+            "A": "The circle has the largest area.",
+            "B": "The square has the largest area.",
+            "C": "The equilateral triangle has the largest area.",
+            "D": "All the three shapes have the same area."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Mensuration"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of the expression $\\frac{1}{1 + \\log_u vw} + \\frac{1}{1 + \\log_v wu} + \\frac{1}{1 + \\log_w uv}$ is ______.",
+          "options": {
+            "A": "$-1$",
+            "B": "0",
+            "C": "1",
+            "D": "3"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Logarithms"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Forty students watched films A, B and C over a week. Each student watched either only one film or all three. Thirteen students watched film A, sixteen students watched film B and nineteen students watched film C. How many students watched all three films?",
+          "options": {
+            "A": "0",
+            "B": "2",
+            "C": "4",
+            "D": "8"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Sets"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "A wire would enclose an area of 1936 m$^2$, if it is bent into a square. The wire is cut into two pieces. The longer piece is thrice as long as the shorter piece. The long and the short pieces are bent into a square and a circle, respectively. Which of the following choices is closest to the sum of the areas enclosed by the two pieces in square meters?",
+          "options": {
+            "A": "1096",
+            "B": "1111",
+            "C": "1243",
+            "D": "2486"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Mensuration"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "A contract is to be completed in 52 days and 125 identical robots were employed, each operational for 7 hours a day. After 39 days, five-seventh of the work was completed. How many additional robots would be required to complete the work on time, if each robot is now operational for 8 hours a day?",
+          "options": {
+            "A": "50",
+            "B": "89",
+            "C": "146",
+            "D": "175"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Work and Time",
+          "cancelled": true,
+          "note": "Key: Marks to All"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "A house has a number which needs to be identified. The following three statements are given that can help in identifying the house number.\n\ni. If the house number is a multiple of 3, then it is a number from 50 to 59.\nii. If the house number is NOT a multiple of 4, then it is a number from 60 to 69.\niii. If the house number is NOT a multiple of 6, then it is a number from 70 to 79.\n\nWhat is the house number?",
+          "options": {
+            "A": "54",
+            "B": "65",
+            "C": "66",
+            "D": "76"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical Reasoning"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "An unbiased coin is tossed six times in a row and four different such trials are conducted. One trial implies six tosses of the coin. If H stands for head and T stands for tail, the following are the observations from the four trials:\n(1) HTHTHT (2) TTHHHT (3) HTTHHT (4) HHHT__ __.\n\nWhich statement describing the last two coin tosses of the fourth trial has the highest probability of being correct?",
+          "options": {
+            "A": "Two T will occur.",
+            "B": "One H and one T will occur.",
+            "C": "Two H will occur.",
+            "D": "One H will be followed by one T."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        }
+      ]
+    },
+    {
+      "title": "Mechanical Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "The Fourier cosine series for an even function $f(x)$ is given by\n\n$$f(x) = a_0 + \\sum_{n=1}^{\\infty} a_n \\cos(nx).$$\n\nThe value of the coefficient $a_2$ for the function $f(x) = \\cos^2(x)$ in $[0, \\pi]$ is",
+          "options": {
+            "A": "$-0.5$",
+            "B": "0.0",
+            "C": "0.5",
+            "D": "1.0"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Fourier Series"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The divergence of the vector field $\\vec{u} = e^x\\left(\\cos y\\,\\hat{i} + \\sin y\\,\\hat{j}\\right)$ is",
+          "options": {
+            "A": "0",
+            "B": "$e^x \\cos y + e^x \\sin y$",
+            "C": "$2e^x \\cos y$",
+            "D": "$2e^x \\sin y$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a function $u$ which depends on position $x$ and time $t$. The partial differential equation\n\n$$\\frac{\\partial u}{\\partial t} = \\frac{\\partial^2 u}{\\partial x^2}$$\n\nis known as the",
+          "options": {
+            "A": "Wave equation",
+            "B": "Heat equation",
+            "C": "Laplace’s equation",
+            "D": "Elasticity equation"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Partial Differential Equations"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "If $y$ is the solution of the differential equation $y^3 \\frac{dy}{dx} + x^3 = 0$, $y(0) = 1$, the value of $y(-1)$ is",
+          "options": {
+            "A": "$-2$",
+            "B": "$-1$",
+            "C": "0",
+            "D": "1"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "The minimum axial compressive load, $P$, required to initiate buckling for a pinned-pinned slender column with bending stiffness $EI$ and length $L$ is",
+          "options": {
+            "A": "$P = \\frac{\\pi^2 EI}{4L^2}$",
+            "B": "$P = \\frac{\\pi^2 EI}{L^2}$",
+            "C": "$P = \\frac{3\\pi^2 EI}{4L^2}$",
+            "D": "$P = \\frac{4\\pi^2 EI}{L^2}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Mechanics of Materials",
+          "topic": "Buckling of Columns"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "A frictionless gear train is shown in the figure. The leftmost 12-teeth gear is given a torque of 100 N-m. The output torque from the 60-teeth gear on the right in N-m is",
+          "image": "q6.png",
+          "options": {
+            "A": "5",
+            "B": "20",
+            "C": "500",
+            "D": "2000"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Gear Trains"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "In a single degree of freedom underdamped spring-mass-damper system as shown in the figure, an additional damper is added in parallel such that the system still remains underdamped. Which one of the following statements is ALWAYS true?",
+          "image": "q7.png",
+          "options": {
+            "A": "Transmissibility will increase.",
+            "B": "Transmissibility will decrease.",
+            "C": "Time period of free oscillations will increase.",
+            "D": "Time period of free oscillations will decrease."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Damped Vibrations"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Pre-tensioning of a bolted joint is used to",
+          "options": {
+            "A": "strain harden the bolt head",
+            "B": "decrease stiffness of the bolted joint",
+            "C": "increase stiffness of the bolted joint",
+            "D": "prevent yielding of the thread root"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Machine Design",
+          "topic": "Bolted Joints"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "The peak wavelength of radiation emitted by a black body at a temperature of 2000 K is 1.45 µm. If the peak wavelength of emitted radiation changes to 2.90 µm, then the temperature (in K) of the black body is",
+          "options": {
+            "A": "500",
+            "B": "1000",
+            "C": "4000",
+            "D": "8000"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Heat Transfer",
+          "topic": "Radiation"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "For an ideal gas with constant properties undergoing a quasi-static process, which one of the following represents the change of entropy ($\\Delta s$) from state 1 to 2?",
+          "options": {
+            "A": "$\\Delta s = C_p \\ln\\left(\\frac{T_2}{T_1}\\right) - R \\ln\\left(\\frac{P_2}{P_1}\\right)$",
+            "B": "$\\Delta s = C_V \\ln\\left(\\frac{T_2}{T_1}\\right) - C_p \\ln\\left(\\frac{V_2}{V_1}\\right)$",
+            "C": "$\\Delta s = C_P \\ln\\left(\\frac{T_2}{T_1}\\right) - C_V \\ln\\left(\\frac{P_2}{P_1}\\right)$",
+            "D": "$\\Delta s = C_V \\ln\\left(\\frac{T_2}{T_1}\\right) + R \\ln\\left(\\frac{V_1}{V_2}\\right)$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Entropy"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "Select the correct statement for 50% reaction stage in a steam turbine.",
+          "options": {
+            "A": "The rotor blade is symmetric.",
+            "B": "The stator blade is symmetric.",
+            "C": "The absolute inlet flow angle is equal to absolute exit flow angle.",
+            "D": "The absolute exit flow angle is equal to inlet angle of rotor blade."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Steam Turbines"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "Denoting $L$ as liquid and $M$ as solid in a phase-diagram with the subscripts representing different phases, a eutectoid reaction is described by",
+          "options": {
+            "A": "$M_1 \\to M_2 + M_3$",
+            "B": "$L_1 \\to M_1 + M_2$",
+            "C": "$L_1 + M_1 \\to M_2$",
+            "D": "$M_1 + M_2 \\to M_3$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Phase Diagrams",
+          "alsoAccepted": [
+            "D"
+          ],
+          "note": "Key: A (or) D"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "During solidification of a pure molten metal, the grains in the casting near the mould wall are",
+          "options": {
+            "A": "coarse and randomly oriented",
+            "B": "fine and randomly oriented",
+            "C": "fine and ordered",
+            "D": "coarse and ordered"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the following products with the suitable manufacturing process\n\n$$\\begin{array}{|c|l|c|l|}\\hline & \\text{Product} & & \\text{Manufacturing Process} \\\\ \\hline \\text{P} & \\text{Toothpaste tube} & 1 & \\text{Centrifugal casting} \\\\ \\hline \\text{Q} & \\text{Metallic pipes} & 2 & \\text{Blow moulding} \\\\ \\hline \\text{R} & \\text{Plastic bottles} & 3 & \\text{Rolling} \\\\ \\hline \\text{S} & \\text{Threaded bolts} & 4 & \\text{Impact extrusion} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P-4, Q-3, R-1, S-2",
+            "B": "P-2, Q-1, R-3, S-4",
+            "C": "P-4, Q-1, R-2, S-3",
+            "D": "P-1, Q-3, R-4, S-2"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Manufacturing Processes"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "Feed rate in slab milling operation is equal to",
+          "options": {
+            "A": "rotation per minute (rpm)",
+            "B": "product of rpm and number of teeth in the cutter",
+            "C": "product of rpm, feed per tooth and number of teeth in the cutter",
+            "D": "product of rpm, feed per tooth and number of teeth in contact"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Milling"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "Metal removal in electric discharge machining takes place through",
+          "options": {
+            "A": "ion displacement",
+            "B": "melting and vaporization",
+            "C": "corrosive reaction",
+            "D": "plastic shear"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Electric Discharge Machining"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "The preferred option for holding an odd-shaped workpiece in a centre lathe is",
+          "options": {
+            "A": "live and dead centres",
+            "B": "three jaw chuck",
+            "C": "lathe dog",
+            "D": "four jaw chuck"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Work Holding"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "A local tyre distributor expects to sell approximately 9600 steel belted radial tyres next year. Annual carrying cost is Rs. 16 per tyre and ordering cost is Rs. 75. The economic order quantity of the tyres is",
+          "options": {
+            "A": "64",
+            "B": "212",
+            "C": "300",
+            "D": "1200"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Industrial Engineering",
+          "topic": "Economic Order Quantity"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "If A = $\\begin{bmatrix} 1 & 2 & 3 \\\\ 0 & 4 & 5 \\\\ 0 & 0 & 1 \\end{bmatrix}$ then det(A$^{-1}$) is ______ (correct to two decimal places).",
+          "answer": "0.25",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Determinants"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "A hollow circular shaft of inner radius 10 mm, outer radius 20 mm and length 1 m is to be used as a torsional spring. If the shear modulus of the material of the shaft is 150 GPa, the torsional stiffness of the shaft (in kN-m/rad) is ______ (correct to two decimal places).",
+          "answer": "35.24,35.44",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Torsion"
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "Fatigue life of a material for a fully reversed loading condition is estimated from\n\n$$\\sigma_a = 1100 N^{-0.15},$$\n\nwhere $\\sigma_a$ is the stress amplitude in MPa and $N$ is the failure life in cycles. The maximum allowable stress amplitude (in MPa) for a life of $1 \\times 10^5$ cycles under the same loading condition is ______ (correct to two decimal places).",
+          "answer": "190.00,200.00",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Fatigue"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "The viscous laminar flow of air over a flat plate results in the formation of a boundary layer. The boundary layer thickness at the end of the plate of length L is $\\delta_{\\text{L}}$. When the plate length is increased to twice its original length, the percentage change in laminar boundary layer thickness at the end of the plate (with respect to $\\delta_{\\text{L}}$) is ______ (correct to two decimal places).",
+          "answer": "41.30,41.50",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Boundary Layer"
+        },
+        {
+          "number": 23,
+          "type": "NUMERIC",
+          "text": "An engine operates on the reversible cycle as shown in the figure. The work output from the engine (in kJ/cycle) is ______ (correct to two decimal places).",
+          "image": "q23.png",
+          "answer": "62.00,63.00",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Work and Heat"
+        },
+        {
+          "number": 24,
+          "type": "NUMERIC",
+          "text": "The arrival of customers over fixed time intervals in a bank follow a Poisson distribution with an average of 30 customers/hour. The probability that the time between successive customer arrival is between 1 and 3 minutes is ______ (correct to two decimal places).",
+          "answer": "0.36,0.40",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Exponential Distribution"
+        },
+        {
+          "number": 25,
+          "type": "NUMERIC",
+          "text": "A ball is dropped from rest from a height of 1 m in a frictionless tube as shown in the figure. If the tube profile is approximated by two straight lines (ignoring the curved portion), the total distance travelled (in m) by the ball is ______ (correct to two decimal places).",
+          "image": "q25.png",
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Work and Energy",
+          "cancelled": true,
+          "note": "Key: Marks to All"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $z$ be a complex variable. For a counter-clockwise integration around a unit circle $C$, centred at origin,\n\n$$\\oint_C \\frac{1}{5z - 4}\\,dz = A\\pi i,$$\n\nthe value of $A$ is",
+          "options": {
+            "A": "2/5",
+            "B": "1/2",
+            "C": "2",
+            "D": "4/5"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Integration"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $X_1$ and $X_2$ be two independent exponentially distributed random variables with means 0.5 and 0.25, respectively. Then $Y$ = min ($X_1$, $X_2$) is",
+          "options": {
+            "A": "exponentially distributed with mean 1/6",
+            "B": "exponentially distributed with mean 2",
+            "C": "normally distributed with mean 3/4",
+            "D": "normally distributed with mean 1/6"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Exponential Distribution"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "For a position vector $\\vec{r} = x\\hat{i} + y\\hat{j} + zk$ the norm of the vector can be defined as $|\\vec{r}| = \\sqrt{x^2 + y^2 + z^2}$. Given a function $\\phi = \\ln|\\vec{r}|$, its gradient $\\nabla\\phi$ is",
+          "options": {
+            "A": "$\\vec{r}$",
+            "B": "$\\frac{\\vec{r}}{|\\vec{r}|}$",
+            "C": "$\\frac{\\vec{r}}{\\vec{r} \\cdot \\vec{r}}$",
+            "D": "$\\frac{\\vec{r}}{|\\vec{r}|^3}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus",
+          "note": "The unit vector k is printed without a hat, unlike i and j; typed as printed."
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "In a rigid body in plane motion, the point R is accelerating with respect to point P at $10\\angle 180^\\circ$ m/s$^2$. If the instantaneous acceleration of point Q is zero, the acceleration (in m/s$^2$) of point R is",
+          "image": "q29.png",
+          "options": {
+            "A": "$8\\angle 233^\\circ$",
+            "B": "$10\\angle 225^\\circ$",
+            "C": "$10\\angle 217^\\circ$",
+            "D": "$8\\angle 217^\\circ$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Acceleration Analysis"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "A rigid rod of length 1 m is resting at an angle $\\theta = 45^\\circ$ as shown in the figure. The end P is dragged with a velocity of $U = 5$ m/s to the right. At the instant shown, the magnitude of the velocity $V$ (in m/s) of point Q as it moves along the wall without losing contact is",
+          "image": "q30.png",
+          "options": {
+            "A": "5",
+            "B": "6",
+            "C": "8",
+            "D": "10"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mechanics",
+          "topic": "Kinematics of Rigid Bodies"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "A bar of circular cross section is clamped at ends P and Q as shown in the figure. A torsional moment $T = 150$ Nm is applied at a distance of 100 mm from end P. The torsional reactions $(T_P, T_Q)$ in Nm at the ends P and Q respectively are",
+          "image": "q31.png",
+          "options": {
+            "A": "$(50, 100)$",
+            "B": "$(75, 75)$",
+            "C": "$(100, 50)$",
+            "D": "$(120, 30)$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Mechanics of Materials",
+          "topic": "Torsion"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "In a cam-follower, the follower rises by $h$ as the cam rotates by $\\delta$ (radians) at constant angular velocity $\\omega$ (radians/s). The follower is uniformly accelerating during the first half of the rise period and it is uniformly decelerating in the latter half of the rise period. Assuming that the magnitudes of the acceleration and deceleration are same, the maximum velocity of the follower is",
+          "options": {
+            "A": "$\\frac{4h\\omega}{\\delta}$",
+            "B": "$h\\omega$",
+            "C": "$\\frac{2h\\omega}{\\delta}$",
+            "D": "$2h\\omega$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Cams"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "A bimetallic cylindrical bar of cross sectional area 1 m$^2$ is made by bonding Steel (Young’s modulus = 210 GPa) and Aluminium (Young’s modulus = 70 GPa) as shown in the figure. To maintain tensile axial strain of magnitude $10^{-6}$ in Steel bar and compressive axial strain of magnitude $10^{-6}$ in Aluminum bar, the magnitude of the required force $P$ (in kN) along the indicated direction is",
+          "image": "q33.png",
+          "options": {
+            "A": "70",
+            "B": "140",
+            "C": "210",
+            "D": "280"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Mechanics of Materials",
+          "topic": "Axially Loaded Members"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "Air flows at the rate of 1.5 m$^3$/s through a horizontal pipe with a gradually reducing cross-section as shown in the figure. The two cross-sections of the pipe have diameters of 400 mm and 200 mm. Take the air density as 1.2 kg/m$^3$ and assume inviscid incompressible flow. The change in pressure $(p_2 - p_1)$ (in kPa) between sections 1 and 2 is",
+          "image": "q34.png",
+          "options": {
+            "A": "$-1.28$",
+            "B": "2.56",
+            "C": "$-2.13$",
+            "D": "1.28"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Fluid Mechanics",
+          "topic": "Bernoulli’s Equation"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "The problem of maximizing $z = x_1 - x_2$ subject to constraints $x_1 + x_2 \\le 10$, $x_1 \\ge 0$, $x_2 \\ge 0$ and $x_2 \\le 5$ has",
+          "options": {
+            "A": "no solution",
+            "B": "one solution",
+            "C": "two solutions",
+            "D": "more than two solutions"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Industrial Engineering",
+          "topic": "Linear Programming"
+        },
+        {
+          "number": 36,
+          "type": "NUMERIC",
+          "text": "Given the ordinary differential equation\n\n$$\\frac{d^2y}{dx^2} + \\frac{dy}{dx} - 6y = 0$$\n\nwith $y(0) = 0$ and $\\frac{dy}{dx}(0) = 1$, the value of $y(1)$ is ______ (correct to two decimal places).",
+          "answer": "1.45,1.48",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "A thin-walled cylindrical can with rigid end caps has a mean radius $R = 100$ mm and a wall thickness of $t = 5$ mm. The can is pressurized and an additional tensile stress of 50 MPa is imposed along the axial direction as shown in the figure. Assume that the state of stress in the wall is uniform along its length. If the magnitudes of axial and circumferential components of stress in the can are equal, the pressure (in MPa) inside the can is ______ (correct to two decimal places).",
+          "image": "q37.png",
+          "answer": "4.80,5.20",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Thin Cylinders"
+        },
+        {
+          "number": 38,
+          "type": "NUMERIC",
+          "text": "A bar is subjected to a combination of a steady load of 60 kN and a load fluctuating between $-10$ kN and 90 kN. The corrected endurance limit of the bar is 150 MPa, the yield strength of the material is 480 MPa and the ultimate strength of the material is 600 MPa. The bar cross-section is square with side $a$. If the factor of safety is 2, the value of $a$ (in mm), according to the modified Goodman’s criterion, is ______ (correct to two decimal places).",
+          "answer": "31.60,31.65",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Fatigue"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "A force of 100 N is applied to the centre of a circular disc, of mass 10 kg and radius 1 m, resting on a floor as shown in the figure. If the disc rolls without slipping on the floor, the linear acceleration (in m/s$^2$) of the centre of the disc is ______ (correct to two decimal places).",
+          "image": "q39.png",
+          "answer": "6.60,6.70",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Rigid Body Dynamics"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "A frictionless circular piston of area $10^{-2}$ m$^2$ and mass 100 kg sinks into a cylindrical container of the same area filled with water of density 1000 kg/m$^3$ as shown in the figure. The container has a hole of area $10^{-3}$ m$^2$ at the bottom that is open to the atmosphere. Assuming there is no leakage from the edges of the piston and considering water to be incompressible, the magnitude of the piston velocity (in m/s) at the instant shown is ______ (correct to three decimal places).",
+          "image": "q40.png",
+          "answer": "1.400,1.500",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Bernoulli’s Equation"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "A 0.2 m thick infinite black plate having a thermal conductivity of 3.96 W/m-K is exposed to two infinite black surfaces at 300 K and 400 K as shown in the figure. At steady state, the surface temperature of the plate facing the cold side is 350 K. The value of Stefan-Boltzmann constant, $\\sigma$, is $5.67 \\times 10^{-8}$ W/m$^2$ K$^4$. Assuming 1-D heat conduction, the magnitude of heat flux through the plate (in W/m$^2$) is ______ (correct to two decimal places).",
+          "image": "q41.png",
+          "answer": "385.00,395.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Radiation"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "Air is held inside a non-insulated cylinder using a piston (mass M=25 kg and area A=100 cm$^2$) and stoppers (of negligible area), as shown in the figure. The initial pressure $P_i$ and temperature $T_i$ of air inside the cylinder are 200 kPa and 400°C, respectively. The ambient pressure $P_\\infty$ and temperature $T_\\infty$ are 100 kPa and 27°C, respectively. The temperature of the air inside the cylinder (°C) at which the piston will begin to move is ______ (correct to two decimal places).",
+          "image": "q42.png",
+          "answer": "145.00,150.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Ideal Gas"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "A standard vapor compression refrigeration cycle operating with a condensing temperature of 35°C and an evaporating temperature of $-10$°C develops 15 kW of cooling. The $p$-$h$ diagram shows the enthalpies at various states. If the isentropic efficiency of the compressor is 0.75, the magnitude of compressor power (in kW) is ______ (correct to two decimal places).",
+          "image": "q43.png",
+          "answer": "9.50,10.50",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Refrigeration"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "Ambient air is at a pressure of 100 kPa, dry bulb temperature of 30°C and 60% relative humidity. The saturation pressure of water at 30°C is 4.24 kPa. The specific humidity of air (in g/kg of dry air) is ______ (correct to two decimal places).",
+          "answer": "16.00,16.50",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Psychrometry"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "A test is conducted on a one-fifth scale model of a Francis turbine under a head of 2 m and volumetric flow rate of 1 m$^3$/s at 450 rpm. Take the water density and the acceleration due to gravity as $10^3$ kg/m$^3$ and 10 m/s$^2$, respectively. Assume no losses both in model and prototype turbines. The power (in MW) of a full sized turbine while working under a head of 30 m is ______ (correct to two decimal places).",
+          "answer": "28.85,29.25",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Hydraulic Turbines"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "The true stress (in MPa) versus true strain relationship for a metal is given by\n\n$$\\sigma = 1020\\varepsilon^{0.4}.$$\n\nThe cross-sectional area at the start of a test (when the stress and strain values are equal to zero) is 100 mm$^2$. The cross-sectional area at the time of necking (in mm$^2$) is ______ (correct to two decimal places)",
+          "answer": "65.00,70.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "True Stress and Strain"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "A steel wire is drawn from an initial diameter ($d_i$) of 10 mm to a final diameter ($d_f$) of 7.5 mm. The half cone angle ($\\alpha$) of the die is 5° and the coefficient of friction ($\\mu$) between the die and the wire is 0.1. The average of the initial and final yield stress $[(\\sigma_{\\text{Y}})_{\\text{avg}}]$ is 350 MPa. The equation for drawing stress $\\sigma_f$, (in MPa) is given as:\n\n$$\\sigma_f = (\\sigma_Y)_{avg} \\left\\{1 + \\frac{1}{\\mu \\cot\\alpha}\\right\\} \\left[1 - \\left(\\frac{d_f}{d_i}\\right)^{2\\mu \\cot\\alpha}\\right]$$\n\nThe drawing stress (in MPa) required to carry out this operation is ______ (correct to two decimal places).",
+          "answer": "315.00,317.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Wire Drawing"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "Following data correspond to an orthogonal turning of a 100 mm diameter rod on a lathe.\n\nRake angle: $+15$°; Uncut chip thickness: 0.5 mm; nominal chip thickness after the cut: 1.25 mm. The shear angle (in degrees) for this process is ______ (correct to two decimal places).",
+          "answer": "22.00,24.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Orthogonal Cutting"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "Taylor’s tool life equation is used to estimate the life of a batch of identical HSS twist drills by drilling through holes at constant feed in 20 mm thick mild steel plates. In test 1, a drill lasted 300 holes at 150 rpm while in test 2, another drill lasted 200 holes at 300 rpm. The maximum number of holes that can be made by another drill from the above batch at 200 rpm is ______ (correct to two decimal places).",
+          "answer": "252.00,254.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Tool Life"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "For sand-casting a steel rectangular plate with dimensions 80 mm × 120 mm × 20 mm, a cylindrical riser has to be designed. The height of the riser is equal to its diameter. The total solidification time for the casting is 2 minutes. In Chvorinov’s law for the estimation of the total solidification time, exponent is to be taken as 2. For a solidification time of 3 minutes in the riser, the diameter (in mm) of the riser is ______ (correct to two decimal places).",
+          "answer": "42.00,52.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "The arc lengths of a directed graph of a project are as shown in the figure. The shortest path length from node 1 to node 6 is ______.",
+          "image": "q51.png",
+          "answer": "7",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "Project Scheduling",
+          "alsoAccepted": [
+            "11"
+          ],
+          "note": "Key: 7 to 7 (or) 11 to 11"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "A circular hole of 25 mm diameter and depth of 20 mm is machined by EDM process. The material removal rate (in mm$^3$/min) is expressed as\n\n$$4 \\times 10^4 I T^{-1.23},$$\n\nwhere $I = 300$ A and the melting point of the material, $T = 1600^\\circ$C. The time (in minutes) for machining this hole is ______ (correct to two decimal places)",
+          "answer": "7.00,7.30",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Electric Discharge Machining"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "A welding operation is being performed with voltage = 30 V and current = 100 A. The cross-sectional area of the weld bead is 20 mm$^2$. The work-piece and filler are of titanium for which the specific energy of melting is 14 J/mm$^3$. Assuming a thermal efficiency of the welding process 70%, the welding speed (in mm/s) is ______ (correct to two decimal places).",
+          "answer": "7.49,7.51",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Welding"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "Steam in the condenser of a thermal power plant is to be condensed at a temperature of 30°C with cooling water which enters the tubes of the condenser at 14°C and exits at 22°C. The total surface area of the tubes is 50 m$^2$, and the overall heat transfer coefficient is 2000 W/m$^2$ K. The heat transfer (in MW) to the condenser is ______ (correct to two decimal places).",
+          "answer": "1.14,1.16",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Heat Exchangers"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "A vehicle powered by a spark ignition engine follows air standard Otto cycle ($\\gamma$=1.4). The engine generates 70 kW while consuming 10.3 kg/hr of fuel. The calorific value of fuel is 44,000 kJ/kg. The compression ratio is ______ (correct to two decimal places).",
+          "answer": "7.40,7.80",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Otto Cycle"
+        }
+      ]
+    }
+  ]
+}

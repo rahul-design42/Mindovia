@@ -1,0 +1,1455 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-me-2008",
+  "exam": "GATE",
+  "branch": "ME",
+  "year": 2008,
+  "set": null,
+  "title": "GATE 2008 Mechanical Engineering",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 150,
+  "totalQuestions": 85,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "ME2008.pdf",
+    "answerKey": "missing"
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "text": "In the figure shown, the system is a pure substance kept in a piston-cylinder arrangement. The system is initially a two-phase mixture containing 1 kg of liquid and 0.03 kg of vapour at a pressure of 100 kPa. Initially, the piston rests on a set of stops, as shown in the figure. A pressure of 200 kPa is required to exactly balance the weight of the piston and the outside atmospheric pressure. Heat transfer takes place into the system until its volume increases by 50%. Heat transfer to the system occurs in such a manner that the piston, when allowed to move, does so in a very slow (quasi-static / quasi-equilibrium) process. The thermal reservoir from which heat is transferred to the system has a temperature of 400°C. Average temperature of the system boundary can be taken as 175°C. The heat transfer to the system is 1 kJ, during which its entropy increases by 10 J/K.\n\nSpecific volumes of liquid ($v_f$) and vapour ($v_g$) phases, as well as values of saturation temperatures, are given in the table below.\n\n$$\\begin{array}{|l|l|l|l|}\\hline \\text{Pressure} & \\text{Saturation} & v_f & v_g \\\\ \\text{(kPa)} & \\text{temperature,} & (\\text{m}^3/\\text{kg}) & (\\text{m}^3/\\text{kg}) \\\\ & T_{sat}\\ (^\\circ\\text{C}) & & \\\\ \\hline 100 & 100 & 0.001 & 0.1 \\\\ \\hline 200 & 200 & 0.0015 & 0.002 \\\\ \\hline \\end{array}$$",
+      "image": "p1.png"
+    },
+    {
+      "id": "p2",
+      "text": "Consider the Linear Programme (LP)\n\nMax $4x+6y$\nsubject to\n$3x+2y\\le 6$\n$2x+3y\\le 6$\n$x,y\\ge 0$"
+    },
+    {
+      "id": "p3",
+      "text": "A cylindrical container of radius $R$ = 1 m, wall thickness 1 mm is filled with water up to a depth of 2 m and suspended along its upper rim. The density of water is $1000\\ \\text{kg/m}^3$ and acceleration due to gravity is $10\\ \\text{m/s}^2$. The self-weight of the cylinder is negligible. The formula for hoop stress in a thin-walled cylinder can be used at all points along the height of the cylindrical container.",
+      "image": "p3.png"
+    },
+    {
+      "id": "p4",
+      "text": "A steel bar of $10\\times50$ mm is cantilevered with two M 12 bolts (P and Q) to support a static load of 4 kN as shown in the figure.",
+      "image": "p4.png"
+    },
+    {
+      "id": "p5",
+      "text": "The gap between a moving circular plate and a stationary surface is being continuously reduced, as the circular plate comes down at a uniform speed $V$ towards the stationary bottom surface, as shown in the figure. In the process, the fluid contained between the two plates flows out radially. The fluid is assumed to be incompressible and inviscid.",
+      "image": "p5.png"
+    },
+    {
+      "id": "p6",
+      "text": "Orthogonal turning is performed on a cylindrical workpiece with shear strength of 250 MPa. The following conditions are used: cutting velocity is 180 m/min, feed is 0.20 mm/rev, depth of cut is 3 mm, chip thickness ratio = 0.5. The orthogonal rake angle is 7°. Apply Merchant’s theory for analysis."
+    },
+    {
+      "id": "p7",
+      "text": "In the feed drive of a Point–to–Point open loop CNC drive, a stepper motor rotating at 200 steps/rev drives a table through a gear box and lead screw-nut mechanism (pitch = 4 mm, number of starts = 1). The gear ratio $\\left(=\\frac{\\text{Output rotational speed}}{\\text{Input rotational speed}}\\right)$ is given by $U=\\frac{1}{4}$. The stepper motor (driven by voltage pulses from a pulse generator) executes 1 step/pulse of the pulse generator. The frequency of the pulse train from the pulse generator is $f$ = 10,000 pulses per minute.",
+      "image": "p7.png"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Mechanical Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "In the Taylor series expansion of $e^x$ about $x=2$, the coefficient of $(x-2)^4$ is",
+          "options": {
+            "A": "$1/4!$",
+            "B": "$2^4/4!$",
+            "C": "$e^2/4!$",
+            "D": "$e^4/4!$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Engineering Mathematics",
+          "topic": "Taylor Series"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Given that $\\ddot{x}+3x=0$, and $x(0)=1,\\ \\dot{x}(0)=0$, what is $x(1)$?",
+          "options": {
+            "A": "$-0.99$",
+            "B": "$-0.16$",
+            "C": "0.16",
+            "D": "0.99"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Engineering Mathematics",
+          "topic": "Ordinary Differential Equations"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of $\\lim\\limits_{x\\to 8}\\frac{x^{1/3}-2}{(x-8)}$ is",
+          "options": {
+            "A": "$\\frac{1}{16}$",
+            "B": "$\\frac{1}{12}$",
+            "C": "$\\frac{1}{8}$",
+            "D": "$\\frac{1}{4}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Engineering Mathematics",
+          "topic": "Limits"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "A coin is tossed 4 times. What is the probability of getting heads exactly 3 times?",
+          "options": {
+            "A": "$\\frac{1}{4}$",
+            "B": "$\\frac{3}{8}$",
+            "C": "$\\frac{1}{2}$",
+            "D": "$\\frac{3}{4}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "The matrix $\\begin{bmatrix}1&2&4\\\\3&0&6\\\\1&1&p\\end{bmatrix}$ has one eigenvalue equal to 3. The sum of the other two eigenvalues is",
+          "options": {
+            "A": "$p$",
+            "B": "$p-1$",
+            "C": "$p-2$",
+            "D": "$p-3$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "The divergence of the vector field $(x-y)\\hat{i}+(y-x)\\hat{j}+(x+y+z)\\hat{k}$ is",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "2",
+            "D": "3"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "The transverse shear stress acting in a beam of rectangular cross-section, subjected to a transverse shear load, is",
+          "options": {
+            "A": "variable with maximum at the bottom of the beam",
+            "B": "variable with maximum at the top of the beam",
+            "C": "uniform",
+            "D": "variable with maximum on the neutral axis"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Mechanics of Materials",
+          "topic": "Shear Stress in Beams"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "A rod of length $L$ and diameter $D$ is subjected to a tensile load $P$. Which of the following is sufficient to calculate the resulting change in diameter?",
+          "options": {
+            "A": "Young’s modulus",
+            "B": "Shear modulus",
+            "C": "Poisson’s ratio",
+            "D": "Both Young’s modulus and shear modulus"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Mechanics of Materials",
+          "topic": "Elastic Constants"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "A straight rod of length $L(t)$, hinged at one end and freely extensible at the other end, rotates through an angle $\\theta(t)$ about the hinge. At time $t$, $L(t)=1$ m, $\\dot{L}(t)=1$ m/s, $\\theta(t)=\\frac{\\pi}{4}$ rad and $\\dot{\\theta}(t)=1$ rad/s. The magnitude of the velocity at the other end of the rod is",
+          "options": {
+            "A": "1 m/s",
+            "B": "$\\sqrt{2}$ m/s",
+            "C": "$\\sqrt{3}$ m/s",
+            "D": "2 m/s"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Velocity Analysis"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "A cantilever type gate hinged at Q is shown in the figure. P and R are the centers of gravity of the cantilever part and the counterweight respectively. The mass of the cantilever part is 75 kg. The mass of the counterweight, for static balance, is",
+          "image": "q10.png",
+          "options": {
+            "A": "75 kg",
+            "B": "150 kg",
+            "C": "225 kg",
+            "D": "300 kg"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Engineering Mechanics",
+          "topic": "Equilibrium"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "A planar mechanism has 8 links and 10 rotary joints. The number of degrees of freedom of the mechanism, using Gruebler’s criterion, is",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "2",
+            "D": "3"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Degrees of Freedom"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "An axial residual compressive stress due to a manufacturing process is present on the outer surface of a rotating shaft subjected to bending. Under a given bending load, the fatigue life of the shaft in the presence of the residual compressive stress is",
+          "options": {
+            "A": "decreased",
+            "B": "increased or decreased, depending on the external bending load",
+            "C": "neither decreased nor increased",
+            "D": "increased"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Machine Design",
+          "topic": "Fatigue"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "2 moles of oxygen are mixed adiabatically with another 2 moles of oxygen in a mixing chamber, so that the final total pressure and temperature of the mixture become same as those of the individual constituents at their initial states. The universal gas constant is given as $R$. The change in entropy due to mixing, per mole of oxygen, is given by",
+          "options": {
+            "A": "$-R\\ln 2$",
+            "B": "0",
+            "C": "$R\\ln 2$",
+            "D": "$R\\ln 4$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Entropy"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "For flow of fluid over a heated plate, the following fluid properties are known:\nviscosity = 0.001 Pa.s ; specific heat at constant pressure = 1kJ/kg.K ;\nthermal conductivity = 1 W/m.K.\nThe hydrodynamic boundary layer thickness at a specified location on the plate is 1 mm. The thermal boundary layer thickness at the same location is",
+          "options": {
+            "A": "0.001 mm",
+            "B": "0.01 mm",
+            "C": "1 mm",
+            "D": "1000 mm"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Heat Transfer",
+          "topic": "Boundary Layer"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "For the continuity equation given by $\\vec{\\nabla}\\cdot\\vec{V}=0$ to be valid, where $\\vec{V}$ is the velocity vector, which one of the following is a necessary condition?",
+          "options": {
+            "A": "steady flow",
+            "B": "irrotational flow",
+            "C": "inviscid flow",
+            "D": "incompressible flow"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Fluid Mechanics",
+          "topic": "Continuity Equation"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following is NOT a necessary assumption for the air-standard Otto cycle?",
+          "options": {
+            "A": "All processes are both internally as well as externally reversible.",
+            "B": "Intake and exhaust processes are constant volume heat rejection processes.",
+            "C": "The combustion process is a constant volume heat addition process.",
+            "D": "The working fluid is an ideal gas with constant specific heats."
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Gas Power Cycles"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "In an M/M/1 queuing system, the number of arrivals in an interval of length $T$ is a Poisson random variable (i.e. the probability of there being $n$ arrivals in an interval of length $T$ is $\\frac{e^{-\\lambda T}(\\lambda T)^n}{n!}$). The probability density function $f(t)$ of the inter-arrival time is given by",
+          "options": {
+            "A": "$\\lambda^2(e^{-\\lambda^2 t})$",
+            "B": "$\\frac{e^{-\\lambda^2 t}}{\\lambda^2}$",
+            "C": "$\\lambda\\,e^{-\\lambda t}$",
+            "D": "$\\frac{e^{-\\lambda t}}{\\lambda}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Industrial Engineering",
+          "topic": "Queuing Theory"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "A set of 5 jobs is to be processed on a single machine. The processing time (in days) is given in the table below. The holding cost for each job is Rs. $K$ per day.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Job} & \\text{Processing time} \\\\ \\hline \\text{P} & 5 \\\\ \\hline \\text{Q} & 2 \\\\ \\hline \\text{R} & 3 \\\\ \\hline \\text{S} & 2 \\\\ \\hline \\text{T} & 1 \\\\ \\hline \\end{array}$$\n\nA schedule that minimizes the total inventory cost is",
+          "options": {
+            "A": "T-S-Q-R-P",
+            "B": "P-R-S-Q-T",
+            "C": "T-R-S-Q-P",
+            "D": "P-Q-R-S-T"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Industrial Engineering",
+          "topic": "Sequencing"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "For generating a Coon’s surface we require",
+          "options": {
+            "A": "a set of grid points on the surface",
+            "B": "a set of grid control points",
+            "C": "four bounding curves defining the surface",
+            "D": "two bounding curves and a set of grid control points"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Materials and Manufacturing",
+          "topic": "Computer Aided Design"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "Internal gear cutting operation can be performed by",
+          "options": {
+            "A": "milling",
+            "B": "shaping with rack cutter",
+            "C": "shaping with pinion cutter",
+            "D": "hobbing"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Materials and Manufacturing",
+          "topic": "Gear Cutting"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the shaded triangular region $P$ shown in the figure. What is $\\iint\\limits_P xy\\,dx\\,dy$ ?",
+          "image": "q21.png",
+          "options": {
+            "A": "$\\frac{1}{6}$",
+            "B": "$\\frac{2}{9}$",
+            "C": "$\\frac{7}{16}$",
+            "D": "1"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Multiple Integrals"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "The directional derivative of the scalar function $f(x,y,z)=x^2+2y^2+z$ at the point P=$(1,1,2)$ in the direction of the vector $\\vec{a}=3\\hat{i}-4\\hat{j}$ is",
+          "options": {
+            "A": "$-4$",
+            "B": "$-2$",
+            "C": "$-1$",
+            "D": "1"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Directional Derivative"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "For what value of $a$, if any, will the following system of equations in $x$, $y$ and $z$ have a solution?\n$2x+3y=4$\n$x+y+z=4$\n$x+2y-z=a$",
+          "options": {
+            "A": "Any real number",
+            "B": "0",
+            "C": "1",
+            "D": "There is no such value"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Linear Equations"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following integrals is unbounded?",
+          "options": {
+            "A": "$\\int\\limits_0^{\\pi/4}\\tan x\\,dx$",
+            "B": "$\\int\\limits_0^{\\infty}\\frac{1}{x^2+1}\\,dx$",
+            "C": "$\\int\\limits_0^{\\infty}xe^{-x}\\,dx$",
+            "D": "$\\int\\limits_0^{1}\\frac{1}{1-x}\\,dx$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Improper Integrals"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "The integral $\\oint f(z)\\,dz$ evaluated around the unit circle on the complex plane for $f(z)=\\frac{\\cos z}{z}$ is",
+          "options": {
+            "A": "$2\\pi i$",
+            "B": "$4\\pi i$",
+            "C": "$-2\\pi i$",
+            "D": "0"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Integration"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "The length of the curve $y=\\frac{2}{3}x^{3/2}$ between $x=0$ and $x=1$ is",
+          "options": {
+            "A": "0.27",
+            "B": "0.67",
+            "C": "1",
+            "D": "1.22"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Length of a Curve"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "The eigenvectors of the matrix $\\begin{bmatrix}1&2\\\\0&2\\end{bmatrix}$ are written in the form $\\begin{bmatrix}1\\\\a\\end{bmatrix}$ and $\\begin{bmatrix}1\\\\b\\end{bmatrix}$. What is $a+b$?",
+          "options": {
+            "A": "0",
+            "B": "$\\frac{1}{2}$",
+            "C": "1",
+            "D": "2"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvectors"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $f=y^x$. What is $\\frac{\\partial^2 f}{\\partial x\\partial y}$ at $x=2,\\ y=1$?",
+          "options": {
+            "A": "0",
+            "B": "$\\ln 2$",
+            "C": "1",
+            "D": "$\\frac{1}{\\ln 2}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Partial Derivatives"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "It is given that $y''+2y'+y=0,\\ y(0)=0,\\ y(1)=0$. What is $y(0.5)$?",
+          "options": {
+            "A": "0",
+            "B": "0.37",
+            "C": "0.62",
+            "D": "1.13"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Ordinary Differential Equations"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "The strain energy stored in the beam with flexural rigidity $EI$ and loaded as shown in the figure is",
+          "image": "q30.png",
+          "options": {
+            "A": "$\\frac{P^2L^3}{3EI}$",
+            "B": "$\\frac{2P^2L^3}{3EI}$",
+            "C": "$\\frac{4P^2L^3}{3EI}$",
+            "D": "$\\frac{8P^2L^3}{3EI}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Mechanics of Materials",
+          "topic": "Strain Energy"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "For the component loaded with a force $F$ as shown in the figure, the axial stress at the corner point P is",
+          "image": "q31.png",
+          "options": {
+            "A": "$\\frac{F(3L-b)}{4b^3}$",
+            "B": "$\\frac{F(3L+b)}{4b^3}$",
+            "C": "$\\frac{F(3L-4b)}{4b^3}$",
+            "D": "$\\frac{F(3L-2b)}{4b^3}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Mechanics of Materials",
+          "topic": "Combined Stresses"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "A solid circular shaft of diameter 100 mm is subjected to an axial stress of 50 MPa. It is further subjected to a torque of 10 kNm. The maximum principal stress experienced on the shaft is closest to",
+          "options": {
+            "A": "41 MPa",
+            "B": "82 MPa",
+            "C": "164 MPa",
+            "D": "204 MPa"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Mechanics of Materials",
+          "topic": "Principal Stresses"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "A circular disk of radius $R$ rolls without slipping at a velocity v. The magnitude of the velocity at point P (see figure) is :",
+          "image": "q33.png",
+          "options": {
+            "A": "$\\sqrt{3}\\,\\text{v}$",
+            "B": "$\\sqrt{3}\\,\\text{v}/2$",
+            "C": "$\\text{v}/2$",
+            "D": "$2\\text{v}/\\sqrt{3}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mechanics",
+          "topic": "Rolling Motion"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a truss PQR loaded at P with a force $F$ as shown in the figure.\n\nThe tension in the member QR is",
+          "image": "q34.png",
+          "options": {
+            "A": "$0.5\\,F$",
+            "B": "$0.63\\,F$",
+            "C": "$0.73\\,F$",
+            "D": "$0.87\\,F$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mechanics",
+          "topic": "Trusses"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "The natural frequency of the spring mass system shown in the figure is closest to",
+          "image": "q35.png",
+          "options": {
+            "A": "8 Hz",
+            "B": "10 Hz",
+            "C": "12 Hz",
+            "D": "14 Hz"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Free Vibration"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "The rod PQ of length $L$ and with flexural rigidity $EI$ is hinged at both ends. For what minimum force $F$ is it expected to buckle?",
+          "image": "q36.png",
+          "options": {
+            "A": "$\\frac{\\pi^2EI}{L^2}$",
+            "B": "$\\frac{\\sqrt{2}\\pi^2EI}{L^2}$",
+            "C": "$\\frac{\\pi^2EI}{\\sqrt{2}L^2}$",
+            "D": "$\\frac{\\pi^2EI}{2L^2}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Mechanics of Materials",
+          "topic": "Buckling of Columns"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "In a cam design, the rise motion is given by a simple harmonic motion (SHM) $s=\\frac{h}{2}\\left(1-\\cos\\frac{\\pi\\theta}{\\beta}\\right)$ where $h$ is total rise, $\\theta$ is camshaft angle, $\\beta$ is the total angle of the rise interval. The jerk is given by",
+          "options": {
+            "A": "$\\frac{h}{2}\\left(1-\\cos\\frac{\\pi\\theta}{\\beta}\\right)$",
+            "B": "$\\frac{\\pi}{\\beta}\\frac{h}{2}\\sin\\left(\\frac{\\pi\\theta}{\\beta}\\right)$",
+            "C": "$\\frac{\\pi^2}{\\beta^2}\\frac{h}{2}\\cos\\left(\\frac{\\pi\\theta}{\\beta}\\right)$",
+            "D": "$-\\frac{\\pi^3}{\\beta^3}\\frac{h}{2}\\sin\\left(\\frac{\\pi\\theta}{\\beta}\\right)$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Cams"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "A uniform rigid rod of mass $m$ = 1 kg and length $L$ = 1 m is hinged at its centre and laterally supported at one end by a spring of spring constant $k$ = 300 N/m. The natural frequency $\\omega_n$ in rad/s is",
+          "options": {
+            "A": "10",
+            "B": "20",
+            "C": "30",
+            "D": "40"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Free Vibration"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "A compression spring is made of music wire of 2 mm diameter having a shear strength and shear modulus of 800 MPa and 80 GPa respectively. The mean coil diameter is 20 mm, free length is 40 mm and the number of active coils is 10. If the mean coil diameter is reduced to 10 mm, the stiffness of the spring is approximately",
+          "options": {
+            "A": "decreased by 8 times",
+            "B": "decreased by 2 times",
+            "C": "increased by 2 times.",
+            "D": "increased by 8 times."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Machine Design",
+          "topic": "Springs"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "A journal bearing has a shaft diameter of 40 mm and a length of 40 mm. The shaft is rotating at 20 rad/s and the viscosity of the lubricant is 20 mPa.s. The clearance is 0.020 mm. The loss of torque due to the viscosity of the lubricant is approximately",
+          "options": {
+            "A": "0.040 Nm",
+            "B": "0.252 Nm",
+            "C": "0.400 Nm",
+            "D": "0.652 Nm"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Machine Design",
+          "topic": "Sliding Contact Bearings"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "A clutch has outer and inner diameters 100 mm and 40 mm respectively. Assuming a uniform pressure of 2 MPa and coefficient of friction of liner material 0.4, the torque carrying capacity of the clutch is",
+          "options": {
+            "A": "148 Nm",
+            "B": "196 Nm",
+            "C": "372 Nm",
+            "D": "490 Nm"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Machine Design",
+          "topic": "Clutches"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "A spur gear has a module of 3 mm, number of teeth 16, a face width of 36 mm and a pressure angle of 20°. It is transmitting a power of 3 kW at 20 rev/s. Taking a velocity factor of 1.5, and a form factor of 0.3, the stress in the gear tooth is about",
+          "options": {
+            "A": "32 MPa",
+            "B": "46 MPa",
+            "C": "58 MPa",
+            "D": "70 MPa"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Machine Design",
+          "topic": "Gears"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the type of gears with their most appropriate description.\n\n$$\\begin{array}{|l|l|}\\hline & \\text{Type of gear} \\\\ \\hline \\text{P} & \\text{Helical} \\\\ \\hline \\text{Q} & \\text{Spiral Bevel} \\\\ \\hline \\text{R} & \\text{Hypoid} \\\\ \\hline \\text{S} & \\text{Rack and pinion} \\\\ \\hline \\end{array}$$\n\n$$\\begin{array}{|l|l|}\\hline & \\text{Description} \\\\ \\hline 1 & \\text{Axes non parallel and non intersecting} \\\\ \\hline 2 & \\text{Axes parallel and teeth are} \\\\ & \\text{inclined to the axis} \\\\ \\hline 3 & \\text{Axes parallel and teeth are} \\\\ & \\text{parallel to the axis} \\\\ \\hline 4 & \\text{Axes are perpendicular and} \\\\ & \\text{intersecting, and teeth are} \\\\ & \\text{inclined to the axis} \\\\ \\hline 5 & \\text{Axes are perpendicular and used} \\\\ & \\text{for large speed reduction} \\\\ \\hline 6 & \\text{Axes parallel and one of the} \\\\ & \\text{gears has infinite radius} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P-2, Q- 4, R- 1, S- 6",
+            "B": "P-1, Q- 4, R- 5, S- 6",
+            "C": "P-2, Q- 6, R- 4, S- 2",
+            "D": "P-6, Q- 3, R- 1, S- 5"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Gears"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "A gas expands in a frictionless piston-cylinder arrangement. The expansion process is very slow, and is resisted by an ambient pressure of 100 kPa. During the expansion process, the pressure of the system (gas) remains constant at 300 kPa. The change in volume of the gas is $0.01\\ \\text{m}^3$. The maximum amount of work that could be utilized from the above process is",
+          "options": {
+            "A": "0 kJ",
+            "B": "1 kJ",
+            "C": "2 kJ",
+            "D": "3 kJ"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Work and Heat"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "The logarithmic mean temperature difference (LMTD) of a counterflow heat exchanger is 20°C. The cold fluid enters at 20°C and the hot fluid enters at 100°C. Mass flow rate of the cold fluid is twice that of the hot fluid. Specific heat at constant pressure of the hot fluid is twice that of the cold fluid. The exit temperature of the cold fluid",
+          "options": {
+            "A": "is 40°C",
+            "B": "is 60°C",
+            "C": "is 80°C",
+            "D": "cannot be determined"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Heat Transfer",
+          "topic": "Heat Exchangers"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "A two dimensional fluid element rotates like a rigid body. At a point within the element, the pressure is 1 unit. Radius of the Mohr’s circle, characterizing the state of stress at that point, is",
+          "options": {
+            "A": "0.5 unit",
+            "B": "0 unit",
+            "C": "1 unit",
+            "D": "2 units"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Mechanics of Materials",
+          "topic": "Mohr's Circle"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "A cyclic device operates between three thermal reservoirs, as shown in the figure. Heat is transferred to/from the cyclic device. It is assumed that heat transfer between each thermal reservoir and the cyclic device takes place across negligible temperature difference. Interactions between the cyclic device and the respective thermal reservoirs that are shown in the figure are all in the form of heat transfer.\n\nThe cyclic device can be",
+          "image": "q47.png",
+          "options": {
+            "A": "a reversible heat engine",
+            "B": "a reversible heat pump or a reversible refrigerator",
+            "C": "an irreversible heat engine",
+            "D": "an irreversible heat pump or an irreversible refrigerator"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Second Law of Thermodynamics"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "A balloon containing an ideal gas is initially kept in an evacuated and insulated room. The balloon ruptures and the gas fills up the entire room. Which one of the following statements is TRUE at the end of above process?",
+          "options": {
+            "A": "The internal energy of the gas decreases from its initial value, but the enthalpy remains constant",
+            "B": "The internal energy of the gas increases from its initial value, but the enthalpy remains constant",
+            "C": "Both internal energy and enthalpy of the gas remain constant",
+            "D": "Both internal energy and enthalpy of the gas increase"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Thermodynamics and Applications",
+          "topic": "First Law of Thermodynamics"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "A rigid, insulated tank is initially evacuated. The tank is connected with a supply line through which air (assumed to be ideal gas with constant specific heats) passes at 1 MPa, 350°C. A valve connected with the supply line is opened and the tank is charged with air until the final pressure inside the tank reaches 1 MPa. The final temperature inside the tank",
+          "image": "q49.png",
+          "options": {
+            "A": "is greater than 350°C",
+            "B": "is less than 350°C",
+            "C": "is equal to 350°C",
+            "D": "may be greater than, less than, or equal to 350°C, depending on the volume of the tank"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Thermodynamics and Applications",
+          "topic": "First Law of Thermodynamics"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "For the three-dimensional object shown in the figure below, five faces are insulated. The sixth face (PQRS), which is not insulated, interacts thermally with the ambient, with a convective heat transfer coefficient of $10\\ \\text{W/m}^2\\text{.K}$. The ambient temperature is 30°C. Heat is uniformly generated inside the object at the rate of $100\\ \\text{W/m}^3$. Assuming the face PQRS to be at uniform temperature, its steady state temperature is",
+          "image": "q50.png",
+          "options": {
+            "A": "10°C",
+            "B": "20°C",
+            "C": "30°C",
+            "D": "40°C"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Heat Transfer",
+          "topic": "Convection"
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "Water, having a density of $1000\\ \\text{kg/m}^3$, issues from a nozzle with a velocity of 10 m/s and the jet strikes a bucket mounted on a Pelton wheel. The wheel rotates at 10 rad/s. The mean diameter of the wheel is 1 m. The jet is split into two equal streams by the bucket, such that each stream is deflected by 120°, as shown in the figure. Friction in the bucket may be neglected. Magnitude of the torque exerted by the water on the wheel, per unit mass flow rate of the incoming jet, is",
+          "image": "q51.png",
+          "options": {
+            "A": "0 (N.m)/(kg/s)",
+            "B": "1.25 (N.m)/(kg/s)",
+            "C": "2.5 (N.m)/(kg/s)",
+            "D": "3.75 (N.m)/(kg/s)"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Fluid Mechanics",
+          "topic": "Hydraulic Turbines"
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "A thermal power plant operates on a regenerative cycle with a single open feedwater heater, as shown in the figure. For the state points shown, the specific enthalpies are: $h_1$ = 2800 kJ/kg and $h_2$ = 200 kJ/kg. The bleed to the feedwater heater is 20% of the boiler steam generation rate. The specific enthalpy at state 3 is",
+          "image": "q52.png",
+          "options": {
+            "A": "720 kJ/kg",
+            "B": "2280 kJ/kg",
+            "C": "1500 kJ/kg",
+            "D": "3000 kJ/kg"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Rankine Cycle"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "Moist air at a pressure of 100 kPa is compressed to 500 kPa and then cooled to 35°C in an aftercooler. The air at the entry to the aftercooler is unsaturated and becomes just saturated at the exit of the aftercooler. The saturation pressure of water at 35°C is 5.628 kPa. The partial pressure of water vapour (in kPa) in the moist air entering the compressor is closest to",
+          "options": {
+            "A": "0.57",
+            "B": "1.13",
+            "C": "2.26",
+            "D": "4.52"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Psychrometrics"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "A hollow enclosure is formed between two infinitely long concentric cylinders of radii 1 m and 2 m, respectively. Radiative heat exchange takes place between the inner surface of the larger cylinder (surface-2) and the outer surface of the smaller cylinder (surface-1). The radiating surfaces are diffuse and the medium in the enclosure is non-participating. The fraction of the thermal radiation leaving the larger surface and striking itself is",
+          "image": "q54.png",
+          "options": {
+            "A": "0.25",
+            "B": "0.5",
+            "C": "0.75",
+            "D": "1"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Heat Transfer",
+          "topic": "Radiation"
+        },
+        {
+          "number": 55,
+          "type": "SINGLE_CORRECT",
+          "text": "Air (at atmospheric pressure) at a dry bulb temperature of 40°C and wet bulb temperature of 20°C is humidified in an air washer operating with continuous water recirculation. The wet bulb depression (i.e. the difference between the dry and wet bulb temperatures) at the exit is 25% of that at the inlet. The dry bulb temperature at the exit of the air washer is closest to",
+          "options": {
+            "A": "10°C",
+            "B": "20°C",
+            "C": "25°C",
+            "D": "30°C"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Psychrometrics"
+        },
+        {
+          "number": 56,
+          "type": "SINGLE_CORRECT",
+          "text": "Steady two-dimensional heat conduction takes place in the body shown in the figure below. The normal temperature gradients over surfaces P and Q can be considered to be uniform. The temperature gradient $\\frac{\\partial T}{\\partial x}$ at surface Q is equal to 10 K/m. Surfaces P and Q are maintained at constant temperatures as shown in the figure, while the remaining part of the boundary is insulated. The body has a constant thermal conductivity of 0.1 W/m.K. The values of $\\frac{\\partial T}{\\partial x}$ and $\\frac{\\partial T}{\\partial y}$ at surface P are",
+          "image": "q56.png",
+          "options": {
+            "A": "$\\frac{\\partial T}{\\partial x}=20\\ \\text{K/m},\\ \\frac{\\partial T}{\\partial y}=0\\ \\text{K/m}$",
+            "B": "$\\frac{\\partial T}{\\partial x}=0\\ \\text{K/m},\\ \\frac{\\partial T}{\\partial y}=10\\ \\text{K/m}$",
+            "C": "$\\frac{\\partial T}{\\partial x}=10\\ \\text{K/m},\\ \\frac{\\partial T}{\\partial y}=10\\ \\text{K/m}$",
+            "D": "$\\frac{\\partial T}{\\partial x}=0\\ \\text{K/m},\\ \\frac{\\partial T}{\\partial y}=20\\ \\text{K/m}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Heat Transfer",
+          "topic": "Conduction"
+        },
+        {
+          "number": 57,
+          "type": "SINGLE_CORRECT",
+          "text": "In a steady state steady flow process taking place in a device with a single inlet and a single outlet, the work done per unit mass flow rate is given by $w=-\\int\\limits_{inlet}^{outlet}v\\,dp$, where $v$ is the specific volume and $p$ is the pressure. The expression for $w$ given above",
+          "options": {
+            "A": "is valid only if the process is both reversible and adiabatic",
+            "B": "is valid only if the process is both reversible and isothermal",
+            "C": "is valid for any reversible process",
+            "D": "is incorrect; it must be $w=\\int\\limits_{inlet}^{outlet}p\\,dv$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Work and Heat"
+        },
+        {
+          "number": 58,
+          "type": "SINGLE_CORRECT",
+          "text": "For the standard transportation linear programme with $m$ sources and $n$ destinations and total supply equaling total demand, an optimal solution (lowest cost) with the smallest number of non-zero $x_{ij}$ values (amounts from source $i$ to destination $j$) is desired. The best upper bound for this number is",
+          "options": {
+            "A": "$mn$",
+            "B": "$2(m+n)$",
+            "C": "$m+n$",
+            "D": "$m+n-1$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Industrial Engineering",
+          "topic": "Transportation Problem"
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "A moving average system is used for forecasting weekly demand. $F_1(t)$ and $F_2(t)$ are sequences of forecasts with parameters $m_1$ and $m_2$, respectively, where $m_1$ and $m_2$ ($m_1>m_2$) denote the numbers of weeks over which the moving averages are taken. The actual demand shows a step increase from $d_1$ to $d_2$ at a certain time. Subsequently,",
+          "options": {
+            "A": "neither $F_1(t)$ nor $F_2(t)$ will catch up with the value $d_2$",
+            "B": "both sequences $F_1(t)$ and $F_2(t)$ will reach $d_2$ in the same period",
+            "C": "$F_1(t)$ will attain the value $d_2$ before $F_2(t)$",
+            "D": "$F_2(t)$ will attain the value $d_2$ before $F_1(t)$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Industrial Engineering",
+          "topic": "Forecasting"
+        },
+        {
+          "number": 60,
+          "type": "SINGLE_CORRECT",
+          "text": "For the network below, the objective is to find the length of the shortest path from node P to node G. Let $d_{ij}$ be the length of directed arc from node $i$ to node $j$.\n\nLet $s_j$ be the length of the shortest path from P to node $j$. Which of the following equations can be used to find $s_G$?",
+          "image": "q60.png",
+          "options": {
+            "A": "$s_G=\\text{Min}\\{s_Q,s_R\\}$",
+            "B": "$s_G=\\text{Min}\\{s_Q-d_{QG},s_R-d_{RG}\\}$",
+            "C": "$s_G=\\text{Min}\\{s_Q+d_{QG},s_R+d_{RG}\\}$",
+            "D": "$s_G=\\text{Min}\\{d_{QG},d_{RG}\\}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Industrial Engineering",
+          "topic": "Network Models"
+        },
+        {
+          "number": 61,
+          "type": "SINGLE_CORRECT",
+          "text": "The product structure of an assembly P is shown in the figure.\n\nEstimated demand for end product P is as follows:\n\n$$\\begin{array}{|l|l|l|l|l|l|l|}\\hline \\text{Week} & 1 & 2 & 3 & 4 & 5 & 6 \\\\ \\hline \\text{Demand} & 1000 & 1000 & 1000 & 1000 & 1200 & 1200 \\\\ \\hline \\end{array}$$\n\nIgnore lead times for assembly and sub-assembly. Production capacity (per week) for component R is the bottleneck operation. Starting with zero inventory, the smallest capacity that will ensure a feasible production plan up to week 6 is",
+          "image": "q61.png",
+          "options": {
+            "A": "1000",
+            "B": "1200",
+            "C": "2200",
+            "D": "2400"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Industrial Engineering",
+          "topic": "Material Requirement Planning"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "One tooth of a gear having 4 module and 32 teeth is shown in the figure. Assume that the gear tooth and the corresponding tooth space make equal intercepts on the pitch circumference. The dimensions ‘$a$’ and ‘$b$’, respectively, are closest to",
+          "image": "q62.png",
+          "options": {
+            "A": "6.08 mm, 4 mm",
+            "B": "6.48 mm, 4.2 mm",
+            "C": "6.28 mm, 4.3 mm",
+            "D": "6.28 mm, 4.1 mm"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Machine Design",
+          "topic": "Gears"
+        },
+        {
+          "number": 63,
+          "type": "SINGLE_CORRECT",
+          "text": "While cooling, a cubical casting of side 40 mm undergoes 3%, 4% and 5% volume shrinkage during the liquid state, phase transition and solid state, respectively. The volume of metal compensated from the riser is",
+          "options": {
+            "A": "2%",
+            "B": "7%",
+            "C": "8%",
+            "D": "9%"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting"
+        },
+        {
+          "number": 64,
+          "type": "SINGLE_CORRECT",
+          "text": "In a single point turning tool, the side rake angle and orthogonal rake angle are equal. $\\varphi$ is the principal cutting edge angle and its range is $0^\\circ\\le\\varphi\\le 90^\\circ$. The chip flows in the orthogonal plane. The value of $\\varphi$ is closest to",
+          "options": {
+            "A": "0°",
+            "B": "45°",
+            "C": "60°",
+            "D": "90°"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metal Cutting"
+        },
+        {
+          "number": 65,
+          "type": "SINGLE_CORRECT",
+          "text": "A researcher conducts electrochemical machining (ECM) on a binary alloy (density $6000\\ \\text{kg/m}^3$) of iron (atomic weight 56, valency 2) and metal P (atomic weight 24, valency 4). Faraday’s constant = 96500 coulomb/mole. Volumetric material removal rate of the alloy is $50\\ \\text{mm}^3/\\text{s}$ at a current of 2000 A. The percentage of the metal P in the alloy is closest to",
+          "options": {
+            "A": "40",
+            "B": "25",
+            "C": "15",
+            "D": "79"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Materials and Manufacturing",
+          "topic": "Unconventional Machining"
+        },
+        {
+          "number": 66,
+          "type": "SINGLE_CORRECT",
+          "text": "In a single pass rolling operation, a 20 mm thick plate with plate width of 100 mm, is reduced to 18 mm. The roller radius is 250 mm and rotational speed is 10 rpm. The average flow stress for the plate material is 300 MPa. The power required for the rolling operation in kW is closest to",
+          "options": {
+            "A": "15.2",
+            "B": "18.2",
+            "C": "30.4",
+            "D": "45.6"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metal Forming"
+        },
+        {
+          "number": 67,
+          "type": "SINGLE_CORRECT",
+          "text": "In arc welding of a butt joint, the welding speed is to be selected such that highest cooling rate is achieved. Melting efficiency and heat transfer efficiency are 0.5 and 0.7, respectively. The area of the weld cross section is $5\\ \\text{mm}^2$ and the unit energy required to melt the metal is $10\\ \\text{J/mm}^3$. If the welding power is 2 kW, the welding speed in mm/s is closest to",
+          "options": {
+            "A": "4",
+            "B": "14",
+            "C": "24",
+            "D": "34"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Materials and Manufacturing",
+          "topic": "Welding"
+        },
+        {
+          "number": 68,
+          "type": "SINGLE_CORRECT",
+          "text": "In the deep drawing of cups, blanks show a tendency to wrinkle up around the periphery (flange). The most likely cause and remedy of the phenomenon are, respectively,",
+          "options": {
+            "A": "Buckling due to circumferential compression; Increase blank holder pressure",
+            "B": "High blank holder pressure and high friction; Reduce blank holder pressure and apply lubricant",
+            "C": "High temperature causing increase in circumferential length; Apply coolant to blank",
+            "D": "Buckling due to circumferential compression; decrease blank holder pressure"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Materials and Manufacturing",
+          "topic": "Sheet Metal Working"
+        },
+        {
+          "number": 69,
+          "type": "SINGLE_CORRECT",
+          "text": "The figure shows an incomplete schematic of a conventional lathe to be used for cutting threads with different pitches. The speed gear box $U_v$ is shown and the feed gear box $U_s$ is to be placed. P, Q, R and S denote locations and have no other significance. Changes in $U_v$ should NOT affect the pitch of the thread being cut and changes in $U_s$ should NOT affect the cutting speed.\n\nThe correct connections and the correct placement of $U_s$ are given by",
+          "image": "q69.png",
+          "options": {
+            "A": "Q and E are connected. $U_s$ is placed between P and Q.",
+            "B": "S and E are connected. $U_s$ is placed between R and S.",
+            "C": "Q and E are connected. $U_s$ is placed between Q and E.",
+            "D": "S and E are connected. $U_s$ is placed between S and E."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Materials and Manufacturing",
+          "topic": "Machine Tools"
+        },
+        {
+          "number": 70,
+          "type": "SINGLE_CORRECT",
+          "text": "A displacement sensor (a dial indicator) measures the lateral displacement of a mandrel mounted on the taper hole inside a drill spindle. The mandrel axis is an extension of the drill spindle taper hole axis and the protruding portion of the mandrel surface is perfectly cylindrical. Measurements are taken with the sensor placed at two positions P and Q as shown in the figure. The readings are recorded as $R_X$ = maximum deflection minus minimum deflection, corresponding to sensor position at $X$, over one rotation.\n\nIf $R_{\\text{P}}=R_{\\text{Q}}>0$, which one of the following would be consistent with the observation?",
+          "image": "q70.png",
+          "options": {
+            "A": "The drill spindle rotational axis is coincident with the drill spindle taper hole axis",
+            "B": "The drill spindle rotational axis intersects the drill spindle taper hole axis at point P",
+            "C": "The drill spindle rotational axis is parallel to the drill spindle taper hole axis",
+            "D": "The drill spindle rotational axis intersects the drill spindle taper hole axis at point Q"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metrology"
+        },
+        {
+          "number": 71,
+          "type": "SINGLE_CORRECT",
+          "text": "At the end of the process, which one of the following situations will be true?",
+          "options": {
+            "A": "superheated vapour will be left in the system",
+            "B": "no vapour will be left in the system",
+            "C": "a liquid + vapour mixture will be left in the system",
+            "D": "the mixture will exist at a dry saturated vapour state"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Properties of Pure Substances",
+          "passage": "p1"
+        },
+        {
+          "number": 72,
+          "type": "SINGLE_CORRECT",
+          "text": "The work done by the system during the process is",
+          "options": {
+            "A": "0.1 kJ",
+            "B": "0.2 kJ",
+            "C": "0.3 kJ",
+            "D": "0.4 kJ"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Work and Heat",
+          "passage": "p1"
+        },
+        {
+          "number": 73,
+          "type": "SINGLE_CORRECT",
+          "text": "The net entropy generation (considering the system and the thermal reservoir together) during the process is closest to",
+          "options": {
+            "A": "7.5 J/K",
+            "B": "7.7 J/K",
+            "C": "8.5 J/K",
+            "D": "10 J/K"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Entropy",
+          "passage": "p1"
+        },
+        {
+          "number": 74,
+          "type": "SINGLE_CORRECT",
+          "text": "After introducing slack variables s and t, the initial basic feasible solution is represented by the tableau below (basic variables are $s=6$ and $t=6$, and the objective function value is 0).\n\n$$\\begin{array}{|c|c|c|c|c|c|}\\hline & -4 & -6 & 0 & 0 & 0 \\\\ \\hline s & 3 & 2 & 1 & 0 & 6 \\\\ \\hline t & 2 & 3 & 0 & 1 & 6 \\\\ \\hline & x & y & s & t & \\text{RHS} \\\\ \\hline \\end{array}$$\n\nAfter some simplex iterations, the following tableau is obtained\n\n$$\\begin{array}{|c|c|c|c|c|c|}\\hline & 0 & 0 & 0 & 2 & 12 \\\\ \\hline s & 5/3 & 0 & 1 & -1/3 & 2 \\\\ \\hline y & 2/3 & 1 & 0 & 1/3 & 2 \\\\ \\hline & x & y & s & t & \\text{RHS} \\\\ \\hline \\end{array}$$\n\nFrom this, one can conclude that",
+          "options": {
+            "A": "the LP has a unique optimal solution",
+            "B": "the LP has an optimal solution that is not unique",
+            "C": "the LP is infeasible",
+            "D": "the LP is unbounded"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Industrial Engineering",
+          "topic": "Linear Programming",
+          "passage": "p2"
+        },
+        {
+          "number": 75,
+          "type": "SINGLE_CORRECT",
+          "text": "The dual for the LP in Q 74 is",
+          "options": {
+            "A": "Min $6u+6v$\nsubject to\n$3u+2v\\ge 4$\n$2u+3v\\ge 6$\n$u,v\\ge 0$",
+            "B": "Max $6u+6v$\nsubject to\n$3u+2v\\le 4$\n$2u+3v\\le 6$\n$u,v\\ge 0$",
+            "C": "Max $4u+6v$\nsubject to\n$3u+2v\\ge 6$\n$2u+3v\\ge 6$\n$u,v\\ge 0$",
+            "D": "Min $4u+6v$\nsubject to\n$3u+2v\\le 6$\n$2u+3v\\le 6$\n$u,v\\ge 0$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Industrial Engineering",
+          "topic": "Linear Programming",
+          "passage": "p2"
+        },
+        {
+          "number": 76,
+          "type": "SINGLE_CORRECT",
+          "text": "The axial and circumferential stress ($\\sigma_a,\\sigma_c$) experienced by the cylinder wall at mid-depth (1 m as shown) are",
+          "options": {
+            "A": "(10, 10) MPa",
+            "B": "(5, 10) MPa",
+            "C": "(10, 5) MPa",
+            "D": "(5, 5) MPa"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Mechanics of Materials",
+          "topic": "Thin Cylinders",
+          "passage": "p3"
+        },
+        {
+          "number": 77,
+          "type": "SINGLE_CORRECT",
+          "text": "If the Young’s modulus and Poisson’s ratio of the container material are 100 GPa and 0.3, respectively, the axial strain in the cylinder wall at mid-depth is",
+          "options": {
+            "A": "$2\\times10^{-5}$",
+            "B": "$6\\times10^{-5}$",
+            "C": "$7\\times10^{-5}$",
+            "D": "$1.2\\times10^{-4}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Thin Cylinders",
+          "passage": "p3"
+        },
+        {
+          "number": 78,
+          "type": "SINGLE_CORRECT",
+          "text": "The primary and secondary shear loads on bolt P, respectively, are",
+          "options": {
+            "A": "2 kN, 20 kN",
+            "B": "20 kN, 2 kN",
+            "C": "20 kN, 0 kN",
+            "D": "0 kN, 20 kN"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Machine Design",
+          "topic": "Bolted Joints",
+          "passage": "p4"
+        },
+        {
+          "number": 79,
+          "type": "SINGLE_CORRECT",
+          "text": "The resultant shear stress on bolt P is closest to",
+          "options": {
+            "A": "132 MPa",
+            "B": "159 MPa",
+            "C": "178 MPa",
+            "D": "195 MPa"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Bolted Joints",
+          "passage": "p4"
+        },
+        {
+          "number": 80,
+          "type": "SINGLE_CORRECT",
+          "text": "The radial velocity $v_r$ at any radius $r$, when the gap width is $h$, is",
+          "options": {
+            "A": "$v_r=\\frac{Vr}{2h}$",
+            "B": "$v_r=\\frac{Vr}{h}$",
+            "C": "$v_r=\\frac{2Vh}{r}$",
+            "D": "$v_r=\\frac{Vh}{r}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Fluid Mechanics",
+          "topic": "Continuity Equation",
+          "passage": "p5"
+        },
+        {
+          "number": 81,
+          "type": "SINGLE_CORRECT",
+          "text": "The radial component of the fluid acceleration at $r=R$ is",
+          "options": {
+            "A": "$\\frac{3V^2R}{4h^2}$",
+            "B": "$\\frac{V^2R}{4h^2}$",
+            "C": "$\\frac{V^2R}{2h^2}$",
+            "D": "$\\frac{V^2h}{4R^2}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Fluid Kinematics",
+          "passage": "p5"
+        },
+        {
+          "number": 82,
+          "type": "SINGLE_CORRECT",
+          "text": "The shear plane angle (in degrees) and the shear force respectively are",
+          "options": {
+            "A": "52 ; 320 N",
+            "B": "52 ; 400 N",
+            "C": "28 ; 400 N",
+            "D": "28 ; 320 N"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metal Cutting",
+          "passage": "p6"
+        },
+        {
+          "number": 83,
+          "type": "SINGLE_CORRECT",
+          "text": "The cutting and frictional forces, respectively, are",
+          "options": {
+            "A": "568 N ; 387 N",
+            "B": "565 N ; 381 N",
+            "C": "440 N ; 342 N",
+            "D": "480 N ; 356 N"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metal Cutting",
+          "passage": "p6"
+        },
+        {
+          "number": 84,
+          "type": "SINGLE_CORRECT",
+          "text": "The Basic Length Unit (BLU), i.e., the table movement corresponding to 1 pulse of the pulse generator, is",
+          "options": {
+            "A": "0.5 microns",
+            "B": "5 microns",
+            "C": "50 microns",
+            "D": "500 microns"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Materials and Manufacturing",
+          "topic": "CNC Machines",
+          "passage": "p7"
+        },
+        {
+          "number": 85,
+          "type": "SINGLE_CORRECT",
+          "text": "A customer insists on a modification to change the BLU of the CNC drive to 10 microns without changing the table speed. The modification can be accomplished by",
+          "options": {
+            "A": "changing $U$ to $\\frac{1}{2}$ and reducing $f$ to $\\frac{f}{2}$",
+            "B": "changing $U$ to $\\frac{1}{8}$ and increasing $f$ to $2f$",
+            "C": "changing $U$ to $\\frac{1}{2}$ and keeping $f$ unchanged",
+            "D": "keeping $U$ unchanged and increasing $f$ to $2f$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "CNC Machines",
+          "passage": "p7"
+        }
+      ]
+    }
+  ]
+}

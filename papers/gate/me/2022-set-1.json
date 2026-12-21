@@ -1,0 +1,948 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-me-2022-set-1",
+  "exam": "GATE",
+  "branch": "ME",
+  "year": 2022,
+  "set": 1,
+  "title": "GATE 2022 Mechanical Engineering, Set 1",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2026.iitg.ac.in",
+    "file": "ME1-2022.pdf",
+    "answerKey": "official"
+  },
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "After playing ______ hours of tennis, I am feeling ______ tired to walk back.",
+          "options": {
+            "A": "too / too",
+            "B": "too / two",
+            "C": "two / two",
+            "D": "two / too"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Verbal Ability"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The average of the monthly salaries of M, N and S is ₹ 4000. The average of the monthly salaries of N, S and P is ₹ 5000. The monthly salary of P is ₹ 6000.\n\nWhat is the monthly salary of M as a percentage of the monthly salary of P?",
+          "options": {
+            "A": "50%",
+            "B": "75%",
+            "C": "100%",
+            "D": "125%"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Averages"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "A person travelled 80 km in 6 hours. If the person travelled the first part with a uniform speed of 10 kmph and the remaining part with a uniform speed of 18 kmph.\n\nWhat percentage of the total distance is travelled at a uniform speed of 10 kmph?",
+          "options": {
+            "A": "28.25",
+            "B": "37.25",
+            "C": "43.75",
+            "D": "50.00"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Speed, Time and Distance"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Four girls P, Q, R and S are studying languages in a University. P is learning French and Dutch. Q is learning Chinese and Japanese. R is learning Spanish and French. S is learning Dutch and Japanese.\n\nGiven that: French is easier than Dutch; Chinese is harder than Japanese; Dutch is easier than Japanese, and Spanish is easier than French.\n\nBased on the above information, which girl is learning the most difficult pair of languages?",
+          "options": {
+            "A": "P",
+            "B": "Q",
+            "C": "R",
+            "D": "S"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Logical Reasoning"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "A block with a trapezoidal cross-section is placed over a block with rectangular cross section as shown above.\n\nWhich one of the following is the correct drawing of the view of the 3D object as viewed in the direction indicated by an arrow in the above figure?",
+          "image": "ga-q5.png",
+          "options": {},
+          "optionImages": {
+            "A": "ga-q5-a.png",
+            "B": "ga-q5-b.png",
+            "C": "ga-q5-c.png",
+            "D": "ga-q5-d.png"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Spatial Aptitude"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Humans are naturally compassionate and honest. In a study using strategically placed wallets that appear “lost”, it was found that wallets with money are more likely to be returned than wallets without money. Similarly, wallets that had a key and money are more likely to be returned than wallets with the same amount of money alone. This suggests that the primary reason for this behavior is compassion and empathy.\n\nWhich one of the following is the CORRECT logical inference based on the information in the above passage?",
+          "options": {
+            "A": "Wallets with a key are more likely to be returned because people do not care about money",
+            "B": "Wallets with a key are more likely to be returned because people relate to suffering of others",
+            "C": "Wallets used in experiments are more likely to be returned than wallets that are really lost",
+            "D": "Money is always more important than keys"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical Inference"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "A rhombus is formed by joining the midpoints of the sides of a unit square.\n\nWhat is the diameter of the largest circle that can be inscribed within the rhombus?",
+          "options": {
+            "A": "$\\frac{1}{\\sqrt{2}}$",
+            "B": "$\\frac{1}{2\\sqrt{2}}$",
+            "C": "$\\sqrt{2}$",
+            "D": "$2\\sqrt{2}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Geometry"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "An equilateral triangle, a square and a circle have equal areas.\n\nWhat is the ratio of the perimeters of the equilateral triangle to square to circle?",
+          "options": {
+            "A": "$3\\sqrt{3} : 2 : \\sqrt{\\pi}$",
+            "B": "$\\sqrt{(3\\sqrt{3})} : 2 : \\sqrt{\\pi}$",
+            "C": "$\\sqrt{(3\\sqrt{3})} : 4 : 2\\sqrt{\\pi}$",
+            "D": "$\\sqrt{(3\\sqrt{3})} : 2 : 2\\sqrt{\\pi}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Mensuration"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Given below are three conclusions drawn based on the following three statements.\n\nStatement 1: All teachers are professors.\nStatement 2: No professor is a male.\nStatement 3: Some males are engineers.\n\nConclusion I: No engineer is a professor.\nConclusion II: Some engineers are professors.\nConclusion III: No male is a teacher.\n\nWhich one of the following options can be logically inferred?",
+          "options": {
+            "A": "Only conclusion III is correct",
+            "B": "Only conclusion I and conclusion II are correct",
+            "C": "Only conclusion II and conclusion III are correct",
+            "D": "Only conclusion I and conclusion III are correct"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Syllogisms"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "In a 12-hour clock that runs correctly, how many times do the second, minute, and hour hands of the clock coincide, in a 12-hour duration from 3 PM in a day to 3 AM the next day?",
+          "options": {
+            "A": "11",
+            "B": "12",
+            "C": "144",
+            "D": "2"
+          },
+          "answer": null,
+          "cancelled": true,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Clocks",
+          "note": "Marks to all in the official key."
+        }
+      ]
+    },
+    {
+      "title": "Mechanical Engineering",
+      "questions": [
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "The limit\n\n$$p = \\lim_{x \\to \\pi} \\left( \\frac{x^2 + \\alpha x + 2\\pi^2}{x - \\pi + 2 \\sin x} \\right)$$\n\nhas a finite value for a real $\\alpha$. The value of $\\alpha$ and the corresponding limit $p$ are",
+          "options": {
+            "A": "$\\alpha = -3\\pi$, and $p = \\pi$",
+            "B": "$\\alpha = -2\\pi$, and $p = 2\\pi$",
+            "C": "$\\alpha = \\pi$, and $p = \\pi$",
+            "D": "$\\alpha = 2\\pi$, and $p = 3\\pi$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Limits"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "Solution of $\\nabla^2 T = 0$ in a square domain ($0 < x < 1$ and $0 < y < 1$) with boundary conditions:\n\n$T(x, 0) = x$; $T(0, y) = y$; $T(x, 1) = 1 + x$; $T(1, y) = 1 + y$\n\nis",
+          "options": {
+            "A": "$T(x, y) = x - xy + y$",
+            "B": "$T(x, y) = x + y$",
+            "C": "$T(x, y) = -x + y$",
+            "D": "$T(x, y) = x + xy + y$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Partial Differential Equations"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "Given a function $\\varphi = \\frac{1}{2}(x^2 + y^2 + z^2)$ in three-dimensional Cartesian space, the value of the surface integral\n\n$$\\oiint_S \\hat{\\mathbf{n}} \\cdot \\nabla\\varphi \\; \\mathrm{d}S\\,,$$\n\nwhere $S$ is the surface of a sphere of unit radius and $\\hat{\\mathbf{n}}$ is the outward unit normal vector on $S$, is",
+          "options": {
+            "A": "$4\\pi$",
+            "B": "$3\\pi$",
+            "C": "$4\\pi/3$",
+            "D": "0"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "The Fourier series expansion of $x^3$ in the interval $-1 \\le x < 1$ with periodic continuation has",
+          "options": {
+            "A": "only sine terms",
+            "B": "only cosine terms",
+            "C": "both sine and cosine terms",
+            "D": "only sine terms and a non-zero constant"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Fourier Series"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "If $\\mathbf{A} = \\begin{bmatrix} 10 & 2k + 5 \\\\ 3k - 3 & k + 5 \\end{bmatrix}$ is a symmetric matrix, the value of $k$ is ______.",
+          "options": {
+            "A": "8",
+            "B": "5",
+            "C": "$-0.4$",
+            "D": "$\\frac{1 + \\sqrt{1561}}{12}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrices"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "A uniform light slender beam AB of section modulus $EI$ is pinned by a frictionless joint A to the ground and supported by a light inextensible cable CB to hang a weight $W$ as shown. If the maximum value of $W$ to avoid buckling of the beam AB is obtained as $\\beta \\pi^2 EI$, where $\\pi$ is the ratio of circumference to diameter of a circle, then the value of $\\beta$ is",
+          "image": "q16.png",
+          "options": {
+            "A": "$0.0924 \\text{ m}^{-2}$",
+            "B": "$0.0713 \\text{ m}^{-2}$",
+            "C": "$0.1261 \\text{ m}^{-2}$",
+            "D": "$0.1417 \\text{ m}^{-2}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Mechanics of Materials",
+          "topic": "Buckling of Columns"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "The figure shows a schematic of a simple Watt governor mechanism with the spindle $\\text{O}_1\\text{O}_2$ rotating at an angular velocity $\\omega$ about a vertical axis. The balls at P and S have equal mass. Assume that there is no friction anywhere and all other components are massless and rigid. The vertical distance between the horizontal plane of rotation of the balls and the pivot $\\text{O}_1$ is denoted by $h$. The value of $h$ = 400 mm at a certain $\\omega$. If $\\omega$ is doubled, the value of $h$ will be ______ mm.",
+          "image": "q17.png",
+          "options": {
+            "A": "50",
+            "B": "100",
+            "C": "150",
+            "D": "200"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Governors"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "A square threaded screw is used to lift a load $W$ by applying a force $F$. Efficiency of square threaded screw is expressed as",
+          "options": {
+            "A": "The ratio of work done by $W$ per revolution to work done by $F$ per revolution",
+            "B": "$W/F$",
+            "C": "$F/W$",
+            "D": "The ratio of work done by $F$ per revolution to work done by $W$ per revolution"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Machine Design",
+          "topic": "Power Screws"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "A CNC worktable is driven in a linear direction by a lead screw connected directly to a stepper motor. The pitch of the lead screw is 5 mm. The stepper motor completes one full revolution upon receiving 600 pulses. If the worktable speed is 5 m/minute and there is no missed pulse, then the pulse rate being received by the stepper motor is",
+          "options": {
+            "A": "20 kHz",
+            "B": "10 kHz",
+            "C": "3 kHz",
+            "D": "15 kHz"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "CNC Machines"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "The type of fit between a mating shaft of diameter $25.0^{+0.010}_{-0.010}$ mm and a hole of diameter $25.015^{+0.015}_{-0.015}$ mm is ______.",
+          "options": {
+            "A": "Clearance",
+            "B": "Transition",
+            "C": "Interference",
+            "D": "Linear"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Limits, Fits and Tolerances"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "In a linear programming problem, if a resource is not fully utilized, the shadow price of that resource is",
+          "options": {
+            "A": "positive",
+            "B": "negative",
+            "C": "zero",
+            "D": "infinity"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Industrial Engineering",
+          "topic": "Linear Programming"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following is NOT a form of inventory?",
+          "options": {
+            "A": "Raw materials",
+            "B": "Work-in-process materials",
+            "C": "Finished goods",
+            "D": "CNC Milling Machines"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Industrial Engineering",
+          "topic": "Inventory Control"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "The Clausius inequality holds good for",
+          "options": {
+            "A": "any process",
+            "B": "any cycle",
+            "C": "only reversible process",
+            "D": "only reversible cycle"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Second Law of Thermodynamics"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "A tiny temperature probe is fully immersed in a flowing fluid and is moving with zero relative velocity with respect to the fluid. The velocity field in the fluid is $\\vec{\\boldsymbol{V}} = (2x)\\hat{\\boldsymbol{\\imath}} + (y + 3t)\\hat{\\boldsymbol{\\jmath}}$, and the temperature field in the fluid is $T = 2x^2 + xy + 4t$, where $x$ and $y$ are the spatial coordinates, and $t$ is the time. The time rate of change of temperature recorded by the probe at $(x = 1, \\; y = 1, \\; t = 1)$ is ______.",
+          "options": {
+            "A": "4",
+            "B": "0",
+            "C": "18",
+            "D": "14"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Fluid Kinematics"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "In the following two-dimensional momentum equation for natural convection over a surface immersed in a quiescent fluid at temperature $T_\\infty$ ($g$ is the gravitational acceleration, $\\beta$ is the volumetric thermal expansion coefficient, $\\boldsymbol{\\nu}$ is the kinematic viscosity, $u$ and $v$ are the velocities in $x$ and $y$ directions, respectively, and $T$ is the temperature)\n\n$$u\\frac{\\partial u}{\\partial x} + v\\frac{\\partial u}{\\partial y} = g\\beta(T - T_\\infty) + \\boldsymbol{\\nu}\\frac{\\partial^2 u}{\\partial y^2}\\,,$$\n\nthe term $g\\beta(T - T_\\infty)$ represents",
+          "options": {
+            "A": "Ratio of inertial force to viscous force.",
+            "B": "Ratio of buoyancy force to viscous force.",
+            "C": "Viscous force per unit mass.",
+            "D": "Buoyancy force per unit mass."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Heat Transfer",
+          "topic": "Natural Convection"
+        },
+        {
+          "number": 26,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Assuming the material considered in each statement is homogeneous, isotropic, linear elastic, and the deformations are in the elastic range, which one or more of the following statement(s) is/are TRUE?",
+          "options": {
+            "A": "A body subjected to hydrostatic pressure has no shear stress.",
+            "B": "If a long solid steel rod is subjected to tensile load, then its volume increases.",
+            "C": "Maximum shear stress theory is suitable for failure analysis of brittle materials.",
+            "D": "If a portion of a beam has zero shear force, then the corresponding portion of the elastic curve of the beam is always straight."
+          },
+          "answer": "A,B",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Stress and Strain"
+        },
+        {
+          "number": 27,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Which of the following heat treatment processes is/are used for surface hardening of steels?",
+          "options": {
+            "A": "Carburizing",
+            "B": "Cyaniding",
+            "C": "Annealing",
+            "D": "Carbonitriding"
+          },
+          "answer": "A,B,D",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Heat Treatment"
+        },
+        {
+          "number": 28,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Which of the following additive manufacturing technique(s) can use a wire as a feedstock material?",
+          "options": {
+            "A": "Stereolithography",
+            "B": "Fused deposition modeling",
+            "C": "Selective laser sintering",
+            "D": "Directed energy deposition processes"
+          },
+          "answer": "B,D",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Additive Manufacturing"
+        },
+        {
+          "number": 29,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Which of the following methods can improve the fatigue strength of a circular mild steel (MS) shaft?",
+          "options": {
+            "A": "Enhancing surface finish",
+            "B": "Shot peening of the shaft",
+            "C": "Increasing relative humidity",
+            "D": "Reducing relative humidity"
+          },
+          "answer": "A,B,D",
+          "alsoAccepted": [
+            "A,B"
+          ],
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Fatigue Strength",
+          "note": "Official key: A,B,D OR A, B."
+        },
+        {
+          "number": 30,
+          "type": "MULTIPLE_CORRECT",
+          "text": "The figure shows a purely convergent nozzle with a steady, inviscid compressible flow of an ideal gas with constant thermophysical properties operating under choked condition. The exit plane shown in the figure is located within the nozzle. If the inlet pressure ($\\text{P}_0$) is increased while keeping the back pressure ($\\text{P}_{\\text{back}}$) unchanged, which of the following statements is/are true?",
+          "image": "q30.png",
+          "options": {
+            "A": "Mass flow rate through the nozzle will remain unchanged.",
+            "B": "Mach number at the exit plane of the nozzle will remain unchanged at unity.",
+            "C": "Mass flow rate through the nozzle will increase.",
+            "D": "Mach number at the exit plane of the nozzle will become more than unity."
+          },
+          "answer": "B,C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Compressible Flow"
+        },
+        {
+          "number": 31,
+          "type": "NUMERIC",
+          "text": "The plane of the figure represents a horizontal plane. A thin rigid rod at rest is pivoted without friction about a fixed vertical axis passing through O. Its mass moment of inertia is equal to $0.1 \\text{ kg}\\cdot\\text{cm}^2$ about O. A point mass of 0.001 kg hits it normally at 200 cm/s at the location shown, and sticks to it. Immediately after the impact, the angular velocity of the rod is ______ rad/s (in integer).",
+          "image": "q31.png",
+          "answer": "10",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Impulse and Momentum"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "A rigid uniform annular disc is pivoted on a knife edge A in a uniform gravitational field as shown, such that it can execute small amplitude simple harmonic motion in the plane of the figure without slip at the pivot point. The inner radius $r$ and outer radius $R$ are such that $r^2 = R^2/2$, and the acceleration due to gravity is $g$. If the time period of small amplitude simple harmonic motion is given by $T = \\beta\\pi\\sqrt{R/g}$, where $\\pi$ is the ratio of circumference to diameter of a circle, then $\\beta$ = ______ (round off to 2 decimal places).",
+          "image": "q32.png",
+          "answer": "2.62,2.70",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Free Vibration"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "Electrochemical machining operations are performed with tungsten as the tool, and copper and aluminum as two different workpiece materials. Properties of copper and aluminum are given in the table below.\n\n$$\\begin{array}{|c|c|c|c|}\\hline \\text{Material} & \\begin{array}{c}\\text{Atomic mass}\\\\ \\text{(amu)}\\end{array} & \\text{Valency} & \\begin{array}{c}\\text{Density}\\\\ (\\text{g/cm}^3)\\end{array} \\\\ \\hline \\text{Copper} & 63 & 2 & 9 \\\\ \\hline \\text{Aluminum} & 27 & 3 & 2.7 \\\\ \\hline \\end{array}$$\n\nIgnore overpotentials, and assume that current efficiency is 100% for both the workpiece materials. Under identical conditions, if the material removal rate (MRR) of copper is 100 mg/s, the MRR of aluminum will be ______ mg/s (round-off to two decimal places).",
+          "answer": "27.00,30.00",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Electrochemical Machining"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "A polytropic process is carried out from an initial pressure of 110 kPa and volume of $5 \\text{ m}^3$ to a final volume of $2.5 \\text{ m}^3$. The polytropic index is given by $n = 1.2$. The absolute value of the work done during the process is ______ kJ (round off to 2 decimal places).",
+          "answer": "404.00,414.00",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Polytropic Process"
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "A flat plate made of cast iron is exposed to a solar flux of $600 \\text{ W/m}^2$ at an ambient temperature of 25 °C. Assume that the entire solar flux is absorbed by the plate.\n\nCast iron has a low temperature absorptivity of 0.21. Use Stefan-Boltzmann constant = $5.669 \\times 10^{-8} \\text{ W/m}^2\\text{-K}^4$. Neglect all other modes of heat transfer except radiation.\n\nUnder the aforementioned conditions, the radiation equilibrium temperature of the plate is ______ °C (round off to the nearest integer).",
+          "answer": "210,225",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Radiation"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of the integral\n\n$$\\oint \\left( \\frac{6z}{2z^4 - 3z^3 + 7z^2 - 3z + 5} \\right) \\mathrm{d}z$$\n\nevaluated over a counter-clockwise circular contour in the complex plane enclosing only the pole $z = i$, where $i$ is the imaginary unit, is",
+          "options": {
+            "A": "$(-1 + i)\\,\\pi$",
+            "B": "$(1 + i)\\,\\pi$",
+            "C": "$2(1 - i)\\pi$",
+            "D": "$(2 + i)\\pi$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Integration"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "An L-shaped elastic member ABC with slender arms AB and BC of uniform cross-section is clamped at end A and connected to a pin at end C. The pin remains in continuous contact with and is constrained to move in a smooth horizontal slot. The section modulus of the member is same in both the arms. The end C is subjected to a horizontal force $P$ and all the deflections are in the plane of the figure. Given the length AB is $4a$ and length BC is $a$, the magnitude and direction of the normal force on the pin from the slot, respectively, are",
+          "image": "q37.png",
+          "options": {
+            "A": "$3P/8$, and downwards",
+            "B": "$5P/8$, and upwards",
+            "C": "$P/4$, and downwards",
+            "D": "$3P/4$, and upwards"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Mechanics of Materials",
+          "topic": "Deflection of Beams"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "A planar four-bar linkage mechanism with 3 revolute kinematic pairs and 1 prismatic kinematic pair is shown in the figure, where AB $\\perp$ CE and FD $\\perp$ CE. The T-shaped link CDEF is constructed such that the slider B can cross the point D, and CE is sufficiently long. For the given lengths as shown, the mechanism is",
+          "image": "q38.png",
+          "options": {
+            "A": "a Grashof chain with links AG, AB, and CDEF completely rotatable about the ground link FG",
+            "B": "a non-Grashof chain with all oscillating links",
+            "C": "a Grashof chain with AB completely rotatable about the ground link FG, and oscillatory links AG and CDEF",
+            "D": "on the border of Grashof and non-Grashof chains with uncertain configuration(s)"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Planar Mechanisms"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a forced single degree-of-freedom system governed by $\\ddot{x}(t) + 2\\zeta\\omega_n \\dot{x}(t) + \\omega_n^2 x(t) = \\omega_n^2 \\cos(\\omega t)$, where $\\zeta$ and $\\omega_n$ are the damping ratio and undamped natural frequency of the system, respectively, while $\\omega$ is the forcing frequency. The amplitude of the forced steady state response of this system is given by $[(1 - r^2)^2 + (2\\zeta r)^2]^{-1/2}$, where $r = \\omega/\\omega_n$. The peak amplitude of this response occurs at a frequency $\\omega = \\omega_p$. If $\\omega_d$ denotes the damped natural frequency of this system, which one of the following options is true?",
+          "options": {
+            "A": "$\\omega_p < \\omega_d < \\omega_n$",
+            "B": "$\\omega_p = \\omega_d < \\omega_n$",
+            "C": "$\\omega_d < \\omega_n = \\omega_p$",
+            "D": "$\\omega_d < \\omega_n < \\omega_p$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Forced Vibration"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "A bracket is attached to a vertical column by means of two identical rivets U and V separated by a distance of $2a$ = 100 mm, as shown in the figure. The permissible shear stress of the rivet material is 50 MPa. If a load $P$ = 10 kN is applied at an eccentricity $e = 3\\sqrt{7}\\,a$, the minimum cross-sectional area of each of the rivets to avoid failure is ______ $\\text{mm}^2$.",
+          "image": "q40.png",
+          "options": {
+            "A": "800",
+            "B": "25",
+            "C": "$100\\sqrt{7}$",
+            "D": "200"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Machine Design",
+          "topic": "Riveted Joints"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "In $\\text{Fe-Fe}_3\\text{C}$ phase diagram, the eutectoid composition is 0.8 weight % of carbon at 725 °C. The maximum solubility of carbon in $\\alpha$-ferrite phase is 0.025 weight % of carbon. A steel sample, having no other alloying element except 0.5 weight % of carbon, is slowly cooled from 1000 °C to room temperature. The fraction of pro-eutectoid $\\alpha$-ferrite in the above steel sample at room temperature is",
+          "options": {
+            "A": "0.387",
+            "B": "0.864",
+            "C": "0.475",
+            "D": "0.775"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Phase Diagrams"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "Activities A to K are required to complete a project. The time estimates and the immediate predecessors of these activities are given in the table. If the project is to be completed in the minimum possible time, the latest finish time for the activity G is ______ hours.\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Activity} & \\begin{array}{c}\\text{Time}\\\\ \\text{(hours)}\\end{array} & \\begin{array}{c}\\text{Immediate}\\\\ \\text{predecessors}\\end{array} \\\\ \\hline \\text{A} & 2 & - \\\\ \\hline \\text{B} & 3 & - \\\\ \\hline \\text{C} & 2 & - \\\\ \\hline \\text{D} & 4 & \\text{A} \\\\ \\hline \\text{E} & 5 & \\text{B} \\\\ \\hline \\text{F} & 4 & \\text{B} \\\\ \\hline \\text{G} & 3 & \\text{C} \\\\ \\hline \\text{H} & 10 & \\text{D, E} \\\\ \\hline \\text{I} & 5 & \\text{F} \\\\ \\hline \\text{J} & 8 & \\text{G} \\\\ \\hline \\text{K} & 3 & \\text{H, I, J} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "5",
+            "B": "10",
+            "C": "8",
+            "D": "9"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Industrial Engineering",
+          "topic": "PERT and CPM"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "A solid spherical bead of lead (uniform density = $11000 \\text{ kg/m}^3$) of diameter $d$ = 0.1 mm sinks with a constant velocity $V$ in a large stagnant pool of a liquid (dynamic viscosity = $1.1 \\times 10^{-3} \\text{ kg}\\cdot\\text{m}^{-1}\\cdot\\text{s}^{-1}$). The coefficient of drag is given by $c_D = \\frac{24}{\\text{Re}}$, where the Reynolds number (Re) is defined on the basis of the diameter of the bead. The drag force acting on the bead is expressed as $D = (c_D)(0.5\\rho V^2)\\left(\\frac{\\pi d^2}{4}\\right)$, where $\\rho$ is the density of the liquid. Neglect the buoyancy force. Using $g = 10 \\text{ m/s}^2$, the velocity $V$ is ______ m/s.",
+          "options": {
+            "A": "$\\frac{1}{24}$",
+            "B": "$\\frac{1}{6}$",
+            "C": "$\\frac{1}{18}$",
+            "D": "$\\frac{1}{12}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Fluid Mechanics",
+          "topic": "Drag and Terminal Velocity"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider steady, one-dimensional compressible flow of a gas in a pipe of diameter 1 m. At one location in the pipe, the density and velocity are $1 \\text{ kg/m}^3$ and 100 m/s, respectively. At a downstream location in the pipe, the velocity is 170 m/s. If the pressure drop between these two locations is 10 kPa, the force exerted by the gas on the pipe between these two locations is ______ N.",
+          "options": {
+            "A": "$350\\pi^2$",
+            "B": "$750\\pi$",
+            "C": "$1000\\pi$",
+            "D": "3000"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Fluid Mechanics",
+          "topic": "Momentum Equation"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a rod of uniform thermal conductivity whose one end $(x = 0)$ is insulated and the other end $(x = L)$ is exposed to flow of air at temperature $T_\\infty$ with convective heat transfer coefficient $h$. The cylindrical surface of the rod is insulated so that the heat transfer is strictly along the axis of the rod. The rate of internal heat generation per unit volume inside the rod is given as\n\n$$\\dot{q} = \\cos \\frac{2\\pi x}{L}\\,.$$\n\nThe steady state temperature at the mid-location of the rod is given as $T_A$. What will be the temperature at the same location, if the convective heat transfer coefficient increases to $2h$?",
+          "options": {
+            "A": "$T_A + \\frac{\\dot{q}L}{2h}$",
+            "B": "$2T_A$",
+            "C": "$T_A$",
+            "D": "$T_A \\left( 1 - \\frac{\\dot{q}L}{4\\pi h} \\right) + \\frac{\\dot{q}L}{4\\pi h} T_\\infty$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Heat Transfer",
+          "topic": "Conduction with Heat Generation"
+        },
+        {
+          "number": 46,
+          "type": "MULTIPLE_CORRECT",
+          "text": "The system of linear equations in real $(x, y)$ given by\n\n$$\\begin{pmatrix} x & y \\end{pmatrix} \\begin{bmatrix} 2 & 5 - 2\\alpha \\\\ \\alpha & 1 \\end{bmatrix} = \\begin{pmatrix} 0 & 0 \\end{pmatrix}$$\n\ninvolves a real parameter $\\alpha$ and has infinitely many non-trivial solutions for special value(s) of $\\alpha$. Which one or more among the following options is/are non-trivial solution(s) of $(x, y)$ for such special value(s) of $\\alpha$?",
+          "options": {
+            "A": "$x = 2, \\quad y = -2$",
+            "B": "$x = -1, \\quad y = 4$",
+            "C": "$x = 1, \\quad y = 1$",
+            "D": "$x = 4, \\quad y = -2$"
+          },
+          "answer": "A,B",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Systems of Linear Equations"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "Let a random variable $X$ follow Poisson distribution such that\n\n$$\\text{Prob}(X = 1) = \\text{Prob}(X = 2).$$\n\nThe value of $\\text{Prob}(X = 3)$ is ______ (round off to 2 decimal places).",
+          "answer": "0.17,0.19",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability Distributions"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "Consider two vectors:\n\n$$\\vec{a} = 5\\,\\mathbf{i} + 7\\,\\mathbf{j} + 2\\,\\mathbf{k}$$\n\n$$\\vec{b} = 3\\,\\mathbf{i} - \\mathbf{j} + 6\\,\\mathbf{k}$$\n\nMagnitude of the component of $\\vec{a}$ orthogonal to $\\vec{b}$ in the plane containing the vectors $\\vec{a}$ and $\\vec{b}$ is ______ (round off to 2 decimal places).",
+          "answer": "7.90,8.70",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Vectors"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "A structure, along with the loads applied on it, is shown in the figure. Self-weight of all the members is negligible and all the pin joints are friction-less. AE is a single member that contains pin C. Likewise, BE is a single member that contains pin D. Members GI and FH are overlapping rigid members. The magnitude of the force carried by member CI is ______ kN (in integer).",
+          "image": "q49.png",
+          "answer": "18",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Trusses and Frames"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "Two rigid massless rods PR and RQ are joined at frictionless pin-joint R and are resting on ground at P and Q, respectively, as shown in the figure. A vertical force $F$ acts on the pin R as shown. When the included angle $\\theta < 90^\\circ$, the rods remain in static equilibrium due to Coulomb friction between the rods and ground at locations P and Q. At $\\theta = 90^\\circ$, impending slip occurs simultaneously at points P and Q. Then the ratio of the coefficient of friction at Q to that at P $(\\mu_Q/\\mu_P)$ is ______ (round off to two decimal places).",
+          "image": "q50.png",
+          "answer": "5.70,5.80",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Friction"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "A cylindrical disc of mass $m = 1$ kg and radius $r = 0.15$ m was spinning at $\\omega = 5$ rad/s when it was placed on a flat horizontal surface and released (refer to the figure). Gravity $g$ acts vertically downwards as shown in the figure. The coefficient of friction between the disc and the surface is finite and positive. Disregarding any other dissipation except that due to friction between the disc and the surface, the horizontal velocity of the center of the disc, when it starts rolling without slipping, will be ______ m/s (round off to 2 decimal places).",
+          "image": "q51.png",
+          "answer": "0.24,0.26",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Rigid Body Dynamics"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "A thin-walled cylindrical pressure vessel has mean wall thickness of $t$ and nominal radius of $r$. The Poisson’s ratio of the wall material is 1/3. When it was subjected to some internal pressure, its nominal perimeter in the cylindrical portion increased by 0.1% and the corresponding wall thickness became $\\bar{t}$. The corresponding change in the wall thickness of the cylindrical portion, i.e. $100 \\times (\\bar{t} - t)/t$, is ______% (round off to 3 decimal places).",
+          "answer": "-0.062,-0.058",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Thin Pressure Vessels"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "A schematic of an epicyclic gear train is shown in the figure. The sun (gear 1) and planet (gear 2) are external, and the ring gear (gear 3) is internal. Gear 1, gear 3 and arm OP are pivoted to the ground at O. Gear 2 is carried on the arm OP via the pivot joint at P, and is in mesh with the other two gears. Gear 2 has 20 teeth and gear 3 has 80 teeth. If gear 1 is kept fixed at 0 rpm and gear 3 rotates at 900 rpm counter clockwise (ccw), the magnitude of angular velocity of arm OP is ______ rpm (in integer).",
+          "image": "q53.png",
+          "answer": "600",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Gear Trains"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "Under orthogonal cutting condition, a turning operation is carried out on a metallic workpiece at a cutting speed of 4 m/s. The orthogonal rake angle of the cutting tool is 5°. The uncut chip thickness and width of cut are 0.2 mm and 3 mm, respectively. In this turning operation, the resulting friction angle and shear angle are 45° and 25°, respectively. If the dynamic yield shear strength of the workpiece material under this cutting condition is 1000 MPa, then the cutting force is ______ N (round off to one decimal place).",
+          "answer": "2570.0,2576.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metal Cutting"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "A 1 mm thick cylindrical tube, 100 mm in diameter, is orthogonally turned such that the entire wall thickness of the tube is cut in a single pass. The axial feed of the tool is 1 m/minute and the specific cutting energy ($u$) of the tube material is $6 \\text{ J/mm}^3$. Neglect contribution of feed force towards power. The power required to carry out this operation is ______ kW (round off to one decimal place).",
+          "answer": "30.0,32.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metal Cutting"
+        },
+        {
+          "number": 56,
+          "type": "NUMERIC",
+          "text": "A 4 mm thick aluminum sheet of width $w$ = 100 mm is rolled in a two-roll mill of roll diameter 200 mm each. The workpiece is lubricated with a mineral oil, which gives a coefficient of friction, $\\mu = 0.1$. The flow stress $(\\sigma)$ of the material in MPa is $\\sigma = 207 + 414\\,\\varepsilon$, where $\\varepsilon$ is the true strain. Assuming rolling to be a plane strain deformation process, the roll separation force ($F$) for maximum permissible draft (thickness reduction) is ______ kN (round off to the nearest integer).\n\nUse:\n$F = 1.15\\,\\bar{\\sigma} \\left( 1 + \\frac{\\mu L}{2\\bar{h}} \\right) wL$, where $\\bar{\\sigma}$ is average flow stress, $L$ is roll-workpiece contact length, and $\\bar{h}$ is the average sheet thickness.",
+          "answer": "340,360",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Rolling"
+        },
+        {
+          "number": 57,
+          "type": "NUMERIC",
+          "text": "Two mild steel plates of similar thickness, in butt-joint configuration, are welded by gas tungsten arc welding process using the following welding parameters.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Welding voltage} & \\text{20 V} \\\\ \\hline \\text{Welding current} & \\text{150 A} \\\\ \\hline \\text{Welding speed} & \\text{5 mm/s} \\\\ \\hline \\end{array}$$\n\nA filler wire of the same mild steel material having 3 mm diameter is used in this welding process. The filler wire feed rate is selected such that the final weld bead is composed of 60% volume of filler and 40% volume of plate material. The heat required to melt the mild steel material is $10 \\text{ J/mm}^3$. The heat transfer factor is 0.7 and melting factor is 0.6. The feed rate of the filler wire is ______ mm/s (round off to one decimal place).",
+          "answer": "10.5,10.9",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Welding"
+        },
+        {
+          "number": 58,
+          "type": "NUMERIC",
+          "text": "An assignment problem is solved to minimize the total processing time of four jobs (1, 2, 3 and 4) on four different machines such that each job is processed exactly by one machine and each machine processes exactly one job. The minimum total processing time is found to be 500 minutes. Due to a change in design, the processing time of Job 4 on each machine has increased by 20 minutes. The revised minimum total processing time will be ______ minutes (in integer).",
+          "answer": "520",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "Assignment Problem"
+        },
+        {
+          "number": 59,
+          "type": "NUMERIC",
+          "text": "The product structure diagram shows the number of different components required at each level to produce one unit of the final product P. If there are 50 units of on-hand inventory of component A, the number of additional units of component A needed to produce 10 units of product P is ______ (in integer).",
+          "image": "q59.png",
+          "answer": "110",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "Materials Requirement Planning"
+        },
+        {
+          "number": 60,
+          "type": "NUMERIC",
+          "text": "Consider a one-dimensional steady heat conduction process through a solid slab of thickness 0.1 m. The higher temperature side A has a surface temperature of 80 °C, and the heat transfer rate per unit area to low temperature side B is $4.5 \\text{ kW/m}^2$. The thermal conductivity of the slab is 15 W/m.K. The rate of entropy generation per unit area during the heat transfer process is ______ $\\text{W/m}^2\\text{.K}$ (round off to 2 decimal places).",
+          "answer": "1.12,1.24",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Entropy Generation"
+        },
+        {
+          "number": 61,
+          "type": "NUMERIC",
+          "text": "In a steam power plant based on Rankine cycle, steam is initially expanded in a high-pressure turbine. The steam is then reheated in a reheater and finally expanded in a low-pressure turbine. The expansion work in the high-pressure turbine is 400 kJ/kg and in the low-pressure turbine is 850 kJ/kg, whereas the pump work is 15 kJ/kg. If the cycle efficiency is 32%, the heat rejected in the condenser is ______ kJ/kg (round off to 2 decimal places).",
+          "answer": "2620.00,2630.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Rankine Cycle"
+        },
+        {
+          "number": 62,
+          "type": "NUMERIC",
+          "text": "An engine running on an air standard Otto cycle has a displacement volume $250 \\text{ cm}^3$ and a clearance volume $35.7 \\text{ cm}^3$. The pressure and temperature at the beginning of the compression process are 100 kPa and 300 K, respectively. Heat transfer during constant-volume heat addition process is 800 kJ/kg. The specific heat at constant volume is 0.718 kJ/kg.K and the ratio of specific heats at constant pressure and constant volume is 1.4. Assume the specific heats to remain constant during the cycle. The maximum pressure in the cycle is ______ kPa (round off to the nearest integer).",
+          "answer": "4780,4825",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Otto Cycle"
+        },
+        {
+          "number": 63,
+          "type": "NUMERIC",
+          "text": "A steady two-dimensional flow field is specified by the stream function\n\n$$\\psi = kx^3y,$$\n\nwhere $x$ and $y$ are in meter and the constant $k = 1 \\text{ m}^{-2}\\,\\text{s}^{-1}$. The magnitude of acceleration at a point $(x, y)$ = (1 m, 1 m) is ______ $\\text{m/s}^2$ (round off to 2 decimal places).",
+          "answer": "4.20,4.28",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Fluid Kinematics"
+        },
+        {
+          "number": 64,
+          "type": "NUMERIC",
+          "text": "Consider a solid slab (thermal conductivity, $k = 10 \\text{ W}\\cdot\\text{m}^{-1}\\cdot\\text{K}^{-1}$) with thickness 0.2 m and of infinite extent in the other two directions as shown in the figure. Surface 2, at 300 K, is exposed to a fluid flow at a free stream temperature $(T_\\infty)$ of 293 K, with a convective heat transfer coefficient ($h$) of $100 \\text{ W}\\cdot\\text{m}^{-2}\\cdot\\text{K}^{-1}$. Surface 2 is opaque, diffuse and gray with an emissivity $(\\varepsilon)$ of 0.5 and exchanges heat by radiation with very large surroundings at 0 K. Radiative heat transfer inside the solid slab is neglected. The Stefan-Boltzmann constant is $5.67 \\times 10^{-8} \\text{ W}\\cdot\\text{m}^{-2}\\cdot\\text{K}^{-4}$. The temperature $\\text{T}_1$ of Surface 1 of the slab, under steady-state conditions, is ______ K (round off to the nearest integer).",
+          "image": "q64.png",
+          "answer": "315,323",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Combined Heat Transfer"
+        },
+        {
+          "number": 65,
+          "type": "NUMERIC",
+          "text": "During open-heart surgery, a patient’s blood is cooled down to 25 °C from 37 °C using a concentric tube counter-flow heat exchanger. Water enters the heat exchanger at 4 °C and leaves at 18 °C. Blood flow rate during the surgery is 5 L/minute.\n\nUse the following fluid properties:\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Fluid} & \\begin{array}{c}\\text{Density}\\\\ (\\text{kg/m}^3)\\end{array} & \\begin{array}{c}\\text{Specific heat}\\\\ \\text{(J/kg-K)}\\end{array} \\\\ \\hline \\text{Blood} & 1050 & 3740 \\\\ \\hline \\text{Water} & 1000 & 4200 \\\\ \\hline \\end{array}$$\n\nEffectiveness of the heat exchanger is ______ (round off to 2 decimal places).",
+          "answer": "0.40,0.44",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Heat Exchangers"
+        }
+      ]
+    }
+  ]
+}

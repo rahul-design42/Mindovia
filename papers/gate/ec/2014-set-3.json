@@ -1,0 +1,922 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ec-2014-set-3",
+  "exam": "GATE",
+  "branch": "EC",
+  "year": 2014,
+  "set": 3,
+  "title": "GATE 2014 Electronics and Communication Engineering, Set 3",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "EC2014.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "“India is a country of rich heritage and cultural diversity.”\n\nWhich one of the following facts best supports the claim made in the above sentence?",
+          "options": {
+            "A": "India is a union of 28 states and 7 union territories.",
+            "B": "India has a population of over 1.1 billion.",
+            "C": "India is home to 22 official languages and thousands of dialects.",
+            "D": "The Indian cricket team draws players from over ten states."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Critical reasoning"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of one U.S. dollar is 65 Indian Rupees today, compared to 60 last year. The Indian Rupee has ______.",
+          "options": {
+            "A": "depressed",
+            "B": "depreciated",
+            "C": "appreciated",
+            "D": "stabilized"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "'Advice' is ______.",
+          "options": {
+            "A": "a verb",
+            "B": "a noun",
+            "C": "an adjective",
+            "D": "both a verb and a noun"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Grammar"
+        },
+        {
+          "number": 4,
+          "type": "NUMERIC",
+          "text": "The next term in the series 81, 54, 36, 24, … is ______",
+          "answer": "16",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "General Aptitude",
+          "topic": "Number series"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "In which of the following options will the expression P < M be definitely true?",
+          "options": {
+            "A": "M < R > P > S",
+            "B": "M > S < P < F",
+            "C": "Q < M < F = P",
+            "D": "P = A < R < M"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Inequalities"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Find the next term in the sequence: 7G, 11K, 13M, ______",
+          "options": {
+            "A": "15Q",
+            "B": "17Q",
+            "C": "15P",
+            "D": "17P"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Letter and number series"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "The multi-level $\\underline{\\text{hierarchical}}$ pie chart shows the population of animals in a reserve forest. The correct conclusions from $\\underline{\\text{this}}$ information are:\n\n(i) Butterflies are birds\n(ii) There are more tigers in this forest than red ants\n(iii) All reptiles in this forest are either snakes or crocodiles\n(iv) Elephants are the largest mammals in this forest",
+          "image": "ga-q7.png",
+          "options": {
+            "A": "(i) and (ii) only",
+            "B": "(i), (ii), (iii) and (iv)",
+            "C": "(i), (iii) and (iv) only",
+            "D": "(i), (ii) and (iii) only"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Data interpretation"
+        },
+        {
+          "number": 8,
+          "type": "NUMERIC",
+          "text": "A man can row at 8 km per hour in still water. If it takes him thrice as long to row upstream, as to row downstream, then find the stream velocity in km per hour.",
+          "answer": "4",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "General Aptitude",
+          "topic": "Boats and streams"
+        },
+        {
+          "number": 9,
+          "type": "NUMERIC",
+          "text": "A firm producing air purifiers sold 200 units in 2012. The following pie chart presents the share of raw material, labour, energy, plant & machinery, and transportation costs in the total manufacturing cost of the firm in 2012. The expenditure on labour in 2012 is Rs. 4,50,000. In 2013, the raw material expenses increased by 30% and all other expenses increased by 20%. If the company registered a profit of Rs. 10 lakhs in 2012, at what price (in Rs.) was each air purifier sold?",
+          "image": "ga-q9.png",
+          "answer": "20000",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "General Aptitude",
+          "topic": "Data interpretation"
+        },
+        {
+          "number": 10,
+          "type": "NUMERIC",
+          "text": "A batch of one hundred bulbs is inspected by testing four randomly chosen bulbs. The batch is rejected if even one of the bulbs is defective. A batch typically has five defective bulbs. The probability that the current batch is accepted is ______",
+          "answer": "0.80,0.82",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        }
+      ]
+    },
+    {
+      "title": "Electronics and Communication Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "NUMERIC",
+          "text": "The maximum value of the function $f(x) = \\ln(1 + x) - x$ (where $x > -1$) occurs at $x =$ ______.",
+          "answer": "-0.01,0.01",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Which ONE of the following is a linear non-homogeneous differential equation, where $x$ and $y$ are the independent and dependent variables respectively?",
+          "options": {
+            "A": "$\\frac{dy}{dx} + xy = e^{-x}$",
+            "B": "$\\frac{dy}{dx} + xy = 0$",
+            "C": "$\\frac{dy}{dx} + xy = e^{-y}$",
+            "D": "$\\frac{dy}{dx} + e^{-y} = 0$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the application to appropriate numerical method.\n\nApplication\nP1: Numerical integration\nP2: Solution to a transcendental equation\nP3: Solution to a system of linear equations\nP4: Solution to a differential equation\n\nNumerical Method\nM1: Newton-Raphson Method\nM2: Runge-Kutta Method\nM3: Simpson’s 1/3-rule\nM4: Gauss Elimination Method",
+          "options": {
+            "A": "P1—M3, P2—M2, P3—M4, P4—M1",
+            "B": "P1—M3, P2—M1, P3—M4, P4—M2",
+            "C": "P1—M4, P2—M1, P3—M3, P4—M2",
+            "D": "P1—M2, P2—M1, P3—M3, P4—M4"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Methods",
+          "note": "The heading is printed \"Numerical |Method\", with a stray stroke that was left out. The two columns are typed as two lists."
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "An unbiased coin is tossed an infinite number of times. The probability that the fourth head appears at the tenth toss is",
+          "options": {
+            "A": "0.067",
+            "B": "0.073",
+            "C": "0.082",
+            "D": "0.091"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "If $z = xy \\ln(xy)$, then",
+          "options": {
+            "A": "$x\\frac{\\partial z}{\\partial x} + y\\frac{\\partial z}{\\partial y} = 0$",
+            "B": "$y\\frac{\\partial z}{\\partial x} = x\\frac{\\partial z}{\\partial y}$",
+            "C": "$x\\frac{\\partial z}{\\partial x} = y\\frac{\\partial z}{\\partial y}$",
+            "D": "$y\\frac{\\partial z}{\\partial x} + x\\frac{\\partial z}{\\partial y} = 0$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Partial Derivatives"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "A series RC circuit is connected to a DC voltage source at time $t = 0$. The relation between the source voltage $V_S$, the resistance $R$, the capacitance $C$, and the current $i(t)$ is given below:\n\n$$V_s = R\\,i(t) + \\frac{1}{C}\\int_{o}^{t} i(u)\\,du.$$\n\nWhich one of the following represents the current $i(t)$?",
+          "optionImages": {
+            "A": "q6-a.png",
+            "B": "q6-b.png",
+            "C": "q6-c.png",
+            "D": "q6-d.png"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Transient Analysis",
+          "note": "The lower limit of the integral is printed as the letter \"o\", and the source voltage as V_S in the text and V_s in the formula."
+        },
+        {
+          "number": 7,
+          "type": "NUMERIC",
+          "text": "In the figure shown, the value of the current I (in Amperes) is ______.",
+          "image": "q7.png",
+          "answer": "0.49,0.51",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Circuit Analysis"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "In MOSFET fabrication, the channel length is defined during the process of",
+          "options": {
+            "A": "isolation oxide growth",
+            "B": "channel stop implantation",
+            "C": "poly-silicon gate patterning",
+            "D": "lithography step leading to the contact pads"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electronic Devices",
+          "topic": "IC Fabrication"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "A thin P-type silicon sample is uniformly illuminated with light which generates excess carriers. The recombination rate is directly proportional to",
+          "options": {
+            "A": "the minority carrier mobility",
+            "B": "the minority carrier recombination lifetime",
+            "C": "the majority carrier concentration",
+            "D": "the excess minority carrier concentration"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electronic Devices",
+          "topic": "Generation and Recombination"
+        },
+        {
+          "number": 10,
+          "type": "NUMERIC",
+          "text": "At T = 300 K, the hole mobility of a semiconductor $\\mu_p = 500\\ \\text{cm}^2/\\text{V-s}$ and $\\frac{kT}{q} = 26\\ \\text{mV}$. The hole diffusion constant $D_p$ in $\\text{cm}^2/\\text{s}$ is ______",
+          "answer": "12.9,13.1",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "Carrier Transport"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "The desirable characteristics of a transconductance amplifier are",
+          "options": {
+            "A": "high input resistance and high output resistance",
+            "B": "high input resistance and low output resistance",
+            "C": "low input resistance and high output resistance",
+            "D": "low input resistance and low output resistance"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog Circuits",
+          "topic": "Amplifiers"
+        },
+        {
+          "number": 12,
+          "type": "NUMERIC",
+          "text": "In the circuit shown, the PNP transistor has $|V_{BE}| = 0.7\\ \\text{V}$ and $\\beta = 50$. Assume that $R_B = 100\\ k\\Omega$. For $V_0$ to be 5 V, the value of $R_C$ (in $k\\Omega$) is ______",
+          "image": "q12.png",
+          "answer": "1.04,1.12",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "BJT Biasing"
+        },
+        {
+          "number": 13,
+          "type": "NUMERIC",
+          "text": "The figure shows a half-wave rectifier. The diode D is ideal. The average steady-state current (in Amperes) through the diode is approximately ______.",
+          "image": "q13.png",
+          "answer": "0.08,0.12",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Rectifiers"
+        },
+        {
+          "number": 14,
+          "type": "NUMERIC",
+          "text": "An analog voltage in the range 0 to 8 V is divided in 16 equal intervals for conversion to 4-bit digital output. The maximum quantization error (in V) is ______",
+          "answer": "0.24,0.26",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Digital Circuits",
+          "topic": "Data Converters"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "The circuit shown in the figure is a",
+          "image": "q15.png",
+          "options": {
+            "A": "Toggle Flip Flop",
+            "B": "JK Flip Flop",
+            "C": "SR Latch",
+            "D": "Master-Slave D Flip Flop"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "Latches and Flip-Flops"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the multiplexer based logic circuit shown in the figure.\n\nWhich one of the following Boolean functions is realized by the circuit?",
+          "image": "q16.png",
+          "options": {
+            "A": "$F = W\\overline{S_1}\\,\\overline{S_2}$",
+            "B": "$F = WS_1 + WS_2 + S_1S_2$",
+            "C": "$F = \\overline{W} + S_1 + S_2$",
+            "D": "$F = W \\oplus S_1 \\oplus S_2$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "Multiplexers"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $x(t) = \\cos(10\\pi t) + \\cos(30\\pi t)$ be sampled at 20 Hz and reconstructed using an ideal low-pass filter with cut-off frequency of 20 Hz. The frequency/frequencies present in the reconstructed signal is/are",
+          "options": {
+            "A": "5 Hz and 15 Hz only",
+            "B": "10 Hz and 15 Hz only",
+            "C": "5 Hz, 10 Hz and 15 Hz only",
+            "D": "5 Hz only"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Sampling"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "For an all-pass system $H(z) = \\frac{(z^{-1} - b)}{(1 - az^{-1})}$, where $\\left|H(e^{-j\\omega})\\right| = 1$, for all $\\omega$.\nIf $\\text{Re}(a) \\ne 0$, $\\text{Im}(a) \\ne 0$, then $b$ equals",
+          "options": {
+            "A": "$a$",
+            "B": "$a^*$",
+            "C": "$1/a^*$",
+            "D": "$1/a$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Z-Transform"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "A modulated signal is $y(t) = m(t)\\cos(40000\\pi t)$, where the baseband signal $m(t)$ has frequency components less than 5 kHz only. The minimum required rate (in kHz) at which $y(t)$ should be sampled to recover $m(t)$ is ______.",
+          "answer": "9.5,10.5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Sampling"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following block diagram in the figure.\n\nThe transfer function $\\frac{C(s)}{R(s)}$ is",
+          "image": "q20.png",
+          "options": {
+            "A": "$\\frac{G_1G_2}{1 + G_1G_2}$",
+            "B": "$G_1G_2 + G_1 + 1$",
+            "C": "$G_1G_2 + G_2 + 1$",
+            "D": "$\\frac{G_1}{1 + G_1G_2}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Block Diagrams"
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "The input $-3e^{2t}u(t)$, where $u(t)$ is the unit step function, is applied to a system with transfer function $\\frac{s-2}{s+3}$. If the initial value of the output is $-2$, then the value of the output at steady state is ______.",
+          "answer": "-0.01,0.01",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Time Response"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "The phase response of a passband waveform at the receiver is given by\n$$\\varphi(f) = -2\\pi\\alpha(f - f_c) - 2\\pi\\beta f_c$$\nwhere $f_c$ is the centre frequency, and $\\alpha$ and $\\beta$ are positive constants. The actual signal propagation delay from the transmitter to receiver is",
+          "options": {
+            "A": "$\\frac{\\alpha - \\beta}{\\alpha + \\beta}$",
+            "B": "$\\frac{\\alpha\\beta}{\\alpha + \\beta}$",
+            "C": "$\\alpha$",
+            "D": "$\\beta$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Communications",
+          "topic": "Phase and Group Delay"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider an FM signal $f(t) = \\cos[2\\pi f_c t + \\beta_1 \\sin 2\\pi f_1 t + \\beta_2 \\sin 2\\pi f_2 t]$. The maximum deviation of the instantaneous frequency from the carrier frequency $f_c$ is",
+          "options": {
+            "A": "$\\beta_1 f_1 + \\beta_2 f_2$",
+            "B": "$\\beta_1 f_2 + \\beta_2 f_1$",
+            "C": "$\\beta_1 + \\beta_2$",
+            "D": "$f_1 + f_2$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Communications",
+          "topic": "Angle Modulation"
+        },
+        {
+          "number": 24,
+          "type": "NUMERIC",
+          "text": "Consider an air filled rectangular waveguide with a cross-section of 5 cm × 3 cm. For this waveguide, the cut-off frequency (in MHz) of $\\text{TE}_{21}$ mode is ______.",
+          "answer": "7750,7850",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Waveguides"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "In the following figure, the transmitter Tx sends a wideband modulated RF signal via a coaxial cable to the receiver Rx. The output impedance $Z_T$ of Tx, the characteristic impedance $Z_0$ of the cable and the input impedance $Z_R$ of Rx are all real.\n\nWhich one of the following statements is TRUE about the distortion of the received signal due to impedance mismatch?",
+          "image": "q25.png",
+          "options": {
+            "A": "The signal gets distorted if $Z_R \\ne Z_0$, irrespective of the value of $Z_T$",
+            "B": "The signal gets distorted if $Z_T \\ne Z_0$, irrespective of the value of $Z_R$",
+            "C": "Signal distortion implies impedance mismatch at both ends: $Z_T \\ne Z_0$ and $Z_R \\ne Z_0$",
+            "D": "Impedance mismatches do NOT result in signal distortion but reduce power transfer efficiency"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetics",
+          "topic": "Transmission Lines"
+        },
+        {
+          "number": 26,
+          "type": "NUMERIC",
+          "text": "The maximum value of $f(x) = 2x^3 - 9x^2 + 12x - 3$ in the interval $0 \\le x \\le 3$ is ______.",
+          "answer": "5.9,6.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following statements is NOT true for a square matrix $A$?",
+          "options": {
+            "A": "If $A$ is upper triangular, the eigenvalues of $A$ are the diagonal elements of it",
+            "B": "If $A$ is real symmetric, the eigenvalues of $A$ are always real and positive",
+            "C": "If $A$ is real, the eigenvalues of $A$ and $A^T$ are always the same",
+            "D": "If all the principal minors of $A$ are positive, all the eigenvalues of $A$ are also positive"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 28,
+          "type": "NUMERIC",
+          "text": "A fair coin is tossed repeatedly till both head and tail appear at least once. The average number of tosses required is ______.",
+          "answer": "2.9,3.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 29,
+          "type": "NUMERIC",
+          "text": "Let $X_1$, $X_2$, and $X_3$ be independent and identically distributed random variables with the uniform distribution on [0, 1]. The probability $P\\{X_1 + X_2 \\le X_3\\}$ is ______.",
+          "answer": "0.15,0.18",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Random Variables"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the building block called ‘Network N’ shown in the figure.\nLet $C = 100\\ \\mu\\text{F}$ and $R = 10\\ \\text{k}\\Omega$.\n\nTwo such blocks are connected in cascade, as shown in the figure.\n\nThe transfer function $\\frac{V_3(s)}{V_1(s)}$ of the cascaded network is",
+          "image": "q30.png",
+          "options": {
+            "A": "$\\frac{s}{1 + s}$",
+            "B": "$\\frac{s^2}{1 + 3s + s^2}$",
+            "C": "$\\left(\\frac{s}{1 + s}\\right)^2$",
+            "D": "$\\frac{s}{2 + s}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Two-Port Networks",
+          "note": "The picture holds both printed figures: first the block Network N, below it the cascade."
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown in the figure, the value of node voltage $V_2$ is",
+          "image": "q31.png",
+          "options": {
+            "A": "22 + j 2 V",
+            "B": "2 + j 22 V",
+            "C": "22 – j 2 V",
+            "D": "2 – j 22 V"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "AC Circuits"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "In the circuit shown in the figure, the angular frequency $\\omega$ (in rad/s), at which the Norton equivalent impedance as seen from terminals $\\text{b-b}'$ is purely resistive, is ______.",
+          "image": "q32.png",
+          "answer": "1.9,2.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "AC Circuits"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "For the Y-network shown in the figure, the value of $R_1$ (in $\\Omega$) in the equivalent $\\Delta$-network is ______.",
+          "image": "q33.png",
+          "answer": "9,11",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Star-Delta Transformation"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "The donor and accepter impurities in an abrupt junction silicon diode are $1 \\times 10^{16}\\ \\text{cm}^{-3}$ and $5 \\times 10^{18}\\ \\text{cm}^{-3}$, respectively. Assume that the intrinsic carrier concentration in silicon $n_i = 1.5 \\times 10^{10}\\ \\text{cm}^{-3}$ at 300 K, $\\frac{kT}{q} = 26\\ \\text{mV}$ and the permittivity of silicon $\\epsilon_{si} = 1.04 \\times 10^{-12}\\ \\text{F/cm}$. The built-in potential and the depletion width of the diode under thermal equilibrium conditions, respectively, are",
+          "options": {
+            "A": "0.7 V and $1 \\times 10^{-4}$ cm",
+            "B": "0.86 V and $1 \\times 10^{-4}$ cm",
+            "C": "0.7 V and $3.3 \\times 10^{-5}$ cm",
+            "D": "0.86 V and $3.3 \\times 10^{-5}$ cm"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electronic Devices",
+          "topic": "PN Junction",
+          "note": "\"accepter\" is printed so."
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "The slope of the $I_D$ vs. $V_{GS}$ curve of an n-channel MOSFET in linear regime is $10^{-3}\\ \\Omega^{-1}$ at $V_{DS} = 0.1\\ \\text{V}$. For the same device, neglecting channel length modulation, the slope of the $\\sqrt{I_D}$ vs. $V_{GS}$ curve (in $\\sqrt{\\text{A}}/\\text{V}$) under saturation regime is approximately ______.",
+          "answer": "0.06,0.08",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "MOSFET"
+        },
+        {
+          "number": 36,
+          "type": "NUMERIC",
+          "text": "An ideal MOS capacitor has boron doping-concentration of $10^{15}\\ \\text{cm}^{-3}$ in the substrate. When a gate voltage is applied, a depletion region of width 0.5 μm is formed with a surface (channel) potential of 0.2 V. Given that $\\varepsilon_0 = 8.854 \\times 10^{-14}\\ \\text{F/cm}$ and the relative permittivities of silicon and silicon dioxide are 12 and 4, respectively, the peak electric field (in V/μm) in the oxide region is ______.",
+          "answer": "2.3,2.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "MOS Capacitor"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown, the silicon BJT has $\\beta = 50$. Assume $V_{BE} = 0.7\\ \\text{V}$ and $V_{CE(sat)} = 0.2\\ \\text{V}$. Which one of the following statements is correct?",
+          "image": "q37.png",
+          "options": {
+            "A": "For $R_C = 1\\ \\text{k}\\Omega$, the BJT operates in the saturation region",
+            "B": "For $R_C = 3\\ \\text{k}\\Omega$, the BJT operates in the saturation region",
+            "C": "For $R_C = 20\\ \\text{k}\\Omega$, the BJT operates in the cut-off region",
+            "D": "For $R_C = 20\\ \\text{k}\\Omega$, the BJT operates in the linear region"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog Circuits",
+          "topic": "BJT Biasing"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "Assuming that the Op-amp in the circuit shown is ideal, $V_o$ is given by",
+          "image": "q38.png",
+          "options": {
+            "A": "$\\frac{5}{2}V_1 - 3V_2$",
+            "B": "$2V_1 - \\frac{5}{2}V_2$",
+            "C": "$-\\frac{3}{2}V_1 + \\frac{7}{2}V_2$",
+            "D": "$-3V_1 + \\frac{11}{2}V_2$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog Circuits",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "For the MOSFET $M_1$ shown in the figure, assume W/L = 2, $V_{DD} = 2.0\\ \\text{V}$, $\\mu_n C_{ox} = 100\\ \\mu\\text{A/V}^2$ and $V_{TH} = 0.5\\ \\text{V}$. The transistor $M_1$ switches from saturation region to linear region when $V_{in}$ (in Volts) is ______.",
+          "image": "q39.png",
+          "answer": "1.4,1.6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "MOSFET Circuits"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "If WL is the Word Line and BL the Bit Line, an SRAM cell is shown in",
+          "optionImages": {
+            "A": "q40-a.png",
+            "B": "q40-b.png",
+            "C": "q40-c.png",
+            "D": "q40-d.png"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "Semiconductor Memories"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown, $W$ and $Y$ are MSBs of the control inputs. The output $F$ is given by",
+          "image": "q41.png",
+          "options": {
+            "A": "$F = W\\overline{X} + \\overline{W}X + \\overline{Y}\\,\\overline{Z}$",
+            "B": "$F = W\\overline{X} + \\overline{W}X + \\overline{Y}Z$",
+            "C": "$F = W\\overline{X}\\,\\overline{Y} + \\overline{W}X\\overline{Y}$",
+            "D": "$F = (\\overline{W} + \\overline{X})\\overline{Y}\\,\\overline{Z}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "Multiplexers"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "If X and Y are inputs and the Difference (D = X – Y) and the Borrow (B) are the outputs, which one of the following diagrams implements a half-subtractor?",
+          "optionImages": {
+            "A": "q42-a.png",
+            "B": "q42-b.png",
+            "C": "q42-c.png",
+            "D": "q42-d.png"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "Combinational Circuits"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "Let $H_1(z) = (1 - pz^{-1})^{-1}$, $H_2(z) = (1 - qz^{-1})^{-1}$, $H(z) = H_1(z) + r\\,H_2(z)$. The quantities $p$, $q$, $r$ are real numbers. Consider $p = \\frac{1}{2}$, $q = -\\frac{1}{4}$, $|r| < 1$. If the zero of $H(z)$ lies on the unit circle, then $r =$ ______",
+          "answer": "-0.6,-0.4",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Z-Transform"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $h(t)$ denote the impulse response of a causal system with transfer function $\\frac{1}{s+1}$. Consider the following three statements.\n\nS1: The system is stable.\nS2: $\\frac{h(t+1)}{h(t)}$ is independent of $t$ for $t > 0$.\nS3: A non-causal system with the same transfer function is stable.\n\nFor the above system,",
+          "options": {
+            "A": "only S1 and S2 are true",
+            "B": "only S2 and S3 are true",
+            "C": "only S1 and S3 are true",
+            "D": "S1, S2 and S3 are true"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "LTI Systems"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "The z-transform of the sequence $x[n]$ is given by $X(z) = \\frac{1}{(1 - 2z^{-1})^2}$, with the region of convergence $|z| > 2$. Then, $x[2]$ is ______.",
+          "answer": "11.9,12.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Z-Transform"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "The steady state error of the system shown in the figure for a unit step input is ______.",
+          "image": "q46.png",
+          "answer": "0.49,0.51",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Steady-State Error"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "The state equation of a second-order linear system is given by\n$$\\dot{x}(t) = Ax(t), \\quad x(0) = x_0$$\nFor $x_0 = \\begin{bmatrix} 1 \\\\ -1 \\end{bmatrix}$, $x(t) = \\begin{bmatrix} e^{-t} \\\\ -e^{-t} \\end{bmatrix}$ and for $x_0 = \\begin{bmatrix} 0 \\\\ 1 \\end{bmatrix}$, $x(t) = \\begin{bmatrix} e^{-t} - e^{-2t} \\\\ -e^{-t} + 2e^{-2t} \\end{bmatrix}$.\n\nWhen $x_0 = \\begin{bmatrix} 3 \\\\ 5 \\end{bmatrix}$, $x(t)$ is",
+          "options": {
+            "A": "$\\begin{bmatrix} -8e^{-t} + 11e^{-2t} \\\\ 8e^{-t} - 22e^{-2t} \\end{bmatrix}$",
+            "B": "$\\begin{bmatrix} 11e^{-t} - 8e^{-2t} \\\\ -11e^{-t} + 16e^{-2t} \\end{bmatrix}$",
+            "C": "$\\begin{bmatrix} 3e^{-t} - 5e^{-2t} \\\\ -3e^{-t} + 10e^{-2t} \\end{bmatrix}$",
+            "D": "$\\begin{bmatrix} 5e^{-t} - 3e^{-2t} \\\\ -5e^{-t} + 6e^{-2t} \\end{bmatrix}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "State Space Analysis"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "In the root locus plot shown in the figure, the pole/zero marks and the arrows have been removed. Which one of the following transfer functions has this root locus?",
+          "image": "q48.png",
+          "options": {
+            "A": "$\\frac{s+1}{(s+2)(s+4)(s+7)}$",
+            "B": "$\\frac{s+4}{(s+1)(s+2)(s+7)}$",
+            "C": "$\\frac{s+7}{(s+1)(s+2)(s+4)}$",
+            "D": "$\\frac{(s+1)(s+2)}{(s+7)(s+4)}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Root Locus"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $X(t)$ be a wide sense stationary (WSS) random process with power spectral density $S_X(f)$. If $Y(t)$ is the process defined as $Y(t) = X(2t - 1)$, the power spectral density $S_Y(f)$ is",
+          "options": {
+            "A": "$S_Y(f) = \\frac{1}{2} S_X\\left(\\frac{f}{2}\\right) e^{-j\\pi f}$",
+            "B": "$S_Y(f) = \\frac{1}{2} S_X\\left(\\frac{f}{2}\\right) e^{-j\\pi f/2}$",
+            "C": "$S_Y(f) = \\frac{1}{2} S_X\\left(\\frac{f}{2}\\right)$",
+            "D": "$S_Y(f) = \\frac{1}{2} S_X\\left(\\frac{f}{2}\\right) e^{-j2\\pi f}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Communications",
+          "topic": "Random Processes"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "A real band-limited random process $X(t)$ has two-sided power spectral density\n$$S_X(f) = \\begin{cases} 10^{-6}(3000 - |f|)\\ \\text{Watts/Hz} & \\text{for } |f| \\le 3\\ \\text{kHz} \\\\ 0 & \\text{otherwise} \\end{cases}$$\nwhere $f$ is the frequency expressed in Hz. The signal $X(t)$ modulates a carrier $\\cos 16000\\,\\pi t$ and the resultant signal is passed through an ideal band-pass filter of unity gain with centre frequency of 8 kHz and band-width of 2 kHz. The output power (in Watts) is ______.",
+          "answer": "2.4,2.6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Random Processes"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "In a PCM system, the signal $m(t) = \\{\\sin(100\\pi t) + \\cos(100\\pi t)\\}$ V is sampled at the Nyquist rate. The samples are processed by a uniform quantizer with step size 0.75 V. The minimum data rate of the PCM system in bits per second is ______.",
+          "answer": "199,201",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Pulse Code Modulation"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "A binary random variable $X$ takes the value of 1 with probability 1/3. $X$ is input to a cascade of 2 independent identical binary symmetric channels (BSCs) each with crossover probability 1/2. The output of BSCs are the random variables $Y_1$ and $Y_2$ as shown in the figure.\n\nThe value of $H(Y_1) + H(Y_2)$ in bits is ______.",
+          "image": "q52.png",
+          "answer": "1.9,2.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Information Theory"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "Given the vector $A = (\\cos x)(\\sin y)\\hat{a}_x + (\\sin x)(\\cos y)\\hat{a}_y$, where $\\hat{a}_x$, $\\hat{a}_y$ denote unit vectors along $x$, $y$ directions, respectively. The magnitude of curl of $A$ is ______",
+          "answer": "-0.01,0.01",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "A region shown below contains a perfect conducting half-space and air. The surface current $\\vec{K_s}$ on the surface of the perfect conductor is $\\vec{K_s} = \\hat{x}2$ amperes per meter. The tangential $\\vec{H}$ field in the air just above the perfect conductor is",
+          "image": "q54.png",
+          "options": {
+            "A": "$(\\hat{x} + \\hat{z})2$ amperes per meter",
+            "B": "$\\hat{x}2$ amperes per meter",
+            "C": "$-\\hat{z}2$ amperes per meter",
+            "D": "$\\hat{z}2$ amperes per meter"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetics",
+          "topic": "Boundary Conditions"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "Assume that a plane wave in air with an electric field $\\vec{E} = 10\\cos(\\omega t - 3x - \\sqrt{3}z)\\,\\hat{a}_y$ V/m is incident on a non-magnetic dielectric slab of relative permittivity 3 which covers the region $z > 0$. The angle of transmission in the dielectric slab is ______ degrees.",
+          "answer": "29,31",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Plane Waves"
+        }
+      ]
+    }
+  ]
+}

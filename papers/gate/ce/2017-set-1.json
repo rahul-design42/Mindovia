@@ -1,0 +1,941 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ce-2017-set-1",
+  "exam": "GATE",
+  "branch": "CE",
+  "year": 2017,
+  "set": 1,
+  "title": "GATE 2017 Civil Engineering, Set 1",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "CE1-2017.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "Civil Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "The matrix $\\mathbf{P}$ is the inverse of a matrix $\\mathbf{Q}$. If $\\mathbf{I}$ denotes the identity matrix, which one of the following options is correct?",
+          "options": {
+            "A": "$\\mathbf{PQ} = \\mathbf{I}$ but $\\mathbf{QP} \\neq \\mathbf{I}$",
+            "B": "$\\mathbf{QP} = \\mathbf{I}$ but $\\mathbf{PQ} \\neq \\mathbf{I}$",
+            "C": "$\\mathbf{PQ} = \\mathbf{I}$ and $\\mathbf{QP} = \\mathbf{I}$",
+            "D": "$\\mathbf{PQ} - \\mathbf{QP} = \\mathbf{I}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrix Inverse"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The number of parameters in the univariate exponential and Gaussian distributions, respectively, are",
+          "options": {
+            "A": "2 and 2",
+            "B": "1 and 2",
+            "C": "2 and 1",
+            "D": "1 and 1"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability Distributions"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $x$ be a continuous variable defined over the interval $(-\\infty, \\infty)$, and $f(x) = e^{-x - e^{-x}}$.\n\nThe integral $g(x) = \\int f(x)\\, dx$ is equal to",
+          "options": {
+            "A": "$e^{e^{-x}}$",
+            "B": "$e^{-e^{-x}}$",
+            "C": "$e^{-e^{x}}$",
+            "D": "$e^{-x}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Integration"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "An elastic bar of length $L$, uniform cross sectional area $A$, coefficient of thermal expansion $\\alpha$, and Young’s modulus $E$ is fixed at the two ends. The temperature of the bar is increased by $T$, resulting in an axial stress $\\sigma$. Keeping all other parameters unchanged, if the length of the bar is doubled, the axial stress would be",
+          "options": {
+            "A": "$\\sigma$",
+            "B": "$2\\ \\sigma$",
+            "C": "$0.5\\ \\sigma$",
+            "D": "$0.25\\ \\alpha\\ \\sigma$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Thermal Stress"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "A simply supported beam is subjected to a uniformly distributed load. Which one of the following statements is true?",
+          "options": {
+            "A": "Maximum or minimum shear force occurs where the curvature is zero.",
+            "B": "Maximum or minimum bending moment occurs where the shear force is zero.",
+            "C": "Maximum or minimum bending moment occurs where the curvature is zero.",
+            "D": "Maximum bending moment and maximum shear force occur at the same section."
+          },
+          "answer": "A",
+          "alsoAccepted": [
+            "B"
+          ],
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Shear Force and Bending Moment",
+          "note": "Official key: \"A or B\"."
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "According to IS 456 – 2000, which one of the following statements about the depth of neutral axis $x_{\\text{u,bal}}$ for a balanced reinforced concrete section is correct?",
+          "options": {
+            "A": "$x_{\\text{u,bal}}$ depends on the grade of concrete only.",
+            "B": "$x_{\\text{u,bal}}$ depends on the grade of steel only.",
+            "C": "$x_{\\text{u,bal}}$ depends on both the grade of concrete and grade of steel.",
+            "D": "$x_{\\text{u,bal}}$ does not depend on the grade of concrete and grade of steel."
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Limit State Design"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "The figure shows a two-hinged parabolic arch of span $L$ subjected to a uniformly distributed load of intensity $q$ per unit length.\n\nThe maximum bending moment in the arch is equal to",
+          "image": "q7.png",
+          "options": {
+            "A": "$\\frac{qL^2}{8}$",
+            "B": "$\\frac{qL^2}{12}$",
+            "C": "zero",
+            "D": "$\\frac{qL^2}{10}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Arches"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Group I lists the type of gain or loss of strength in soils. Group II lists the property or process responsible for the loss or gain of strength in soils.\n\n$$\\begin{array}{ll} \\underline{\\text{Group I}} & \\underline{\\text{Group II}} \\\\ \\text{P. Regain of strength with time} & \\text{1. Boiling} \\\\ \\begin{array}{l}\\text{Q. Loss of strength due}\\\\\\text{to cyclic loading}\\end{array} & \\text{2. Liquefaction} \\\\ \\begin{array}{l}\\text{R. Loss of strength due}\\\\\\text{to upward seepage}\\end{array} & \\text{3. Thixotropy} \\\\ \\text{S. Loss of strength due to remolding} & \\text{4. Sensitivity} \\end{array}$$\n\nThe correct match between Group I and Group II is",
+          "options": {
+            "A": "P-4, Q-1, R-2, S-3",
+            "B": "P-3, Q-1, R-2, S-4",
+            "C": "P-3, Q-2, R-1, S-4",
+            "D": "P-4, Q-2, R-1, S-3"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Strength of Soils"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "A soil sample is subjected to a hydrostatic pressure, $\\sigma$. The Mohr circle for any point in the soil sample would be",
+          "options": {
+            "A": "a circle of radius $\\sigma$ and center at the origin",
+            "B": "a circle of radius $\\sigma$ and center at a distance $\\sigma$ from the origin",
+            "C": "a point at a distance $\\sigma$ from the origin",
+            "D": "a circle of diameter $\\sigma$ and center at the origin"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Mohr Circle"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "A strip footing is resting on the ground surface of a pure clay bed having an undrained cohesion $c_u$. The ultimate bearing capacity of the footing is equal to",
+          "options": {
+            "A": "$2\\pi\\ c_u$",
+            "B": "$\\pi\\ c_u$",
+            "C": "$(\\pi+1)\\ c_u$",
+            "D": "$(\\pi+2)\\ c_u$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Bearing Capacity"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "A uniformly distributed line load of 500 kN/m is acting on the ground surface. Based on Boussinesq’s theory, the ratio of vertical stress at a depth 2 m to that at 4 m, right below the line of loading, is",
+          "options": {
+            "A": "0.25",
+            "B": "0.5",
+            "C": "2.0",
+            "D": "4.0"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Stress Distribution in Soils"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "For a steady incompressible laminar flow between two infinite parallel stationary plates, the shear stress variation is",
+          "options": {
+            "A": "linear with zero value at the plates",
+            "B": "linear with zero value at the center",
+            "C": "quadratic with zero value at the plates",
+            "D": "quadratic with zero value at the center"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Laminar Flow"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "The reaction rate involving reactants $A$ and $B$ is given by $-k[A]^{\\alpha}[B]^{\\beta}$. Which one of the following statements is valid for the reaction to be a first-order reaction?",
+          "options": {
+            "A": "$\\alpha = 0$ and $\\beta = 0$",
+            "B": "$\\alpha = 1$ and $\\beta = 0$",
+            "C": "$\\alpha = 1$ and $\\beta = 1$",
+            "D": "$\\alpha = 1$ and $\\beta = 2$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Reaction Kinetics"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "The wastewater from a city, containing a high concentration of biodegradable organics, is being steadily discharged into a flowing river at a location S. If the rate of aeration of the river water is lower than the rate of degradation of the organics, then the dissolved oxygen of the river water",
+          "options": {
+            "A": "is lowest at the location S.",
+            "B": "is lowest at a point upstream of the location S.",
+            "C": "remains constant all along the length of the river.",
+            "D": "is lowest at a point downstream of the location S."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Dissolved Oxygen Sag"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following is NOT present in the acid rain?",
+          "options": {
+            "A": "$\\text{HNO}_3$",
+            "B": "$\\text{H}_2\\text{SO}_4$",
+            "C": "$\\text{H}_2\\text{CO}_3$",
+            "D": "$\\text{CH}_3\\text{COOH}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Acid Rain"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "A super-elevation $e$ is provided on a circular horizontal curve such that a vehicle can be stopped on the curve without sliding. Assuming a design speed $v$ and maximum coefficient of side friction $f_{max}$, which one of the following criteria should be satisfied?",
+          "options": {
+            "A": "$e \\leq f_{max}$",
+            "B": "$e > f_{max}$",
+            "C": "no limit on $e$ can be set",
+            "D": "$e = \\frac{1-(f_{max})^2}{f_{max}}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Superelevation"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "A runway is being constructed in a new airport as per the International Civil Aviation Organization (ICAO) recommendations. The elevation and the airport reference temperature of this airport are 535 m above the mean sea level and $22.65^\\circ\\text{C}$, respectively. Consider the effective gradient of runway as 1%. The length of runway required for a design-aircraft under the standard conditions is 2000 m. Within the framework of applying sequential corrections as per the ICAO recommendations, the length of runway corrected for the temperature is",
+          "options": {
+            "A": "2223 m",
+            "B": "2250 m",
+            "C": "2500 m",
+            "D": "2750 m"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Runway Length"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "The accuracy of an Electronic Distance Measuring Instrument (EDMI) is specified as $\\pm (a\\ \\text{mm} + b\\ \\text{ppm})$. Which one of the following statements is correct?",
+          "options": {
+            "A": "Both $a$ and $b$ remain constant, irrespective of the distance being measured.",
+            "B": "$a$ remains constant and $b$ varies in proportion to the distance being measured.",
+            "C": "$a$ varies in proportion to the distance being measured and $b$ remains constant.",
+            "D": "Both $a$ and $b$ vary in proportion to the distance being measured."
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geomatics Engineering",
+          "topic": "Electronic Distance Measurement"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "The number of spectral bands in the Enhanced Thematic Mapper sensor on the remote sensing satellite Landsat-7 is",
+          "options": {
+            "A": "64",
+            "B": "10",
+            "C": "8",
+            "D": "15"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geomatics Engineering",
+          "topic": "Remote Sensing"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "Consider the following partial differential equation:\n\n$$3\\frac{\\partial^2 \\phi}{\\partial x^2} + B\\frac{\\partial^2 \\phi}{\\partial x \\partial y} + 3\\frac{\\partial^2 \\phi}{\\partial y^2} + 4\\phi = 0$$\n\nFor this equation to be classified as parabolic, the value of $B^2$ must be ______",
+          "answer": "35.9,36.1",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Partial Differential Equations"
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "$\\lim_{x \\to 0} \\left( \\frac{\\tan x}{x^2 - x} \\right)$ is equal to ______",
+          "answer": "-1.1,-0.9",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Limits"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "A 3 m thick clay layer is subjected to an initial uniform pore pressure of 145 kPa as shown in the figure.\n\nFor the given ground conditions, the time (in days, rounded to the nearest integer) required for 90% consolidation would be ______",
+          "image": "q22.png",
+          "answer": "1765,1775",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Consolidation"
+        },
+        {
+          "number": 23,
+          "type": "NUMERIC",
+          "text": "A triangular pipe network is shown in the figure.\n\nThe head loss in each pipe is given by $h_f = rQ^{1.8}$, with the variables expressed in a consistent set of units. The value of $r$ for the pipe $AB$ is 1 and for the pipe $BC$ is 2. If the discharge supplied at the point $A$ (i.e., 100) is equally divided between the pipes $AB$ and $AC$, the value of $r$ (up to two decimal places) for the pipe $AC$ should be ______",
+          "image": "q23.png",
+          "answer": "0.60,0.63",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Pipe Networks"
+        },
+        {
+          "number": 24,
+          "type": "NUMERIC",
+          "text": "The ordinates of a 2-hour unit hydrograph for a catchment are given as\n\n$$\\begin{array}{lccccc} \\text{Time (h)} & 0 & 1 & 2 & 3 & 4 \\\\ \\text{Ordinate (m}^3\\text{/s)} & 0 & 5 & 12 & 25 & 41 \\end{array}$$\n\nThe ordinate (in $\\text{m}^3\\text{/s}$) of a 4-hour unit hydrograph for this catchment at the time of 3 h would be ______",
+          "answer": "15",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Unit Hydrograph"
+        },
+        {
+          "number": 25,
+          "type": "NUMERIC",
+          "text": "Vehicles arriving at an intersection from one of the approach roads follow the Poisson distribution. The mean rate of arrival is 900 vehicles per hour. If a gap is defined as the time difference between two successive vehicle arrivals (with vehicles assumed to be points), the probability (up to four decimal places) that the gap is greater than 8 seconds is ______",
+          "answer": "0.1276,0.1372",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Flow"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "For the function $f(x) = a + bx,\\ 0 \\leq x \\leq 1$, to be a valid probability density function, which one of the following statements is correct?",
+          "options": {
+            "A": "$a = 1,\\ b = 4$",
+            "B": "$a = 0.5,\\ b = 1$",
+            "C": "$a = 0,\\ b = 1$",
+            "D": "$a = 1,\\ b = -1$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability Density Function"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "The solution of the equation $\\frac{dQ}{dt} + Q = 1$ with $Q = 0$ at $t = 0$ is",
+          "options": {
+            "A": "$Q(t) = e^{-t} - 1$",
+            "B": "$Q(t) = 1 + e^{-t}$",
+            "C": "$Q(t) = 1 - e^{t}$",
+            "D": "$Q(t) = 1 - e^{-t}$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the matrix $\\begin{bmatrix} 5 & -1 \\\\ 4 & 1 \\end{bmatrix}$. Which one of the following statements is TRUE for the eigenvalues and eigenvectors of this matrix?",
+          "options": {
+            "A": "Eigenvalue 3 has a multiplicity of 2, and only one independent eigenvector exists.",
+            "B": "Eigenvalue 3 has a multiplicity of 2, and two independent eigenvectors exist.",
+            "C": "Eigenvalue 3 has a multiplicity of 2, and no independent eigenvector exists.",
+            "D": "Eigenvalues are $3$ and $-3$, and two independent eigenvectors exist."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues and Eigenvectors"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "A planar truss tower structure is shown in the figure.\n\nConsider the following statements about the external and internal determinacies of the truss.\n\n(P) Externally Determinate\n(Q) External Static Indeterminacy = 1\n(R) External Static Indeterminacy = 2\n(S) Internally Determinate\n(T) Internal Static Indeterminacy = 1\n(U) Internal Static Indeterminacy = 2\n\nWhich one of the following options is correct?",
+          "image": "q29.png",
+          "options": {
+            "A": "P-False; Q-True; R-False; S-False; T-False; U-True",
+            "B": "P-False; Q-True; R-False; S-False; T-True; U-False",
+            "C": "P-False; Q-False; R-True; S-False; T-False; U-True",
+            "D": "P-True; Q-True; R-False; S-True; T-False; U-True"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Structural Engineering",
+          "topic": "Static Indeterminacy"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "Group I contains three broad classes of irrigation supply canal outlets. Group II presents hydraulic performance attributes.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Group I} & \\text{Group II} \\\\ \\hline \\begin{array}{l}\\text{P. Non-modular}\\\\\\text{outlet}\\end{array} & \\begin{array}{l}\\text{1. Outlet discharge depends on}\\\\\\text{the water levels in both the}\\\\\\text{supply canal as well as the}\\\\\\text{receiving water course}\\end{array} \\\\ \\hline \\begin{array}{l}\\text{Q. Semi-modular}\\\\\\text{outlet}\\end{array} & \\begin{array}{l}\\text{2. Outlet discharge is fixed and is}\\\\\\text{independent of the water levels}\\\\\\text{in both the supply canal as well}\\\\\\text{as the receiving water course}\\end{array} \\\\ \\hline \\text{R. Modular outlet} & \\begin{array}{l}\\text{3. Outlet discharge depends only}\\\\\\text{on the water level in the}\\\\\\text{supply canal}\\end{array} \\\\ \\hline \\end{array}$$\n\nThe correct match of the items in Group I with the items in Group II is",
+          "options": {
+            "A": "P - 1; Q - 2; R - 3",
+            "B": "P - 3; Q - 1; R - 2",
+            "C": "P - 2; Q - 3; R - 1",
+            "D": "P - 1; Q - 3; R - 2"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Water Resources Engineering",
+          "topic": "Canal Outlets"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "A 1 m wide rectangular channel has a bed slope of 0.0016 and the Manning’s roughness coefficient is 0.04. Uniform flow takes place in the channel at a flow depth of 0.5 m. At a particular section, gradually varied flow (GVF) is observed and the flow depth is measured as 0.6 m. The GVF profile at that section is classified as",
+          "options": {
+            "A": "$\\text{S}_1$",
+            "B": "$\\text{S}_2$",
+            "C": "$\\text{M}_1$",
+            "D": "$\\text{M}_2$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Water Resources Engineering",
+          "topic": "Gradually Varied Flow"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "The following observations are made while testing aggregate for its suitability in pavement construction:\n\ni. Mass of oven-dry aggregate in air = 1000 g\nii. Mass of saturated surface-dry aggregate in air = 1025 g\niii. Mass of saturated surface-dry aggregate under water = 625 g\n\nBased on the above observations, the correct statement is",
+          "options": {
+            "A": "bulk specific gravity of aggregate = 2.5 and water absorption = 2.5%",
+            "B": "bulk specific gravity of aggregate = 2.5 and water absorption = 2.4%",
+            "C": "apparent specific gravity of aggregate = 2.5 and water absorption = 2.5%",
+            "D": "apparent specific gravity of aggregate = 2.5 and water absorption = 2.4%"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Transportation Engineering",
+          "topic": "Aggregate Tests"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "The queue length (in number of vehicles) versus time (in seconds) plot for an approach to a signalized intersection with the cycle length of 96 seconds is shown in the figure (not drawn to scale).\n\nAt time $t = 0$, the light has just turned red. The effective green time is 36 seconds, during which vehicles discharge at the saturation flow rate, $s$ (in vph). Vehicles arrive at a uniform rate, $v$ (in vph), throughout the cycle. Which one of the following statements is TRUE?",
+          "image": "q33.png",
+          "options": {
+            "A": "$v = 600$ vph, and for this cycle, the average stopped delay per vehicle = 30 seconds",
+            "B": "$s = 1800$ vph, and for this cycle, the average stopped delay per vehicle = 28.125 seconds",
+            "C": "$v = 600$ vph, and for this cycle, the average stopped delay per vehicle = 45 seconds",
+            "D": "$s = 1200$ vph, and for this cycle, the average stopped delay per vehicle = 28.125 seconds"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Transportation Engineering",
+          "topic": "Signalized Intersections"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "The radius of a horizontal circular curve on a highway is 120 m. The design speed is 60 km/hour, and the design coefficient of lateral friction between the tyre and the road surface is 0.15. The estimated value of superelevation required (if full lateral friction is assumed to develop), and the value of coefficient of friction needed (if no superelevation is provided) will, respectively, be",
+          "options": {
+            "A": "$\\frac{1}{11.6}$ and 0.10",
+            "B": "$\\frac{1}{10.5}$ and 0.37",
+            "C": "$\\frac{1}{11.6}$ and 0.24",
+            "D": "$\\frac{1}{12.9}$ and 0.24"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Transportation Engineering",
+          "topic": "Superelevation"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "The observed bearings of a traverse are given below:\n\n$$\\begin{array}{|c|c|c|c|c|}\\hline \\text{Line} & \\text{Bearing} & & \\text{Line} & \\text{Bearing} \\\\ \\hline \\text{PQ} & 46^\\circ 15' & & \\text{QP} & 226^\\circ 15' \\\\ \\hline \\text{QR} & 108^\\circ 15' & & \\text{RQ} & 286^\\circ 15' \\\\ \\hline \\text{RS} & 201^\\circ 30' & & \\text{SR} & 20^\\circ 30' \\\\ \\hline \\text{ST} & 321^\\circ 45' & & \\text{TS} & 141^\\circ 45' \\\\ \\hline \\end{array}$$\n\nThe station(s) most likely to be affected by the local attraction is/are",
+          "options": {
+            "A": "Only R",
+            "B": "Only S",
+            "C": "R and S",
+            "D": "P and Q"
+          },
+          "answer": null,
+          "cancelled": true,
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Geomatics Engineering",
+          "topic": "Local Attraction",
+          "note": "Official key: \"Mark to all\"."
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "The laboratory tests on a soil sample yields the following results: natural moisture content = 18%, liquid limit = 60%, plastic limit = 25%, percentage of clay sized fraction = 25%.\n\nThe liquidity index and activity (as per the expression proposed by Skempton) of the soil, respectively, are",
+          "options": {
+            "A": "$-0.2$ and 1.4",
+            "B": "0.2 and 1.4",
+            "C": "$-1.2$ and 0.714",
+            "D": "1.2 and 0.714"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Geotechnical Engineering",
+          "topic": "Index Properties of Soils",
+          "note": "Printed \"The laboratory tests on a soil sample yields\" (for \"yield\")."
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "Consider the equation $\\frac{du}{dt} = 3t^2 + 1$ with $u = 0$ at $t = 0$. This is numerically solved by using the forward Euler method with a step size, $\\Delta t = 2$. The absolute error in the solution at the end of the first time step is ______",
+          "answer": "7.95,8.05",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Methods"
+        },
+        {
+          "number": 38,
+          "type": "NUMERIC",
+          "text": "A pre-tensioned rectangular concrete beam 150 mm wide and 300 mm depth is prestressed with three straight tendons, each having a cross-sectional area of 50 $\\text{mm}^2$, to an initial stress of 1200 $\\text{N/mm}^2$. The tendons are located at 100 mm from the soffit of the beam. If the modular ratio is 6, the loss of prestressing force (in kN, up to one decimal place) due to the elastic deformation of concrete only is ______",
+          "answer": "4.5,5.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Prestressed Concrete"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "Consider the stepped bar made with a linear elastic material and subjected to an axial load of 1 kN, as shown in the figure.\n\nSegments 1 and 2 have cross-sectional area of 100 $\\text{mm}^2$ and 60 $\\text{mm}^2$, Young’s modulus of $2 \\times 10^5$ MPa and $3 \\times 10^5$ MPa, and length of 400 mm and 900 mm, respectively. The strain energy (in N-mm, up to one decimal place) in the bar due to the axial load is ______",
+          "image": "q39.png",
+          "answer": "34.9,35.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Strain Energy"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "The value of M in the beam ABC shown in the figure is such that the joint B does not rotate.\n\nThe value of support reaction (in kN) at B should be equal to ______",
+          "image": "q40.png",
+          "answer": "59.0,61.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Indeterminate Beams"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "Consider the beam ABCD shown in the figure.\n\nFor a moving concentrated load of 50 kN on the beam, the magnitude of the maximum bending moment (in kN-m) obtained at the support C will be equal to ______",
+          "image": "q41.png",
+          "answer": "199,201",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Influence Lines"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "Consider two axially loaded columns, namely, 1 and 2, made of a linear elastic material with Young’s modulus $2 \\times 10^5$ MPa, square cross-section with side 10 mm, and length 1 m. For Column 1, one end is fixed and the other end is free. For Column 2, one end is fixed and the other end is pinned. Based on the Euler’s theory, the ratio (up to one decimal place) of the buckling load of Column 2 to the buckling load of Column 1 is ______",
+          "answer": "7.9,8.3",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Buckling of Columns"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "A column is subjected to a load through a bracket as shown in the figure.\n\nThe resultant force (in kN, up to one decimal place) in the bolt 1 is ______",
+          "image": "q43.png",
+          "answer": "5.9,6.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Bolted Connections"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "A particle of mass 2 kg is travelling at a velocity of 1.5 m/s. A force $f(t) = 3t^2$ (in N) is applied to it in the direction of motion for a duration of 2 seconds, where $t$ denotes time in seconds. The velocity (in m/s, up to one decimal place) of the particle immediately after the removal of the force is ______",
+          "answer": "5.4,5.6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Impulse and Momentum"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "The activity details of a project are given below:\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Activity} & \\text{Depends on} & \\text{Duration (in days)} \\\\ \\hline \\text{P} & \\text{--} & 6 \\\\ \\hline \\text{Q} & \\text{P} & 15 \\\\ \\hline \\text{R} & \\text{Q, T} & 12 \\\\ \\hline \\text{S} & \\text{R} & 16 \\\\ \\hline \\text{T} & \\text{P} & 10 \\\\ \\hline \\text{U} & \\text{Q, T} & 14 \\\\ \\hline \\text{V} & \\text{U} & 16 \\\\ \\hline \\end{array}$$\n\nThe estimated minimum time (in days) for the completion of the project will be ______",
+          "answer": "51",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Construction Materials and Management",
+          "topic": "Critical Path Method"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "It is proposed to drive H-piles up to a depth of 7 m at a construction site. The average surface area of the H-pile is 3 $\\text{m}^2$ per meter length. The soil at the site is homogeneous sand, having an effective friction angle of $32^\\circ$. The ground water table (GWT) is at a depth of 2 m below the ground surface. The unit weights of the soil above and below the GWT are 16 $\\text{kN/m}^3$ and 19 $\\text{kN/m}^3$, respectively. Assume the earth pressure coefficient, $K = 1.0$, and the angle of wall friction, $\\delta = 23^\\circ$. The total axial frictional resistance (in kN, up to one decimal place) mobilized on the pile against the driving is ______",
+          "answer": "385,392",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Pile Foundations"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "The infinite sand slope shown in the figure is on the verge of sliding failure. The ground water table coincides with the ground surface. Unit weight of water $\\gamma_w = 9.81\\ \\text{kN/m}^3$.\n\nThe value of the effective angle of internal friction (in degrees, up to one decimal place) of the sand is ______",
+          "image": "q47.png",
+          "answer": "34.0,34.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Slope Stability"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "A sluice gate used to control the flow in a horizontal channel of unit width is shown in the figure.\n\nIt is observed that the depth of flow is 1.0 m upstream of the gate, while the depth is 0.2 m downstream of the gate. Assuming a smooth flow transition across the sluice gate, i.e., without any energy loss, and the acceleration due to gravity as 10 $\\text{m/s}^2$, the discharge (in $\\text{m}^3\\text{/s}$, up to two decimal places) passing under the sluice gate is ______",
+          "image": "q48.png",
+          "answer": "0.80,0.83",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Sluice Gate Flow"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "Water flows through a $90^\\circ$ bend in a horizontal plane as depicted in the figure.\n\nA pressure of 140 kPa is measured at Section 1-1. The inlet diameter marked at Section 1-1 is $\\frac{27}{\\sqrt{\\pi}}$ cm, while the nozzle diameter marked at Section 2-2 is $\\frac{14}{\\sqrt{\\pi}}$ cm. Assume the following:\n\n(i) Acceleration due to gravity = 10 $\\text{m/s}^2$.\n(ii) Weights of both the bent pipe segment as well as water are negligible.\n(iii) Friction across the bend is negligible.\n\nThe magnitude of the force (in kN, up to two decimal places) that would be required to hold the pipe section is ______",
+          "image": "q49.png",
+          "answer": "2.50,3.75",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Momentum Equation"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "A consolidated undrained ($\\overline{\\text{CU}}$) triaxial compression test is conducted on a normally consolidated clay at a confining pressure of 100 kPa. The deviator stress at failure is 80 kPa, and the pore-water pressure measured at failure is 50 kPa. The effective angle of internal friction (in degrees, up to one decimal place) of the soil is ______",
+          "answer": "25.5,27.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Triaxial Test"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "An effective rainfall of 2-hour duration produced a flood hydrograph peak of 200 $\\text{m}^3\\text{/s}$. The flood hydrograph has a base flow of 20 $\\text{m}^3\\text{/s}$. If the spatial average rainfall in the watershed for the duration of storm is 2 cm and the average loss rate is 0.4 cm/hour, the peak of 2-hour unit hydrograph (in $\\text{m}^3\\text{/s-cm}$, up to one decimal place) is ______",
+          "answer": "149.0,151.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Unit Hydrograph"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "The equivalent sound power level (in dB) of the four sources with the noise levels of 60 dB, 69 dB, 70 dB and 79 dB is ______",
+          "answer": "79,81",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Noise Pollution"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "The spherical grit particles, having a radius of 0.01 mm and specific gravity of 3.0, need to be separated in a settling chamber. It is given that\n\n• $g = 9.81\\ \\text{m/s}^2$\n• the density of the liquid in the settling chamber = 1000 $\\text{kg/m}^3$\n• the kinematic viscosity of the liquid in the settling chamber = $10^{-6}\\ \\text{m}^2\\text{/s}$\n\nAssuming laminar conditions, the settling velocity (in mm/s, up to one decimal place) is ______",
+          "answer": "0.3,0.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Settling Velocity"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "Two wastewater streams A and B, having an identical ultimate BOD are getting mixed to form the stream C. The temperature of the stream A is $20^\\circ\\text{C}$ and the temperature of the stream C is $10^\\circ\\text{C}$. It is given that\n\n• the 5-day BOD of the stream A measured at $20^\\circ\\text{C}$ = 50 mg/l\n• BOD rate constant (base 10) at $20^\\circ\\text{C}$ = 0.115 per day\n• temperature coefficient = 1.135\n\nThe 5-day BOD (in mg/l, up to one decimal place) of the stream C, calculated at $10^\\circ\\text{C}$, is ______",
+          "answer": "20.0,22.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Biochemical Oxygen Demand"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "The wastewater having an organic concentration of 54 mg/l is flowing at a steady rate of 0.8 $\\text{m}^3\\text{/day}$ through a detention tank of dimensions 2 m $\\times$ 4 m $\\times$ 2 m. If the contents of the tank are well mixed and the decay constant is 0.1 per day, the outlet concentration (in mg/l, up to one decimal place) is ______",
+          "answer": "17.9,18.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Reactors"
+        }
+      ]
+    },
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 56,
+          "type": "SINGLE_CORRECT",
+          "text": "The bacteria in milk are destroyed when it ______ heated to 80 degree Celsius.",
+          "options": {
+            "A": "would be",
+            "B": "will be",
+            "C": "is",
+            "D": "was"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Grammar"
+        },
+        {
+          "number": 57,
+          "type": "SINGLE_CORRECT",
+          "text": "______ with someone else’s email account is now a very serious offence.",
+          "options": {
+            "A": "Involving",
+            "B": "Assisting",
+            "C": "Tampering",
+            "D": "Incubating"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 58,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following sentences:\n\nAll benches are beds. No bed is a bulb. Some bulbs are lamps.\n\nWhich of the following can be inferred?\n\ni. Some beds are lamps.\nii. Some lamps are beds.",
+          "options": {
+            "A": "Only i",
+            "B": "Only ii",
+            "C": "Both i and ii",
+            "D": "Neither i nor ii"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Logical Deduction"
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "If the radius of a right circular cone is increased by 50%, its volume increases by",
+          "options": {
+            "A": "75%",
+            "B": "100%",
+            "C": "125%",
+            "D": "237.5%"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Mensuration"
+        },
+        {
+          "number": 60,
+          "type": "SINGLE_CORRECT",
+          "text": "The following sequence of numbers is arranged in increasing order: $1, x, x, x, y, y, 9, 16, 18$. Given that the mean and median are equal, and are also equal to twice the mode, the value of $y$ is",
+          "options": {
+            "A": "5",
+            "B": "6",
+            "C": "7",
+            "D": "8"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Mean, Median and Mode"
+        },
+        {
+          "number": 61,
+          "type": "SINGLE_CORRECT",
+          "text": "The old concert hall was demolished because of fears that the foundation would be affected by the construction of the new metro line in the area. Modern technology for underground metro construction tried to mitigate the impact of pressurized air pockets created by the excavation of large amounts of soil. But even with these safeguards, it was feared that the soil below the concert hall would not be stable.\n\nFrom this, one can infer that",
+          "options": {
+            "A": "the foundations of old buildings create pressurized air pockets underground, which are difficult to handle during metro construction.",
+            "B": "metro construction has to be done carefully considering its impact on the foundations of existing buildings.",
+            "C": "old buildings in an area form an impossible hurdle to metro construction in that area.",
+            "D": "pressurized air can be used to excavate large amounts of soil from underground areas."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "Students applying for hostel rooms are allotted rooms in order of seniority. Students already staying in a room will move if they get a room in their preferred list. Preferences of lower ranked applicants are ignored during allocation.\n\nGiven the data below, which room will Ajit stay in?\n\n$$\\begin{array}{|l|c|l|l|}\\hline \\text{Names} & \\begin{array}{c}\\text{Student}\\\\\\text{seniority}\\end{array} & \\begin{array}{l}\\text{Current}\\\\\\text{room}\\end{array} & \\begin{array}{l}\\text{Room preference}\\\\\\text{list}\\end{array} \\\\ \\hline \\text{Amar} & 1 & \\text{P} & \\text{R, S, Q} \\\\ \\hline \\text{Akbar} & 2 & \\text{None} & \\text{R, S} \\\\ \\hline \\text{Anthony} & 3 & \\text{Q} & \\text{P} \\\\ \\hline \\text{Ajit} & 4 & \\text{S} & \\text{Q, P, R} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P",
+            "B": "Q",
+            "C": "R",
+            "D": "S"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Logical Reasoning"
+        },
+        {
+          "number": 63,
+          "type": "SINGLE_CORRECT",
+          "text": "The last digit of $(2171)^7 + (2172)^9 + (2173)^{11} + (2174)^{13}$ is",
+          "options": {
+            "A": "2",
+            "B": "4",
+            "C": "6",
+            "D": "8"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Number Systems"
+        },
+        {
+          "number": 64,
+          "type": "SINGLE_CORRECT",
+          "text": "Two machines M1 and M2 are able to execute any of four jobs P, Q, R and S. The machines can perform one job on one object at a time. Jobs P, Q, R and S take 30 minutes, 20 minutes, 60 minutes and 15 minutes each respectively. There are 10 objects each requiring exactly 1 job. Job P is to be performed on 2 objects, Job Q on 3 objects, Job R on 1 object and Job S on 4 objects. What is the minimum time needed to complete all the jobs?",
+          "options": {
+            "A": "2 hours",
+            "B": "2.5 hours",
+            "C": "3 hours",
+            "D": "3.5 hours"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Scheduling"
+        },
+        {
+          "number": 65,
+          "type": "SINGLE_CORRECT",
+          "text": "The bar graph below shows the output of five carpenters over one month, each of whom made different items of furniture: chairs, tables, and beds.\n\nConsider the following statements.\n\ni. The number of beds made by carpenter C2 is exactly the same as the number of tables made by carpenter C3.\nii. The total number of chairs made by all carpenters is less than the total number of tables.\n\nWhich one of the following is true?",
+          "image": "ga-q65.png",
+          "options": {
+            "A": "Only i",
+            "B": "Only ii",
+            "C": "Both i and ii",
+            "D": "Neither i nor ii"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Data Interpretation"
+        }
+      ]
+    }
+  ]
+}

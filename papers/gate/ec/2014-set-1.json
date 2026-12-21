@@ -1,0 +1,922 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ec-2014-set-1",
+  "exam": "GATE",
+  "branch": "EC",
+  "year": 2014,
+  "set": 1,
+  "title": "GATE 2014 Electronics and Communication Engineering, Set 1",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "EC2014.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most appropriate phrase from the options given below to complete the following sentence.\n\nThe aircraft ______ take off as soon as its flight plan was filed.",
+          "options": {
+            "A": "is allowed to",
+            "B": "will be allowed to",
+            "C": "was allowed to",
+            "D": "has been allowed to"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence completion"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Read the statements:\n\nAll women are entrepreneurs.\nSome women are doctors.\n\nWhich of the following conclusions can be logically inferred from the above statements?",
+          "options": {
+            "A": "All women are doctors",
+            "B": "All doctors are entrepreneurs",
+            "C": "All entrepreneurs are women",
+            "D": "Some entrepreneurs are doctors"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Syllogisms"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most appropriate word from the options given below to complete the following sentence.\n\nMany ancient cultures attributed disease to supernatural causes. However, modern science has largely helped ______ such notions.",
+          "options": {
+            "A": "impel",
+            "B": "dispel",
+            "C": "propel",
+            "D": "repel"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence completion"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "The statistics of runs scored in a series by four batsmen are provided in the following table. Who is the most $\\underline{\\text{consistent}}$ batsman of these four?\n$$\\begin{array}{|c|c|c|}\\hline \\text{Batsman} & \\text{Average} & \\text{Standard deviation} \\\\ \\hline \\text{K} & 31.2 & 5.21 \\\\ \\hline \\text{L} & 46.0 & 6.35 \\\\ \\hline \\text{M} & 54.4 & 6.22 \\\\ \\hline \\text{N} & 17.9 & 5.90 \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "K",
+            "B": "L",
+            "C": "M",
+            "D": "N"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Statistics"
+        },
+        {
+          "number": 5,
+          "type": "NUMERIC",
+          "text": "What is the next number in the series?\n\n12  35  81  173  357  ______",
+          "answer": "725",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "General Aptitude",
+          "topic": "Number series"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Find the odd one from the following group:\n\nW,E,K,O    I,Q,W,A    F,N,T,X    N,V,B,D",
+          "options": {
+            "A": "W,E,K,O",
+            "B": "I,Q,W,A",
+            "C": "F,N,T,X",
+            "D": "N,V,B,D"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Odd one out"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "For submitting tax returns, all resident males with annual income below Rs 10 lakh should fill up Form P and all resident females with income below Rs 8 lakh should fill up Form Q. All people with incomes above Rs 10 lakh should fill up Form R, except non residents with income above Rs 15 lakhs, who should fill up Form S. All others should fill Form T. An example of a person who should fill Form T is",
+          "options": {
+            "A": "a resident male with annual income Rs 9 lakh",
+            "B": "a resident female with annual income Rs 9 lakh",
+            "C": "a non-resident male with annual income Rs 16 lakh",
+            "D": "a non-resident female with annual income Rs 16 lakh"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical reasoning"
+        },
+        {
+          "number": 8,
+          "type": "NUMERIC",
+          "text": "A train that is 280 metres long, travelling at a uniform speed, crosses a platform in 60 seconds and passes a man standing on the platform in 20 seconds. What is the length of the platform in metres?",
+          "answer": "560",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "General Aptitude",
+          "topic": "Speed and distance"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "The exports and imports (in crores of Rs.) of a country from 2000 to 2007 are given in the following bar chart. If the trade deficit is defined as excess of imports over exports, in which year is the trade deficit 1/5th of the exports?",
+          "image": "ga-q9.png",
+          "options": {
+            "A": "2005",
+            "B": "2004",
+            "C": "2007",
+            "D": "2006"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Data interpretation"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "You are given three coins: one has heads on both faces, the second has tails on both faces, and the third has a head on one face and a tail on the other. You choose a coin at random and toss it, and it comes up heads. The probability that the other face is tails is",
+          "options": {
+            "A": "1/4",
+            "B": "1/3",
+            "C": "1/2",
+            "D": "2/3"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        }
+      ]
+    },
+    {
+      "title": "Electronics and Communication Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "For matrices of same dimension $M$, $N$ and scalar $c$, which one of these properties DOES NOT ALWAYS hold?",
+          "options": {
+            "A": "$(M^T)^T = M$",
+            "B": "$(cM)^T = c(M)^T$",
+            "C": "$(M+N)^T = M^T + N^T$",
+            "D": "$MN = NM$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrices"
+        },
+        {
+          "number": 2,
+          "type": "NUMERIC",
+          "text": "In a housing society, half of the families have a single child per family, while the remaining half have two children per family. The probability that a child picked at random, has a sibling is ______",
+          "answer": "0.65,0.68",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "$C$ is a closed path in the $z$-plane given by $|z| = 3$. The value of the integral $\\oint_C \\left(\\frac{z^2 - z + 4j}{z + 2j}\\right) dz$ is",
+          "options": {
+            "A": "$-4\\pi(1 + j2)$",
+            "B": "$4\\pi(3 - j2)$",
+            "C": "$-4\\pi(3 + j2)$",
+            "D": "$4\\pi(1 - j2)$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Integration"
+        },
+        {
+          "number": 4,
+          "type": "NUMERIC",
+          "text": "A real $(4 \\times 4)$ matrix $A$ satisfies the equation $A^2 = I$, where $I$ is the $(4 \\times 4)$ identity matrix. The positive eigen value of $A$ is ______.",
+          "answer": "0.99,1.01",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 5,
+          "type": "NUMERIC",
+          "text": "Let $X_1$, $X_2$, and $X_3$ be independent and identically distributed random variables with the uniform distribution on $[0, 1]$. The probability $P\\{X_1 \\text{ is the largest}\\}$ is ______",
+          "answer": "0.32,0.34",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "For maximum power transfer between two cascaded sections of an electrical network, the relationship between the output impedance $Z_1$ of the first section to the input impedance $Z_2$ of the second section is",
+          "options": {
+            "A": "$Z_2 = Z_1$",
+            "B": "$Z_2 = -Z_1$",
+            "C": "$Z_2 = Z_1^*$",
+            "D": "$Z_2 = -Z_1^*$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Maximum Power Transfer"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the configuration shown in the figure which is a portion of a larger electrical network\n\nFor $R = 1\\ \\Omega$ and currents $i_1 = 2\\ \\text{A}, i_4 = -1\\ \\text{A}, i_5 = -4\\ \\text{A}$, which one of the following is TRUE?",
+          "image": "q7.png",
+          "options": {
+            "A": "$i_6 = 5\\ A$",
+            "B": "$i_3 = -4\\ A$",
+            "C": "Data is sufficient to conclude that the supposed currents are impossible",
+            "D": "Data is insufficient to identify the currents $i_2, i_3$, and $i_6$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Kirchhoff Laws"
+        },
+        {
+          "number": 8,
+          "type": "NUMERIC",
+          "text": "When the optical power incident on a photodiode is $10\\ \\mu\\text{W}$ and the responsivity is 0.8 A/W, the photocurrent generated (in $\\mu\\text{A}$) is ______.",
+          "answer": "7.99,8.01",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "Photodiode"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "In the figure, assume that the forward voltage drops of the PN diode $D_1$ and Schottky diode $D_2$ are 0.7 V and 0.3 V, respectively. If ON denotes conducting state of the diode and OFF denotes non-conducting state of the diode, then in the circuit,",
+          "image": "q9.png",
+          "options": {
+            "A": "both $D_1$ and $D_2$ are ON",
+            "B": "$D_1$ is ON and $D_2$ is OFF",
+            "C": "both $D_1$ and $D_2$ are OFF",
+            "D": "$D_1$ is OFF and $D_2$ is ON"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog Circuits",
+          "topic": "Diode Circuits"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "If fixed positive charges are present in the gate oxide of an n-channel enhancement type MOSFET, it will lead to",
+          "options": {
+            "A": "a decrease in the threshold voltage",
+            "B": "channel length modulation",
+            "C": "an increase in substrate leakage current",
+            "D": "an increase in accumulation capacitance"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electronic Devices",
+          "topic": "MOSFET"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "A good current buffer has",
+          "options": {
+            "A": "low input impedance and low output impedance",
+            "B": "low input impedance and high output impedance",
+            "C": "high input impedance and low output impedance",
+            "D": "high input impedance and high output impedance"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog Circuits",
+          "topic": "Current Buffer"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "In the ac equivalent circuit shown in the figure, if $i_{in}$ is the input current and $R_F$ is very large, the type of feedback is",
+          "image": "q12.png",
+          "options": {
+            "A": "voltage-voltage feedback",
+            "B": "voltage-current feedback",
+            "C": "current-voltage feedback",
+            "D": "current-current feedback"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog Circuits",
+          "topic": "Feedback Amplifiers"
+        },
+        {
+          "number": 13,
+          "type": "NUMERIC",
+          "text": "In the low-pass filter shown in the figure, for a cut-off frequency of 5 kHz, the value of $R_2$ (in $\\text{k}\\Omega$) is ______.",
+          "image": "q13.png",
+          "answer": "3.1,3.26",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Active Filters"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "In the following circuit employing pass transistor logic, all NMOS transistors are identical with a threshold voltage of 1 V. Ignoring the body-effect, the output voltages at P, Q and R are,",
+          "image": "q14.png",
+          "options": {
+            "A": "4 V, 3 V, 2 V",
+            "B": "5 V, 5 V, 5 V",
+            "C": "4 V, 4 V, 4 V",
+            "D": "5 V, 4 V, 3 V"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "Pass Transistor Logic"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "The Boolean expression $(X + Y)(X + \\overline{Y}) + \\overline{(X\\,\\overline{Y}) + \\overline{X}}$ simplifies to",
+          "options": {
+            "A": "$X$",
+            "B": "$Y$",
+            "C": "$XY$",
+            "D": "$X+Y$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "Boolean Algebra"
+        },
+        {
+          "number": 16,
+          "type": "NUMERIC",
+          "text": "Five JK flip-flops are cascaded to form the circuit shown in Figure. Clock pulses at a frequency of 1 MHz are applied as shown. The frequency (in kHz) of the waveform at Q3 is ______.",
+          "image": "q16.png",
+          "answer": "62.4,62.6",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Digital Circuits",
+          "topic": "Counters"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "A discrete-time signal $x[n] = \\sin(\\pi^2 n), n$ being an integer, is",
+          "options": {
+            "A": "periodic with period $\\pi$.",
+            "B": "periodic with period $\\pi^2$.",
+            "C": "periodic with period $\\pi/2$.",
+            "D": "not periodic."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Discrete-Time Signals"
+        },
+        {
+          "number": 18,
+          "type": "NUMERIC",
+          "text": "Consider two real valued signals, $x(t)$ band-limited to $[-500\\ \\text{Hz},\\ 500\\ \\text{Hz}]$ and $y(t)$ band-limited to $[-1\\ \\text{kHz},\\ 1\\ \\text{kHz}]$. For $z(t) = x(t) \\cdot y(t)$, the Nyquist sampling frequency (in kHz) is ______.",
+          "answer": "2.99,3.01",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Sampling"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "A continuous, linear time-invariant filter has an impulse response $h(t)$ described by\n$$h(t) = \\begin{cases} 3 & \\text{for } 0 \\leq t \\leq 3 \\\\ 0 & \\text{otherwise} \\end{cases}$$\n\nWhen a constant input of value 5 is applied to this filter, the steady state output is ______.",
+          "answer": "44,46",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "LTI Systems"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "The forward path transfer function of a unity negative feedback system is given by\n$$G(s) = \\frac{K}{(s + 2)(s - 1)}$$\n\nThe value of $K$ which will place both the poles of the closed-loop system at the same location, is ______.",
+          "answer": "2.24,2.26",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Closed-Loop Poles"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the feedback system shown in the figure. The Nyquist plot of $G(s)$ is also shown. Which one of the following conclusions is correct?",
+          "image": "q21.png",
+          "options": {
+            "A": "$G(s)$ is an all-pass filter",
+            "B": "$G(s)$ is a strictly proper transfer function",
+            "C": "$G(s)$ is a stable and minimum-phase transfer function",
+            "D": "The closed-loop system is unstable for sufficiently large and positive $k$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Nyquist Plot",
+          "note": "In the printed Nyquist plot the closing bracket of the axis label \"Re G(jω)\" is cut off."
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "In a code-division multiple access (CDMA) system with $N$ = 8 chips, the maximum number of users who can be assigned mutually orthogonal signature sequences is ______",
+          "answer": "7.99,8.01",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "CDMA"
+        },
+        {
+          "number": 23,
+          "type": "NUMERIC",
+          "text": "The capacity of a Binary Symmetric Channel (BSC) with cross-over probability 0.5 is ______",
+          "answer": "-0.01,0.01",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Channel Capacity"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "A two-port network has scattering parameters given by $[S] = \\begin{bmatrix} s_{11} & s_{12} \\\\ s_{21} & s_{22} \\end{bmatrix}$. If the port-2 of the two-port is short circuited, the $s_{11}$ parameter for the resultant one-port network is",
+          "options": {
+            "A": "$\\frac{s_{11} - s_{11}s_{22} + s_{12}s_{21}}{1 + s_{22}}$",
+            "B": "$\\frac{s_{11} + s_{11}s_{22} - s_{12}s_{21}}{1 + s_{22}}$",
+            "C": "$\\frac{s_{11} + s_{11}s_{22} + s_{12}s_{21}}{1 - s_{22}}$",
+            "D": "$\\frac{s_{11} - s_{11}s_{22} + s_{12}s_{21}}{1 - s_{22}}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetics",
+          "topic": "Scattering Parameters"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "The force on a point charge $+q$ kept at a distance $d$ from the surface of an infinite grounded metal plate in a medium of permittivity $\\epsilon$ is",
+          "options": {
+            "A": "0",
+            "B": "$\\frac{q^2}{16\\pi\\epsilon d^2}$ away from the plate",
+            "C": "$\\frac{q^2}{16\\pi\\epsilon d^2}$ towards the plate",
+            "D": "$\\frac{q^2}{4\\pi\\epsilon d^2}$ towards the plate"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetics",
+          "topic": "Electrostatics"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "The Taylor series expansion of $3 \\sin x + 2 \\cos x$ is",
+          "options": {
+            "A": "$2 + 3x - x^2 - \\frac{x^3}{2} + \\ldots$",
+            "B": "$2 - 3x + x^2 - \\frac{x^3}{2} + \\ldots$",
+            "C": "$2 + 3x + x^2 + \\frac{x^3}{2} + \\ldots$",
+            "D": "$2 - 3x - x^2 + \\frac{x^3}{2} + \\ldots$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Taylor Series"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "For a function $g(t)$, it is given that $\\int_{-\\infty}^{+\\infty} g(t)e^{-j\\omega t}\\,dt = \\omega e^{-2\\omega^2}$ for any real value $\\omega$.\nIf $y(t) = \\int_{-\\infty}^{t} g(\\tau)\\,d\\tau$, then $\\int_{-\\infty}^{+\\infty} y(t)dt$ is",
+          "options": {
+            "A": "0",
+            "B": "$-j$",
+            "C": "$-\\frac{j}{2}$",
+            "D": "$\\frac{j}{2}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Fourier Transform"
+        },
+        {
+          "number": 28,
+          "type": "NUMERIC",
+          "text": "The volume under the surface $z(x,y) = x + y$ and above the triangle in the $x$-$y$ plane defined by $\\{0 \\leq y \\leq x \\text{ and } 0 \\leq x \\leq 12\\}$ is ______.",
+          "answer": "862,866",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Multiple Integrals"
+        },
+        {
+          "number": 29,
+          "type": "NUMERIC",
+          "text": "Consider the matrix\n$$J_6 = \\begin{bmatrix} 0 & 0 & 0 & 0 & 0 & 1 \\\\ 0 & 0 & 0 & 0 & 1 & 0 \\\\ 0 & 0 & 0 & 1 & 0 & 0 \\\\ 0 & 0 & 1 & 0 & 0 & 0 \\\\ 0 & 1 & 0 & 0 & 0 & 0 \\\\ 1 & 0 & 0 & 0 & 0 & 0 \\end{bmatrix}$$\n\nwhich is obtained by reversing the order of the columns of the identity matrix $I_6$.\nLet $P = I_6 + \\alpha J_6$, where $\\alpha$ is a non-negative real number. The value of $\\alpha$ for which $\\det(P) = 0$ is ______.",
+          "answer": "0.99,1.01",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Determinants"
+        },
+        {
+          "number": 30,
+          "type": "NUMERIC",
+          "text": "A Y-network has resistances of $10\\Omega$ each in two of its arms, while the third arm has a resistance of $11\\Omega$. In the equivalent $\\Delta$-network, the lowest value (in $\\Omega$) among the three resistances is ______.",
+          "answer": "29.08,29.10",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Star-Delta Transformation"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "A 230 V rms source supplies power to two loads connected in parallel. The first load draws 10 kW at 0.8 leading power factor and the second one draws 10 kVA at 0.8 lagging power factor. The complex power delivered by the source is",
+          "options": {
+            "A": "$(18 + j\\,1.5)$ kVA",
+            "B": "$(18 - j\\,1.5)$ kVA",
+            "C": "$(20 + j\\,1.5)$ kVA",
+            "D": "$(20 - j\\,1.5)$ kVA"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "AC Power"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "A periodic variable x is shown in the figure as a function of time. The root-mean-square (rms) value of x is ______.",
+          "image": "q32.png",
+          "answer": "0.39,0.42",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "RMS Value"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "In the circuit shown in the figure, the value of capacitor C (in mF) needed to have critically damped response i(t) is ______.",
+          "image": "q33.png",
+          "answer": "9.99,10.01",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "RLC Circuits"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "A BJT is biased in forward active mode. Assume $V_{BE} = 0.7$ V, $kT/q = 25$ mV and reverse saturation current $I_S = 10^{-13}$ A. The transconductance of the BJT (in mA/V) is ______.",
+          "answer": "5.7,5.9",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "BJT Transconductance",
+          "note": "The question asks for mA/V, but the official range 5.7 to 5.9 fits the value in A/V (about 5785 mA/V with the given data). The key is kept as published."
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "The doping concentrations on the p-side and n-side of a silicon diode are $1 \\times 10^{16}\\ \\text{cm}^{-3}$ and $1 \\times 10^{17}\\ \\text{cm}^{-3}$, respectively. A forward bias of 0.3 V is applied to the diode. At T = 300 K, the intrinsic carrier concentration of silicon $n_i = 1.5 \\times 10^{10}\\ \\text{cm}^{-3}$ and $\\frac{kT}{q} = 26$ mV. The electron concentration at the edge of the depletion region on the p-side is",
+          "options": {
+            "A": "$2.3 \\times 10^{9}\\ \\text{cm}^{-3}$",
+            "B": "$1 \\times 10^{16}\\ \\text{cm}^{-3}$",
+            "C": "$1 \\times 10^{17}\\ \\text{cm}^{-3}$",
+            "D": "$2.25 \\times 10^{6}\\ \\text{cm}^{-3}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electronic Devices",
+          "topic": "PN Junction"
+        },
+        {
+          "number": 36,
+          "type": "NUMERIC",
+          "text": "A depletion type N-channel MOSFET is biased in its linear region for use as a voltage controlled resistor. Assume threshold voltage $V_{TH} = -0.5$ V, $V_{GS} = 2.0$ V, $V_{DS} = 5$ V, $W/L = 100$, $C_{ox} = 10^{-8}\\ \\text{F/cm}^2$ and $\\mu_n = 800\\ \\text{cm}^2/\\text{V-s}$. The value of the resistance of the voltage controlled resistor (in $\\Omega$) is ______.",
+          "answer": "499,501",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "MOSFET"
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "In the voltage regulator circuit shown in the figure, the op-amp is ideal. The BJT has $V_{BE} = 0.7$ V and $\\beta = 100$, and the zener voltage is 4.7 V. For a regulated output of 9 V, the value of R (in $\\Omega$) is ______.",
+          "image": "q37.png",
+          "answer": "1092,1094",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Voltage Regulators"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown, the op-amp has finite input impedance, infinite voltage gain and zero input offset voltage. The output voltage $V_{out}$ is",
+          "image": "q38.png",
+          "options": {
+            "A": "$-I_2(R_1 + R_2)$",
+            "B": "$I_2R_2$",
+            "C": "$I_1R_2$",
+            "D": "$-I_1(R_1 + R_2)$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog Circuits",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "For the amplifier shown in the figure, the BJT parameters are $V_{BE} = 0.7$ V, $\\beta = 200$, and thermal voltage $V_T = 25$ mV. The voltage gain ($v_o/v_i$) of the amplifier is ______.",
+          "image": "q39.png",
+          "answer": "-240,-230",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "BJT Amplifiers"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "The output $F$ in the digital logic circuit shown in the figure is",
+          "image": "q40.png",
+          "options": {
+            "A": "$F = \\overline{X}YZ + X\\overline{Y}Z$",
+            "B": "$F = \\overline{X}Y\\overline{Z} + X\\overline{Y}\\,\\overline{Z}$",
+            "C": "$F = \\overline{X}\\,\\overline{Y}Z + XYZ$",
+            "D": "$F = \\overline{X}\\,\\overline{Y}\\,\\overline{Z} + XYZ$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "Logic Gates"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the Boolean function, $F(w,x,y,z) = wy + xy + \\overline{w}xyz + \\overline{w}\\,\\overline{x}y + xz + \\overline{x}\\,\\overline{y}\\,\\overline{z}$. Which one of the following is the complete set of essential prime implicants?",
+          "options": {
+            "A": "$w, y, xz, \\overline{x}\\,\\overline{z}$",
+            "B": "$w, y, xz$",
+            "C": "$y, \\overline{x}\\,\\overline{y}\\,\\overline{z}$",
+            "D": "$y, xz, \\overline{x}\\,\\overline{z}$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "Boolean Minimization"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "The digital logic shown in the figure satisfies the given state diagram when Q1 is connected to input A of the XOR gate.\n\nSuppose the XOR gate is replaced by an XNOR gate. Which one of the following options preserves the state diagram?",
+          "image": "q42.png",
+          "options": {
+            "A": "Input A is connected to $\\overline{Q2}$",
+            "B": "Input A is connected to $Q2$",
+            "C": "Input A is connected to $\\overline{Q1}$ and S is complemented",
+            "D": "Input A is connected to $\\overline{Q1}$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "Sequential Circuits"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $x[n] = \\left(-\\frac{1}{9}\\right)^n u(n) - \\left(-\\frac{1}{3}\\right)^n u(-n - 1)$. The Region of Convergence (ROC) of the $z$-transform of $x[n]$",
+          "options": {
+            "A": "is $|z| > \\frac{1}{9}$.",
+            "B": "is $|z| < \\frac{1}{3}$.",
+            "C": "is $\\frac{1}{3} > |z| > \\frac{1}{9}$.",
+            "D": "does not exist."
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Z-Transform"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "Consider a discrete time periodic signal $x[n] = \\sin\\left(\\frac{\\pi n}{5}\\right)$. Let $a_k$ be the complex Fourier series coefficients of $x[n]$. The coefficients $\\{a_k\\}$ are non-zero when $k = Bm \\pm 1$, where $m$ is any integer. The value of $B$ is ______.",
+          "answer": "9.99,10.01",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Fourier Series"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "A system is described by the following differential equation, where $u(t)$ is the input to the system and $y(t)$ is the output of the system.\n$$\\dot{y}(t) + 5y(t) = u(t)$$\n\nWhen $y(0) = 1$ and $u(t)$ is a unit step function, $y(t)$ is",
+          "options": {
+            "A": "$0.2 + 0.8e^{-5t}$",
+            "B": "$0.2 - 0.2e^{-5t}$",
+            "C": "$0.8 + 0.2e^{-5t}$",
+            "D": "$0.8 - 0.8e^{-5t}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the state space model of a system, as given below\n$$\\begin{bmatrix} \\dot{x}_1 \\\\ \\dot{x}_2 \\\\ \\dot{x}_3 \\end{bmatrix} = \\begin{bmatrix} -1 & 1 & 0 \\\\ 0 & -1 & 0 \\\\ 0 & 0 & -2 \\end{bmatrix} \\begin{bmatrix} x_1 \\\\ x_2 \\\\ x_3 \\end{bmatrix} + \\begin{bmatrix} 0 \\\\ 4 \\\\ 0 \\end{bmatrix} u;\\ \\ y = \\begin{bmatrix} 1 & 1 & 1 \\end{bmatrix} \\begin{bmatrix} x_1 \\\\ x_2 \\\\ x_3 \\end{bmatrix}.$$\n\nThe system is",
+          "options": {
+            "A": "controllable and observable",
+            "B": "uncontrollable and observable",
+            "C": "uncontrollable and unobservable",
+            "D": "controllable and unobservable"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "State Space"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "The phase margin in degrees of $G(s) = \\frac{10}{(s+0.1)(s+1)(s+10)}$ calculated using the asymptotic Bode plot is ______.",
+          "answer": "42,48",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Phase Margin"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "For the following feedback system $G(s) = \\frac{1}{(s+1)(s+2)}$. The 2%-settling time of the step response is required to be less than 2 seconds.\n\nWhich one of the following compensators $C(s)$ achieves this?",
+          "image": "q48.png",
+          "options": {
+            "A": "$3\\left(\\frac{1}{s+5}\\right)$",
+            "B": "$5\\left(\\frac{0.03}{s} + 1\\right)$",
+            "C": "$2(s + 4)$",
+            "D": "$4\\left(\\frac{s+8}{s+3}\\right)$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Compensators"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $X$ be a real-valued random variable with $E[X]$ and $E[X^2]$ denoting the mean values of $X$ and $X^2$, respectively. The relation which always holds true is",
+          "options": {
+            "A": "$(E[X])^2 > E[X^2]$",
+            "B": "$E[X^2] \\geq (E[X])^2$",
+            "C": "$E[X^2] = (E[X])^2$",
+            "D": "$E[X^2] > (E[X])^2$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Communications",
+          "topic": "Random Variables"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a random process $X(t) = \\sqrt{2}\\sin(2\\pi t + \\varphi)$, where the random phase $\\varphi$ is uniformly distributed in the interval $[0, 2\\pi]$. The auto-correlation $E[X(t_1)X(t_2)]$ is",
+          "options": {
+            "A": "$\\cos(2\\pi(t_1 + t_2))$",
+            "B": "$\\sin(2\\pi(t_1 - t_2))$",
+            "C": "$\\sin(2\\pi(t_1 + t_2))$",
+            "D": "$\\cos(2\\pi(t_1 - t_2))$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Communications",
+          "topic": "Random Processes"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "Let $Q(\\sqrt{\\gamma})$ be the BER of a BPSK system over an AWGN channel with two-sided noise power spectral density $N_0/2$. The parameter $\\gamma$ is a function of bit energy and noise power spectral density.\n\nA system with two independent and identical AWGN channels with noise power spectral density $N_0/2$ is shown in the figure. The BPSK demodulator receives the sum of outputs of both the channels.\n\nIf the BER of this system is $Q(b\\sqrt{\\gamma})$, then the value of $b$ is ______.",
+          "image": "q51.png",
+          "answer": "1.4,1.42",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Digital Modulation"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "A fair coin is tossed repeatedly until a 'Head' appears for the first time. Let $L$ be the number of tosses to get this first 'Head'. The entropy $H(L)$ in bits is ______.",
+          "answer": "1.99,2.01",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Entropy"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "In spherical coordinates, let $\\hat{a}_\\theta, \\hat{a}_\\phi$ denote unit vectors along the $\\theta, \\phi$ directions.\n$$\\mathbf{E} = \\frac{100}{r} \\sin\\theta \\cos(\\omega t - \\beta r)\\, \\hat{a}_\\theta\\, V/m$$\nand\n$$\\mathbf{H} = \\frac{0.265}{r} \\sin\\theta \\cos(\\omega t - \\beta r)\\, \\hat{a}_\\phi\\, A/m$$\n\nrepresent the electric and magnetic field components of the EM wave at large distances $r$ from a dipole antenna, in free space. The average power (W) crossing the hemispherical shell located at $r = 1km, 0 \\leq \\theta \\leq \\pi/2$ is ______",
+          "answer": "55.4,55.6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Antennas"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "For a parallel plate transmission line, let $v$ be the speed of propagation and $Z$ be the characteristic impedance. Neglecting fringe effects, a reduction of the spacing between the plates by a factor of two results in",
+          "options": {
+            "A": "halving of $v$ and no change in $Z$",
+            "B": "no changes in $v$ and halving of $Z$",
+            "C": "no change in both $v$ and $Z$",
+            "D": "halving of both $v$ and $Z$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetics",
+          "topic": "Transmission Lines"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "The input impedance of a $\\frac{\\lambda}{8}$ section of a lossless transmission line of characteristic impedance $50\\ \\Omega$ is found to be real when the other end is terminated by a load $Z_L (= R + jX)\\Omega$. If $X$ is $30\\ \\Omega$, the value of $R$ (in $\\Omega$) is ______",
+          "answer": "39,41",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Transmission Lines"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,911 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ec-2018",
+  "exam": "GATE",
+  "branch": "EC",
+  "year": 2018,
+  "set": null,
+  "title": "GATE 2018 Electronics and Communication Engineering",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "EC2018.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "“By giving him the last ______ of the cake, you will ensure lasting ______ in our house today.”\n\nThe words that best fill the blanks in the above sentence are",
+          "options": {
+            "A": "peas, piece",
+            "B": "piece, peace",
+            "C": "peace, piece",
+            "D": "peace, peas"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "“Even though there is a vast scope for its ______, tourism has remained a/an ______ area.”\n\nThe words that best fill the blanks in the above sentence are",
+          "options": {
+            "A": "improvement, neglected",
+            "B": "rejection, approved",
+            "C": "fame, glum",
+            "D": "interest, disinterested"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "If the number 715■423 is divisible by 3 (■ denotes the missing digit in the thousandths place), then the smallest whole number in the place of ■ is ______.",
+          "options": {
+            "A": "0",
+            "B": "2",
+            "C": "5",
+            "D": "6"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Divisibility",
+          "note": "Printed \"thousandths place\"; the thousands place is meant."
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "What is the value of $1 + \\frac{1}{4} + \\frac{1}{16} + \\frac{1}{64} + \\frac{1}{256} + \\cdots$?",
+          "options": {
+            "A": "2",
+            "B": "$\\frac{7}{4}$",
+            "C": "$\\frac{3}{2}$",
+            "D": "$\\frac{4}{3}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Series"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "A 1.5 m tall person is standing at a distance of 3 m from a lamp post. The light from the lamp at the top of the post casts her shadow. The length of the shadow is twice her height. What is the height of the lamp post in meters?",
+          "options": {
+            "A": "1.5",
+            "B": "3",
+            "C": "4.5",
+            "D": "6"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Geometry"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Leila aspires to buy a car worth Rs. 10,00,000 after 5 years. What is the minimum amount in Rupees that she should deposit now in a bank which offers 10% annual rate of interest, if the interest was compounded annually?",
+          "options": {
+            "A": "5,00,000",
+            "B": "6,21,000",
+            "C": "6,66,667",
+            "D": "7,50,000"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Compound Interest"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Two alloys A and B contain gold and copper in the ratios of 2:3 and 3:7 by mass, respectively. Equal masses of alloys A and B are melted to make an alloy C. The ratio of gold to copper in alloy C is ______.",
+          "options": {
+            "A": "5:10",
+            "B": "7:13",
+            "C": "6:11",
+            "D": "9:13"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Ratios"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "The Cricket Board has long recognized John’s potential as a leader of the team. However, his on-field temper has always been a matter of concern for them since his junior days. While this aggression has filled stadia with die-hard fans, it has taken a toll on his own batting. Until recently, it appeared that he found it difficult to convert his aggression into big scores. Over the past three seasons though, that picture of John has been replaced by a cerebral, calculative and successful batsman-captain. After many years, it appears that the team has finally found a complete captain.\n\nWhich of the following statements can be logically inferred from the above paragraph?\n(i) Even as a junior cricketer, John was considered a good captain.\n(ii) Finding a complete captain is a challenge.\n(iii) Fans and the Cricket Board have differing views on what they want in a captain.\n(iv) Over the past three seasons John has accumulated big scores.",
+          "options": {
+            "A": "(i), (ii) and (iii) only",
+            "B": "(iii) and (iv) only",
+            "C": "(ii) and (iv) only",
+            "D": "(i), (ii), (iii) and (iv)"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "A cab was involved in a hit and run accident at night. You are given the following data about the cabs in the city and the accident.\n(i) 85% of cabs in the city are green and the remaining cabs are blue.\n(ii) A witness identified the cab involved in the accident as blue.\n(iii) It is known that a witness can correctly identify the cab colour only 80% of the time.\n\nWhich of the following options is closest to the probability that the accident was caused by a blue cab?",
+          "options": {
+            "A": "12%",
+            "B": "15%",
+            "C": "41%",
+            "D": "80%"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "A coastal region with unparalleled beauty is home to many species of animals. It is dotted with coral reefs and unspoilt white sandy beaches. It has remained inaccessible to tourists due to poor connectivity and lack of accommodation. A company has spotted the opportunity and is planning to develop a luxury resort with helicopter service to the nearest major city airport. Environmentalists are upset that this would lead to the region becoming crowded and polluted like any other major beach resorts.\n\nWhich one of the following statements can be logically inferred from the information given in the above paragraph?",
+          "options": {
+            "A": "The culture and tradition of the local people will be influenced by the tourists.",
+            "B": "The region will become crowded and polluted due to tourism.",
+            "C": "The coral reefs are on the decline and could soon vanish.",
+            "D": "Helicopter connectivity would lead to an increase in tourists coming to the region."
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        }
+      ]
+    },
+    {
+      "title": "Electronics and Communication Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Two identical nMOS transistors $M_1$ and $M_2$ are connected as shown below. The circuit is used as an amplifier with the input connected between G and S terminals and the output taken between D and S terminals. $V_{bias}$ and $V_D$ are so adjusted that both transistors are in saturation. The transconductance of this combination is defined as $g_m = \\frac{\\partial i_D}{\\partial v_{GS}}$ while the output resistance is $r_o = \\frac{\\partial v_{DS}}{\\partial i_D}$, where $i_D$ is the current flowing into the drain of $M_2$. Let $g_{m1}$, $g_{m2}$ be the transconductances and $r_{o1}$, $r_{o2}$ be the output resistances of transistors $M_1$ and $M_2$, respectively.\n\nWhich of the following statements about estimates for $g_m$ and $r_o$ is correct?",
+          "image": "q1.png",
+          "options": {
+            "A": "$g_m \\approx g_{m1}.g_{m2}.r_{o2}$ and $r_o \\approx r_{o1} + r_{o2}$.",
+            "B": "$g_m \\approx g_{m1} + g_{m2}$ and $r_o \\approx r_{o1} + r_{o2}$.",
+            "C": "$g_m \\approx g_{m1}$ and $r_o \\approx r_{o1}.g_{m2}.r_{o2}$.",
+            "D": "$g_m \\approx g_{m1}$ and $r_o \\approx r_{o2}$."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog Circuits",
+          "topic": "Cascode Amplifier"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown below, the op-amp is ideal and Zener voltage of the diode is 2.5 volts. At the input, unit step voltage is applied, i.e. $v_{IN}(t) = u(t)$ volts. Also, at $t = 0$, the voltage across each of the capacitors is zero.\n\nThe time $t$, in milliseconds, at which the output voltage $v_{OUT}$ crosses $-10$ V is",
+          "image": "q2.png",
+          "options": {
+            "A": "2.5",
+            "B": "5",
+            "C": "7.5",
+            "D": "10"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog Circuits",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "A good transimpedance amplifier has",
+          "options": {
+            "A": "low input impedance and high output impedance.",
+            "B": "high input impedance and high output impedance.",
+            "C": "high input impedance and low output impedance.",
+            "D": "low input impedance and low output impedance."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog Circuits",
+          "topic": "Transimpedance Amplifier"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Let the input be $u$ and the output be $y$ of a system, and the other parameters are real constants. Identify which among the following systems is not a linear system:",
+          "options": {
+            "A": "$\\frac{d^3y}{dt^3} + a_1\\frac{d^2y}{dt^2} + a_2\\frac{dy}{dt} + a_3y = b_3u + b_2\\frac{du}{dt} + b_1\\frac{d^2u}{dt^2}$ (with initial rest conditions)",
+            "B": "$y(t) = \\int_0^t e^{\\alpha(t-\\tau)}\\beta u(\\tau)d\\tau$",
+            "C": "$y = au + b,\\quad b \\ne 0$",
+            "D": "$y = au$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Linear Systems"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "The Nyquist stability criterion and the Routh criterion both are powerful analysis tools for determining the stability of feedback controllers. Identify which of the following statements is FALSE:",
+          "options": {
+            "A": "Both the criteria provide information relative to the stable gain range of the system.",
+            "B": "The general shape of the Nyquist plot is readily obtained from the Bode magnitude plot for all minimum-phase systems.",
+            "C": "The Routh criterion is not applicable in the condition of transport lag, which can be readily handled by the Nyquist criterion.",
+            "D": "The closed-loop frequency response for a unity feedback system cannot be obtained from the Nyquist plot."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Nyquist Criterion"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider $p(s) = s^3 + a_2s^2 + a_1s + a_0$ with all real coefficients. It is known that its derivative $p'(s)$ has no real roots. The number of real roots of $p(s)$ is",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "2",
+            "D": "3"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Polynomial Roots"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "In a p-n junction diode at equilibrium, which one of the following statements is NOT TRUE?",
+          "options": {
+            "A": "The hole and electron diffusion current components are in the same direction.",
+            "B": "The hole and electron drift current components are in the same direction.",
+            "C": "On an average, holes and electrons drift in opposite direction.",
+            "D": "On an average, electrons drift and diffuse in the same direction."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electronic Devices",
+          "topic": "PN Junction"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "The logic function $f(X, Y)$ realized by the given circuit is",
+          "image": "q8.png",
+          "options": {
+            "A": "NOR",
+            "B": "AND",
+            "C": "NAND",
+            "D": "XOR"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "CMOS Logic"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "A function $F(A, B, C)$ defined by three Boolean variables $A$, $B$ and $C$ when expressed as sum of products is given by\n\n$$F = \\bar{A} \\cdot \\bar{B} \\cdot \\bar{C} + \\bar{A} \\cdot B \\cdot \\bar{C} + A \\cdot \\bar{B} \\cdot \\bar{C}$$\n\nwhere, $\\bar{A}$, $\\bar{B}$, and $\\bar{C}$ are the complements of the respective variables. The product of sums (POS) form of the function F is",
+          "options": {
+            "A": "$F = (A + B + C) \\cdot (A + \\bar{B} + C) \\cdot (\\bar{A} + B + C)$",
+            "B": "$F = (\\bar{A} + \\bar{B} + \\bar{C}) \\cdot (\\bar{A} + B + \\bar{C}) \\cdot (A + \\bar{B} + \\bar{C})$",
+            "C": "$F = (A + B + \\bar{C}) \\cdot (A + \\bar{B} + \\bar{C}) \\cdot (\\bar{A} + B + \\bar{C}) \\cdot (\\bar{A} + \\bar{B} + C) \\cdot (\\bar{A} + \\bar{B} + \\bar{C})$",
+            "D": "$F = (\\bar{A} + \\bar{B} + C) \\cdot (\\bar{A} + B + C) \\cdot (A + \\bar{B} + C) \\cdot (A + B + \\bar{C}) \\cdot (A + B + C)$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "Boolean Algebra"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "The points $P$, $Q$, and $R$ shown on the Smith chart (normalized impedance chart) in the following figure represent:",
+          "image": "q10.png",
+          "options": {
+            "A": "P: Open Circuit, Q: Short Circuit, R: Matched Load",
+            "B": "P: Open Circuit, Q: Matched Load, R: Short Circuit",
+            "C": "P: Short Circuit, Q: Matched Load, R: Open Circuit",
+            "D": "P: Short Circuit, Q: Open Circuit, R: Matched Load"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetics",
+          "topic": "Smith Chart"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $\\mathbf{M}$ be a real $4 \\times 4$ matrix. Consider the following statements:\nS1: $\\mathbf{M}$ has 4 linearly independent eigenvectors.\nS2: $\\mathbf{M}$ has 4 distinct eigenvalues.\nS3: $\\mathbf{M}$ is non-singular (invertible).\n\nWhich one among the following is TRUE?",
+          "options": {
+            "A": "S1 implies S2",
+            "B": "S1 implies S3",
+            "C": "S2 implies S1",
+            "D": "S3 implies S2"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $f(x, y) = \\frac{ax^2 + by^2}{xy}$, where $a$ and $b$ are constants. If $\\frac{\\partial f}{\\partial x} = \\frac{\\partial f}{\\partial y}$ at $x = 1$ and $y = 2$, then the relation between $a$ and $b$ is",
+          "options": {
+            "A": "$a = \\frac{b}{4}$",
+            "B": "$a = \\frac{b}{2}$",
+            "C": "$a = 2b$",
+            "D": "$a = 4b$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Partial Derivatives"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "A discrete-time all-pass system has two of its poles at $0.25\\angle 0^\\circ$ and $2\\angle 30^\\circ$. Which one of the following statements about the system is TRUE?",
+          "options": {
+            "A": "It has two more poles at $0.5\\angle 30^\\circ$ and $4\\angle 0^\\circ$.",
+            "B": "It is stable only when the impulse response is two-sided.",
+            "C": "It has constant phase response over all frequencies.",
+            "D": "It has constant phase response over the entire $z$-plane."
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "All-Pass System"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $x(t)$ be a periodic function with period $T = 10$. The Fourier series coefficients for this series are denoted by $a_k$, that is\n\n$$x(t) = \\sum_{k=-\\infty}^{\\infty} a_k\\, e^{jk\\frac{2\\pi}{T}t}$$\n\nThe same function $x(t)$ can also be considered as a periodic function with period $T' = 40$. Let $b_k$ be the Fourier series coefficients when period is taken as $T'$. If $\\sum_{k=-\\infty}^{\\infty}|a_k| = 16$, then $\\sum_{k=-\\infty}^{\\infty}|b_k|$ is equal to",
+          "options": {
+            "A": "256",
+            "B": "64",
+            "C": "16",
+            "D": "4"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Fourier Series"
+        },
+        {
+          "number": 15,
+          "type": "NUMERIC",
+          "text": "Consider the following amplitude modulated signal:\n\n$$s(t) = \\cos(2000\\,\\pi t) + 4\\cos(2400\\,\\pi t) + \\cos(2800\\,\\pi t).$$\n\nThe ratio (accurate to three decimal places) of the power of the message signal to the power of the carrier signal is ______.",
+          "answer": "0.12,0.13",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Amplitude Modulation"
+        },
+        {
+          "number": 16,
+          "type": "NUMERIC",
+          "text": "Consider a binary channel code in which each codeword has a fixed length of 5 bits. The Hamming distance between any pair of distinct codewords in this code is at least 2. The maximum number of codewords such a code can contain is ______.",
+          "answer": "16",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Error Control Coding"
+        },
+        {
+          "number": 17,
+          "type": "NUMERIC",
+          "text": "A binary source generates symbols $X \\in \\{-1, 1\\}$ which are transmitted over a noisy channel. The probability of transmitting $X = 1$ is 0.5. Input to the threshold detector is $R = X + N$. The probability density function $f_N(n)$ of the noise $N$ is shown below.\n\nIf the detection threshold is zero, then the probability of error (correct to two decimal places) is ______.",
+          "image": "q17.png",
+          "answer": "0.12,0.14",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Probability of Error"
+        },
+        {
+          "number": 18,
+          "type": "NUMERIC",
+          "text": "A p-n step junction diode with a contact potential of 0.65 V has a depletion width of 1 $\\mu$m at equilibrium. The forward voltage (in volts, correct to two decimal places) at which this width reduces to 0.6 $\\mu$m is ______.",
+          "answer": "0.40,0.43",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "PN Junction"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "A traffic signal cycles from GREEN to YELLOW, YELLOW to RED and RED to GREEN. In each cycle, GREEN is turned on for 70 seconds, YELLOW is turned on for 5 seconds and the RED is turned on for 75 seconds. This traffic light has to be implemented using a finite state machine (FSM). The only input to this FSM is a clock of 5 second period. The minimum number of flip-flops required to implement this FSM is ______.",
+          "answer": "5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Digital Circuits",
+          "topic": "Finite State Machines"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "There are two photolithography systems: one with light source of wavelength $\\lambda_1$ = 156 nm (System 1) and another with light source of wavelength $\\lambda_2$ = 325 nm (System 2). Both photolithography systems are otherwise identical. If the minimum feature sizes that can be realized using System1 and System2 are $L_{min1}$ and $L_{min2}$ respectively, the ratio $L_{min1}/L_{min2}$ (correct to two decimal places) is ______.",
+          "answer": "0.47,0.51",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "IC Fabrication"
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "A lossy transmission line has resistance per unit length $R = 0.05\\ \\Omega/\\text{m}$. The line is distortionless and has characteristic impedance of 50 $\\Omega$. The attenuation constant (in Np/m, correct to three decimal places) of the line is ______.",
+          "answer": "0.001",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Transmission Lines"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "Consider matrix $\\mathbf{A} = \\begin{bmatrix}k & 2k\\\\k^2-k & k^2\\end{bmatrix}$ and vector $\\mathbf{x} = \\begin{bmatrix}x_1\\\\x_2\\end{bmatrix}$. The number of distinct real values of $k$ for which the equation $\\mathbf{Ax} = \\mathbf{0}$ has infinitely many solutions is ______.",
+          "answer": "2",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Linear Equations",
+          "note": "The top strokes of the matrix brackets are missing in the PDF; typed as square brackets."
+        },
+        {
+          "number": 23,
+          "type": "NUMERIC",
+          "text": "Let $X_1$, $X_2$, $X_3$ and $X_4$ be independent normal random variables with zero mean and unit variance. The probability that $X_4$ is the smallest among the four is ______.",
+          "answer": "0.25",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Random Variables"
+        },
+        {
+          "number": 24,
+          "type": "NUMERIC",
+          "text": "Taylor series expansion of $f(x) = \\int_0^x e^{-\\left(\\frac{t^2}{2}\\right)}dt$ around $x = 0$ has the form\n\n$$f(x) = a_0 + a_1x + a_2x^2 + \\cdots$$\n\nThe coefficient $a_2$ (correct to two decimal places) is equal to ______.",
+          "answer": "-0.01,0.01",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Taylor Series"
+        },
+        {
+          "number": 25,
+          "type": "NUMERIC",
+          "text": "The $ABCD$ matrix for a two-port network is defined by:\n\n$$\\begin{bmatrix}V_1\\\\I_1\\end{bmatrix} = \\begin{bmatrix}A & B\\\\C & D\\end{bmatrix}\\begin{bmatrix}V_2\\\\-I_2\\end{bmatrix}$$\n\nThe parameter $B$ for the given two-port network (in ohms, correct to two decimal places) is ______.",
+          "image": "q25.png",
+          "answer": "4.3,5.3",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Two-Port Networks",
+          "note": "The top strokes of the matrix brackets are missing in the PDF; typed as square brackets."
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "The circuit shown in the figure is used to provide regulated voltage (5 V) across the 1 k$\\Omega$ resistor. Assume that the Zener diode has a constant reverse breakdown voltage for a current range, starting from a minimum required Zener current, $I_{Z\\,min}$ = 2 mA to its maximum allowable current. The input voltage $V_I$ may vary by 5% from its nominal value of 6 V. The resistance of the diode in the breakdown region is negligible.\n\nThe value of $R$ and the minimum required power dissipation rating of the diode, respectively, are",
+          "image": "q26.png",
+          "options": {
+            "A": "186 $\\Omega$ and 10 mW",
+            "B": "100 $\\Omega$ and 40 mW",
+            "C": "100 $\\Omega$ and 10 mW",
+            "D": "186 $\\Omega$ and 40 mW"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog Circuits",
+          "topic": "Zener Regulator"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $c(t) = A_c\\cos(2\\pi f_ct)$ and $m(t) = \\cos(2\\pi f_mt)$. It is given that $f_c >> 5f_m$. The signal $c(t) + m(t)$ is applied to the input of a non-linear device, whose output $v_o(t)$ is related to the input $v_i(t)$ as $v_o(t) = av_i(t) + bv_i^2(t)$, where $a$ and $b$ are positive constants. The output of the non-linear device is passed through an ideal band-pass filter with center frequency $f_c$ and bandwidth $3f_m$, to produce an amplitude modulated (AM) wave. If it is desired to have the sideband power of the AM wave to be half of the carrier power, then $a/b$ is",
+          "options": {
+            "A": "0.25",
+            "B": "0.5",
+            "C": "1",
+            "D": "2"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Communications",
+          "topic": "Amplitude Modulation"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a white Gaussian noise process $N(t)$ with two-sided power spectral density $S_N(f) = 0.5$ W/Hz as input to a filter with impulse response $0.5e^{-t^2/2}$ (where $t$ is in seconds) resulting in output $Y(t)$. The power in $Y(t)$ in watts is",
+          "options": {
+            "A": "0.11",
+            "B": "0.22",
+            "C": "0.33",
+            "D": "0.44"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Communications",
+          "topic": "Random Processes"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "The state equation and the output equation of a control system are given below:\n\n$$\\dot{\\mathbf{x}} = \\begin{bmatrix}-4 & -1.5\\\\4 & 0\\end{bmatrix}\\mathbf{x} + \\begin{bmatrix}2\\\\0\\end{bmatrix}u,$$\n\n$$y = \\begin{bmatrix}1.5 & 0.625\\end{bmatrix}\\mathbf{x}.$$\n\nThe transfer function representation of the system is",
+          "options": {
+            "A": "$\\frac{3s+5}{s^2+4s+6}$",
+            "B": "$\\frac{3s-1.875}{s^2+4s+6}$",
+            "C": "$\\frac{4s+1.5}{s^2+4s+6}$",
+            "D": "$\\frac{6s+5}{s^2+4s+6}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "State Space",
+          "note": "The top strokes of the brackets of the 2-row matrices are missing in the PDF; typed as square brackets."
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "Red (R), Green (G) and Blue (B) Light Emitting Diodes (LEDs) were fabricated using p-n junctions of three different inorganic semiconductors having different band-gaps. The built-in voltages of red, green and blue diodes are $V_R$, $V_G$ and $V_B$, respectively. Assume donor and acceptor doping to be the same ($N_A$ and $N_D$, respectively) in the p and n sides of all the three diodes.\n\nWhich one of the following relationships about the built-in voltages is TRUE?",
+          "options": {
+            "A": "$V_R > V_G > V_B$",
+            "B": "$V_R < V_G < V_B$",
+            "C": "$V_R = V_G = V_B$",
+            "D": "$V_R > V_G < V_B$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electronic Devices",
+          "topic": "Built-in Potential"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "A four-variable Boolean function is realized using $4 \\times 1$ multiplexers as shown in the figure.\n\nThe minimized expression for $F(U, V, W, X)$ is",
+          "image": "q31.png",
+          "options": {
+            "A": "$(UV + \\overline{U}\\,\\overline{V})\\overline{W}$",
+            "B": "$(UV + \\overline{U}\\,\\overline{V})(\\overline{W}\\,\\overline{X} + \\overline{W}X)$",
+            "C": "$(U\\overline{V} + \\overline{U}V)\\overline{W}$",
+            "D": "$(U\\overline{V} + \\overline{U}V)(\\overline{W}\\,\\overline{X} + \\overline{W}X)$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "Multiplexers"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "A $2 \\times 2$ ROM array is built with the help of diodes as shown in the circuit below. Here W0 and W1 are signals that select the word lines and B0 and B1 are signals that are output of the sense amps based on the stored data corresponding to the bit lines during the read operation.\n\nDuring the read operation, the selected word line goes high and the other word line is in a high impedance state. As per the implementation shown in the circuit diagram above, what are the bits corresponding to $D_{ij}$ (where $i$ = 0 or 1 and $j$ = 0 or 1) stored in the ROM?",
+          "image": "q32.png",
+          "options": {
+            "A": "$\\begin{bmatrix}1 & 0\\\\0 & 1\\end{bmatrix}$",
+            "B": "$\\begin{bmatrix}0 & 1\\\\1 & 0\\end{bmatrix}$",
+            "C": "$\\begin{bmatrix}1 & 0\\\\1 & 0\\end{bmatrix}$",
+            "D": "$\\begin{bmatrix}1 & 1\\\\0 & 0\\end{bmatrix}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "Memory"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "The distance (in meters) a wave has to propagate in a medium having a skin depth of 0.1 m so that the amplitude of the wave attenuates by 20 dB, is",
+          "options": {
+            "A": "0.12",
+            "B": "0.23",
+            "C": "0.46",
+            "D": "2.3"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetics",
+          "topic": "Skin Depth"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "A curve passes through the point $(x = 1, y = 0)$ and satisfies the differential equation $\\frac{dy}{dx} = \\frac{x^2+y^2}{2y} + \\frac{y}{x}$. The equation that describes the curve is",
+          "options": {
+            "A": "$\\ln\\left(1 + \\frac{y^2}{x^2}\\right) = x - 1$",
+            "B": "$\\frac{1}{2}\\ln\\left(1 + \\frac{y^2}{x^2}\\right) = x - 1$",
+            "C": "$\\ln\\left(1 + \\frac{y}{x}\\right) = x - 1$",
+            "D": "$\\frac{1}{2}\\ln\\left(1 + \\frac{y}{x}\\right) = x - 1$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "For the circuit given in the figure, the voltage $V_C$ (in volts) across the capacitor is",
+          "image": "q35.png",
+          "options": {
+            "A": "$1.25\\sqrt{2}\\sin(5t - 0.25\\pi)$",
+            "B": "$1.25\\sqrt{2}\\sin(5t - 0.125\\pi)$",
+            "C": "$2.5\\sqrt{2}\\sin(5t - 0.25\\pi)$",
+            "D": "$2.5\\sqrt{2}\\sin(5t - 0.125\\pi)$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "AC Circuits"
+        },
+        {
+          "number": 36,
+          "type": "NUMERIC",
+          "text": "For the circuit given in the figure, the magnitude of the loop current (in amperes, correct to three decimal places) 0.5 second after closing the switch is ______.",
+          "image": "q36.png",
+          "answer": "0.284,0.348",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Transient Analysis"
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "A dc current of 26 $\\mu$A flows through the circuit shown. The diode in the circuit is forward biased and it has an ideality factor of one. At the quiescent point, the diode has a junction capacitance of 0.5 nF. Its neutral region resistances can be neglected. Assume that the room temperature thermal equivalent voltage is 26 mV.\n\nFor $\\omega = 2 \\times 10^6$ rad/s, the amplitude of the small-signal component of diode current (in $\\mu$A, correct to one decimal place) is ______.",
+          "image": "q37.png",
+          "answer": "6.2,6.6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Diode Circuits"
+        },
+        {
+          "number": 38,
+          "type": "NUMERIC",
+          "text": "An op-amp based circuit is implemented as shown below.\n\nIn the above circuit, assume the op-amp to be ideal. The voltage (in volts, correct to one decimal place) at node A, connected to the negative input of the op-amp as indicated in the figure is ______.",
+          "image": "q38.png",
+          "answer": "0.4,0.6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "The input $4\\,\\text{sinc}(2t)$ is fed to a Hilbert transformer to obtain $y(t)$, as shown in the figure below:\n\nHere $\\text{sinc}(x) = \\frac{\\sin(\\pi x)}{\\pi x}$. The value (accurate to two decimal places) of $\\int_{-\\infty}^{\\infty}|y(t)|^2dt$ is ______.",
+          "image": "q39.png",
+          "answer": "8",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Hilbert Transform"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "A random variable $X$ takes values $-0.5$ and $0.5$ with probabilities $\\frac{1}{4}$ and $\\frac{3}{4}$, respectively. The noisy observation of $X$ is $Y = X + Z$, where $Z$ has uniform probability density over the interval $(-1, 1)$. $X$ and $Z$ are independent. If the MAP rule based detector outputs $\\hat{X}$ as\n\n$$\\hat{X} = \\begin{cases}-0.5, & Y < \\alpha\\\\0.5, & Y \\ge \\alpha,\\end{cases}$$\n\nthen the value of $\\alpha$ (accurate to two decimal places) is ______.",
+          "answer": "-0.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "MAP Detection"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "For a unity feedback control system with the forward path transfer function\n\n$$G(s) = \\frac{K}{s(s+2)}$$\n\nThe peak resonant magnitude $M_r$ of the closed-loop frequency response is 2. The corresponding value of the gain $K$ (correct to two decimal places) is ______.",
+          "answer": "14,17",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Frequency Response"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "The figure below shows the Bode magnitude and phase plots of a stable transfer function $G(s) = \\frac{n_0}{s^3+d_2s^2+d_1s+d_0}$.\n\nConsider the negative unity feedback configuration with gain $k$ in the feedforward path. The closed loop is stable for $k < k_0$. The maximum value of $k_0$ is ______.",
+          "image": "q42.png",
+          "answer": "0.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Bode Plot"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "In the circuit shown below, the $(W/L)$ value for $M_2$ is twice that for $M_1$. The two nMOS transistors are otherwise identical. The threshold voltage $V_T$ for both transistors is 1.0V. Note that $V_{GS}$ for $M_2$ must be > 1.0 V.\n\nCurrent through the nMOS transistors can be modeled as\n\n$$I_{DS} = \\mu C_{ox}\\left(\\frac{W}{L}\\right)\\left((V_{GS} - V_T)V_{DS} - \\frac{1}{2}V_{DS}^2\\right)$$\n\nfor $V_{DS} \\le V_{GS} - V_T$\n\n$$I_{DS} = \\mu C_{ox}\\left(\\frac{W}{L}\\right)(V_{GS} - V_T)^2/2$$\n\nfor $V_{DS} \\ge V_{GS} - V_T$\n\nThe voltage (in volts, accurate to two decimal places) at $V_x$ is ______.",
+          "image": "q43.png",
+          "answer": "0.41,0.435",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "MOSFET Circuits"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "A solar cell of area 1.0 cm$^2$, operating at 1.0 sun intensity, has a short circuit current of 20 mA, and an open circuit voltage of 0.65 V. Assuming room temperature operation and thermal equivalent voltage of 26 mV, the open circuit voltage (in volts, correct to two decimal places) at 0.2 sun intensity is ______.",
+          "answer": "0.59,0.63",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "Solar Cell"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "A junction is made between $p^-$ Si with doping density $N_{A1} = 10^{15}$ cm$^{-3}$ and $p$ Si with doping density $N_{A2} = 10^{17}$ cm$^{-3}$.\n\nGiven: Boltzmann constant $k = 1.38 \\times 10^{-23}$ J$\\cdot$K$^{-1}$, electronic charge $q = 1.6 \\times 10^{-19}$ C. Assume 100% acceptor ionization.\n\nAt room temperature ($T$ = 300K), the magnitude of the built-in potential (in volts, correct to two decimal places) across this junction will be ______.",
+          "answer": "0.11,0.13",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "Built-in Potential"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "In the circuit shown below, a positive edge-triggered D Flip-Flop is used for sampling input data $D_{in}$ using clock $CK$. The XOR gate outputs 3.3 volts for logic HIGH and 0 volts for logic LOW levels. The data bit and clock periods are equal and the value of $\\Delta T/T_{CK} = 0.15$, where the parameters $\\Delta T$ and $T_{CK}$ are shown in the figure. Assume that the Flip-Flop and the XOR gate are ideal.\n\nIf the probability of input data bit ($D_{in}$) transition in each clock period is 0.3, the average value (in volts, accurate to two decimal places) of the voltage at node $X$, is ______.",
+          "image": "q46.png",
+          "answer": "0.82,0.86",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Digital Circuits",
+          "topic": "Flip-Flops"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "The logic gates shown in the digital circuit below use strong pull-down nMOS transistors for LOW logic level at the outputs. When the pull-downs are off, high-value resistors set the output logic levels to HIGH (i.e. the pull-ups are weak). Note that some nodes are intentionally shorted to implement “wired logic”. Such shorted nodes will be HIGH only if the outputs of all the gates whose outputs are shorted are HIGH.\n\nThe number of distinct values of $X_3X_2X_1X_0$ (out of the 16 possible values) that give $Y = 1$ is ______.",
+          "image": "q47.png",
+          "answer": "8",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Digital Circuits",
+          "topic": "Logic Gates"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "The cutoff frequency of $TE_{01}$ mode of an air filled rectangular waveguide having inner dimensions $a$ cm $\\times$ $b$ cm $(a > b)$ is twice that of the dominant $TE_{10}$ mode. When the waveguide is operated at a frequency which is 25% higher than the cutoff frequency of the dominant mode, the guide wavelength is found to be 4 cm. The value of $b$ (in cm, correct to two decimal places) is ______.",
+          "answer": "0.7,0.8",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Waveguides"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "A uniform plane wave traveling in free space and having the electric field\n\n$$\\vec{E} = (\\sqrt{2}\\hat{a}_x - \\hat{a}_z)\\cos[6\\sqrt{3}\\pi \\times 10^8t - 2\\pi(x + \\sqrt{2}z)]\\ V/m$$\n\nis incident on a dielectric medium (relative permittivity > 1, relative permeability = 1) as shown in the figure and there is no reflected wave.\n\nThe relative permittivity (correct to two decimal places) of the dielectric medium is ______.",
+          "image": "q49.png",
+          "answer": "1.9,2.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Plane Waves"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "The position of a particle $y(t)$ is described by the differential equation:\n\n$$\\frac{d^2y}{dt^2} = -\\frac{dy}{dt} - \\frac{5y}{4}.$$\n\nThe initial conditions are $y(0) = 1$ and $\\left.\\frac{dy}{dt}\\right|_{t=0} = 0$. The position (accurate to two decimal places) of the particle at $t = \\pi$ is ______.",
+          "answer": "-0.23,-0.19",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "The contour $C$ given below is on the complex plane $z = x + jy$, where $j = \\sqrt{-1}$.\n\nThe value of the integral $\\frac{1}{\\pi j}\\oint_C \\frac{dz}{z^2-1}$ is ______.",
+          "image": "q51.png",
+          "answer": "2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Integration"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "Let $r = x^2 + y - z$ and $z^3 - xy + yz + y^3 = 1$. Assume that $x$ and $y$ are independent variables. At $(x, y, z) = (2, -1, 1)$, the value (correct to two decimal places) of $\\frac{\\partial r}{\\partial x}$ is ______.",
+          "answer": "4.4,4.6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Partial Derivatives"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "Consider the network shown below with $R_1 = 1\\Omega$, $R_2 = 2\\Omega$ and $R_3 = 3\\Omega$. The network is connected to a constant voltage source of 11V.\n\nThe magnitude of the current (in amperes, accurate to two decimal places) through the source is ______.",
+          "image": "q53.png",
+          "answer": "7.9,8.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Resistive Networks"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "A band limited low-pass signal $x(t)$ of bandwidth 5 kHz is sampled at a sampling rate $f_s$. The signal $x(t)$ is reconstructed using the reconstruction filter $H(f)$ whose magnitude response is shown below:\n\nThe minimum sampling rate $f_s$ (in kHz) for perfect reconstruction of $x(t)$ is ______.",
+          "image": "q54.png",
+          "answer": "13",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Sampling"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "Let $X[k] = k + 1, 0 \\le k \\le 7$ be 8-point DFT of a sequence $x[n]$,\n\nwhere $X[k] = \\sum_{n=0}^{N-1} x[n]e^{-j2\\pi nk/N}$.\n\nThe value (correct to two decimal places) of $\\sum_{n=0}^{3} x[2n]$ is ______.",
+          "answer": "2.90,3.10",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Discrete Fourier Transform"
+        }
+      ]
+    }
+  ]
+}

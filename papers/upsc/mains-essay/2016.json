@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "1.0",
+  "id": "upsc-mains-essay-2016",
+  "exam": "UPSC",
+  "branch": "MAINS-ESSAY",
+  "year": 2016,
+  "set": null,
+  "title": "UPSC Civil Services Main Examination 2016, Essay",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 250,
+  "totalQuestions": 8,
+  "source": {
+    "site": "https://www.upsc.gov.in/archived-exam-documents/question-papers/",
+    "file": "essay-compulsory-1.pdf",
+    "answerKey": "none"
+  },
+  "sections": [
+    {
+      "title": "Section A",
+      "instruction": "Write two essays, choosing one from each of the following Sections A and B, in about 1000–1200 words each.",
+      "attempt": 1,
+      "questions": [
+        {
+          "number": 1,
+          "type": "DESCRIPTIVE",
+          "text": "If development is not engendered, it is endangered",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Gender and development"
+        },
+        {
+          "number": 2,
+          "type": "DESCRIPTIVE",
+          "text": "Need brings greed, if greed increases it spoils breed",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Need and greed"
+        },
+        {
+          "number": 3,
+          "type": "DESCRIPTIVE",
+          "text": "Water disputes between States in federal India",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Inter-State water disputes"
+        },
+        {
+          "number": 4,
+          "type": "DESCRIPTIVE",
+          "text": "Innovation is the key determinant of economic growth and social welfare",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Innovation and growth"
+        }
+      ]
+    },
+    {
+      "title": "Section B",
+      "instruction": "Write two essays, choosing one from each of the following Sections A and B, in about 1000–1200 words each.",
+      "attempt": 1,
+      "questions": [
+        {
+          "number": 1,
+          "type": "DESCRIPTIVE",
+          "text": "Cooperative federalism: Myth or reality",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Cooperative federalism"
+        },
+        {
+          "number": 2,
+          "type": "DESCRIPTIVE",
+          "text": "Cyberspace and Internet: Blessing or curse to the human civilization in the long run",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Cyberspace and Internet"
+        },
+        {
+          "number": 3,
+          "type": "DESCRIPTIVE",
+          "text": "Near jobless growth in India: An anomaly or an outcome of economic reforms",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Jobless growth"
+        },
+        {
+          "number": 4,
+          "type": "DESCRIPTIVE",
+          "text": "Digital economy: A leveller or a source of economic inequality",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Digital economy"
+        }
+      ]
+    }
+  ]
+}

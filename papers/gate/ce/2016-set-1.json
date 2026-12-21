@@ -1,0 +1,979 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ce-2016-set-1",
+  "exam": "GATE",
+  "branch": "CE",
+  "year": 2016,
+  "set": 1,
+  "title": "GATE 2016 Civil Engineering, Set 1",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "CE2016.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Out of the following four sentences, select the most suitable sentence with respect to grammar and usage.",
+          "options": {
+            "A": "I will not leave the place until the minister does not meet me.",
+            "B": "I will not leave the place until the minister doesn’t meet me.",
+            "C": "I will not leave the place until the minister meet me.",
+            "D": "I will not leave the place until the minister meets me."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Grammar"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "A rewording of something written or spoken is a ______.",
+          "options": {
+            "A": "paraphrase",
+            "B": "paradox",
+            "C": "paradigm",
+            "D": "paraffin"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Archimedes said, “Give me a lever long enough and a fulcrum on which to place it, and I will move the world.”\n\nThe sentence above is an example of a ______ statement.",
+          "options": {
+            "A": "figurative",
+            "B": "collateral",
+            "C": "literal",
+            "D": "figurine"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Figures of Speech"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "If ‘relftaga’ means carefree, ‘otaga’ means careful and ‘fertaga’ means careless, which of the following could mean ‘aftercare’?",
+          "options": {
+            "A": "zentaga",
+            "B": "tagafer",
+            "C": "tagazen",
+            "D": "relffer"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Coding and Decoding"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "A cube is built using 64 cubic blocks of side one unit. After it is built, one cubic block is removed from every corner of the cube. The resulting surface area of the body (in square units) after the removal is ______.",
+          "options": {
+            "A": "56",
+            "B": "64",
+            "C": "72",
+            "D": "96"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Mensuration"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "A shaving set company sells 4 different types of razors, Elegance, Smooth, Soft and Executive. Elegance sells at Rs. 48, Smooth at Rs. 63, Soft at Rs. 78 and Executive at Rs. 173 per piece. The table below shows the numbers of each razor sold in each quarter of a year.\n\n$$\\begin{array}{|c|l|l|l|l|}\\hline \\text{Quarter \\textbackslash\\ Product} & \\text{Elegance} & \\text{Smooth} & \\text{Soft} & \\text{Executive} \\\\ \\hline \\text{Q1} & 27300 & 20009 & 17602 & 9999 \\\\ \\hline \\text{Q2} & 25222 & 19392 & 18445 & 8942 \\\\ \\hline \\text{Q3} & 28976 & 22429 & 19544 & 10234 \\\\ \\hline \\text{Q4} & 21012 & 18229 & 16595 & 10109 \\\\ \\hline \\end{array}$$\n\nWhich product contributes the greatest fraction to the revenue of the company in that year?",
+          "options": {
+            "A": "Elegance",
+            "B": "Executive",
+            "C": "Smooth",
+            "D": "Soft"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Data Interpretation"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Indian currency notes show the denomination indicated in at least seventeen languages. If this is not an indication of the nation’s diversity, nothing else is.\n\nWhich of the following can be logically inferred from the above sentences?",
+          "options": {
+            "A": "India is a country of exactly seventeen languages.",
+            "B": "Linguistic pluralism is the only indicator of a nation’s diversity.",
+            "C": "Indian currency notes have sufficient space for all the Indian languages.",
+            "D": "Linguistic pluralism is strong evidence of India’s diversity."
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical Inference"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following statements relating to the level of poker play of four players P, Q, R and S.\n\nI. P always beats Q\nII. R always beats S\nIII. S loses to P only sometimes\nIV. R always loses to Q\n\nWhich of the following can be logically inferred from the above statements?\n\n(i) P is likely to beat all the three other players\n(ii) S is the absolute worst player in the set",
+          "options": {
+            "A": "(i) only",
+            "B": "(ii) only",
+            "C": "(i) and (ii)",
+            "D": "neither (i) nor (ii)"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical Inference"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "If $\\text{f}(x) = 2x^7 + 3x - 5$, which of the following is a factor of $\\text{f}(x)$?",
+          "options": {
+            "A": "$(x^3+8)$",
+            "B": "$(x-1)$",
+            "C": "$(2x-5)$",
+            "D": "$(x+1)$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Polynomials"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "In a process, the number of cycles to failure decreases exponentially with an increase in load. At a load of 80 units, it takes 100 cycles for failure. When the load is halved, it takes 10000 cycles for failure. The load for which the failure will happen in 5000 cycles is ______.",
+          "options": {
+            "A": "40.00",
+            "B": "46.02",
+            "C": "60.01",
+            "D": "92.02"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Exponential Functions"
+        }
+      ]
+    },
+    {
+      "title": "Civil Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "NUMERIC",
+          "text": "Newton-Raphson method is to be used to find root of equation $3x - e^x + \\sin x = 0$. If the initial trial value for the root is taken as 0.333, the next approximation for the root would be ______ (note: answer up to three decimal)",
+          "answer": "0.355,0.365",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Methods"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The type of partial differential equation $\\frac{\\partial^2 P}{\\partial x^2} + \\frac{\\partial^2 P}{\\partial y^2} + 3\\frac{\\partial^2 P}{\\partial x \\partial y} + 2\\frac{\\partial P}{\\partial x} - \\frac{\\partial P}{\\partial y} = 0$ is",
+          "options": {
+            "A": "elliptic",
+            "B": "parabolic",
+            "C": "hyperbolic",
+            "D": "none of these"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Partial Differential Equations"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "If the entries in each column of a square matrix $M$ add up to 1, then an eigenvalue of $M$ is",
+          "options": {
+            "A": "4",
+            "B": "3",
+            "C": "2",
+            "D": "1"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Type II error in hypothesis testing is",
+          "options": {
+            "A": "acceptance of the null hypothesis when it is false and should be rejected",
+            "B": "rejection of the null hypothesis when it is true and should be accepted",
+            "C": "rejection of the null hypothesis when it is false and should be rejected",
+            "D": "acceptance of the null hypothesis when it is true and should be accepted"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Hypothesis Testing"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "The solution of the partial differential equation $\\frac{\\partial u}{\\partial t} = \\alpha \\frac{\\partial^2 u}{\\partial x^2}$ is of the form",
+          "options": {
+            "A": "$C\\cos(kt)\\left[C_1 e^{(\\sqrt{k/\\alpha})x} + C_2 e^{-(\\sqrt{k/\\alpha})x}\\right]$",
+            "B": "$Ce^{kt}\\left[C_1 e^{(\\sqrt{k/\\alpha})x} + C_2 e^{-(\\sqrt{k/\\alpha})x}\\right]$",
+            "C": "$Ce^{kt}\\left[C_1 \\cos\\left(\\sqrt{k/\\alpha}\\right)x + C_2 \\sin(-\\sqrt{k/\\alpha})x\\right]$",
+            "D": "$C\\sin(kt)\\left[C_1 \\cos\\left(\\sqrt{k/\\alpha}\\right)x + C_2 \\sin(-\\sqrt{k/\\alpha})x\\right]$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Partial Differential Equations",
+          "note": "The top strokes of the square brackets are not visible on the page; the brackets are typed from the text layer of the PDF."
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the plane truss with load P as shown in the figure. Let the horizontal and vertical reactions at the joint B be $\\text{H}_\\text{B}$ and $\\text{V}_\\text{B}$, respectively and $\\text{V}_\\text{C}$ be the vertical reaction at the joint C.\n\nWhich one of the following sets gives the correct values of $\\text{V}_\\text{B}$, $\\text{H}_\\text{B}$ and $\\text{V}_\\text{C}$?",
+          "image": "q6.png",
+          "options": {
+            "A": "$\\text{V}_\\text{B} = 0$; $\\text{H}_\\text{B} = 0$; $\\text{V}_\\text{C} = \\text{P}$",
+            "B": "$\\text{V}_\\text{B} = \\text{P}/2$; $\\text{H}_\\text{B} = 0$; $\\text{V}_\\text{C} = \\text{P}/2$",
+            "C": "$\\text{V}_\\text{B} = \\text{P}/2$; $\\text{H}_\\text{B} = \\text{P}\\,(\\sin 60°)$; $\\text{V}_\\text{C} = \\text{P}/2$",
+            "D": "$\\text{V}_\\text{B} = \\text{P}$; $\\text{H}_\\text{B} = \\text{P}\\,(\\cos 60°)$; $\\text{V}_\\text{C} = 0$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Trusses"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "In shear design of an RC beam, other than the allowable shear strength of concrete $(\\tau_c)$, there is also an additional check suggested in IS 456-2000 with respect to the maximum permissible shear stress $(\\tau_{c\\,\\text{max}})$. The check for $\\tau_{c\\,\\text{max}}$ is required to take care of",
+          "options": {
+            "A": "additional shear resistance from reinforcing steel",
+            "B": "additional shear stress that comes from accidental loading",
+            "C": "possibility of failure of concrete by diagonal tension",
+            "D": "possibility of crushing of concrete by diagonal compression"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Shear Design of RC Beams"
+        },
+        {
+          "number": 8,
+          "type": "NUMERIC",
+          "text": "The semi-compact section of a laterally unsupported steel beam has an elastic section modulus, plastic section modulus and design bending compressive stress of 500 cm$^3$, 650 cm$^3$ and 200 MPa, respectively. The design flexural capacity (expressed in kNm) of the section is ______",
+          "answer": "99.9,100.1",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Steel Beams"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Bull's trench kiln is used in the manufacturing of",
+          "options": {
+            "A": "lime",
+            "B": "cement",
+            "C": "bricks",
+            "D": "none of these"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Construction Materials and Management",
+          "topic": "Bricks"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "The compound which is largely responsible for initial setting and early strength gain of Ordinary Portland Cement is",
+          "options": {
+            "A": "$\\text{C}_3\\text{A}$",
+            "B": "$\\text{C}_3\\text{S}$",
+            "C": "$\\text{C}_2\\text{S}$",
+            "D": "$\\text{C}_4\\text{AF}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Construction Materials and Management",
+          "topic": "Cement"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "In the consolidated undrained triaxial test on a saturated soil sample, the pore water pressure is zero",
+          "options": {
+            "A": "during shearing stage only",
+            "B": "at the end of consolidation stage only",
+            "C": "both at the end of consolidation and during shearing stages",
+            "D": "under none of the above conditions"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Triaxial Test"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "A fine grained soil is found to be plastic in the water content range of 26-48%. As per Indian Standard Classification System, the soil is classified as",
+          "options": {
+            "A": "CL",
+            "B": "CH",
+            "C": "CL-ML",
+            "D": "CI"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Soil Classification"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "A vertical cut is to be made in a soil mass having cohesion $c$, angle of internal friction $\\varphi$, and unit weight $\\gamma$. Considering $K_a$ and $K_p$ as the coefficients of active and passive earth pressures, respectively, the maximum depth of unsupported excavation is",
+          "options": {
+            "A": "$\\frac{4c}{\\gamma\\sqrt{K_p}}$",
+            "B": "$\\frac{2c\\sqrt{K_p}}{\\gamma}$",
+            "C": "$\\frac{4c\\sqrt{K_a}}{\\gamma}$",
+            "D": "$\\frac{4c}{\\gamma\\sqrt{K_a}}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Earth Pressure"
+        },
+        {
+          "number": 14,
+          "type": "NUMERIC",
+          "text": "The direct runoff hydrograph in response to 5 cm rainfall excess in a catchment is shown in the figure. The area of the catchment (expressed in hectares) is ______",
+          "image": "q14.png",
+          "answer": "21.5,21.7",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Hydrographs"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "The type of flood routing (Group I) and the equation(s) used for the purpose (Group II) are given below.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Group I} & \\text{Group II} \\\\ \\hline \\text{P Hydrologic flood} & \\text{1. Continuity} \\\\ \\text{routing} & \\text{equation} \\\\ \\hline \\text{Q Hydraulic flood} & \\text{2. Momentum} \\\\ \\text{routing} & \\text{equation} \\\\ \\hline & \\text{3. Energy equation} \\\\ \\hline \\end{array}$$\n\nThe correct match is",
+          "options": {
+            "A": "P - 1; Q - 1, 2 & 3",
+            "B": "P - 1; Q - 1 & 2 only",
+            "C": "P - 1 & 2; Q – 1 only",
+            "D": "P - 1 & 2; Q - 1 & 2"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Flood Routing"
+        },
+        {
+          "number": 16,
+          "type": "NUMERIC",
+          "text": "The pre-jump Froude Number for a particular flow in a horizontal rectangular channel is 10. The ratio of sequent depths (i.e., post-jump depth to pre-jump depth) is ______",
+          "answer": "13.6,13.7",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Hydraulic Jump"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "Pre-cursors to photochemical oxidants are",
+          "options": {
+            "A": "$\\text{NO}_\\text{X}$, VOCs and sunlight",
+            "B": "$\\text{SO}_2$, $\\text{CO}_2$ and sunlight",
+            "C": "$\\text{H}_2\\text{S}$, CO and sunlight",
+            "D": "$\\text{SO}_2$, $\\text{NH}_3$ and sunlight"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Air Pollution"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "Crown corrosion in a reinforced concrete sewer is caused by:",
+          "options": {
+            "A": "$\\text{H}_2\\text{S}$",
+            "B": "$\\text{CO}_2$",
+            "C": "$\\text{CH}_4$",
+            "D": "$\\text{NH}_3$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Sewers"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "It was decided to construct a fabric filter, using bags of 0.45 m diameter and 7.5 m long, for removing industrial stack gas containing particulates. The expected rate of airflow into the filter is 10 m$^3$/s. If the filtering velocity is 2.0 m/min, the minimum number of bags (rounded to nearest higher integer) required for continuous cleaning operation is",
+          "options": {
+            "A": "27",
+            "B": "29",
+            "C": "31",
+            "D": "32"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Air Pollution Control"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the items in Group – I with those in Group – II and choose the right combination.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Group - I} & \\text{Group - II} \\\\ \\hline \\text{P. Activated sludge} & \\text{1. Nitrifiers and} \\\\ \\text{process} & \\text{denitrifiers} \\\\ \\hline \\text{Q. Rising of sludge} & \\text{2. Autotrophic} \\\\ & \\text{bacteria} \\\\ \\hline \\text{R. Conventional} & \\text{3. Heterotrophic} \\\\ \\text{nitrification} & \\text{bacteria} \\\\ \\hline \\text{S. Biological nitrogen} & \\text{4. Denitrifiers} \\\\ \\text{removal} & \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P-3, Q-4, R-2, S-1",
+            "B": "P-2, Q-3, R-4, S-1",
+            "C": "P-3, Q-2, R-4, S-1",
+            "D": "P-1, Q-4, R-2, S-3"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Biological Treatment"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "During a forensic investigation of pavement failure, an engineer reconstructed the graphs P, Q, R and S, using partial and damaged old reports.\n\nTheoretically plausible correct graphs according to the 'Marshall mixture design output' are",
+          "image": "q21.png",
+          "options": {
+            "A": "P, Q, R",
+            "B": "P, Q, S",
+            "C": "Q, R, S",
+            "D": "R, S, P"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Marshall Mix Design"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "In a one-lane one-way homogeneous traffic stream, the observed average headway is 3.0 s. The flow (expressed in vehicles/hr) in this traffic stream is ______",
+          "answer": "1199,1201",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Flow"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "The minimum number of satellites needed for a GPS to determine its position precisely is",
+          "options": {
+            "A": "2",
+            "B": "3",
+            "C": "4",
+            "D": "24"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geomatics Engineering",
+          "topic": "GPS"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "The system that uses the Sun as a source of electromagnetic energy and records the naturally radiated and reflected energy from the object is called",
+          "options": {
+            "A": "Geographical Information System",
+            "B": "Global Positioning System",
+            "C": "Passive Remote Sensing",
+            "D": "Active Remote Sensing"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geomatics Engineering",
+          "topic": "Remote Sensing"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "The staff reading taken on a workshop floor using a level is 0.645 m. The inverted staff reading taken to the bottom of a beam is 2.960 m. The reduced level of the floor is 40.500 m. The reduced level (expressed in m) of the bottom of the beam is",
+          "options": {
+            "A": "44.105",
+            "B": "43.460",
+            "C": "42.815",
+            "D": "41.145"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geomatics Engineering",
+          "topic": "Levelling"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "Probability density function of a random variable $X$ is given below\n\n$$f(x) = \\begin{cases} 0.25 & \\text{if } 1 \\le x \\le 5 \\\\ 0 & \\text{otherwise} \\end{cases}$$\n\n$\\text{P}(X \\le 4)$ is",
+          "options": {
+            "A": "$\\frac{3}{4}$",
+            "B": "$\\frac{1}{2}$",
+            "C": "$\\frac{1}{4}$",
+            "D": "$\\frac{1}{8}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability Distributions"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of $\\int_0^\\infty \\frac{1}{1+x^2}dx + \\int_0^\\infty \\frac{\\sin x}{x}dx$ is",
+          "options": {
+            "A": "$\\frac{\\pi}{2}$",
+            "B": "$\\pi$",
+            "C": "$\\frac{3\\pi}{2}$",
+            "D": "1"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Definite Integrals"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "The area of the region bounded by the parabola $y = x^2 + 1$ and the straight line $x + y = 3$ is",
+          "options": {
+            "A": "$\\frac{59}{6}$",
+            "B": "$\\frac{9}{2}$",
+            "C": "$\\frac{10}{3}$",
+            "D": "$\\frac{7}{6}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Area under Curves"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "The magnitudes of vectors P, Q and R are 100 kN, 250 kN and 150 kN, respectively as shown in the figure.\n\nThe respective values of the magnitude (in kN) and the direction (with respect to the x-axis) of the resultant vector are",
+          "image": "q29.png",
+          "options": {
+            "A": "290.9 and 96.0°",
+            "B": "368.1 and 94.7°",
+            "C": "330.4 and 118.9°",
+            "D": "400.1 and 113.5°"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Resultant of Forces"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "The respective expressions for complimentary function and particular integral part of the solution of the differential equation $\\frac{d^4y}{dx^4} + 3\\frac{d^2y}{dx^2} = 108x^2$ are",
+          "options": {
+            "A": "$\\left[c_1 + c_2x + c_3 \\sin\\sqrt{3}x + c_4 \\cos\\sqrt{3}x\\right]$ and $\\left[3x^4 - 12x^2 + c\\right]$",
+            "B": "$\\left[c_2x + c_3 \\sin\\sqrt{3}x + c_4 \\cos\\sqrt{3}x\\right]$ and $\\left[5x^4 - 12x^2 + c\\right]$",
+            "C": "$\\left[c_1 + c_3 \\sin\\sqrt{3}x + c_4 \\cos\\sqrt{3}x\\right]$ and $\\left[3x^4 - 12x^2 + c\\right]$",
+            "D": "$\\left[c_1 + c_2x + c_3 \\sin\\sqrt{3}x + c_4 \\cos\\sqrt{3}x\\right]$ and $\\left[5x^4 - 12x^2 + c\\right]$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations",
+          "note": "Printed \"complimentary\". The top strokes of the square brackets are not visible on the page; the brackets are typed from the text layer of the PDF."
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "A 3 m long simply supported beam of uniform cross section is subjected to a uniformly distributed load of w = 20 kN/m in the central 1 m as shown in the figure.\n\nIf the flexural rigidity (EI) of the beam is 30 x $10^6$ N-m$^2$, the maximum slope (expressed in radians) of the deformed beam is",
+          "image": "q31.png",
+          "options": {
+            "A": "$0.681 \\times 10^{-7}$",
+            "B": "$0.943 \\times 10^{-7}$",
+            "C": "$4.310 \\times 10^{-7}$",
+            "D": "$5.910 \\times 10^{-7}$"
+          },
+          "answer": null,
+          "cancelled": true,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Slope and Deflection",
+          "note": "Official key: MTA (marks to all)."
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "Two beams PQ (fixed at P and with a roller support at Q, as shown in Figure I, which allows vertical movement) and XZ (with a hinge at Y) are shown in the Figures I and II respectively. The spans of PQ and XZ are L and 2L respectively. Both the beams are under the action of uniformly distributed load (W) and have the same flexural stiffness, $EI$ (where, $E$ and $I$ respectively denote modulus of elasticity and moment of inertia about axis of bending). Let the maximum deflection and maximum rotation be $\\delta_{\\text{max1}}$ and $\\theta_{\\text{max1}}$, respectively, in the case of beam PQ and the corresponding quantities for the beam XZ be $\\delta_{\\text{max2}}$ and $\\theta_{\\text{max2}}$, respectively.\n\nWhich one of the following relationships is true?",
+          "image": "q32.png",
+          "options": {
+            "A": "$\\delta_{\\text{max1}} \\ne \\delta_{\\text{max2}}$ and $\\theta_{\\text{max1}} \\ne \\theta_{\\text{max2}}$",
+            "B": "$\\delta_{\\text{max1}} = \\delta_{\\text{max2}}$ and $\\theta_{\\text{max1}} \\ne \\theta_{\\text{max2}}$",
+            "C": "$\\delta_{\\text{max1}} \\ne \\delta_{\\text{max2}}$ and $\\theta_{\\text{max1}} = \\theta_{\\text{max2}}$",
+            "D": "$\\delta_{\\text{max1}} = \\delta_{\\text{max2}}$ and $\\theta_{\\text{max1}} = \\theta_{\\text{max2}}$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Slope and Deflection"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "A plane truss with applied loads is shown in the figure.\n\nThe members which do not carry any force are",
+          "image": "q33.png",
+          "options": {
+            "A": "FT, TG, HU, MP, PL",
+            "B": "ET, GS, UR, VR, QL",
+            "C": "FT, GS, HU, MP, QL",
+            "D": "MP, PL, HU, FT, UR"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Trusses"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "A rigid member ACB is shown in the figure. The member is supported at A and B by pinned and guided roller supports, respectively. A force P acts at C as shown. Let $R_{Ah}$ and $R_{Bh}$ be the horizontal reactions at supports A and B, respectively, and $R_{Av}$ be the vertical reaction at support A. Self-weight of the member may be ignored.\n\nWhich one of the following sets gives the correct magnitudes of $R_{Av}$, $R_{Bh}$ and $R_{Ah}$ ?",
+          "image": "q34.png",
+          "options": {
+            "A": "$R_{\\text{Av}} = 0$; $R_{\\text{Bh}} = \\frac{1}{3}P$; and $R_{\\text{Ah}} = \\frac{2}{3}P$",
+            "B": "$R_{\\text{Av}} = 0$; $R_{\\text{Bh}} = \\frac{2}{3}P$; and $R_{\\text{Ah}} = \\frac{1}{3}P$",
+            "C": "$R_{\\text{Av}} = P$; $R_{\\text{Bh}} = \\frac{3}{8}P$; and $R_{\\text{Ah}} = \\frac{1.5}{8}P$",
+            "D": "$R_{\\text{Av}} = P$; $R_{\\text{Bh}} = \\frac{1.5}{8}P$; and $R_{\\text{Ah}} = \\frac{1.5}{8}P$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Support Reactions"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "A reinforced concrete (RC) beam with width of 250 mm and effective depth of 400 mm is reinforced with Fe415 steel. As per the provisions of IS 456-2000, the minimum and maximum amount of tensile reinforcement (expressed in mm$^2$) for the section are, respectively",
+          "options": {
+            "A": "250 and 3500",
+            "B": "205 and 4000",
+            "C": "270 and 2000",
+            "D": "300 and 2500"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "RC Beams"
+        },
+        {
+          "number": 36,
+          "type": "NUMERIC",
+          "text": "For M25 concrete with creep coefficient of 1.5, the long-term static modulus of elasticity (expressed in MPa) as per the provisions of IS:456-2000 is ______",
+          "answer": "9999,10001",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Creep of Concrete"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "A propped cantilever of span $L$ carries a vertical concentrated load at the mid-span. If the plastic moment capacity of the section is $M_p$, the magnitude of the collapse load is",
+          "options": {
+            "A": "$\\frac{8M_p}{L}$",
+            "B": "$\\frac{6M_p}{L}$",
+            "C": "$\\frac{4M_p}{L}$",
+            "D": "$\\frac{2M_p}{L}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Plastic Analysis"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "Two plates are connected by fillet welds of size 10 mm and subjected to tension, as shown in the figure. The thickness of each plate is 12 mm. The yield stress and the ultimate tensile stress of steel are 250 MPa and 410 MPa, respectively. The welding is done in the workshop ($\\gamma_{mw} = 1.25$).\n\nAs per the Limit State Method of IS 800: 2007, the minimum length (rounded off to the nearest higher multiple of 5 mm) of each weld to transmit a force $P$ equal to 270 kN (factored) is",
+          "image": "q38.png",
+          "options": {
+            "A": "90 mm",
+            "B": "105 mm",
+            "C": "110 mm",
+            "D": "115 mm"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Welded Connections"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "The Optimistic Time (O), Most likely Time (M) and Pessimistic Time (P) (in days) of the activities in the critical path are given below in the format O-M-P.\n\nThe expected completion time (in days) of the project is ______",
+          "image": "q39.png",
+          "answer": "37,38",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Construction Materials and Management",
+          "topic": "PERT"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "The porosity ($n$) and the degree of saturation ($S$) of a soil sample are 0.7 and 40%, respectively. In a 100 m$^3$ volume of the soil, the volume (expressed in m$^3$) of air is ______",
+          "answer": "41,43",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Phase Relations"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "A homogeneous gravity retaining wall supporting a cohesionless backfill is shown in the figure. The lateral active earth pressure at the bottom of the wall is 40 kPa.\n\nThe minimum weight of the wall (expressed in kN per m length) required to prevent it from overturning about its toe (Point P) is",
+          "image": "q41.png",
+          "options": {
+            "A": "120",
+            "B": "180",
+            "C": "240",
+            "D": "360"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Retaining Walls"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "An undisturbed soil sample was taken from the middle of a clay layer (i.e., 1.5 m below GL), as shown in figure. The water table was at the top of clay layer. Laboratory test results are as follows:\n\nNatural water content of clay : 25%\nPreconsolidation pressure of clay : 60 kPa\nCompression index of clay : 0.50\nRecompression index of clay : 0.05\nSpecific gravity of clay : 2.70\nBulk unit weight of sand : 17 kN/m$^3$\n\nA compacted fill of 2.5 m height with unit weight of 20 kN/m$^3$ is placed at the ground level.\n\nAssuming unit weight of water as 10 kN/m$^3$, the ultimate consolidation settlement (expressed in mm) of the clay layer is ______",
+          "image": "q42.png",
+          "answer": "36,38",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Consolidation",
+          "note": "Printed \"as10 kN/m³\", without a space."
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "A seepage flow condition is shown in the figure. The saturated unit weight of the soil $\\gamma_{sat}$ = 18 kN/m$^3$. Using unit weight of water, $\\gamma_w$ = 9.81 kN/m$^3$, the effective vertical stress (expressed in kN/m$^2$) on plane $X$-$X$ is ______",
+          "image": "q43.png",
+          "answer": "65.3,65.6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Effective Stress"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "A drained triaxial compression test on a saturated clay yielded the effective shear strength parameters as $c'$ = 15 kPa and $\\phi'$ = 22°. Consolidated Undrained triaxial test on an identical sample of this clay at a cell pressure of 200 kPa developed a pore water pressure of 150 kPa at failure. The deviator stress (expressed in kPa) at failure is ______",
+          "answer": "100,110",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Triaxial Test"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "A concrete gravity dam section is shown in the figure. Assuming unit weight of water as 10 kN/m$^3$ and unit weight of concrete as 24 kN/m$^3$, the uplift force per unit length of the dam (expressed in kN/m) at PQ is ______",
+          "image": "q45.png",
+          "answer": "10490,10510",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Gravity Dams"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "Seepage is occurring through a porous media shown in the figure. The hydraulic conductivity values ($k_1$, $k_2$, $k_3$) are in m/day.\n\nThe seepage discharge (m$^3$/day per m) through the porous media at section PQ is",
+          "image": "q46.png",
+          "options": {
+            "A": "$\\frac{7}{12}$",
+            "B": "$\\frac{1}{2}$",
+            "C": "$\\frac{9}{16}$",
+            "D": "$\\frac{3}{4}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Seepage"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "A 4 m wide rectangular channel, having bed slope of 0.001 carries a discharge of 16 m$^3$/s. Considering Manning's roughness coefficient = 0.012 and $g$ = 10 m/s$^2$, the category of the channel slope is",
+          "options": {
+            "A": "horizontal",
+            "B": "mild",
+            "C": "critical",
+            "D": "steep"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Water Resources Engineering",
+          "topic": "Open Channel Flow"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "A sector gate is provided on a spillway as shown in the figure. Assuming $g$ = 10 m/s$^2$, the resultant force per meter length (expressed in kN/m) on the gate will be ______",
+          "image": "q48.png",
+          "answer": "126,128",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Hydrostatic Forces"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "A hydraulically efficient trapezoidal channel section has a uniform flow depth of 2 m. The bed width (expressed in m) of the channel is ______",
+          "answer": "2.29,2.32",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Open Channel Flow"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "Effluent from an industry 'A' has a pH of 4.2. The effluent from another industry 'B' has double the hydroxyl ($\\text{OH}^-$) ion concentration than the effluent from industry 'A'. pH of effluent from the industry 'B' will be ______",
+          "answer": "4.4,4.6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Water Quality"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "An electrostatic precipitator (ESP) with 5600 m$^2$ of collector plate area is 96 percent efficient in treating 185 m$^3$/s of flue gas from a 200 MW thermal power plant. It was found that in order to achieve 97 percent efficiency, the collector plate area should be 6100 m$^2$. In order to increase the efficiency to 99 percent, the ESP collector plate area (expressed in m$^2$) would be ______",
+          "answer": "8000,8040",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Air Pollution Control"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "The 2-day and 4-day BOD values of a sewage sample are 100 mg/L and 155 mg/L, respectively. The value of BOD rate constant (expressed in per day) is ______",
+          "answer": "0.29,0.31",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "BOD"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "A two lane, one-way road with radius of 50 m is predominantly carrying lorries with wheelbase of 5 m. The speed of lorries is restricted to be between 60 kmph and 80 kmph. The mechanical widening and psychological widening required at 60 kmph are designated as $w_{me,60}$ and $w_{ps,60}$, respectively. The mechanical widening and psychological widening required at 80 kmph are designated as $w_{me,80}$ and $w_{ps,80}$, respectively. The correct values of $w_{me,60}$, $w_{ps,60}$, $w_{me,80}$, $w_{ps,80}$, respectively are",
+          "options": {
+            "A": "0.89 m, 0.50 m, 1.19 m, and 0.50 m",
+            "B": "0.50 m, 0.89 m, 0.50 m, and 1.19 m",
+            "C": "0.50 m, 1.19 m, 0.50 m, and 0.89 m",
+            "D": "1.19 m, 0.50 m, 0.89 m, and 0.50 m"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Transportation Engineering",
+          "topic": "Extra Widening of Pavement"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "While traveling along and against the traffic stream, a moving observer measured the relative flows as 50 vehicles/hr and 200 vehicles/hr, respectively. The average speeds of the moving observer while traveling along and against the stream are 20 km/hr and 30 km/hr, respectively. The density of the traffic stream (expressed in vehicles/km) is ______",
+          "answer": "2.9,3.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Moving Observer Method"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "The vertical angles subtended by the top of a tower T at two instrument stations set up at P and Q, are shown in the figure. The two stations are in line with the tower and spaced at a distance of 60 m. Readings taken from these two stations on a leveling staff placed at the benchmark (BM = 450.000 m) are also shown in the figure. The reduced level of the top of the tower T (expressed in m) is ______",
+          "image": "q55.png",
+          "answer": "476.500,477.500",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geomatics Engineering",
+          "topic": "Trigonometric Levelling"
+        }
+      ]
+    }
+  ]
+}

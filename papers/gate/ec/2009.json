@@ -1,0 +1,1040 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ec-2009",
+  "exam": "GATE",
+  "branch": "EC",
+  "year": 2009,
+  "set": null,
+  "title": "GATE 2009 Electronics and Communication Engineering",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 60,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "EC2009.pdf",
+    "answerKey": "missing"
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "text": "Consider a silicon p-n junction at room temperature having the following parameters:\n\nDoping on the n-side = $1\\times 10^{17}$ cm$^{-3}$\nDepletion width on the n-side = 0.1 $\\mu$m\nDepletion width on the p-side = 1.0 $\\mu$m\nIntrinsic carrier concentration = $1.4\\times 10^{10}$ cm$^{-3}$\nThermal voltage = 26 mV\nPermittivity of free space = $8.85\\times 10^{-14}$ F · cm$^{-1}$\nDielectric constant of silicon = 12"
+    },
+    {
+      "id": "p2",
+      "text": "The Nyquist plot of a stable transfer function $G(s)$ is shown in the figure. We are interested in the stability of the closed loop system in the feedback configuration shown.",
+      "image": "p2.png"
+    },
+    {
+      "id": "p3",
+      "text": "The amplitude of a random signal is uniformly distributed between $-5$ V and 5 V."
+    },
+    {
+      "id": "p4",
+      "text": "Consider the CMOS circuit shown, where the gate voltage $V_G$ of the n-MOSFET is increased from zero, while the gate voltage of the p-MOSFET is kept constant at 3 V. Assume that, for both transistors, the magnitude of the threshold voltage is 1 V and the product of the transconductance parameter and the (W/L) ratio, i.e. the quantity $\\mu C_{ox}(W/L)$, is 1 mA · V$^{-2}$.",
+      "image": "p4.png"
+    },
+    {
+      "id": "p5",
+      "text": "Two products are sold from a vending machine, which has two push buttons $P_1$ and $P_2$. When a button is pressed, the price of the corresponding product is displayed in a 7-segment display.\n\nIf no buttons are pressed, ‘0’ is displayed, signifying ‘Rs. 0’.\nIf only $P_1$ is pressed, ‘2’ is displayed, signifying ‘Rs. 2’.\nIf only $P_2$ is pressed, ‘5’ is displayed, signifying ‘Rs. 5’.\nIf both $P_1$ and $P_2$ are pressed, ‘E’ is displayed, signifying ‘Error’.\n\nThe names of the segments in the 7-segment display, and the glow of the display for ‘0’, ‘2’, ‘5’ and ‘E’, are shown below.\n\nConsider\n\n(i) push button pressed/not pressed is equivalent to logic 1/0 respectively,\n(ii) a segment glowing / not glowing in the display is equivalent to logic 1/0 respectively.",
+      "image": "p5.png"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Electronics and Communication Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "The order of the differential equation $\\frac{d^2y}{dt^2}+\\left(\\frac{dy}{dt}\\right)^3+y^4=e^{-t}$ is",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The Fourier series of a real periodic function has only\n\nP. cosine terms if it is even\nQ. sine terms if it is even\nR. cosine terms if it is odd\nS. sine terms if it is odd\n\nWhich of the above statements are correct ?",
+          "options": {
+            "A": "P and S",
+            "B": "P and R",
+            "C": "Q and S",
+            "D": "Q and R"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Fourier Series"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "A function is given by $f(t)=\\sin^2 t+\\cos 2t$. Which of the following is true ?",
+          "options": {
+            "A": "$f$ has frequency components at 0 and $1/2\\pi$ Hz",
+            "B": "$f$ has frequency components at 0 and $1/\\pi$ Hz",
+            "C": "$f$ has frequency components at $1/2\\pi$ and $1/\\pi$ Hz",
+            "D": "$f$ has frequency components at 0, $1/2\\pi$ and $1/\\pi$ Hz"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Frequency Components"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "A fully charged mobile phone with a 12 V battery is good for a 10 minute talk-time. Assume that, during the talk-time, the battery delivers a constant current of 2 A and its voltage drops linearly from 12 V to 10 V as shown in the figure. How much energy does the battery deliver during this talk-time ?",
+          "image": "q4.png",
+          "options": {
+            "A": "220 J",
+            "B": "12 kJ",
+            "C": "13.2 kJ",
+            "D": "14.4 kJ"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Energy and Power"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "In an n-type silicon crystal at room temperature, which of the following can have a concentration of $4\\times 10^{19}$ cm$^{-3}$ ?",
+          "options": {
+            "A": "Silicon atoms",
+            "B": "Holes",
+            "C": "Dopant atoms",
+            "D": "Valence electrons"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electronic Devices",
+          "topic": "Carrier Concentration"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "The full forms of the abbreviations TTL and CMOS in reference to logic families are",
+          "options": {
+            "A": "Triple Transistor Logic and Chip Metal Oxide Semiconductor",
+            "B": "Tristate Transistor Logic and Chip Metal Oxide Semiconductor",
+            "C": "Transistor Transistor Logic and Complementary Metal Oxide Semiconductor",
+            "D": "Tristate Transistor Logic and Complementary Metal Oxide Silicon"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "Logic Families"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "The ROC of Z-transform of the discrete time sequence $x(n)=\\left(\\frac{1}{3}\\right)^n u(n)-\\left(\\frac{1}{2}\\right)^n u(-n-1)$ is",
+          "options": {
+            "A": "$\\frac{1}{3}<|z|<\\frac{1}{2}$",
+            "B": "$|z|>\\frac{1}{2}$",
+            "C": "$|z|<\\frac{1}{3}$",
+            "D": "$2<|z|<3$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Z-Transform"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "The magnitude plot of a rational transfer function $G(s)$ with real coefficients is shown below. Which of the following compensators has such a magnitude plot ?",
+          "image": "q8.png",
+          "options": {
+            "A": "Lead compensator",
+            "B": "Lag compensator",
+            "C": "PID compensator",
+            "D": "Lead-lag compensator"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Compensators"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "A white noise process $X(t)$ with two-sided power spectral density $1\\times 10^{-10}$ W/Hz is input to a filter whose magnitude squared response is shown below.\n\nThe power of the output process $Y(t)$ is given by",
+          "image": "q9.png",
+          "options": {
+            "A": "$5\\times 10^{-7}$ W",
+            "B": "$1\\times 10^{-6}$ W",
+            "C": "$2\\times 10^{-6}$ W",
+            "D": "$1\\times 10^{-5}$ W"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Communications",
+          "topic": "Random Processes"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following statements is true regarding the fundamental mode of the metallic waveguides shown ?",
+          "image": "q10.png",
+          "options": {
+            "A": "Only P has no cutoff-frequency",
+            "B": "Only Q has no cutoff-frequency",
+            "C": "Only R has no cutoff-frequency",
+            "D": "All three have cut-off frequencies"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetics",
+          "topic": "Waveguides"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "A fair coin is tossed 10 times. What is the probability that ONLY the first two tosses will yield heads ?",
+          "options": {
+            "A": "$\\left(\\frac{1}{2}\\right)^2$",
+            "B": "${}^{10}C_2\\left(\\frac{1}{2}\\right)^2$",
+            "C": "$\\left(\\frac{1}{2}\\right)^{10}$",
+            "D": "${}^{10}C_2\\left(\\frac{1}{2}\\right)^{10}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "If the power spectral density of stationary random process is a sinc-squared function of frequency, the shape of its autocorrelation is",
+          "optionImages": {
+            "A": "q12-a.png",
+            "B": "q12-b.png",
+            "C": "q12-c.png",
+            "D": "q12-d.png"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Communications",
+          "topic": "Autocorrelation"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "If $f(z)=c_0+c_1z^{-1}$, then $\\oint\\limits_{\\text{unit circle}}\\frac{1+f(z)}{z}\\,dz$ is given by",
+          "options": {
+            "A": "$2\\pi c_1$",
+            "B": "$2\\pi(1+c_0)$",
+            "C": "$2\\pi jc_1$",
+            "D": "$2\\pi j(1+c_0)$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Integration"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "In the interconnection of ideal sources shown in the figure, it is known that the 60 V source is absorbing power.\n\nWhich of the following can be the value of the current source $I$ ?",
+          "image": "q14.png",
+          "options": {
+            "A": "10 A",
+            "B": "13 A",
+            "C": "15 A",
+            "D": "18 A"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Circuit Analysis"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "The ratio of the mobility to the diffusion coefficient in a semiconductor has the units",
+          "options": {
+            "A": "V$^{-1}$",
+            "B": "cm · V$^{-1}$",
+            "C": "V · cm$^{-1}$",
+            "D": "V · s"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electronic Devices",
+          "topic": "Mobility and Diffusion"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "In a microprocessor, the service routine for a certain interrupt starts from a fixed location of memory which cannot be externally set, but the interrupt can be delayed or rejected. Such an interrupt is",
+          "options": {
+            "A": "non-maskable and non-vectored",
+            "B": "maskable and non-vectored",
+            "C": "non-maskable and vectored",
+            "D": "maskable and vectored"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "Microprocessor Interrupts"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "If the transfer function of the following network is $\\frac{V_o(s)}{V_i(s)}=\\frac{1}{2+sCR}$,\n\nthe value of the load resistance $R_L$ is",
+          "image": "q17.png",
+          "options": {
+            "A": "$R/4$",
+            "B": "$R/2$",
+            "C": "$R$",
+            "D": "$2R$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Transfer Function"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the system $\\frac{dx}{dt}=Ax+Bu$ with $A=\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}$ and $B=\\begin{bmatrix}p\\\\q\\end{bmatrix}$ where $p$ and $q$ are arbitrary real numbers. Which of the following statements about the controllability of the system is true ?",
+          "options": {
+            "A": "The system is completely state controllable for any nonzero values of $p$ and $q$",
+            "B": "Only $p=0$ and $q=0$ result in controllability",
+            "C": "The system is uncontrollable for all values of $p$ and $q$",
+            "D": "We cannot conclude about controllability from the given data"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Controllability"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "For a message signal $m(t)=\\cos(2\\pi f_mt)$ and carrier of frequency $f_c$, which of the following represents a single side-band (SSB) signal ?",
+          "options": {
+            "A": "$\\cos(2\\pi f_mt)\\cos(2\\pi f_ct)$",
+            "B": "$\\cos(2\\pi f_ct)$",
+            "C": "$\\cos[2\\pi(f_c+f_m)t]$",
+            "D": "$[1+\\cos(2\\pi f_mt]\\cos(2\\pi f_ct)$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Communications",
+          "topic": "Amplitude Modulation",
+          "note": "In option (D) the closing round bracket after f_m t is missing in print; typed as printed."
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "Two infinitely long wires carrying current are as shown in the figure below. One wire is in the y-z plane and parallel to the y-axis. The other wire is in the x-y plane and parallel to the x-axis. Which components of the resulting magnetic field are non-zero at the origin ?",
+          "image": "q20.png",
+          "options": {
+            "A": "$x,y,z$ components",
+            "B": "$x,y$ components",
+            "C": "$y,z$ components",
+            "D": "$x,z$ components"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetics",
+          "topic": "Magnetic Field of Currents"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider two independent random variables $X$ and $Y$ with identical distributions. The variables $X$ and $Y$ take values 0, 1 and 2 with probabilities $\\frac{1}{2}$, $\\frac{1}{4}$ and $\\frac{1}{4}$ respectively. What is the conditional probability $P\\left(X+Y=2\\,|\\,X-Y=0\\right)$ ?",
+          "options": {
+            "A": "0",
+            "B": "$\\frac{1}{16}$",
+            "C": "$\\frac{1}{6}$",
+            "D": "1"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Conditional Probability"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "The Taylor series expansion of $\\frac{\\sin x}{x-\\pi}$ at $x=\\pi$ is given by",
+          "options": {
+            "A": "$1+\\frac{(x-\\pi)^2}{3!}+\\ldots$",
+            "B": "$-1-\\frac{(x-\\pi)^2}{3!}+\\ldots$",
+            "C": "$1-\\frac{(x-\\pi)^2}{3!}+\\ldots$",
+            "D": "$-1+\\frac{(x-\\pi)^2}{3!}+\\ldots$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Taylor Series"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "If a vector field $\\vec{V}$ is related to another vector field $\\vec{A}$ through $\\vec{V}=\\nabla\\times\\vec{A}$, which of the following is true ? Note: $C$ and $S_C$ refer to any closed contour and any surface whose boundary is $C$.",
+          "options": {
+            "A": "$\\oint\\limits_C \\vec{V}\\cdot\\vec{dl}=\\iint\\limits_{S_C} \\vec{A}\\cdot\\vec{dS}$",
+            "B": "$\\oint\\limits_C \\vec{A}\\cdot\\vec{dl}=\\iint\\limits_{S_C} \\vec{V}\\cdot\\vec{dS}$",
+            "C": "$\\oint\\limits_C \\nabla\\times\\vec{V}\\cdot\\vec{dl}=\\iint\\limits_{S_C} \\nabla\\times\\vec{A}\\cdot\\vec{dS}$",
+            "D": "$\\oint\\limits_C \\nabla\\times\\vec{A}\\cdot\\vec{dl}=\\iint\\limits_{S_C} \\vec{V}\\cdot\\vec{dS}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetics",
+          "topic": "Stokes' Theorem"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "Given that $F(s)$ is the one-sided Laplace transform of $f(t)$, the Laplace transform of $\\int\\limits_0^t f(\\tau)\\,d\\tau$ is",
+          "options": {
+            "A": "$sF(s)-f(0)$",
+            "B": "$\\frac{1}{s}F(s)$",
+            "C": "$\\int\\limits_0^s F(\\tau)\\,d\\tau$",
+            "D": "$\\frac{1}{s}[F(s)-f(0)]$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "Match each differential equation in Group I to its family of solution curves from Group II.\n\n$$\\begin{array}{ll}\\text{Group I}&\\text{Group II}\\\\\\text{P. }\\frac{dy}{dx}=\\frac{y}{x}&\\text{1. Circles}\\\\\\text{Q. }\\frac{dy}{dx}=-\\frac{y}{x}&\\text{2. Straight lines}\\\\\\text{R. }\\frac{dy}{dx}=\\frac{x}{y}&\\text{3. Hyperbolas}\\\\\\text{S. }\\frac{dy}{dx}=-\\frac{x}{y}&\\end{array}$$",
+          "options": {
+            "A": "P-2, Q-3, R-3, S-1",
+            "B": "P-1, Q-3, R-2, S-1",
+            "C": "P-2, Q-1, R-3, S-3",
+            "D": "P-3, Q-2, R-1, S-2"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "The eigen values of the following matrix are $$\\begin{bmatrix}-1&3&5\\\\-3&-1&6\\\\0&0&3\\end{bmatrix}$$",
+          "options": {
+            "A": "$3,\\ 3+5j,\\ 6-j$",
+            "B": "$-6+5j,\\ 3+j,\\ 3-j$",
+            "C": "$3+j,\\ 3-j,\\ 5+j$",
+            "D": "$3,\\ -1+3j,\\ -1-3j$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "An AC source of RMS voltage 20 V with internal impedance $Z_s=(1+2j)\\ \\Omega$ feeds a load of impedance $Z_L=(7+4j)\\ \\Omega$ in the figure below. The reactive power consumed by the load is",
+          "image": "q27.png",
+          "options": {
+            "A": "8 VAR",
+            "B": "16 VAR",
+            "C": "28 VAR",
+            "D": "32 VAR"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "AC Power"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "The switch in the circuit shown was on position $a$ for a long time, and is moved to position $b$ at time $t=0$. The current $i(t)$ for $t>0$ is given by",
+          "image": "q28.png",
+          "options": {
+            "A": "$0.2e^{-125t}u(t)$ mA",
+            "B": "$20e^{-1250t}u(t)$ mA",
+            "C": "$0.2e^{-1250t}u(t)$ mA",
+            "D": "$20e^{-1000t}u(t)$ mA"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Transient Analysis"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown, what value of $R_L$ maximizes the power delivered to $R_L$ ?",
+          "image": "q29.png",
+          "options": {
+            "A": "2.4 $\\Omega$",
+            "B": "$\\frac{8}{3}\\ \\Omega$",
+            "C": "4 $\\Omega$",
+            "D": "6 $\\Omega$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Maximum Power Transfer"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "The time domain behavior of an $RL$ circuit is represented by $$L\\frac{di}{dt}+Ri=V_o\\left(1+Be^{-Rt/L}\\sin t\\right)u(t).$$\n\nFor an initial current of $i(0)=\\frac{V_o}{R}$, the steady state value of the current is given by",
+          "options": {
+            "A": "$i(t)\\to\\frac{V_0}{R}$",
+            "B": "$i(t)\\to\\frac{2V_0}{R}$",
+            "C": "$i(t)\\to\\frac{V_0}{R}(1+B)$",
+            "D": "$i(t)\\to\\frac{2V_0}{R}(1+B)$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Transient Analysis"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit below, the diode is ideal. The voltage $V$ is given by",
+          "image": "q31.png",
+          "options": {
+            "A": "$\\min(V_i,1)$",
+            "B": "$\\max(V_i,1)$",
+            "C": "$\\min(-V_i,1)$",
+            "D": "$\\max(-V_i,1)$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog Circuits",
+          "topic": "Diode Circuits"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following two statements about the internal conditions in an n-channel MOSFET operating in the active region.\n\nS1: The inversion charge decreases from source to drain\nS2: The channel potential increases from source to drain\n\nWhich of the following is correct ?",
+          "options": {
+            "A": "Only S2 is true",
+            "B": "Both S1 and S2 are false.",
+            "C": "Both S1 and S2 are true, but S2 is not a reason for S1",
+            "D": "Both S1 and S2 are true, and S2 is a reason for S1"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electronic Devices",
+          "topic": "MOSFET"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "In the following astable multivibrator circuit, which properties of $v_o(t)$ depend on $R_2$ ?",
+          "image": "q33.png",
+          "options": {
+            "A": "Only the frequency",
+            "B": "Only the amplitude",
+            "C": "Both the amplitude and the frequency",
+            "D": "Neither the amplitude nor the frequency"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog Circuits",
+          "topic": "Astable Multivibrator"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown below, the op-amp is ideal, the transistor has $V_{BE}=0.6$ V and $\\beta=150$. Decide whether the feedback in the circuit is positive or negative and determine the voltage $V$ at the output of the op-amp.",
+          "image": "q34.png",
+          "options": {
+            "A": "Positive feedback, $V=10$ V",
+            "B": "Positive feedback, $V=0$ V",
+            "C": "Negative feedback, $V=5$ V",
+            "D": "Negative feedback, $V=2$ V"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog Circuits",
+          "topic": "Op-Amp Feedback"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "A small signal source $v_i(t)=A\\cos 20t+B\\sin 10^6t$ is applied to a transistor amplifier as shown below. The transistor has $\\beta=150$ and $h_{ie}=3\\text{ k}\\Omega$. Which expression best approximates $v_o(t)$ ?",
+          "image": "q35.png",
+          "options": {
+            "A": "$v_o(t)=-1500(A\\cos 20t+B\\sin 10^6t)$",
+            "B": "$v_o(t)=-150(A\\cos 20t+B\\sin 10^6t)$",
+            "C": "$v_o(t)=-1500B\\sin 10^6t$",
+            "D": "$v_o(t)=-150B\\sin 10^6t$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog Circuits",
+          "topic": "BJT Amplifier"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "If $X=1$ in the logic equation $\\left[X+Z\\{\\overline{Y}+(\\overline{Z}+X\\overline{Y})\\}\\right]\\{\\overline{X}+\\overline{Z}(X+Y)\\}=1$, then",
+          "options": {
+            "A": "$Y=Z$",
+            "B": "$Y=\\overline{Z}$",
+            "C": "$Z=1$",
+            "D": "$Z=0$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "Boolean Algebra"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "What are the minimum number of 2-to-1 multiplexers required to generate a 2-input AND gate and a 2-input Ex-OR gate ?",
+          "options": {
+            "A": "1 and 2",
+            "B": "1 and 3",
+            "C": "1 and 1",
+            "D": "2 and 2"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "Multiplexers"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "Refer to the NAND and NOR latches shown in the figure. The inputs $(P_1,P_2)$ for both the latches are first made (0,1) and then, after a few seconds, made (1,1). The corresponding stable outputs $(Q_1,Q_2)$ are",
+          "image": "q38.png",
+          "options": {
+            "A": "NAND: first (0,1) then (0,1) NOR: first (1,0) then (0,0)",
+            "B": "NAND: first (1,0) then (1,0) NOR: first (1,0) then (1,0)",
+            "C": "NAND: first (1,0) then (1,0) NOR: first (1,0) then (0,0)",
+            "D": "NAND: first (1,0) then (1,1) NOR: first (0,1) then (0,1)"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "Latches"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "What are the counting states $(Q_1,Q_2)$ for the counter shown in the figure below ?",
+          "image": "q39.png",
+          "options": {
+            "A": "11, 10, 00, 11, 10,....",
+            "B": "01, 10, 11, 00, 01,....",
+            "C": "00, 11, 01, 10, 00,....",
+            "D": "01, 10, 00, 01, 10,...."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "Counters"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "A system with transfer function $H(z)$ has impulse response $h(\\cdot)$ defined as $h(2)=1$, $h(3)=-1$ and $h(k)=0$ otherwise. Consider the following statements.\n\nS1: $H(z)$ is a low-pass filter.\nS2: $H(z)$ is an FIR filter.\n\nWhich of the following is correct ?",
+          "options": {
+            "A": "Only S2 is true",
+            "B": "Both S1 and S2 are false",
+            "C": "Both S1 and S2 are true, and S2 is a reason for S1",
+            "D": "Both S1 and S2 are true, but S2 is not a reason for S1"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Digital Filters"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a system whose input $x$ and output $y$ are related by the equation $$y(t)=\\int\\limits_{-\\infty}^{\\infty}x(t-\\tau)h(2\\tau)\\,d\\tau,$$ where $h(t)$ is shown in the graph.\n\nWhich of the following four properties are possessed by the system ?\n\nBIBO: Bounded input gives a bounded output.\nCausal: The system is causal.\nLP: The system is low pass.\nLTI: The system is linear and time-invariant.",
+          "image": "q41.png",
+          "options": {
+            "A": "Causal, LP",
+            "B": "BIBO, LTI",
+            "C": "BIBO, Causal, LTI",
+            "D": "LP, LTI"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "System Properties"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "The 4-point Discrete Fourier Transform (DFT) of a discrete time sequence {1, 0, 2, 3} is",
+          "options": {
+            "A": "[$0,\\ -2+2j,\\ 2,\\ -2-2j$]",
+            "B": "[$2,\\ 2+2j,\\ 6,\\ 2-2j$]",
+            "C": "[$6,\\ 1-3j,\\ 2,\\ 1+3j$]",
+            "D": "[$6,\\ -1+3j,\\ 0,\\ -1-3j$]"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "DFT"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "The feedback configuration and the pole-zero locations of $G(s)=\\frac{s^2-2s+2}{s^2+2s+2}$ are shown below. The root locus for negative values of $k$, i.e. for $-\\infty<k<0$, has breakaway/ break-in points and angle of departure at pole P (with respect to the positive real axis) equal to",
+          "image": "q43.png",
+          "options": {
+            "A": "$\\pm\\sqrt{2}$ and $0^\\circ$",
+            "B": "$\\pm\\sqrt{2}$ and $45^\\circ$",
+            "C": "$\\pm\\sqrt{3}$ and $0^\\circ$",
+            "D": "$\\pm\\sqrt{3}$ and $45^\\circ$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Root Locus"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "An LTI system having transfer function $\\frac{s^2+1}{s^2+2s+1}$ and input $x(t)=\\sin(t+1)$ is in steady state. The output is sampled at a rate $\\omega_s$ rad/s to obtain the final output $\\{y(k)\\}$. Which of the following is true ?",
+          "options": {
+            "A": "$y(\\cdot)$ is zero for all sampling frequencies $\\omega_s$",
+            "B": "$y(\\cdot)$ is nonzero for all sampling frequencies $\\omega_s$",
+            "C": "$y(\\cdot)$ is nonzero for $\\omega_s>2$, but zero for $\\omega_s<2$",
+            "D": "$y(\\cdot)$ is zero for $\\omega_s>2$, but nonzero for $\\omega_s<2$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "LTI Systems"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "The unit step response of an under-damped second order system has steady state value of $-2$. Which one of the following transfer functions has these properties ?",
+          "options": {
+            "A": "$\\frac{-2.24}{s^2+2.59s+1.12}$",
+            "B": "$\\frac{-3.82}{s^2+1.91s+1.91}$",
+            "C": "$\\frac{-2.24}{s^2-2.59s+1.12}$",
+            "D": "$\\frac{-3.82}{s^2-1.91s+1.91}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Second-Order Systems"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "A discrete random variable $X$ takes values from 1 to 5 with probabilities as shown in the table. A student calculates the mean of $X$ as 3.5 and her teacher calculates the variance of $X$ as 1.5. Which of the following statements is true ?\n\n$$\\begin{array}{|c|c|c|c|c|c|}\\hline k&1&2&3&4&5\\\\\\hline P(X=k)&0.1&0.2&0.4&0.2&0.1\\\\\\hline\\end{array}$$",
+          "options": {
+            "A": "Both the student and the teacher are right",
+            "B": "Both the student and the teacher are wrong",
+            "C": "The student is wrong but the teacher is right",
+            "D": "The student is right but the teacher is wrong"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Random Variables"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "A message signal given by $$m(t)=\\left(\\frac{1}{2}\\right)\\cos\\omega_1t-\\left(\\frac{1}{2}\\right)\\sin\\omega_2t$$ is amplitude-modulated with a carrier of frequency $\\omega_c$ to generate $$s(t)=[1+m(t)]\\cos\\omega_ct$$ What is the power efficiency achieved by this modulation scheme ?",
+          "options": {
+            "A": "8.33 %",
+            "B": "11.11 %",
+            "C": "20 %",
+            "D": "25 %"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Communications",
+          "topic": "Amplitude Modulation"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "A communication channel with AWGN operating at a signal to noise ratio $SNR\\gg 1$ and bandwidth $B$ has capacity $C_1$. If the $SNR$ is doubled keeping $B$ constant, the resulting capacity $C_2$ is given by",
+          "options": {
+            "A": "$C_2\\approx 2C_1$",
+            "B": "$C_2\\approx C_1+B$",
+            "C": "$C_2\\approx C_1+2B$",
+            "D": "$C_2\\approx C_1+0.3B$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Communications",
+          "topic": "Channel Capacity"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "A magnetic field in air is measured to be $$\\vec{B}=B_0\\left(\\frac{x}{x^2+y^2}\\hat{y}-\\frac{y}{x^2+y^2}\\hat{x}\\right)$$ What current distribution leads to this field ? [Hint: The algebra is trivial in cylindrical coordinates.]",
+          "options": {
+            "A": "$\\vec{J}=-\\frac{B_0\\hat{z}}{\\mu_0}\\left(\\frac{1}{x^2+y^2}\\right),\\ r\\neq 0$",
+            "B": "$\\vec{J}=-\\frac{B_0\\hat{z}}{\\mu_0}\\left(\\frac{2}{x^2+y^2}\\right),\\ r\\neq 0$",
+            "C": "$\\vec{J}=0,\\ r\\neq 0$",
+            "D": "$\\vec{J}=\\frac{B_0\\hat{z}}{\\mu_0}\\left(\\frac{1}{x^2+y^2}\\right),\\ r\\neq 0$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetics",
+          "topic": "Ampere's Law"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "A transmission line terminates in two branches, each of length $\\lambda/4$, as shown. The branches are terminated by 50 $\\Omega$ loads. The lines are lossless and have the characteristic impedances shown. Determine the impedance $Z_i$ as seen by the source.",
+          "image": "q50.png",
+          "options": {
+            "A": "200 $\\Omega$",
+            "B": "100 $\\Omega$",
+            "C": "50 $\\Omega$",
+            "D": "25 $\\Omega$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetics",
+          "topic": "Transmission Lines"
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "The built-in potential of the junction",
+          "options": {
+            "A": "is 0.70 V",
+            "B": "is 0.76 V",
+            "C": "is 0.82 V",
+            "D": "cannot be estimated from the data given"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electronic Devices",
+          "topic": "p-n Junction",
+          "passage": "p1"
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "The peak electric field in the device is",
+          "options": {
+            "A": "0.15 MV · cm$^{-1}$, directed from p-region to n-region",
+            "B": "0.15 MV · cm$^{-1}$, directed from n-region to p-region",
+            "C": "1.80 MV · cm$^{-1}$, directed from p-region to n-region",
+            "D": "1.80 MV · cm$^{-1}$, directed from n-region to p-region"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electronic Devices",
+          "topic": "p-n Junction",
+          "passage": "p1"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following statements is true ?",
+          "options": {
+            "A": "$G(s)$ is an all-pass filter",
+            "B": "$G(s)$ has a zero in the right-half plane",
+            "C": "$G(s)$ is the impedance of a passive network",
+            "D": "$G(s)$ is marginally stable"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Nyquist Plot",
+          "passage": "p2"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "The gain and phase margins of $G(s)$ for closed loop stability are",
+          "options": {
+            "A": "6 dB and $180^\\circ$",
+            "B": "3 dB and $180^\\circ$",
+            "C": "6 dB and $90^\\circ$",
+            "D": "3 dB and $90^\\circ$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Gain and Phase Margin",
+          "passage": "p2"
+        },
+        {
+          "number": 55,
+          "type": "SINGLE_CORRECT",
+          "text": "If the signal to quantization noise ratio required in uniformly quantizing the signal is 43.5 dB, the step size of the quantization is approximately",
+          "options": {
+            "A": "0.0333 V",
+            "B": "0.05 V",
+            "C": "0.0667 V",
+            "D": "0.10 V"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Communications",
+          "topic": "Quantization",
+          "passage": "p3"
+        },
+        {
+          "number": 56,
+          "type": "SINGLE_CORRECT",
+          "text": "If the positive values of the signal are uniformly quantized with a step size of 0.05 V, and the negative values are uniformly quantized with a step size of 0.1 V, the resulting signal to quantization noise ratio is approximately",
+          "options": {
+            "A": "46 dB",
+            "B": "43.8 dB",
+            "C": "42 dB",
+            "D": "40 dB"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Communications",
+          "topic": "Quantization",
+          "passage": "p3"
+        },
+        {
+          "number": 57,
+          "type": "SINGLE_CORRECT",
+          "text": "For small increase in $V_G$ beyond 1 V, which of the following gives the correct description of the region of operation of each MOSFET ?",
+          "options": {
+            "A": "Both the MOSFETs are in saturation region",
+            "B": "Both the MOSFETs are in triode region",
+            "C": "n-MOSFET is in triode and p-MOSFET is in saturation region",
+            "D": "n-MOSFET is in saturation and p-MOSFET is in triode region"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog Circuits",
+          "topic": "CMOS Inverter",
+          "passage": "p4"
+        },
+        {
+          "number": 58,
+          "type": "SINGLE_CORRECT",
+          "text": "Estimate the output voltage $V_o$ for $V_G=1.5$ V. [Hint: Use the appropriate current-voltage equation for each MOSFET, based on the answer to Q.57.]",
+          "options": {
+            "A": "$4-\\frac{1}{\\sqrt{2}}$ V",
+            "B": "$4+\\frac{1}{\\sqrt{2}}$ V",
+            "C": "$4-\\frac{\\sqrt{3}}{2}$ V",
+            "D": "$4+\\frac{\\sqrt{3}}{2}$ V"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "CMOS Inverter",
+          "passage": "p4"
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "If segments $a$ to $g$ are considered as functions of $P_1$ and $P_2$, then which of the following is correct ?",
+          "options": {
+            "A": "$g=\\overline{P}_1+P_2,\\ d=c+e$",
+            "B": "$g=P_1+P_2,\\ d=c+e$",
+            "C": "$g=\\overline{P}_1+P_2,\\ e=b+c$",
+            "D": "$g=P_1+P_2,\\ e=b+c$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "Combinational Logic",
+          "passage": "p5"
+        },
+        {
+          "number": 60,
+          "type": "SINGLE_CORRECT",
+          "text": "What are the minimum numbers of NOT gates and 2-input OR gates required to design the logic of the driver for this 7-segment display ?",
+          "options": {
+            "A": "3 NOT and 4 OR",
+            "B": "2 NOT and 4 OR",
+            "C": "1 NOT and 3 OR",
+            "D": "2 NOT and 3 OR"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Digital Circuits",
+          "topic": "Combinational Logic",
+          "passage": "p5"
+        }
+      ]
+    }
+  ]
+}

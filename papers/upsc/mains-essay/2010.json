@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "1.0",
+  "id": "upsc-mains-essay-2010",
+  "exam": "UPSC",
+  "branch": "MAINS-ESSAY",
+  "year": 2010,
+  "set": null,
+  "title": "UPSC Civil Services Main Examination 2010, Essay",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 200,
+  "totalQuestions": 4,
+  "source": {
+    "site": "https://vajiramandravi.com/upsc-previous-year-papers/",
+    "file": "UPSC_Essay_Question_Paper_2010_f495f9bf86.pdf",
+    "answerKey": "none"
+  },
+  "sections": [
+    {
+      "title": "Essay",
+      "instruction": "Write an essay on any one of the following topics. Examiners will pay special attention to the candidate’s grasp of his material, its relevance to the subject chosen, and to his ability to think constructively and to present his ideas concisely, logically and effectively.",
+      "attempt": 1,
+      "questions": [
+        {
+          "number": 1,
+          "type": "DESCRIPTIVE",
+          "text": "Geography may remain the same; history need not.",
+          "options": {},
+          "answer": null,
+          "marks": 200,
+          "negativeMarks": 0,
+          "subject": "Essay",
+          "topic": "Geography and history"
+        },
+        {
+          "number": 2,
+          "type": "DESCRIPTIVE",
+          "text": "Should a moratorium be imposed on all fresh mining in tribal areas of the country?",
+          "options": {},
+          "answer": null,
+          "marks": 200,
+          "negativeMarks": 0,
+          "subject": "Essay",
+          "topic": "Mining in tribal areas"
+        },
+        {
+          "number": 3,
+          "type": "DESCRIPTIVE",
+          "text": "Preparedness of our society for India’s global leadership role.",
+          "options": {},
+          "answer": null,
+          "marks": 200,
+          "negativeMarks": 0,
+          "subject": "Essay",
+          "topic": "India’s global leadership"
+        },
+        {
+          "number": 4,
+          "type": "DESCRIPTIVE",
+          "text": "From traditional Indian philanthropy to the Gates-Buffett model — a natural progression or a paradigm shift?",
+          "options": {},
+          "answer": null,
+          "marks": 200,
+          "negativeMarks": 0,
+          "subject": "Essay",
+          "topic": "Philanthropy"
+        }
+      ]
+    }
+  ]
+}

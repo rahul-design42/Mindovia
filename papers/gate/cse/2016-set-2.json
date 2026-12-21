@@ -1,0 +1,914 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-cse-2016-set-2",
+  "exam": "GATE",
+  "branch": "CSE",
+  "year": 2016,
+  "set": 2,
+  "title": "GATE 2016 Computer Science and Information Technology, Set 2",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "https://gate2024.iisc.ac.in/download/",
+    "file": "CS2016.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "The man who is now Municipal Commissioner worked as ______.",
+          "options": {
+            "A": "the security guard at a university",
+            "B": "a security guard at the university",
+            "C": "a security guard at university",
+            "D": "the security guard at the university"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Articles"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Nobody knows how the Indian cricket team is going to cope with the difficult and seamer-friendly wickets in Australia.\n\nChoose the option which is closest in meaning to the underlined phrase in the above sentence.",
+          "options": {
+            "A": "put up with",
+            "B": "put in with",
+            "C": "put down to",
+            "D": "put up against"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Phrasal verbs",
+          "note": "The underlined phrase in the printed sentence is \"cope with\"."
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Find the odd one in the following group of words.\n\nmock, deride, praise, jeer",
+          "options": {
+            "A": "mock",
+            "B": "deride",
+            "C": "praise",
+            "D": "jeer"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Odd one out"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Pick the odd one from the following options.",
+          "options": {
+            "A": "CADBE",
+            "B": "JHKIL",
+            "C": "XVYWZ",
+            "D": "ONPMQ"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Letter patterns"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "In a quadratic function, the value of the product of the roots $(\\alpha, \\beta)$ is 4. Find the value of\n\n$$\\frac{\\alpha^n + \\beta^n}{\\alpha^{-n} + \\beta^{-n}}$$",
+          "options": {
+            "A": "$n^4$",
+            "B": "$4^n$",
+            "C": "$2^{2n-1}$",
+            "D": "$4^{n-1}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Quadratic equations"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Among 150 faculty members in an institute, 55 are connected with each other through Facebook® and 85 are connected through WhatsApp®. 30 faculty members do not have Facebook® or WhatsApp® accounts. The number of faculty members connected only through Facebook® accounts is ______.",
+          "options": {
+            "A": "35",
+            "B": "45",
+            "C": "65",
+            "D": "90"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Sets"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Computers were invented for performing only high-end useful computations. However, it is no understatement that they have taken over our world today. The internet, for example, is ubiquitous. Many believe that the internet itself is an unintended consequence of the original invention. With the advent of mobile computing on our phones, a whole new dimension is now enabled. One is left wondering if all these developments are good or, more importantly, required.\n\nWhich of the statement(s) below is/are logically valid and can be inferred from the above paragraph?\n\n(i) The author believes that computers are not good for us.\n(ii) Mobile computers and the internet are both intended inventions",
+          "options": {
+            "A": "(i) only",
+            "B": "(ii) only",
+            "C": "both (i) and (ii)",
+            "D": "neither (i) nor (ii)"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical inference"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "All hill-stations have a lake. Ooty has two lakes.\n\nWhich of the statement(s) below is/are logically valid and can be inferred from the above sentences?\n\n(i) Ooty is not a hill-station.\n(ii) No hill-station can have more than one lake.",
+          "options": {
+            "A": "(i) only",
+            "B": "(ii) only",
+            "C": "both (i) and (ii)",
+            "D": "neither (i) nor (ii)"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical inference"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "In a $2 \\times 4$ rectangle grid shown below, each cell is a rectangle. How many rectangles can be observed in the grid?",
+          "image": "ga-q9.png",
+          "options": {
+            "A": "21",
+            "B": "27",
+            "C": "30",
+            "D": "36"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Counting figures"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the correct expression for $f(x)$ given in the graph.",
+          "image": "ga-q10.png",
+          "options": {
+            "A": "$f(x) = 1 - |x - 1|$",
+            "B": "$f(x) = 1 + |x - 1|$",
+            "C": "$f(x) = 2 - |x - 1|$",
+            "D": "$f(x) = 2 + |x - 1|$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Graphs of functions"
+        }
+      ]
+    },
+    {
+      "title": "Computer Science and Information Technology",
+      "questions": [
+        {
+          "number": 1,
+          "type": "NUMERIC",
+          "text": "Consider the following expressions:\n\n(i) false\n(ii) $Q$\n(iii) true\n(iv) $P \\lor Q$\n(v) $\\lnot Q \\lor P$\n\nThe number of expressions given above that are logically implied by $P \\land (P \\Rightarrow Q)$ is ______.",
+          "answer": "4",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Discrete Mathematics",
+          "topic": "Propositional logic"
+        },
+        {
+          "number": 2,
+          "type": "NUMERIC",
+          "text": "Let $f(x)$ be a polynomial and $g(x) = f'(x)$ be its derivative. If the degree of $(f(x) + f(-x))$ is 10, then the degree of $(g(x) - g(-x))$ is ______.",
+          "answer": "9",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Polynomials"
+        },
+        {
+          "number": 3,
+          "type": "NUMERIC",
+          "text": "The minimum number of colours that is sufficient to vertex-colour any planar graph is ______.",
+          "answer": "4",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Discrete Mathematics",
+          "topic": "Graph colouring"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the systems, each consisting of $m$ linear equations in $n$ variables.\n\nI. If $m < n$, then all such systems have a solution\nII. If $m > n$, then none of these systems has a solution\nIII. If $m = n$, then there exists a system which has a solution\n\nWhich one of the following is CORRECT?",
+          "options": {
+            "A": "I, II and III are true",
+            "B": "Only II and III are true",
+            "C": "Only III is true",
+            "D": "None of them is true"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Systems of linear equations"
+        },
+        {
+          "number": 5,
+          "type": "NUMERIC",
+          "text": "Suppose that a shop has an equal number of LED bulbs of two different types. The probability of an LED bulb lasting more than 100 hours given that it is of Type 1 is 0.7, and given that it is of Type 2 is 0.4. The probability that an LED bulb chosen uniformly at random lasts more than 100 hours is ______.",
+          "answer": "0.55",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 6,
+          "type": "NUMERIC",
+          "text": "Suppose that the eigenvalues of matrix $A$ are $1, 2, 4$. The determinant of $(A^{-1})^T$ is ______.",
+          "answer": "0.124,0.126",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 7,
+          "type": "NUMERIC",
+          "text": "Consider an eight-bit ripple-carry adder for computing the sum of $A$ and $B$, where $A$ and $B$ are integers represented in 2’s complement form. If the decimal value of $A$ is one, the decimal value of $B$ that leads to the longest latency for the sum to stabilize is ______.",
+          "answer": "-1",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Digital Logic",
+          "topic": "Adders"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Let, $x_1 \\oplus x_2 \\oplus x_3 \\oplus x_4 = 0$ where $x_1, x_2, x_3, x_4$ are Boolean variables, and $\\oplus$ is the XOR operator. Which one of the following must always be TRUE?",
+          "options": {
+            "A": "$x_1 x_2 x_3 x_4 = 0$",
+            "B": "$x_1 x_3 + x_2 = 0$",
+            "C": "$\\bar{x}_1 \\oplus \\bar{x}_3 = \\bar{x}_2 \\oplus \\bar{x}_4$",
+            "D": "$x_1 + x_2 + x_3 + x_4 = 0$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Logic",
+          "topic": "Boolean algebra"
+        },
+        {
+          "number": 9,
+          "type": "NUMERIC",
+          "text": "Let $X$ be the number of distinct 16-bit integers in 2’s complement representation. Let $Y$ be the number of distinct 16-bit integers in sign magnitude representation.\nThen $X - Y$ is ______.",
+          "answer": "1",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Digital Logic",
+          "topic": "Number representation"
+        },
+        {
+          "number": 10,
+          "type": "NUMERIC",
+          "text": "A processor has 40 distinct instructions and 24 general purpose registers. A 32-bit instruction word has an opcode, two register operands and an immediate operand. The number of bits available for the immediate operand field is ______.",
+          "answer": "16",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Instruction formats"
+        },
+        {
+          "number": 11,
+          "type": "NUMERIC",
+          "text": "Breadth First Search (BFS) is started on a binary tree beginning from the root vertex. There is a vertex $t$ at a distance four from the root. If $t$ is the $n$-th vertex in this BFS traversal, then the maximum possible value of $n$ is ______.",
+          "answer": "31",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Algorithms",
+          "topic": "Breadth first search"
+        },
+        {
+          "number": 12,
+          "type": "NUMERIC",
+          "text": "The value printed by the following program is ______.\n\n```\nvoid f(int* p, int m){\n   m = m + 5;\n   *p = *p + m;\n   return;\n}\n\nvoid main(){\n   int i=5, j=10;\n\n   f(&i, j);\n   printf(\"%d\", i+j);\n}\n```",
+          "answer": "30",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Programming and Data Structures",
+          "topic": "Pointers"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "Assume that the algorithms considered here sort the input sequences in ascending order. If the input is already in ascending order, which of the following are TRUE?\n\nI. Quicksort runs in $\\Theta(n^2)$ time\nII. Bubblesort runs in $\\Theta(n^2)$ time\nIII. Mergesort runs in $\\Theta(n)$ time\nIV. Insertion sort runs in $\\Theta(n)$ time",
+          "options": {
+            "A": "I and II only",
+            "B": "I and III only",
+            "C": "II and IV only",
+            "D": "I and IV only"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Algorithms",
+          "topic": "Sorting"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "The Floyd-Warshall algorithm for all-pair shortest paths computation is based on",
+          "options": {
+            "A": "Greedy paradigm.",
+            "B": "Divide-and-Conquer paradigm.",
+            "C": "Dynamic Programming paradigm.",
+            "D": "neither Greedy nor Divide-and-Conquer nor Dynamic Programming paradigm."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Algorithms",
+          "topic": "Shortest paths"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "$N$ items are stored in a sorted doubly linked list. For a delete operation, a pointer is provided to the record to be deleted. For a decrease-key operation, a pointer is provided to the record on which the operation is to be performed.\n\nAn algorithm performs the following operations on the list in this order: $\\Theta(N)$ delete, $O(\\log N)$ insert, $O(\\log N)$ find, and $\\Theta(N)$ decrease-key. What is the time complexity of all these operations put together?",
+          "options": {
+            "A": "$O(\\log^2 N)$",
+            "B": "$O(N)$",
+            "C": "$O(N^2)$",
+            "D": "$\\Theta(N^2 \\log N)$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Programming and Data Structures",
+          "topic": "Linked lists"
+        },
+        {
+          "number": 16,
+          "type": "NUMERIC",
+          "text": "The number of states in the minimum sized DFA that accepts the language defined by the regular expression\n\n$$(0+1)^*(0+1)(0+1)^*$$\n\nis ______.",
+          "answer": "2",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Theory of Computation",
+          "topic": "Finite automata"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "Language $L_1$ is defined by the grammar: $S_1 \\rightarrow aS_1b|\\varepsilon$\nLanguage $L_2$ is defined by the grammar: $S_2 \\rightarrow abS_2|\\varepsilon$\n\nConsider the following statements:\n\n$P$: $L_1$ is regular\n$Q$: $L_2$ is regular\n\nWhich one of the following is TRUE?",
+          "options": {
+            "A": "Both $P$ and $Q$ are true",
+            "B": "$P$ is true and $Q$ is false",
+            "C": "$P$ is false and $Q$ is true",
+            "D": "Both $P$ and $Q$ are false"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Computation",
+          "topic": "Regular languages"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following types of languages: $L_1$ : Regular, $L_2$ : Context-free, $L_3$ : Recursive, $L_4$ : Recursively enumerable. Which of the following is/are TRUE?\n\nI. $\\overline{L_3} \\cup L_4$ is recursively enumerable\nII. $\\overline{L_2} \\cup L_3$ is recursive\nIII. $L_1^* \\cap L_2$ is context-free\nIV. $L_1 \\cup \\overline{L_2}$ is context-free",
+          "options": {
+            "A": "I only",
+            "B": "I and III only",
+            "C": "I and IV only",
+            "D": "I, II and III only"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Computation",
+          "topic": "Closure properties"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the following:\n\n$$\\begin{array}{ll} \\text{(P) Lexical analysis} & \\text{(i) Leftmost derivation} \\\\ \\text{(Q) Top down parsing} & \\text{(ii) Type checking} \\\\ \\text{(R) Semantic analysis} & \\text{(iii) Regular expressions} \\\\ \\text{(S) Runtime environments} & \\text{(iv) Activation records} \\end{array}$$",
+          "options": {
+            "A": "P ↔ i, Q ↔ ii, R ↔ iv, S ↔ iii",
+            "B": "P ↔ iii, Q ↔ i, R ↔ ii, S ↔ iv",
+            "C": "P ↔ ii, Q ↔ iii, R ↔ i, S ↔ iv",
+            "D": "P ↔ iv, Q ↔ i, R ↔ ii, S ↔ iii"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Compiler Design",
+          "topic": "Phases of a compiler"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "In which one of the following page replacement algorithms it is possible for the page fault rate to increase even when the number of allocated frames increases?",
+          "options": {
+            "A": "LRU (Least Recently Used)",
+            "B": "OPT (Optimal Page Replacement)",
+            "C": "MRU (Most Recently Used)",
+            "D": "FIFO (First In First Out)"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Operating Systems",
+          "topic": "Page replacement"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "B+ Trees are considered BALANCED because",
+          "options": {
+            "A": "the lengths of the paths from the root to all leaf nodes are all equal.",
+            "B": "the lengths of the paths from the root to all leaf nodes differ from each other by at most 1.",
+            "C": "the number of children of any two non-leaf sibling nodes differ by at most 1.",
+            "D": "the number of records in any two leaf nodes differ by at most 1."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Databases",
+          "topic": "B+ trees"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "Suppose a database schedule $S$ involves transactions $T_1, \\ldots, T_n$. Construct the precedence graph of $S$ with vertices representing the transactions and edges representing the conflicts. If $S$ is serializable, which one of the following orderings of the vertices of the precedence graph is guaranteed to yield a serial schedule?",
+          "options": {
+            "A": "Topological order",
+            "B": "Depth-first order",
+            "C": "Breadth-first order",
+            "D": "Ascending order of transaction indices"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Databases",
+          "topic": "Serializability"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "Anarkali digitally signs a message and sends it to Salim. Verification of the signature by Salim requires",
+          "options": {
+            "A": "Anarkali’s public key.",
+            "B": "Salim’s public key.",
+            "C": "Salim’s private key.",
+            "D": "Anarkali’s private key."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Computer Networks",
+          "topic": "Digital signatures"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "In an Ethernet local area network, which one of the following statements is TRUE?",
+          "options": {
+            "A": "A station stops to sense the channel once it starts transmitting a frame.",
+            "B": "The purpose of the jamming signal is to pad the frames that are smaller than the minimum frame size.",
+            "C": "A station continues to transmit the packet even after the collision is detected.",
+            "D": "The exponential backoff mechanism reduces the probability of collision on retransmissions."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Computer Networks",
+          "topic": "Ethernet"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "Identify the correct sequence in which the following packets are transmitted on the network by a host when a browser requests a webpage from a remote server, assuming that the host has just been restarted.",
+          "options": {
+            "A": "HTTP GET request, DNS query, TCP SYN",
+            "B": "DNS query, HTTP GET request, TCP SYN",
+            "C": "DNS query, TCP SYN, HTTP GET request",
+            "D": "TCP SYN, DNS query, HTTP GET request"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Computer Networks",
+          "topic": "Application layer protocols"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "A binary relation $R$ on $\\mathbb{N} \\times \\mathbb{N}$ is defined as follows: $(a, b)R(c, d)$ if $a \\le c$ or $b \\le d$. Consider the following propositions:\n\nP: $R$ is reflexive\nQ: $R$ is transitive\n\nWhich one of the following statements is TRUE?",
+          "options": {
+            "A": "Both P and Q are true.",
+            "B": "P is true and Q is false.",
+            "C": "P is false and Q is true.",
+            "D": "Both P and Q are false."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Discrete Mathematics",
+          "topic": "Relations"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following well-formed formulae in predicate calculus is NOT valid?",
+          "options": {
+            "A": "$(\\forall x\\, p(x) \\Rightarrow \\forall x\\, q(x)) \\Rightarrow (\\exists x\\, \\lnot p(x) \\lor \\forall x\\, q(x))$",
+            "B": "$(\\exists x\\, p(x) \\lor \\exists x\\, q(x)) \\Rightarrow \\exists x\\, (p(x) \\lor q(x))$",
+            "C": "$\\exists x\\, (p(x) \\land q(x)) \\Rightarrow (\\exists x\\, p(x) \\land \\exists x\\, q(x))$",
+            "D": "$\\forall x\\, (p(x) \\lor q(x)) \\Rightarrow (\\forall x\\, p(x) \\lor \\forall x\\, q(x))$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Discrete Mathematics",
+          "topic": "Predicate logic"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a set $U$ of 23 different compounds in a Chemistry lab. There is a subset $S$ of $U$ of 9 compounds, each of which reacts with exactly 3 compounds of $U$. Consider the following statements:\n\nI. Each compound in $U \\setminus S$ reacts with an odd number of compounds.\nII. At least one compound in $U \\setminus S$ reacts with an odd number of compounds.\nIII. Each compound in $U \\setminus S$ reacts with an even number of compounds.\n\nWhich one of the above statements is ALWAYS TRUE?",
+          "options": {
+            "A": "Only I",
+            "B": "Only II",
+            "C": "Only III",
+            "D": "None"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Discrete Mathematics",
+          "topic": "Graph theory"
+        },
+        {
+          "number": 29,
+          "type": "NUMERIC",
+          "text": "The value of the expression $13^{99} (\\text{mod } 17)$, in the range 0 to 16, is ______.",
+          "answer": "4",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Discrete Mathematics",
+          "topic": "Modular arithmetic"
+        },
+        {
+          "number": 30,
+          "type": "NUMERIC",
+          "text": "Suppose the functions $F$ and $G$ can be computed in 5 and 3 nanoseconds by functional units $U_F$ and $U_G$, respectively. Given two instances of $U_F$ and two instances of $U_G$, it is required to implement the computation $F(G(X_i))$ for $1 \\le i \\le 10$. Ignoring all other delays, the minimum time required to complete this computation is ______ nanoseconds.",
+          "answer": "28",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Pipelining"
+        },
+        {
+          "number": 31,
+          "type": "NUMERIC",
+          "text": "Consider a processor with 64 registers and an instruction set of size twelve. Each instruction has five distinct fields, namely, opcode, two source register identifiers, one destination register identifier, and a twelve-bit immediate value. Each instruction must be stored in memory in a byte-aligned fashion. If a program has 100 instructions, the amount of memory (in bytes) consumed by the program text is ______.",
+          "answer": "500",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Instruction formats"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "The width of the physical address on a machine is 40 bits. The width of the tag field in a 512 KB 8-way set associative cache is ______ bits.",
+          "answer": "24",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Cache memory"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "Consider a 3 GHz (gigahertz) processor with a three-stage pipeline and stage latencies $\\tau_1$, $\\tau_2$, and $\\tau_3$ such that $\\tau_1 = 3\\tau_2/4 = 2\\tau_3$. If the longest pipeline stage is split into two pipeline stages of equal latency, the new frequency is ______ GHz, ignoring delays in the pipeline registers.",
+          "answer": "3.9,4.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Pipelining"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "A complete binary min-heap is made by including each integer in $[1, 1023]$ exactly once. The depth of a node in the heap is the length of the path from the root of the heap to that node. Thus, the root is at depth 0. The maximum depth at which integer 9 can appear is ______.",
+          "answer": "8",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Programming and Data Structures",
+          "topic": "Heaps"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "The following function computes $\\text{X}^{\\text{Y}}$ for positive integers X and Y.\n\n```\nint exp(int X, int Y) {\n    int res = 1, a = X, b = Y;\n\n    while ( b != 0 ){\n        if ( b%2 == 0) { a = a*a; b = b/2; }\n        else           { res = res*a; b = b-1; }\n    }\n    return res;\n}\n```\n\nWhich one of the following conditions is TRUE before every iteration of the loop?",
+          "options": {
+            "A": "$\\text{X}^{\\text{Y}} = \\text{a}^{\\text{b}}$",
+            "B": "$(\\text{res} * \\text{a})^{\\text{Y}} = (\\text{res} * \\text{X})^{\\text{b}}$",
+            "C": "$\\text{X}^{\\text{Y}} = \\text{res} * \\text{a}^{\\text{b}}$",
+            "D": "$\\text{X}^{\\text{Y}} = (\\text{res} * \\text{a})^{\\text{b}}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Programming and Data Structures",
+          "topic": "Loop invariants"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following New-order strategy for traversing a binary tree:\n\n• Visit the root;\n• Visit the right subtree using New-order;\n• Visit the left subtree using New-order;\n\nThe New-order traversal of the expression tree corresponding to the reverse polish expression 3 4 * 5 - 2 ^ 6 7 * 1 + - is given by:",
+          "options": {
+            "A": "+ - 1 6 7 * 2 ^ 5 - 3 4 *",
+            "B": "- + 1 * 6 7 ^ 2 - 5 * 3 4",
+            "C": "- + 1 * 7 6 ^ 2 - 5 * 4 3",
+            "D": "1 7 6 * + 2 5 4 3 * - ^ -"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Programming and Data Structures",
+          "topic": "Tree traversal"
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "Consider the following program:\n\n```\nint f(int *p, int n)\n{\n   if (n <= 1) return 0;\n   else return max(f(p+1,n-1),p[0]-p[1]);\n}\n\nint main()\n{\n   int a[] = {3,5,2,6,4};\n   printf(\"%d\", f(a,5));\n}\n```\n\nNote: max(x,y) returns the maximum of x and y.\n\nThe value printed by this program is ______.",
+          "answer": "3",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Programming and Data Structures",
+          "topic": "Recursion"
+        },
+        {
+          "number": 38,
+          "type": "NUMERIC",
+          "text": "Let $A_1, A_2, A_3,$ and $A_4$ be four matrices of dimensions $10 \\times 5, 5 \\times 20, 20 \\times 10,$ and $10 \\times 5$, respectively. The minimum number of scalar multiplications required to find the product $A_1A_2A_3A_4$ using the basic matrix multiplication method is ______.",
+          "answer": "1500",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Algorithms",
+          "topic": "Dynamic programming"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "The given diagram shows the flowchart for a recursive function $\\text{A}(n)$. Assume that all statements, except for the recursive calls, have $O(1)$ time complexity. If the worst case time complexity of this function is $O(n^\\alpha)$, then the least possible value (accurate up to two decimal positions) of $\\alpha$ is ______.",
+          "image": "q39.png",
+          "answer": "2.2,2.4",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Algorithms",
+          "topic": "Recurrence relations"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "The number of ways in which the numbers 1, 2, 3, 4, 5, 6, 7 can be inserted in an empty binary search tree, such that the resulting tree has height 6, is ______.\n\nNote: The height of a tree with a single node is 0.",
+          "answer": "64",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Programming and Data Structures",
+          "topic": "Binary search trees"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "In an adjacency list representation of an undirected simple graph $G = (V, E)$, each edge $(u, v)$ has two adjacency list entries: $[v]$ in the adjacency list of $u$, and $[u]$ in the adjacency list of $v$. These are called twins of each other. A twin pointer is a pointer from an adjacency list entry to its twin. If $|E| = m$ and $|V| = n$, and the memory size is not a constraint, what is the time complexity of the most efficient algorithm to set the twin pointer in each entry in each adjacency list?",
+          "options": {
+            "A": "$\\Theta(n^2)$",
+            "B": "$\\Theta(n + m)$",
+            "C": "$\\Theta(m^2)$",
+            "D": "$\\Theta(n^4)$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Algorithms",
+          "topic": "Graph representation"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following two statements:\n\nI. If all states of an NFA are accepting states then the language accepted by the NFA is $\\Sigma^*$.\nII. There exists a regular language $A$ such that for all languages $B$, $A \\cap B$ is regular.\n\nWhich one of the following is CORRECT?",
+          "options": {
+            "A": "Only I is true",
+            "B": "Only II is true",
+            "C": "Both I and II are true",
+            "D": "Both I and II are false"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Computation",
+          "topic": "Regular languages"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following languages:\n\n$$L_1 = \\{a^n b^m c^{n+m} : m, n \\ge 1\\}$$\n$$L_2 = \\{a^n b^n c^{2n} : n \\ge 1\\}$$\n\nWhich one of the following is TRUE?",
+          "options": {
+            "A": "Both $L_1$ and $L_2$ are context-free.",
+            "B": "$L_1$ is context-free while $L_2$ is not context-free.",
+            "C": "$L_2$ is context-free while $L_1$ is not context-free.",
+            "D": "Neither $L_1$ nor $L_2$ is context-free."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Computation",
+          "topic": "Context-free languages"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following languages.\n\n$L_1 = \\{\\langle M \\rangle \\mid M$ takes at least 2016 steps on some input$\\}$,\n$L_2 = \\{\\langle M \\rangle \\mid M$ takes at least 2016 steps on all inputs$\\}$ and\n$L_3 = \\{\\langle M \\rangle \\mid M$ accepts $\\varepsilon\\}$,\n\nwhere for each Turing machine $M$, $\\langle M \\rangle$ denotes a specific encoding of $M$. Which one of the following is TRUE?",
+          "options": {
+            "A": "$L_1$ is recursive and $L_2, L_3$ are not recursive",
+            "B": "$L_2$ is recursive and $L_1, L_3$ are not recursive",
+            "C": "$L_1, L_2$ are recursive and $L_3$ is not recursive",
+            "D": "$L_1, L_2, L_3$ are recursive"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Computation",
+          "topic": "Decidability"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following grammars is free from left recursion?",
+          "options": {
+            "A": "$S \\rightarrow AB$\n$A \\rightarrow A\\text{a} \\mid \\text{b}$\n$B \\rightarrow \\text{c}$",
+            "B": "$S \\rightarrow A\\text{b} \\mid B\\text{b} \\mid \\text{c}$\n$A \\rightarrow B\\text{d} \\mid \\varepsilon$\n$B \\rightarrow \\text{e}$",
+            "C": "$S \\rightarrow A\\text{a} \\mid B$\n$A \\rightarrow B\\text{b} \\mid S\\text{c} \\mid \\varepsilon$\n$B \\rightarrow \\text{d}$",
+            "D": "$S \\rightarrow A\\text{a} \\mid B\\text{b} \\mid \\text{c}$\n$A \\rightarrow B\\text{d} \\mid \\varepsilon$\n$B \\rightarrow A\\text{e} \\mid \\varepsilon$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Compiler Design",
+          "topic": "Left recursion"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "A student wrote two context-free grammars G1 and G2 for generating a single C-like array declaration. The dimension of the array is at least one. For example,\n\n```\nint a[10][3];\n```\n\nThe grammars use $D$ as the start symbol, and use six terminal symbols int ; id [ ] num.\n\n$$\\begin{array}{ll} \\text{Grammar G1} & \\text{Grammar G2} \\\\ D \\rightarrow \\text{int}\\, L; & D \\rightarrow \\text{int}\\, L; \\\\ L \\rightarrow \\text{id}\\, [E & L \\rightarrow \\text{id}\\, E \\\\ E \\rightarrow \\text{num}] & E \\rightarrow E[\\text{num}] \\\\ E \\rightarrow \\text{num}]\\,[E & E \\rightarrow [\\text{num}] \\end{array}$$\n\nWhich of the grammars correctly generate the declaration mentioned above?",
+          "options": {
+            "A": "Both G1 and G2",
+            "B": "Only G1",
+            "C": "Only G2",
+            "D": "Neither G1 nor G2"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Compiler Design",
+          "topic": "Context-free grammars"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "Consider the following processes, with the arrival time and the length of the CPU burst given in milliseconds. The scheduling algorithm used is preemptive shortest remaining-time first.\n\n$$\\begin{array}{|c||c|c|}\\hline \\text{Process} & \\text{Arrival Time} & \\text{Burst Time} \\\\ \\hline P_1 & 0 & 10 \\\\ P_2 & 3 & 6 \\\\ P_3 & 7 & 1 \\\\ P_4 & 8 & 3 \\\\ \\hline \\end{array}$$\n\nThe average turn around time of these processes is ______ milliseconds.",
+          "answer": "8.2,8.3",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Operating Systems",
+          "topic": "CPU scheduling"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following two-process synchronization solution.\n\n```\nProcess 0                              Process 1\n---------                              ----------\nEntry: loop while (turn == 1);         Entry: loop while (turn == 0);\n  (critical section)                     (critical section)\nExit:  turn = 1;                       Exit:  turn = 0;\n```\n\nThe shared variable turn is initialized to zero. Which one of the following is TRUE?",
+          "options": {
+            "A": "This is a correct two-process synchronization solution.",
+            "B": "This solution violates mutual exclusion requirement.",
+            "C": "This solution violates progress requirement.",
+            "D": "This solution violates bounded wait requirement."
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Operating Systems",
+          "topic": "Process synchronization"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "Consider a non-negative counting semaphore $S$. The operation $P(S)$ decrements $S$, and $V(S)$ increments $S$. During an execution, 20 $P(S)$ operations and 12 $V(S)$ operations are issued in some order. The largest initial value of $S$ for which at least one $P(S)$ operation will remain blocked is ______.",
+          "answer": "7",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Operating Systems",
+          "topic": "Semaphores"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "A file system uses an in-memory cache to cache disk blocks. The miss rate of the cache is shown in the figure. The latency to read a block from the cache is 1 ms and to read a block from the disk is 10 ms. Assume that the cost of checking whether a block exists in the cache is negligible. Available cache sizes are in multiples of 10 MB.\n\nThe smallest cache size required to ensure an average read latency of less than 6 ms is ______ MB.",
+          "image": "q50.png",
+          "answer": "30",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Operating Systems",
+          "topic": "File systems"
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following database schedule with two transactions, $T_1$ and $T_2$.\n\n$$S = r_2(X);\\ r_1(X);\\ r_2(Y);\\ w_1(X);\\ r_1(Y);\\ w_2(X);\\ a_1;\\ a_2$$\n\nwhere $r_i(Z)$ denotes a read operation by transaction $T_i$ on a variable $Z$, $w_i(Z)$ denotes a write operation by $T_i$ on a variable $Z$ and $a_i$ denotes an abort by transaction $T_i$.\n\nWhich one of the following statements about the above schedule is TRUE?",
+          "options": {
+            "A": "$S$ is non-recoverable",
+            "B": "$S$ is recoverable, but has a cascading abort",
+            "C": "$S$ does not have a cascading abort",
+            "D": "$S$ is strict"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Databases",
+          "topic": "Recoverability"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "Consider the following database table named water_schemes :\n\nwater_schemes\n$$\\begin{array}{|c|l|c|}\\hline \\text{scheme\\_no} & \\text{district\\_name} & \\text{capacity} \\\\ \\hline 1 & \\text{Ajmer} & 20 \\\\ 1 & \\text{Bikaner} & 10 \\\\ 2 & \\text{Bikaner} & 10 \\\\ 3 & \\text{Bikaner} & 20 \\\\ 1 & \\text{Churu} & 10 \\\\ 2 & \\text{Churu} & 20 \\\\ 1 & \\text{Dungargarh} & 10 \\\\ \\hline \\end{array}$$\n\nThe number of tuples returned by the following SQL query is ______.\n\n```\nwith total(name, capacity) as\n    select district_name, sum(capacity)\n    from water_schemes\n    group by district_name\nwith total_avg(capacity) as\n    select avg(capacity)\n    from total\nselect name\n    from total, total_avg\n    where total.capacity ≥ total_avg.capacity\n```",
+          "answer": "2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Databases",
+          "topic": "SQL"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "A network has a data transmission bandwidth of $20 \\times 10^6$ bits per second. It uses CSMA/CD in the MAC layer. The maximum signal propagation time from one node to another node is 40 microseconds. The minimum size of a frame in the network is ______ bytes.",
+          "answer": "200",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Networks",
+          "topic": "CSMA/CD"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "For the IEEE 802.11 MAC protocol for wireless communication, which of the following statements is/are TRUE?\n\nI. At least three non-overlapping channels are available for transmissions.\nII. The RTS-CTS mechanism is used for collision detection.\nIII. Unicast frames are ACKed.",
+          "options": {
+            "A": "All I, II, and III",
+            "B": "I and III only",
+            "C": "II and III only",
+            "D": "II only"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Computer Networks",
+          "topic": "Wireless LAN"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "Consider a $128 \\times 10^3$ bits/second satellite communication link with one way propagation delay of 150 milliseconds. Selective retransmission (repeat) protocol is used on this link to send data with a frame size of 1 kilobyte. Neglect the transmission time of acknowledgement. The minimum number of bits required for the sequence number field to achieve 100% utilization is ______.",
+          "answer": "4",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Networks",
+          "topic": "Sliding window protocols"
+        }
+      ]
+    }
+  ]
+}

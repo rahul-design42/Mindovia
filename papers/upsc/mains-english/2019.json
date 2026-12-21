@@ -1,0 +1,216 @@
+{
+  "schemaVersion": "1.0",
+  "id": "upsc-mains-english-2019",
+  "exam": "UPSC",
+  "branch": "MAINS-ENGLISH",
+  "year": 2019,
+  "set": null,
+  "title": "UPSC Civil Services Main Examination 2019, English (Compulsory)",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 300,
+  "totalQuestions": 15,
+  "source": {
+    "site": "https://www.upsc.gov.in/archived-exam-documents/question-papers/",
+    "file": "english-compulsory-5-1.pdf",
+    "answerKey": "none"
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "text": "Read carefully the passage given below and write your answers to the questions that follow in clear, correct and concise language:\n\nHistory has a great variety of definitions and applications. In the broadest sense, it considers every action and every thought that man has had since his first appearance and records every significant advance or recession. It attempts to evaluate all the developments in science, in art, in literature, in philosophy, in architecture, in sociology, in politics, in war, in religion, and in law. It sketches as complete a picture as possible of everything that has influenced man directly or indirectly.\n\nHistory, more than any other subject, has been enslaved and distorted for selfish purposes. Members of the clergy have used it to glorify and to promote the interests of the church, statesmen have utilized it to sway masses, and writers have distorted facts to substantiate their conclusions. War spirit has been kindled through undue emphasis upon facts, if not falsification of them. The historian is likely to exaggerate the history of his own country — sometimes unintentionally — because of his environment, and sometimes in order to facilitate the sale of his book. In all countries, there are zealots in responsible positions who cannot bear to have their fatherland criticized. Truth is frequently sacrificed at the altar of patriotism. Henry C. Lea, an outstanding American historian, declared that history should be “a serious attempt to ascertain the severest truth as to the past and set it forth without fear or favour.” Michelet, a famous French historian, believed that “sacrilege and the mocking of false gods are the historian’s first duty, his indispensable instrument for re-establishing the truth.”\n\nThe slight progress that we have made in the direction indicated by Lea and Michelet is rather discouraging, but there is a trend toward a broader and more inclusive point of view in the writing and teaching of history. World history, correctly interpreted, puts the individual state in the proper perspective and lessens the dangers of excessive nationalism. History has become more than war and politics. To make the story complete, the historian of the new school makes use of the work of the ethnologist, the anthropologist, the geographer, the archaeologist, the geologist, the psychologist, the astronomer, the zoologist, the biologist, the chemist, the sociologist, and the economist. He is concerned with man’s cultural advances and his society, as well as with charters, constitutions, and wars.\n\nThere are dangers, as well as virtues, in the vast scope of the “new history”. Overpopularization and underspecialization tend to cheapen history and to destroy some of its qualities as a basic and sober study. There are decided advantages in the comprehension of the broad scope of history, but, in addition, the student should be able to appreciate the depth of the subject. Years of research have been spent and volumes have been written on a single topic. Without these specialized works, surveys would be of no particular value. However, some of the historians of the “new history” have sacrificed important fundamental facts in order to make a chronicle of heroic persons and romantic occurrences. They have overstepped the point where history and fiction should meet. The historian should make his description of the past lifelike, hence, he should include grim realities as well as romantic incidents.\n\nOne of the important aspects of the “new history” is the emphasis upon man’s cultural developments, popularly termed civilization. Civilization is difficult to define and evaluate. Just where it began and where man’s actions and thoughts became human is impossible to determine. Man, like animals, has senses but some are less acutely developed; man has emotions, most of which are present, but latent, in animals. Comfort seems to be the chief goal of the lower forms of animal life, but man pushes beyond that toward something that he has difficulty in defining. This intangible something may be called civilization. Professor Lynn Thorndike believes that civilization “is the product of our higher qualities as exercised first by original and superior individuals and then accepted or followed by a sufficient number of human beings to make it a social fact.” Buckle held that moral and intellectual progress is the basis of civilization. Emerson believed that civilization is progress, and Bertrand Russell, a modern philosopher, thinks that it is the progress and predominance of science. Perhaps we can agree that knowledge of nature, progress in art, an ethical code, a government, and a degree of material prosperity are essential in any form of civilized society. Civilization became possible when chaos and insecurity were minimized. Curiosity and constructiveness were encouraged when fear was overcome and man turned his attention toward the understanding and embellishment of life."
+    }
+  ],
+  "sections": [
+    {
+      "title": "English (Compulsory)",
+      "instruction": "All questions are to be attempted. Answers must be written in ENGLISH only. Word limit in questions, wherever specified, should be adhered to and if answered in much longer or shorter than the prescribed length, marks will be deducted.",
+      "questions": [
+        {
+          "number": 1,
+          "type": "DESCRIPTIVE",
+          "text": "Write an essay in about 600 words on any one of the following topics:\n(a) Indian universities are Indian in their geographical locations only\n(b) Journalism has been rendered into sensationalism\n(c) Information is not knowledge\n(d) Even a layman can transform a society",
+          "options": {},
+          "answer": null,
+          "marks": 100,
+          "negativeMarks": 0,
+          "wordLimit": 600,
+          "subject": "Essay",
+          "topic": "Essay"
+        },
+        {
+          "number": 2,
+          "part": "a",
+          "type": "DESCRIPTIVE",
+          "text": "Why does the author consider history an all-inclusive area of study?",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "Reading passage",
+          "passage": "p1"
+        },
+        {
+          "number": 2,
+          "part": "b",
+          "type": "DESCRIPTIVE",
+          "text": "According to the author, how has history suffered distortions and why?",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "Reading passage",
+          "passage": "p1"
+        },
+        {
+          "number": 2,
+          "part": "c",
+          "type": "DESCRIPTIVE",
+          "text": "How does the author describe the new school of historians?",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "Reading passage",
+          "passage": "p1"
+        },
+        {
+          "number": 2,
+          "part": "d",
+          "type": "DESCRIPTIVE",
+          "text": "What are the dangers associated with “new history”?",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "Reading passage",
+          "passage": "p1"
+        },
+        {
+          "number": 2,
+          "part": "e",
+          "type": "DESCRIPTIVE",
+          "text": "Why is it difficult to define and evaluate civilization?",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "Reading passage",
+          "passage": "p1"
+        },
+        {
+          "number": 3,
+          "type": "DESCRIPTIVE",
+          "text": "Make a précis of the following passage in about one-third of its length. Do not give a title to it. The précis should be written in your own language.\n\nIn Hind Swaraj (1909), a text which is often privileged as an authentic statement of his ideology, Gandhi offered a civilisational concept of Indian nation. The Indians constituted a nation or praja, he asserts, since the pre-Islamic days. The ancient Indian civilisation — “unquestionably the best” — was the fountainhead of Indian nationality, as it had an immense assimilative power of absorbing foreigners of different creed who made this country their own. This civilisation, which was “sound at the foundation” and which always tended “to elevate the moral being”, had “nothing to learn” from the “godless” modern civilisation that only “propagated immorality”. Industrial capitalism, which was the essence of this modern civilisation, was held responsible for all conflicts of interests, for it divorced economic activities from moral concerns and thus provided imperatives for imperial aggression. Indians themselves were responsible for their enslavement, as they embraced capitalism and its associated legal and political structures. “The English have not taken India; we have given it to them.” And now the railways, lawyers and doctors, Gandhi believed, were impoverishing the country. His remedy for this national infliction was moral and utopian. Indians must eschew greed and lust for consumption and revert to village based self-sufficient economy of the ancient times. On the other hand, parliamentary democracy — the foundational principle of Western liberal political system and therefore another essential aspect of modern civilisation — did not reflect in Gandhi’s view the general will of the people, but of the political parties, which represented specific interests and constricted the moral autonomy of parliamentarians in the name of party discipline. So for him it was not enough to achieve independence and then perpetuate “English rule without the Englishmen”; it was also essential to evolve an Indian alternative to Western liberal political structures. His alternative was a concept of popular sovereignty where each individual controls or restrains her/his own self and this was Gandhi’s subtle distinction between self-rule and mere home rule. “Such swaraj”, Gandhi asserted, “has to be experienced by each one for himself.” If this was difficult to attain, Gandhi refused to consider it as just a “dream”. “To believe that what has not occurred in history will not occur at all”, Gandhi replied to his critic, “is to argue disbelief in the dignity of man.” His technique to achieve it was satyagraha, which he defined as truth force or soul force. In more practical terms, it meant civil disobedience — but something more than that. It was based on the premise of superior moral power of the protesters capable of changing the heart of the oppressor through a display of moral strength. Non-violence or ahimsa was the cardinal principle of his message which was non-negotiable under all circumstances.\n\nIt is not perhaps strictly correct to say that Gandhi was rejecting modernity as a package. Anthony Parel notes in his introduction to Hind Swaraj that this text is presented in the genre of a dialogue between a reader and an editor, “a very modern figure”, with Gandhi taking on this role. Throughout his career he made utmost use of the print media, editing Indian Opinion during his South African days, and then Young India and Harijan became the major communicators of his ideas. And he travelled extensively by railways while organising his campaigns. Yet, by offering an ideological critique of the Western civilisation in its modern phase, Gandhi was effectively contesting the moral legitimacy of the Raj that rested on a stated assumption of superiority of the West.\n\nIt will be, however, misleading to suggest that Gandhi was introducing Indians to an entirely new kind of politics. And so far as mass mobilisation was concerned, the Home Rule Leagues of Tilak and Annie Besant prepared the ground for the success of Gandhi’s initial satyagraha movements. Indeed, when in 1914, Tilak was released from prison and Annie Besant, the World President of the Theosophical Society, then stationed in Madras, joined the Congress, they wanted to steer Indian politics to an almost similar direction. But although Tilak was readmitted to Congress in 1915 due to Besant’s intervention, they failed to reactivate the party out of its almost decade-long inertia.\n\nGandhi succeeded in uniting both the moderates and extremists on a common political platform. In the divided and contestable space of Indian politics, he could effectively claim for himself a centrist position, because he alienated neither and tactically combined the goal of the moderates with the means of the extremists. He adopted the moderates’ goal of swaraj, but was “delightfully vague” (to borrow Nehru’s expression) about its definition, as any specific definition, he knew, would alienate one or the other group. So each group could interpret it in their own ways. His method of satyagraha looked very much like the passive resistance of the extremists; but his insistence on non-violence alleviated the fears of the moderates and other propertied classes, apprehensive of agitational politics. There was also a rift in the Muslim community around this time, between the Aligarh old guards and the younger generation of Muslim leaders. Gandhi aligned himself with the younger leaders by supporting the khilafat issue. He highlighted its anti-British aspects and underplayed its pan-Islamic tendencies, and thus for the first time united the Hindus and the Muslims in a combined battle against the British.\n\n(882 words)",
+          "options": {},
+          "answer": null,
+          "marks": 75,
+          "negativeMarks": 0,
+          "subject": "Precis",
+          "topic": "Précis writing"
+        },
+        {
+          "number": 4,
+          "part": "a",
+          "type": "DESCRIPTIVE",
+          "text": "Rewrite the following sentences after making necessary corrections. Do not make unnecessary changes in the original sentence.\n(i) The manager was angry upon the employee.\n(ii) One of the answer was wrong.\n(iii) You should buy new furnitures for your house.\n(iv) They pitched the tent besides the lake.\n(v) The wood-cutter was falling the trees in the forest.\n(vi) The hens had stopped lying eggs.\n(vii) The mother sings until the child does not go to sleep.\n(viii) There was no one to look at the children in the hostel.\n(ix) The reply is awaited for.\n(x) The chairman flew the flag.",
+          "options": {},
+          "answer": null,
+          "marks": 10,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Correction of sentences"
+        },
+        {
+          "number": 4,
+          "part": "b",
+          "type": "DESCRIPTIVE",
+          "text": "Supply the missing words:\n(i) Hard work is telling ________ your health.\n(ii) The book is hard to come ________.\n(iii) The lady is the heir ________ a large estate.\n(iv) I was disgusted ________ his behaviour.\n(v) He did not agree ________ my proposal.",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Prepositions"
+        },
+        {
+          "number": 4,
+          "part": "c",
+          "type": "DESCRIPTIVE",
+          "text": "Use the correct forms of the verbs given in brackets:\n(i) The child (steal) the show last evening.\n(ii) The man (read) the newspaper when I entered the room.\n(iii) The teacher said that the sun (be) stationary.\n(iv) You might (ask) her name.\n(v) He (suffer) from fever for five days.",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Verb forms"
+        },
+        {
+          "number": 4,
+          "part": "d",
+          "type": "DESCRIPTIVE",
+          "text": "Write the antonyms of the following:\n(i) Noble\n(ii) Loyal\n(iii) Straight\n(iv) Partial\n(v) Sterile",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Antonyms"
+        },
+        {
+          "number": 5,
+          "part": "a",
+          "type": "DESCRIPTIVE",
+          "text": "Rewrite each of the following sentences as directed, without changing the meaning:\n(i) The old man said, “I have been visiting this temple for many years.” (Change into indirect speech)\n(ii) Allow the pilgrims to pass. (Change into passive voice)\n(iii) No sooner had she heard the news than she fainted. (Use ‘as soon as’)\n(iv) He was not intelligent. He was not industrious. (Rewrite the sentence using ‘neither ... nor’)\n(v) When the dog is sleeping, let it lie peacefully. (Turn into a simple sentence)\n(vi) He only laughed. He did not do anything else. (Rewrite the sentence using ‘but’)\n(vii) The evil practice will continue if the government does not adopt stringent measures. (Use ‘unless’)\n(viii) He was allowed to go so that he might see his ailing mother. (Use ‘in order that’)\n(ix) The burden was too heavy for the old man to carry. (Remove ‘too’)\n(x) She was frightened by the man’s glaring eyes. (Turn into a complex sentence)",
+          "options": {},
+          "answer": null,
+          "marks": 10,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Transformation of sentences"
+        },
+        {
+          "number": 5,
+          "part": "b",
+          "type": "DESCRIPTIVE",
+          "text": "Use the following words to make sentences that bring out their meaning clearly. Do not change the form of the words. (No marks will be given for vague and ambiguous sentences.)\n(i) Disdain\n(ii) Contagious\n(iii) Stagger\n(iv) Insular\n(v) Didactic",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Words in sentences"
+        },
+        {
+          "number": 5,
+          "part": "c",
+          "type": "DESCRIPTIVE",
+          "text": "Choose the appropriate word to fill in the blanks:\n(i) He remained ________ to his seat. (glowed/glued)\n(ii) You should wear ________ garments in summer. (lose/loose)\n(iii) He ________ before the boss. (coward/cowered)\n(iv) The player was crying ________. (foul/fowl)\n(v) The chief was ________ of the latest development. (apprised/appraised)",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Confusing words"
+        },
+        {
+          "number": 5,
+          "part": "d",
+          "type": "DESCRIPTIVE",
+          "text": "Use the following idioms/phrases in sentences of your own to bring out their meaning clearly. Do not change the form of the words.\n(i) With a view to\n(ii) Go berserk\n(iii) Cut adrift\n(iv) At sea\n(v) Ins and outs",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Idioms and phrases"
+        }
+      ]
+    }
+  ]
+}

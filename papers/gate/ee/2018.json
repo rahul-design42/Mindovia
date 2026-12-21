@@ -1,0 +1,946 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ee-2018",
+  "exam": "GATE",
+  "branch": "EE",
+  "year": 2018,
+  "set": null,
+  "title": "GATE 2018 Electrical Engineering",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "EE2018.pdf",
+    "answerKey": "official"
+  },
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "“Since you have gone off the ______, the ______ sand is likely to damage the car.”\n\nThe words that best fill the blanks in the above sentence are",
+          "options": {
+            "A": "course, coarse",
+            "B": "course, course",
+            "C": "coarse, course",
+            "D": "coarse, coarse"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Verbal Ability"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "“A common misconception among writers is that sentence structure mirrors thought; the more ______ the structure, the more complicated the ideas.”\n\nThe word that best fills the blank in the above sentence is",
+          "options": {
+            "A": "detailed",
+            "B": "simple",
+            "C": "clear",
+            "D": "convoluted"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Verbal Ability"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "The three roots of the equation $f(x)=0$ are $x=\\{-2,0,3\\}$. What are the three values of $x$ for which $f(x-3)=0$?",
+          "options": {
+            "A": "$-5,-3,0$",
+            "B": "$-2,0,3$",
+            "C": "$0,6,8$",
+            "D": "$1,3,6$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Algebra"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "For what values of $k$ given below is $\\frac{(k+2)^2}{k-3}$ an integer?",
+          "options": {
+            "A": "4, 8, 18",
+            "B": "4, 10, 16",
+            "C": "4, 8, 28",
+            "D": "8, 26, 28"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Number Systems"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Functions $F(a,b)$ and $G(a,b)$ are defined as follows:\n$F(a,b)=(a-b)^2$ and $G(a,b)=|a-b|$, where $|x|$ represents the absolute value of $x$.\nWhat would be the value of $G(F(1,3),G(1,3))$?",
+          "options": {
+            "A": "2",
+            "B": "4",
+            "C": "6",
+            "D": "36"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Functions"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "An e-mail password must contain three characters. The password has to contain one numeral from 0 to 9, one upper case and one lower case character from the English alphabet. How many distinct passwords are possible?",
+          "options": {
+            "A": "6,760",
+            "B": "13,520",
+            "C": "40,560",
+            "D": "1,05,456"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Permutations and Combinations"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "In a certain code, AMCF is written as EQGJ and NKUF is written as ROYJ. How will DHLP be written in that code?",
+          "options": {
+            "A": "RSTN",
+            "B": "TLPH",
+            "C": "HLPT",
+            "D": "XSVR"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Coding and Decoding"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "A class of twelve children has two more boys than girls. A group of three children are randomly picked from this class to accompany the teacher on a field trip. What is the probability that the group accompanying the teacher contains more girls than boys?",
+          "options": {
+            "A": "0",
+            "B": "$\\frac{325}{864}$",
+            "C": "$\\frac{525}{864}$",
+            "D": "$\\frac{5}{12}$"
+          },
+          "answer": null,
+          "cancelled": true,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Probability",
+          "note": "The official key says “Marks to All”."
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "A designer uses marbles of four different colours for his designs. The cost of each marble is the same, irrespective of the colour. The table below shows the percentage of marbles of each colour used in the current design. The cost of each marble increased by 25%. Therefore, the designer decided to reduce equal numbers of marbles of each colour to keep the total cost unchanged. What is the percentage of blue marbles in the new design?\n\n$$\\begin{array}{|c|c|c|c|}\\hline \\text{Blue} & \\text{Black} & \\text{Red} & \\text{Yellow} \\\\ \\hline 40\\% & 25\\% & 20\\% & 15\\% \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "35.75",
+            "B": "40.25",
+            "C": "43.75",
+            "D": "46.25"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Percentages"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "P, Q, R and S crossed a lake in a boat that can hold a maximum of two persons, with only one set of oars. The following additional facts are available.\n(i) The boat held two persons on each of the three forward trips across the lake and one person on each of the two return trips.\n(ii) P is unable to row when someone else is in the boat.\n(iii) Q is unable to row with anyone else except R.\n(iv) Each person rowed for at least one trip.\n(v) Only one person can row during a trip.\n\nWho rowed twice?",
+          "options": {
+            "A": "P",
+            "B": "Q",
+            "C": "R",
+            "D": "S"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Analytical Reasoning"
+        }
+      ]
+    },
+    {
+      "title": "Electrical Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "A single-phase 100 kVA, 1000 V / 100 V, 50 Hz transformer has a voltage drop of 5% across its series impedance at full load. Of this, 3% is due to resistance. The percentage regulation of the transformer at full load with 0.8 lagging power factor is",
+          "options": {
+            "A": "4.8",
+            "B": "6.8",
+            "C": "8.8",
+            "D": "10.8"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical Machines",
+          "topic": "Transformers"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "In a salient pole synchronous motor, the developed reluctance torque attains the maximum value when the load angle in electrical degrees is",
+          "options": {
+            "A": "0",
+            "B": "45",
+            "C": "60",
+            "D": "90"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical Machines",
+          "topic": "Synchronous Machines"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "A single phase fully controlled rectifier is supplying a load with an anti-parallel diode as shown in the figure. All switches and diodes are ideal. Which one of the following is true for instantaneous load voltage and current?",
+          "image": "q3.png",
+          "options": {
+            "A": "$v_o\\ge 0\\ \\&\\ i_o<0$",
+            "B": "$v_o<0\\ \\&\\ i_o<0$",
+            "C": "$v_o\\ge 0\\ \\&\\ i_o\\ge 0$",
+            "D": "$v_o<0\\ \\&\\ i_o\\ge 0$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Electronics",
+          "topic": "Rectifiers"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Four power semiconductor devices are shown in the figure along with their relevant terminals. The device(s) that can carry dc current continuously in the direction shown when gated appropriately is (are)",
+          "image": "q4.png",
+          "options": {
+            "A": "Triac only",
+            "B": "Triac and MOSFET",
+            "C": "Triac and GTO",
+            "D": "Thyristor and Triac"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Electronics",
+          "topic": "Power Semiconductor Devices"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Two wattmeter method is used for measurement of power in a balanced three-phase load supplied from a balanced three-phase system. If one of the wattmeters reads half of the other (both positive), then the power factor of the load is",
+          "options": {
+            "A": "0.532",
+            "B": "0.632",
+            "C": "0.707",
+            "D": "0.866"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Power Measurement"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a lossy transmission line with $V_1$ and $V_2$ as the sending and receiving end voltages, respectively. $Z$ and $X$ are the series impedance and reactance of the line, respectively. The steady-state stability limit for the transmission line will be",
+          "options": {
+            "A": "greater than $\\left|\\frac{V_1V_2}{X}\\right|$",
+            "B": "less than $\\left|\\frac{V_1V_2}{X}\\right|$",
+            "C": "equal to $\\left|\\frac{V_1V_2}{X}\\right|$",
+            "D": "equal to $\\left|\\frac{V_1V_2}{Z}\\right|$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Systems",
+          "topic": "Power System Stability"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "The graph of a network has 8 nodes and 5 independent loops. The number of branches of the graph is",
+          "options": {
+            "A": "11",
+            "B": "12",
+            "C": "13",
+            "D": "14"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "Network Graphs"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "In the figure, the voltages are $v_1(t)=100\\cos(\\omega t)$, $v_2(t)=100\\cos(\\omega t+\\pi/18)$ and $v_3(t)=100\\cos(\\omega t+\\pi/36)$. The circuit is in sinusoidal steady state, and $R\\ll\\omega L$. $P_1$, $P_2$ and $P_3$ are the average power outputs. Which one of the following statements is true?",
+          "image": "q8.png",
+          "options": {
+            "A": "$P_1=P_2=P_3=0$",
+            "B": "$P_1<0, P_2>0, P_3>0$",
+            "C": "$P_1<0, P_2>0, P_3<0$",
+            "D": "$P_1>0, P_2<0, P_3>0$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "AC Power"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the transfer functions of the second-order systems with the nature of the systems given below.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Transfer functions} & \\text{Nature of system} \\\\ \\hline \\text{P: }\\dfrac{15}{s^2+5s+15} & \\text{I: Overdamped} \\\\ \\hline \\text{Q: }\\dfrac{25}{s^2+10s+25} & \\text{II: Critically damped} \\\\ \\hline \\text{R: }\\dfrac{35}{s^2+18s+35} & \\text{III: Underdamped} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P-I, Q-II, R-III",
+            "B": "P-II, Q-I, R-III",
+            "C": "P-III, Q-II, R-I",
+            "D": "P-III, Q-I, R-II"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Second Order Systems"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "A positive charge of 1 nC is placed at (0, 0, 0.2) where all dimensions are in metres. Consider the $x$-$y$ plane to be a conducting ground plane. Take $\\epsilon_0=8.85\\times 10^{-12}$ F/m. The $z$ component of the E field at (0, 0, 0.1) is closest to",
+          "options": {
+            "A": "899.18 V/m",
+            "B": "$-899.18$ V/m",
+            "C": "999.09 V/m",
+            "D": "$-999.09$ V/m"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetic Fields",
+          "topic": "Method of Images"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $f$ be a real-valued function of a real variable defined as $f(x)=x^2$ for $x\\ge 0$, and $f(x)=-x^2$ for $x<0$. Which one of the following statements is true?",
+          "options": {
+            "A": "$f(x)$ is discontinuous at $x=0$.",
+            "B": "$f(x)$ is continuous but not differentiable at $x=0$.",
+            "C": "$f(x)$ is differentiable but its first derivative is not continuous at $x=0$.",
+            "D": "$f(x)$ is differentiable but its first derivative is not differentiable at $x=0$."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Calculus"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of the directional derivative of the function $\\Phi(x,y,z)=xy^2+yz^2+zx^2$ at the point (2, -1, 1) in the direction of the vector $\\mathbf{p}=\\mathbf{i}+2\\mathbf{j}+2\\mathbf{k}$ is",
+          "options": {
+            "A": "1",
+            "B": "0.95",
+            "C": "0.93",
+            "D": "0.9"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of the integral $\\oint_C\\frac{z+1}{z^2-4}\\,dz$ in counter clockwise direction around a circle $C$ of radius 1 with center at the point $z=-2$ is",
+          "options": {
+            "A": "$\\frac{\\pi i}{2}$",
+            "B": "$2\\pi i$",
+            "C": "$-\\frac{\\pi i}{2}$",
+            "D": "$-2\\pi i$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Analysis"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "In the logic circuit shown in the figure, Y is given by",
+          "image": "q14.png",
+          "options": {
+            "A": "Y = ABCD",
+            "B": "Y = (A + B)(C + D)",
+            "C": "Y = A + B + C + D",
+            "D": "Y = AB + CD"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Logic Gates"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "The op-amp shown in the figure is ideal. The input impedance $\\frac{v_{in}}{i_{in}}$ is given by",
+          "image": "q15.png",
+          "options": {
+            "A": "$Z\\frac{R_1}{R_2}$",
+            "B": "$-Z\\frac{R_2}{R_1}$",
+            "C": "$Z$",
+            "D": "$-Z\\frac{R_1}{R_1+R_2}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "A continuous-time input signal $x(t)$ is an eigenfunction of an LTI system, if the output is",
+          "options": {
+            "A": "$k\\,x(t)$, where $k$ is an eigenvalue",
+            "B": "$k\\,e^{j\\omega t}\\,x(t)$, where $k$ is an eigenvalue and $e^{j\\omega t}$ is a complex exponential signal",
+            "C": "$x(t)\\,e^{j\\omega t}$, where $e^{j\\omega t}$ is a complex exponential signal",
+            "D": "$k\\,H(\\omega)$, where $k$ is an eigenvalue and $H(\\omega)$ is a frequency response of the system"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Signals and Systems",
+          "topic": "LTI Systems"
+        },
+        {
+          "number": 17,
+          "type": "NUMERIC",
+          "text": "Consider a non-singular 2×2 square matrix $\\mathbf{A}$. If $trace(\\mathbf{A})=4$ and $trace(\\mathbf{A}^2)=5$, the determinant of the matrix $\\mathbf{A}$ is ______ (up to 1 decimal place).",
+          "answer": "5.5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Linear Algebra"
+        },
+        {
+          "number": 18,
+          "type": "NUMERIC",
+          "text": "Let $f$ be a real-valued function of a real variable defined as $f(x)=x-[x]$, where $[x]$ denotes the largest integer less than or equal to $x$. The value of $\\int_{0.25}^{1.25}f(x)\\,dx$ is ______ (up to 2 decimal places).",
+          "answer": "0.49,0.51",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Calculus"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "In the two-port network shown, the $h_{11}$ parameter $\\left(\\text{where, }h_{11}=\\frac{V_1}{I_1}\\text{, when }V_2=0\\right)$ in ohms is ______ (up to 2 decimal places).",
+          "image": "q19.png",
+          "answer": "0.45,0.55",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Two-port Networks"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "The series impedance matrix of a short three-phase transmission line in phase coordinates is $\\begin{bmatrix}Z_s&Z_m&Z_m\\\\Z_m&Z_s&Z_m\\\\Z_m&Z_m&Z_s\\end{bmatrix}$. If the positive sequence impedance is $(1+j\\,10)\\ \\Omega$, and the zero sequence is $(4+j\\,31)\\ \\Omega$, then the imaginary part of $Z_m$ (in $\\Omega$) is ______ (up to 2 decimal places).",
+          "answer": "7",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Symmetrical Components"
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "The positive, negative and zero sequence impedances of a 125 MVA, three-phase, 15.5 kV, star-grounded, 50 Hz generator are $j0.1$ pu, $j0.05$ pu and $j0.01$ pu respectively on the machine rating base. The machine is unloaded and working at the rated terminal voltage. If the grounding impedance of the generator is $j0.01$ pu, then the magnitude of fault current for a $b$-phase to ground fault (in kA) is ______ (up to 2 decimal places).",
+          "answer": "73.0,74.0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Fault Analysis"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "A $1000\\times 1000$ bus admittance matrix for an electric power system has 8000 non-zero elements. The minimum number of branches (transmission lines and transformers) in this system are ______ (up to 2 decimal places).",
+          "answer": "3500",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Bus Admittance Matrix"
+        },
+        {
+          "number": 23,
+          "type": "NUMERIC",
+          "text": "The waveform of the current drawn by a semi-converter from a sinusoidal AC voltage source is shown in the figure. If $I_0$ = 20 A, the rms value of fundamental component of the current is ______ A (up to 2 decimal places).",
+          "image": "q23.png",
+          "answer": "16.90,17.70",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Rectifiers"
+        },
+        {
+          "number": 24,
+          "type": "NUMERIC",
+          "text": "A separately excited dc motor has an armature resistance $R_a=0.05\\ \\Omega$. The field excitation is kept constant. At an armature voltage of 100 V, the motor produces a torque of 500 Nm at zero speed. Neglecting all mechanical losses, the no-load speed of the motor (in radian/s) for an armature voltage of 150 V is ______ (up to 2 decimal places).",
+          "answer": "600",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "DC Machines"
+        },
+        {
+          "number": 25,
+          "type": "NUMERIC",
+          "text": "Consider a unity feedback system with forward transfer function given by\n\n$$G(s)=\\frac{1}{(s+1)(s+2)}$$\n\nThe steady-state error in the output of the system for a unit-step input is ______ (up to 2 decimal places).",
+          "answer": "0.65,0.69",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Steady State Error"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "A transformer with toroidal core of permeability $\\mu$ is shown in the figure. Assuming uniform flux density across the circular core cross-section of radius $r\\ll R$, and neglecting any leakage flux, the best estimate for the mean radius $R$ is",
+          "image": "q26.png",
+          "options": {
+            "A": "$\\frac{\\mu V r^2N_P^2\\omega}{I}$",
+            "B": "$\\frac{\\mu I r^2N_PN_S\\omega}{V}$",
+            "C": "$\\frac{\\mu V r^2N_P^2\\omega}{2I}$",
+            "D": "$\\frac{\\mu I r^2N_P^2\\omega}{2V}$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical Machines",
+          "topic": "Magnetic Circuits"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "A 0-1 Ampere moving iron ammeter has an internal resistance of 50 m$\\Omega$ and inductance of 0.1 mH. A shunt coil is connected to extend its range to 0-10 Ampere for all operating frequencies. The time constant in milliseconds and resistance in m$\\Omega$ of the shunt coil respectively are",
+          "options": {
+            "A": "2, 5.55",
+            "B": "2, 1",
+            "C": "2.18, 0.55",
+            "D": "11.1, 2"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Moving Iron Instruments"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "The positive, negative and zero sequence impedances of a three phase generator are $Z_1$, $Z_2$ and $Z_0$ respectively. For a line-to-line fault with fault impedance $Z_f$, the fault current is $I_{f1}=kI_f$, where $I_f$ is the fault current with zero fault impedance. The relation between $Z_f$ and $k$ is",
+          "options": {
+            "A": "$Z_f=\\frac{(Z_1+Z_2)(1-k)}{k}$",
+            "B": "$Z_f=\\frac{(Z_1+Z_2)(1+k)}{k}$",
+            "C": "$Z_f=\\frac{(Z_1+Z_2)k}{1-k}$",
+            "D": "$Z_f=\\frac{(Z_1+Z_2)k}{1+k}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Systems",
+          "topic": "Fault Analysis"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the two bus power system network with given loads as shown in the figure. All the values shown in the figure are in per unit. The reactive power supplied by generator $G_1$ and $G_2$ are $Q_{G1}$ and $Q_{G2}$ respectively. The per unit values of $Q_{G1}$, $Q_{G2}$, and line reactive power loss ($Q_{loss}$) respectively are",
+          "image": "q29.png",
+          "options": {
+            "A": "5. 00, 12.68, 2.68",
+            "B": "6.34, 10.00, 1.34",
+            "C": "6.34, 11.34, 2.68",
+            "D": "5.00, 11.34, 1.34"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Systems",
+          "topic": "Load Flow",
+          "note": "Option A is printed “5. 00” with a space."
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "The per-unit power output of a salient-pole generator which is connected to an infinite bus, is given by the expression, $P=1.4\\sin\\delta+0.15\\sin 2\\delta$, where $\\delta$ is the load angle. Newton-Raphson method is used to calculate the value of $\\delta$ for $P=0.8$ pu. If the initial guess is 30°, then its value (in degree) at the end of the first iteration is",
+          "options": {
+            "A": "15°",
+            "B": "28.48°",
+            "C": "28.74°",
+            "D": "31.20°"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Methods"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "A DC voltage source is connected to a series L-C circuit by turning on the switch S at time $t=0$ as shown in the figure. Assume $i(0)=0$, $v(0)=0$. Which one of the following circular loci represents the plot of $i(t)$ versus $v(t)$?",
+          "image": "q31.png",
+          "options": {},
+          "optionImages": {
+            "A": "q31-a.png",
+            "B": "q31-b.png",
+            "C": "q31-c.png",
+            "D": "q31-d.png"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electric Circuits",
+          "topic": "Transient Response"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "The equivalent impedance $Z_{eq}$ for the infinite ladder circuit shown in the figure is",
+          "image": "q32.png",
+          "options": {
+            "A": "$j12\\ \\Omega$",
+            "B": "$-j12\\ \\Omega$",
+            "C": "$j13\\ \\Omega$",
+            "D": "$13\\ \\Omega$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electric Circuits",
+          "topic": "Equivalent Impedance"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a system governed by the following equations\n\n$$\\frac{dx_1(t)}{dt}=x_2(t)-x_1(t)$$\n\n$$\\frac{dx_2(t)}{dt}=x_1(t)-x_2(t)$$\n\nThe initial conditions are such that $x_1(0)<x_2(0)<\\infty$. Let $x_{1f}=\\lim_{t\\to\\infty}x_1(t)$ and $x_{2f}=\\lim_{t\\to\\infty}x_2(t)$. Which one of the following is true?",
+          "options": {
+            "A": "$x_{1f}<x_{2f}<\\infty$",
+            "B": "$x_{2f}<x_{1f}<\\infty$",
+            "C": "$x_{1f}=x_{2f}<\\infty$",
+            "D": "$x_{1f}=x_{2f}=\\infty$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "The number of roots of the polynomial, $s^7+s^6+7s^5+14s^4+31s^3+73s^2+25s+200$, in the open left half of the complex plane is",
+          "options": {
+            "A": "3",
+            "B": "4",
+            "C": "5",
+            "D": "6"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Routh-Hurwitz Criterion"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "If $C$ is a circle $|z|=4$ and $f(z)=\\frac{z^2}{(z^2-3z+2)^2}$, then $\\oint_C f(z)\\,dz$ is",
+          "options": {
+            "A": "1",
+            "B": "0",
+            "C": "-1",
+            "D": "-2"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Analysis"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following statements is true about the digital circuit shown in the figure",
+          "image": "q36.png",
+          "options": {
+            "A": "It can be used for dividing the input frequency by 3.",
+            "B": "It can be used for dividing the input frequency by 5.",
+            "C": "It can be used for dividing the input frequency by 7.",
+            "D": "It cannot be reliably used as a frequency divider due to disjoint internal cycles."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Sequential Circuits"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "Digital input signals $A,B,C$ with $A$ as the MSB and $C$ as the LSB are used to realize the Boolean function $F=m_0+m_2+m_3+m_5+m_7$, where $m_i$ denotes the $i^{th}$ minterm. In addition, $F$ has a don’t care for $m_1$. The simplified expression for $F$ is given by",
+          "options": {
+            "A": "$\\bar{A}\\bar{C}+\\bar{B}C+AC$",
+            "B": "$\\bar{A}+C$",
+            "C": "$\\bar{C}+A$",
+            "D": "$\\bar{A}C+BC+A\\bar{C}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Boolean Algebra"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the two continuous-time signals defined below:\n\n$$x_1(t)=\\begin{cases}|t|, & -1\\le t\\le 1\\\\ 0, & \\text{otherwise}\\end{cases}$$\n\n$$x_2(t)=\\begin{cases}1-|t|, & -1\\le t\\le 1\\\\ 0, & \\text{otherwise}\\end{cases}$$\n\nThese signals are sampled with a sampling period of $T$ = 0.25 seconds to obtain discrete-time signals $x_1[n]$ and $x_2[n]$, respectively. Which one of the following statements is true?",
+          "options": {
+            "A": "The energy of $x_1[n]$ is greater than the energy of $x_2[n]$.",
+            "B": "The energy of $x_2[n]$ is greater than the energy of $x_1[n]$.",
+            "C": "$x_1[n]$ and $x_2[n]$ have equal energies.",
+            "D": "Neither $x_1[n]$ nor $x_2[n]$ is a finite-energy signal."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "Signal Energy"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "The signal energy of the continuous-time signal\n\n$x(t)=[(t-1)u(t-1)]-[(t-2)u(t-2)]-[(t-3)u(t-3)]+[(t-4)u(t-4)]$ is",
+          "options": {
+            "A": "11/3",
+            "B": "7/3",
+            "C": "1/3",
+            "D": "5/3"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "Signal Energy"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "The Fourier transform of a continuous-time signal $x(t)$ is given by $X(\\omega)=\\frac{1}{(10+j\\omega)^2}$, $-\\infty<\\omega<\\infty$, where $j=\\sqrt{-1}$ and $\\omega$ denotes frequency. Then the value of $|\\ln x(t)|$ at $t=1$ is ______ (up to 1 decimal place). ($\\ln$ denotes the logarithm to base $e$)",
+          "answer": "9.5,10.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Signals and Systems",
+          "topic": "Fourier Transform"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "In the circuit shown in the figure, the bipolar junction transistor (BJT) has a current gain $\\beta=100$. The base-emitter voltage drop is a constant, $V_{BE}=0.7\\ V$. The value of the Thevenin equivalent resistance $R_{Th}$ (in $\\Omega$) as shown in the figure is ______ (up to 2 decimal places).",
+          "image": "q41.png",
+          "answer": "89.0,91.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog and Digital Electronics",
+          "topic": "BJT Circuits"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "As shown in the figure, $C$ is the arc from the point (3,0) to the point (0,3) on the circle $x^2+y^2=9$. The value of the integral $\\int_C (y^2+2yx)dx+(2xy+x^2)dy$ is ______ (up to 2 decimal places).",
+          "image": "q42.png",
+          "answer": "0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "Let $f(x)=3x^3-7x^2+5x+6$. The maximum value of $f(x)$ over the interval [0, 2] is ______ (up to 1 decimal place).",
+          "answer": "11.5,12.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Calculus"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "Let $A=\\begin{bmatrix}1&0&-1\\\\-1&2&0\\\\0&0&-2\\end{bmatrix}$ and $B=A^3-A^2-4A+5I$, where $I$ is the $3\\times 3$ identity matrix. The determinant of $B$ is ______ (up to 1 decimal place).",
+          "answer": "0.9,1.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Linear Algebra"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "The capacitance of an air-filled parallel-plate capacitor is 60 pF. When a dielectric slab whose thickness is half the distance between the plates, is placed on one of the plates covering it entirely, the capacitance becomes 86 pF. Neglecting the fringing effects, the relative permittivity of the dielectric is ______ (up to 2 decimal places).",
+          "answer": "2.50,2.55",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetic Fields",
+          "topic": "Capacitance"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "The unit step response $y(t)$ of a unity feedback system with open loop transfer function $G(s)H(s)=\\frac{K}{(s+1)^2(s+2)}$ is shown in the figure. The value of $K$ is ______ (up to 2 decimal places).",
+          "image": "q46.png",
+          "answer": "8",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Time Response"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "A three-phase load is connected to a three-phase balanced supply as shown in the figure. If $V_{an}=100\\angle 0°$ V, $V_{bn}=100\\angle -120°$ V and $V_{cn}=100\\angle -240°$ V (angles are considered positive in the anti-clockwise direction), the value of R for zero current in the neutral wire is ______ $\\Omega$ (up to 2 decimal places).",
+          "image": "q47.png",
+          "answer": "5.70,5.85",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Three-phase Circuits"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "The voltage across the circuit in the figure, and the current through it, are given by the following expressions:\n\n$v(t)=5-10\\cos(\\omega t+60°)$ V\n$i(t)=5+X\\cos(\\omega t)$ A\n\nwhere $\\omega=100\\,\\pi$ radian/s. If the average power delivered to the circuit is zero, then the value of $X$ (in Ampere) is ______ (up to 2 decimal places).",
+          "image": "q48.png",
+          "answer": "10",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "AC Power"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "A phase controlled single phase rectifier, supplied by an AC source, feeds power to an R-L-E load as shown in the figure. The rectifier output voltage has an average value given by $V_o=\\frac{V_m}{2\\pi}(3+\\cos\\alpha)$, where $V_m=80\\pi$ volts and $\\alpha$ is the firing angle. If the power delivered to the lossless battery is 1600 W, $\\alpha$ in degree is ______ (up to 2 decimal places).",
+          "image": "q49.png",
+          "answer": "90",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Rectifiers"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "The figure shows two buck converters connected in parallel. The common input dc voltage for the converters has a value of 100 V. The converters have inductors of identical value. The load resistance is 1 $\\Omega$. The capacitor voltage has negligible ripple. Both converters operate in the continuous conduction mode. The switching frequency is 1 kHz, and the switch control signals are as shown. The circuit operates in the steady state. Assuming that the converters share the load equally, the average value of $i_{S1}$, the current of switch S1 (in Ampere), is ______ (up to 2 decimal places).",
+          "image": "q50.png",
+          "answer": "11.50,13.50",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "DC-DC Converters"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "A 3-phase 900 kVA, 3 kV / $\\sqrt{3}$ kV ($\\Delta$/Y), 50 Hz transformer has primary (high voltage side) resistance per phase of 0.3 $\\Omega$ and secondary (low voltage side) resistance per phase of 0.02 $\\Omega$. Iron loss of the transformer is 10 kW. The full load % efficiency of the transformer operated at unity power factor is ______ (up to 2 decimal places).",
+          "answer": "97.20,97.55",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Transformers"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "A 200 V DC series motor, when operating from rated voltage while driving a certain load, draws 10 A current and runs at 1000 r.p.m. The total series resistance is 1 $\\Omega$. The magnetic circuit is assumed to be linear. At the same supply voltage, the load torque is increased by 44%. The speed of the motor in r.p.m. (rounded to the nearest integer) is ______.",
+          "answer": "823,827",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "DC Machines"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "A dc to dc converter shown in the figure is charging a battery bank, B2 whose voltage is constant at 150 V. B1 is another battery bank whose voltage is constant at 50 V. The value of the inductor, L is 5 mH and the ideal switch, S is operated with a switching frequency of 5 kHz with a duty ratio of 0.4. Once the circuit has attained steady state and assuming the diode D to be ideal, the power transferred from B1 to B2 (in Watt) is ______ (up to 2 decimal places).",
+          "image": "q53.png",
+          "answer": "12",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "DC-DC Converters"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "The equivalent circuit of a single phase induction motor is shown in the figure, where the parameters are $R_1=R_2'=X_{l1}=X_{l2}'=12\\ \\Omega$, $X_M=240\\ \\Omega$ and $s$ is the slip. At no-load, the motor speed can be approximated to be the synchronous speed. The no-load lagging power factor of the motor is ______ (up to 3 decimal places).",
+          "image": "q54.png",
+          "answer": "0.104,0.112",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Single-phase Induction Motors"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "The voltage $v(t)$ across the terminals $a$ and $b$ as shown in the figure, is a sinusoidal voltage having a frequency $\\omega=100$ radian/s. When the inductor current $i(t)$ is in phase with the voltage $v(t)$, the magnitude of the impedance $Z$ (in $\\Omega$) seen between the terminals $a$ and $b$ is ______ (up to 2 decimal places).",
+          "image": "q55.png",
+          "answer": "50",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Resonance"
+        }
+      ]
+    }
+  ]
+}

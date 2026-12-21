@@ -193,7 +193,7 @@ function Form({ exam, sectionId, existing }: { exam: ExamForEditing; sectionId: 
             style={{ alignSelf: 'flex-start' }}
           />
         )}
-        <MathField label="Question" value={text} onChangeText={setText} maxLength={5000} multiline boxStyle={{ minHeight: 110 }} />
+        <MathField label="Question" value={text} onChangeText={setText} maxLength={10000} multiline boxStyle={{ minHeight: 110 }} />
         <PictureSlot title="Add a picture" slot={picture} onChange={setPicture} />
         {written ? (
           <MathField

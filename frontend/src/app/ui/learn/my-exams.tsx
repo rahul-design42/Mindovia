@@ -20,6 +20,9 @@ type Mine = {
   shared: boolean;
   /** Taken down by a platform admin. */
   removed?: boolean;
+  /** A past paper this person added. `answers` says whether it has an official key. */
+  library?: boolean;
+  answers?: string;
   attempts: number;
   best: number | null;
   latest: number | null;
@@ -44,9 +47,10 @@ export default function MyExamsScreen() {
         await reload();
       }
     });
-  const published = data?.filter((e) => e.status === 'published') ?? [];
+  const published = data?.filter((e) => e.status === 'published' && !e.library) ?? [];
+  const past = data?.filter((e) => e.library) ?? [];
   const drafts = data?.filter((e) => e.status === 'draft') ?? [];
-  const shown = (tab === 0 ? published : drafts).filter((e) => e.title.toLowerCase().includes(search.trim().toLowerCase()));
+  const shown = [published, drafts, past][tab].filter((e) => e.title.toLowerCase().includes(search.trim().toLowerCase()));
   const open = (e: Mine) => {
     if (e.status === 'draft') go('editExam', { id: e._id });
     else if (e.inProgress) go('attempt', { id: e.inProgress });
@@ -70,14 +74,15 @@ export default function MyExamsScreen() {
           <>
             <Filters>
               <Field icon="search" placeholder="Search your exams" value={search} onChangeText={setSearch} autoCapitalize="none" />
-              <Tabs items={[`Published ${published.length}`, `Drafts ${drafts.length}`]} onChange={setTab} />
+              <Tabs items={[`Published ${published.length}`, `Drafts ${drafts.length}`, `Past papers ${past.length}`]} onChange={setTab} />
             </Filters>
             <Note bad text={problem} />
             {shown.length === 0 ? (
               <T size={15} lh={21} w={600} color={c.soft}>
-                {search.trim() ? 'Nothing matches.' : tab === 0 ? 'Nothing published yet.' : 'No drafts.'}
+                {search.trim() ? 'Nothing matches.' : ['Nothing published yet.', 'No drafts.', 'None added yet.'][tab]}
               </T>
             ) : null}
+            {tab === 2 ? <Button title="Add past papers" icon="plus" height={46} onPress={() => go('library')} style={{ alignSelf: 'flex-start' }} /> : null}
             <Grid min={430}>
               {shown.map((e, i) => (
                 <ExamCard key={e._id} exam={e} tint={TINTS[i % TINTS.length]} onOpen={() => open(e)} onHold={() => setDoomed(e)} />
@@ -88,9 +93,9 @@ export default function MyExamsScreen() {
       </Body>
       <Confirm
         open={!!doomed}
-        title="Delete this exam?"
+        title={doomed?.library ? 'Remove this paper?' : 'Delete this exam?'}
         text={doomed ? `${doomed.title}${doomed.status === 'published' ? '. Its attempts and results go with it.' : ''}` : ''}
-        yes={busy ? 'Deleting…' : 'Delete'}
+        yes={doomed?.library ? (busy ? 'Removing…' : 'Remove') : busy ? 'Deleting…' : 'Delete'}
         bad
         busy={busy}
         onYes={remove}
@@ -106,9 +111,15 @@ function ExamCard({ exam: e, tint, onOpen, onHold }: { exam: Mine; tint: string;
   const draft = e.status === 'draft';
   const upcoming = e.state === 'upcoming';
   const score = (n: number | null) => (n === null ? '–' : mark(n));
+  // Without official answers there is no score.
+  const scored = !(e.library && e.answers === 'missing');
   const stats: [string, string, string, string][] = [
-    ['Latest', score(e.latest), e.latest === null ? '' : `/${mark(e.marks)}`, c.blue],
-    ['Best', score(e.best), e.best === null ? '' : `/${mark(e.marks)}`, c.green],
+    ...(scored
+      ? ([
+          ['Latest', score(e.latest), e.latest === null ? '' : `/${mark(e.marks)}`, c.blue],
+          ['Best', score(e.best), e.best === null ? '' : `/${mark(e.marks)}`, c.green],
+        ] as [string, string, string, string][])
+      : []),
     ['Attempts', String(e.attempts), '', c.purple],
   ];
   return (
@@ -174,7 +185,7 @@ function ExamCard({ exam: e, tint, onOpen, onHold }: { exam: Mine; tint: string;
               onPress={onOpen}
             />
             {!draft && e.attempts ? <Button title="Results" icon="chart" height={46} onPress={() => go('attempts', { id: e._id })} /> : null}
-            {wide ? <IconButton icon="trash" label={`Delete ${e.title}`} onPress={onHold} style={{ borderRadius: 14 }} /> : null}
+            {wide ? <IconButton icon="trash" label={`${e.library ? 'Remove' : 'Delete'} ${e.title}`} onPress={onHold} style={{ borderRadius: 14 }} /> : null}
           </Row>
         </Card>
       </Pressable>

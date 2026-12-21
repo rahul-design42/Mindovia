@@ -1,0 +1,1121 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ee-2013",
+  "exam": "GATE",
+  "branch": "EE",
+  "year": 2013,
+  "set": null,
+  "title": "GATE 2013 Electrical Engineering",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "EE2013.pdf",
+    "answerKey": "missing"
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "text": "Common Data for Questions 48 and 49:\n\nIn the figure shown below, the chopper feeds a resistive load from a battery source. MOSFET Q is switched at 250 kHz, with a duty ratio of 0.4. All elements of the circuit are assumed to be ideal.",
+      "image": "p1.png"
+    },
+    {
+      "id": "p2",
+      "text": "Common Data for Questions 50 and 51:\n\nThe state variable formulation of a system is given as\n\n$$\\begin{bmatrix}\\dot{x}_1\\\\\\dot{x}_2\\end{bmatrix}=\\begin{bmatrix}-2&0\\\\0&-1\\end{bmatrix}\\begin{bmatrix}x_1\\\\x_2\\end{bmatrix}+\\begin{bmatrix}1\\\\1\\end{bmatrix}u$$\n\n$x_1(0)=0$, $x_2(0)=0$ and $y=\\begin{bmatrix}1&0\\end{bmatrix}\\begin{bmatrix}x_1\\\\x_2\\end{bmatrix}$"
+    },
+    {
+      "id": "p3",
+      "text": "Statement for Linked Answer Questions 52 and 53:\n\nIn the following network, the voltage magnitudes at all buses are equal to 1 p.u., the voltage phase angles are very small, and the line resistances are negligible. All the line reactances are equal to $j1\\ \\Omega$.",
+      "image": "p3.png"
+    },
+    {
+      "id": "p4",
+      "text": "Statement for Linked Answer Questions 54 and 55:\n\nThe Voltage Source Inverter (VSI) shown in the figure below is switched to provide a 50 Hz, square-wave ac output voltage ($v_o$) across an R-L load. Reference polarity of $v_o$ and reference direction of the output current $i_o$ are indicated in the figure. It is given that $R=3\\ \\Omega$, $L=9.55$ mH.",
+      "image": "p4.png"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Electrical Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown below what is the output voltage ($V_{\\text{out}}$) in Volts if a silicon transistor Q and an ideal op-amp are used?",
+          "image": "q1.png",
+          "options": {
+            "A": "$-15$",
+            "B": "$-0.7$",
+            "C": "$+0.7$",
+            "D": "$+15$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The transfer function $\\frac{V_2(s)}{V_1(s)}$ of the circuit shown below is",
+          "image": "q2.png",
+          "options": {
+            "A": "$\\frac{0.5s+1}{s+1}$",
+            "B": "$\\frac{3s+6}{s+2}$",
+            "C": "$\\frac{s+2}{s+1}$",
+            "D": "$\\frac{s+1}{s+2}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "Two-port Networks"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Assuming zero initial condition, the response $y(t)$ of the system given below to a unit step input $u(t)$ is",
+          "image": "q3.png",
+          "options": {
+            "A": "$u(t)$",
+            "B": "$t\\,u(t)$",
+            "C": "$\\frac{t^2}{2}u(t)$",
+            "D": "$e^{-t}u(t)$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Time Response"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "The impulse response of a system is $h(t)=t\\,u(t)$. For an input $u(t-1)$, the output is",
+          "options": {
+            "A": "$\\frac{t^2}{2}u(t)$",
+            "B": "$\\frac{t(t-1)}{2}u(t-1)$",
+            "C": "$\\frac{(t-1)^2}{2}u(t-1)$",
+            "D": "$\\frac{t^2-1}{2}u(t-1)$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Signals and Systems",
+          "topic": "Convolution"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following statements is NOT TRUE for a continuous time causal and stable LTI system?",
+          "options": {
+            "A": "All the poles of the system must lie on the left side of the $j\\omega$ axis.",
+            "B": "Zeros of the system can lie anywhere in the s-plane.",
+            "C": "All the poles must lie within $|s|=1$.",
+            "D": "All the roots of the characteristic equation must be located on the left side of the $j\\omega$ axis."
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Signals and Systems",
+          "topic": "LTI Systems"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Two systems with impulse responses $h_1(t)$ and $h_2(t)$ are connected in cascade. Then the overall impulse response of the cascaded system is given by",
+          "options": {
+            "A": "product of $h_1(t)$ and $h_2(t)$",
+            "B": "sum of $h_1(t)$ and $h_2(t)$",
+            "C": "convolution of $h_1(t)$ and $h_2(t)$",
+            "D": "subtraction of $h_2(t)$ from $h_1(t)$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Signals and Systems",
+          "topic": "LTI Systems"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "A source $v_s(t)=V\\cos 100\\pi t$ has an internal impedance of $(4+j3)\\ \\Omega$. If a purely resistive load connected to this source has to extract the maximum power out of the source, its value in $\\Omega$ should be",
+          "options": {
+            "A": "3",
+            "B": "4",
+            "C": "5",
+            "D": "7"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "Maximum Power Transfer"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "A single-phase load is supplied by a single-phase voltage source. If the current flowing from the load to the source is $10\\angle -150^{0}$ A and if the voltage at the load terminals is $100\\angle 60^{0}$ V, then the",
+          "options": {
+            "A": "load absorbs real power and delivers reactive power.",
+            "B": "load absorbs real power and absorbs reactive power.",
+            "C": "load delivers real power and delivers reactive power.",
+            "D": "load delivers real power and absorbs reactive power."
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "AC Power"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "A single-phase transformer has no-load loss of 64 W, as obtained from an open-circuit test. When a short-circuit test is performed on it with 90% of the rated currents flowing in its both LV and HV windings, the measured loss is 81 W. The transformer has maximum efficiency when operated at",
+          "options": {
+            "A": "50.0% of the rated current.",
+            "B": "64.0% of the rated current.",
+            "C": "80.0% of the rated current.",
+            "D": "88.8% of the rated current."
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical Machines",
+          "topic": "Transformers"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "The flux density at a point in space is given by $\\mathbf{B}=4x\\mathbf{a_x}+2ky\\mathbf{a_y}+8\\mathbf{a_z}$ $\\text{Wb/m}^2$. The value of constant $k$ must be equal to",
+          "options": {
+            "A": "$-2$",
+            "B": "$-0.5$",
+            "C": "$+0.5$",
+            "D": "$+2$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetic Fields",
+          "topic": "Magnetic Fields"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "A continuous random variable $X$ has a probability density function $f(x)=e^{-x}$, $0<x<\\infty$. Then $P\\{X>1\\}$ is",
+          "options": {
+            "A": "0.368",
+            "B": "0.5",
+            "C": "0.632",
+            "D": "1.0"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "The curl of the gradient of the scalar field defined by $V=2x^2y+3y^2z+4z^2x$ is",
+          "options": {
+            "A": "$4xy\\,\\mathbf{a_x}+6yz\\,\\mathbf{a_y}+8zx\\,\\mathbf{a_z}$",
+            "B": "$4\\,\\mathbf{a_x}+6\\,\\mathbf{a_y}+8\\,\\mathbf{a_z}$",
+            "C": "$\\left(4xy+4z^2\\right)\\mathbf{a_x}+\\left(2x^2+6yz\\right)\\mathbf{a_y}+\\left(3y^2+8zx\\right)\\mathbf{a_z}$",
+            "D": "0"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "In the feedback network shown below, if the feedback factor k is increased, then the",
+          "image": "q13.png",
+          "options": {
+            "A": "input impedance increases and output impedance decreases.",
+            "B": "input impedance increases and output impedance also increases.",
+            "C": "input impedance decreases and output impedance also decreases.",
+            "D": "input impedance decreases and output impedance increases."
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Feedback Amplifiers"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "The input impedance of the permanent magnet moving coil (PMMC) voltmeter is infinite. Assuming that the diode shown in the figure below is ideal, the reading of the voltmeter in Volts is",
+          "image": "q14.png",
+          "options": {
+            "A": "4.46",
+            "B": "3.15",
+            "C": "2.23",
+            "D": "0"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "PMMC Instruments"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "The Bode plot of a transfer function $G(s)$ is shown in the figure below.\n\nThe gain $(20\\log|G(s)|)$ is 32 dB and –8 dB at 1 rad/s and 10 rad/s respectively. The phase is negative for all $\\omega$. Then $G(s)$ is",
+          "image": "q15.png",
+          "options": {
+            "A": "$\\frac{39.8}{s}$",
+            "B": "$\\frac{39.8}{s^2}$",
+            "C": "$\\frac{32}{s}$",
+            "D": "$\\frac{32}{s^2}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Bode Plot"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "A bulb in a staircase has two switches, one switch being at the ground floor and the other one at the first floor. The bulb can be turned ON and also can be turned OFF by any one of the switches irrespective of the state of the other switch. The logic of switching of the bulb resembles",
+          "options": {
+            "A": "an AND gate",
+            "B": "an OR gate",
+            "C": "an XOR gate",
+            "D": "a NAND gate"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Logic Gates"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "For a periodic signal $v(t)=30\\sin 100t+10\\cos 300t+6\\sin(500t+\\pi/4)$, the fundamental frequency in rad/s is",
+          "options": {
+            "A": "100",
+            "B": "300",
+            "C": "500",
+            "D": "1500"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Signals and Systems",
+          "topic": "Periodic Signals"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "A band-limited signal with a maximum frequency of 5 kHz is to be sampled. According to the sampling theorem, the sampling frequency in kHz which is not valid is",
+          "options": {
+            "A": "5",
+            "B": "12",
+            "C": "15",
+            "D": "20"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Signals and Systems",
+          "topic": "Sampling"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a delta connection of resistors and its equivalent star connection as shown below. If all elements of the delta connection are scaled by a factor $k$, $k > 0$, the elements of the corresponding star equivalent will be scaled by a factor of",
+          "image": "q19.png",
+          "options": {
+            "A": "$k^2$",
+            "B": "$k$",
+            "C": "$1/k$",
+            "D": "$\\sqrt{k}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "Star-Delta Transformation"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "The angle $\\delta$ in the swing equation of a synchronous generator is the",
+          "options": {
+            "A": "angle between stator voltage and current.",
+            "B": "angular displacement of the rotor with respect to the stator.",
+            "C": "angular displacement of the stator mmf with respect to a synchronously rotating axis.",
+            "D": "angular displacement of an axis fixed to the rotor with respect to a synchronously rotating axis."
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Systems",
+          "topic": "Swing Equation"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "Leakage flux in an induction motor is",
+          "options": {
+            "A": "flux that leaks through the machine",
+            "B": "flux that links both stator and rotor windings",
+            "C": "flux that links none of the windings",
+            "D": "flux that links the stator winding or the rotor winding but not both"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical Machines",
+          "topic": "Induction Motors"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "Three moving iron type voltmeters are connected as shown below. Voltmeter readings are $V$, $V_1$ and $V_2$, as indicated. The correct relation among the voltmeter readings is",
+          "image": "q22.png",
+          "options": {
+            "A": "$V=\\frac{V_1}{\\sqrt{2}}+\\frac{V_2}{\\sqrt{2}}$",
+            "B": "$V=V_1+V_2$",
+            "C": "$V=V_1V_2$",
+            "D": "$V=V_2-V_1$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Moving Iron Instruments"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "Square roots of $-i$, where $i=\\sqrt{-1}$, are",
+          "options": {
+            "A": "$i$, $-i$",
+            "B": "$\\cos(-\\frac{\\pi}{4})+i\\sin(-\\frac{\\pi}{4})$, $\\cos(\\frac{3\\pi}{4})+i\\sin(\\frac{3\\pi}{4})$",
+            "C": "$\\cos(\\frac{\\pi}{4})+i\\sin(\\frac{3\\pi}{4})$, $\\cos(\\frac{3\\pi}{4})+i\\sin(\\frac{\\pi}{4})$",
+            "D": "$\\cos(\\frac{3\\pi}{4})+i\\sin(-\\frac{3\\pi}{4})$, $\\cos(-\\frac{3\\pi}{4})+i\\sin(\\frac{3\\pi}{4})$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Numbers"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "Given a vector field $\\mathbf{F}=y^2x\\,\\mathbf{a_x}-yz\\,\\mathbf{a_y}-x^2\\,\\mathbf{a_z}$, the line integral $\\int \\mathbf{F}\\cdot d\\mathbf{l}$ evaluated along a segment on the $x$-axis from $x=1$ to $x=2$ is",
+          "options": {
+            "A": "$-2.33$",
+            "B": "0",
+            "C": "2.33",
+            "D": "7"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "The equation $\\begin{bmatrix}2&-2\\\\1&-1\\end{bmatrix}\\begin{bmatrix}x_1\\\\x_2\\end{bmatrix}=\\begin{bmatrix}0\\\\0\\end{bmatrix}$ has",
+          "options": {
+            "A": "no solution",
+            "B": "only one solution $\\begin{bmatrix}x_1\\\\x_2\\end{bmatrix}=\\begin{bmatrix}0\\\\0\\end{bmatrix}$",
+            "C": "non-zero unique solution",
+            "D": "multiple solutions"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Linear Algebra"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "A strain gauge forms one arm of the bridge shown in the figure below and has a nominal resistance without any load as $R_s = 300\\ \\Omega$. Other bridge resistances are $R_1 = R_2 = R_3 = 300\\ \\Omega$. The maximum permissible current through the strain gauge is 20 mA. During certain measurement when the bridge is excited by maximum permissible voltage and the strain gauge resistance is increased by 1% over the nominal value, the output voltage $V_0$ in mV is",
+          "image": "q26.png",
+          "options": {
+            "A": "56.02",
+            "B": "40.83",
+            "C": "29.85",
+            "D": "10.02"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Bridges"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown below, the knee current of the ideal Zener diode is 10 mA. To maintain 5 V across $R_L$, the minimum value of $R_L$ in $\\Omega$ and the minimum power rating of the Zener diode in mW respectively are",
+          "image": "q27.png",
+          "options": {
+            "A": "125 and 125",
+            "B": "125 and 250",
+            "C": "250 and 125",
+            "D": "250 and 250"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Zener Diode"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "The open-loop transfer function of a dc motor is given as $\\frac{\\omega(s)}{V_a(s)}=\\frac{10}{1+10s}$. When connected in feedback as shown below, the approximate value of $K_a$ that will reduce the time constant of the closed loop system by one hundred times as compared to that of the open-loop system is",
+          "image": "q28.png",
+          "options": {
+            "A": "1",
+            "B": "5",
+            "C": "10",
+            "D": "100"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Feedback Systems"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown below, if the source voltage $V_S = 100\\angle 53.13°$ V then the Thevenin’s equivalent voltage in Volts as seen by the load resistance $R_L$ is",
+          "image": "q29.png",
+          "options": {
+            "A": "$100\\angle 90°$",
+            "B": "$800\\angle 0°$",
+            "C": "$800\\angle 90°$",
+            "D": "$100\\angle 60°$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electric Circuits",
+          "topic": "Thevenin Theorem"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "Three capacitors $C_1$, $C_2$, and $C_3$, whose values are 10µF, 5µF, and 2µF respectively, have breakdown voltages of 10V, 5V, and 2V respectively. For the interconnection shown, the maximum safe voltage in Volts that can be applied across the combination and the corresponding total charge in µC stored in the effective capacitance across the terminals are respectively",
+          "image": "q30.png",
+          "options": {
+            "A": "2.8 and 36",
+            "B": "7 and 119",
+            "C": "2.8 and 32",
+            "D": "7 and 80"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetic Fields",
+          "topic": "Capacitance"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "A voltage $1000\\sin\\omega t$ Volts is applied across YZ. Assuming ideal diodes, the voltage measured across WX in Volts is",
+          "image": "q31.png",
+          "options": {
+            "A": "$\\sin\\omega t$",
+            "B": "$(\\sin\\omega t+|\\sin\\omega t|)/2$",
+            "C": "$(\\sin\\omega t-|\\sin\\omega t|)/2$",
+            "D": "0 for all $t$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Diode Circuits"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "The separately excited dc motor in the figure below has a rated armature current of 20 A and a rated armature voltage of 150 V. An ideal chopper switching at 5 kHz is used to control the armature voltage. If $L_a$= 0.1 mH, $R_a$= 1 $\\Omega$, neglecting armature reaction, the duty ratio of the chopper to obtain 50% of the rated torque at the rated speed and the rated field current is",
+          "image": "q32.png",
+          "options": {
+            "A": "0.4",
+            "B": "0.5",
+            "C": "0.6",
+            "D": "0.7"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Electronics",
+          "topic": "Choppers"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "For a power system network with $n$ nodes, $Z_{33}$ of its bus impedance matrix is $j0.5$ per unit. The voltage at node 3 is $1.3\\angle -10°$ per unit. If a capacitor having reactance of $-j3.5$ per unit is now added to the network between node 3 and the reference node, the current drawn by the capacitor per unit is",
+          "options": {
+            "A": "$0.325\\angle -100°$",
+            "B": "$0.325\\angle 80°$",
+            "C": "$0.371\\angle -100°$",
+            "D": "$0.433\\angle 80°$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Systems",
+          "topic": "Bus Impedance Matrix"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "A dielectric slab with 500 mm × 500 mm cross-section is 0.4 m long. The slab is subjected to a uniform electric field of $\\mathbf{E}=6\\,\\mathbf{a_x}+8\\,\\mathbf{a_y}$ kV/mm. The relative permittivity of the dielectric material is equal to 2. The value of constant $\\varepsilon_0$ is $8.85\\times 10^{-12}$ F/m. The energy stored in the dielectric in Joules is",
+          "options": {
+            "A": "$8.85\\times 10^{-11}$",
+            "B": "$8.85\\times 10^{-5}$",
+            "C": "88.5",
+            "D": "885"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetic Fields",
+          "topic": "Energy in Dielectrics"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "A matrix has eigenvalues –1 and –2. The corresponding eigenvectors are $\\begin{bmatrix}1\\\\-1\\end{bmatrix}$ and $\\begin{bmatrix}1\\\\-2\\end{bmatrix}$ respectively. The matrix is",
+          "options": {
+            "A": "$\\begin{bmatrix}1&1\\\\-1&-2\\end{bmatrix}$",
+            "B": "$\\begin{bmatrix}1&2\\\\-2&-4\\end{bmatrix}$",
+            "C": "$\\begin{bmatrix}-1&0\\\\0&-2\\end{bmatrix}$",
+            "D": "$\\begin{bmatrix}0&1\\\\-2&-3\\end{bmatrix}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Linear Algebra"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "$\\oint\\frac{z^2-4}{z^2+4}\\,dz$ evaluated anticlockwise around the circle $|z-i|=2$, where $i=\\sqrt{-1}$, is",
+          "options": {
+            "A": "$-4\\pi$",
+            "B": "0",
+            "C": "$2+\\pi$",
+            "D": "$2+2i$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Analysis",
+          "note": "The integral sign is damaged in the PDF (its ring is drawn as an empty box); typed as a closed contour integral."
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "The clock frequency applied to the digital circuit shown in the figure below is 1 kHz. If the initial state of the output Q of the flip-flop is ‘0’, then the frequency of the output waveform Q in kHz is",
+          "image": "q37.png",
+          "options": {
+            "A": "0.25",
+            "B": "0.5",
+            "C": "1",
+            "D": "2"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Sequential Circuits"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown below, $Q_1$ has negligible collector-to-emitter saturation voltage and the diode drops negligible voltage across it under forward bias. If $V_{cc}$ is +5 V, X and Y are digital signals with 0 V as logic 0 and $V_{cc}$ as logic 1, then the Boolean expression for Z is",
+          "image": "q38.png",
+          "options": {
+            "A": "$XY$",
+            "B": "$\\overline{X}Y$",
+            "C": "$X\\overline{Y}$",
+            "D": "$\\overline{XY}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Logic Gates"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown below the op-amps are ideal. Then $V_{\\text{out}}$ in Volts is",
+          "image": "q39.png",
+          "options": {
+            "A": "4",
+            "B": "6",
+            "C": "8",
+            "D": "10"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "The signal flow graph for a system is given below. The transfer function $\\frac{Y(s)}{U(s)}$ for this system is",
+          "image": "q40.png",
+          "options": {
+            "A": "$\\frac{s+1}{5s^2+6s+2}$",
+            "B": "$\\frac{s+1}{s^2+6s+2}$",
+            "C": "$\\frac{s+1}{s^2+4s+2}$",
+            "D": "$\\frac{1}{5s^2+6s+2}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Signal Flow Graphs"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "The impulse response of a continuous time system is given by $h(t)=\\delta(t-1)+\\delta(t-3)$. The value of the step response at $t=2$ is",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "2",
+            "D": "3"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "Step Response"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "Two magnetically uncoupled inductive coils have $Q$ factors $q_1$ and $q_2$ at the chosen operating frequency. Their respective resistances are $R_1$ and $R_2$. When connected in series, their effective $Q$ factor at the same operating frequency is",
+          "options": {
+            "A": "$q_1R_1+q_2R_2$",
+            "B": "$q_1/R_1+q_2/R_2$",
+            "C": "$(q_1R_1+q_2R_2)/(R_1+R_2)$",
+            "D": "$q_1R_2+q_2R_1$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electric Circuits",
+          "topic": "Quality Factor"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "The following arrangement consists of an ideal transformer and an attenuator which attenuates by a factor of 0.8. An ac voltage $V_{WX1}$ = 100V is applied across WX to get an open circuit voltage $V_{YZ1}$ across YZ. Next, an ac voltage $V_{YZ2}$ = 100V is applied across YZ to get an open circuit voltage $V_{WX2}$ across WX. Then, $V_{YZ1}/V_{WX1}$, $V_{WX2}/V_{YZ2}$ are respectively,",
+          "image": "q43.png",
+          "options": {
+            "A": "125/100 and 80/100",
+            "B": "100/100 and 80/100",
+            "C": "100/100 and 100/100",
+            "D": "80/100 and 80/100"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electric Circuits",
+          "topic": "Ideal Transformer"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "Thyristor T in the figure below is initially off and is triggered with a single pulse of width 10 µs. It is given that $L=\\left(\\frac{100}{\\pi}\\right)\\mu\\text{H}$ and $C=\\left(\\frac{100}{\\pi}\\right)\\mu\\text{F}$. Assuming latching and holding currents of the thyristor are both zero and the initial charge on $C$ is zero, T conducts for",
+          "image": "q44.png",
+          "options": {
+            "A": "10 µs",
+            "B": "50 µs",
+            "C": "100 µs",
+            "D": "200 µs"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Electronics",
+          "topic": "Thyristors"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "A 4-pole induction motor, supplied by a slightly unbalanced three-phase 50 Hz source, is rotating at 1440 rpm. The electrical frequency in Hz of the induced negative sequence current in the rotor is",
+          "options": {
+            "A": "100",
+            "B": "98",
+            "C": "52",
+            "D": "48"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical Machines",
+          "topic": "Induction Motors"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "A function $y=5x^2+10x$ is defined over an open interval $x=(1,\\ 2)$. At least at one point in this interval, $\\frac{dy}{dx}$ is exactly",
+          "options": {
+            "A": "20",
+            "B": "25",
+            "C": "30",
+            "D": "35"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Calculus"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "When the Newton-Raphson method is applied to solve the equation $f(x)=x^3+2x-1=0$, the solution at the end of the first iteration with the initial guess value as $x_0=1.2$ is",
+          "options": {
+            "A": "$-0.82$",
+            "B": "0.49",
+            "C": "0.705",
+            "D": "1.69"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Methods"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "The average source current in Amps in steady-state is",
+          "options": {
+            "A": "3/2",
+            "B": "5/3",
+            "C": "5/2",
+            "D": "15/4"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Electronics",
+          "topic": "DC-DC Converters",
+          "passage": "p1"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "The PEAK-TO-PEAK source current ripple in Amps is",
+          "options": {
+            "A": "0.96",
+            "B": "0.144",
+            "C": "0.192",
+            "D": "0.288"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Electronics",
+          "topic": "DC-DC Converters",
+          "passage": "p1"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "The system is",
+          "options": {
+            "A": "controllable but not observable",
+            "B": "not controllable but observable",
+            "C": "both controllable and observable",
+            "D": "both not controllable and not observable"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "State Space Analysis",
+          "passage": "p2"
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "The response $y(t)$ to a unit step input is",
+          "options": {
+            "A": "$\\frac{1}{2}-\\frac{1}{2}e^{-2t}$",
+            "B": "$1-\\frac{1}{2}e^{-2t}-\\frac{1}{2}e^{-t}$",
+            "C": "$e^{-2t}-e^{-t}$",
+            "D": "$1-e^{-t}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "State Space Analysis",
+          "passage": "p2"
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "The voltage phase angles in rad at buses 2 and 3 are",
+          "options": {
+            "A": "$\\theta_2=-0.1,\\ \\theta_3=-0.2$",
+            "B": "$\\theta_2=0,\\ \\theta_3=-0.1$",
+            "C": "$\\theta_2=0.1,\\ \\theta_3=0.1$",
+            "D": "$\\theta_2=0.1,\\ \\theta_3=0.2$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Systems",
+          "topic": "Load Flow",
+          "passage": "p3"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "If the base impedance and the line-to-line base voltage are 100 $\\Omega$ and 100 kV, respectively, then the real power in MW delivered by the generator connected at the slack bus is",
+          "options": {
+            "A": "$-10$",
+            "B": "0",
+            "C": "10",
+            "D": "20"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Load Flow",
+          "passage": "p3"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "In the interval when $v_0<0$ and $i_0>0$ the pair of devices which conducts the load current is",
+          "options": {
+            "A": "Q1, Q2",
+            "B": "Q3, Q4",
+            "C": "D1, D2",
+            "D": "D3, D4"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Electronics",
+          "topic": "Inverters",
+          "passage": "p4"
+        },
+        {
+          "number": 55,
+          "type": "SINGLE_CORRECT",
+          "text": "Appropriate transition i.e., Zero Voltage Switching (ZVS)/Zero Current Switching (ZCS) of the IGBTs during turn-on/turn-off is",
+          "options": {
+            "A": "ZVS during turn-off",
+            "B": "ZVS during turn-on",
+            "C": "ZCS during turn-off",
+            "D": "ZCS during turn-on"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Inverters",
+          "passage": "p4"
+        }
+      ]
+    },
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 56,
+          "type": "SINGLE_CORRECT",
+          "text": "They were requested not to quarrel with others.\n\nWhich one of the following options is the closest in meaning to the word quarrel?",
+          "options": {
+            "A": "make out",
+            "B": "call out",
+            "C": "dig out",
+            "D": "fall out"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 57,
+          "type": "SINGLE_CORRECT",
+          "text": "In the summer of 2012, in New Delhi, the mean temperature of Monday to Wednesday was 41°C and of Tuesday to Thursday was 43°C. If the temperature on Thursday was 15% higher than that of Monday, then the temperature in °C on Thursday was",
+          "options": {
+            "A": "40",
+            "B": "43",
+            "C": "46",
+            "D": "49"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Averages"
+        },
+        {
+          "number": 58,
+          "type": "SINGLE_CORRECT",
+          "text": "Complete the sentence:\n\nDare ______ mistakes.",
+          "options": {
+            "A": "commit",
+            "B": "to commit",
+            "C": "committed",
+            "D": "committing"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Grammar"
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the grammatically CORRECT sentence:",
+          "options": {
+            "A": "Two and two add four.",
+            "B": "Two and two become four.",
+            "C": "Two and two are four.",
+            "D": "Two and two make four."
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Grammar"
+        },
+        {
+          "number": 60,
+          "type": "SINGLE_CORRECT",
+          "text": "Statement: You can always give me a ring whenever you need.\n\nWhich one of the following is the best inference from the above statement?",
+          "options": {
+            "A": "Because I have a nice caller tune.",
+            "B": "Because I have a better telephone facility.",
+            "C": "Because a friend in need is a friend indeed.",
+            "D": "Because you need not pay towards the telephone bills when you give me a ring."
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Verbal Reasoning"
+        },
+        {
+          "number": 61,
+          "type": "SINGLE_CORRECT",
+          "text": "What is the chance that a leap year, selected at random, will contain 53 Saturdays?",
+          "options": {
+            "A": "2/7",
+            "B": "3/7",
+            "C": "1/7",
+            "D": "5/7"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "Statement: There were different streams of freedom movements in colonial India carried out by the moderates, liberals, radicals, socialists, and so on.\n\nWhich one of the following is the best inference from the above statement?",
+          "options": {
+            "A": "The emergence of nationalism in colonial India led to our Independence.",
+            "B": "Nationalism in India emerged in the context of colonialism.",
+            "C": "Nationalism in India is homogeneous.",
+            "D": "Nationalism in India is heterogeneous."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Verbal Reasoning"
+        },
+        {
+          "number": 63,
+          "type": "SINGLE_CORRECT",
+          "text": "The set of values of p for which the roots of the equation $3x^2+2x+p(p-1)=0$ are of opposite sign is",
+          "options": {
+            "A": "$(-\\infty,\\ 0)$",
+            "B": "$(0,\\ 1)$",
+            "C": "$(1,\\ \\infty)$",
+            "D": "$(0,\\ \\infty)$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Quadratic Equations"
+        },
+        {
+          "number": 64,
+          "type": "SINGLE_CORRECT",
+          "text": "A car travels 8 km in the first quarter of an hour, 6 km in the second quarter and 16 km in the third quarter. The average speed of the car in km per hour over the entire journey is",
+          "options": {
+            "A": "30",
+            "B": "36",
+            "C": "40",
+            "D": "24"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Speed and Distance"
+        },
+        {
+          "number": 65,
+          "type": "SINGLE_CORRECT",
+          "text": "Find the sum to $n$ terms of the series 10+84+ 734 + .....",
+          "options": {
+            "A": "$\\frac{9\\left(9^n+1\\right)}{10}+1$",
+            "B": "$\\frac{9\\left(9^n-1\\right)}{8}+1$",
+            "C": "$\\frac{9\\left(9^n-1\\right)}{8}+n$",
+            "D": "$\\frac{9\\left(9^n-1\\right)}{8}+n^2$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Series"
+        }
+      ]
+    }
+  ]
+}

@@ -28,8 +28,10 @@ const asMany = (q: any, picked: string) => {
 };
 
 /** Is this exactly the right answer? */
-export const isRight = (q: any, picked?: string | null) => {
+export const isRight = (q: any, picked?: string | null): boolean => {
   if (!picked || !q.correctAnswer) return false;
+  // Some official keys accept a second answer.
+  if (q.alsoAccepted?.some((also: string) => isRight({ questionType: q.questionType, correctAnswer: also }, picked))) return true;
   if (q.questionType !== 'NUMERIC') return picked === q.correctAnswer;
   const [from, to = from] = answerKeys(q.correctAnswer).map(Number);
   // A hair of room, for numbers a computer cannot hold exactly.
@@ -37,14 +39,19 @@ export const isRight = (q: any, picked?: string | null) => {
   return Number(picked) >= from - room && Number(picked) <= to + room;
 };
 
-export type State = 'right' | 'wrong' | 'partial' | 'skipped' | 'pending' | 'marked' | 'cancelled';
-/** How one question went in one attempt. A cancelled question gives everyone its full marks, answered or not. */
+export type State = 'right' | 'wrong' | 'partial' | 'skipped' | 'pending' | 'marked' | 'cancelled' | 'unkeyed';
+/**
+ * How one question went in one attempt. A cancelled question gives everyone its full marks, answered or not. In a past
+ * paper it can be taken out instead (`dropped`), and a question can have no official answer (`unkeyed`).
+ */
 export const outcome = (q: any, r: any): { state: State; marks: number | null } => {
+  if (q.dropped) return { state: 'cancelled', marks: 0 };
   if (q.cancelled) return { state: 'cancelled', marks: q.marks ?? 0 };
   if (q.questionType === 'DESCRIPTIVE') {
     if (!r?.descriptiveAnswer?.trim()) return { state: 'skipped', marks: 0 };
     return r.marksAwarded === undefined || r.marksAwarded === null ? { state: 'pending', marks: null } : { state: 'marked', marks: r.marksAwarded };
   }
+  if (!q.correctAnswer) return { state: 'unkeyed', marks: 0 };
   if (!r?.selectedOption) return { state: 'skipped', marks: 0 };
   if (isRight(q, r.selectedOption)) return { state: 'right', marks: q.marks ?? 0 };
   // Some of the right options and no wrong one: that share of the marks, where the teacher allows it.

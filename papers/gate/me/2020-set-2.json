@@ -1,0 +1,929 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-me-2020-set-2",
+  "exam": "GATE",
+  "branch": "ME",
+  "year": 2020,
+  "set": 2,
+  "title": "GATE 2020 Mechanical Engineering, Set 2",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2026.iitg.ac.in",
+    "file": "ME2-2020.pdf",
+    "answerKey": "official"
+  },
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "While I agree ______ his proposal this time, I do not often agree ______ him.",
+          "options": {
+            "A": "to, with",
+            "B": "with, to",
+            "C": "with, with",
+            "D": "to, to"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Prepositions"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The recent measures to improve the output would ______ the level of production to our satisfaction.",
+          "options": {
+            "A": "increase",
+            "B": "decrease",
+            "C": "speed",
+            "D": "equalise"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Word Choice"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Select the word that fits the analogy:\n\nWhite: Whitening : : Light: ______",
+          "options": {
+            "A": "Lightning",
+            "B": "Lightening",
+            "C": "Lighting",
+            "D": "Enlightening"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Verbal Analogy"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "In one of the greatest innings ever seen in 142 years of Test history, Ben Stokes upped the tempo in a five-and-a-half hour long stay of 219 balls including 11 fours and 8 sixes that saw him finish on a 135 not out as England squared the five-match series.\n\nBased on their connotations in the given passage, which one of the following meanings DOES NOT match?",
+          "options": {
+            "A": "upped = increased",
+            "B": "squared = lost",
+            "C": "tempo = enthusiasm",
+            "D": "saw = resulted in"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Word Meaning"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "There are five levels {P, Q, R, S, T} in a linear supply chain before a product reaches customers, as shown in the figure.\n\nAt each of the five levels, the price of the product is increased by 25%. If the product is produced at level P at the cost of Rs. 120 per unit, what is the price paid (in rupees) by the customers?",
+          "image": "ga-q5.png",
+          "options": {
+            "A": "187.50",
+            "B": "234.38",
+            "C": "292.96",
+            "D": "366.21"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Percentages"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Climate change and resilience deal with two aspects – reduction of sources of non-renewable energy resources and reducing vulnerability of climate change aspects. The terms ‘mitigation’ and ‘adaptation’ are used to refer to these aspects, respectively.\n\nWhich of the following assertions is best supported by the above information?",
+          "options": {
+            "A": "Mitigation deals with consequences of climate change.",
+            "B": "Adaptation deals with causes of climate change.",
+            "C": "Mitigation deals with actions taken to reduce the use of fossil fuels.",
+            "D": "Adaptation deals with actions taken to combat green-house gas emissions."
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Find the missing element in the following figure.",
+          "image": "ga-q7.png",
+          "options": {
+            "A": "$d$",
+            "B": "$e$",
+            "C": "$w$",
+            "D": "$y$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Pattern Completion"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "It was estimated that 52 men can complete a strip in a newly constructed highway connecting cities P and Q in 10 days. Due to an emergency, 12 men were sent to another project. How many number of days, more than the original estimate, will be required to complete the strip?",
+          "options": {
+            "A": "3 days",
+            "B": "5 days",
+            "C": "10 days",
+            "D": "13 days"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Time and Work"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "An engineer measures THREE quantities X, Y and Z in an experiment. She finds that they follow a relationship that is represented in the figure below: (the product of X and Y linearly varies with Z)\n\nThen, which of the following statements is FALSE?",
+          "image": "ga-q9.png",
+          "options": {
+            "A": "For fixed Z; X is proportional to Y",
+            "B": "For fixed Y; X is proportional to Z",
+            "C": "For fixed X; Z is proportional to Y",
+            "D": "XY/Z is constant"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Proportionality"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "The two pie-charts given below show the data of total students and only girls registered in different streams in a university. If the total number of students registered in the university is 5000, and the total number of the registered girls is 1500; then, the ratio of boys enrolled in Arts to the girls enrolled in Management is ______.",
+          "image": "ga-q10.png",
+          "options": {
+            "A": "2 : 1",
+            "B": "9 : 22",
+            "C": "11 : 9",
+            "D": "22 : 9"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Data Interpretation"
+        }
+      ]
+    },
+    {
+      "title": "Mechanical Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "The sum of two normally distributed random variables X and Y is",
+          "options": {
+            "A": "always normally distributed",
+            "B": "normally distributed, only if X and Y are independent",
+            "C": "normally distributed, only if X and Y have the same standard deviation",
+            "D": "normally distributed, only if X and Y have the same mean"
+          },
+          "answer": null,
+          "cancelled": true,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Normal Distribution",
+          "note": "Official key: MTA (marks to all)."
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "A matrix $P$ is decomposed into its symmetric part $S$ and skew symmetric part $V$. If\n\n$$S = \\begin{pmatrix} -4 & 4 & 2 \\\\ 4 & 3 & 7/2 \\\\ 2 & 7/2 & 2 \\end{pmatrix},$$\n\n$$V = \\begin{pmatrix} 0 & -2 & 3 \\\\ 2 & 0 & 7/2 \\\\ -3 & -7/2 & 0 \\end{pmatrix},$$\n\nthen matrix $P$ is",
+          "options": {
+            "A": "$\\begin{pmatrix} -4 & 6 & -1 \\\\ 2 & 3 & 0 \\\\ 5 & 7 & 2 \\end{pmatrix}$",
+            "B": "$\\begin{pmatrix} -4 & 2 & 5 \\\\ 6 & 3 & 7 \\\\ -1 & 0 & 2 \\end{pmatrix}$",
+            "C": "$\\begin{pmatrix} 4 & -6 & 1 \\\\ -2 & -3 & 0 \\\\ -5 & -7 & -2 \\end{pmatrix}$",
+            "D": "$\\begin{pmatrix} -2 & 9/2 & -1 \\\\ -1 & 81/4 & 11 \\\\ -2 & 45/2 & 73/4 \\end{pmatrix}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrices"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $I = \\int_{x=0}^{1} \\int_{y=0}^{x^2} xy^2\\, dy\\, dx$. Then, $I$ may also be expressed as",
+          "options": {
+            "A": "$\\int_{y=0}^{1} \\int_{x=0}^{\\sqrt{y}} xy^2\\, dx\\, dy$",
+            "B": "$\\int_{y=0}^{1} \\int_{x=\\sqrt{y}}^{1} yx^2\\, dx\\, dy$",
+            "C": "$\\int_{y=0}^{1} \\int_{x=\\sqrt{y}}^{1} xy^2\\, dx\\, dy$",
+            "D": "$\\int_{y=0}^{1} \\int_{x=0}^{\\sqrt{y}} yx^2\\, dx\\, dy$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Double Integrals"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "The solution of\n\n$$\\frac{d^2y}{dt^2} - y = 1,$$\n\nwhich additionally satisfies $y|_{t=0} = \\left.\\frac{dy}{dt}\\right|_{t=0} = 0$ in the Laplace $s$-domain is",
+          "options": {
+            "A": "$\\frac{1}{s(s+1)(s-1)}$",
+            "B": "$\\frac{1}{s(s+1)}$",
+            "C": "$\\frac{1}{s(s-1)}$",
+            "D": "$\\frac{1}{s-1}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "An attempt is made to pull a roller of weight $W$ over a curb (step) by applying a horizontal force $F$ as shown in the figure.\n\nThe coefficient of static friction between the roller and the ground (including the edge of the step) is $\\mu$. Identify the correct free body diagram (FBD) of the roller when the roller is just about to climb over the step.",
+          "image": "q5.png",
+          "options": {},
+          "optionImages": {
+            "A": "q5-a.png",
+            "B": "q5-b.png",
+            "C": "q5-c.png",
+            "D": "q5-d.png"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mechanics",
+          "topic": "Free Body Diagrams"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "A circular disk of radius $r$ is confined to roll without slipping at P and Q as shown in the figure.\n\nIf the plates have velocities as shown, the magnitude of the angular velocity of the disk is",
+          "image": "q6.png",
+          "options": {
+            "A": "$\\frac{v}{r}$",
+            "B": "$\\frac{v}{2r}$",
+            "C": "$\\frac{2v}{3r}$",
+            "D": "$\\frac{3v}{2r}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mechanics",
+          "topic": "Rolling Motion"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "The equation of motion of a spring-mass-damper system is given by\n\n$$\\frac{d^2x}{dt^2} + 3\\frac{dx}{dt} + 9x = 10\\sin(5t)$$\n\nThe damping factor for the system is",
+          "options": {
+            "A": "0.25",
+            "B": "0.5",
+            "C": "2",
+            "D": "3"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Damped Vibration"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "The number of qualitatively distinct kinematic inversions possible for a Grashof chain with four revolute pairs is",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Kinematic Inversions"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "The process, that uses a tapered horn to amplify and focus the mechanical energy for machining of glass, is",
+          "options": {
+            "A": "electrochemical machining",
+            "B": "electrical discharge machining",
+            "C": "ultrasonic machining",
+            "D": "abrasive jet machining"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Unconventional Machining"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Two plates, each of 6 mm thickness, are to be butt-welded. Consider the following processes and select the correct sequence in increasing order of size of the heat affected zone.\n\n1. Arc welding\n2. MIG welding\n3. Laser beam welding\n4. Submerged arc welding",
+          "options": {
+            "A": "1-4-2-3",
+            "B": "3-4-2-1",
+            "C": "4-3-2-1",
+            "D": "3-2-4-1"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Welding"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following statements about a phase diagram is INCORRECT?",
+          "options": {
+            "A": "It indicates the temperature at which different phases start to melt",
+            "B": "Relative amount of different phases can be found under given equillibrium conditions",
+            "C": "It gives information on transformation rates",
+            "D": "Solid solubility limits are depicted by it"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Phase Diagrams",
+          "note": "Option B: \"equillibrium\" is misspelt in the paper."
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "The figure below shows a symbolic representation of the surface texture in a perpendicular lay orientation with indicative values (I through VI) marking the various specifications whose definitions are listed below.\n\nP: Maximum Waviness Height (mm); Q: Maximum Roughness Height (mm);\nR: Minimum Roughness Height (mm); S: Maximum Waviness Width (mm);\nT: Maximum Roughness Width (mm); U: Roughness Width Cutoff (mm).\n\nThe correct match between the specifications and the symbols (I to VI) is",
+          "image": "q12.png",
+          "options": {
+            "A": "I-R, II-Q, III-P, IV-S, V-U, VI-T",
+            "B": "I-R, II-P, III-U, IV-S, V-T, VI-Q",
+            "C": "I-U, II-S, III-Q, IV-T, V-R, VI-P",
+            "D": "I-Q, II-U, III-R, IV-T, V-S, VI-P"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Surface Texture"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "In Materials Requirement Planning, if the inventory holding cost is very high and the setup cost is zero, which one of the following lot sizing approaches should be used?",
+          "options": {
+            "A": "Economic Order Quantity",
+            "B": "Lot-for-Lot",
+            "C": "Base Stock Level",
+            "D": "Fixed Period Quantity, for 2 periods"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Industrial Engineering",
+          "topic": "Materials Requirement Planning"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following conditions is used to determine the stable equilibrium of all partially submerged floating bodies?",
+          "options": {
+            "A": "Centre of buoyancy must be above the centre of gravity",
+            "B": "Centre of buoyancy must be below the centre of gravity",
+            "C": "Metacentre must be at a higher level than the centre of gravity",
+            "D": "Metacentre must be at a lower level than the centre of gravity"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Stability of Floating Bodies"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "In the space above the mercury column in a barometer tube, the gauge pressure of the vapour is",
+          "options": {
+            "A": "positive, but more than one atmosphere",
+            "B": "negative",
+            "C": "zero",
+            "D": "positive, but less than one atmosphere"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Pressure Measurement"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "A closed vessel contains pure water, in thermal equilibrium with its vapour at 25°C (Stage #1), as shown.\n\nThe vessel in this stage is then kept inside an isothermal oven which is having an atmosphere of hot air maintained at 80°C. The vessel exchanges heat with the oven atmosphere and attains a new thermal equilibrium (Stage #2). If the Valve A is now opened inside the oven, what will happen immediately after opening the valve?",
+          "image": "q16.png",
+          "options": {
+            "A": "Water vapor inside the vessel will come out of the Valve A",
+            "B": "Hot air will go inside the vessel through Valve A",
+            "C": "Nothing will happen – the vessel will continue to remain in equilibrium",
+            "D": "All the vapor inside the vessel will immediately condense"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Vapour Pressure"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "For an air-standard Diesel cycle,",
+          "options": {
+            "A": "heat addition is at constant volume and heat rejection is at constant pressure",
+            "B": "heat addition is at constant pressure and heat rejection is at constant pressure",
+            "C": "heat addition is at constant pressure and heat rejection is at constant volume",
+            "D": "heat addition is at constant volume and heat rejection is at constant volume"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Diesel Cycle"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "The values of enthalpies at the stator inlet and rotor outlet of a hydraulic turbomachine stage are $h_1$ and $h_3$ respectively. The enthalpy at the stator outlet (or, rotor inlet) is $h_2$. The condition $(h_2 - h_1) = (h_3 - h_2)$ indicates that the degree of reaction of this stage is",
+          "options": {
+            "A": "zero",
+            "B": "50%",
+            "C": "75%",
+            "D": "100%"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Degree of Reaction"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "Let I be a 100 dimensional identity matrix and E be the set of its distinct (no value appears more than once in E) real eigenvalues. The number of elements in E is ______.",
+          "answer": "1",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "A beam of negligible mass is hinged at support P and has a roller support Q as shown in the figure.\n\nA point load of 1200 N is applied at point R. The magnitude of the reaction force at support Q is ______ N.",
+          "image": "q20.png",
+          "answer": "1500",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Equilibrium"
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "A machine member is subjected to fluctuating stress $\\sigma = \\sigma_0 \\cos(8\\pi t)$. The endurance limit of the material is 350 MPa. If the factor of safety used in the design is 3.5 then the maximum allowable value of $\\sigma_0$ is ______ MPa (round off to 2 decimal places).",
+          "answer": "99.98,100.02",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Fatigue"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "A bolt head has to be made at the end of a rod of diameter $d$ = 12 mm by localized forging (upsetting) operation. The length of the unsupported portion of the rod is 40 mm. To avoid buckling of the rod, a closed forging operation has to be performed with a maximum die diameter of ______ mm.",
+          "answer": "18,19.5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Forging"
+        },
+        {
+          "number": 23,
+          "type": "NUMERIC",
+          "text": "Consider the following network of activities, with each activity named A–L, illustrated in the nodes of the network.\n\nThe number of hours required for each activity is shown alongside the nodes. The slack on the activity L, is ______ hours.",
+          "image": "q23.png",
+          "answer": "2",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "Network Analysis"
+        },
+        {
+          "number": 24,
+          "type": "NUMERIC",
+          "text": "In a furnace, the inner and outer sides of the brick wall ($k_1$ = 2.5 W/m.K) are maintained at 1100°C and 700°C, respectively as shown in figure.\n\nThe brick wall is covered by an insulating material of thermal conductivity $k_2$. The thickness of the insulation is $1/4^{\\text{th}}$ of the thickness of the brick wall. The outer surface of the insulation is at 200°C. The heat flux through the composite walls is 2500 W/m$^2$.\n\nThe value of $k_2$ is ______ W/m.K (round off to one decimal place).",
+          "image": "q24.png",
+          "answer": "0.5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Conduction"
+        },
+        {
+          "number": 25,
+          "type": "NUMERIC",
+          "text": "If a reversed Carnot cycle operates between the temperature limits of 27°C and –3°C, then the ratio of the COP of a refrigerator to that of a heat pump (COP of refrigerator / COP of heat pump) based on the cycle is ______ (round off to 2 decimal places).",
+          "answer": "0.89,0.91",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Refrigeration"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "The directional derivative of $f(x,y,z) = xyz$ at point $(-1,1,3)$ in the direction of vector $\\hat{i} - 2\\hat{j} + 2\\hat{k}$ is",
+          "options": {
+            "A": "$3\\hat{i} - 3\\hat{j} - \\hat{k}$",
+            "B": "$-\\frac{7}{3}$",
+            "C": "$\\frac{7}{3}$",
+            "D": "$7$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Directional Derivative"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "The function $f(z)$ of complex variable $z = x + iy$, where $i = \\sqrt{-1}$, is given as $f(z) = (x^3 - 3xy^2) + i\\,v(x,y)$. For this function to be analytic, $v(x,y)$ should be",
+          "options": {
+            "A": "$(3xy^2 - y^3) + \\text{constant}$",
+            "B": "$(3x^2y^2 - y^3) + \\text{constant}$",
+            "C": "$(x^3 - 3x^2y) + \\text{constant}$",
+            "D": "$(3x^2y - y^3) + \\text{constant}$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Analytic Functions"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "A cantilever of length $l$, and flexural rigidity $EI$, stiffened by a spring of stiffness $k$, is loaded by a transverse force $P$, as shown.\n\nThe transverse deflection under the load is",
+          "image": "q28.png",
+          "options": {
+            "A": "$\\frac{Pl^3}{3EI}\\left[\\frac{3EI}{3EI + 2kl^3}\\right]$",
+            "B": "$\\frac{Pl^3}{3EI}\\left[\\frac{6EI - kl^3}{6EI}\\right]$",
+            "C": "$\\frac{Pl^3}{3EI}\\left[\\frac{3EI - kl^3}{3EI}\\right]$",
+            "D": "$\\frac{Pl^3}{3EI}\\left[\\frac{3EI}{3EI + kl^3}\\right]$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Mechanics of Materials",
+          "topic": "Deflection of Beams"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "The sun (S) and the planet (P) of an epicyclic gear train shown in the figure have identical number of teeth.\n\nIf the sun (S) and the outer ring (R) gears are rotated in the same direction with angular speed $\\omega_S$ and $\\omega_R$, respectively, then the angular speed of the arm AB is",
+          "image": "q29.png",
+          "options": {
+            "A": "$\\frac{3}{4}\\omega_R + \\frac{1}{4}\\omega_S$",
+            "B": "$\\frac{1}{4}\\omega_R + \\frac{3}{4}\\omega_S$",
+            "C": "$\\frac{1}{2}\\omega_R - \\frac{1}{2}\\omega_S$",
+            "D": "$\\frac{3}{4}\\omega_R - \\frac{1}{4}\\omega_S$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Epicyclic Gear Train"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "A thin-walled cylinder of radius $r$ and thickness $t$ is open at both ends, and fits snugly between two rigid walls under ambient conditions, as shown in the figure.\n\nThe material of the cylinder has Young’s modulus $E$, Poisson’s ratio $\\nu$, and coefficient of thermal expansion $\\alpha$. What is the minimum rise in temperature $\\Delta T$ of the cylinder (assume uniform cylinder temperature with no buckling of the cylinder) required to prevent gas leakage if the cylinder has to store the gas at an internal pressure of $p$ above the atmosphere?",
+          "image": "q30.png",
+          "options": {
+            "A": "$\\Delta T = \\frac{3\\nu pr}{2\\alpha tE}$",
+            "B": "$\\Delta T = \\left(\\nu - \\frac{1}{4}\\right)\\frac{pr}{\\alpha tE}$",
+            "C": "$\\Delta T = \\frac{\\nu pr}{\\alpha tE}$",
+            "D": "$\\Delta T = \\left(\\nu + \\frac{1}{2}\\right)\\frac{pr}{\\alpha tE}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Mechanics of Materials",
+          "topic": "Thin Cylinders"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "A helical spring has spring constant $k$. If the wire diameter, spring diameter and the number of coils are all doubled then the spring constant of the new spring becomes",
+          "options": {
+            "A": "$k/2$",
+            "B": "$k$",
+            "C": "$8k$",
+            "D": "$16k$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Machine Design",
+          "topic": "Springs"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "Two rollers of diameters $D_1$ (in mm) and $D_2$ (in mm) are used to measure the internal taper angle in the V-groove of a machined component. The heights $H_1$ (in mm) and $H_2$ (in mm) are measured by using a height gauge after inserting the rollers into the same V-groove as shown in the figure.\n\nWhich one of the following is the correct relationship to evaluate the angle $\\alpha$ as shown in the figure?",
+          "image": "q32.png",
+          "options": {
+            "A": "$\\sin \\alpha = \\frac{(D_1 - D_2)}{2(H_1 - H_2) - (D_1 - D_2)}$",
+            "B": "$\\cos \\alpha = \\frac{(D_1 - D_2)}{2(H_1 - H_2) - 2(D_1 - D_2)}$",
+            "C": "$\\text{cosec}\\, \\alpha = \\frac{(H_1 - H_2) - (D_1 - D_2)}{2(D_1 - D_2)}$",
+            "D": "$\\sin \\alpha = \\frac{(H_1 - H_2)}{(D_1 - D_2)}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metrology"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "The forecast for the monthly demand of a product is given in the table below.\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Month} & \\text{Forecast} & \\text{Actual Sales} \\\\ \\hline 1 & 32.00 & 30.00 \\\\ \\hline 2 & 31.80 & 32.00 \\\\ \\hline 3 & 31.82 & 30.00 \\\\ \\hline \\end{array}$$\n\nThe forecast is made by using the exponential smoothing method. The exponential smoothing coefficient used in forecasting the demand is",
+          "options": {
+            "A": "0.10",
+            "B": "0.40",
+            "C": "0.50",
+            "D": "1.00"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Industrial Engineering",
+          "topic": "Forecasting"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "One kg of air in a closed system undergoes an irreversible process from an initial state of $p_1$ = 1 bar (absolute) and $T_1$ = 27°C, to a final state of $p_2$ = 3 bar (absolute) and $T_2$ = 127°C. If the gas constant of air is 287 J/kg.K and the ratio of the specific heats $\\gamma = 1.4$, then the change in the specific entropy (in J/kg.K) of the air in the process is",
+          "options": {
+            "A": "–26.3",
+            "B": "28.4",
+            "C": "172.0",
+            "D": "indeterminate, as the process is irreversible"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Entropy Change"
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "For the integral $\\int_0^{\\pi/2} (8 + 4\\cos x)\\,dx$, the absolute percentage error in numerical evaluation with the Trapezoidal rule, using only the end points, is ______ (round off to one decimal place).",
+          "answer": "5.1,5.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Integration"
+        },
+        {
+          "number": 36,
+          "type": "NUMERIC",
+          "text": "A fair coin is tossed 20 times. The probability that ‘head’ will appear exactly 4 times in the first ten tosses, and ‘tail’ will appear exactly 4 times in the next ten tosses is ______ (round off to 3 decimal places).",
+          "answer": "0.041,0.043",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "A hollow spherical ball of radius 20 cm floats in still water, with half of its volume submerged. Taking the density of water as 1000 kg/m$^3$, and the acceleration due to gravity as 10 m/s$^2$, the natural frequency of small oscillations of the ball, normal to the water surface is ______ radians/s (round off to 2 decimal places).",
+          "answer": "8.60,8.70",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Natural Frequency"
+        },
+        {
+          "number": 38,
+          "type": "NUMERIC",
+          "text": "Uniaxial compression test data for a solid metal bar of length 1 m is shown in the figure.\n\nThe bar material has a linear elastic response from O to P followed by a nonlinear response. The point P represents the yield point of the material. The rod is pinned at both the ends. The minimum diameter of the bar so that it does not buckle under axial loading before reaching the yield point is ______ mm (round off to one decimal place).",
+          "image": "q38.png",
+          "answer": "55.0,58.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Buckling"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "The turning moment diagram of a flywheel fitted to a fictitious engine is shown in the figure.\n\nThe mean turning moment is 2000 Nm. The average engine speed is 1000 rpm. For fluctuation in the speed to be within ±2% of the average speed, the mass moment of inertia of the flywheel is ______ kg.m$^2$.",
+          "image": "q39.png",
+          "answer": "3.55,3.65",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Flywheel"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "A rigid block of mass $m_1$ = 10 kg having velocity $v_0$ = 2 m/s strikes a stationary block of mass $m_2$ = 30 kg after traveling 1 m along a frictionless horizontal surface as shown in the figure.\n\nThe two masses stick together and jointly move by a distance of 0.25 m further along the same frictionless surface, before they touch the mass-less buffer that is connected to the rigid vertical wall by means of a linear spring having a spring constant $k = 10^5$ N/m. The maximum deflection of the spring is ______ cm (round off to 2 decimal places).",
+          "image": "q40.png",
+          "answer": "0.98,1.02",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Impact"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "A steel spur pinion has a module ($m$) of 1.25 mm, 20 teeth and 20° pressure angle. The pinion rotates at 1200 rpm and transmits power to a 60 teeth gear. The face width ($F$) is 50 mm, Lewis form factor $Y$ = 0.322 and a dynamic factor $K_v$ = 1.26. The bending stress ($\\sigma$) induced in a tooth can be calculated by using the Lewis formula given below.\n\nIf the maximum bending stress experienced by the pinion is 400 MPa, the power transmitted is ______ kW (round off to one decimal place).\n\nLewis formula: $\\sigma = \\frac{K_v W^t}{FmY}$, where $W^t$ is the tangential load acting on the pinion.",
+          "answer": "9.8,10.8",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Spur Gears"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "A mould cavity of 1200 cm$^3$ volume has to be filled through a sprue of 10 cm length feeding a horizontal runner. Cross-sectional area at the base of the sprue is 2 cm$^2$. Consider acceleration due to gravity as 9.81 m/s$^2$. Neglecting frictional losses due to molten metal flow, the time taken to fill the mould cavity is ______ seconds (round off to 2 decimal places).",
+          "answer": "4,9",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "A cylindrical bar with 200 mm diameter is being turned with a tool having geometry 0° - 9° - 7° - 8° - 15° - 30° - 0.05 inch (Coordinate system, ASA) resulting in a cutting force $F_{c1}$. If the tool geometry is changed to 0° - 9° - 7° - 8° - 15° - 0° - 0.05 inch (Coordinate system, ASA) and all other parameters remain unchanged, the cutting force changes to $F_{c2}$. Specific cutting energy (in J/mm$^3$) is $\\mathrm{U_c} = \\mathrm{U_0}\\,(\\mathrm{t_1})^{-0.4}$, where $\\mathrm{U_0}$ is the specific energy coefficient, and $\\mathrm{t_1}$ is the uncut thickness in mm. The value of percentage change in cutting force $F_{c2}$, i.e. $\\left(\\frac{F_{c2} - F_{c1}}{F_{c1}}\\right) \\times 100$, is ______ (round off to one decimal place).",
+          "answer": "-5.8,-5.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metal Cutting"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "There are two identical shaping machines S$_1$ and S$_2$. In machine S$_2$, the width of the workpiece is increased by 10% and the feed is decreased by 10%, with respect to that of S$_1$. If all other conditions remain the same then the ratio of total time per pass in S$_1$ and S$_2$ will be ______ (round off to one decimal place).",
+          "answer": "0.7,0.9",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Shaping"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "Bars of 250 mm length and 25 mm diameter are to be turned on a lathe with a feed of 0.2 mm/rev. Each regrinding of the tool costs Rs. 20. The time required for each tool change is 1 min. Tool life equation is given as $VT^{0.2} = 24$ (where cutting speed $V$ is in m/min and tool life $T$ is in min). The optimum tool cost per piece for maximum production rate is Rs. ______ (round off to 2 decimal places).",
+          "answer": "26.00,28.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Tool Life"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "A point ‘P’ on a CNC controlled XY- stage is moved to another point ‘Q’ using the coordinate system shown in the figure below and rapid positioning command (G00).\n\nA pair of stepping motors with maximum speed of 800 rpm, controlling both the X and Y motion of the stage, are directly coupled to a pair of lead screws, each with a uniform pitch of 0.5 mm. The time needed to position the point ‘P’ to the point ‘Q’ is ______ minutes (round off to 2 decimal places).",
+          "image": "q46.png",
+          "answer": "1.40,1.60",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "CNC Machines"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "For a single item inventory system, the demand is continuous, which is 10000 per year. The replenishment is instantaneous and backorders (S units) per cycle are allowed as shown in the figure.\n\nAs soon as the quantity (Q units) ordered from the supplier is received, the backordered quantity is issued to the customers. The ordering cost is Rs. 300 per order. The carrying cost is Rs. 4 per unit per year. The cost of backordering is Rs. 25 per unit per year. Based on the total cost minimization criteria, the maximum inventory reached in the system is ______ (round off to nearest integer).",
+          "image": "q47.png",
+          "answer": "1130,1140",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "Inventory Control"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "Consider a flow through a nozzle, as shown in the figure below.\n\nThe air flow is steady, incompressible and inviscid. The density of air is 1.23 kg/m$^3$. The pressure difference, $(p_1 - p_{atm})$ is ______ kPa (round off to 2 decimal places).",
+          "image": "q48.png",
+          "answer": "1.50,1.55",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Bernoulli Equation"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "Water (density 1000 kg/m$^3$) flows through an inclined pipe of uniform diameter. The velocity, pressure and elevation at section A are $V_{\\mathrm{A}}$ = 3.2 m/s, $p_{\\mathrm{A}}$ = 186 kPa and $z_{\\mathrm{A}}$ = 24.5 m, respectively, and those at section B are $V_{\\mathrm{B}}$ = 3.2 m/s, $p_{\\mathrm{B}}$ = 260 kPa and $z_{\\mathrm{B}}$ = 9.1 m, respectively. If acceleration due to gravity is 10 m/s$^2$ then the head lost due to friction is ______ m (round off to one decimal place).",
+          "answer": "7.9,8.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Pipe Flow"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "The spectral distribution of radiation from a black body at $T_1$ = 3000 K has a maximum at wavelength $\\lambda_{\\text{max}}$. The body cools down to a temperature $T_2$. If the wavelength corresponding to the maximum of the spectral distribution at $T_2$ is 1.2 times of the original wavelength $\\lambda_{\\text{max}}$, then the temperature $T_2$ is ______ K (round off to the nearest integer).",
+          "answer": "2499,2501",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Radiation"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "Water flows through a tube of 3 cm internal diameter and length 20 m. The outside surface of the tube is heated electrically so that it is subjected to uniform heat flux circumferentially and axially. The mean inlet and exit temperatures of the water are 10°C and 70°C, respectively. The mass flow rate of the water is 720 kg/h. Disregard the thermal resistance of the tube wall. The internal heat transfer coefficient is 1697 W/m$^2$·K. Take specific heat $C_p$ of water as 4.179 kJ/kg·K. The inner surface temperature at the exit section of the tube is ______ °C (round off to one decimal place).",
+          "answer": "85.1,86.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Internal Convection"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "Air is contained in a frictionless piston-cylinder arrangement as shown in the figure.\n\nThe atmospheric pressure is 100 kPa and the initial pressure of air in the cylinder is 105 kPa. The area of piston is 300 cm$^2$. Heat is now added and the piston moves slowly from its initial position until it reaches the stops. The spring constant of the linear spring is 12.5 N/mm. Considering the air inside the cylinder as the system, the work interaction is ______ J (round off to the nearest integer).",
+          "image": "q52.png",
+          "answer": "543,545",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Work Transfer"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "Moist air at 105 kPa, 30°C and 80% relative humidity flows over a cooling coil in an insulated air-conditioning duct. Saturated air exits the duct at 100 kPa and 15°C. The saturation pressures of water at 30°C and 15°C are 4.24 kPa and 1.7 kPa respectively. Molecular weight of water is 18 g/mol and that of air is 28.94 g/mol. The mass of water condensing out from the duct is ______ g/kg of dry air (round off to the nearest integer).",
+          "answer": "10",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Psychrometry"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "In a steam power plant, superheated steam at 10 MPa and 500°C, is expanded isentropically in a turbine until it becomes a saturated vapour. It is then reheated at constant pressure to 500°C. The steam is next expanded isentropically in another turbine until it reaches the condenser pressure of 20 kPa. Relevant properties of steam are given in the following two tables. The work done by both the turbines together is ______ kJ/kg (round off to the nearest integer).\n\nSuperheated Steam Table:\n\n$$\\begin{array}{|c|c|c|c|}\\hline \\text{Pressure, } p & \\text{Temperature, } T & \\text{Enthalpy, } h & \\text{Entropy, } s \\\\ \\text{(MPa)} & \\text{(°C)} & \\text{(kJ/kg)} & \\text{(kJ/kg.K)} \\\\ \\hline 10 & 500 & 3373.6 & 6.5965 \\\\ \\hline 1 & 500 & 3478.4 & 7.7621 \\\\ \\hline \\end{array}$$\n\nSaturated Steam Table:\n\n$$\\begin{array}{|c|c|c|c|c|c|}\\hline \\text{Pressure,} & \\text{Sat.} & \\text{Enthalpy,} & \\text{Enthalpy,} & \\text{Entropy,} & \\text{Entropy,} \\\\ p & \\text{Temp.} & h & h & s & s \\\\ & T_{\\text{sat}} & \\text{(kJ/} & \\text{(kJ/} & \\text{(kJ/} & \\text{(kJ/} \\\\ & \\text{(°C)} & \\text{kg)} & \\text{kg)} & \\text{kg.K)} & \\text{kg.K)} \\\\ & & h_{\\text{f}} & h_{\\text{g}} & s_{\\text{f}} & s_{\\text{g}} \\\\ \\hline \\text{1 MPa} & 179.91 & 762.9 & 2778.1 & 2.1386 & 6.5965 \\\\ \\hline \\text{20 kPa} & 60.06 & 251.38 & 2609.7 & 0.8319 & 7.9085 \\\\ \\hline \\end{array}$$",
+          "answer": "1500,1525",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Rankine Cycle",
+          "note": "In the paper \"Enthalpy, h (kJ/kg)\" and \"Entropy, s (kJ/kg.K)\" of the second table are each one heading over two columns; here the heading is repeated in both columns."
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "Keeping all other parameters identical, the Compression Ratio (CR) of an air standard diesel cycle is increased from 15 to 21. Take ratio of specific heats = 1.3 and cut-off ratio of the cycle $r_c = 2$.\n\nThe difference between the new and the old efficiency values, in percentage, $(\\eta_{new}|_{CR=21}) - (\\eta_{old}|_{CR=15})$ = ______ % (round off to one decimal place).",
+          "answer": "4.6,4.9",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Diesel Cycle"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1444 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-me-2007",
+  "exam": "GATE",
+  "branch": "ME",
+  "year": 2007,
+  "set": null,
+  "title": "GATE 2007 Mechanical Engineering",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 150,
+  "totalQuestions": 85,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "ME2007.pdf",
+    "answerKey": "missing"
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "text": "A gear set has a pinion with 20 teeth and a gear with 40 teeth. The pinion runs at 30 rev/s and transmits a power of 20 kW. The teeth are on the 20° full-depth system and have a module of 5 mm. The length of the line of action is 19 mm."
+    },
+    {
+      "id": "p2",
+      "text": "A thermodynamic cycle with an ideal gas as working fluid is shown below.",
+      "image": "p2.png"
+    },
+    {
+      "id": "p3",
+      "text": "Consider a steady incompressible flow through a channel as shown below.\n\nThe velocity profile is uniform with a value of $u_o$ at the inlet section A. The velocity profile at section B downstream is\n\n$$u=\\begin{cases}V_m\\frac{y}{\\delta},&0\\le y\\le\\delta\\\\V_m,&\\delta\\le y\\le H-\\delta\\\\V_m\\frac{H-y}{\\delta},&H-\\delta\\le y\\le H\\end{cases}$$",
+      "image": "p3.png"
+    },
+    {
+      "id": "p4",
+      "text": "Consider steady one-dimensional heat flow in a plate of 20 mm thickness with a uniform heat generation of $80\\ \\text{MW/m}^3$. The left and right faces are kept at constant temperatures of 160°C and 120°C respectively. The plate has a constant thermal conductivity of 200 W/mK."
+    },
+    {
+      "id": "p5",
+      "text": "A machine frame shown in the figure below is subjected to a horizontal force of 600 N parallel to $z$-direction.",
+      "image": "p5.png"
+    },
+    {
+      "id": "p6",
+      "text": "A quick return mechanism is shown below. The crank OS is driven at 2 rev/s in counter-clockwise direction.",
+      "image": "p6.png"
+    },
+    {
+      "id": "p7",
+      "text": "A low carbon steel bar of 147 mm diameter with a length of 630 mm is being turned with uncoated carbide insert. The observed tool lives are 24 min and 12 min for cutting velocities of 90 m/min and 120 m/min respectively. The feed and depth of cut are 0.2 mm/rev and 2 mm respectively. Use the unmachined diameter to calculate the cutting velocity."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Mechanical Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "The minimum value of function $y=x^2$ in the interval [1,5] is",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "25",
+            "D": "undefined"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Engineering Mathematics",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "If a square matrix A is real and symmetric, then the eigenvalues",
+          "options": {
+            "A": "are always real",
+            "B": "are always real and positive",
+            "C": "are always real and non-negative",
+            "D": "occur in complex conjugate pairs"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "If $\\varphi(x,y)$ and $\\psi(x,y)$ are functions with continuous second derivatives, then $\\varphi(x,y)+i\\psi(x,y)$ can be expressed as an analytic function of $x+iy$ ($i=\\sqrt{-1}$), when",
+          "options": {
+            "A": "$\\frac{\\partial\\varphi}{\\partial x}=-\\frac{\\partial\\psi}{\\partial x};\\ \\frac{\\partial\\varphi}{\\partial y}=\\frac{\\partial\\psi}{\\partial y}$",
+            "B": "$\\frac{\\partial\\varphi}{\\partial y}=-\\frac{\\partial\\psi}{\\partial x};\\ \\frac{\\partial\\varphi}{\\partial x}=\\frac{\\partial\\psi}{\\partial y}$",
+            "C": "$\\frac{\\partial^2\\varphi}{\\partial x^2}+\\frac{\\partial^2\\varphi}{\\partial y^2}=\\frac{\\partial^2\\psi}{\\partial x^2}+\\frac{\\partial^2\\psi}{\\partial y^2}=1$",
+            "D": "$\\frac{\\partial\\varphi}{\\partial x}+\\frac{\\partial\\varphi}{\\partial y}=\\frac{\\partial\\psi}{\\partial x}+\\frac{\\partial\\psi}{\\partial y}=0$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Engineering Mathematics",
+          "topic": "Analytic Functions"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "The partial differential equation $$\\frac{\\partial^2\\varphi}{\\partial x^2}+\\frac{\\partial^2\\varphi}{\\partial y^2}+\\left(\\frac{\\partial\\varphi}{\\partial x}\\right)+\\left(\\frac{\\partial\\varphi}{\\partial y}\\right)=0$$ has",
+          "options": {
+            "A": "degree 1 order 2",
+            "B": "degree 1 order 1",
+            "C": "degree 2 order 1",
+            "D": "degree 2 order 2"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Engineering Mathematics",
+          "topic": "Partial Differential Equations"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following relationships is valid only for reversible processes undergone by a closed system of simple compressible substance (neglect changes in kinetic and potential energy)?",
+          "options": {
+            "A": "$\\delta Q=dU+\\delta W$",
+            "B": "$T\\,dS=dU+p\\,dV$",
+            "C": "$T\\,dS=dU+\\delta W$",
+            "D": "$\\delta Q=dU+p\\,dV$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Thermodynamics and Applications",
+          "topic": "First and Second Laws"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Water has a critical specific volume of $0.003155\\ \\text{m}^3/\\text{kg}$. A closed and rigid steel tank of volume $0.025\\ \\text{m}^3$ contains a mixture of water and steam at 0.1 MPa. The mass of the mixture is 10 kg. The tank is now slowly heated. The liquid level inside the tank",
+          "options": {
+            "A": "will rise",
+            "B": "will fall",
+            "C": "will remain constant",
+            "D": "may rise or fall depending on the amount of heat transferred"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Properties of Pure Substances"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider an incompressible laminar boundary layer flow over a flat plate of length L, aligned with the direction of an oncoming uniform free stream. If F is the ratio of the drag force on the front half of the plate to the drag force on the rear half, then",
+          "options": {
+            "A": "$F<1/2$",
+            "B": "$F=1/2$",
+            "C": "$F=1$",
+            "D": "$F>1$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Fluid Mechanics",
+          "topic": "Boundary Layer"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "In a steady flow through a nozzle, the flow velocity on the nozzle axis is given by $\\mathbf{v}=u_o(1+3x/L)\\mathbf{i}$, where x is the distance along the axis of the nozzle from its inlet plane and L is the length of the nozzle. The time required for a fluid particle on the axis to travel from the inlet to the exit plane of the nozzle is",
+          "options": {
+            "A": "$\\frac{L}{u_o}$",
+            "B": "$\\frac{L}{3u_o}\\ln 4$",
+            "C": "$\\frac{L}{4u_o}$",
+            "D": "$\\frac{L}{2.5u_o}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Fluid Mechanics",
+          "topic": "Fluid Kinematics"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider steady laminar incompressible axi-symmetric fully developed viscous flow through a straight circular pipe of constant cross-sectional area at a Reynolds number of 5. The ratio of inertia force to viscous force on a fluid particle is",
+          "options": {
+            "A": "5",
+            "B": "1/5",
+            "C": "0",
+            "D": "$\\infty$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Fluid Mechanics",
+          "topic": "Laminar Pipe Flow"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "In a simply-supported beam loaded as shown below, the maximum bending moment in Nm is",
+          "image": "q10.png",
+          "options": {
+            "A": "25",
+            "B": "30",
+            "C": "35",
+            "D": "60"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Mechanics of Materials",
+          "topic": "Bending Moment"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "A ball bearing operating at a load $F$ has 8000 hours of life. The life of the bearing, in hours, when the load is doubled to $2F$ is",
+          "options": {
+            "A": "8000",
+            "B": "6000",
+            "C": "4000",
+            "D": "1000"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Machine Design",
+          "topic": "Rolling Contact Bearings"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "During inelastic collision of two particles, which one of the following is conserved?",
+          "options": {
+            "A": "total linear momentum only",
+            "B": "total kinetic energy only",
+            "C": "both linear momentum and kinetic energy",
+            "D": "neither linear momentum nor kinetic energy"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Engineering Mechanics",
+          "topic": "Collisions"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "A steel rod of length L and diameter D, fixed at both ends, is uniformly heated to a temperature rise of ΔT. The Young’s modulus is E and the coefficient of linear expansion is α. The thermal stress in the rod is",
+          "options": {
+            "A": "0",
+            "B": "$\\alpha\\Delta T$",
+            "C": "$E\\,\\alpha\\Delta T$",
+            "D": "$E\\,\\alpha\\Delta T\\,L$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Mechanics of Materials",
+          "topic": "Thermal Stresses"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "For an underdamped harmonic oscillator, resonance",
+          "options": {
+            "A": "occurs when excitation frequency is greater than undamped natural frequency",
+            "B": "occurs when excitation frequency is less than undamped natural frequency",
+            "C": "occurs when excitation frequency is equal to undamped natural frequency",
+            "D": "never occurs"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Forced Vibration"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "If a particular Fe-C alloy contains less than 0.83% carbon, it is called",
+          "options": {
+            "A": "high speed steel",
+            "B": "hypoeutectoid steel",
+            "C": "hypereutectoid steel",
+            "D": "cast iron"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Materials and Manufacturing",
+          "topic": "Iron-Carbon Alloys"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following engineering materials is the most suitable candidate for hot chamber die casting?",
+          "options": {
+            "A": "low carbon steel",
+            "B": "titanium",
+            "C": "copper",
+            "D": "tin"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following is a solid state joining process?",
+          "options": {
+            "A": "gas tungsten arc welding",
+            "B": "resistance spot welding",
+            "C": "friction welding",
+            "D": "submerged arc welding"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Materials and Manufacturing",
+          "topic": "Welding"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "In orthogonal turning of a low carbon steel bar of diameter 150 mm with uncoated carbide tool, the cutting velocity is 90 m/min. The feed is 0.24 mm/rev and the depth of cut is 2 mm. The chip thickness obtained is 0.48 mm. If the orthogonal rake angle is zero and the principal cutting edge angle is 90°, the shear angle in degree is",
+          "options": {
+            "A": "20.56",
+            "B": "26.56",
+            "C": "30.56",
+            "D": "36.56"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metal Cutting"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "Which type of motor is NOT used in axis or spindle drives of CNC machine tools?",
+          "options": {
+            "A": "induction motor",
+            "B": "dc servo motor",
+            "C": "stepper motor",
+            "D": "linear servo motor"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Materials and Manufacturing",
+          "topic": "CNC Machines"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "Volume of a cube of side ‘$l$’ and volume of a sphere of radius ‘$r$’ are equal. Both the cube and the sphere are solid and of same material. They are being cast. The ratio of the solidification time of the cube to the same of the sphere is",
+          "options": {
+            "A": "$\\left(\\frac{4\\pi}{6}\\right)^3\\left(\\frac{r}{l}\\right)^6$",
+            "B": "$\\left(\\frac{4\\pi}{6}\\right)\\left(\\frac{r}{l}\\right)^2$",
+            "C": "$\\left(\\frac{4\\pi}{6}\\right)^2\\left(\\frac{r}{l}\\right)^3$",
+            "D": "$\\left(\\frac{4\\pi}{6}\\right)^2\\left(\\frac{r}{l}\\right)^4$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "If $y=x+\\sqrt{x+\\sqrt{x+\\sqrt{x+\\cdots\\infty}}}$, then $y(2)=$",
+          "options": {
+            "A": "4 or 1",
+            "B": "4 only",
+            "C": "1 only",
+            "D": "undefined"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Functions"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "The area of a triangle formed by the tips of vectors $\\bar{a}$, $\\bar{b}$ and $\\bar{c}$ is",
+          "options": {
+            "A": "$\\frac{1}{2}(\\bar{a}-\\bar{b})\\cdot(\\bar{a}-\\bar{c})$",
+            "B": "$\\frac{1}{2}\\left|(\\bar{a}-\\bar{b})\\times(\\bar{a}-\\bar{c})\\right|$",
+            "C": "$\\frac{1}{2}\\left|\\bar{a}\\times\\bar{b}\\times\\bar{c}\\right|$",
+            "D": "$\\frac{1}{2}(\\bar{a}\\times\\bar{b})\\cdot\\bar{c}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Algebra"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "The solution of $\\frac{dy}{dx}=y^2$ with initial value $y(0)=1$ is bounded in the interval",
+          "options": {
+            "A": "$-\\infty\\le x\\le\\infty$",
+            "B": "$-\\infty\\le x\\le 1$",
+            "C": "$x<1,\\ x>1$",
+            "D": "$-2\\le x\\le 2$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Ordinary Differential Equations"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "If $F(s)$ is the Laplace transform of function $f(t)$, then Laplace transform of $\\int\\limits_0^t f(\\tau)\\,d\\tau$ is",
+          "options": {
+            "A": "$\\frac{1}{s}F(s)$",
+            "B": "$\\frac{1}{s}F(s)-f(0)$",
+            "C": "$sF(s)-f(0)$",
+            "D": "$\\int F(s)\\,ds$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "A calculator has accuracy up to 8 digits after decimal place. The value of $\\int\\limits_0^{2\\pi}\\sin x\\,dx$ when evaluated using this calculator by trapezoidal method with 8 equal intervals, to 5 significant digits is",
+          "options": {
+            "A": "0.00000",
+            "B": "1.0000",
+            "C": "0.00500",
+            "D": "0.00025"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Integration"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $X$ and $Y$ be two independent random variables. Which one of the relations between expectation ($E$), variance ($Var$) and covariance ($Cov$) given below is FALSE?",
+          "options": {
+            "A": "$E(XY)=E(X)E(Y)$",
+            "B": "$Cov(X,Y)=0$",
+            "C": "$Var(X+Y)=Var(X)+Var(Y)$",
+            "D": "$E(X^2Y^2)=\\left(E(X)\\right)^2\\left(E(Y)\\right)^2$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Random Variables"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "$$\\lim_{x\\to 0}\\frac{e^x-\\left(1+x+\\frac{x^2}{2}\\right)}{x^3}=$$",
+          "options": {
+            "A": "0",
+            "B": "1/6",
+            "C": "1/3",
+            "D": "1"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Limits"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "The number of linearly independent eigenvectors of $\\begin{bmatrix}2&1\\\\0&2\\end{bmatrix}$ is",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "2",
+            "D": "infinite"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvectors"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "The inlet angle of runner blades of a Francis turbine is 90°. The blades are so shaped that the tangential component of velocity at blade outlet is zero. The flow velocity remains constant throughout the blade passage and is equal to half of the blade velocity at runner inlet. The blade efficiency of the runner is",
+          "options": {
+            "A": "25%",
+            "B": "50%",
+            "C": "80%",
+            "D": "89%"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Fluid Mechanics",
+          "topic": "Hydraulic Turbines"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "The temperature distribution within the thermal boundary layer over a heated isothermal flat plate is given by $\\frac{T-T_w}{T_\\infty-T_w}=\\frac{3}{2}\\left(\\frac{y}{\\delta_t}\\right)-\\frac{1}{2}\\left(\\frac{y}{\\delta_t}\\right)^3$, where $T_w$ and $T_\\infty$ are the temperatures of plate and free stream respectively, and y is the normal distance measured from the plate. The local Nusselt number based on the thermal boundary layer thickness $\\delta_t$ is given by",
+          "options": {
+            "A": "1.33",
+            "B": "1.50",
+            "C": "2.0",
+            "D": "4.64"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Heat Transfer",
+          "topic": "Convection"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "In a counterflow heat exchanger, hot fluid enters at 60°C and cold fluid leaves at 30°C. Mass flow rate of the hot fluid is 1 kg/s and that of the cold fluid is 2 kg/s. Specific heat of the hot fluid is 10 kJ/kgK and that of the cold fluid is 5 kJ/kgK. The Log Mean Temperature Difference (LMTD) for the heat exchanger in °C is",
+          "options": {
+            "A": "15",
+            "B": "30",
+            "C": "35",
+            "D": "45"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Heat Transfer",
+          "topic": "Heat Exchangers"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "The average heat transfer coefficient on a thin hot vertical plate suspended in still air can be determined from observations of the change in plate temperature with time as it cools. Assume the plate temperature to be uniform at any instant of time and radiation heat exchange with the surroundings negligible. The ambient temperature is 25°C, the plate has a total surface area of $0.1\\ \\text{m}^2$ and a mass of 4 kg. The specific heat of the plate material is 2.5 kJ/kgK. The convective heat transfer coefficient in $\\text{W/m}^2\\text{K}$, at the instant when the plate temperature is 225°C and the change in plate temperature with time $dT/dt=-0.02$ K/s, is",
+          "options": {
+            "A": "200",
+            "B": "20",
+            "C": "15",
+            "D": "10"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Heat Transfer",
+          "topic": "Lumped Capacitance"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "A model of a hydraulic turbine is tested at a head of $1/4^{\\text{th}}$ of that under which the full scale turbine works. The diameter of the model is half of that of the full scale turbine. If N is the RPM of the full scale turbine, then the RPM of the model will be",
+          "options": {
+            "A": "N/4",
+            "B": "N/2",
+            "C": "N",
+            "D": "2N"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Fluid Mechanics",
+          "topic": "Hydraulic Turbines"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "The stroke and bore of a four stroke spark ignition engine are 250 mm and 200 mm respectively. The clearance volume is $0.001\\ \\text{m}^3$. If the specific heat ratio γ = 1.4, the air-standard cycle efficiency of the engine is",
+          "options": {
+            "A": "46.40%",
+            "B": "56.10%",
+            "C": "58.20%",
+            "D": "62.80%"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Internal Combustion Engines"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "A building has to be maintained at 21°C (dry bulb) and 14.5°C (wet bulb). The dew point temperature under these conditions is 10.17°C. The outside temperature is $-23$°C (dry bulb) and the internal and external surface heat transfer coefficients are $8\\ \\text{W/m}^2\\text{K}$ and $23\\ \\text{W/m}^2\\text{K}$ respectively. If the building wall has a thermal conductivity of 1.2 W/mK, the minimum thickness (in m) of the wall required to prevent condensation is",
+          "options": {
+            "A": "0.471",
+            "B": "0.407",
+            "C": "0.321",
+            "D": "0.125"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Heat Transfer",
+          "topic": "Conduction and Convection"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "Atmospheric air at a flow rate of 3 kg/s (on dry basis) enters a cooling and dehumidifying coil with an enthalpy of 85 kJ/kg of dry air and a humidity ratio of 19 grams/kg of dry air. The air leaves the coil with an enthalpy of 43 kJ/kg of dry air and a humidity ratio of 8 grams/kg of dry air. If the condensate water leaves the coil with an enthalpy of 67 kJ/kg, the required cooling capacity of the coil in kW is",
+          "options": {
+            "A": "75.0",
+            "B": "123.8",
+            "C": "128.2",
+            "D": "159.0"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Psychrometrics"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "A heat transformer is a device that transfers a part of the heat, supplied to it at an intermediate temperature, to a high temperature reservoir while rejecting the remaining part to a low temperature heat sink. In such a heat transformer, 100 kJ of heat is supplied at 350 K. The maximum amount of heat in kJ that can be transferred to 400 K, when the rest is rejected to a heat sink at 300 K is",
+          "options": {
+            "A": "12.50",
+            "B": "14.29",
+            "C": "33.33",
+            "D": "57.14"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Second Law of Thermodynamics"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "Which combination of the following statements is correct?\n\nThe incorporation of reheater in a steam power plant:\n\nP: always increases the thermal efficiency of the plant.\nQ: always increases the dryness fraction of steam at condenser inlet.\nR: always increases the mean temperature of heat addition.\nS: always increases the specific work output.",
+          "options": {
+            "A": "P and S",
+            "B": "Q and S",
+            "C": "P,R and S",
+            "D": "P,Q,R and S"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Rankine Cycle"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "Which combination of the following statements is correct?\n\nP: A gas cools upon expansion only when its Joule-Thomson coefficient is positive in the temperature range of expansion.\nQ: For a system undergoing a process, its entropy remains constant only when the process is reversible.\nR: The work done by a closed system in an adiabatic process is a point function.\nS: A liquid expands upon freezing when the slope of its fusion curve on Pressure-Temperature diagram is negative.",
+          "options": {
+            "A": "R and S",
+            "B": "P and Q",
+            "C": "Q, R and S",
+            "D": "P, Q and R"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Thermodynamic Properties"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "Which combination of the following statements about steady incompressible forced vortex flow is correct?\n\nP: Shear stress is zero at all points in the flow.\nQ: Vorticity is zero at all points in the flow.\nR: Velocity is directly proportional to the radius from the centre of the vortex.\nS: Total mechanical energy per unit mass is constant in the entire flow field.",
+          "options": {
+            "A": "P and Q",
+            "B": "R and S",
+            "C": "P and R",
+            "D": "P and S"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Fluid Mechanics",
+          "topic": "Vortex Flow"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the items in columns I and II.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Column I} & \\text{Column II} \\\\ \\hline \\text{P: Centrifugal compressor} & \\text{1: Axial flow} \\\\ \\hline \\text{Q: Centrifugal pump} & \\text{2: Surging} \\\\ \\hline \\text{R: Pelton wheel} & \\text{3: Priming} \\\\ \\hline \\text{S: Kaplan turbine} & \\text{4: Pure impulse} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P-2, Q-3, R-4, S-1",
+            "B": "P-2, Q-3, R-1, S-4",
+            "C": "P-3, Q-4, R-1, S-2",
+            "D": "P-1, Q-2, R-3, S-4"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Fluid Mechanics",
+          "topic": "Turbomachinery"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "A uniformly loaded propped cantilever beam and its free body diagram are shown below. The reactions are",
+          "image": "q42.png",
+          "options": {
+            "A": "$R_1=\\frac{5ql}{8},\\ R_2=\\frac{3ql}{8},\\ M=\\frac{ql^2}{8}$",
+            "B": "$R_1=\\frac{3ql}{8},\\ R_2=\\frac{5ql}{8},\\ M=\\frac{ql^2}{8}$",
+            "C": "$R_1=\\frac{5ql}{8},\\ R_2=\\frac{3ql}{8},\\ M=0$",
+            "D": "$R_1=\\frac{3ql}{8},\\ R_2=\\frac{5ql}{8},\\ M=0$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Mechanics of Materials",
+          "topic": "Deflection of Beams"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "A block of mass $M$ is released from point P on a rough inclined plane with inclination angle $\\theta$, shown in the figure below. The coefficient of friction is $\\mu$. If $\\mu<\\tan\\theta$, then the time taken by the block to reach another point Q on the inclined plane, where PQ = $s$, is",
+          "image": "q43.png",
+          "options": {
+            "A": "$\\sqrt{\\frac{2s}{g\\cos\\theta(\\tan\\theta-\\mu)}}$",
+            "B": "$\\sqrt{\\frac{2s}{g\\cos\\theta(\\tan\\theta+\\mu)}}$",
+            "C": "$\\sqrt{\\frac{2s}{g\\sin\\theta(\\tan\\theta-\\mu)}}$",
+            "D": "$\\sqrt{\\frac{2s}{g\\sin\\theta(\\tan\\theta+\\mu)}}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mechanics",
+          "topic": "Friction"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "A 200 x 100 x 50 mm steel block is subjected to a hydrostatic pressure of 15 MPa. The Young’s modulus and Poisson’s ratio of the material are 200 GPa and 0.3 respectively. The change in the volume of the block in $\\text{mm}^3$ is",
+          "options": {
+            "A": "85",
+            "B": "90",
+            "C": "100",
+            "D": "110"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Mechanics of Materials",
+          "topic": "Elastic Constants"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "A stepped steel shaft shown below is subjected to 10 Nm torque. If the modulus of rigidity is 80 GPa, the strain energy in the shaft in N mm is",
+          "image": "q45.png",
+          "options": {
+            "A": "4.12",
+            "B": "3.46",
+            "C": "1.73",
+            "D": "0.86"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Mechanics of Materials",
+          "topic": "Torsion"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "A thin spherical pressure vessel of 200 mm diameter and 1 mm thickness is subjected to an internal pressure varying from 4 to 8 MPa. Assume that the yield, ultimate, and endurance strength of material are 600, 800 and 400 MPa respectively. The factor of safety as per Goodman’s relation is",
+          "options": {
+            "A": "2.0",
+            "B": "1.6",
+            "C": "1.4",
+            "D": "1.2"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Machine Design",
+          "topic": "Fatigue"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "A natural feed journal bearing of diameter 50 mm and length 50 mm operating at 20 revolution/second carries a load of 2.0 kN. The lubricant used has a viscosity of 20 mPa s. The radial clearance is 50 μm. The Sommerfeld number for the bearing is",
+          "options": {
+            "A": "0.062",
+            "B": "0.125",
+            "C": "0.250",
+            "D": "0.785"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Machine Design",
+          "topic": "Sliding Contact Bearings"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "A bolted joint is shown below. The maximum shear stress, in MPa, in the bolts at $A$ and $B$, respectively are\n\n(all dimensions in the figure are in mm)",
+          "image": "q48.png",
+          "options": {
+            "A": "242.6, 42.5",
+            "B": "42.5, 242.6",
+            "C": "42.5, 42.5",
+            "D": "242.6, 242.6"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Machine Design",
+          "topic": "Bolted Joints"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "A block-brake shown below has a face width of 300 mm and a mean coefficient of friction of 0.25. For an activating force of 400 N, the braking torque in Nm is",
+          "image": "q49.png",
+          "options": {
+            "A": "30",
+            "B": "40",
+            "C": "45",
+            "D": "60"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Machine Design",
+          "topic": "Brakes"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "The input link $\\text{O}_2\\text{P}$ of a four bar linkage is rotated at 2 rad/s in counter clockwise direction as shown below. The angular velocity of the coupler PQ in rad/s, at an instant when $\\angle\\text{O}_4\\text{O}_2\\text{P}=180^\\circ$, is",
+          "image": "q50.png",
+          "options": {
+            "A": "4",
+            "B": "$2\\sqrt{2}$",
+            "C": "1",
+            "D": "$1/\\sqrt{2}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Velocity Analysis"
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "The speed of an engine varies from 210 rad/s to 190 rad/s. During a cycle the change in kinetic energy is found to be 400 Nm. The inertia of the flywheel in $\\text{kgm}^2$ is",
+          "options": {
+            "A": "0.10",
+            "B": "0.20",
+            "C": "0.30",
+            "D": "0.40"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Flywheels"
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "The natural frequency of the system shown below is",
+          "image": "q52.png",
+          "options": {
+            "A": "$\\sqrt{\\frac{k}{2m}}$",
+            "B": "$\\sqrt{\\frac{k}{m}}$",
+            "C": "$\\sqrt{\\frac{2k}{m}}$",
+            "D": "$\\sqrt{\\frac{3k}{m}}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Free Vibration"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "The equation of motion of a harmonic oscillator is given by $$\\frac{d^2x}{dt^2}+2\\zeta\\omega_n\\frac{dx}{dt}+\\omega_n^2x=0,$$ and the initial conditions at $t=0$ are $x(0)=X,\\ \\frac{dx}{dt}(0)=0$. The amplitude of $x(t)$ after $n$ complete cycles is",
+          "options": {
+            "A": "$Xe^{-2n\\pi\\left(\\frac{\\zeta}{\\sqrt{1-\\zeta^2}}\\right)}$",
+            "B": "$Xe^{2n\\pi\\left(\\frac{\\zeta}{\\sqrt{1-\\zeta^2}}\\right)}$",
+            "C": "$Xe^{-2n\\pi\\left(\\frac{\\sqrt{1-\\zeta^2}}{\\zeta}\\right)}$",
+            "D": "$X$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Damped Vibration"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "The piston rod of diameter 20 mm and length 700 mm in a hydraulic cylinder is subjected to a compressive force of 10 kN due to the internal pressure. The end conditions for the rod may be assumed as guided at the piston end and hinged at the other end. The Young’s modulus is 200 GPa. The factor of safety for the piston rod is",
+          "options": {
+            "A": "0.68",
+            "B": "2.75",
+            "C": "5.62",
+            "D": "11.0"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Mechanics of Materials",
+          "topic": "Buckling of Columns"
+        },
+        {
+          "number": 55,
+          "type": "SINGLE_CORRECT",
+          "text": "In electrodischarge machining (EDM), if the thermal conductivity of tool is high and the specific heat of work piece is low, then the tool wear rate and material removal rate are expected to be respectively",
+          "options": {
+            "A": "high and high",
+            "B": "low and low",
+            "C": "high and low",
+            "D": "low and high"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Materials and Manufacturing",
+          "topic": "Unconventional Machining"
+        },
+        {
+          "number": 56,
+          "type": "SINGLE_CORRECT",
+          "text": "In orthogonal turning of medium carbon steel, the specific machining energy is $2.0\\ \\text{J/mm}^3$. The cutting velocity, feed and depth of cut are 120 m/min, 0.2 mm/rev and 2 mm respectively. The main cutting force in N is",
+          "options": {
+            "A": "40",
+            "B": "80",
+            "C": "400",
+            "D": "800"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metal Cutting"
+        },
+        {
+          "number": 57,
+          "type": "SINGLE_CORRECT",
+          "text": "A direct current welding machine with a linear power source characteristic provides open circuit voltage of 80 V and short circuit current of 800 A. During welding with the machine, the measured arc current is 500 A corresponding to an arc length of 5.0 mm and the measured arc current is 460 A corresponding to an arc length of 7.0 mm. The linear voltage (E) – arc length (L) characteristic of the welding arc can be given as (where E is in Volt and L is in mm)",
+          "options": {
+            "A": "$E=20+2L$",
+            "B": "$E=20+8L$",
+            "C": "$E=80+2L$",
+            "D": "$E=80+8L$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Materials and Manufacturing",
+          "topic": "Welding"
+        },
+        {
+          "number": 58,
+          "type": "SINGLE_CORRECT",
+          "text": "A hole is specified as $40^{\\begin{matrix}0.050\\\\0.000\\end{matrix}}$ mm. The mating shaft has a clearance fit with minimum clearance of 0.01 mm. The tolerance on the shaft is 0.04 mm. The maximum clearance in mm between the hole and the shaft is",
+          "options": {
+            "A": "0.04",
+            "B": "0.05",
+            "C": "0.10",
+            "D": "0.11"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Materials and Manufacturing",
+          "topic": "Limits, Fits and Tolerances"
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "In orthogonal turning of low carbon steel pipe with principal cutting edge angle of 90°, the main cutting force is 1000 N and the feed force is 800 N. The shear angle is 25° and orthogonal rake angle is zero. Employing Merchant’s theory, the ratio of friction force to normal force acting on the cutting tool is",
+          "options": {
+            "A": "1.56",
+            "B": "1.25",
+            "C": "0.80",
+            "D": "0.64"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metal Cutting"
+        },
+        {
+          "number": 60,
+          "type": "SINGLE_CORRECT",
+          "text": "Two metallic sheets, each of 2.0 mm thickness, are welded in a lap joint configuration by resistance spot welding at a welding current of 10 kA and welding time of 10 millisecond. A spherical fusion zone extending up to the full thickness of each sheet is formed. The properties of the metallic sheets are given as :\n\nambient temperature = 293 K\nmelting temperature = 1793 K\nlatent heat of fusion = 300 kJ/kg\ndensity = $7000\\ \\text{kg/m}^3$\nspecific heat = 800 J/kgK\n\nAssume: (i) contact resistance along sheet-sheet interface is 500 micro-ohm and along electrode-sheet interface is zero; (ii) no conductive heat loss through the bulk sheet materials; and (iii) the complete weld fusion zone is at the melting temperature.\n\nThe melting efficiency (in %) of the process is",
+          "options": {
+            "A": "50.37",
+            "B": "60.37",
+            "C": "70.37",
+            "D": "80.37"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Materials and Manufacturing",
+          "topic": "Welding"
+        },
+        {
+          "number": 61,
+          "type": "SINGLE_CORRECT",
+          "text": "Capacities of production of an item over 3 consecutive months in regular time are 100, 100 and 80 and in overtime are 20, 20 and 40. The demands over those 3 months are 90, 130 and 110. The cost of production in regular time and overtime are respectively Rs. 20 per item and Rs. 24 per item. Inventory carrying cost is Rs. 2 per item per month. The levels of starting and final inventory are nil. Backorder is not permitted. For minimum cost of plan, the level of planned production in overtime in the third month is",
+          "options": {
+            "A": "40",
+            "B": "30",
+            "C": "20",
+            "D": "0"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Industrial Engineering",
+          "topic": "Production Planning"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "In open-die forging, a disc of diameter 200 mm and height 60 mm is compressed without any barreling effect. The final diameter of the disc is 400 mm. The true strain is",
+          "options": {
+            "A": "1.986",
+            "B": "1.686",
+            "C": "1.386",
+            "D": "0.602"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metal Forming"
+        },
+        {
+          "number": 63,
+          "type": "SINGLE_CORRECT",
+          "text": "The thickness of a metallic sheet is reduced from an initial value of 16 mm to a final value of 10 mm in one single pass rolling with a pair of cylindrical rollers each of diameter of 400 mm. The bite angle in degree will be",
+          "options": {
+            "A": "5.936",
+            "B": "7.936",
+            "C": "8.936",
+            "D": "9.936"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metal Forming"
+        },
+        {
+          "number": 64,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the correct combination for following metal working processes.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Processes} & \\text{Associated state of stress} \\\\ \\hline \\text{P. Blanking} & \\text{1. Tension} \\\\ \\hline \\text{Q. Stretch Forming} & \\text{2. Compression} \\\\ \\hline \\text{R. Coining} & \\text{3. Shear} \\\\ \\hline \\text{S. Deep Drawing} & \\text{4. Tension and Compression} \\\\ \\hline & \\text{5. Tension and Shear} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P-2, Q-1, R-3, S-4",
+            "B": "P-3, Q-4, R-1, S-5",
+            "C": "P-5, Q-4, R-3, S-1",
+            "D": "P-3, Q-1, R-2, S-4"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metal Forming"
+        },
+        {
+          "number": 65,
+          "type": "SINGLE_CORRECT",
+          "text": "A 200 mm long down sprue has an area of cross-section of $650\\ \\text{mm}^2$ where the pouring basin meets the down sprue (i.e. at the beginning of the down sprue). A constant head of molten metal is maintained by the pouring basin. The molten metal flow rate is $6.5\\times10^5\\ \\text{mm}^3/\\text{s}$. Considering the end of down sprue to be open to atmosphere and an acceleration due to gravity of $10^4\\ \\text{mm/s}^2$, the area of the down sprue in $\\text{mm}^2$ at its end (avoiding aspiration effect) should be",
+          "image": "q65.png",
+          "options": {
+            "A": "650.0",
+            "B": "350.0",
+            "C": "290.7",
+            "D": "190.0"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting"
+        },
+        {
+          "number": 66,
+          "type": "SINGLE_CORRECT",
+          "text": "The force requirement in a blanking operation of low carbon steel sheet is 5.0 kN. The thickness of the sheet is ‘$t$’ and diameter of the blanked part is ‘$d$’. For the same work material, if the diameter of the blanked part is increased to 1.5 $d$ and thickness is reduced to 0.4 $t$, the new blanking force in kN is",
+          "options": {
+            "A": "3.0",
+            "B": "4.5",
+            "C": "5.0",
+            "D": "8.0"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Materials and Manufacturing",
+          "topic": "Sheet Metal Working"
+        },
+        {
+          "number": 67,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the most suitable manufacturing processes for the following parts.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Parts} & \\text{Manufacturing Processes} \\\\ \\hline \\text{P. Computer chip} & \\text{1. Electrochemical Machining} \\\\ \\hline \\text{Q. Metal forming} & \\text{2. Ultrasonic Machining} \\\\ \\text{dies and molds} & \\\\ \\hline \\text{R. Turbine blade} & \\text{3. Electrodischarge Machining} \\\\ \\hline \\text{S. Glass} & \\text{4. Photochemical Machining} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P-4, Q-3, R-1, S-2",
+            "B": "P-4, Q-3, R-2, S-1",
+            "C": "P-3, Q-1, R-4, S-2",
+            "D": "P-1, Q-2, R-4, S-3"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Materials and Manufacturing",
+          "topic": "Unconventional Machining"
+        },
+        {
+          "number": 68,
+          "type": "SINGLE_CORRECT",
+          "text": "The maximum level of inventory of an item is 100 and it is achieved with infinite replenishment rate. The inventory becomes zero over one and half month due to consumption at a uniform rate. This cycle continues throughout the year. Ordering cost is Rs. 100 per order and inventory carrying cost is Rs. 10 per item per month. Annual cost (in Rs.) of the plan, neglecting material cost, is",
+          "options": {
+            "A": "800",
+            "B": "2800",
+            "C": "4800",
+            "D": "6800"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Industrial Engineering",
+          "topic": "Inventory Control"
+        },
+        {
+          "number": 69,
+          "type": "SINGLE_CORRECT",
+          "text": "In a machine shop, pins of 15 mm diameter are produced at a rate of 1000 per month and the same is consumed at a rate of 500 per month. The production and consumption continue simultaneously till the maximum inventory is reached. Then inventory is allowed to reduce to zero due to consumption. The lot size of production is 1000. If backlog is not allowed, the maximum inventory level is",
+          "options": {
+            "A": "400",
+            "B": "500",
+            "C": "600",
+            "D": "700"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Industrial Engineering",
+          "topic": "Inventory Control"
+        },
+        {
+          "number": 70,
+          "type": "SINGLE_CORRECT",
+          "text": "The net requirements of an item over 5 consecutive weeks are 50-0-15-20-20. The inventory carrying cost and ordering cost are Re. 1 per item per week and Rs. 100 per order respectively. Starting inventory is zero. Use “Least Unit Cost Technique” for developing the plan. The cost of the plan (in Rs.) is",
+          "options": {
+            "A": "200",
+            "B": "250",
+            "C": "255",
+            "D": "260"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Industrial Engineering",
+          "topic": "Inventory Control"
+        },
+        {
+          "number": 71,
+          "type": "SINGLE_CORRECT",
+          "text": "The center distance for the above gear set in mm is",
+          "options": {
+            "A": "140",
+            "B": "150",
+            "C": "160",
+            "D": "170"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Gears",
+          "passage": "p1"
+        },
+        {
+          "number": 72,
+          "type": "SINGLE_CORRECT",
+          "text": "The contact ratio of the contacting tooth is",
+          "options": {
+            "A": "1.21",
+            "B": "1.25",
+            "C": "1.29",
+            "D": "1.33"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Gears",
+          "passage": "p1"
+        },
+        {
+          "number": 73,
+          "type": "SINGLE_CORRECT",
+          "text": "The resultant force on the contacting gear tooth in N is",
+          "options": {
+            "A": "77.23",
+            "B": "212.20",
+            "C": "225.80",
+            "D": "289.43"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Machine Design",
+          "topic": "Gears",
+          "passage": "p1"
+        },
+        {
+          "number": 74,
+          "type": "SINGLE_CORRECT",
+          "text": "The above cycle is represented on T-S plane by",
+          "optionImages": {
+            "A": "q74-a.png",
+            "B": "q74-b.png",
+            "C": "q74-c.png",
+            "D": "q74-d.png"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Gas Power Cycles",
+          "passage": "p2"
+        },
+        {
+          "number": 75,
+          "type": "SINGLE_CORRECT",
+          "text": "If the specific heats of the working fluid are constant and the value of specific heat ratio γ is 1.4, the thermal efficiency (%) of the cycle is",
+          "options": {
+            "A": "21",
+            "B": "40.9",
+            "C": "42.6",
+            "D": "59.7"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Gas Power Cycles",
+          "passage": "p2"
+        },
+        {
+          "number": 76,
+          "type": "SINGLE_CORRECT",
+          "text": "The ratio $V_m/u_o$ is",
+          "options": {
+            "A": "$\\frac{1}{1-2(\\delta/H)}$",
+            "B": "1",
+            "C": "$\\frac{1}{1-(\\delta/H)}$",
+            "D": "$\\frac{1}{1+(\\delta/H)}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Fluid Mechanics",
+          "topic": "Boundary Layer",
+          "passage": "p3"
+        },
+        {
+          "number": 77,
+          "type": "SINGLE_CORRECT",
+          "text": "The ratio $\\frac{p_A-p_B}{\\frac{1}{2}\\rho u_o^2}$ (where $p_A$ and $p_B$ are the pressures at section A and B, respectively, and $\\rho$ is the density of the fluid) is",
+          "options": {
+            "A": "$\\frac{1}{(1-(\\delta/H))^2}-1$",
+            "B": "$\\frac{1}{[1-(\\delta/H)]^2}$",
+            "C": "$\\frac{1}{(1-(2\\delta/H))^2}-1$",
+            "D": "$\\frac{1}{1+(\\delta/H)}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Bernoulli Equation",
+          "passage": "p3"
+        },
+        {
+          "number": 78,
+          "type": "SINGLE_CORRECT",
+          "text": "The location of maximum temperature within the plate from its left face is",
+          "options": {
+            "A": "15 mm",
+            "B": "10 mm",
+            "C": "5 mm",
+            "D": "0 mm"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Heat Transfer",
+          "topic": "Conduction with Heat Generation",
+          "passage": "p4"
+        },
+        {
+          "number": 79,
+          "type": "SINGLE_CORRECT",
+          "text": "The maximum temperature within the plate in °C is",
+          "options": {
+            "A": "160",
+            "B": "165",
+            "C": "200",
+            "D": "250"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Conduction with Heat Generation",
+          "passage": "p4"
+        },
+        {
+          "number": 80,
+          "type": "SINGLE_CORRECT",
+          "text": "The normal and shear stresses in MPa at point P are respectively",
+          "options": {
+            "A": "67.9 and 56.6",
+            "B": "56.6 and 67.9",
+            "C": "67.9 and 0.0",
+            "D": "0.0 and 56.6"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Mechanics of Materials",
+          "topic": "Combined Bending and Torsion",
+          "passage": "p5"
+        },
+        {
+          "number": 81,
+          "type": "SINGLE_CORRECT",
+          "text": "The maximum principal stress in MPa and the orientation of the corresponding principal plane in degrees are respectively",
+          "options": {
+            "A": "$-32.0$ and $-29.52$",
+            "B": "100.0 and 60.48",
+            "C": "$-32.0$ and 60.48",
+            "D": "100.0 and $-29.52$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Principal Stresses",
+          "passage": "p5"
+        },
+        {
+          "number": 82,
+          "type": "SINGLE_CORRECT",
+          "text": "If the quick return ratio is 1:2, then the length of the crank in mm is",
+          "options": {
+            "A": "250",
+            "B": "$250\\sqrt{3}$",
+            "C": "500",
+            "D": "$500\\sqrt{3}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Quick Return Mechanism",
+          "passage": "p6"
+        },
+        {
+          "number": 83,
+          "type": "SINGLE_CORRECT",
+          "text": "The angular speed of PQ in rev/s when the block R attains maximum speed during forward stroke (stroke with slower speed) is",
+          "options": {
+            "A": "1/3",
+            "B": "2/3",
+            "C": "2",
+            "D": "3"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Quick Return Mechanism",
+          "passage": "p6",
+          "note": "In the figure the joint between R and the slotted link reads as the letter O in the scan, though this question calls it Q; O is also the crank centre."
+        },
+        {
+          "number": 84,
+          "type": "SINGLE_CORRECT",
+          "text": "When tool life is 20 min, the cutting velocity in m/min is",
+          "options": {
+            "A": "87",
+            "B": "97",
+            "C": "107",
+            "D": "114"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Materials and Manufacturing",
+          "topic": "Tool Life",
+          "passage": "p7"
+        },
+        {
+          "number": 85,
+          "type": "SINGLE_CORRECT",
+          "text": "Neglect over-travel or approach of the tool. When tool life is 20 min, the machining time in min for a single pass is",
+          "options": {
+            "A": "5",
+            "B": "10",
+            "C": "15",
+            "D": "20"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Tool Life",
+          "passage": "p7"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "schemaVersion": "1.0",
+  "id": "upsc-mains-english-2026",
+  "exam": "UPSC",
+  "branch": "MAINS-ENGLISH",
+  "year": 2026,
+  "set": null,
+  "title": "UPSC Civil Services Main Examination 2026, English (Compulsory)",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 300,
+  "totalQuestions": 15,
+  "source": {
+    "site": "https://www.upsc.gov.in/exam-documents/question-papers/",
+    "file": "QP-CSM-26-010926-Compulsory-ENGLISH.pdf",
+    "answerKey": "none"
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "text": "Read carefully the passage given below and write your answers to the questions that follow in clear, correct and concise language:\n\nAs our capacity to deal with our challenges at home increases, India walks with greater confidence abroad. As one more Indian child receives education, one more Indian village gets electricity and drinking water, one more far-flung Indian district is looped into a world-class highway, the image of India that is seen by the world improves, incrementally but irreversibly.\n\nFor me, the empowerment of India has meant the transformation of this image over the years. The snake charmer has yielded place to the computer. What was once seen as a chaotic country is now seen as a vibrant, thriving democracy. The population that was once seen as a debilitating burden is now an enviable asset. The Indian immigrant, once considered an economic refugee, is welcomed now in an increasing number of countries.\n\nIndia is no longer a country seen as home to countless impoverished millions in need of food aid, education and relief. It is seen as a country with a critical role in the twenty-first century, an economy that is both a very viable investment destination as well as a hub of growth, a polity that is a model for a functioning multi-ethnic, multi-lingual, multi-religious democracy. Today, it is no longer possible to ignore India’s voice; without her, no calculus of the 21st century is complete.\n\nWhat are the factors that have contributed to this sea-change in our standing abroad? To my mind, the most critical factor is the way we have nurtured our spirit of freedom and enabled it to enliven all our democratic institutions. The world today marvels at how we have managed to transform possible faultlines – be they of religion, region or language – into bonds that unite.\n\nOur election process, peaceful transfers of power, flexible federalism, independent judiciary, freedom of debate – in parliament or in the press – has set standards by which the resilience of societies to handle political challenges is measured. Our billion-strong democratic experiment is unique and is seen as such. It empowers every Indian, at home and abroad.\n\nThe growing strength of the Indian economy is another crucial element in the process of our empowerment. Wide-ranging reforms, a determined bid towards global integration keeping in mind our own specific circumstances and a commitment to bring the benefits of development to every strata of our society have set the stage for phenomenal growth. The world is paying attention though much more needs to be done to attract the level of investment that we seek. But the effects of economic change have already empowered an increasing number of Indians.\n\nThe third factor that empowers us today is the quality of our education. This has transformed our population burden into a bank of talent. It has created and nourished our cutting edge IT industry. It has enabled India to become a nuclear power, a confident explorer of space frontiers, a leader in biotechnology – in fact, a giant of the knowledge industry.\n\nWhen one is abroad, the true value of Indian education and scientific temper, often taken for granted at home, stands out as a major factor of our empowerment. Our efforts have to be aimed at extending this education of excellence to every Indian; the impact on India’s empowerment will be manifold.\n\nAnd one last point: India is empowered in the world today because of the philosophical underpinning of our foreign policy, the principles that we have held dear, the ideals that we have cherished. The relentless pursuit of peace, the willingness to engage, the enormous contributions to multilateral institutions and, above all, the independence of our decision-making have earned respect and admiration for our foreign policy.\n\nToday we continue these traditions in our dialogue with our neighbours and in our energetic engagement with every major power and region in the world. Our consistent efforts to achieve close and friendly political relations, mutually beneficial economic linkages and increased people-to-people contacts are resulting in tangible empowerment for every Indian.\n\nIn the eyes of the world, an empowered India is no longer a matter of doubt; it is already a matter of fact."
+    }
+  ],
+  "sections": [
+    {
+      "title": "English (Compulsory)",
+      "instruction": "All questions are to be attempted. The number of marks carried by a question is indicated against it. Answers must be written in ENGLISH only. Word limit in questions, wherever specified, should be adhered to and if answered in much longer or shorter than the prescribed length, marks will be deducted.",
+      "questions": [
+        {
+          "number": 1,
+          "type": "DESCRIPTIVE",
+          "text": "Write an essay in about 600 words on any one of the following topics:\n(a) The rise of Indian women in sports.\n(b) A thing of beauty is a joy forever.\n(c) Growth of influencer culture in India.\n(d) War is a problem, not a solution.",
+          "options": {},
+          "answer": null,
+          "marks": 100,
+          "negativeMarks": 0,
+          "wordLimit": 600,
+          "subject": "Essay",
+          "topic": "Essay writing"
+        },
+        {
+          "number": 2,
+          "part": "a",
+          "type": "DESCRIPTIVE",
+          "text": "What, according to the author, indicates the empowerment of India?",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "Signs of empowerment",
+          "passage": "p1"
+        },
+        {
+          "number": 2,
+          "part": "b",
+          "type": "DESCRIPTIVE",
+          "text": "What is the most important factor that has brought about a sea-change in India’s standing abroad?",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "India’s standing abroad",
+          "passage": "p1"
+        },
+        {
+          "number": 2,
+          "part": "c",
+          "type": "DESCRIPTIVE",
+          "text": "What does the author say about the contribution of Indian economy to the empowerment of India?",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "Economy and empowerment",
+          "passage": "p1"
+        },
+        {
+          "number": 2,
+          "part": "d",
+          "type": "DESCRIPTIVE",
+          "text": "How has education contributed to India’s empowerment on the global stage?",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "Education and empowerment",
+          "passage": "p1"
+        },
+        {
+          "number": 2,
+          "part": "e",
+          "type": "DESCRIPTIVE",
+          "text": "What are the key features of India’s foreign policy?",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "Foreign policy",
+          "passage": "p1"
+        },
+        {
+          "number": 3,
+          "type": "DESCRIPTIVE",
+          "text": "Make a précis of the following passage in about one-third of its length. Do not give or suggest a title to it. The précis should be written in your own words.\n\nWe are not always able to read more than one history of an event. When we are not, we must admit that we do not have much chance of learning the truth of the matter in question–of learning what really happened. However, that is not the only reason to read history. It might be claimed that only the professional historian, the man who is writing a history himself, is required to cross-examine his sources by exhaustively checking one against the other. He must leave no stone unturned if he is to know what he ought to know about his subject. We, as lay readers of history, stand somewhere between the professional historian, on the one hand, and the irresponsible amateur, on the other hand, who reads history only for amusement.\n\nLet us take the example of Thucydides. You may be aware that he wrote the only major contemporary history of the Peloponnesian War at the end of the fifth century B.C. In a sense, there is nothing to check his work against. What, then, can we expect to learn from it?\n\nGreece is now a tiny country; a war that occurred there twenty-five centuries ago can have little real effect on our life today. Everyone who fought in it is long dead, and the specific things for which they fought are long dead, too. The victories are now meaningless, and the defeats without pain. The cities that were taken and lost have crumbled into dust. Indeed, if we stop to think of it, almost all that remains of the Peloponnesian War is Thucydides’ account of it.\n\nYet that account is still important. For Thucydides’ story–we might as well use that word–has had an influence on the subsequent history of man. Leaders in later eras read Thucydides. When they found themselves in situations that even faintly approximated that of the tragically divided Greek city-states, they compared their own position to that of Athens or Sparta. They used Thucydides as an excuse and a justification, and even as a pattern of conduct. The result was that by ever so little, perhaps, but perceptibly, the history of the world was changed by the view held of a small portion of it by Thucydides in the fifth century B.C. Thus we read Thucydides not because he described perfectly what happened before he wrote his book, but because he to a certain extent determined what happened after. And we read him, strange as this may seem, to know what is happening now.\n\n“Poetry is more philosophical than history,” wrote Aristotle. By this he meant that poetry is more general, more universal. A good poem is true not only in its own time and place, but in all times and places. It has meaning and force for all men. History is not quite so universal as that. It is tied to events in a way that poetry is not. But any good history is also universal.\n\nThucydides himself said that he was writing his history so that men of the future would not have to repeat the mistakes he had seen made and from which he had suffered personally and through the agony of his country. He described the kinds of human mistakes that would have meaning to men other than himself, to men other than Greeks. Yet some of the very same errors that the Athenians and the Spartans made 2,500 years ago, or at least very similar ones, are being made now, as they have been made over and over again since Thucydides’ time.\n\nIf your view of history is limited, if you go to it to discover only what really happened, you will not learn the main thing that Thucydides, or indeed any good historian, has to teach. If you read Thucydides well, you may even decide to give up trying to discover what really happened in the past.\n\nHistory is the story of what led up to now. It is the present that interests us–that and the future. The future will be partly determined by the present. Thus, you can learn something about the future, too, from a historian, even from one who like Thucydides lived more than two thousand years ago.\n\nLet us sum up these two suggestions for reading history. The first is: if you can, read more than one history of an event or period that interests you. The second is: read a history not only to learn what really happened at a particular time and place in the past, but also to learn the way men act in all times and places, especially now.\n\n(773 words)",
+          "options": {},
+          "answer": null,
+          "marks": 75,
+          "negativeMarks": 0,
+          "subject": "Precis",
+          "topic": "Reading history"
+        },
+        {
+          "number": 4,
+          "part": "a",
+          "type": "DESCRIPTIVE",
+          "text": "Rewrite the following sentences after making the necessary corrections. Do not make unnecessary changes in the original sentence:\n(i) The two first chapters of the novel are rather dull.\n(ii) They were introduced to each other by a mutual friend.\n(iii) Such goods are made for export, and are seldom or ever used in this country.\n(iv) He not only lost his ticket, but also his luggage.\n(v) This is one of the most interesting novels that has appeared this year.\n(vi) Draw a line over the middle of the page.\n(vii) She is bad in communicating her ideas.\n(viii) Nothing now remains besides the factory itself.\n(ix) House prices fell down by five percent last month.\n(x) I will take both ones if that is okay.",
+          "options": {},
+          "answer": null,
+          "marks": 10,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Correction of sentences"
+        },
+        {
+          "number": 4,
+          "part": "b",
+          "type": "DESCRIPTIVE",
+          "text": "Supply the missing words:\n(i) It is ten o’clock _____ my watch.\n(ii) The public are cautioned _____ pickpockets.\n(iii) His illness is a mere pretext _____ his absence.\n(iv) His statement was tantamount _____ a confession.\n(v) He parted _____ his property and went on pilgrimage to holy places.",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Prepositions"
+        },
+        {
+          "number": 4,
+          "part": "c",
+          "type": "DESCRIPTIVE",
+          "text": "Use the correct form of the verb given in the brackets:\n(i) I’m sure I _____ him at the party last night. (see)\n(ii) I _____ for half an hour when it suddenly started to rain. (walk)\n(iii) Don’t disturb me. I _____ my homework. (do)\n(iv) Perhaps we _____ New Delhi next month. (visit)\n(v) I _____ him for a long time. (know)",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Verb forms"
+        },
+        {
+          "number": 4,
+          "part": "d",
+          "type": "DESCRIPTIVE",
+          "text": "Write the antonyms of the following:\n(i) Brief\n(ii) Chatty\n(iii) Candid\n(iv) Always\n(v) Expand",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Antonyms"
+        },
+        {
+          "number": 5,
+          "part": "a",
+          "type": "DESCRIPTIVE",
+          "text": "Rewrite the following sentences as directed without changing the meaning:\n(i) Latif is more industrious than most other boys. (Rewrite using superlative degree)\n(ii) One must be honest in his/her dealings. (Rewrite after correction)\n(iii) She is a good singer. (Rewrite using ‘well’)\n(iv) There was a traffic-jam this morning. We were late for work. (Rewrite using a conjunctive adverb)\n(v) The teacher asked the students a question. (Change the voice)\n(vi) She has been working in the company for years; _____? (Add a question tag)\n(vii) She said, “I have been teaching music for seven years.” (Change into indirect speech)\n(viii) The measure was put through without opposition. (Rewrite using ‘pass’)\n(ix) It is not necessary for him to go. (Rewrite using ‘need’)\n(x) He speaks like his father. (Rewrite using ‘as’)",
+          "options": {},
+          "answer": null,
+          "marks": 10,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Transformation of sentences"
+        },
+        {
+          "number": 5,
+          "part": "b",
+          "type": "DESCRIPTIVE",
+          "text": "Use the following words to make sentences that bring out the meaning clearly. Do not change the form of the words. (No marks will be given for vague and ambiguous sentences):\n(i) Conceit\n(ii) Fussy\n(iii) Stalk\n(iv) Rebel\n(v) Poorly",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Words in sentences"
+        },
+        {
+          "number": 5,
+          "part": "c",
+          "type": "DESCRIPTIVE",
+          "text": "Choose the appropriate word to fill in the blanks:\n(i) He was _____ about locking the door and a thief got in. (Negligible/Negligent)\n(ii) She was a _____ child who would never stop once her mind was made up. (wilful/willing)\n(iii) She devised an _____ scheme to hoodwink the police. (Ingenuous/Ingenious)\n(iv) _____ to the VIP room is limited. (Access/Excess)\n(v) The budget focused on _____ growth. (Economical/Economic)",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Confusable words"
+        },
+        {
+          "number": 5,
+          "part": "d",
+          "type": "DESCRIPTIVE",
+          "text": "Use the following idioms/phrases in sentences of your own to bring out their meaning clearly:\n(i) Sitting on the fence\n(ii) Cold blood\n(iii) Over head and ears\n(iv) Bag and baggage\n(v) Black and white",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Idioms and phrases"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1025 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ee-2026",
+  "exam": "GATE",
+  "branch": "EE",
+  "year": 2026,
+  "set": null,
+  "title": "GATE 2026 Electrical Engineering",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2026.iitg.ac.in",
+    "file": "EE.pdf",
+    "answerKey": "official"
+  },
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "‘The shopkeeper sells lemons.’\n\nIn this sentence, the word ‘lemons’ is the ______.",
+          "options": {
+            "A": "object",
+            "B": "subject",
+            "C": "predicate",
+            "D": "verb"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Grammar"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The figure below is supposed to show three non-overlapping shapes – one oval and two triangles. Which one of the following figures P, Q, R, or S fits the missing portion indicated by ‘?’ and completes the oval and the two triangles?",
+          "image": "ga-q2.png",
+          "options": {
+            "A": "P",
+            "B": "Q",
+            "C": "R",
+            "D": "S"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Spatial Aptitude"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "At how many points will the curves $y = x^2$ and $y = -x^2 - 2x - 1$ intersect in the real $(x, y)$ plane?",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "2",
+            "D": "3"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Curves"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "‘If Anish had scored hundred runs in today’s match, he would have been made the captain of his team. He would have then become the youngest captain in his team’s history. Unfortunately, he got out without scoring any runs. Hence, there won’t be any change in the captaincy for now.’\n\nBased on the paragraph above, which one of the following statements is true?",
+          "options": {
+            "A": "Anish made hundred runs but was denied captaincy.",
+            "B": "Anish was the captain of his team before the game today.",
+            "C": "The current captain is older than Anish.",
+            "D": "Anish is the youngest player in his team."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Verbal Reasoning"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following figures P, Q, R, or S, correctly shows the $45^\\circ$ clockwise-rotated version of figure (I)?",
+          "image": "ga-q5.png",
+          "options": {
+            "A": "P",
+            "B": "Q",
+            "C": "R",
+            "D": "S"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Spatial Aptitude"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the words in Column I with their synonyms in Column II.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Column I} & \\text{Column II} \\\\ \\hline \\text{(i) Lonely} & \\text{(p) Verbatim} \\\\ \\hline \\text{(ii) Literal} & \\text{(q) Solitary} \\\\ \\hline \\text{(iii) Lousy} & \\text{(r) Deadly} \\\\ \\hline \\text{(iv) Lethal} & \\text{(s) Terrible} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "(i)-(q); (ii)-(p); (iii)-(s); (iv)-(r)",
+            "B": "(i)-(q); (ii)-(s); (iii)-(r); (iv)-(p)",
+            "C": "(i)-(s); (ii)-(p); (iii)-(q); (iv)-(r)",
+            "D": "(i)-(r); (ii)-(s); (iii)-(p); (iv)-(q)"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Synonyms"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "In the given figure, $\\overline{PQ}$ is the diameter of a circle with center $O$. Two points $R$ and $S$ are chosen on the circle such that $\\angle ROS = 80^\\circ$. When $\\overline{PR}$ and $\\overline{QS}$ are extended, they meet at $T$. The value of $\\angle RTS$ is ______",
+          "image": "ga-q7.png",
+          "options": {
+            "A": "$40^\\circ$",
+            "B": "$50^\\circ$",
+            "C": "$60^\\circ$",
+            "D": "$80^\\circ$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Circles"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Based on the relationship between each polygon and the number inside it, the value of ‘$X$’ is ______",
+          "image": "ga-q8.png",
+          "options": {
+            "A": "720",
+            "B": "596",
+            "C": "24",
+            "D": "240"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Number Patterns"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a linear arrangement of seven bulbs, each of which can be in the ON or OFF states. The initial configuration of the bulbs is shown in the figure. In every Step, the states of the bulbs are changed based on the following rules:\n\n• Any OFF bulb with exactly one ON neighbor at the end of the previous Step is turned ON.\n• Any ON bulb with both neighbors ON at the end of the previous Step is turned OFF.\n• The state of any bulb not meeting the conditions above is left unchanged.\n\nThe state of bulbs at the end of Step 1 and Step 2 are also shown in the figure.\n\nThe number of bulbs which are ON at the end of Step 8 is ______",
+          "image": "ga-q9.png",
+          "options": {
+            "A": "5",
+            "B": "4",
+            "C": "3",
+            "D": "0"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical Reasoning"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "$P$ and $Q$ are two positive integers such that $P^2 = Q^2 + 13$.\n\nThe product of the numbers $P$ and $Q$ is ______",
+          "options": {
+            "A": "13",
+            "B": "26",
+            "C": "39",
+            "D": "42"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Number Theory"
+        }
+      ]
+    },
+    {
+      "title": "Electrical Engineering",
+      "questions": [
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the infinite-length, discrete-time sequence $x[n] = 0.9^{|n|}$, where $n$ is an integer. The region of convergence of its Z-transform $X(z)$ is given by:\n\n(Note: $z$ is a complex variable)",
+          "options": {
+            "A": "$|z| > 0.9$",
+            "B": "$|z| < 0.9$",
+            "C": "$0.9 < |z| < 1/0.9$",
+            "D": "$\\{z \\text{ such that } |z| < 0.9\\} \\cup \\{z \\text{ such that } |z| > 1/0.9\\}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Signals and Systems",
+          "topic": "Z-Transform"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $x_c(t)$ be any continuous-time periodic signal with period $T$. It is sampled uniformly with a sampling period $T_s$ where $T_s \\neq T$, resulting in the discrete sequence\n\n$x[n] = x_c(nT_s)$, where $n$ is an integer.\n\nWhich one of the following statements is correct about $x[n]$?",
+          "options": {
+            "A": "$x[n]$ will always be periodic with period $T/T_s$ for all values of $T/T_s$",
+            "B": "$x[n]$ will always be periodic with period 1 for all values of $T/T_s$",
+            "C": "$x[n]$ will never be periodic",
+            "D": "$x[n]$ will be periodic if and only if $T/T_s$ is a rational number"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Signals and Systems",
+          "topic": "Sampling"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "The Laplace transform of the step response of a system is given by\n\n$$Y(s) = \\frac{100}{s(s + 100)}$$\n\nThe rise time is defined as the time taken for the response to go from 0.1 to 0.9 of its final value. The settling time is defined as the time taken for the response to reach 0.98 of its final value.\n\nFor this system, the rise time ($T_r$), settling time ($T_s$), and time constant ($T_c$), all expressed in seconds, are",
+          "options": {
+            "A": "$T_r = 0.022$, $T_s = 0.04$, $T_c = 0.01$",
+            "B": "$T_r = 0.22$, $T_s = 0.404$, $T_c = 0.01$",
+            "C": "$T_r = 2.2$, $T_s = 4.04$, $T_c = 1.01$",
+            "D": "$T_r = 22$, $T_s = 40.4$, $T_c = 10.1$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Time Response"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following differential equation:\n\n$$t^2 \\frac{d^2y}{dt^2} + 7t\\frac{dy}{dt} + 8ty = 10\\sin(t)$$\n\nWhich one of the following options is correct?",
+          "options": {
+            "A": "It is a linear differential equation",
+            "B": "It is a nonlinear differential equation",
+            "C": "It is a time-invariant differential equation",
+            "D": "It is a second-order partial differential equation"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "A uniform ring charge of radius $R$ carries a total charge $Q$. Which one of the following options correctly quantifies the magnitude of the force on a point charge of strength $q$ kept at the center of the ring?\n\n($\\epsilon$ is the permittivity of the medium)",
+          "options": {
+            "A": "$\\frac{Qq}{4\\pi\\epsilon R}$",
+            "B": "$\\frac{Qq}{4\\pi\\epsilon R^2}$",
+            "C": "0",
+            "D": "$\\frac{q}{4\\pi\\epsilon R} \\times \\frac{Q}{2\\pi R}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetic Fields",
+          "topic": "Electrostatics"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "A positive point charge with velocity $\\vec{v} = 5\\,\\hat{x}$ enters a region having electric field $\\vec{E} = 4\\,\\hat{y}$ and magnetic field $\\vec{B} = -6\\,\\hat{z}$. Which one of the following statements is correct for the force on the charge as it enters the region?",
+          "options": {
+            "A": "The force will be along the magnetic field but perpendicular to the electric field",
+            "B": "The force will be along the electric field but perpendicular to the magnetic field",
+            "C": "The force will be perpendicular to both electric and magnetic field",
+            "D": "The magnetic field does not exert any force on the charge"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetic Fields",
+          "topic": "Lorentz Force"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "A 15 kVA, 1100 V/220 V, single-phase two-winding transformer is configured as a 1.32 kV/1.1 kV autotransformer.\n\nWhat will be the rating of the autotransformer?",
+          "options": {
+            "A": "60 kVA",
+            "B": "75 kVA",
+            "C": "90 kVA",
+            "D": "100 kVA"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical Machines",
+          "topic": "Autotransformers"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a power system with $N$ buses, of which $P$ are generator buses and the remaining $Q$ are load buses (where there is no generation).\n\nAssume that there are no reactive power-limit violations at the generator buses.\n\nWhat is the size of the Jacobian matrix in the Newton-Raphson load flow method?",
+          "options": {
+            "A": "$2N \\times 2N$",
+            "B": "$(2N - 1 - P) \\times (2N - 1 - P)$",
+            "C": "$(2N - Q) \\times (2N - Q)$",
+            "D": "$(P + Q) \\times (P + Q)$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Systems",
+          "topic": "Load Flow"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "The initial three-phase voltage phasors ($\\bar{V}_A$, $\\bar{V}_B$, and $\\bar{V}_C$) at a bus of a power network are as shown in Case-1. Due to a disturbance, the bus voltage phasors changed in phase by a small angle $\\Delta\\theta$, and the magnitudes remained the same as depicted in Case-2.\n\nWhich one of the following statements is correct about the zero sequence components?",
+          "image": "q19.png",
+          "options": {
+            "A": "The zero sequence components in Case-1 and Case-2 have the same phase angle and magnitude",
+            "B": "The magnitude of the zero sequence component in Case-1 is greater than that in Case-2",
+            "C": "The magnitude of the zero sequence component in Case-2 is greater than that in Case-1",
+            "D": "The zero sequence components in Case-1 and Case-2 have the same magnitude but different phase angles"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Systems",
+          "topic": "Symmetrical Components"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "A certain application requires power at a frequency of 16.67 Hz, while the available grid frequency is 50 Hz. A 3-phase synchronous motor connected to the 50 Hz, 3-phase grid, driving a synchronous generator, is used for this application.\n\nWhich one of the following combinations is a suitable choice for the number of poles in the motor and generator, respectively?",
+          "options": {
+            "A": "2, 6",
+            "B": "6, 2",
+            "C": "4, 6",
+            "D": "6, 4"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical Machines",
+          "topic": "Synchronous Machines"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following options is correct regarding the typical double-squirrel-cage structure used in induction motors?",
+          "options": {
+            "A": "At starting, a larger portion of the rotor current flows in the outer cage",
+            "B": "At starting, a larger portion of the rotor current flows in the inner cage",
+            "C": "At rated speed, most of the rotor current flows in the outer cage",
+            "D": "The purpose of the double-squirrel-cage structure is to lower the effective rotor resistance at starting"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical Machines",
+          "topic": "Induction Motors"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "The figure shows the single-line diagram of a synchronous generator delivering $P = 50$ MW of power at unity power factor to an infinite bus.\n\n$I_s$ denotes the stator current phasor. If the field excitation is increased, which one of the following options correctly describes its effect on the stator current, power factor, and load angle of the machine?",
+          "image": "q22.png",
+          "options": {
+            "A": "Stator current increases, power factor becomes lagging, load angle remains the same",
+            "B": "Stator current decreases, power factor becomes leading, load angle remains the same",
+            "C": "Stator current increases, power factor becomes lagging, load angle decreases",
+            "D": "Stator current increases, power factor becomes leading, load angle increases"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical Machines",
+          "topic": "Synchronous Generators"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "A circuit with ideal elements is shown.\n\nWhich one of the following options correctly identifies all the linear elements in the circuit?",
+          "image": "q23.png",
+          "options": {
+            "A": "R only",
+            "B": "R, L, and C only",
+            "C": "D only",
+            "D": "L, C, and D only"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "Circuit Elements"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "For the circuit shown, which one of the following options correctly identifies the Thevenin’s equivalent parameters between nodes Y and Z?",
+          "image": "q24.png",
+          "options": {
+            "A": "$V_{TH} = 100$ V, $R_{TH} = 10$ k$\\Omega$",
+            "B": "$V_{TH} = 140$ V, $R_{TH} = 0$ $\\Omega$",
+            "C": "$V_{TH} = 100$ V, $R_{TH} = 0$ $\\Omega$",
+            "D": "$V_{TH} = 140$ V, $R_{TH} = 10$ k$\\Omega$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "Thevenin's Theorem"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "Refer to the four circuits shown.\n\nWhich one of the following options for $k_1$, $k_2$, $k_3$, and $k_4$ makes all of them realizable?",
+          "image": "q25.png",
+          "options": {
+            "A": "$k_1 = 1$, $k_4 = -1/3$, for all values of $k_2$ and $k_3$",
+            "B": "$k_2 = -2$, $k_3 = +1/3$, for all values of $k_1$ and $k_4$",
+            "C": "$k_1 = 2$, $k_2 = 0.5$, $k_3 = -2/3$, $k_4 = -3$",
+            "D": "$k_1 = 2$, $k_2 = -0.5$, $k_3 = -2/3$, $k_4 = +3$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "Dependent Sources"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "A single-phase voltage source $v_s = 325\\sin(2\\pi 50t)$ V delivers a current, $i = 12\\sin(2\\pi 50t) + 9\\sin(2\\pi 150t)$ A to a load.\n\nThe load power factor, correct up to two decimal places, is:",
+          "options": {
+            "A": "1.00",
+            "B": "0.80",
+            "C": "0.65",
+            "D": "0.57"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Electronics",
+          "topic": "Power Factor"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "The figure shows a straight-line approximation for the forward characteristics of a power diode. A continuous on-state current of 15 A is flowing through the diode.\n\nWhat is the power loss in the diode?",
+          "image": "q27.png",
+          "options": {
+            "A": "32.8 W",
+            "B": "21.2 W",
+            "C": "18.6 W",
+            "D": "23.1 W"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Electronics",
+          "topic": "Power Diodes"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the circuit shown in Figure (a). A gate pulse $v_g$ is applied between time instants $t_0$ and $t_1$. After $t_1$, during the MOSFET turn OFF process, it experiences a voltage overshoot.\n\nBased on the $v_{ds}$ waveforms shown in Figure (b), which one of the following options is correct?",
+          "image": "q28.png",
+          "options": {
+            "A": "$R_1 > R_2 > R_3$",
+            "B": "$R_1 > R_3 > R_2$",
+            "C": "$R_3 > R_2 > R_1$",
+            "D": "$R_2 > R_3 > R_1$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Electronics",
+          "topic": "MOSFET Switching"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "The asymptotic Bode magnitude plot of a system is shown.\n\nWhich one of the following options best represents the transfer function of the system?",
+          "image": "q29.png",
+          "options": {
+            "A": "$G(s) = \\frac{1 + \\frac{s}{\\omega_0}}{\\frac{s}{\\omega_0}}$",
+            "B": "$G(s) = \\frac{\\frac{s}{\\omega_0}}{1 + \\frac{s}{\\omega_0}}$",
+            "C": "$G(s) = \\frac{1 + \\frac{s}{\\omega_0}}{1 - \\frac{s}{\\omega_0}}$",
+            "D": "$G(s) = \\frac{1 - \\frac{s}{\\omega_0}}{1 + \\frac{s}{\\omega_0}}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Bode Plot"
+        },
+        {
+          "number": 30,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Two $n \\times n$ matrices $A$ and $B$ have a common eigenvalue 2, and the same corresponding nonzero eigenvector.\n\nWhich of the following options is/are correct?\n\n(Note: $I$ is the $n \\times n$ identity matrix.)",
+          "options": {
+            "A": "Determinant $(A - 2I) = 0$",
+            "B": "Determinant $(B - 2I) = 0$",
+            "C": "Determinant $(A + B - 2I) = 0$",
+            "D": "Determinant $(A + B - 4I) = 0$"
+          },
+          "answer": "A,B,D",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 31,
+          "type": "MULTIPLE_CORRECT",
+          "text": "A 220V/12V single-phase transformer is designed for use in India and rated 100 VA at 50 Hz. Later, this unit is shipped to the USA where it is used as a 110V/6V transformer at 60 Hz.\n\nWhich of the following statements is/are correct?",
+          "options": {
+            "A": "No-load current drawn would be smaller for operation in the USA compared to that in India",
+            "B": "For the same load current, the losses would be higher in the USA compared to that in India",
+            "C": "The peak magnetic flux density in the core would be higher while operating in the USA compared to that in India",
+            "D": "The eddy current losses in the core would be approximately 44% higher while operating in the USA compared to that in India"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Transformers"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "Given that $\\vec{F}(x, y, z) = \\sin(y)\\,\\hat{x} + \\cos(x)\\,\\hat{y} + 5\\,\\hat{z}$, the integral $\\oiint_S \\vec{F}(x, y, z) \\cdot \\overrightarrow{ds}$ over the unit sphere $S$ centered at the origin evaluates to ______\n\n(Round off to one decimal place)",
+          "answer": "0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "In the linear regulator circuit shown, the base to emitter voltage $V_{BE}$ of the BJT is 0.6 V. The Zener diode clamps the base voltage to 5.4 V. Ignore the biasing current of the Zener diode and BJT.\n\nThe maximum possible efficiency of the regulator circuit is ______ %\n\n(Round off to one decimal place)",
+          "image": "q33.png",
+          "answer": "47.5,48.0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Voltage Regulators"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "Consider the circuit shown. Assume that the diode $D$ is ideal. The supply voltage $v_s = 325\\sin(2\\pi 50t)$ V, $L = 500$ µH, and $R = 10$ $\\Omega$. The peak diode current (in amperes) is ______\n\n(Round off to one decimal place)",
+          "image": "q34.png",
+          "answer": "32.3,32.5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Diode Rectifiers"
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "$A$ is an $m \\times m$ skew-symmetric matrix with real-valued entries, and $\\boldsymbol{x}$ is an $m$-dimensional column vector with real-valued entries such that $\\boldsymbol{x}^T\\boldsymbol{x} = 1$. The quantity $\\boldsymbol{x}^T A\\boldsymbol{x}$ evaluates to ______\n\n(Answer in integer)",
+          "answer": "0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrix Algebra"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "A time-limited waveform $g(x)$ is specified as follows:\n\n$$g(x) = \\begin{cases} -k, & -\\pi < x \\leq 0 \\\\ +k, & 0 < x \\leq \\pi \\\\ 0, & \\text{otherwise} \\end{cases}$$\n\nA new waveform $f(x)$ is constructed from $g(x)$ as follows:\n\n$$f(x) = \\sum_{m=-\\infty}^{\\infty} g(x + 2\\pi m), \\quad \\text{for all } x \\in R$$\n\nThe sum of the coefficients of the third harmonics of the sine and cosine terms in the trigonometric Fourier series expansion of $f(x)$ is $\\frac{2}{3\\pi}$.\n\nWhat is the value of $k$ ?",
+          "options": {
+            "A": "1",
+            "B": "$\\frac{1}{2}$",
+            "C": "$\\frac{1}{3}$",
+            "D": "$\\frac{1}{4}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "Fourier Series"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown, the open loop gain of the operational amplifier is $A_0 = 105$.\n\nWhat is the voltage gain of the circuit?\n\n(Round off to two decimal places)",
+          "image": "q37.png",
+          "options": {
+            "A": "–16.67",
+            "B": "–20.00",
+            "C": "–21.00",
+            "D": "–12.67"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "Three single-phase 11kV/3.3kV transformers are connected to form a three-phase transformer bank with connections as shown.\n\nConsidering ABC phase sequence, the vector group of the transformer is:",
+          "image": "q38.png",
+          "options": {
+            "A": "Dd0",
+            "B": "Dd4",
+            "C": "Dd6",
+            "D": "Dd10"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical Machines",
+          "topic": "Three-Phase Transformers"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown, the phase currents are\n\n$$I_A = 572.812 + j50.115 \\text{ A}$$\n\n$$I_B = -254.525 - j459.175 \\text{ A}$$\n\n$$I_C = -207.083 + j444.091 \\text{ A}$$\n\nGiven that the CTs are ideal with no saturation, and the turns ratio of the Main CT is 300:5 and that of the Auxiliary Transformer (Yn$\\Delta$) is 2:1 on every phase, the value of $I_{AR}$, rounded off to three decimal places, is:",
+          "image": "q39.png",
+          "options": {
+            "A": "0 A",
+            "B": "$0.653 \\angle 17.556^\\circ$ A",
+            "C": "$537.240 \\angle 4.105^\\circ$ A",
+            "D": "$8.954 \\angle 4.105^\\circ$ A"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Systems",
+          "topic": "Protection"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "The operating characteristic of a reactance relay is given by $X \\leq 1$ $\\Omega$, where $X$ is the reactance calculated by the relay. Its operating characteristic in the admittance plane ($G$-$B$ plane, where $G$ and $B$ denote conductance and susceptance, respectively, expressed in ℧) is given by:",
+          "options": {
+            "A": "$G^2 + (B + 0.5)^2 \\geq \\frac{1}{4}$",
+            "B": "$B \\geq 1$",
+            "C": "$(G - 1)^2 + B^2 \\leq \\frac{1}{2}$",
+            "D": "$G^2 + (B - 1)^2 \\geq \\frac{1}{2}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Systems",
+          "topic": "Distance Relays"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "A three-phase two-winding transformer has a voltage transformation ratio $\\frac{V_P}{V_S} = 0.866 + j0.5$, where $V_P$ is the primary side voltage in p.u., and $V_S$ is the secondary side voltage in p.u. $I_P$ and $I_S$ represent the currents injected into the primary and secondary sides of the transformer, respectively. The admittance corresponding to the leakage impedance of the transformer referred to the secondary is $y_t$ p.u. Neglect the magnetizing branch.\n\nThe Y bus representation of this transformer is:",
+          "image": "q41.png",
+          "options": {
+            "A": "$\\begin{bmatrix} I_P \\\\ I_S \\end{bmatrix} = \\begin{bmatrix} \\frac{y_t}{0.866 + j0.5} & -\\frac{y_t}{0.866 + j0.5} \\\\ -\\frac{y_t}{0.866 + j0.5} & \\frac{y_t}{0.866 + j0.5} \\end{bmatrix} \\begin{bmatrix} V_P \\\\ V_S \\end{bmatrix}$",
+            "B": "$\\begin{bmatrix} I_P \\\\ I_S \\end{bmatrix} = \\begin{bmatrix} y_t & -y_t \\\\ -y_t & y_t \\end{bmatrix} \\begin{bmatrix} V_P \\\\ V_S \\end{bmatrix}$",
+            "C": "$\\begin{bmatrix} I_P \\\\ I_S \\end{bmatrix} = \\begin{bmatrix} y_t & -\\frac{y_t}{0.866 + j0.5} \\\\ -\\frac{y_t}{0.866 + j0.5} & y_t \\end{bmatrix} \\begin{bmatrix} V_P \\\\ V_S \\end{bmatrix}$",
+            "D": "$\\begin{bmatrix} I_P \\\\ I_S \\end{bmatrix} = \\begin{bmatrix} y_t & -\\frac{y_t}{0.866 - j0.5} \\\\ -\\frac{y_t}{0.866 + j0.5} & y_t \\end{bmatrix} \\begin{bmatrix} V_P \\\\ V_S \\end{bmatrix}$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Systems",
+          "topic": "Bus Admittance Matrix"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "An electrical component has voltage drop $v = V_m \\sin(\\omega t)$, when the current through it is $i = I_m \\sin(\\omega t - \\theta)$.\n\nWhat is the average power dissipated over a half cycle corresponding to $\\omega$ ?",
+          "options": {
+            "A": "0",
+            "B": "$V_m I_m \\cos\\theta$",
+            "C": "$\\frac{V_m I_m}{2} \\cos\\theta$",
+            "D": "$\\frac{V_m I_m}{4} \\cos\\theta$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electric Circuits",
+          "topic": "AC Power"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "The electrical network shown has an independent voltage source (10 V) and a current source (1 u(t) mA).\n\nThe voltage across the capacitor at time instants (in seconds) $t = 0^+$, $t = 0.50$, and $t = \\infty$, respectively, is:",
+          "image": "q43.png",
+          "options": {
+            "A": "8.00 V, 28.00 V, 26.36 V",
+            "B": "8.00 V, 26.36 V, 28.00 V",
+            "C": "10.00 V, 26.36 V, 28.00 V",
+            "D": "10.00 V, 28.00 V, 26.36 V"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electric Circuits",
+          "topic": "Transient Analysis"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "The terminal voltage and current of a linear electrical network shown in Figure (a) are given in the table.\n\n$$\\begin{array}{|c|c|}\\hline \\text{Terminal voltage } (v_t) & \\text{Terminal current } (i_t) \\\\ \\hline 18 \\text{ V} & -0.5 \\text{ A} \\\\ \\hline 30 \\text{ V} & 0.5 \\text{ A} \\\\ \\hline 36 \\text{ V} & 1.0 \\text{ A} \\\\ \\hline \\end{array}$$\n\nThe correct choice for the parameters ($I_N$, $R_N$) of the Norton equivalent circuit shown in Figure (b) is:",
+          "image": "q44.png",
+          "options": {
+            "A": "$I_N = 3.0$ A, $R_N = 24.0$ $\\Omega$",
+            "B": "$I_N = 12.0$ A, $R_N = 2.0$ $\\Omega$",
+            "C": "$I_N = 2.0$ A, $R_N = 12.0$ $\\Omega$",
+            "D": "$I_N = 2.0$ A, $R_N = 24.0$ $\\Omega$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electric Circuits",
+          "topic": "Norton's Theorem"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "The digital circuit shown has 3 inputs ($x$, $y$, and $z$).\n\nThe simplified logical expression for the output (OUT) is:",
+          "image": "q45.png",
+          "options": {
+            "A": "$\\bar{x}\\,\\overline{yz}$",
+            "B": "0",
+            "C": "$\\bar{x}(y + z)$",
+            "D": "1"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Logic Gates"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "The MOSFET switches shown in the circuit are ideal.\n\nWhich of the following is the correct option for Boolean logical expression of the output (OUT), and the maximum possible power (P) consumed by the circuit?",
+          "image": "q46.png",
+          "options": {
+            "A": "OUT = $\\overline{AB + \\bar{C}}$, P = 5 mW",
+            "B": "OUT = $\\overline{(A + B)\\bar{C}}$, P = 5 mW",
+            "C": "OUT = $\\overline{AB\\bar{C}} + \\bar{C}$, P = 7.5 mW",
+            "D": "OUT = $\\overline{AB}C$, P = 7.5 mW"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "MOSFET Logic Circuits"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the single-phase voltage source inverter circuit feeding an inductive load ($L$). Assume that the power MOSFET switches are ideal. $S_1$ and $S_2$ are switched on during the first 10 µs, and $S_3$ and $S_4$ are switched on during the next 10 µs in a switching cycle. The switches in the same leg are thus switched in a complementary fashion. Neglect the dead time. The waveform of the inductor current ($i_L$) in the steady state is triangular with a peak value of 5 A as shown.\n\nThe rms value of the current through the switch $S_1$ is:",
+          "image": "q47.png",
+          "options": {
+            "A": "2.88 A",
+            "B": "2.04 A",
+            "C": "3.54 A",
+            "D": "2.50 A"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Electronics",
+          "topic": "Inverters"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the boost converter circuit shown. Assume that the semiconductor devices are ideal. In steady state, the inductor current rises linearly from 0 A to 6 A in the first 10 µs and then falls linearly from 6 A to 0 A in the next 10 µs of every switching cycle as shown. The load resistance $R$ is 10 $\\Omega$ and the capacitance $C$ is 500 µF.\n\nNeglect the ripple in the output voltage. What is the input voltage $V_{dc}$?",
+          "image": "q48.png",
+          "options": {
+            "A": "10.0 V",
+            "B": "15.0 V",
+            "C": "7.5 V",
+            "D": "12.5 V"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Electronics",
+          "topic": "DC-DC Converters"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following statements is ALWAYS correct about a collection of $p$ column vectors, each having $n$ real-valued entries?",
+          "options": {
+            "A": "If $p > n$, then the column vectors must be linearly dependent",
+            "B": "If $p > n$, then the column vectors must be linearly independent",
+            "C": "If $p = n$, then the column vectors must be orthogonal",
+            "D": "If $p < n$, then the column vectors must be linearly independent"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Linear Independence"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the second-order differential equation\n\n$$\\frac{d^2y}{dx^2} + \\frac{dy}{dx} + y = 0$$\n\nwith initial conditions\n\n$$y(0) = 1, \\quad \\left.\\frac{dy}{dx}\\right|_{x=0} = 1$$\n\nThe solution is given by",
+          "options": {
+            "A": "$y(x) = \\exp(-x/2)\\left(\\cos\\left(\\frac{\\sqrt{3}x}{2}\\right) + \\sqrt{3}\\sin\\left(\\frac{\\sqrt{3}x}{2}\\right)\\right)$",
+            "B": "$y(x) = \\exp(-x/2)\\left(\\cos\\left(\\frac{\\sqrt{3}x}{2}\\right) + \\frac{1}{\\sqrt{3}}\\sin\\left(\\frac{\\sqrt{3}x}{2}\\right)\\right)$",
+            "C": "$y(x) = \\exp(-x/2)\\left(\\cos\\left(\\frac{\\sqrt{3}x}{2}\\right) - \\frac{1}{\\sqrt{3}}\\sin\\left(\\frac{\\sqrt{3}x}{2}\\right)\\right)$",
+            "D": "$y(x) = \\exp(-x/2)\\left(\\cos\\left(\\frac{\\sqrt{3}x}{2}\\right) - \\sqrt{3}\\sin\\left(\\frac{\\sqrt{3}x}{2}\\right)\\right)$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "The figure shows an arbitrarily shaped planar conducting loop A in the XY plane. Two nonintersecting regions with areas $a_1$ and $a_2$ within the loop are subjected to magnetic fields $\\vec{B}_1 = \\frac{m}{\\sqrt{2}}\\sin(\\omega t)\\,(1\\,\\hat{x} + 0\\,\\hat{y} + 1\\,\\hat{z})$, and $\\vec{B}_2 = -\\frac{n}{\\sqrt{2}}\\cos(2\\omega t + \\pi/4)\\,(0\\,\\hat{x} + 1\\,\\hat{y} + 1\\,\\hat{z})$, respectively.\n\nWhat is the expression for the induced rms voltage in loop A?",
+          "image": "q51.png",
+          "options": {
+            "A": "$\\sqrt{\\frac{a_1^2\\omega^2m^2 + 4a_2^2\\omega^2n^2}{4}}$",
+            "B": "$\\sqrt{\\frac{a_1^2\\omega^2m^2 + 4a_2^2\\omega^2n^2}{2}}$",
+            "C": "$\\sqrt{\\frac{a_1^2\\omega^2m^2 - 2a_2^2\\omega^2n^2}{2}}$",
+            "D": "$\\sqrt{a_1^2\\omega^2m^2 + 2a_2^2\\omega^2n^2}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetic Fields",
+          "topic": "Faraday's Law"
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "A system is characterized by the following state equation and output equation ($u$: input, $\\mathbf{x}$: state vector, $y$: output)\n\n$$\\dot{\\mathbf{x}} = \\begin{bmatrix} a & b \\\\ -a & 0 \\end{bmatrix}\\mathbf{x} + \\begin{bmatrix} 1 \\\\ 0 \\end{bmatrix}u$$\n\n$$y = \\begin{bmatrix} 1 & 2 \\end{bmatrix}\\mathbf{x}$$\n\nWhat are the values of $a$ and $b$ for which the poles of the transfer function are at $-2 + j3$ and $-2 - j3$ ?",
+          "options": {
+            "A": "$a = 4$, $b = 3.25$",
+            "B": "$a = -4$, $b = 3.25$",
+            "C": "$a = 4$, $b = -3.25$",
+            "D": "$a = -4$, $b = -3.25$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "State Space"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "A system is represented in state-space form as follows:\n($u$: input, $\\mathbf{x}$: state vector, $y$: output)\n\n$$\\dot{\\mathbf{x}} = \\begin{bmatrix} 1 & 2 \\\\ -3 & 0 \\end{bmatrix}\\mathbf{x} + \\begin{bmatrix} 1 \\\\ 2 \\end{bmatrix}u$$\n\n$$y = \\begin{bmatrix} 1 & 2 \\end{bmatrix}\\mathbf{x}$$\n\nConsider the new state vector $\\mathbf{z} = \\begin{bmatrix} 2 & 1 \\\\ -1 & 0 \\end{bmatrix}\\mathbf{x}$\n\nWhat is the state-space representation of the system in terms of the new state vector $\\mathbf{z}$ ?",
+          "options": {
+            "A": "$\\dot{\\mathbf{z}} = \\begin{bmatrix} -1 & 4 \\\\ -1 & -2 \\end{bmatrix}\\mathbf{z} + \\begin{bmatrix} 4 \\\\ -1 \\end{bmatrix}u$\n$y = \\begin{bmatrix} 2 & 3 \\end{bmatrix}\\mathbf{z}$",
+            "B": "$\\dot{\\mathbf{z}} = \\begin{bmatrix} 2 & 3 \\\\ 0 & 3 \\end{bmatrix}\\mathbf{z} + \\begin{bmatrix} 3 \\\\ 5 \\end{bmatrix}u$\n$y = \\begin{bmatrix} 2 & 3 \\end{bmatrix}\\mathbf{z}$",
+            "C": "$\\dot{\\mathbf{z}} = \\begin{bmatrix} 4 & 9 \\\\ -2 & -3 \\end{bmatrix}\\mathbf{z} + \\begin{bmatrix} 4 \\\\ -1 \\end{bmatrix}u$\n$y = \\begin{bmatrix} 2 & 3 \\end{bmatrix}\\mathbf{z}$",
+            "D": "$\\dot{\\mathbf{z}} = \\begin{bmatrix} 2 & 1 \\\\ -4 & 1 \\end{bmatrix}\\mathbf{z} + \\begin{bmatrix} 4 \\\\ -1 \\end{bmatrix}u$\n$y = \\begin{bmatrix} 4 & -1 \\end{bmatrix}\\mathbf{z}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "State Space"
+        },
+        {
+          "number": 54,
+          "type": "MULTIPLE_CORRECT",
+          "text": "For the balanced 3-phase transmission line shown, consider the following cases:\n\nCase-1: $|V_1| = 1.1$ p.u., $|V_2| = 0.9$ p.u., $Z = 0.75\\angle 0^\\circ$ p.u. and $\\theta_{12} = \\theta_1 - \\theta_2 = 0^\\circ$\n\nCase-2: $|V_1| = 1.1$ p.u., $|V_2| = 0.9$ p.u., $Z = 0.75\\angle 90^\\circ$ p.u. and $\\theta_{12} = \\theta_1 - \\theta_2 = 90^\\circ$\n\nWhich of the following statements is/are correct about real power loss and reactive power loss in the line?",
+          "image": "q54.png",
+          "options": {
+            "A": "Real power loss in Case-1 is more than that in Case-2",
+            "B": "Real power loss in Case-2 is more than that in Case-1",
+            "C": "Reactive power loss in Case-1 is more than that in Case-2",
+            "D": "Reactive power loss in Case-2 is more than that in Case-1"
+          },
+          "answer": "A,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Transmission Lines"
+        },
+        {
+          "number": 55,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider an $n \\times n$ orthogonal matrix $A$ with real entries and each column having unit Euclidean norm.\n\nWhich of the following statements is/are correct?",
+          "options": {
+            "A": "The value of the determinant of $A$ is either +1 or –1",
+            "B": "The eigenvalues of $A$ have modulus 1",
+            "C": "$\\| A\\boldsymbol{x} \\| = \\| \\boldsymbol{x} \\|$, for all $\\boldsymbol{x} \\in R^n$, where $\\| \\boldsymbol{x} \\|$ denotes the Euclidean norm of $\\boldsymbol{x}$, and $(A\\boldsymbol{x})^T(A\\boldsymbol{y}) \\neq \\boldsymbol{x}^T\\boldsymbol{y}$, for all distinct $\\boldsymbol{x}, \\boldsymbol{y} \\in R^n$",
+            "D": "$\\| A\\boldsymbol{x} \\| = \\| \\boldsymbol{x} \\|$, for all $\\boldsymbol{x} \\in R^n$, where $\\| \\boldsymbol{x} \\|$ denotes the Euclidean norm of $\\boldsymbol{x}$, and $(A\\boldsymbol{x})^T(A\\boldsymbol{y}) = \\boldsymbol{x}^T\\boldsymbol{y}$, for all $\\boldsymbol{x}, \\boldsymbol{y} \\in R^n$"
+          },
+          "answer": "A,B,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Orthogonal Matrices"
+        },
+        {
+          "number": 56,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider the system of linear equations: $A\\boldsymbol{x} = \\boldsymbol{b}$, where $A$ is an $n \\times n$ matrix, and $\\boldsymbol{x}$ and $\\boldsymbol{b}$ are $n$-dimensional column vectors.\n\nSuppose this system of equations has a unique solution. Which of the following statements is/are correct?",
+          "options": {
+            "A": "$A^{-1}$ exists",
+            "B": "The system of equations $A^m\\boldsymbol{x} = \\boldsymbol{b}$ also has a unique solution for $m = 1, 2, 3, \\ldots$",
+            "C": "$\\text{rank}(A) = \\text{rank}(A^m)$, for $m = 1, 2, 3, \\ldots$",
+            "D": "$\\text{rank}(A) < \\text{rank}([A \\mid \\boldsymbol{b}])$, where $[A \\mid \\boldsymbol{b}]$ denotes the augmented matrix."
+          },
+          "answer": "A,B,C",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Systems of Linear Equations"
+        },
+        {
+          "number": 57,
+          "type": "NUMERIC",
+          "text": "The resistance values of the Wheatstone bridge shown are: $P = 2000$ $\\Omega$, $Q = 500$ $\\Omega$, $R = 3000$ $\\Omega$. The battery voltage $E = 50$ V. The battery has an internal resistance of 1 $\\Omega$ and the Galvanometer (G) has a resistance of 50 $\\Omega$.\n\nThe value of the resistance S for balanced condition is ______ $\\Omega$\n\n(Answer in integer)",
+          "image": "q57.png",
+          "answer": "750",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Bridges"
+        },
+        {
+          "number": 58,
+          "type": "NUMERIC",
+          "text": "A system with two generators G1 and G2 (without generator limits) is shown.\n\nThe total load on the system is 1184 MW. The expressions for the cost of generation ($C_1$ and $C_2$) and real power loss ($P_{Loss}$) are as follows:\n\n$$C_1(P_{G1}) = 1000 + 50P_{G1} + 0.01(P_{G1})^2 \\text{ Rs/MWh}$$\n\n$$C_2(P_{G2}) = 2000 + 50P_{G2} + 0.001(P_{G2})^2 \\text{ Rs/MWh}$$\n\n$$P_{Loss} = 0.001(P_{G2} - 50)^2 \\text{ MW}$$\n\nWhen the generators are operating at their optimal generation, meeting the total load requirement, the real power loss in the system is ______ MW (Round off to one decimal place)\n\nConsider the Lagrange multiplier $\\lambda = 70.25$ for optimal generation.",
+          "image": "q58.png",
+          "answer": null,
+          "cancelled": true,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Economic Load Dispatch",
+          "note": "Official key: MTA (Marks To All)."
+        },
+        {
+          "number": 59,
+          "type": "NUMERIC",
+          "text": "A balanced three-phase supply is given to a 30 kW, 4-pole, 400 V, 50 Hz, wound rotor induction motor with Y-connected stator and rotor windings. The motor is driving a constant torque load. With shorted sliprings, the machine runs at 1476 rpm.\n\nWhen an external non-inductive resistance of 0.27 $\\Omega$ per phase is connected in series in the rotor circuit, the steady-state speed drops to 1404 rpm.\n\nNeglecting rotational losses, the actual per phase rotor winding resistance is ______ $\\Omega$\n\n(Round off to two decimal places)",
+          "answer": "0.09",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Induction Motors"
+        },
+        {
+          "number": 60,
+          "type": "NUMERIC",
+          "text": "Consider the two-port network shown. For maximum power transfer to the resistive load ($R_L$), the value of $R_L$ should be ______ $\\Omega$\n\n(Round off to two decimal places)",
+          "image": "q60.png",
+          "answer": "2.81,2.91",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Maximum Power Transfer"
+        },
+        {
+          "number": 61,
+          "type": "NUMERIC",
+          "text": "Consider the circuit shown. Assume that the diode ($D$) is ideal.\n\nGiven $v_s = 100\\sin(2\\pi 50t)$ V, $V_{dc} = 50$ V, and $R = 10$ $\\Omega$, the average value of the current through the diode is ______ A\n\n(Round off to two decimal places)",
+          "image": "q61.png",
+          "answer": "1.04,1.14",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Diode Rectifiers"
+        },
+        {
+          "number": 62,
+          "type": "NUMERIC",
+          "text": "The magnitude of the contour integral\n\n$$\\oint_C \\left(\\frac{(z+1)^2}{(z-i)(z-2)}\\right) dz$$\n\nover the contour $C: |z - 2 - i| = 3/2$ is ______\n\n(Round off to two decimal places)\n\nNote: $z$ is a complex variable and $i = \\sqrt{-1}$",
+          "answer": "25.00,25.60",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Integration"
+        },
+        {
+          "number": 63,
+          "type": "NUMERIC",
+          "text": "A uniform spherical volume charge distribution of radius 2 m, centered at the origin, has a strength of $\\frac{3}{\\pi} \\times 10^{-6}$ C/m$^3$. A point charge of strength $\\pi \\times 8.854 \\times 10^{-12}$ C is moved from (– 3, 0, – 4) to (0, 0, 4) in Cartesian coordinate system. The relative permittivity of the medium is 1 and the coordinate values are in meters.\n\nThe work done during the process is ______ µJ\n\n(Round off to two decimal places)",
+          "answer": "0.38,0.42",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetic Fields",
+          "topic": "Electric Potential"
+        },
+        {
+          "number": 64,
+          "type": "NUMERIC",
+          "text": "Let X and Y be two real-valued random variables with $E(X) = 1$, $E(Y) = 2$, $E(X^2) = 4$, $E(Y^2) = 9$, and $E(XY) = 0.9$, where E denotes the expectation operator.\n\nThe value of $\\alpha$ that minimizes $E((X - \\alpha Y)^2)$ is ______\n\n(Round off to one decimal place)",
+          "answer": "0.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Random Variables"
+        },
+        {
+          "number": 65,
+          "type": "NUMERIC",
+          "text": "The integral\n\n$$\\frac{1}{\\pi}\\int_0^\\infty \\frac{x^{2026}}{(1 + x^{2026})(1 + x^2)}dx$$\n\nevaluates to ______\n\n(Round off to two decimal places)",
+          "answer": "0.25",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Definite Integrals"
+        }
+      ]
+    }
+  ]
+}

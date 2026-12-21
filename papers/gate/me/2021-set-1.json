@@ -1,0 +1,932 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-me-2021-set-1",
+  "exam": "GATE",
+  "branch": "ME",
+  "year": 2021,
+  "set": 1,
+  "title": "GATE 2021 Mechanical Engineering, Set 1",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2026.iitg.ac.in",
+    "file": "ME1-2021.pdf",
+    "answerKey": "official"
+  },
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following sentences:\n\n(i) After his surgery, Raja hardly could walk.\n(ii) After his surgery, Raja could barely walk.\n(iii) After his surgery, Raja barely could walk.\n(iv) After his surgery, Raja could hardly walk.\n\nWhich of the above sentences are grammatically CORRECT?",
+          "options": {
+            "A": "(i) and (ii)",
+            "B": "(i) and (iii)",
+            "C": "(iii) and (iv)",
+            "D": "(ii) and (iv)"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Grammar"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Ms. X came out of a building through its front door to find her shadow due to the morning sun falling to her right side with the building to her back. From this, it can be inferred that building is facing ______",
+          "options": {
+            "A": "North",
+            "B": "East",
+            "C": "West",
+            "D": "South"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Directions"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "In the above figure, O is the center of the circle and, M and N lie on the circle.\n\nThe area of the right triangle MON is 50 $\\text{cm}^2$.\n\nWhat is the area of the circle in $\\text{cm}^2$ ?",
+          "image": "ga-q3.png",
+          "options": {
+            "A": "$2\\pi$",
+            "B": "$50\\pi$",
+            "C": "$75\\pi$",
+            "D": "$100\\pi$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Mensuration"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "If $\\begin{cases} \\text{\"}\\oplus\\text{\" means \"}-\\text{\",} \\\\ \\text{\"}\\otimes\\text{\" means \"}\\div\\text{\",} \\\\ \\text{\"}\\Delta\\text{\" means \"}+\\text{\",} \\\\ \\text{\"}\\nabla\\text{\" means \"}\\times\\text{\",} \\end{cases}$\n\nthen, the value of the expression $\\Delta\\,2 \\oplus 3\\,\\Delta\\,((4 \\otimes 2)\\,\\nabla\\,4) =$",
+          "options": {
+            "A": "$-1$",
+            "B": "$-0.5$",
+            "C": "6",
+            "D": "7"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Coded Operations"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "“The increased consumption of leafy vegetables in the recent months is a clear indication that the people in the state have begun to lead a healthy lifestyle”\n\nWhich of the following can be logically inferred from the information presented in the above statement?",
+          "options": {
+            "A": "The people in the state did not consume leafy vegetables earlier.",
+            "B": "Consumption of leafy vegetables may not be the only indicator of healthy lifestyle.",
+            "C": "Leading a healthy lifestyle is related to a diet with leafy vegetables.",
+            "D": "The people in the state have increased awareness of health hazards causing by consumption of junk foods."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Logical Inference",
+          "note": "\"health hazards causing by\" in option D is printed this way."
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Oxpeckers and rhinos manifest a symbiotic relationship in the wild. The oxpeckers warn the rhinos about approaching poachers, thus possibly saving the lives of the rhinos. Oxpeckers also feed on the parasitic ticks found on rhinos.\n\nIn the symbiotic relationship described above, the primary benefits for oxpeckers and rhinos respectively are,",
+          "options": {
+            "A": "Oxpeckers get a food source, rhinos have no benefit.",
+            "B": "Oxpeckers save their habitat from poachers while the rhinos have no benefit.",
+            "C": "Oxpeckers get a food source, rhinos may be saved from the poachers.",
+            "D": "Oxpeckers save the lives of poachers, rhinos save their own lives."
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "A jigsaw puzzle has 2 pieces. One of the pieces is shown above. Which one of the given options for the missing piece when assembled will form a rectangle? The piece can be moved, rotated or flipped to assemble with the above piece.",
+          "image": "ga-q7.png",
+          "optionImages": {
+            "A": "ga-q7-a.png",
+            "B": "ga-q7-b.png",
+            "C": "ga-q7-c.png",
+            "D": "ga-q7-d.png"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Spatial Aptitude"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "The number of hens, ducks and goats in farm P are 65, 91 and 169, respectively. The total number of hens, ducks and goats in a nearby farm Q is 416. The ratio of hens:ducks:goats in farm Q is 5:14:13. All the hens, ducks and goats are sent from farm Q to farm P.\n\nThe new ratio of hens:ducks:goats in farm P is ______",
+          "options": {
+            "A": "5:7:13",
+            "B": "5:14:13",
+            "C": "10:21:26",
+            "D": "21:10:26"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Ratio and Proportion"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "$$\\begin{array}{|l|l|}\\hline \\text{Company} & \\text{Ratio} \\\\ \\hline \\text{C1} & 3:2 \\\\ \\hline \\text{C2} & 1:4 \\\\ \\hline \\text{C3} & 5:3 \\\\ \\hline \\text{C4} & 2:3 \\\\ \\hline \\text{C5} & 9:1 \\\\ \\hline \\text{C6} & 3:4 \\\\ \\hline \\end{array}$$\n\nThe distribution of employees at the rank of executives, across different companies C1, C2, …, C6 is presented in the chart given above. The ratio of executives with a management degree to those without a management degree in each of these companies is provided in the table above. The total number of executives across all companies is 10,000.\n\nThe total number of management degree holders among the executives in companies C2 and C5 together is ______.",
+          "image": "ga-q9.png",
+          "options": {
+            "A": "225",
+            "B": "600",
+            "C": "1900",
+            "D": "2500"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Data Interpretation"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Five persons P, Q, R, S and T are sitting in a row not necessarily in the same order. Q and R are separated by one person, and S should not be seated adjacent to Q.\n\nThe number of distinct seating arrangements possible is:",
+          "options": {
+            "A": "4",
+            "B": "8",
+            "C": "10",
+            "D": "16"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Seating Arrangement"
+        }
+      ]
+    },
+    {
+      "title": "Mechanical Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "If $y(x)$ satisfies the differential equation\n\n$(\\sin x)\\frac{dy}{dx} + y\\cos x = 1$,\n\nsubject to the condition $y(\\pi/2) = \\pi/2$, then $y(\\pi/6)$ is",
+          "options": {
+            "A": "0",
+            "B": "$\\frac{\\pi}{6}$",
+            "C": "$\\frac{\\pi}{3}$",
+            "D": "$\\frac{\\pi}{2}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of $\\lim_{x \\to 0}\\left(\\frac{1-\\cos x}{x^2}\\right)$ is",
+          "options": {
+            "A": "$\\frac{1}{4}$",
+            "B": "$\\frac{1}{3}$",
+            "C": "$\\frac{1}{2}$",
+            "D": "1"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Limits"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "The Dirac-delta function $(\\delta(t-t_0))$ for $t, t_0 \\in \\mathbb{R}$, has the following property\n\n$$\\int_a^b \\varphi(t)\\delta(t-t_0)dt = \\begin{cases} \\varphi(t_0) & a < t_0 < b \\\\ 0 & \\text{otherwise} \\end{cases}$$\n\nThe Laplace transform of the Dirac-delta function $\\delta(t-a)$ for a > 0; $\\mathcal{L}(\\delta(t-a)) = F(s)$ is",
+          "options": {
+            "A": "0",
+            "B": "$\\infty$",
+            "C": "$e^{sa}$",
+            "D": "$e^{-sa}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "The ordinary differential equation $\\frac{dy}{dt} = -\\pi y$ subject to an initial condition $y(0) = 1$ is solved numerically using the following scheme:\n\n$$\\frac{y(t_{n+1}) - y(t_n)}{h} = -\\pi y(t_n)$$\n\nwhere $h$ is the time step, $t_n = nh$, and $n = 0, 1, 2, \\ldots$. This numerical scheme is stable for all values of $h$ in the interval ______.",
+          "options": {
+            "A": "$0 < h < \\frac{2}{\\pi}$",
+            "B": "$0 < h < 1$",
+            "C": "$0 < h < \\frac{\\pi}{2}$",
+            "D": "for all $h > 0$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Methods"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a binomial random variable $X$. If $X_1, X_2, \\ldots, X_n$ are independent and identically distributed samples from the distribution of $X$ with sum $Y = \\sum_{i=1}^{n} X_i$, then the distribution of $Y$ as $n \\to \\infty$ can be approximated as",
+          "options": {
+            "A": "Exponential",
+            "B": "Bernoulli",
+            "C": "Binomial",
+            "D": "Normal"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability and Statistics"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "The loading and unloading response of a metal is shown in the figure. The elastic and plastic strains corresponding to 200 MPa stress, respectively, are",
+          "image": "q6.png",
+          "options": {
+            "A": "0.01 and 0.01",
+            "B": "0.02 and 0.01",
+            "C": "0.01 and 0.02",
+            "D": "0.02 and 0.02"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Mechanics of Materials",
+          "topic": "Stress and Strain"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "In a machining operation, if a cutting tool traces the workpiece such that the directrix is perpendicular to the plane of the generatrix as shown in figure, the surface generated is",
+          "image": "q7.png",
+          "options": {
+            "A": "plane",
+            "B": "cylindrical",
+            "C": "spherical",
+            "D": "a surface of revolution"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Machining"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "The correct sequence of machining operations to be performed to finish a large diameter through hole is",
+          "options": {
+            "A": "drilling, boring, reaming",
+            "B": "boring, drilling, reaming",
+            "C": "drilling, reaming, boring",
+            "D": "boring, reaming, drilling"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Machining"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "In modern CNC machine tools, the backlash has been eliminated by",
+          "options": {
+            "A": "preloaded ballscrews",
+            "B": "rack and pinion",
+            "C": "ratchet and pinion",
+            "D": "slider crank mechanism"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "CNC Machines"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the surface roughness profile as shown in the figure.\n\nThe center line average roughness ($R_{\\text{a}}$, in μm) of the measured length ($L$) is",
+          "image": "q10.png",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "2",
+            "D": "4"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Surface Roughness"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "In which of the following pairs of cycles, both cycles have at least one isothermal process?",
+          "options": {
+            "A": "Diesel cycle and Otto cycle",
+            "B": "Carnot cycle and Stirling cycle",
+            "C": "Brayton cycle and Rankine cycle",
+            "D": "Bell-Coleman cycle and Vapour compression refrigeration cycle"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Thermodynamic Cycles"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "Superheated steam at 1500 kPa, has a specific volume of 2.75 $\\text{m}^3$/kmol and compressibility factor ($Z$) of 0.95. The temperature of steam is ______ °C (round off to the nearest integer).",
+          "options": {
+            "A": "522",
+            "B": "471",
+            "C": "249",
+            "D": "198"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Properties of Gases"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "A hot steel spherical ball is suddenly dipped into a low temperature oil bath.\n\nWhich of the following dimensionless parameters are required to determine instantaneous center temperature of the ball using a Heisler chart?",
+          "options": {
+            "A": "Biot number and Fourier number",
+            "B": "Reynolds number and Prandtl number",
+            "C": "Biot number and Froude number",
+            "D": "Nusselt number and Grashoff number"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Heat Transfer",
+          "topic": "Unsteady Conduction",
+          "note": "\"Grashoff\" is printed this way."
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "An infinitely long pin fin, attached to an isothermal hot surface, transfers heat at a steady rate of $\\dot{Q}_1$ to the ambient air. If the thermal conductivity of the fin material is doubled, while keeping everything else constant, the rate of steady-state heat transfer from the fin becomes $\\dot{Q}_2$. The ratio $\\dot{Q}_2/\\dot{Q}_1$ is",
+          "options": {
+            "A": "$\\sqrt{2}$",
+            "B": "2",
+            "C": "$\\frac{1}{\\sqrt{2}}$",
+            "D": "$\\frac{1}{2}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Heat Transfer",
+          "topic": "Fins"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "The relative humidity of ambient air at 300 K is 50% with a partial pressure of water vapour equal to $p_v$. The saturation pressure of water at 300 K is $p_{sat}$. The correct relation for the air-water mixture is",
+          "options": {
+            "A": "$p_v = 0.5\\,p_{sat}$",
+            "B": "$p_v = p_{sat}$",
+            "C": "$p_v = 0.622\\,p_{sat}$",
+            "D": "$p_v = 2\\,p_{sat}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Psychrometry"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a reciprocating engine with crank radius $R$ and connecting rod of length $L$. The secondary unbalance force for this case is equivalent to primary unbalance force due to a virtual crank of ______",
+          "options": {
+            "A": "radius $\\frac{L^2}{4R}$ rotating at half the engine speed",
+            "B": "radius $\\frac{R}{4}$ rotating at half the engine speed",
+            "C": "radius $\\frac{R^2}{4L}$ rotating at twice the engine speed",
+            "D": "radius $\\frac{L}{2}$ rotating at twice the engine speed"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Balancing"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "A cantilever beam of length, $L$, and flexural rigidity, $EI$, is subjected to an end moment, $M$, as shown in the figure. The deflection of the beam at $x = \\frac{L}{2}$ is",
+          "image": "q17.png",
+          "options": {
+            "A": "$\\frac{ML^2}{2EI}$",
+            "B": "$\\frac{ML^2}{4EI}$",
+            "C": "$\\frac{ML^2}{8EI}$",
+            "D": "$\\frac{ML^2}{16EI}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Mechanics of Materials",
+          "topic": "Deflection of Beams"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "A prismatic bar $PQRST$ is subjected to axial loads as shown in the figure. The segments having maximum and minimum axial stresses, respectively, are",
+          "image": "q18.png",
+          "options": {
+            "A": "$QR$ and $PQ$",
+            "B": "$ST$ and $PQ$",
+            "C": "$QR$ and $RS$",
+            "D": "$ST$ and $RS$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Mechanics of Materials",
+          "topic": "Axial Loading"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "Shear stress distribution on the cross-section of the coil wire in a helical compression spring is shown in the figure. This shear stress distribution represents",
+          "image": "q19.png",
+          "options": {
+            "A": "direct shear stress in the coil wire cross-section",
+            "B": "torsional shear stress in the coil wire cross-section",
+            "C": "combined direct shear and torsional shear stress in the coil wire cross-section",
+            "D": "combined direct shear and torsional shear stress along with the effect of stress concentration at inside edge of the coil wire cross-section"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Machine Design",
+          "topic": "Springs"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "Robot Ltd. wishes to maintain enough safety stock during the lead time period between starting a new production run and its completion such that the probability of satisfying the customer demand during the lead time period is 95%. The lead time period is 5 days and daily customer demand can be assumed to follow the Gaussian (normal) distribution with mean 50 units and a standard deviation of 10 units. Using $\\phi^{-1}(0.95) = 1.64$, where $\\phi$ represents the cumulative distribution function of the standard normal random variable, the amount of safety stock that must be maintained by Robot Ltd. to achieve this demand fulfillment probability for the lead time period is ______ units (round off to two decimal places).",
+          "answer": "331,333",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "Inventory Control",
+          "note": "The official key (331 to 333) looks wrong: the printed data give a safety stock of 1.64 × 10 × √5 ≈ 36.67 units. The official answer is kept."
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "A pressure measurement device fitted on the surface of a submarine, located at a depth $H$ below the surface of an ocean, reads an absolute pressure of 4.2 MPa. The density of sea water is 1050 $\\text{kg/m}^3$, the atmospheric pressure is 101 kPa, and the acceleration due to gravity is 9.8 $\\text{m/s}^2$. The depth $H$ is ______ m (round off to the nearest integer).",
+          "answer": "397,399",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Fluid Statics"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "Consider fully developed, steady state incompressible laminar flow of a viscous fluid between two large parallel horizontal plates. The bottom plate is fixed and the top plate moves with a constant velocity of $U$ = 4 m/s. Separation between the plates is 5 mm. There is no pressure gradient in the direction of flow. The density of fluid is 800 $\\text{kg/m}^3$, and the kinematic viscosity is $1.25 \\times 10^{-4}\\ \\text{m}^2\\text{/s}$. The average shear stress in the fluid is ______ Pa (round off to the nearest integer).",
+          "answer": "79,81",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Viscous Flow"
+        },
+        {
+          "number": 23,
+          "type": "NUMERIC",
+          "text": "A rigid insulated tank is initially evacuated. It is connected through a valve to a supply line that carries air at a constant pressure and temperature of 250 kPa and 400 K respectively. Now the valve is opened and air is allowed to flow into the tank until the pressure inside the tank reaches to 250 kPa at which point the valve is closed. Assume that the air behaves as a perfect gas with constant properties ($c_p$ = 1.005 kJ/kg.K, $c_v$ = 0.718 kJ/kg.K, $R$ = 0.287 kJ/kg.K). Final temperature of the air inside the tank is ______ K (round off to one decimal place).",
+          "answer": "555,565",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "First Law for Open Systems"
+        },
+        {
+          "number": 24,
+          "type": "NUMERIC",
+          "text": "The figure shows an arrangement of a heavy propeller shaft in a ship. The combined polar mass moment of inertia of the propeller and the shaft is 100 $\\text{kg.m}^2$. The propeller rotates at $\\omega$ = 12 rad/s. The waves acting on the ship hull induces a rolling motion as shown in the figure with an angular velocity of 5 rad/s. The gyroscopic moment generated on the shaft due to the motion described is ______ N.m (round off to the nearest integer).",
+          "image": "q24.png",
+          "answer": "0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Gyroscope"
+        },
+        {
+          "number": 25,
+          "type": "NUMERIC",
+          "text": "Consider a single degree of freedom system comprising a mass $M$, supported on a spring and a dashpot as shown in the figure.\n\nIf the amplitude of the free vibration response reduces from 8 mm to 1.5 mm in 3 cycles, the damping ratio of the system is ______ (round off to three decimal places).",
+          "image": "q25.png",
+          "answer": "0.085,0.090",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Damped Vibrations"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a vector $p$ in 2-dimensional space. Let its direction (counter-clockwise angle with the positive $x$-axis) be $\\theta$. Let $p$ be an eigenvector of a $2 \\times 2$ matrix $A$ with corresponding eigenvalue $\\lambda$, $\\lambda > 0$. If we denote the magnitude of a vector $v$ by $\\|v\\|$, identify the VALID statement regarding $p'$, where $p' = Ap$.",
+          "options": {
+            "A": "Direction of $p' = \\lambda\\theta$, $\\|p'\\| = \\|p\\|$",
+            "B": "Direction of $p' = \\theta$, $\\|p'\\| = \\lambda\\|p\\|$",
+            "C": "Direction of $p' = \\lambda\\theta$, $\\|p'\\| = \\lambda\\|p\\|$",
+            "D": "Direction of $p' = \\theta$, $\\|p'\\| = \\|p\\|/\\lambda$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $C$ represent the unit circle centered at origin in the complex plane, and complex variable, $z = x + iy$. The value of the contour integral $\\oint_C \\frac{\\cosh 3z}{2z}\\,dz$ (where integration is taken counter clockwise) is",
+          "options": {
+            "A": "0",
+            "B": "2",
+            "C": "$\\pi i$",
+            "D": "$2\\pi i$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Analysis"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "A set of jobs A, B, C, D, E, F, G, H arrive at time $t$ = 0 for processing on turning and grinding machines. Each job needs to be processed in sequence – first on the turning machine and second on the grinding machine, and the grinding must occur immediately after turning. The processing times of the jobs are given below.\n\n$$\\begin{array}{|l|c|c|c|c|c|c|c|c|}\\hline \\text{Job} & \\text{A} & \\text{B} & \\text{C} & \\text{D} & \\text{E} & \\text{F} & \\text{G} & \\text{H} \\\\ \\hline \\text{Turning} & 2 & 4 & 8 & 9 & 7 & 6 & 5 & 10 \\\\ \\text{(minutes)} & & & & & & & & \\\\ \\hline \\text{Grinding} & 6 & 1 & 3 & 7 & 9 & 5 & 2 & 4 \\\\ \\text{(minutes)} & & & & & & & & \\\\ \\hline \\end{array}$$\n\nIf the makespan is to be minimized, then the optimal sequence in which these jobs must be processed on the turning and grinding machines is",
+          "options": {
+            "A": "A-E-D-F-H-C-G-B",
+            "B": "A-D-E-F-H-C-G-B",
+            "C": "G-E-D-F-H-C-A-B",
+            "D": "B-G-C-H-F-D-E-A"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Industrial Engineering",
+          "topic": "Sequencing"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "The fundamental thermodynamic relation for a rubber band is given by $dU = TdS + \\tau dL$, where $T$ is the absolute temperature, $S$ is the entropy, $\\tau$ is the tension in the rubber band, and $L$ is the length of the rubber band. Which one of the following relations is CORRECT:",
+          "options": {
+            "A": "$\\tau = \\left(\\frac{\\partial U}{\\partial S}\\right)_L$",
+            "B": "$\\left(\\frac{\\partial T}{\\partial L}\\right)_S = \\left(\\frac{\\partial \\tau}{\\partial S}\\right)_L$",
+            "C": "$\\left(\\frac{\\partial T}{\\partial S}\\right)_L = \\left(\\frac{\\partial \\tau}{\\partial L}\\right)_S$",
+            "D": "$T = \\left(\\frac{\\partial U}{\\partial S}\\right)_\\tau$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Thermodynamic Relations"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a two degree of freedom system as shown in the figure, where $PQ$ is a rigid uniform rod of length, $b$ and mass, $m$.\n\nAssume that the spring deflects only horizontally and force $F$ is applied horizontally at $Q$. For this system, the Lagrangian, $L$ is",
+          "image": "q30.png",
+          "options": {
+            "A": "$\\frac{1}{2}(M+m)\\dot{x}^2 + \\frac{1}{6}mb^2\\dot{\\theta}^2 - \\frac{1}{2}kx^2 + mg\\frac{b}{2}\\cos\\theta$",
+            "B": "$\\frac{1}{2}(M+m)\\dot{x}^2 + \\frac{1}{2}mb\\dot{\\theta}\\dot{x}\\cos\\theta + \\frac{1}{6}mb^2\\dot{\\theta}^2 - \\frac{1}{2}kx^2 + mg\\frac{b}{2}\\cos\\theta$",
+            "C": "$\\frac{1}{2}M\\dot{x}^2 + \\frac{1}{2}mb\\dot{\\theta}\\dot{x}\\cos\\theta + \\frac{1}{6}mb^2\\dot{\\theta}^2 - \\frac{1}{2}kx^2$",
+            "D": "$\\frac{1}{2}M\\dot{x}^2 + \\frac{1}{2}mb\\dot{\\theta}\\dot{x}\\cos\\theta + \\frac{1}{6}mb^2\\dot{\\theta}^2 - \\frac{1}{2}kx^2 + mg\\frac{b}{2}\\cos\\theta + Fb\\sin\\theta$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Lagrangian Mechanics"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "A right solid circular cone standing on its base on a horizontal surface is of height $H$ and base radius $R$. The cone is made of a material with specific weight $w$ and elastic modulus $E$. The vertical deflection at the mid-height of the cone due to self-weight is given by",
+          "options": {
+            "A": "$\\frac{wH^2}{8E}$",
+            "B": "$\\frac{wH^2}{6E}$",
+            "C": "$\\frac{wRH}{8E}$",
+            "D": "$\\frac{wRH}{6E}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Mechanics of Materials",
+          "topic": "Axial Loading"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "A tappet valve mechanism in an IC engine comprises a rocker arm ABC that is hinged at B as shown in the figure. The rocker is assumed rigid and it oscillates about the hinge B. The mass moment of inertia of the rocker about B is $10^{-4}\\ \\text{kg.m}^2$. The rocker arm dimensions are $a$ = 3.5 cm and $b$ = 2.5 cm. A pushrod pushes the rocker at location A, when moved vertically by a cam that rotates at $N$ rpm. The pushrod is assumed massless and has a stiffness of 15 N/mm. At the other end C, the rocker pushes a valve against a spring of stiffness 10 N/mm. The valve is assumed massless and rigid.\n\nResonance in the rocker system occurs when the cam shaft runs at a speed of ______ rpm (round off to the nearest integer).",
+          "image": "q32.png",
+          "options": {
+            "A": "496",
+            "B": "4739",
+            "C": "790",
+            "D": "2369"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Natural Frequency"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "Customers arrive at a shop according to the Poisson distribution with a mean of 10 customers/hour. The manager notes that no customer arrives for the first 3 minutes after the shop opens. The probability that a customer arrives within the next 3 minutes is",
+          "options": {
+            "A": "0.39",
+            "B": "0.86",
+            "C": "0.50",
+            "D": "0.61"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability and Statistics"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $f(x) = x^2 - 2x + 2$ be a continuous function defined on $x \\in [1, 3]$. The point $x$ at which the tangent of $f(x)$ becomes parallel to the straight line joining $f(1)$ and $f(3)$ is",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "2",
+            "D": "3"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Mean Value Theorem"
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "Activities A, B, C and D form the critical path for a project with a PERT network. The means and variances of the activity duration for each activity are given below. All activity durations follow the Gaussian (normal) distribution, and are independent of each other.\n\n$$\\begin{array}{|c|c|c|c|c|}\\hline \\text{Activity} & \\text{A} & \\text{B} & \\text{C} & \\text{D} \\\\ \\hline \\text{Mean (days)} & 6 & 11 & 8 & 15 \\\\ \\hline \\text{Variance (days}^2\\text{)} & 4 & 9 & 4 & 9 \\\\ \\hline \\end{array}$$\n\nThe probability that the project will be completed within 40 days is ______ (round off to two decimal places).\n\n(Note: Probability is a number between 0 and 1).",
+          "answer": "0.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "PERT and CPM"
+        },
+        {
+          "number": 36,
+          "type": "NUMERIC",
+          "text": "A true centrifugal casting operation needs to be performed horizontally to make copper tube sections with outer diameter of 250 mm and inner diameter of 230 mm. The value of acceleration due to gravity, $g$ = 10 $\\text{m/s}^2$. If a G-factor (ratio of centrifugal force to weight) of 60 is used for casting the tube, the rotational speed required is ______ rpm (round off to the nearest integer).",
+          "answer": "660,664",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting"
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "The resistance spot welding of two 1.55 mm thick metal sheets is performed using welding current of 10000 A for 0.25 s. The contact resistance at the interface of the metal sheets is 0.0001 Ω. The volume of weld nugget formed after welding is 70 $\\text{mm}^3$. Considering the heat required to melt unit volume of metal is 12 $\\text{J/mm}^3$, the thermal efficiency of the welding process is ______ % (round off to one decimal place).",
+          "answer": "30,36",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Welding"
+        },
+        {
+          "number": 38,
+          "type": "NUMERIC",
+          "text": "An orthogonal cutting operation is performed using a single point cutting tool with a rake angle of 12° on a lathe. During turning, the cutting force and the friction force are 1000 N and 600 N, respectively. If the chip thickness and the uncut chip thickness during turning are 1.5 mm and 0.75 mm, respectively, then the shear force is ______ N (round off to two decimal places).",
+          "answer": "625,750",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metal Cutting"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "In a grinding operation of a metal, specific energy consumption is 15 $\\text{J/mm}^3$. If a grinding wheel with a diameter of 200 mm is rotating at 3000 rpm to obtain a material removal rate of 6000 $\\text{mm}^3\\text{/min}$, then the tangential force on the wheel is ______ N (round off to two decimal places).",
+          "answer": "45.00,50.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Grinding"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "A 200 mm wide plate having a thickness of 20 mm is fed through a rolling mill with two rolls. The radius of each roll is 300 mm. The plate thickness is to be reduced to 18 mm in one pass using a roll speed of 50 rpm. The strength coefficient ($K$) of the work material flow curve is 300 MPa and the strain hardening exponent, $n$ is 0.2. The coefficient of friction between the rolls and the plate is 0.1. If the friction is sufficient to permit the rolling operation then the roll force will be ______ kN (round off to the nearest integer).",
+          "answer": "775,784",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metal Forming"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "The $XY$ table of a NC machine tool is to move from $P$(1,1) to $Q$(51,1); all coordinates are in mm. The pitch of the NC drive leadscrew is 1 mm. If the backlash between the leadscrew and the nut is 1.8°, then the total backlash of the table on moving from $P$ to $Q$ is ______ mm (round off to two decimal places).",
+          "answer": "0.20,0.30",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "CNC Machines"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "Consider a single machine workstation to which jobs arrive according to a Poisson distribution with a mean arrival rate of 12 jobs/hour. The process time of the workstation is exponentially distributed with a mean of 4 minutes. The expected number of jobs at the workstation at any given point of time is ______ (round off to the nearest integer).",
+          "answer": "4",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "Queueing Theory"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "An uninsulated cylindrical wire of radius 1.0 mm produces electric heating at the rate of 5.0 W/m. The temperature of the surface of the wire is 75 °C when placed in air at 25 °C. When the wire is coated with PVC of thickness 1.0 mm, the temperature of the surface of the wire reduces to 55 °C. Assume that the heat generation rate from the wire and the convective heat transfer coefficient are same for both uninsulated wire and the coated wire. The thermal conductivity of PVC is ______ W/m.K (round off to two decimal places).",
+          "answer": "0.10,0.12",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Critical Radius of Insulation"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "A solid sphere of radius 10 mm is placed at the centroid of a hollow cubical enclosure of side length 30 mm. The outer surface of the sphere is denoted by 1 and the inner surface of the cube is denoted by 2. The view factor $F_{22}$ for radiation heat transfer is ______ (rounded off to two decimal places).",
+          "answer": "0.76,0.78",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Radiation"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "Consider a steam power plant operating on an ideal reheat Rankine cycle. The work input to the pump is 20 kJ/kg. The work output from the high pressure turbine is 750 kJ/kg. The work output from the low pressure turbine is 1500 kJ/kg. The thermal efficiency of the cycle is 50 %. The enthalpy of saturated liquid and saturated vapour at condenser pressure are 200 kJ/kg and 2600 kJ/kg, respectively. The quality of steam at the exit of the low pressure turbine is ______ % (round off to the nearest integer).",
+          "answer": "92,96",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Rankine Cycle"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "In the vicinity of the triple point, the equation of liquid-vapour boundary in the $P - T$ phase diagram for ammonia is $\\ln P = 24.38 - 3063/T$, where $P$ is pressure (in Pa) and $T$ is temperature (in K). Similarly, the solid-vapour boundary is given by $\\ln P = 27.92 - 3754/T$. The temperature at the triple point is ______ K (round off to one decimal place).",
+          "answer": "195.1,195.3",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Pure Substances"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "A cylindrical jet of water (density = 1000 $\\text{kg/m}^3$) impinges at the center of a flat, circular plate and spreads radially outwards, as shown in the figure. The plate is resting on a linear spring with a spring constant $k = 1$ kN/m. The incoming jet diameter is $D = 1$ cm.\n\nIf the spring shows a steady deflection of 1 cm upon impingement of jet, then the velocity of the incoming jet is ______ m/s (round off to one decimal place).",
+          "image": "q47.png",
+          "answer": "11.2,11.4",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Impact of Jets"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "A single jet Pelton wheel operates at 300 rpm. The mean diameter of the wheel is 2 m. Operating head and dimensions of jet are such that water comes out of the jet with a velocity of 40 m/s and flow rate of 5 $\\text{m}^3\\text{/s}$. The jet is deflected by the bucket at an angle of 165°. Neglecting all losses, the power developed by the Pelton wheel is ______ MW (round off to two decimal places).",
+          "answer": "2.50,2.80",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Hydraulic Turbines"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "An air-conditioning system provides a continuous flow of air to a room using an intake duct and an exit duct, as shown in the figure. To maintain the quality of the indoor air, the intake duct supplies a mixture of fresh air with a cold air stream. The two streams are mixed in an insulated mixing chamber located upstream of the intake duct. Cold air enters the mixing chamber at 5 °C, 105 kPa with a volume flow rate of 1.25 $\\text{m}^3\\text{/s}$ during steady state operation. Fresh air enters the mixing chamber at 34 °C and 105 kPa. The mass flow rate of the fresh air is 1.6 times of the cold air stream. Air leaves the room through the exit duct at 24 °C.\n\nAssuming the air behaves as an ideal gas with $c_p$ = 1.005 kJ/kg.K and $R$ = 0.287 kJ/kg.K, the rate of heat gain by the air from the room is ______ kW (round off to two decimal places).",
+          "image": "q49.png",
+          "answer": "4.90,5.10",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Air Conditioning"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "Two smooth identical spheres each of radius 125 mm and weight 100 N rest in a horizontal channel having vertical walls. The distance between vertical walls of the channel is 400 mm.\n\nThe reaction at the point of contact between two spheres is ______ N (round off to one decimal place).",
+          "image": "q50.png",
+          "answer": "124.0,126.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Statics"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "An overhanging beam $PQR$ is subjected to uniformly distributed load 20 kN/m as shown in the figure.\n\nThe maximum bending stress developed in the beam is ______ MPa (round off to one decimal place).",
+          "image": "q51.png",
+          "answer": "249.0,251.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Bending of Beams"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "The Whitworth quick return mechanism is shown in the figure with link lengths as follows: OP = 300 mm, OA = 150 mm, AR = 160 mm, RS = 450 mm.\n\nThe quick return ratio for the mechanism is ______ (round off to one decimal place).",
+          "image": "q52.png",
+          "answer": "1.9,2.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Mechanisms"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "A short shoe drum (radius 260 mm) brake is shown in the figure. A force of 1 kN is applied to the lever. The coefficient of friction is 0.4.\n\nThe magnitude of the torque applied by the brake is ______ N.m (round off to one decimal place).",
+          "image": "q53.png",
+          "answer": "199.0,201.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Brakes"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "A machine part in the form of cantilever beam is subjected to fluctuating load as shown in the figure. The load varies from 800 N to 1600 N. The modified endurance, yield and ultimate strengths of the material are 200 MPa, 500 MPa and 600 MPa, respectively.\n\nThe factor of safety of the beam using modified Goodman criterion is ______ (round off to one decimal place).",
+          "image": "q54.png",
+          "answer": "1.9,2.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Fatigue"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "A cantilever beam of rectangular cross-section is welded to a support by means of two fillet welds as shown in figure. A vertical load of 2 kN acts at free end of the beam.\n\nConsidering that the allowable shear stress in weld is 60 $\\text{N/mm}^2$, the minimum size (leg) of the weld required is ______ mm (round off to one decimal place).",
+          "image": "q55.png",
+          "answer": "6.4,6.9",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Welded Joints"
+        }
+      ]
+    }
+  ]
+}

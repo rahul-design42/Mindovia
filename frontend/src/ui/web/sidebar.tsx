@@ -69,7 +69,7 @@ export function Sidebar() {
     ]
     : [{ key: home, title: 'Home', icon: 'home' }];
   const learning: Line[] = [
-    { key: 'learn', title: 'Learn', icon: 'book', also: ['personal', 'joinCode', 'createInstitution'] },
+    { key: 'learn', title: 'Learn', icon: 'book', also: ['personal', 'library', 'joinCode', 'createInstitution'] },
     { key: 'myExams', title: 'My exams', icon: 'file', also: place ? [] : ['createExam', 'importPaper', 'reviewImport', 'editExam', 'editQuestion', 'publish', 'instructions', 'result', 'solutions', 'attempts', 'answerKey', 'analysis', 'submissions', 'evaluate', 'allowance'] },
     { key: 'practice', title: 'Practice', icon: 'target', also: ['session'] },
     { key: 'revision', title: 'Revision', icon: 'bookmark' },

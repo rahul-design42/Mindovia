@@ -1,0 +1,962 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ee-2015-set-2",
+  "exam": "GATE",
+  "branch": "EE",
+  "year": 2015,
+  "set": 2,
+  "title": "GATE 2015 Electrical Engineering, Set 2",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "EE2015.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "We ______ our friend’s birthday and we ______ how to make it up to him.",
+          "options": {
+            "A": "completely forgot --- don’t just know",
+            "B": "forgot completely --- don’t just know",
+            "C": "completely forgot --- just don’t know",
+            "D": "forgot completely --- just don’t know"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Word Usage"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the statement where underlined word is used correctly.",
+          "options": {
+            "A": "The industrialist had a $\\underline{\\text{personnel}}$ jet.",
+            "B": "I write my experience in my $\\underline{\\text{personnel}}$ diary.",
+            "C": "All $\\underline{\\text{personnel}}$ are being given the day off.",
+            "D": "Being religious is a $\\underline{\\text{personnel}}$ aspect."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Word Usage"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "A generic term that includes various items of clothing such as a skirt, a pair of trousers and a shirt is",
+          "options": {
+            "A": "fabric",
+            "B": "textile",
+            "C": "fibre",
+            "D": "apparel"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Based on the given statements, select the most appropriate option to solve the given question.\n\nWhat will be the total weight of 10 poles each of same weight?\n\nStatements:\n(I) One fourth of the weight of a pole is 5 Kg.\n(II) The total weight of these poles is 160 kg more than the total weight of two poles.",
+          "options": {
+            "A": "Statement I alone is not sufficient.",
+            "B": "Statement II alone is not sufficient.",
+            "C": "Either I or II alone is sufficient.",
+            "D": "Both statements I and II together are not sufficient."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Data Sufficiency"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a function $\\text{f}(x) = 1 - |x|$ on $-1 \\le x \\le 1$. The value of $x$ at which the function attains a maximum, and the maximum value of the function are:",
+          "options": {
+            "A": "$0, -1$",
+            "B": "$-1, 0$",
+            "C": "$0, 1$",
+            "D": "$-1, 2$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Functions"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Out of the following four sentences, select the most suitable sentence with respect to grammar and usage:",
+          "options": {
+            "A": "Since the report lacked needed information, it was of no use to them.",
+            "B": "The report was useless to them because there were no needed information in it.",
+            "C": "Since the report did not contain the needed information, it was not real useful to them.",
+            "D": "Since the report lacked needed information, it would not had been useful to them."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Grammar"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "In a triangle PQR, PS is the angle bisector of ∠QPR and ∠QPS = $60^\\circ$. What is the length of PS?",
+          "image": "ga-q7.png",
+          "options": {
+            "A": "$\\frac{(q+r)}{qr}$",
+            "B": "$\\frac{qr}{(q+r)}$",
+            "C": "$\\sqrt{(q^2+r^2)}$",
+            "D": "$\\frac{(q+r)^2}{qr}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Geometry"
+        },
+        {
+          "number": 8,
+          "type": "NUMERIC",
+          "text": "If p, q, r, s are distinct integers such that:\nf (p, q, r, s) = max (p, q, r, s)\ng (p, q, r, s) = min (p, q, r, s)\nh (p, q, r, s) = remainder of (p × q) / (r × s) if (p × q) > (r × s) or remainder of (r × s) / (p × q) if (r × s) > (p × q)\n\nAlso a function fgh (p, q, r, s) = f (p, q, r, s) × g (p, q, r, s) × h (p, q, r, s)\nAlso the same operations are valid with two variable functions of the form f (p, q).\nWhat is the value of fg (h (2,5,7,3), 4,6,8)?",
+          "answer": "8",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "General Aptitude",
+          "topic": "Functions"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "If the list of letters, P, R, S, T, U is an arithmetic sequence, which of the following are also in arithmetic sequence?\n\nI. 2P, 2R, 2S, 2T, 2U\nII. P−3, R−3, S−3, T−3, U−3\nIII. $\\text{P}^2, \\text{R}^2, \\text{S}^2, \\text{T}^2, \\text{U}^2$",
+          "options": {
+            "A": "I only",
+            "B": "I and II",
+            "C": "II and III",
+            "D": "I and III"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Sequences"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Four branches of a company are located at M, N, O, and P. M is north of N at a distance of 4 km; P is south of O at a distance of 2 km; N is southeast of O by 1 km. What is the distance between M and P in km?",
+          "options": {
+            "A": "5.34",
+            "B": "6.74",
+            "C": "28.5",
+            "D": "45.49"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Directions"
+        }
+      ]
+    },
+    {
+      "title": "Electrical Engineering",
+      "questions": [
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "Given $f(z) = g(z) + h(z)$, where $f, g, h$ are complex valued functions of a complex variable $z$. Which one of the following statements is TRUE?",
+          "options": {
+            "A": "If $f(z)$ is differentiable at $z_0$, then $g(z)$ and $h(z)$ are also differentiable at $z_0$.",
+            "B": "If $g(z)$ and $h(z)$ are differentiable at $z_0$, then $f(z)$ is also differentiable at $z_0$.",
+            "C": "If $f(z)$ is continuous at $z_0$, then it is differentiable at $z_0$.",
+            "D": "If $f(z)$ is differentiable at $z_0$, then so are its real and imaginary parts."
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Variables"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "We have a set of 3 linear equations in 3 unknowns. ‘$X \\equiv Y$’ means $X$ and $Y$ are equivalent statements and ‘$X \\not\\equiv Y$’ means $X$ and $Y$ are not equivalent statements.\n\nP: There is a unique solution.\nQ: The equations are linearly independent.\nR: All eigenvalues of the coefficient matrix are nonzero.\nS: The determinant of the coefficient matrix is nonzero.\n\nWhich one of the following is TRUE?",
+          "options": {
+            "A": "$P \\equiv Q \\equiv R \\equiv S$",
+            "B": "$P \\equiv R \\not\\equiv Q \\equiv S$",
+            "C": "$P \\equiv Q \\not\\equiv R \\equiv S$",
+            "D": "$P \\not\\equiv Q \\not\\equiv R \\not\\equiv S$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Linear Equations"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the following.\n\nP. Stokes’s Theorem\nQ. Gauss’s Theorem\nR. Divergence Theorem\nS. Cauchy’s Integral Theorem\n\n1. $\\oiint \\boldsymbol{D}.\\boldsymbol{ds} = Q$\n2. $\\oint f(z)dz = 0$\n3. $\\iiint (\\nabla.\\boldsymbol{A})dv = \\oiint \\boldsymbol{A}.\\boldsymbol{ds}$\n4. $\\iint (\\nabla \\times \\boldsymbol{A}).\\boldsymbol{ds} = \\oint \\boldsymbol{A}.\\boldsymbol{dl}$",
+          "options": {
+            "A": "P-2, Q-1, R-4, S-3",
+            "B": "P-4, Q-1, R-3, S-2",
+            "C": "P-4, Q-3, R-1, S-2",
+            "D": "P-3, Q-4, R-2, S-1"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "The Laplace transform of $f(t) = 2\\sqrt{t/\\pi}$ is $s^{-3/2}$. The Laplace transform of $g(t) = \\sqrt{1/\\pi t}$ is",
+          "options": {
+            "A": "$3s^{-5/2}/2$",
+            "B": "$s^{-1/2}$",
+            "C": "$s^{1/2}$",
+            "D": "$s^{3/2}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the following.\n\nInstrument Type\nP. Permanent magnet moving coil\nQ. Moving iron connected through current transformer\nR. Rectifier\nS. Electrodynamometer\n\nUsed for\n1. DC Only\n2. AC Only\n3. AC and DC",
+          "options": {
+            "A": "P-1, Q-2, R-1, S-3",
+            "B": "P-1, Q-3, R-1, S-2",
+            "C": "P-1, Q-2, R-3, S-3",
+            "D": "P-3, Q-1, R-2, S-1"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Measuring Instruments"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "A 3-phase balanced load which has a power factor of 0.707 is connected to a balanced supply. The power consumed by the load is 5 kW. The power is measured by the two-wattmeter method. The readings of the two wattmeters are",
+          "options": {
+            "A": "3.94 kW and 1.06 kW",
+            "B": "2.50 kW and 2.50 kW",
+            "C": "5.00 kW and 0.00 kW",
+            "D": "2.96 kW and 2.04 kW"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Measurement of Power"
+        },
+        {
+          "number": 17,
+          "type": "NUMERIC",
+          "text": "A capacitive voltage divider is used to measure the bus voltage $V_{bus}$ in a high-voltage 50 Hz AC system as shown in the figure. The measurement capacitors $C_1$ and $C_2$ have tolerances of $\\pm 10\\%$ on their nominal capacitance values. If the bus voltage $V_{bus}$ is 100 kV rms, the maximum rms output voltage $V_{out}$ (in kV), considering the capacitor tolerances, is ______.",
+          "image": "q17.png",
+          "answer": "11.75,12.25",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Error Analysis"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "In the following circuit, the input voltage $\\text{V}_{\\text{in}}$ is $100 \\sin(100\\pi t)$. For $100\\pi RC = 50$, the average voltage across $R$ (in Volts) under steady-state is nearest to",
+          "image": "q18.png",
+          "options": {
+            "A": "100",
+            "B": "31.8",
+            "C": "200",
+            "D": "63.6"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Electronics",
+          "topic": "Rectifiers"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "Two semi-infinite dielectric regions are separated by a plane boundary at $y = 0$. The dielectric constants of region 1 ($y < 0$) and region 2 ($y > 0$) are 2 and 5, respectively. Region 1 has uniform electric field $\\vec{E} = 3\\hat{a}_x + 4\\hat{a}_y + 2\\hat{a}_z$, where $\\hat{a}_x$, $\\hat{a}_y$, and $\\hat{a}_z$ are unit vectors along the $x$, $y$ and $z$ axes, respectively. The electric field in region 2 is",
+          "options": {
+            "A": "$3\\hat{a}_x + 1.6\\hat{a}_y + 2\\hat{a}_z$",
+            "B": "$1.2\\hat{a}_x + 4\\hat{a}_y + 2\\hat{a}_z$",
+            "C": "$1.2\\hat{a}_x + 4\\hat{a}_y + 0.8\\hat{a}_z$",
+            "D": "$3\\hat{a}_x + 10\\hat{a}_y + 0.8\\hat{a}_z$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetic Fields",
+          "topic": "Boundary Conditions"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "A circular turn of radius 1 m revolves at 60 rpm about its diameter aligned with the x-axis as shown in the figure. The value of $\\mu_0$ is $4\\pi \\times 10^{-7}$ in SI unit. If a uniform magnetic field intensity $\\vec{H} = 10^7\\ \\hat{z}$ A/m is applied, then the peak value of the induced voltage, $V_{turn}$ (in Volts), is ______.",
+          "image": "q20.png",
+          "answer": "246,250",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electromagnetic Fields",
+          "topic": "Electromagnetic Induction"
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "The operational amplifier shown in the figure is ideal. The input voltage (in Volt) is $V_i = 2\\sin(2\\pi \\times 2000\\text{t})$. The amplitude of the output voltage $V_o$ (in Volt) is ______.",
+          "image": "q21.png",
+          "answer": "1.1,1.4",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "In the following circuit, the transistor is in active mode and $V_C = 2$ V. To get $V_C = 4$ V, we replace $R_C$ with $R_C'$. Then the ratio $R_C'/R_C$ is ______.",
+          "image": "q22.png",
+          "answer": "0.74,0.76",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Analog and Digital Electronics",
+          "topic": "BJT Biasing"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following Sum of Products expression, $F$.\n\n$$F = ABC + \\bar{A}\\bar{B}C + A\\bar{B}C + \\bar{A}BC + \\bar{A}\\bar{B}\\bar{C}$$\n\nThe equivalent Product of Sums expression is",
+          "options": {
+            "A": "$F = (A+\\bar{B}+C)(\\bar{A}+B+C)(\\bar{A}+\\bar{B}+C)$",
+            "B": "$F = (A+\\bar{B}+\\bar{C})(A+B+C)(\\bar{A}+\\bar{B}+\\bar{C})$",
+            "C": "$F = (\\bar{A}+B+\\bar{C})(A+\\bar{B}+\\bar{C})(A+B+C)$",
+            "D": "$F = (\\bar{A}+\\bar{B}+C)(A+B+\\bar{C})(A+B+C)$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Boolean Algebra"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "The filters F1 and F2 having characteristics as shown in Figures (a) and (b) are connected as shown in Figure (c).\n\nThe cut-off frequencies of F1 and F2 are $f_1$ and $f_2$ respectively. If $f_1 < f_2$, the resultant circuit exhibits the characteristic of a",
+          "image": "q24.png",
+          "options": {
+            "A": "Band-pass filter",
+            "B": "Band-stop filter",
+            "C": "All pass filter",
+            "D": "High-Q filter"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Active Filters"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "When a bipolar junction transistor is operating in the saturation mode, which one of the following statements is TRUE about the state of its collector-base (CB) and the base-emitter (BE) junctions?",
+          "options": {
+            "A": "The CB junction is forward biased and the BE junction is reverse biased.",
+            "B": "The CB junction is reverse biased and the BE junction is forward biased.",
+            "C": "Both the CB and BE junctions are forward biased.",
+            "D": "Both the CB and BE junctions are reverse biased."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Bipolar Junction Transistors"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "The synchronous generator shown in the figure is supplying active power to an infinite bus via two short, lossless transmission lines, and is initially in steady state. The mechanical power input to the generator and the voltage magnitude E are constant. If one line is tripped at time $t_1$ by opening the circuit breakers at the two ends (although there is no fault), then it is seen that the generator undergoes a stable transient. Which one of the following waveforms of the rotor angle $\\delta$ shows the transient correctly?",
+          "image": "q26.png",
+          "optionImages": {
+            "A": "q26-a.png",
+            "B": "q26-b.png",
+            "C": "q26-c.png",
+            "D": "q26-d.png"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Systems",
+          "topic": "Power System Stability"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "A 3-bus power system network consists of 3 transmission lines. The bus admittance matrix of the uncompensated system is\n\n$$\\begin{bmatrix} -j6 & j3 & j4 \\\\ j3 & -j7 & j5 \\\\ j4 & j5 & -j8 \\end{bmatrix} \\text{pu.}$$\n\nIf the shunt capacitance of all transmission lines is 50% compensated, the imaginary part of the $3^{\\text{rd}}$ row $3^{\\text{rd}}$ column element (in pu) of the bus admittance matrix after compensation is",
+          "options": {
+            "A": "$-j7.0$",
+            "B": "$-j8.5$",
+            "C": "$-j7.5$",
+            "D": "$-j9.0$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Systems",
+          "topic": "Bus Admittance Matrix"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "A series RL circuit is excited at $t = 0$ by closing a switch as shown in the figure. Assuming zero initial conditions, the value of $\\frac{d^2i}{dt^2}$ at $\\text{t} = 0^+$ is",
+          "image": "q28.png",
+          "options": {
+            "A": "$\\frac{V}{L}$",
+            "B": "$\\frac{-V}{R}$",
+            "C": "$0$",
+            "D": "$\\frac{-RV}{L^2}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "Transient Analysis"
+        },
+        {
+          "number": 29,
+          "type": "NUMERIC",
+          "text": "The current $i$ (in Ampere) in the 2 Ω resistor of the given network is ______.",
+          "image": "q29.png",
+          "answer": "0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Bridge Circuits"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "Find the transformer ratios $a$ and $b$ such that the impedance ($Z_{in}$) is resistive and equals 2.5 Ω when the network is excited with a sine wave voltage of angular frequency of 5000 rad/s.",
+          "image": "q30.png",
+          "options": {
+            "A": "$a = 0.5$, $b = 2.0$",
+            "B": "$a = 2.0$, $b = 0.5$",
+            "C": "$a = 1.0$, $b = 1.0$",
+            "D": "$a = 4.0$, $b = 0.5$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "Ideal Transformers"
+        },
+        {
+          "number": 31,
+          "type": "NUMERIC",
+          "text": "A shunt-connected DC motor operates at its rated terminal voltage. Its no-load speed is 200 radian/second. At its rated torque of 500 Nm, its speed is 180 radian/second. The motor is used to directly drive a load whose load torque $T_L$ depends on its rotational speed $\\omega_r$ (in radian/second), such that $T_L = 2.78 \\times \\omega_r$. Neglecting rotational losses, the steady-state speed (in radian/second) of the motor, when it drives this load, is ______.",
+          "answer": "177,183",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "DC Motors"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "The figure shows the per-phase equivalent circuit of a two-pole three-phase induction motor operating at 50 Hz. The “air-gap” voltage, $V_g$ across the magnetizing inductance, is 210 V rms, and the slip, $s$, is 0.05. The torque (in Nm) produced by the motor is ______.",
+          "image": "q32.png",
+          "answer": "400,403",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Induction Motors"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "A 4-pole, separately excited, wave wound DC machine with negligible armature resistance is rated for 230 V and 5 kW at a speed of 1200 rpm. If the same armature coils are reconnected to form a lap winding, what is the rated voltage (in volts) and power (in kW) respectively at 1200 rpm of the reconnected machine if the field circuit is left unchanged ?",
+          "options": {
+            "A": "230 and 5",
+            "B": "115 and 5",
+            "C": "115 and 2.5",
+            "D": "230 and 2.5"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical Machines",
+          "topic": "DC Machines"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "An open loop control system results in a response of $e^{-2t}(\\sin 5t + \\cos 5t)$ for a unit impulse input. The DC gain of the control system is ______.",
+          "answer": "0.23,0.25",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Transfer Function"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "Nyquist plots of two functions $G_1(s)$ and $G_2(s)$ are shown in figure.\n\nNyquist plot of the product of $G_1(s)$ and $G_2(s)$ is",
+          "image": "q35.png",
+          "optionImages": {
+            "A": "q35-a.png",
+            "B": "q35-b.png",
+            "C": "q35-c.png",
+            "D": "q35-d.png"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Nyquist Plot"
+        },
+        {
+          "number": 36,
+          "type": "NUMERIC",
+          "text": "The volume enclosed by the surface $f(x, y) = e^x$ over the triangle bounded by the lines $x = y$; $x = 0$; $y = 1$ in the $xy$ plane is ______.",
+          "answer": "0.70,0.76",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Multiple Integrals"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "Two coins R and S are tossed. The 4 joint events $H_RH_S, T_RT_S, H_RT_S, T_RH_S$ have probabilities 0.28, 0.18, 0.30, 0.24, respectively, where $H$ represents head and $T$ represents tail. Which one of the following is TRUE?",
+          "options": {
+            "A": "The coin tosses are independent.",
+            "B": "R is fair, S is not.",
+            "C": "S is fair, R is not.",
+            "D": "The coin tosses are dependent."
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 38,
+          "type": "NUMERIC",
+          "text": "A differential equation $\\frac{di}{dt} - 0.2i = 0$ is applicable over $-10 < t < 10$. If $i(4) = 10$, then $i(-5)$ is ______.",
+          "answer": "1.6,1.7",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a signal defined by\n\n$$x(t) = \\begin{cases} e^{j10t} & \\text{for } |\\text{t}| \\le 1 \\\\ 0 & \\text{for } |\\text{t}| > 1 \\end{cases}$$\n\nIts Fourier Transform is",
+          "options": {
+            "A": "$\\frac{2\\sin(\\omega-10)}{\\omega-10}$",
+            "B": "$2e^{j10}\\frac{\\sin(\\omega-10)}{\\omega-10}$",
+            "C": "$\\frac{2\\sin\\omega}{\\omega-10}$",
+            "D": "$e^{j10\\omega}\\frac{2\\sin\\omega}{\\omega}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "Fourier Transform"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "The coils of a wattmeter have resistances 0.01 Ω and 1000 Ω; their inductances may be neglected. The wattmeter is connected as shown in the figure, to measure the power consumed by a load, which draws 25 A at power factor 0.8. The voltage across the load terminals is 30 V. The percentage error on the wattmeter reading is ______.",
+          "image": "q40.png",
+          "answer": "0.14,0.16",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Measurement of Power"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "A buck converter feeding a variable resistive load is shown in the figure. The switching frequency of the switch S is 100 kHz and the duty ratio is 0.6. The output voltage $V_O$ is 36 V. Assume that all the components are ideal, and that the output voltage is ripple-free. The value of R (in Ohm) that will make the inductor current ($\\text{i}_\\text{L}$) just continuous is ______.",
+          "image": "q41.png",
+          "answer": "2480,2520",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "DC-DC Converters"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "For the switching converter shown in the following figure, assume steady-state operation. Also assume that the components are ideal, the inductor current is always positive and continuous and switching period is $\\text{T}_\\text{s}$. If the voltage $\\text{V}_\\text{L}$ is as shown, the duty cycle of the switch S is ______.",
+          "image": "q42.png",
+          "answer": "0.75",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "DC-DC Converters"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "In the given rectifier, the delay angle of the thyristor $\\text{T}_1$ measured from the positive going zero crossing of $\\text{V}_\\text{s}$ is $30^\\circ$. If the input voltage $\\text{V}_\\text{s}$ is $100\\sin(100\\pi t)$ V, the average voltage across R (in Volt) under steady-state is ______.",
+          "image": "q43.png",
+          "answer": "61,62",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Rectifiers"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "For linear time invariant systems, that are Bounded Input Bounded Output stable, which one of the following statements is TRUE?",
+          "options": {
+            "A": "The impulse response will be integrable, but may not be absolutely integrable.",
+            "B": "The unit impulse response will have finite support.",
+            "C": "The unit step response will be absolutely integrable.",
+            "D": "The unit step response will be bounded."
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "Stability of LTI Systems"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "The $z$-Transform of a sequence $x[n]$ is given as $X(z) = 2z + 4 - 4/z + 3/z^2$. If $y[n]$ is the first difference of $x[n]$, then $Y(z)$ is given by",
+          "options": {
+            "A": "$2z + 2 - 8/z + 7/z^2 - 3/z^3$",
+            "B": "$-2z + 2 - 6/z + 1/z^2 - 3/z^3$",
+            "C": "$-2z - 2 + 8/z - 7/z^2 + 3/z^3$",
+            "D": "$4z - 2 - 8/z - 1/z^2 + 3/z^3$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "Z-Transform"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "Two semi-infinite conducting sheets are placed at right angles to each other as shown in the figure. A point charge of $+Q$ is placed at a distance of $d$ from both sheets. The net force on the charge is $\\frac{Q^2}{4\\pi\\epsilon_0}\\frac{K}{d^2}$, where $K$ is given by",
+          "image": "q46.png",
+          "options": {
+            "A": "$0$",
+            "B": "$-\\frac{1}{4}\\hat{i} - \\frac{1}{4}\\hat{j}$",
+            "C": "$-\\frac{1}{8}\\hat{i} - \\frac{1}{8}\\hat{j}$",
+            "D": "$\\frac{1-2\\sqrt{2}}{8\\sqrt{2}}\\hat{i} + \\frac{1-2\\sqrt{2}}{8\\sqrt{2}}\\hat{j}$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetic Fields",
+          "topic": "Method of Images"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "In the following sequential circuit, the initial state (before the first clock pulse) of the circuit is $Q_1Q_o = 00$. The state $(Q_1Q_o)$, immediately after the $333^{\\text{rd}}$ clock pulse is",
+          "image": "q47.png",
+          "options": {
+            "A": "00",
+            "B": "01",
+            "C": "10",
+            "D": "11"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Counters"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "A Boolean function $f(A,B,C,D) = \\prod(1,5,12,15)$ is to be implemented using an $8 \\times 1$ multiplexer (A is MSB). The inputs ABC are connected to the select inputs $\\text{S}_2\\ \\text{S}_1\\ \\text{S}_0$ of the multiplexer respectively.\n\nWhich one of the following options gives the correct inputs to pins 0,1,2,3,4,5,6,7 in order?",
+          "image": "q48.png",
+          "options": {
+            "A": "$D, 0, D, 0, 0, 0, \\bar{D}, D$",
+            "B": "$\\bar{D}, 1, \\bar{D}, 1, 1, 1, D, \\bar{D}$",
+            "C": "$D, 1, D, 1, 1, 1, \\bar{D}, D$",
+            "D": "$\\bar{D}, 0, \\bar{D}, 0, 0, 0, D, \\bar{D}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Multiplexers"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "The saturation voltage of the ideal op-amp shown below is $\\pm 10$ V. The output voltage $v_0$ of the following circuit in the steady-state is",
+          "image": "q49.png",
+          "options": {
+            "A": "square wave of period 0.55 ms.",
+            "B": "triangular wave of period 0.55 ms.",
+            "C": "square wave of period 0.25 ms.",
+            "D": "triangular wave of period 0.25 ms."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Oscillators"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "The incremental costs (in Rupees/MWh) of operating two generating units are functions of their respective powers $P_1$ and $P_2$ in MW, and are given by\n\n$$\\frac{dC_1}{dP_1} = 0.2P_1 + 50$$\n\n$$\\frac{dC_2}{dP_2} = 0.24P_2 + 40$$\n\nwhere\n\n$$20\\text{ MW} \\le P_1 \\le 150\\text{ MW}$$\n\n$$20\\text{ MW} \\le P_2 \\le 150\\text{ MW.}$$\n\nFor a certain load demand, $P_1$ and $P_2$ have been chosen such that $dC_1/dP_1 = 76$ Rs/MWh and $dC_2/dP_2 = 68.8$ Rs/MWh. If the generations are rescheduled to minimize the total cost, then $P_2$ is ______.",
+          "answer": "135,137",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Economic Dispatch"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "A composite conductor consists of three conductors of radius R each. The conductors are arranged as shown below. The geometric mean radius (GMR) (in cm) of the composite conductor is $kR$. The value of $k$ is ______.",
+          "image": "q51.png",
+          "answer": "1.85,1.95",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Transmission Line Parameters"
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "A 3-phase transformer rated for 33 kV/11 kV is connected in delta/star as shown in figure. The current transformers (CTs) on low and high voltage sides have a ratio of 500/5. Find the currents $i_1$ and $i_2$, if the fault current is 300 A as shown in figure.",
+          "image": "q52.png",
+          "options": {
+            "A": "$i_1 = 1/\\sqrt{3}\\ A, i_2 = 0\\ A$",
+            "B": "$i_1 = 0\\ A, i_2 = 0\\ A$",
+            "C": "$i_1 = 0\\ A, i_2 = 1/\\sqrt{3}\\ A$",
+            "D": "$i_1 = 1/\\sqrt{3}\\ A, i_2 = 1/\\sqrt{3}\\ A$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Systems",
+          "topic": "Differential Protection"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "A balanced (positive sequence) three-phase AC voltage source is connected to a balanced, star connected load through a star-delta transformer as shown in the figure. The line-to-line voltage rating is 230 V on the star side, and 115 V on the delta side. If the magnetizing current is neglected and $\\overline{I_s} = 100\\angle 0^\\circ$ A, then what is the value of $\\overline{I_p}$ in Ampere?",
+          "image": "q53.png",
+          "options": {
+            "A": "$50\\angle 30^\\circ$",
+            "B": "$50\\angle -30^\\circ$",
+            "C": "$50\\sqrt{3}\\angle 30^\\circ$",
+            "D": "$200\\angle 30^\\circ$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical Machines",
+          "topic": "Three-Phase Transformers"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "In the given network $V_1 = 100\\angle 0^\\circ$ V, $V_2 = 100\\angle -120^\\circ$ V, $V_3 = 100\\angle +120^\\circ$ V. The phasor current $i$ (in Ampere) is",
+          "image": "q54.png",
+          "options": {
+            "A": "$173.2\\angle -60^\\circ$",
+            "B": "$173.2\\angle 120^\\circ$",
+            "C": "$100.0\\angle -60^\\circ$",
+            "D": "$100.0\\angle 120^\\circ$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electric Circuits",
+          "topic": "AC Circuits"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "A symmetrical square wave of 50% duty cycle has amplitude of $\\pm 15$ V and time period of $0.4\\pi$ ms. This square wave is applied across a series RLC circuit with $R = 5\\ \\Omega$, $L = 10$ mH, and $C = 4$ μF. The amplitude of the 5000 rad/s component of the capacitor voltage (in Volt) is ______.",
+          "image": "q55.png",
+          "answer": "190,192",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Resonance"
+        },
+        {
+          "number": 56,
+          "type": "NUMERIC",
+          "text": "Two identical coils each having inductance $L$ are placed together on the same core. If an overall inductance of $\\alpha L$ is obtained by interconnecting these two coils, the minimum value of $\\alpha$ is ______.",
+          "answer": "0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Coupled Coils"
+        },
+        {
+          "number": 57,
+          "type": "SINGLE_CORRECT",
+          "text": "A three-winding transformer is connected to an AC voltage source as shown in the figure. The number of turns are as follows: $N_1 = 100$, $N_2 = 50$, $N_3 = 50$. If the magnetizing current is neglected, and the currents in two windings are $\\overline{I_2} = 2\\angle 30^\\circ$ A and $\\overline{I_3} = 2\\angle 150^\\circ$ A, then what is the value of the current $\\overline{I_1}$ in Ampere?",
+          "image": "q57.png",
+          "options": {
+            "A": "$1\\angle 90^\\circ$",
+            "B": "$1\\angle 270^\\circ$",
+            "C": "$4\\angle 90^\\circ$",
+            "D": "$4\\angle 270^\\circ$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical Machines",
+          "topic": "Transformers"
+        },
+        {
+          "number": 58,
+          "type": "NUMERIC",
+          "text": "With an armature voltage of 100 V and rated field winding voltage, the speed of a separately excited DC motor driving a fan is 1000 rpm, and its armature current is 10 A. The armature resistance is 1 Ω. The load torque of the fan load is proportional to the square of the rotor speed. Neglecting rotational losses, the value of the armature voltage (in Volt) which will reduce the rotor speed to 500 rpm is ______.",
+          "answer": "47.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "DC Motors"
+        },
+        {
+          "number": 59,
+          "type": "NUMERIC",
+          "text": "A three-phase, 11 kV, 50 Hz, 2 pole, star connected, cylindrical rotor synchronous motor is connected to an 11 kV, 50 Hz source. Its synchronous reactance is 50 Ω per phase, and its stator resistance is negligible. The motor has a constant field excitation. At a particular load torque, its stator current is 100 A at unity power factor. If the load torque is increased so that the stator current is 120 A, then the load angle (in degrees) at this load is ______.",
+          "answer": "-48,-46",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Synchronous Motors"
+        },
+        {
+          "number": 60,
+          "type": "NUMERIC",
+          "text": "A 220 V, 3-phase, 4-pole, 50 Hz inductor motor of wound rotor type is supplied at rated voltage and frequency. The stator resistance, magnetizing reactance, and core loss are negligible. The maximum torque produced by the rotor is 225 % of full load torque and it occurs at 15% slip. The actual rotor resistance is 0.03 Ω/phase. The value of external resistance (in Ohm) which must be inserted in a rotor phase if the maximum torque is to occur at start is ______.",
+          "answer": "0.16,0.18",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Induction Motors",
+          "note": "“inductor motor” is printed so; induction motor is meant."
+        },
+        {
+          "number": 61,
+          "type": "NUMERIC",
+          "text": "Two three-phase transformers are realized using single-phase transformers as shown in the figure.\n\nThe phase difference (in degree) between voltages $\\text{V}_1$ and $\\text{V}_2$ is ______.",
+          "image": "q61.png",
+          "answer": "30",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Three-Phase Transformers"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "The following discrete-time equations result from the numerical integration of the differential equations of an un-damped simple harmonic oscillator with state variables $x$ and $y$. The integration time step is $h$.\n\n$$\\frac{x_{k+1} - x_k}{h} = y_k$$\n\n$$\\frac{y_{k+1} - y_k}{h} = -x_k$$\n\nFor this discrete-time system, which one of the following statements is TRUE?",
+          "options": {
+            "A": "The system is not stable for $h > 0$",
+            "B": "The system is stable for $h > \\frac{1}{\\pi}$",
+            "C": "The system is stable for $0 < h < \\frac{1}{2\\pi}$",
+            "D": "The system is stable for $\\frac{1}{2\\pi} < h < \\frac{1}{\\pi}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Discrete-Time Systems"
+        },
+        {
+          "number": 63,
+          "type": "SINGLE_CORRECT",
+          "text": "The unit step response of a system with the transfer function $G(s) = \\frac{1-2s}{1+s}$ is given by which one of the following waveforms?",
+          "optionImages": {
+            "A": "q63-a.png",
+            "B": "q63-b.png",
+            "C": "q63-c.png",
+            "D": "q63-d.png"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Time Response"
+        },
+        {
+          "number": 64,
+          "type": "SINGLE_CORRECT",
+          "text": "An open loop transfer function G(s) of a system is\n\n$$G(s) = \\frac{K}{s(s+1)(s+2)}$$\n\nFor a unity feedback system, the breakaway point of the root loci on the real axis occurs at,",
+          "options": {
+            "A": "$-0.42$",
+            "B": "$-1.58$",
+            "C": "$-0.42$ and $-1.58$",
+            "D": "none of the above"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Root Locus"
+        },
+        {
+          "number": 65,
+          "type": "SINGLE_CORRECT",
+          "text": "For the system governed by the set of equations:\n\n$$dx_1/\\text{dt} = 2x_1 + x_2 + \\text{u}$$\n\n$$dx_2/\\text{dt} = -2x_1 + \\text{u}$$\n\n$$\\text{y} = 3x_1$$\n\nthe transfer function Y(s)/U(s) is given by",
+          "options": {
+            "A": "$3(\\text{s}+1)/(\\text{s}^2 - 2\\text{s} + 2)$",
+            "B": "$3(2\\text{s}+1)/(\\text{s}^2 - 2\\text{s} + 1)$",
+            "C": "$(\\text{s}+1)/(\\text{s}^2 - 2\\text{s} + 1)$",
+            "D": "$3(2\\text{s}+1)/(\\text{s}^2 - 2\\text{s} + 2)$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "State Space Analysis"
+        }
+      ]
+    }
+  ]
+}

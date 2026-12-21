@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "1.0",
+  "id": "upsc-mains-essay-2026",
+  "exam": "UPSC",
+  "branch": "MAINS-ESSAY",
+  "year": 2026,
+  "set": null,
+  "title": "UPSC Civil Services Main Examination 2026, Essay",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 250,
+  "totalQuestions": 8,
+  "source": {
+    "site": "https://www.upsc.gov.in/exam-documents/question-papers/",
+    "file": "QP-CSM-26-010926-ESSAY-1.pdf",
+    "answerKey": "none"
+  },
+  "sections": [
+    {
+      "title": "Section A",
+      "instruction": "Write two essays, choosing one topic from each of the following Sections A and B, in about 1000 – 1200 words each. Word limit, as specified, should be adhered to.",
+      "attempt": 1,
+      "questions": [
+        {
+          "number": 1,
+          "type": "DESCRIPTIVE",
+          "text": "Oxymorons reflect the ironies of life.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Philosophy of life"
+        },
+        {
+          "number": 2,
+          "type": "DESCRIPTIVE",
+          "text": "A grateful mind is very beautiful.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Gratitude"
+        },
+        {
+          "number": 3,
+          "type": "DESCRIPTIVE",
+          "text": "A thorn is a changed bud.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Change and adversity"
+        },
+        {
+          "number": 4,
+          "type": "DESCRIPTIVE",
+          "text": "When two elephants fight, it is the grass that gets trampled.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Conflict and its victims"
+        }
+      ]
+    },
+    {
+      "title": "Section B",
+      "instruction": "Write two essays, choosing one topic from each of the following Sections A and B, in about 1000 – 1200 words each. Word limit, as specified, should be adhered to.",
+      "attempt": 1,
+      "questions": [
+        {
+          "number": 5,
+          "type": "DESCRIPTIVE",
+          "text": "Nature is the symbol of the spirit.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Nature and spirit"
+        },
+        {
+          "number": 6,
+          "type": "DESCRIPTIVE",
+          "text": "A well-educated mind will always have more questions than answers.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Education"
+        },
+        {
+          "number": 7,
+          "type": "DESCRIPTIVE",
+          "text": "Shelving hard decisions is the least ethical course.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Ethics and decisions"
+        },
+        {
+          "number": 8,
+          "type": "DESCRIPTIVE",
+          "text": "A good leader is one who follows the followers.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Leadership"
+        }
+      ]
+    }
+  ]
+}

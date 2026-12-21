@@ -1,0 +1,939 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-me-2016-set-3",
+  "exam": "GATE",
+  "branch": "ME",
+  "year": 2016,
+  "set": 3,
+  "title": "GATE 2016 Mechanical Engineering, Set 3",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "ME2016.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Based on the given statements, select the appropriate option with respect to grammar and usage.\n\nStatements\n(i) The height of Mr. X is 6 feet.\n(ii) The height of Mr. Y is 5 feet.",
+          "options": {
+            "A": "Mr. X is longer than Mr. Y.",
+            "B": "Mr. X is more elongated than Mr. Y.",
+            "C": "Mr. X is taller than Mr. Y.",
+            "D": "Mr. X is lengthier than Mr. Y."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Grammar"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The students ______ the teacher on teachers’ day for twenty years of dedicated teaching.",
+          "options": {
+            "A": "facilitated",
+            "B": "felicitated",
+            "C": "fantasized",
+            "D": "facillitated"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "After India’s cricket world cup victory in 1985, Shrotria who was playing both tennis and cricket till then, decided to concentrate only on cricket. And the $\\underline{\\text{rest is history}}$.\n\nWhat does the underlined phrase mean in this context?",
+          "options": {
+            "A": "history will rest in peace",
+            "B": "rest is recorded in history books",
+            "C": "rest is well known",
+            "D": "rest is archaic"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Idioms and Phrases"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Given $(9 \\text{ inches})^{1/2} = (0.25 \\text{ yards})^{1/2}$, which one of the following statements is TRUE?",
+          "options": {
+            "A": "3 inches = 0.5 yards",
+            "B": "9 inches = 1.5 yards",
+            "C": "9 inches = 0.25 yards",
+            "D": "81 inches = 0.0625 yards"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Units"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "S, M, E and F are working in shifts in a team to finish a project. M works with twice the efficiency of others but for half as many days as E worked. S and M have 6 hour shifts in a day, whereas E and F have 12 hours shifts. What is the ratio of contribution of M to contribution of E in the project?",
+          "options": {
+            "A": "1:1",
+            "B": "1:2",
+            "C": "1:4",
+            "D": "2:1"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Time and Work"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "The Venn diagram shows the preference of the student population for leisure activities.\n\nFrom the data given, the number of students who like to read books or play sports is ______.",
+          "image": "ga-q6.png",
+          "options": {
+            "A": "44",
+            "B": "51",
+            "C": "79",
+            "D": "108"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Venn Diagrams"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Social science disciplines were in existence in an amorphous form until the colonial period when they were institutionalized. In varying degrees, they were intended to further the colonial interest. In the time of globalization and the economic rise of postcolonial countries like India, conventional ways of knowledge production have become obsolete.\n\nWhich of the following can be logically inferred from the above statements?\n\n(i) Social science disciplines have become obsolete.\n(ii) Social science disciplines had a pre-colonial origin.\n(iii) Social science disciplines always promote colonialism.\n(iv) Social science must maintain disciplinary boundaries.",
+          "options": {
+            "A": "(ii) only",
+            "B": "(i) and (iii) only",
+            "C": "(ii) and (iv) only",
+            "D": "(iii) and (iv) only"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Two and a quarter hours back, when seen in a mirror, the reflection of a wall clock without number markings seemed to show 1:30. What is the actual current time shown by the clock?",
+          "options": {
+            "A": "8:15",
+            "B": "11:15",
+            "C": "12:15",
+            "D": "12:45"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Clocks"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "M and N start from the same location. M travels 10 km East and then 10 km North-East. N travels 5 km South and then 4 km South-East. What is the shortest distance (in km) between M and N at the end of their travel?",
+          "options": {
+            "A": "18.60",
+            "B": "22.50",
+            "C": "20.61",
+            "D": "25.00"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Directions"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "A wire of length 340 mm is to be cut into two parts. One of the parts is to be made into a square and the other into a rectangle where sides are in the ratio of 1:2. What is the length of the side of the square (in mm) such that the combined area of the square and the rectangle is a MINIMUM?",
+          "options": {
+            "A": "30",
+            "B": "40",
+            "C": "120",
+            "D": "180"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Mensuration"
+        }
+      ]
+    },
+    {
+      "title": "Mechanical Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "A real square matrix $A$ is called skew-symmetric if",
+          "options": {
+            "A": "$A^{\\text{T}} = A$",
+            "B": "$A^{\\text{T}} = A^{-1}$",
+            "C": "$A^{\\text{T}} = -A$",
+            "D": "$A^{\\text{T}} = A + A^{-1}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrices",
+          "note": "The page image does not show some characters (the minus sign before A in option C); they were taken from the text layer of the same PDF."
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "$\\underset{x \\to 0}{\\text{Lt}} \\frac{\\log_{\\text{e}}(1+4x)}{\\text{e}^{3x} - 1}$ is equal to",
+          "options": {
+            "A": "0",
+            "B": "$\\frac{1}{12}$",
+            "C": "$\\frac{4}{3}$",
+            "D": "1"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Limits"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Solutions of Laplace’s equation having continuous second-order partial derivatives are called",
+          "options": {
+            "A": "biharmonic functions",
+            "B": "harmonic functions",
+            "C": "conjugate harmonic functions",
+            "D": "error functions"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Partial Differential Equations"
+        },
+        {
+          "number": 4,
+          "type": "NUMERIC",
+          "text": "The area (in percentage) under standard normal distribution curve of random variable Z within limits from $-3$ to $+3$ is ______",
+          "answer": "99.6,99.8",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability Distributions"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "The root of the function $f(x) = x^3 + x - 1$ obtained after first iteration on application of Newton-Raphson scheme using an initial guess of $x_0 = 1$ is",
+          "options": {
+            "A": "0.682",
+            "B": "0.686",
+            "C": "0.750",
+            "D": "1.000"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Newton-Raphson Method",
+          "note": "The page image does not show some characters (the minus sign before 1 in f(x)); they were taken from the text layer of the same PDF."
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "A force $F$ is acting on a bent bar which is clamped at one end as shown in the figure.\n\nThe CORRECT free body diagram is",
+          "image": "q6.png",
+          "optionImages": {
+            "A": "q6-a.png",
+            "B": "q6-b.png",
+            "C": "q6-c.png",
+            "D": "q6-d.png"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mechanics",
+          "topic": "Free Body Diagrams"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "The cross-sections of two solid bars made of the same material are shown in the figure. The square cross-section has flexural (bending) rigidity $I_1$, while the circular cross-section has flexural rigidity $I_2$. Both sections have the same cross-sectional area. The ratio $I_1/I_2$ is",
+          "image": "q7.png",
+          "options": {
+            "A": "$1/\\pi$",
+            "B": "$2/\\pi$",
+            "C": "$\\pi/3$",
+            "D": "$\\pi/6$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Mechanics of Materials",
+          "topic": "Area Moment of Inertia"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "The state of stress at a point on an element is shown in figure (a). The same state of stress is shown in another coordinate system in figure (b).\n\nThe components $(\\tau_{\\text{xx}}, \\tau_{\\text{yy}}, \\tau_{\\text{xy}})$ are given by",
+          "image": "q8.png",
+          "options": {
+            "A": "$(p/\\sqrt{2}, -p/\\sqrt{2}, 0)$",
+            "B": "$(0, 0, p)$",
+            "C": "$(p, -p, p/\\sqrt{2})$",
+            "D": "$(0, 0, p/\\sqrt{2})$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Mechanics of Materials",
+          "topic": "Stress Transformation",
+          "note": "The page image does not show some characters (every τ in the text); they were taken from the text layer of the same PDF."
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "A rigid link $PQ$ is undergoing plane motion as shown in the figure ($V_P$ and $V_Q$ are non-zero). $V_{QP}$ is the relative velocity of point $Q$ with respect to point $P$.\n\nWhich one of the following is TRUE?",
+          "image": "q9.png",
+          "options": {
+            "A": "$V_{QP}$ has components along and perpendicular to $PQ$",
+            "B": "$V_{QP}$ has only one component directed from $P$ to $Q$",
+            "C": "$V_{QP}$ has only one component directed from $Q$ to $P$",
+            "D": "$V_{QP}$ has only one component perpendicular to $PQ$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Velocity Analysis",
+          "note": "The figure partly covers the word \"TRUE?\" on the page; it was confirmed from the text layer of the PDF."
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "The number of degrees of freedom in a planar mechanism having $n$ links and $j$ simple hinge joints is",
+          "options": {
+            "A": "$3(n - 3) - 2j$",
+            "B": "$3(n - 1) - 2j$",
+            "C": "$3n - 2j$",
+            "D": "$2j - 3n + 4$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Degrees of Freedom"
+        },
+        {
+          "number": 11,
+          "type": "NUMERIC",
+          "text": "The static deflection of a spring under gravity, when a mass of 1 kg is suspended from it, is 1 mm. Assume the acceleration due to gravity $g = 10$ $\\text{m/s}^2$. The natural frequency of this spring-mass system (in rad/s) is ______",
+          "answer": "99,101",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Free Vibration"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the bearings given below SHOULD NOT be subjected to a thrust load?",
+          "options": {
+            "A": "Deep groove ball bearing",
+            "B": "Angular contact ball bearing",
+            "C": "Cylindrical (straight) roller bearing",
+            "D": "Single row tapered roller bearing"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Machine Design",
+          "topic": "Bearings"
+        },
+        {
+          "number": 13,
+          "type": "NUMERIC",
+          "text": "A channel of width 450 mm branches into two sub-channels having width 300 mm and 200 mm as shown in figure. If the volumetric flow rate (taking unit depth) of an incompressible flow through the main channel is 0.9 $\\text{m}^3\\text{/s}$ and the velocity in the sub-channel of width 200 mm is 3 m/s, the velocity in the sub-channel of width 300 mm is ______ m/s.\n\nAssume both inlet and outlet to be at the same elevation.",
+          "image": "q13.png",
+          "answer": "0.99,1.01",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Continuity Equation"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "For a certain two-dimensional incompressible flow, velocity field is given by $2xy\\,\\hat{\\imath} - y^2\\hat{\\jmath}$. The streamlines for this flow are given by the family of curves",
+          "options": {
+            "A": "$x^2y^2 = \\text{constant}$",
+            "B": "$xy^2 = \\text{constant}$",
+            "C": "$2xy - y^2 = \\text{constant}$",
+            "D": "$xy = \\text{constant}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Fluid Kinematics"
+        },
+        {
+          "number": 15,
+          "type": "NUMERIC",
+          "text": "Steady one-dimensional heat conduction takes place across the faces 1 and 3 of a composite slab consisting of slabs A and B in perfect contact as shown in the figure, where $\\text{k}_A, \\text{k}_B$ denote the respective thermal conductivities. Using the data as given in the figure, the interface temperature $\\text{T}_2$ (in °C) is ______",
+          "image": "q15.png",
+          "answer": "67,68",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Conduction"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "Grashof number signifies the ratio of",
+          "options": {
+            "A": "inertia force to viscous force",
+            "B": "buoyancy force to viscous force",
+            "C": "buoyancy force to inertia force",
+            "D": "inertia force to surface tension force"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Heat Transfer",
+          "topic": "Free Convection"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "The INCORRECT statement about the characteristics of critical point of a pure substance is that",
+          "options": {
+            "A": "there is no constant temperature vaporization process",
+            "B": "it has point of inflection with zero slope",
+            "C": "the ice directly converts from solid phase to vapor phase",
+            "D": "saturated liquid and saturated vapor states are identical"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Pure Substances"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "For a heat exchanger, $\\Delta T_{max}$ is the maximum temperature difference and $\\Delta T_{min}$ is the minimum temperature difference between the two fluids. $LMTD$ is the log mean temperature difference. $C_{min}$ and $C_{max}$ are the minimum and the maximum heat capacity rates. The maximum possible heat transfer ($Q_{max}$) between the two fluids is",
+          "options": {
+            "A": "$C_{min}\\, LMTD$",
+            "B": "$C_{min}\\, \\Delta T_{max}$",
+            "C": "$C_{max}\\, \\Delta T_{max}$",
+            "D": "$C_{max}\\, \\Delta T_{min}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Heat Transfer",
+          "topic": "Heat Exchangers"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "The blade and fluid velocities for an axial turbine are as shown in the figure.\n\nThe magnitude of absolute velocity at entry is 300 m/s at an angle of 65° to the axial direction, while the magnitude of the absolute velocity at exit is 150 m/s. The exit velocity vector has a component in the downward direction. Given that the axial (horizontal) velocity is the same at entry and exit, the specific work (in kJ/kg) is ______",
+          "image": "q19.png",
+          "answer": "50,54",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Turbomachinery"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "Engineering strain of a mild steel sample is recorded as 0.100%. The true strain is",
+          "options": {
+            "A": "0.010%",
+            "B": "0.055%",
+            "C": "0.099%",
+            "D": "0.101%"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "True Strain"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "Equal amounts of a liquid metal at the same temperature are poured into three moulds made of steel, copper and aluminum. The shape of the cavity is a cylinder with 15 mm diameter. The size of the moulds are such that the outside temperature of the moulds do not increase appreciably beyond the atmospheric temperature during solidification. The sequence of solidification in the mould from the fastest to slowest is\n\n(Thermal conductivities of steel, copper and aluminum are 60.5, 401 and 237 W/m-K, respectively.\nSpecific heats of steel, copper and aluminum are 434, 385 and 903 J/kg-K, respectively.\nDensities of steel, copper and aluminum are 7854, 8933 and 2700 $\\text{kg/m}^3$, respectively.)",
+          "options": {
+            "A": "Copper - Steel - Aluminum",
+            "B": "Aluminum - Steel - Copper",
+            "C": "Copper - Aluminum - Steel",
+            "D": "Steel - Copper - Aluminum"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "In a wire-cut EDM process the necessary conditions that have to be met for making a successful cut are that",
+          "options": {
+            "A": "wire and sample are electrically non-conducting",
+            "B": "wire and sample are electrically conducting",
+            "C": "wire is electrically conducting and sample is electrically non-conducting",
+            "D": "sample is electrically conducting and wire is electrically non-conducting"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Unconventional Machining"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "Internal gears are manufactured by",
+          "options": {
+            "A": "hobbing",
+            "B": "shaping with pinion cutter",
+            "C": "shaping with rack cutter",
+            "D": "milling"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Gear Manufacturing"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the following part programming codes with their respective functions\n\n$$\\begin{array}{|l|l|}\\hline \\text{Part Programming Codes} & \\text{Functions} \\\\ \\hline \\text{P. G01} & \\text{I. Spindle stop} \\\\ \\hline \\text{Q. G03} & \\text{II. Spindle rotation, clockwise} \\\\ \\hline \\text{R. M03} & \\text{III. Circular interpolation, anticlockwise} \\\\ \\hline \\text{S. M05} & \\text{IV. Linear interpolation} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P – II, Q – I, R – IV, S – III",
+            "B": "P – IV, Q – II, R – III, S – I",
+            "C": "P – IV, Q – III, R – II, S – I",
+            "D": "P – III, Q – IV, R – II, S – I"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "CNC Machining"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "In PERT chart, the activity time distribution is",
+          "options": {
+            "A": "Normal",
+            "B": "Binomial",
+            "C": "Poisson",
+            "D": "Beta"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Industrial Engineering",
+          "topic": "PERT and CPM"
+        },
+        {
+          "number": 26,
+          "type": "NUMERIC",
+          "text": "The number of linearly independent eigenvectors of matrix $A = \\begin{bmatrix} 2 & 1 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 3 \\end{bmatrix}$ is ______",
+          "answer": "2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvectors"
+        },
+        {
+          "number": 27,
+          "type": "NUMERIC",
+          "text": "The value of the line integral $\\oint_C \\overline{F} \\cdot \\overline{r}'\\, ds$, where $C$ is a circle of radius $\\frac{4}{\\sqrt{\\pi}}$ units is ______\n\nHere, $\\overline{F}(x, y) = y\\,\\hat{\\imath} + 2x\\,\\hat{\\jmath}$ and $\\overline{r}'$ is the UNIT tangent vector on the curve $C$ at an arc length $s$ from a reference point on the curve. $\\hat{\\imath}$ and $\\hat{\\jmath}$ are the basis vectors in the $x$-$y$ Cartesian reference. In evaluating the line integral, the curve has to be traversed in the counter-clockwise direction.",
+          "answer": "15.9,16.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus",
+          "note": "The page image does not show some characters (the integral sign, of which only the small circle is visible, and the dot between F and r′); they were taken from the text layer of the same PDF."
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "$\\lim_{x \\to \\infty} \\sqrt{x^2 + x - 1} - x$ is",
+          "options": {
+            "A": "0",
+            "B": "$\\infty$",
+            "C": "1/2",
+            "D": "$-\\infty$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Limits"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "Three cards were drawn from a pack of 52 cards. The probability that they are a king, a queen, and a jack is",
+          "options": {
+            "A": "$\\frac{16}{5525}$",
+            "B": "$\\frac{64}{2197}$",
+            "C": "$\\frac{3}{13}$",
+            "D": "$\\frac{8}{16575}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 30,
+          "type": "NUMERIC",
+          "text": "An inextensible massless string goes over a frictionless pulley. Two weights of 100 N and 200 N are attached to the two ends of the string. The weights are released from rest, and start moving due to gravity. The tension in the string (in N) is ______",
+          "image": "q30.png",
+          "answer": "130,135",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Kinetics of Particles"
+        },
+        {
+          "number": 31,
+          "type": "NUMERIC",
+          "text": "A circular disc of radius 100 mm and mass 1 kg, initially at rest at position $A$, rolls without slipping down a curved path as shown in figure. The speed $v$ of the disc when it reaches position $B$ is ______ m/s.\n\nAcceleration due to gravity $\\text{g} = 10$ $\\text{m/s}^2$.",
+          "image": "q31.png",
+          "answer": "19.9,20.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Rolling Motion"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "A rigid rod (AB) of length $L = \\sqrt{2}$ m is undergoing translational as well as rotational motion in the $x$-$y$ plane (see the figure). The point A has the velocity $V_1 = \\hat{\\imath} + 2\\hat{\\jmath}$ m/s. The end B is constrained to move only along the $x$ direction.\n\nThe magnitude of the velocity $V_2$ (in m/s) at the end B is ______",
+          "image": "q32.png",
+          "answer": "2.9,3.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Kinematics of Rigid Bodies",
+          "note": "In the figure the PDF does not draw the number in \"θ = 45°\"; the text layer of the PDF has it, and \"45\" was put back into the picture."
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "A square plate of dimension $L \\times L$ is subjected to a uniform pressure load $p = 250$ MPa on its edges as shown in the figure. Assume plane stress conditions. The Young’s modulus $E = 200$ GPa.\n\nThe deformed shape is a square of dimension $L - 2\\delta$. If $L = 2$ m and $\\delta = 0.001$ m, the Poisson’s ratio of the plate material is ______",
+          "image": "q33.png",
+          "answer": "0.18,0.22",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Plane Stress"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "Two circular shafts made of same material, one solid (S) and one hollow (H), have the same length and polar moment of inertia. Both are subjected to same torque. Here, $\\theta_{\\text{S}}$ is the twist and $\\tau_{\\text{S}}$ is the maximum shear stress in the solid shaft, whereas $\\theta_{\\text{H}}$ is the twist and $\\tau_{\\text{H}}$ is the maximum shear stress in the hollow shaft. Which one of the following is TRUE?",
+          "options": {
+            "A": "$\\theta_{\\text{S}} = \\theta_{\\text{H}}$ and $\\tau_{\\text{S}} = \\tau_{\\text{H}}$",
+            "B": "$\\theta_{\\text{S}} > \\theta_{\\text{H}}$ and $\\tau_{\\text{S}} > \\tau_{\\text{H}}$",
+            "C": "$\\theta_{\\text{S}} < \\theta_{\\text{H}}$ and $\\tau_{\\text{S}} < \\tau_{\\text{H}}$",
+            "D": "$\\theta_{\\text{S}} = \\theta_{\\text{H}}$ and $\\tau_{\\text{S}} < \\tau_{\\text{H}}$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Mechanics of Materials",
+          "topic": "Torsion",
+          "note": "The page image does not show some characters (every τ); they were taken from the text layer of the same PDF."
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "A beam of length $L$ is carrying a uniformly distributed load $w$ per unit length. The flexural rigidity of the beam is $EI$. The reaction at the simple support at the right end is",
+          "image": "q35.png",
+          "options": {
+            "A": "$\\frac{wL}{2}$",
+            "B": "$\\frac{3wL}{8}$",
+            "C": "$\\frac{wL}{4}$",
+            "D": "$\\frac{wL}{8}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Mechanics of Materials",
+          "topic": "Indeterminate Beams"
+        },
+        {
+          "number": 36,
+          "type": "NUMERIC",
+          "text": "Two masses $m$ are attached to opposite sides of a rigid rotating shaft in the vertical plane. Another pair of equal masses $m_1$ is attached to the opposite sides of the shaft in the vertical plane as shown in figure. Consider $m = 1$ kg, $e = 50$ mm, $e_1 = 20$ mm, $b = 0.3$ m, $a = 2$ m and $a_1 = 2.5$ m. For the system to be dynamically balanced, $m_1$ should be ______ kg.",
+          "image": "q36.png",
+          "answer": "1.9,2.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Balancing"
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "A single degree of freedom spring-mass system is subjected to a harmonic force of constant amplitude. For an excitation frequency of $\\sqrt{\\frac{3k}{m}}$, the ratio of the amplitude of steady state response to the static deflection of the spring is ______",
+          "image": "q37.png",
+          "answer": "0.49,0.51",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Forced Vibration"
+        },
+        {
+          "number": 38,
+          "type": "NUMERIC",
+          "text": "A bolted joint has four bolts arranged as shown in figure. The cross sectional area of each bolt is 25 $\\text{mm}^2$. A torque $T = 200$ N-m is acting on the joint. Neglecting friction due to clamping force, maximum shear stress in a bolt is ______ MPa.",
+          "image": "q38.png",
+          "answer": "39.9,40.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Bolted Joints"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "Consider a fully developed steady laminar flow of an incompressible fluid with viscosity $\\mu$ through a circular pipe of radius $R$. Given that the velocity at a radial location of $R/2$ from the centerline of the pipe is $U_1$, the shear stress at the wall is $K\\mu U_1/R$, where $K$ is ______",
+          "answer": "2.6,2.7",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Pipe Flow"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "The water jet exiting from a stationary tank through a circular opening of diameter 300 mm impinges on a rigid wall as shown in the figure. Neglect all minor losses and assume the water level in the tank to remain constant. The net horizontal force experienced by the wall is ______ kN.\n\nDensity of water is 1000 $\\text{kg/m}^3$.\n\nAcceleration due to gravity $\\text{g} = 10$ $\\text{m/s}^2$.",
+          "image": "q40.png",
+          "answer": "8.76,8.78",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Impact of Jets"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "For a two-dimensional flow, the velocity field is $\\vec{u} = \\frac{x}{x^2 + y^2}\\hat{i} + \\frac{y}{x^2 + y^2}\\hat{j}$, where $\\hat{i}$ and $\\hat{j}$ are the basis vectors in the $x$-$y$ Cartesian coordinate system. Identify the CORRECT statements from below.\n\n(1) The flow is incompressible.\n(2) The flow is unsteady.\n(3) $y$-component of acceleration, $a_y = \\frac{-y}{\\left( x^2 + y^2 \\right)^2}$\n(4) $x$-component of acceleration, $a_x = \\frac{-(x+y)}{\\left( x^2 + y^2 \\right)^2}$",
+          "options": {
+            "A": "(2) and (3)",
+            "B": "(1) and (3)",
+            "C": "(1) and (2)",
+            "D": "(3) and (4)"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Fluid Mechanics",
+          "topic": "Fluid Kinematics",
+          "note": "The page image does not show some characters (in statements 3 and 4, the minus signs of the numerators and the brackets around x² + y²); they were taken from the text layer of the same PDF."
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "Two large parallel plates having a gap of 10 mm in between them are maintained at temperatures $T_1 = 1000$ K and $T_2 = 400$ K. Given emissivity values, $\\varepsilon_1 = 0.5$, $\\varepsilon_2 = 0.25$ and Stefan-Boltzmann constant $\\sigma = 5.67 \\times 10^{-8}$ $\\text{W/m}^2\\text{-K}^4$, the heat transfer between the plates (in $\\text{kW/m}^2$) is ______",
+          "answer": "10.9,11.2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Radiation",
+          "note": "A second, stray blank line is printed below the question; it was left out."
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "A cylindrical steel rod, 0.01 m in diameter and 0.2 m in length is first heated to 750 °C and then immersed in a water bath at 100 °C. The heat transfer coefficient is 250 $\\text{W/m}^2\\text{-K}$. The density, specific heat and thermal conductivity of steel are $\\rho = 7801$ $\\text{kg/m}^3$, $c = 473$ J/kg-K, and $k = 43$ W/m-K, respectively. The time required for the rod to reach 300 °C is ______ seconds.",
+          "answer": "42,45",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Transient Conduction"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "Steam at an initial enthalpy of 100 kJ/kg and inlet velocity of 100 m/s, enters an insulated horizontal nozzle. It leaves the nozzle at 200 m/s. The exit enthalpy (in kJ/kg) is ______",
+          "answer": "84,86",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Steady Flow Energy Equation"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "In a mixture of dry air and water vapor at a total pressure of 750 mm of Hg, the partial pressure of water vapor is 20 mm of Hg. The humidity ratio of the air in grams of water vapor per kg of dry air ($\\text{g}_{\\text{w}}/\\text{kg}_{\\text{da}}$) is ______",
+          "answer": "16.9,17.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Psychrometrics"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "In a 3-stage air compressor, the inlet pressure is $p_1$, discharge pressure is $p_4$ and the intermediate pressures are $p_2$ and $p_3$ ($p_2 < p_3$). The total pressure ratio of the compressor is 10 and the pressure ratios of the stages are equal. If $p_1 = 100$ kPa, the value of the pressure $p_3$ (in kPa) is ______",
+          "answer": "460,470",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Air Compressors"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "In the vapour compression cycle shown in the figure, the evaporating and condensing temperatures are 260 K and 310 K, respectively. The compressor takes in liquid-vapour mixture (state 1) and isentropically compresses it to a dry saturated vapour condition (state 2). The specific heat of the liquid refrigerant is 4.8 kJ/kg-K and may be treated as constant. The enthalpy of evaporation for the refrigerant at 310 K is 1054 kJ/kg.\n\nThe difference between the enthalpies at state points 1 and 0 (in kJ/kg) is ______",
+          "image": "q47.png",
+          "answer": "1095,1130",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Refrigeration"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "Spot welding of two steel sheets each 2 mm thick is carried out successfully by passing 4 kA of current for 0.2 seconds through the electrodes. The resulting weld nugget formed between the sheets is 5 mm in diameter. Assuming cylindrical shape for the nugget, the thickness of the nugget is ______ mm.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Latent heat of fusion for steel} & 1400 \\text{ kJ/kg} \\\\ \\hline \\text{Effective resistance of the weld joint} & 200 \\; \\mu\\Omega \\\\ \\hline \\text{Density of steel} & 8000 \\text{ kg/m}^3 \\\\ \\hline \\end{array}$$",
+          "answer": "2.85,2.95",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Welding",
+          "note": "The page image does not show some characters (the unit µΩ after 200 in the table); they were taken from the text layer of the same PDF."
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "For an orthogonal cutting operation, tool material is HSS, rake angle is 22°, chip thickness is 0.8 mm, speed is 48 m/min and feed is 0.4 mm/rev. The shear plane angle (in degrees) is",
+          "options": {
+            "A": "19.24",
+            "B": "29.70",
+            "C": "56.00",
+            "D": "68.75"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metal Cutting"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "In a sheet metal of 2 mm thickness a hole of 10 mm diameter needs to be punched. The yield strength in tension of the sheet material is 100 MPa and its ultimate shear strength is 80 MPa. The force required to punch the hole (in kN) is ______",
+          "answer": "4.9,5.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Sheet Metal Forming"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "In a single point turning operation with cemented carbide tool and steel work piece, it is found that the Taylor’s exponent is 0.25. If the cutting speed is reduced by 50% then the tool life changes by ______ times.",
+          "answer": "14,18",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Tool Life"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "Two optically flat plates of glass are kept at a small angle $\\theta$ as shown in the figure. Monochromatic light is incident vertically.\n\nIf the wavelength of light used to get a fringe spacing of 1 mm is 450 nm, the wavelength of light (in nm) to get a fringe spacing of 1.5 mm is ______",
+          "image": "q52.png",
+          "answer": "674,676",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metrology"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "A point P $(1, 3, -5)$ is translated by $2\\hat{\\imath} + 3\\hat{\\jmath} - 4\\hat{k}$ and then rotated counter clockwise by 90° about the z-axis. The new position of the point is",
+          "options": {
+            "A": "$(-6, 3, -9)$",
+            "B": "$(-6, -3, -9)$",
+            "C": "$(6, 3, -9)$",
+            "D": "$(6, 3, 9)$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Geometric Transformation"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "The demand for a two-wheeler was 900 units and 1030 units in April 2015 and May 2015, respectively. The forecast for the month of April 2015 was 850 units. Considering a smoothing constant of 0.6, the forecast for the month of June 2015 is",
+          "options": {
+            "A": "850 units",
+            "B": "927 units",
+            "C": "965 units",
+            "D": "970 units"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Industrial Engineering",
+          "topic": "Forecasting"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "A firm uses a turning center, a milling center and a grinding machine to produce two parts. The table below provides the machining time required for each part and the maximum machining time available on each machine. The profit per unit on parts I and II are Rs. 40 and Rs. 100, respectively. The maximum profit per week of the firm is Rs. ______\n\n$$\\begin{array}{|c|c|c|c|}\\hline \\text{Type of machine} & \\begin{array}{c} \\text{Machining time} \\\\ \\text{required for the} \\\\ \\text{machine part} \\\\ \\text{(minutes)} \\\\ \\text{I} \\end{array} & \\begin{array}{c} \\text{Machining time} \\\\ \\text{required for the} \\\\ \\text{machine part} \\\\ \\text{(minutes)} \\\\ \\text{II} \\end{array} & \\begin{array}{c} \\text{Maximum} \\\\ \\text{machining time} \\\\ \\text{available per week} \\\\ \\text{(minutes)} \\end{array} \\\\ \\hline \\text{Turning Center} & 12 & 6 & 6000 \\\\ \\hline \\text{Milling Center} & 4 & 10 & 4000 \\\\ \\hline \\text{Grinding Machine} & 2 & 3 & 1800 \\\\ \\hline \\end{array}$$",
+          "answer": "39000,41000",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "Linear Programming",
+          "note": "In the printed table the heading \"Machining time required for the machine part (minutes)\" stands once over the columns I and II; here it is repeated in each."
+        }
+      ]
+    }
+  ]
+}

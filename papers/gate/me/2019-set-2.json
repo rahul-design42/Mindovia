@@ -1,0 +1,932 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-me-2019-set-2",
+  "exam": "GATE",
+  "branch": "ME",
+  "year": 2019,
+  "set": 2,
+  "title": "GATE 2019 Mechanical Engineering, Set 2",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2026.iitg.ac.in",
+    "file": "ME2-2019.pdf",
+    "answerKey": "official"
+  },
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Once the team of analysts identify the problem, we ______ in a better position to comment on the issue.\n\nWhich one of the following choices CANNOT fill the given blank?",
+          "options": {
+            "A": "will be",
+            "B": "were to be",
+            "C": "are going to be",
+            "D": "might be"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Grammar"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "A final examination is the ______ of a series of evaluations that a student has to go through.",
+          "options": {
+            "A": "culmination",
+            "B": "consultation",
+            "C": "desperation",
+            "D": "insinuation"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "If IMHO = JNIP; IDK = JEL; and SO = TP, then IDC = ______.",
+          "options": {
+            "A": "JDE",
+            "B": "JED",
+            "C": "JDC",
+            "D": "JCD"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Coding and Decoding"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "The product of three integers X, Y and Z is 192. Z is equal to 4 and P is equal to the average of X and Y. What is the minimum possible value of P?",
+          "options": {
+            "A": "6",
+            "B": "7",
+            "C": "8",
+            "D": "9.5"
+          },
+          "answer": null,
+          "cancelled": true,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Number Properties",
+          "note": "Official key: Mark to All."
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Are there enough seats here? There are ______ people here than I expected.",
+          "options": {
+            "A": "many",
+            "B": "most",
+            "C": "least",
+            "D": "more"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Comparatives"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Fiscal deficit was 4% of the GDP in 2015 and that increased to 5% in 2016. If the GDP increased by 10% from 2015 to 2016, the percentage increase in the actual fiscal deficit is ______.",
+          "options": {
+            "A": "37.50",
+            "B": "35.70",
+            "C": "25.00",
+            "D": "10.00"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Percentages"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Two pipes P and Q can fill a tank in 6 hours and 9 hours respectively, while a third pipe R can empty the tank in 12 hours. Initially, P and R are open for 4 hours. Then P is closed and Q is opened. After 6 more hours R is closed. The total time taken to fill the tank (in hours) is ______.",
+          "options": {
+            "A": "13.50",
+            "B": "14.50",
+            "C": "15.50",
+            "D": "16.50"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Pipes and Cisterns"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "While teaching a creative writing class in India, I was surprised at receiving stories from the students that were all set in distant places: in the American West with cowboys and in Manhattan penthouses with clinking ice cubes. This was, till an eminent Caribbean writer gave the writers in the once-colonised countries the confidence to see the shabby lives around them as worthy of being “told”.\n\nThe writer of this passage is surprised by the creative writing assignments of his students, because ______.",
+          "options": {
+            "A": "Some of the students had written stories set in foreign places",
+            "B": "None of the students had written stories set in India",
+            "C": "None of the students had written about ice cubes and cowboys",
+            "D": "Some of the students had written about ice cubes and cowboys"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Mola is a digital platform for taxis in a city. It offers three types of rides – Pool, Mini and Prime. The Table below presents the number of rides for the past four months. The platform earns one US dollar per ride. What is the percentage share of revenue contributed by Prime to the total revenues of Mola, for the entire duration?\n\n$$\\begin{array}{|l|l|l|l|l|}\\hline \\text{Type} & \\text{Month} & & & \\\\ & \\text{January} & \\text{February} & \\text{March} & \\text{April} \\\\ \\hline \\text{Pool} & 170 & 320 & 215 & 190 \\\\ \\hline \\text{Mini} & 110 & 220 & 180 & 70 \\\\ \\hline \\text{Prime} & 75 & 180 & 120 & 90 \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "16.24",
+            "B": "23.97",
+            "C": "25.86",
+            "D": "38.74"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Data Interpretation"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "X is an online media provider. By offering unlimited and exclusive online content at attractive prices for a loyalty membership, X is almost forcing its customers towards its loyalty membership. If its loyalty membership continues to grow at its current rate, within the next eight years more households will be watching X than cable television.\n\nWhich one of the following statements can be inferred from the above paragraph?",
+          "options": {
+            "A": "Most households that subscribe to X’s loyalty membership discontinue watching cable television",
+            "B": "Non-members prefer to watch cable television",
+            "C": "Cable television operators don’t subscribe to X’s loyalty membership",
+            "D": "The X is cancelling accounts of non-members"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        }
+      ]
+    },
+    {
+      "title": "Mechanical Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "In matrix equation $[A]\\{X\\} = \\{R\\}$,\n\n$$[A] = \\begin{bmatrix} 4 & 8 & 4 \\\\ 8 & 16 & -4 \\\\ 4 & -4 & 15 \\end{bmatrix},$$\n\n$$\\{X\\} = \\left\\{\\begin{array}{c} 2 \\\\ 1 \\\\ 4 \\end{array}\\right\\}\\ \\text{and}\\ \\{R\\} = \\left\\{\\begin{array}{c} 32 \\\\ 16 \\\\ 64 \\end{array}\\right\\}.$$\n\nOne of the eigenvalues of matrix $[A]$ is",
+          "options": {
+            "A": "4",
+            "B": "8",
+            "C": "15",
+            "D": "16"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The directional derivative of the function $f(x, y) = x^2 + y^2$ along a line directed from (0,0) to (1,1), evaluated at the point $x = 1, y = 1$ is",
+          "options": {
+            "A": "$\\sqrt{2}$",
+            "B": "2",
+            "C": "$2\\sqrt{2}$",
+            "D": "$4\\sqrt{2}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Directional Derivative"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "The differential equation $\\frac{\\text{d}y}{\\text{d}x} + 4y = 5$ is valid in the domain $0 \\le x \\le 1$ with $y(0) = 2.25$. The solution of the differential equation is",
+          "options": {
+            "A": "$y = \\text{e}^{-4x} + 5$",
+            "B": "$y = \\text{e}^{-4x} + 1.25$",
+            "C": "$y = \\text{e}^{4x} + 5$",
+            "D": "$y = \\text{e}^{4x} + 1.25$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "An analytic function $f(z)$ of complex variable $z = x + iy$ may be written as $f(z) = u(x, y) + iv(x, y)$. Then, $u(x, y)$ and $v(x, y)$ must satisfy",
+          "options": {
+            "A": "$\\frac{\\partial u}{\\partial x} = \\frac{\\partial v}{\\partial y}$ and $\\frac{\\partial u}{\\partial y} = \\frac{\\partial v}{\\partial x}$",
+            "B": "$\\frac{\\partial u}{\\partial x} = \\frac{\\partial v}{\\partial y}$ and $\\frac{\\partial u}{\\partial y} = -\\frac{\\partial v}{\\partial x}$",
+            "C": "$\\frac{\\partial u}{\\partial x} = -\\frac{\\partial v}{\\partial y}$ and $\\frac{\\partial u}{\\partial y} = \\frac{\\partial v}{\\partial x}$",
+            "D": "$\\frac{\\partial u}{\\partial x} = -\\frac{\\partial v}{\\partial y}$ and $\\frac{\\partial u}{\\partial y} = -\\frac{\\partial v}{\\partial x}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Analytic Functions"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "A rigid triangular body, PQR, with sides of equal length of 1 unit moves on a flat plane. At the instant shown, edge QR is parallel to the $x$-axis, and the body moves such that velocities of points P and R are $V_P$ and $V_R$, in the $x$ and $y$ directions, respectively. The magnitude of the angular velocity of the body is",
+          "image": "q5.png",
+          "options": {
+            "A": "$2V_R$",
+            "B": "$2V_P$",
+            "C": "$V_R/\\sqrt{3}$",
+            "D": "$V_P/\\sqrt{3}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mechanics",
+          "topic": "Kinematics of Rigid Bodies"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a linear elastic rectangular thin sheet of metal, subjected to uniform uniaxial tensile stress of 100 MPa along the length direction. Assume plane stress conditions in the plane normal to the thickness. The Young’s modulus $E = 200$ MPa and Poisson’s ratio $\\nu = 0.3$ are given. The principal strains in the plane of the sheet are",
+          "options": {
+            "A": "$(0.35, -0.15)$",
+            "B": "$(0.5, 0.0)$",
+            "C": "$(0.5, -0.15)$",
+            "D": "$(0.5, -0.5)$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Mechanics of Materials",
+          "topic": "Stress and Strain"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "A spur gear has pitch circle diameter $D$ and number of teeth $T$. The circular pitch of the gear is",
+          "options": {
+            "A": "$\\frac{\\pi D}{T}$",
+            "B": "$\\frac{T}{D}$",
+            "C": "$\\frac{D}{T}$",
+            "D": "$\\frac{2\\pi D}{T}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Gears"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Endurance limit of a beam subjected to pure bending decreases with",
+          "options": {
+            "A": "decrease in the surface roughness and decrease in the size of the beam",
+            "B": "increase in the surface roughness and decrease in the size of the beam",
+            "C": "increase in the surface roughness and increase in the size of the beam",
+            "D": "decrease in the surface roughness and increase in the size of the beam"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Machine Design",
+          "topic": "Fatigue"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "A two-dimensional incompressible frictionless flow field is given by $\\vec{u} = x\\hat{\\text{i}} - y\\hat{\\text{j}}$. If $\\rho$ is the density of the fluid, the expression for pressure gradient vector at any point in the flow field is given as",
+          "options": {
+            "A": "$\\rho\\left(x\\hat{\\text{i}} + y\\hat{\\text{j}}\\right)$",
+            "B": "$-\\rho\\left(x\\hat{\\text{i}} + y\\hat{\\text{j}}\\right)$",
+            "C": "$\\rho\\left(x\\hat{\\text{i}} - y\\hat{\\text{j}}\\right)$",
+            "D": "$-\\rho\\left(x^2\\hat{\\text{i}} + y^2\\hat{\\text{j}}\\right)$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Euler Equation"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Sphere 1 with a diameter of 0.1 m is completely enclosed by another sphere 2 of diameter 0.4 m. The view factor $\\text{F}_{12}$ is",
+          "options": {
+            "A": "0.0625",
+            "B": "0.25",
+            "C": "0.5",
+            "D": "1.0"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Heat Transfer",
+          "topic": "View Factor"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "One-dimensional steady state heat conduction takes place through a solid whose cross-sectional area varies linearly in the direction of heat transfer. Assume there is no heat generation in the solid and the thermal conductivity of the material is constant and independent of temperature. The temperature distribution in the solid is",
+          "options": {
+            "A": "Linear",
+            "B": "Quadratic",
+            "C": "Logarithmic",
+            "D": "Exponential"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Heat Transfer",
+          "topic": "Conduction"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "For a simple compressible system, $v$, $s$, $p$ and $T$ are specific volume, specific entropy, pressure and temperature, respectively. As per Maxwell’s relations, $\\left(\\frac{\\partial v}{\\partial s}\\right)_p$ is equal to",
+          "options": {
+            "A": "$\\left(\\frac{\\partial s}{\\partial T}\\right)_p$",
+            "B": "$\\left(\\frac{\\partial p}{\\partial v}\\right)_T$",
+            "C": "$-\\left(\\frac{\\partial T}{\\partial v}\\right)_p$",
+            "D": "$\\left(\\frac{\\partial T}{\\partial p}\\right)_s$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Maxwell Relations"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following modifications of the simple ideal Rankine cycle increases the thermal efficiency and reduces the moisture content of the steam at the turbine outlet?",
+          "options": {
+            "A": "Increasing the boiler pressure.",
+            "B": "Decreasing the boiler pressure.",
+            "C": "Increasing the turbine inlet temperature.",
+            "D": "Decreasing the condenser pressure."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Rankine Cycle"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Hardenability of steel is a measure of",
+          "options": {
+            "A": "the ability to harden when it is cold worked",
+            "B": "the maximum hardness that can be obtained when it is austenitized and then quenched",
+            "C": "the depth to which required hardening is obtained when it is austenitized and then quenched",
+            "D": "the ability to retain its hardness when it is heated to elevated temperatures"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Heat Treatment"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "The fluidity of molten metal of cast alloys (without any addition of fluxes) increases with increase in",
+          "options": {
+            "A": "viscosity",
+            "B": "surface tension",
+            "C": "freezing range",
+            "D": "degree of superheat"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "The cold forming process in which a hardened tool is pressed against a workpiece (when there is relative motion between the tool and the workpiece) to produce a roughened surface with a regular pattern is",
+          "options": {
+            "A": "Roll forming",
+            "B": "Strip rolling",
+            "C": "Knurling",
+            "D": "Chamfering"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metal Forming"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "The most common limit gage used for inspecting the hole diameter is",
+          "options": {
+            "A": "Snap gage",
+            "B": "Ring gage",
+            "C": "Plug gage",
+            "D": "Master gage"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metrology"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "The transformation matrix for mirroring a point in $x$ - $y$ plane about the line $y = x$ is given by",
+          "options": {
+            "A": "$\\begin{bmatrix} 1 & 0 \\\\ 0 & -1 \\end{bmatrix}$",
+            "B": "$\\begin{bmatrix} -1 & 0 \\\\ 0 & 1 \\end{bmatrix}$",
+            "C": "$\\begin{bmatrix} 0 & 1 \\\\ 1 & 0 \\end{bmatrix}$",
+            "D": "$\\begin{bmatrix} 0 & -1 \\\\ -1 & 0 \\end{bmatrix}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Transformation Matrix"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "If $x$ is the mean of data 3, $x$, 2 and 4, then the mode is ______",
+          "answer": "3",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Mean and Mode"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "The figure shows an idealized plane truss. If a horizontal force of 300 N is applied at point A, then the magnitude of the force produced in member CD is ______ N.",
+          "image": "q20.png",
+          "answer": "0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Trusses"
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "The state of stress at a point in a component is represented by a Mohr’s circle of radius 100 MPa centered at 200 MPa on the normal stress axis. On a plane passing through the same point, the normal stress is 260 MPa. The magnitude of the shear stress on the same plane at the same point is ______ MPa.",
+          "answer": "79,81",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Mohr’s Circle"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "A wire of circular cross-section of diameter 1.0 mm is bent into a circular arc of radius 1.0 m by application of pure bending moments at its ends. The Young’s modulus of the material of the wire is 100 GPa. The maximum tensile stress developed in the wire is ______ MPa.",
+          "answer": "49,51",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Bending of Beams"
+        },
+        {
+          "number": 23,
+          "type": "NUMERIC",
+          "text": "Water enters a circular pipe of length $L = 5.0$ m and diameter $D = 0.20$ m with Reynolds number $Re_D = 500$. The velocity profile at the inlet of the pipe is uniform while it is parabolic at the exit. The Reynolds number at the exit of the pipe is ______.",
+          "answer": "500",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Pipe Flow"
+        },
+        {
+          "number": 24,
+          "type": "NUMERIC",
+          "text": "A thin vertical flat plate of height $L$, and infinite width perpendicular to the plane of the figure, is losing heat to the surroundings by natural convection. The temperatures of the plate and the surroundings, and the properties of the surrounding fluid, are constant. The relationship between the average Nusselt and Rayleigh numbers is given as $Nu = K\\,Ra^{1/4}$, where $K$ is a constant. The length scales for Nusselt and Rayleigh numbers are the height of the plate. The height of the plate is increased to $16L$ keeping all other factors constant.\n\nIf the average heat transfer coefficient for the first plate is $h_1$ and that for the second plate is $h_2$, the value of the ratio $h_1/h_2$ is ______.",
+          "image": "q24.png",
+          "answer": "2",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Natural Convection"
+        },
+        {
+          "number": 25,
+          "type": "NUMERIC",
+          "text": "In an electrical discharge machining process, the breakdown voltage across inter electrode gap (IEG) is 200 V and the capacitance of the RC circuit is 50 µF. The energy (in J) released per spark across the IEG is ______",
+          "answer": "1",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Electrical Discharge Machining"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "Given a vector $\\vec{u} = \\frac{1}{3}\\left(-y^3\\,\\hat{\\text{i}} + x^3\\,\\hat{\\text{j}} + z^3\\,\\hat{\\text{k}}\\right)$ and $\\hat{\\text{n}}$ as the unit normal vector to the surface of the hemisphere ($x^2 + y^2 + z^2 = 1;\\ z \\ge 0$), the value of integral $\\int \\left(\\nabla \\times \\vec{u}\\right) \\bullet \\hat{\\text{n}}\\ \\text{d}S$ evaluated on the curved surface of the hemisphere $S$ is",
+          "options": {
+            "A": "$-\\frac{\\pi}{2}$",
+            "B": "$\\frac{\\pi}{3}$",
+            "C": "$\\frac{\\pi}{2}$",
+            "D": "$\\pi$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Surface Integrals"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "A differential equation is given as\n\n$$x^2 \\frac{\\text{d}^2 y}{\\text{d}x^2} - 2x \\frac{\\text{d}y}{\\text{d}x} + 2y = 4.$$\n\nThe solution of the differential equation in terms of arbitrary constants $C_1$ and $C_2$ is",
+          "options": {
+            "A": "$y = C_1 x^2 + C_2 x + 2$",
+            "B": "$y = \\frac{C_1}{x^2} + C_2 x + 2$",
+            "C": "$y = C_1 x^2 + C_2 x + 4$",
+            "D": "$y = \\frac{C_1}{x^2} + C_2 x + 4$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "The derivative of $f(x) = \\cos(x)$ can be estimated using the approximation\n\n$$f'(x) = \\frac{f(x+h) - f(x-h)}{2h}.$$\n\nThe percentage error is calculated as\n\n$$\\left(\\frac{\\text{Exact value} - \\text{Approximate value}}{\\text{Exact value}}\\right) \\times 100.$$\n\nThe percentage error in the derivative of $f(x)$ at $x = \\pi/6$ radian, choosing $h = 0.1$ radian, is",
+          "options": {
+            "A": "< 0.1 %",
+            "B": "> 0.1 % and < 1 %",
+            "C": "> 1 % and < 5 %",
+            "D": "> 5 %"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Differentiation"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "A ball of mass 3 kg moving with a velocity of 4 m/s undergoes a perfectly-elastic direct-central impact with a stationary ball of mass $m$. After the impact is over, the kinetic energy of the 3 kg ball is 6 J. The possible value(s) of $m$ is/are",
+          "options": {
+            "A": "1 kg only",
+            "B": "6 kg only",
+            "C": "1 kg, 6 kg",
+            "D": "1 kg, 9 kg"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mechanics",
+          "topic": "Impact"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider two concentric circular cylinders of different materials M and N in contact with each other at $r = b$, as shown below. The interface at $r = b$ is frictionless. The composite cylinder system is subjected to internal pressure $P$. Let $(u_r^M, u_\\theta^M)$ and $(\\sigma_{rr}^M, \\sigma_{\\theta\\theta}^M)$ denote the radial and tangential displacement and stress components, respectively, in material M. Similarly, $(u_r^N, u_\\theta^N)$ and $(\\sigma_{rr}^N, \\sigma_{\\theta\\theta}^N)$ denote the radial and tangential displacement and stress components, respectively, in material N. The boundary conditions that need to be satisfied at the frictionless interface between the two cylinders are:",
+          "image": "q30.png",
+          "options": {
+            "A": "$u_r^M = u_r^N$ and $\\sigma_{rr}^M = \\sigma_{rr}^N$ only",
+            "B": "$u_r^M = u_r^N$ and $\\sigma_{rr}^M = \\sigma_{rr}^N$ and $u_\\theta^M = u_\\theta^N$ and $\\sigma_{\\theta\\theta}^M = \\sigma_{\\theta\\theta}^N$",
+            "C": "$u_\\theta^M = u_\\theta^N$ and $\\sigma_{\\theta\\theta}^M = \\sigma_{\\theta\\theta}^N$ only",
+            "D": "$\\sigma_{rr}^M = \\sigma_{rr}^N$ and $\\sigma_{\\theta\\theta}^M = \\sigma_{\\theta\\theta}^N$ only"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Mechanics of Materials",
+          "topic": "Thick Cylinders"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "A prismatic, straight, elastic, cantilever beam is subjected to a linearly distributed transverse load as shown below. If the beam length is $L$, Young’s modulus $E$, and area moment of inertia $I$, the magnitude of the maximum deflection is",
+          "image": "q31.png",
+          "options": {
+            "A": "$\\frac{qL^4}{15EI}$",
+            "B": "$\\frac{qL^4}{30EI}$",
+            "C": "$\\frac{qL^4}{10EI}$",
+            "D": "$\\frac{qL^4}{60EI}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Mechanics of Materials",
+          "topic": "Deflection of Beams"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "A slender uniform rigid bar of mass $m$ is hinged at O and supported by two springs, with stiffnesses $3k$ and $k$, and a damper with damping coefficient $c$, as shown in the figure. For the system to be critically damped, the ratio $c/\\sqrt{km}$ should be",
+          "image": "q32.png",
+          "options": {
+            "A": "2",
+            "B": "4",
+            "C": "$2\\sqrt{7}$",
+            "D": "$4\\sqrt{7}$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Damped Vibration"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "The figure shows a heat engine (HE) working between two reservoirs. The amount of heat ($Q_2$) rejected by the heat engine is drawn by a heat pump (HP). The heat pump receives the entire work output ($W$) of the heat engine. If temperatures, $T_1 > T_3 > T_2$, then the relation between the efficiency ($\\eta$) of the heat engine and the coefficient of performance (COP) of the heat pump is",
+          "image": "q33.png",
+          "options": {
+            "A": "$\\text{COP} = \\eta$",
+            "B": "$\\text{COP} = 1 + \\eta$",
+            "C": "$\\text{COP} = \\eta^{-1}$",
+            "D": "$\\text{COP} = \\eta^{-1} - 1$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Heat Engine and Heat Pump"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "The binary phase diagram of metals P and Q is shown in the figure. An alloy X containing 60% P and 40% Q (by weight) is cooled from liquid to solid state. The fractions of solid and liquid (in weight percent) at 1250 °C, respectively, will be",
+          "image": "q34.png",
+          "options": {
+            "A": "77.8% and 22.2%",
+            "B": "22.2% and 77.8%",
+            "C": "68.0% and 32.0%",
+            "D": "32.0% and 68.0%"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Phase Diagrams"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "The activities of a project, their duration and the precedence relationships are given in the table. For example, in a precedence relationship “X < Y, Z” means that X is predecessor of activities Y and Z. The time to complete the activities along the critical path is ______ weeks.\n\n$$\\begin{array}{|c|c|l|}\\hline \\text{Activity} & \\text{Duration} & \\text{Precedence} \\\\ & \\text{(Weeks)} & \\text{Relationship} \\\\ \\hline \\text{A} & 5 & \\text{A < B, C, D} \\\\ \\hline \\text{B} & 7 & \\text{B < E, F, G} \\\\ \\hline \\text{C} & 10 & \\text{C < I} \\\\ \\hline \\text{D} & 6 & \\text{D < G} \\\\ \\hline \\text{E} & 3 & \\text{E < H} \\\\ \\hline \\text{F} & 9 & \\text{F < I} \\\\ \\hline \\text{G} & 7 & \\text{G < I} \\\\ \\hline \\text{H} & 4 & \\text{H < I} \\\\ \\hline \\text{I} & 2 & \\text{----} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "17",
+            "B": "21",
+            "C": "23",
+            "D": "25"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Industrial Engineering",
+          "topic": "Project Scheduling"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "The crank of a slider-crank mechanism rotates counter-clockwise (CCW) with a constant angular velocity $\\omega$, as shown. Assume the length of the crank to be $r$.\n\nUsing exact analysis, the acceleration of the slider in the $y$-direction, at the instant shown, where the crank is parallel to $x$-axis, is given by",
+          "image": "q36.png",
+          "options": {
+            "A": "$-\\omega^2 r$",
+            "B": "$2\\omega^2 r$",
+            "C": "$\\omega^2 r$",
+            "D": "$-2\\omega^2 r$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Slider-Crank Mechanism"
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "A horizontal cantilever beam of circular cross-section, length 1.0 m and flexural rigidity $EI = 200$ $\\text{N}\\cdot\\text{m}^2$ is subjected to an applied moment $M_A = 1.0$ N·m at the free end as shown in the figure. The magnitude of the vertical deflection of the free end is ______ mm (round off to one decimal place).",
+          "image": "q37.png",
+          "answer": "2.4,2.6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Deflection of Beams"
+        },
+        {
+          "number": 38,
+          "type": "NUMERIC",
+          "text": "Two masses $A$ and $B$ having mass $m_{\\text{a}}$ and $m_{\\text{b}}$, respectively, lying in the plane of the figure shown, are rigidly attached to a shaft which revolves about an axis through O perpendicular to the plane of the figure. The radii of rotation of the masses $m_{\\text{a}}$ and $m_{\\text{b}}$ are $r_{\\text{a}}$ and $r_{\\text{b}}$, respectively. The angle between lines $\\text{O}A$ and $\\text{O}B$ is 90°. If $m_{\\text{a}} = 10$ kg, $m_{\\text{b}} = 20$ kg, $r_{\\text{a}} = 200$ mm and $r_{\\text{b}} = 400$ mm, then the balance mass to be placed at a radius of 200 mm is ______ kg (round off to two decimal places).",
+          "image": "q38.png",
+          "answer": "41.00,42.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Balancing"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "A four bar mechanism is shown in the figure. The link numbers are mentioned near the links. Input link 2 is rotating anticlockwise with a constant angular speed $\\omega_2$. Length of different links are:\n\n$$\\text{O}_2\\text{O}_4 = \\text{O}_2\\text{A} = L,$$\n\n$$\\text{AB} = \\text{O}_4\\text{B} = \\sqrt{2}L.$$\n\nThe magnitude of the angular speed of the output link 4 is $\\omega_4$ at the instant when link 2 makes an angle of 90° with $\\text{O}_2\\text{O}_4$ as shown. The ratio $\\frac{\\omega_4}{\\omega_2}$ is ______ (round off to two decimal places).",
+          "image": "q39.png",
+          "answer": "0.78,0.80",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Four Bar Mechanism"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "The probability that a part manufactured by a company will be defective is 0.05. If 15 such parts are selected randomly and inspected, then the probability that at least two parts will be defective is ______ (round off to two decimal places).",
+          "answer": "0.16,0.18",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Binomial Distribution"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "A uniform disc with radius $r$ and a mass of $m$ kg is mounted centrally on a horizontal axle of negligible mass and length of $1.5r$. The disc spins counter-clockwise about the axle with angular speed $\\omega$, when viewed from the right-hand side bearing, Q. The axle precesses about a vertical axis at $\\omega_p = \\omega/10$ in the clockwise direction when viewed from above. Let $R_P$ and $R_Q$ (positive upwards) be the resultant reaction forces due to the mass and the gyroscopic effect, at bearings P and Q, respectively. Assuming $\\omega^2 r = 300\\ \\text{m/s}^2$ and $g = 10\\ \\text{m/s}^2$, the ratio of the larger to the smaller bearing reaction force (considering appropriate signs) is ______",
+          "image": "q41.png",
+          "answer": "-3",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Gyroscope"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "A short shoe external drum brake is shown in the figure. The diameter of the brake drum is 500 mm. The dimensions $a = 1000$ mm, $b = 500$ mm and $c = 200$ mm. The coefficient of friction between the drum and the shoe is 0.35. The force applied on the lever $F = 100$ N as shown in the figure. The drum is rotating anti-clockwise. The braking torque on the drum is ______ N·m (round off to two decimal places).",
+          "image": "q42.png",
+          "answer": "19.00,21.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Brakes"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "Water flows through two different pipes A and B of the same circular cross-section but at different flow rates. The length of pipe A is 1.0 m and that of pipe B is 2.0 m. The flow in both the pipes is laminar and fully developed. If the frictional head loss across the length of the pipes is same, the ratio of volume flow rates $Q_{\\text{B}}/Q_{\\text{A}}$ is ______ (round off to two decimal places).",
+          "answer": "0.48,0.52",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Pipe Flow"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "The aerodynamic drag on a sports car depends on its shape. The car has a drag coefficient of 0.1 with the windows and the roof closed. With the windows and the roof open, the drag coefficient becomes 0.8. The car travels at 44 km/h with the windows and roof closed. For the same amount of power needed to overcome the aerodynamic drag, the speed of the car with the windows and roof open (round off to two decimal places), is ______ km/h (The density of air and the frontal area may be assumed to be constant).",
+          "answer": "21.90,22.20",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Drag"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "Three sets of parallel plates LM, NR and PQ are given in Figures 1, 2 and 3. The view factor $\\text{F}_{\\text{IJ}}$ is defined as the fraction of radiation leaving plate $I$ that is intercepted by plate $J$. Assume that the values of $\\text{F}_{\\text{LM}}$ and $\\text{F}_{\\text{NR}}$ are 0.8 and 0.4, respectively. The value of $\\text{F}_{\\text{PQ}}$ (round off to one decimal place) is ______.",
+          "image": "q45.png",
+          "answer": "0.6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "View Factor"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "Hot and cold fluids enter a parallel flow double tube heat exchanger at 100 °C and 15 °C, respectively. The heat capacity rates of hot and cold fluids are $\\text{C}_{\\text{h}} = 2000$ W/K and $\\text{C}_{\\text{c}} = 1200$ W/K, respectively. If the outlet temperature of the cold fluid is 45 °C, the log mean temperature difference (LMTD) of the heat exchanger is ______ K (round off to two decimal places).",
+          "answer": "57.00,58.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Heat Exchangers"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "Water flowing at the rate of 1 kg/s through a system is heated using an electric heater such that the specific enthalpy of the water increases by 2.50 kJ/kg and the specific entropy increases by 0.007 kJ/kg·K. The power input to the electric heater is 2.50 kW. There is no other work or heat interaction between the system and the surroundings. Assuming an ambient temperature of 300 K, the irreversibility rate of the system is ______ kW (round off to two decimal places).",
+          "answer": "2.05,2.15",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Irreversibility"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "An idealized centrifugal pump (blade outer radius of 50 mm) consumes 2 kW power while running at 3000 rpm. The entry of the liquid into the pump is axial and exit from the pump is radial with respect to impeller. If the losses are neglected, then the mass flow rate of the liquid through the pump is ______ kg/s (round off to two decimal places).",
+          "answer": "8.00,8.20",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Centrifugal Pumps"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "An air standard Otto cycle has thermal efficiency of 0.5 and the mean effective pressure of the cycle is 1000 kPa. For air, assume specific heat ratio $\\gamma = 1.4$ and specific gas constant R = 0.287 kJ/kg·K. If the pressure and temperature at the beginning of the compression stroke are 100 kPa and 300 K, respectively, then the specific net work output of the cycle is ______ kJ/kg (round off to two decimal places).",
+          "answer": "705.00,715.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Otto Cycle"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "The figure shows a pouring arrangement for casting of a metal block. Frictional losses are negligible. The acceleration due to gravity is 9.81 $\\text{m/s}^2$. The time (in s, round off to two decimal places) to fill up the mold cavity (of size 40 cm × 30 cm × 15 cm) is ______",
+          "image": "q50.png",
+          "answer": "28.80,29.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "A gas tungsten arc welding operation is performed using a current of 250 A and an arc voltage of 20 V at a welding speed of 5 mm/s. Assuming that the arc efficiency is 70%, the net heat input per unit length of the weld will be ______ kJ/mm (round off to one decimal place).",
+          "answer": "0.7",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Welding"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "The thickness of a sheet is reduced by rolling (without any change in width) using 600 mm diameter rolls. Neglect elastic deflection of the rolls and assume that the coefficient of friction at the roll-workpiece interface is 0.05. The sheet enters the rotating rolls unaided. If the initial sheet thickness is 2 mm, the minimum possible final thickness that can be produced by this process in a single pass is ______ mm (round off to two decimal places).",
+          "answer": "1.24,1.26",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Rolling"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "A through hole is drilled in an aluminum alloy plate of 15 mm thickness with a drill bit of diameter 10 mm, at a feed of 0.25 mm/rev and a spindle speed of 1200 rpm. If the specific energy required for cutting this material is 0.7 $\\text{N}\\cdot\\text{m/mm}^3$, the power required for drilling is ______ W (round off to two decimal places).",
+          "answer": "274.00,276.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Drilling"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "In an orthogonal machining with a single point cutting tool of rake angle 10°, the uncut chip thickness and the chip thickness are 0.125 mm and 0.22 mm, respectively. Using Merchant’s first solution for the condition of minimum cutting force, the coefficient of friction at the chip-tool interface is ______ (round off to two decimal places).",
+          "answer": "0.72,0.76",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Orthogonal Cutting"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "The annual demand of valves per year in a company is 10,000 units. The current order quantity is 400 valves per order. The holding cost is Rs. 24 per valve per year and the ordering cost is Rs. 400 per order. If the current order quantity is changed to Economic Order Quantity, then the saving in the total cost of inventory per year will be Rs. ______ (round off to two decimal places).",
+          "answer": "941.00,946.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "Inventory Control"
+        }
+      ]
+    }
+  ]
+}

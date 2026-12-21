@@ -1,0 +1,922 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-me-2015-set-1",
+  "exam": "GATE",
+  "branch": "ME",
+  "year": 2015,
+  "set": 1,
+  "title": "GATE 2015 Mechanical Engineering, Set 1",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "ME2015.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the appropriate word/phrase, out of the four options given below, to complete the following sentence:\n\nDhoni, as well as the other team members of Indian team, ______ present on the occasion.",
+          "options": {
+            "A": "were",
+            "B": "was",
+            "C": "has",
+            "D": "have"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Subject-Verb Agreement"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the word most similar in meaning to the given word:\n\nAwkward",
+          "options": {
+            "A": "Inept",
+            "B": "Graceful",
+            "C": "Suitable",
+            "D": "Dreadful"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Synonyms"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "What is the adverb for the given word below?\n\nMisogynous",
+          "options": {
+            "A": "Misogynousness",
+            "B": "Misogynity",
+            "C": "Misogynously",
+            "D": "Misogynous"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Parts of Speech"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "An electric bus has onboard instruments that report the total electricity consumed since the start of the trip as well as the total distance covered. During a single day of operation, the bus travels on stretches M, N, O, and P, in that order. The $\\underline{\\text{cumulative}}$ distances travelled and the corresponding electricity consumption are shown in the Table below:\n$$\\begin{array}{|c|c|c|}\\hline \\text{Stretch} & \\begin{array}{c} \\text{Cumulative} \\\\ \\text{distance (km)} \\end{array} & \\begin{array}{c} \\text{Electricity} \\\\ \\text{used (kWh)} \\end{array} \\\\ \\hline \\text{M} & 20 & 12 \\\\ \\hline \\text{N} & 45 & 25 \\\\ \\hline \\text{O} & 75 & 45 \\\\ \\hline \\text{P} & 100 & 57 \\\\ \\hline \\end{array}$$\nThe stretch where the electricity consumption per km is minimum is",
+          "options": {
+            "A": "M",
+            "B": "N",
+            "C": "O",
+            "D": "P"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Data Interpretation"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Ram and Ramesh appeared in an interview for two vacancies in the same department. The probability of Ram’s selection is 1/6 and that of Ramesh is 1/8. What is the probability that only one of them will be selected?",
+          "options": {
+            "A": "47/48",
+            "B": "1/4",
+            "C": "13/48",
+            "D": "35/48"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "In the following sentence certain parts are underlined and marked P, Q, and R. One of the parts may contain certain error or may not be acceptable in standard written communication. Select the part containing an error. Choose D as your answer if there is no error.\n\nThe student corrected $\\underset{\\text{P}}{\\underline{\\text{all the errors}}}$ that $\\underset{\\text{Q}}{\\underline{\\text{the instructor marked}}}$ on the $\\underset{\\text{R}}{\\underline{\\text{answer book}}}$.",
+          "options": {
+            "A": "P",
+            "B": "Q",
+            "C": "R",
+            "D": "No Error"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Error Spotting"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Given below are two statements followed by two conclusions. Assuming these statements to be true, decide which one logically follows.\n\nStatements:\nI. All film stars are playback singers.\nII. All film directors are film stars.\n\nConclusions:\nI. All film directors are playback singers.\nII. Some film stars are film directors.",
+          "options": {
+            "A": "Only conclusion I follows.",
+            "B": "Only conclusion II follows.",
+            "C": "Neither conclusion I nor II follows.",
+            "D": "Both conclusions I and II follow."
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Syllogisms"
+        },
+        {
+          "number": 8,
+          "type": "NUMERIC",
+          "text": "A tiger is 50 leaps of its own behind a deer. The tiger takes 5 leaps per minute to the deer’s 4. If the tiger and the deer cover 8 metre and 5metre per leap respectively, what distance in metres will the tiger have to run before it catches the deer?",
+          "answer": "800",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "General Aptitude",
+          "topic": "Time, Speed and Distance",
+          "note": "\"5metre\" is printed without a space."
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "If $a^2 + b^2 + c^2 = 1$, then $ab + bc + ac$ lies in the interval",
+          "options": {
+            "A": "$[1, 2/3]$",
+            "B": "$[-1/2, 1]$",
+            "C": "$[-1, 1/2]$",
+            "D": "$[2, -4]$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Algebra"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Lamenting the gradual sidelining of the arts in school curricula, a group of prominent artists wrote to the Chief Minister last year, asking him to allocate more funds to support arts education in schools. However, no such increase has been announced in this year’s Budget. The artists expressed their deep anguish at their request not being approved, but many of them remain optimistic about funding in the future.\n\nWhich of the statement(s) below is/are logically valid and can be inferred from the above statements?\n\n(i) The artists expected funding for the arts to increase this year.\n(ii) The Chief Minister was receptive to the idea of increasing funding for the arts.\n(iii) The Chief Minister is a prominent artist.\n(iv) Schools are giving less importance to arts education nowadays.",
+          "options": {
+            "A": "(iii) and (iv)",
+            "B": "(i) and (iv)",
+            "C": "(i), (ii) and (iv)",
+            "D": "(i) and (iii)"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical Inference"
+        }
+      ]
+    },
+    {
+      "title": "Mechanical Engineering",
+      "questions": [
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "If any two columns of a determinant $P = \\begin{vmatrix} 4 & 7 & 8 \\\\ 3 & 1 & 5 \\\\ 9 & 6 & 2 \\end{vmatrix}$ are interchanged, which one of the following statements regarding the value of the determinant is CORRECT?",
+          "options": {
+            "A": "Absolute value remains unchanged but sign will change.",
+            "B": "Both absolute value and sign will change.",
+            "C": "Absolute value will change but sign will not change.",
+            "D": "Both absolute value and sign will remain unchanged."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Determinants"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "Among the four normal distributions with probability density functions as shown below, which one has the lowest variance?",
+          "image": "q12.png",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Normal Distribution"
+        },
+        {
+          "number": 13,
+          "type": "NUMERIC",
+          "text": "Simpson’s $\\frac{1}{3}$ rule is used to integrate the function $f(x) = \\frac{3}{5}x^2 + \\frac{9}{5}$ between $x = 0$ and $x = 1$ using the least number of equal sub-intervals. The value of the integral is ______",
+          "answer": "2",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Integration"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of $\\lim_{x \\to 0} \\frac{1 - \\cos(x^2)}{2x^4}$ is",
+          "options": {
+            "A": "0",
+            "B": "$\\frac{1}{2}$",
+            "C": "$\\frac{1}{4}$",
+            "D": "undefined"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Limits"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "Given two complex numbers $z_1 = 5 + \\left(5\\sqrt{3}\\right)i$ and $z_2 = \\frac{2}{\\sqrt{3}} + 2i$, the argument of $\\frac{z_1}{z_2}$ in degrees is",
+          "options": {
+            "A": "0",
+            "B": "30",
+            "C": "60",
+            "D": "90"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Numbers"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider fully developed flow in a circular pipe with negligible entrance length effects. Assuming the mass flow rate, density and friction factor to be constant, if the length of the pipe is doubled and the diameter is halved, the head loss due to friction will increase by a factor of",
+          "options": {
+            "A": "4",
+            "B": "16",
+            "C": "32",
+            "D": "64"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Pipe Flow"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "The Blasius equation related to boundary layer theory is a",
+          "options": {
+            "A": "third-order linear partial differential equation",
+            "B": "third-order nonlinear partial differential equation",
+            "C": "second-order nonlinear ordinary differential equation",
+            "D": "third-order nonlinear ordinary differential equation"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Boundary Layer"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "For flow of viscous fluid over a flat plate, if the fluid temperature is the same as the plate temperature, the thermal boundary layer is",
+          "options": {
+            "A": "thinner than the velocity boundary layer",
+            "B": "thicker than the velocity boundary layer",
+            "C": "of the same thickness as the velocity boundary layer",
+            "D": "not formed at all"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Heat Transfer",
+          "topic": "Thermal Boundary Layer"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "For an ideal gas with constant values of specific heats, for calculation of the specific enthalpy,",
+          "options": {
+            "A": "it is sufficient to know only the temperature",
+            "B": "both temperature and pressure are required to be known",
+            "C": "both temperature and volume are required to be known",
+            "D": "both temperature and mass are required to be known"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Ideal Gas"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "A Carnot engine (CE-1) works between two temperature reservoirs A and B, where $T_A = 900$ K and $T_B = 500$ K. A second Carnot engine (CE-2) works between temperature reservoirs B and C, where $T_C = 300$ K. In each cycle of CE-1 and CE-2, all the heat rejected by CE-1 to reservoir B is used by CE-2. For one cycle of operation, if the net Q absorbed by CE-1 from reservoir A is 150 MJ, the net heat rejected to reservoir C by CE-2 (in MJ) is ______",
+          "answer": "50",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Carnot Cycle"
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "Air enters a diesel engine with a density of 1.0 $\\text{kg/m}^3$. The compression ratio is 21. At steady state, the air intake is $30 \\times 10^{-3}$ kg/s and the net work output is 15 kW. The mean effective pressure (in kPa) is ______",
+          "answer": "525",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Internal Combustion Engines"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "A stream of moist air (mass flow rate = 10.1 kg/s) with humidity ratio of $0.01 \\frac{\\text{kg}}{\\text{kg dry air}}$ mixes with a second stream of superheated water vapour flowing at 0.1 kg/s. Assuming proper and uniform mixing with no condensation, the humidity ratio of the final stream $\\left(\\text{in } \\frac{\\text{kg}}{\\text{kg dry air}}\\right)$ is ______",
+          "answer": "0.02",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Psychrometry"
+        },
+        {
+          "number": 23,
+          "type": "NUMERIC",
+          "text": "A wheel of radius $r$ rolls without slipping on a horizontal surface shown below. If the velocity of point P is 10 m/s in the horizontal direction, the magnitude of velocity of point Q (in m/s) is ______",
+          "image": "q23.png",
+          "answer": "20",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Kinematics of Rolling"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a slider crank mechanism with nonzero masses and inertia. A constant torque $\\tau$ is applied on the crank as shown in the figure. Which of the following plots best resembles variation of crank angle, $\\theta$ versus time",
+          "image": "q24.png",
+          "optionImages": {
+            "A": "q24-a.png",
+            "B": "q24-b.png",
+            "C": "q24-c.png",
+            "D": "q24-d.png"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Slider Crank Mechanism"
+        },
+        {
+          "number": 25,
+          "type": "NUMERIC",
+          "text": "Consider a stepped shaft subjected to a twisting moment applied at B as shown in the figure. Assume shear modulus, G = 77 GPa. The angle of twist at C (in degrees) is ______",
+          "image": "q25.png",
+          "answer": "0.22,0.25",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Torsion"
+        },
+        {
+          "number": 26,
+          "type": "NUMERIC",
+          "text": "Two identical trusses support a load of 100 N as shown in the figure. The length of each truss is 1.0 m; cross-sectional area is 200 $\\text{mm}^2$; Young’s modulus $E = 200$ GPa. The force in the truss AB (in N) is ______",
+          "image": "q26.png",
+          "answer": "100",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Trusses"
+        },
+        {
+          "number": 27,
+          "type": "NUMERIC",
+          "text": "Consider a steel (Young’s modulus $E = 200$ GPa) column hinged on both sides. Its height is 1.0 m and cross-section is 10 mm $\\times$ 20 mm. The lowest Euler critical buckling load (in N) is ______",
+          "answer": "3285,3295",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Columns"
+        },
+        {
+          "number": 28,
+          "type": "NUMERIC",
+          "text": "A swimmer can swim 10 km in 2 hours when swimming along the flow of a river. While swimming against the flow, she takes 5 hours for the same distance. Her speed in still water (in km/h) is ______",
+          "answer": "3.5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Relative Velocity"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following is the most conservative fatigue failure criterion?",
+          "options": {
+            "A": "Soderberg",
+            "B": "Modified Goodman",
+            "C": "ASME Elliptic",
+            "D": "Gerber"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Machine Design",
+          "topic": "Fatigue Failure"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following types of stress-strain relationship best describes the behaviour of brittle materials, such as ceramics and thermosetting plastics, ($\\sigma$ = stress and $\\varepsilon$ = strain)?",
+          "optionImages": {
+            "A": "q30-a.png",
+            "B": "q30-b.png",
+            "C": "q30-c.png",
+            "D": "q30-d.png"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Stress-Strain Behaviour"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the following products with preferred manufacturing processes:\n$$\\begin{array}{|c|l|c|l|}\\hline & \\text{Product} & & \\text{Process} \\\\ \\hline \\text{P} & \\text{Rails} & 1 & \\text{Blow molding} \\\\ \\hline \\text{Q} & \\text{Engine crankshaft} & 2 & \\text{Extrusion} \\\\ \\hline \\text{R} & \\text{Aluminium channels} & 3 & \\text{Forging} \\\\ \\hline \\text{S} & \\text{PET water bottles} & 4 & \\text{Rolling} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P-4, Q-3, R-1, S-2",
+            "B": "P-4, Q-3, R-2, S-1",
+            "C": "P-2, Q-4, R-3, S-1",
+            "D": "P-3, Q-4, R-2, S-1"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Manufacturing Processes"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "Holes of diameter $25.0^{+0.040}_{+0.020}$ mm are assembled interchangeably with the pins of diameter $25.0^{+0.005}_{-0.008}$ mm. The minimum clearance in the assembly will be",
+          "options": {
+            "A": "0.048 mm",
+            "B": "0.015 mm",
+            "C": "0.005 mm",
+            "D": "0.008 mm"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Limits, Fits and Tolerances"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "Under certain cutting conditions, doubling the cutting speed reduces the tool life to $\\left(\\frac{1}{16}\\right)^{th}$ of the original. Taylor’s tool life index ($n$) for this tool-workpiece combination will be ______",
+          "answer": "0.25",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Tool Life"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "In a linear arc welding process, the heat input per unit length is inversely proportional to",
+          "options": {
+            "A": "welding current",
+            "B": "welding voltage",
+            "C": "welding speed",
+            "D": "duty cycle of the power source"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Welding"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "The function of interpolator in a CNC machine controller is to",
+          "options": {
+            "A": "control spindle speed",
+            "B": "coordinate feed rates of axes",
+            "C": "control tool rapid approach speed",
+            "D": "perform Miscellaneous (M) functions (tool change, coolant control etc.)"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "CNC Machines"
+        },
+        {
+          "number": 36,
+          "type": "NUMERIC",
+          "text": "Consider a spatial curve in three-dimensional space given in parametric form by\n$x(t) = \\cos t,\\ y(t) = \\sin t,\\ z(t) = \\frac{2}{\\pi}t,\\ 0 \\le t \\le \\frac{\\pi}{2}.$\nThe length of the curve is ______",
+          "answer": "1.85,1.87",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Arc Length"
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "Consider an ant crawling along the curve $(x - 2)^2 + y^2 = 4$, where $x$ and $y$ are in meters. The ant starts at the point (4, 0) and moves counter-clockwise with a speed of 1.57 meters per second. The time taken by the ant to reach the point (2, 2) is (in seconds) ______",
+          "answer": "1.9,2.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Arc Length"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "Find the solution of $\\frac{\\mathrm{d}^2y}{\\mathrm{d}x^2} = y$ which passes through the origin and the point $\\left(\\ln 2, \\frac{3}{4}\\right)$.",
+          "options": {
+            "A": "$y = \\frac{1}{2}e^x - e^{-x}$",
+            "B": "$y = \\frac{1}{2}(e^x + e^{-x})$",
+            "C": "$y = \\frac{1}{2}(e^x - e^{-x})$",
+            "D": "$y = \\frac{1}{2}e^x + e^{-x}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "The probability of obtaining at least two “SIX” in throwing a fair dice 4 times is",
+          "options": {
+            "A": "425/432",
+            "B": "19/144",
+            "C": "13/144",
+            "D": "125/432"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "In the assembly shown below, the part dimensions are:\n\n$L_1 = 22.0^{\\pm 0.01}$ mm,\n$L_2 = L_3 = 10.0^{\\pm 0.005}$ mm.\n\nAssuming the normal distribution of part dimensions, the dimension $L_4$ in mm for assembly condition would be:",
+          "image": "q40.png",
+          "options": {
+            "A": "$2.0^{\\pm 0.008}$",
+            "B": "$2.0^{\\pm 0.012}$",
+            "C": "$2.0^{\\pm 0.016}$",
+            "D": "$2.0^{\\pm 0.020}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Limits, Fits and Tolerances"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "A DC welding power source has a linear voltage-current ($V$-$I$) characteristic with open circuit voltage of 80 V and a short circuit current of 300 A. For maximum arc power, the current (in Amperes) should be set as ______",
+          "answer": "149,151",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Welding"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "A triangular facet in a CAD model has vertices: P1(0,0,0); P2(1,1,0) and P3(1,1,1). The area of the facet is",
+          "options": {
+            "A": "0.500",
+            "B": "0.707",
+            "C": "1.414",
+            "D": "1.732"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Computer Aided Design"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "Following data refers to the activities of a project, where, node 1 refers to the start and node 5 refers to the end of the project.\n$$\\begin{array}{|c|c|}\\hline \\text{Activity} & \\text{Duration (days)} \\\\ \\hline \\text{1-2} & 2 \\\\ \\hline \\text{2-3} & 1 \\\\ \\hline \\text{4-3} & 3 \\\\ \\hline \\text{1-4} & 3 \\\\ \\hline \\text{2-5} & 3 \\\\ \\hline \\text{3-5} & 2 \\\\ \\hline \\text{4-5} & 4 \\\\ \\hline \\end{array}$$\nThe critical path (CP) in the network is",
+          "options": {
+            "A": "1-2-3-5",
+            "B": "1-4-3-5",
+            "C": "1-2-3-4-5",
+            "D": "1-4-5"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Industrial Engineering",
+          "topic": "PERT and CPM"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "For a canteen, the actual demand for disposable cups was 500 units in January and 600 units in February. The forecast for the month of January was 400 units. The forecast for the month of March considering smoothing coefficient as 0.75 is ______",
+          "answer": "568,570",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "Forecasting"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "An orthogonal turning operation is carried out under the following conditions: rake angle = $5^\\circ$; spindle rotational speed = 400 rpm; axial feed = 0.4 m/min and radial depth of cut = 5 mm. The chip thickness, $t_c$, is found to be 3 mm. The shear angle (in degrees) in this turning process is ______",
+          "answer": "18.5,19.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metal Cutting"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "The solidification time of a casting is proportional to $\\left(\\frac{V}{A}\\right)^2$, where $V$ is the volume of the casting and $A$ is the total casting surface area losing heat. Two cubes of same material and size are cast using sand casting process. The top face of one of the cubes is completely insulated. The ratio of the solidification time for the cube with top face insulated to that of the other cube is",
+          "options": {
+            "A": "$\\frac{25}{36}$",
+            "B": "$\\frac{36}{25}$",
+            "C": "1",
+            "D": "$\\frac{6}{5}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "In a slab rolling operation, the maximum thickness reduction ($\\Delta h_{max}$) is given by $\\Delta h_{max} = \\mu^2 R$, where $R$ is the radius of the roll and $\\mu$ is the coefficient of friction between the roll and the sheet. If $\\mu = 0.1$, the maximum angle subtended by the deformation zone at the centre of the roll (bite angle in degrees) is ______",
+          "answer": "5.6,5.8",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Rolling"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "Considering massless rigid rod and small oscillations, the natural frequency (in rad/s) of vibration of the system shown in the figure is",
+          "image": "q48.png",
+          "options": {
+            "A": "$\\sqrt{\\frac{400}{1}}$",
+            "B": "$\\sqrt{\\frac{400}{2}}$",
+            "C": "$\\sqrt{\\frac{400}{3}}$",
+            "D": "$\\sqrt{\\frac{400}{4}}$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Free Vibration"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "For the truss shown in figure, the magnitude of the force in member $PR$ and the support reaction at $R$ are respectively",
+          "image": "q49.png",
+          "options": {
+            "A": "122.47 kN and 50 kN",
+            "B": "70.71 kN and 100 kN",
+            "C": "70.71 kN and 50 kN",
+            "D": "81.65 kN and 100 kN"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mechanics",
+          "topic": "Trusses"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "A ball of mass 0.1 kg, initially at rest, is dropped from height of 1 m. Ball hits the ground and bounces off the ground. Upon impact with the ground, the velocity reduces by 20%. The height (in m) to which the ball will rise is ______",
+          "answer": "0.64",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Impact"
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "A pinion with radius $r_1$, and inertia $I_1$ is driving a gear with radius $r_2$ and inertia $I_2$. Torque $\\tau_1$ is applied on pinion. The following are free body diagrams of pinion and gear showing important forces ($F_1$ and $F_2$) of interaction. Which of the following relations hold true?",
+          "image": "q51.png",
+          "options": {
+            "A": "$F_1 \\ne F_2;\\ \\tau_1 = I_1\\ddot{\\theta}_1; F_2 = I_2\\frac{r_1}{r_2^2}\\ddot{\\theta}_1$",
+            "B": "$F_1 = F_2;\\ \\tau_1 = \\left[I_1 + I_2\\left(\\frac{r_1}{r_2}\\right)^2\\right]\\ddot{\\theta}_1; F_2 = I_2\\frac{r_1}{r_2^2}\\ddot{\\theta}_1$",
+            "C": "$F_1 = F_2;\\ \\tau_1 = I_1\\ddot{\\theta}_1; F_2 = I_2\\frac{1}{r_2}\\ddot{\\theta}_2$",
+            "D": "$F_1 \\ne F_2;\\ \\tau_1 = \\left[I_1 + I_2\\left(\\frac{r_1}{r_2}\\right)^2\\right]\\ddot{\\theta}_1; F_2 = I_2\\frac{1}{r_2}\\ddot{\\theta}_2$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Gears"
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "A mobile phone has a small motor with an eccentric mass used for vibrator mode. The location of the eccentric mass on motor with respect to center of gravity (CG) of the mobile and the rest of the dimensions of the mobile phone are shown. The mobile is kept on a flat horizontal surface.\n\nGiven in addition that the eccentric mass = 2 grams, eccentricity = 2.19 mm, mass of the mobile = 90 grams, $g = 9.81$ $\\text{m/s}^2$. Uniform speed of the motor in RPM for which the mobile will get just lifted off the ground at the end Q is approximately",
+          "image": "q52.png",
+          "options": {
+            "A": "3000",
+            "B": "3500",
+            "C": "4000",
+            "D": "4500"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Balancing"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "A machine element is subjected to the following bi-axial state of stress: $\\sigma_x = 80$ MPa; $\\sigma_y = 20$ MPa; $\\tau_{xy} = 40$ MPa. If the shear strength of the material is 100 MPa, the factor of safety as per Tresca’s maximum shear stress theory is",
+          "options": {
+            "A": "1.0",
+            "B": "2.0",
+            "C": "2.5",
+            "D": "3.3"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Machine Design",
+          "topic": "Static Failure Theories"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "A cantilever beam with flexural rigidity of 200 $\\text{N.m}^2$ is loaded as shown in the figure. The deflection (in mm) at the tip of the beam is ______",
+          "image": "q54.png",
+          "answer": "0.24,0.28",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Deflection of Beams"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "A precision instrument package ($m = 1$ kg) needs to be mounted on a surface vibrating at 60 Hz. It is desired that only 5% of the base surface vibration amplitude be transmitted to the instrument. Assume that the isolation is designed with its natural frequency significantly lesser than 60 Hz, so that the effect of damping may be ignored. The stiffness (in N/m) of the required mounting pad is ______",
+          "answer": "6750,7150",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Vibration Isolation"
+        },
+        {
+          "number": 56,
+          "type": "NUMERIC",
+          "text": "A horizontal plate has been joined to a vertical post using four rivets arranged as shown in the figure. The magnitude of the load on the worst loaded rivet (in N) is ______",
+          "image": "q56.png",
+          "answer": "1835,1845",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Riveted Joints"
+        },
+        {
+          "number": 57,
+          "type": "SINGLE_CORRECT",
+          "text": "For flow through a pipe of radius $R$, the velocity and temperature distribution are as follows: $u(r,x) = C_1$, and $T(r,x) = C_2\\left[1 - \\left(\\frac{r}{R}\\right)^3\\right]$, where $C_1$ and $C_2$ are constants.\nThe bulk mean temperature is given by $T_m = \\frac{2}{U_m R^2}\\int_0^R u(r,x)T(r,x)\\,r\\mathrm{d}r$, with $U_m$ being the mean velocity of flow. The value of $T_m$ is",
+          "options": {
+            "A": "$\\frac{0.5C_2}{U_m}$",
+            "B": "$0.5C_2$",
+            "C": "$0.6C_2$",
+            "D": "$\\frac{0.6C_2}{U_m}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Heat Transfer",
+          "topic": "Internal Convection"
+        },
+        {
+          "number": 58,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the following pairs:\n$$\\begin{array}{|c|c|c|l|}\\hline & \\text{Equation} & & \\text{Physical Interpretation} \\\\ \\hline \\text{P} & \\nabla \\times \\vec{V} = 0 & \\text{I} & \\begin{array}{l} \\text{Incompressible} \\\\ \\text{continuity equation} \\end{array} \\\\ \\hline \\text{Q} & \\nabla \\cdot \\vec{V} = 0 & \\text{II} & \\text{Steady flow} \\\\ \\hline \\text{R} & \\frac{D\\vec{V}}{Dt} = 0 & \\text{III} & \\text{Irrotational flow} \\\\ \\hline \\text{S} & \\frac{\\partial \\vec{V}}{\\partial t} = 0 & \\text{IV} & \\begin{array}{l} \\text{Zero acceleration} \\\\ \\text{of fluid particle} \\end{array} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P-IV, Q-I, R-II, S-III",
+            "B": "P-IV, Q-III, R-I, S-II",
+            "C": "P-III, Q-I, R-IV, S-II",
+            "D": "P-III, Q-I, R-II, S-IV"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Fluid Mechanics",
+          "topic": "Fluid Kinematics"
+        },
+        {
+          "number": 59,
+          "type": "NUMERIC",
+          "text": "The velocity field of an incompressible flow is given by\n$\\mathbf{V} = (a_1x + a_2y + a_3z)\\mathbf{i} + (b_1x + b_2y + b_3z)\\mathbf{j} + (c_1x + c_2y + c_3z)\\mathbf{k}$, where $a_1 = 2$ and $c_3 = -4$. The value of $b_2$ is ______",
+          "answer": "1.9,2.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Continuity Equation"
+        },
+        {
+          "number": 60,
+          "type": "SINGLE_CORRECT",
+          "text": "A 10 mm diameter electrical conductor is covered by an insulation of 2 mm thickness. The conductivity of the insulation is 0.08 W/m-K and the convection coefficient at the insulation surface is 10 $\\text{W/m}^2\\text{-K}$. Addition of further insulation of the same material will",
+          "options": {
+            "A": "increase heat loss continuously",
+            "B": "decrease heat loss continuously",
+            "C": "increase heat loss to a maximum and then decrease heat loss",
+            "D": "decrease heat loss to a minimum and then increase heat loss"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Heat Transfer",
+          "topic": "Critical Radius of Insulation"
+        },
+        {
+          "number": 61,
+          "type": "NUMERIC",
+          "text": "Temperature of nitrogen in a vessel of volume 2 $\\text{m}^3$ is 288 K. A U-tube manometer connected to the vessel shows a reading of 70 cm of mercury (level higher in the end open to atmosphere). The universal gas constant is 8314 J/kmol-K, atmospheric pressure is 1.01325 bar, acceleration due to gravity is 9.81 $\\text{m/s}^2$ and density of mercury is 13600 $\\text{kg/m}^3$. The mass of nitrogen (in kg) in the vessel is ______",
+          "answer": "4.4,4.6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Ideal Gas"
+        },
+        {
+          "number": 62,
+          "type": "NUMERIC",
+          "text": "Air ($\\rho = 1.2\\ \\text{kg/m}^3$ and kinematic viscosity, $\\nu = 2 \\times 10^{-5}\\ \\text{m}^2\\text{/s}$) with a velocity of 2 m/s flows over the top surface of a flat plate of length 2.5 m. If the average value of friction coefficient is $C_f = \\frac{1.328}{\\sqrt{Re_x}}$, the total drag force (in N) per unit width of the plate is ______",
+          "answer": "0.0158,0.0162",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Boundary Layer"
+        },
+        {
+          "number": 63,
+          "type": "NUMERIC",
+          "text": "Water ($\\rho = 1000\\ \\text{kg/m}^3$) flows through a venturimeter with inlet diameter 80 mm and throat diameter 40 mm. The inlet and throat gauge pressures are measured to be 400 kPa and 130 kPa respectively. Assuming the venturimeter to be horizontal and neglecting friction, the inlet velocity (in m/s) is ______",
+          "answer": "6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Flow Measurement"
+        },
+        {
+          "number": 64,
+          "type": "NUMERIC",
+          "text": "A well insulated rigid container of volume 1 $\\text{m}^3$ contains 1.0 kg of an ideal gas [$C_p = 1000$ J/(kg.K) and $C_v = 800$ J/(kg.K)] at a pressure of $10^5$ Pa. A stirrer is rotated at constant rpm in the container for 1000 rotations and the applied torque is 100 N-m. The final temperature of the gas (in K) is ______",
+          "answer": "1283.4,1287.4",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "First Law of Thermodynamics"
+        },
+        {
+          "number": 65,
+          "type": "NUMERIC",
+          "text": "Steam enters a well insulated turbine and expands isentropically throughout. At an intermediate pressure, 20 percent of the mass is extracted for process heating and the remaining steam expands isentropically to 9 kPa.\n\nInlet to turbine: $P = 14$ MPa, $T = 560^\\circ$C, $h = 3486$ kJ/kg, $s = 6.6$ kJ/(kg.K)\nIntermediate stage: $h = 2776$ kJ/kg\nExit of turbine: $P = 9$ kPa, $h_f = 174$ kJ/kg, $h_g = 2574$ kJ/kg, $s_f = 0.6$ kJ/(kg.K), $s_g = 8.1$ kJ/(kg.K)\n\nIf the flow rate of steam entering the turbine is 100 kg/s, then the work output (in MW) is ______",
+          "answer": "123.56,127.56",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Steam Turbines"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1106 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-me-2012",
+  "exam": "GATE",
+  "branch": "ME",
+  "year": 2012,
+  "set": null,
+  "title": "GATE 2012 Mechanical Engineering",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "ME2012.pdf",
+    "answerKey": "official"
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "text": "Two steel truss members, AC and BC, each having cross sectional area of 100 mm$^2$, are subjected to a horizontal force $\\mathbf{F}$ as shown in figure. All the joints are hinged.",
+      "image": "p1.png"
+    },
+    {
+      "id": "p2",
+      "text": "A refrigerator operates between 120 kPa and 800 kPa in an ideal vapor compression cycle with R-134a as the refrigerant. The refrigerant enters the compressor as saturated vapor and leaves the condenser as saturated liquid. The mass flow rate of the refrigerant is 0.2 kg/s. Properties for R-134a are as follows:\n\nSaturated R-134a\n\n$$\\begin{array}{|l|c|c|}\\hline P\\text{ (kPa)} & 120 & 800 \\\\ \\hline T\\ (^\\circ\\text{C}) & -22.32 & 31.31 \\\\ \\hline h_f\\text{ (kJ/kg)} & 22.5 & 95.5 \\\\ \\hline h_g\\text{ (kJ/kg)} & 237 & 267.3 \\\\ \\hline s_f\\text{ (kJ/kg.K)} & 0.093 & 0.354 \\\\ \\hline s_g\\text{ (kJ/kg.K)} & 0.95 & 0.918 \\\\ \\hline \\end{array}$$\n\nSuperheated R-134a\n\n$$\\begin{array}{|l|c|}\\hline P\\text{ (kPa)} & 800 \\\\ \\hline T\\ (^\\circ\\text{C}) & 40 \\\\ \\hline h\\text{ (kJ/kg)} & 276.45 \\\\ \\hline s\\text{ (kJ/kg.K)} & 0.95 \\\\ \\hline \\end{array}$$"
+    },
+    {
+      "id": "p3",
+      "text": "Air enters an adiabatic nozzle at 300 kPa, 500 K with a velocity of 10 m/s. It leaves the nozzle at 100 kPa with a velocity of 180 m/s. The inlet area is 80 cm$^2$. The specific heat of air $C_p$ is 1008 J/kg.K."
+    },
+    {
+      "id": "p4",
+      "text": "For a particular project, eight activities are to be carried out. Their relationships with other activities and expected durations are mentioned in the table below.\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Activity} & \\text{Predecessors} & \\text{Duration (days)} \\\\ \\hline \\text{a} & - & 3 \\\\ \\hline \\text{b} & \\text{a} & 4 \\\\ \\hline \\text{c} & \\text{a} & 5 \\\\ \\hline \\text{d} & \\text{a} & 4 \\\\ \\hline \\text{e} & \\text{b} & 2 \\\\ \\hline \\text{f} & \\text{d} & 9 \\\\ \\hline \\text{g} & \\text{c, e} & 6 \\\\ \\hline \\text{h} & \\text{f, g} & 2 \\\\ \\hline \\end{array}$$"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Mechanical Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "In abrasive jet machining, as the distance between the nozzle tip and the work surface increases, the material removal rate",
+          "options": {
+            "A": "increases continuously.",
+            "B": "decreases continuously.",
+            "C": "decreases, becomes stable and then increases.",
+            "D": "increases, becomes stable and then decreases."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Unconventional Machining"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the following metal forming processes with their associated stresses in the workpiece.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Metal forming process} & \\text{Type of stress} \\\\ \\hline \\text{1. Coining} & \\text{P. Tensile} \\\\ \\hline \\text{2. Wire Drawing} & \\text{Q. Shear} \\\\ \\hline \\text{3. Blanking} & \\text{R. Tensile and compressive} \\\\ \\hline \\text{4. Deep Drawing} & \\text{S. Compressive} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "1-S, 2-P, 3-Q, 4-R",
+            "B": "1-S, 2-P, 3-R, 4-Q",
+            "C": "1-P, 2-Q, 3-S, 4-R",
+            "D": "1-P, 2-R, 3-Q, 4-S"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metal Forming"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "In an interchangeable assembly, shafts of size $25.000^{+0.040}_{-0.010}$ mm mate with holes of size $25.000^{+0.030}_{+0.020}$ mm. The maximum interference (in microns) in the assembly is",
+          "options": {
+            "A": "40",
+            "B": "30",
+            "C": "20",
+            "D": "10"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Limits, Fits and Tolerances"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "During normalizing process of steel, the specimen is heated",
+          "options": {
+            "A": "between the upper and lower critical temperature and cooled in still air.",
+            "B": "above the upper critical temperature and cooled in furnace.",
+            "C": "above the upper critical temperature and cooled in still air.",
+            "D": "between the upper and lower critical temperature and cooled in furnace."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Heat Treatment"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Oil flows through a 200 mm diameter horizontal cast iron pipe (friction factor, $f = 0.0225$) of length 500 m. The volumetric flow rate is 0.2 m$^3$/s. The head loss (in m) due to friction is (assume $g = 9.81$ m/s$^2$)",
+          "options": {
+            "A": "116.18",
+            "B": "0.116",
+            "C": "18.22",
+            "D": "232.36"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Pipe Flow"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "For an opaque surface, the absorptivity $(\\alpha)$, transmissivity $(\\tau)$ and reflectivity $(\\rho)$ are related by the equation:",
+          "options": {
+            "A": "$\\alpha+\\rho=\\tau$",
+            "B": "$\\rho+\\alpha+\\tau=0$",
+            "C": "$\\alpha+\\rho=1$",
+            "D": "$\\alpha+\\rho=0$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Heat Transfer",
+          "topic": "Radiation"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Steam enters an adiabatic turbine operating at steady state with an enthalpy of 3251.0 kJ/kg and leaves as a saturated mixture at 15 kPa with quality (dryness fraction) 0.9. The enthalpies of the saturated liquid and vapor at 15 kPa are $h_f = 225.94$ kJ/kg and $h_g = 2598.3$ kJ/kg respectively. The mass flow rate of steam is 10 kg/s. Kinetic and potential energy changes are negligible. The power output of the turbine in MW is",
+          "options": {
+            "A": "6.5",
+            "B": "8.9",
+            "C": "9.1",
+            "D": "27.0"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Steam Turbines"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "The following are the data for two crossed helical gears used for speed reduction:\nGear I : Pitch circle diameter in the plane of rotation 80 mm and helix angle 30°\nGear II : Pitch circle diameter in the plane of rotation 120 mm and helix angle 22.5°\n\nIf the input speed is 1440 rpm, the output speed in rpm is",
+          "options": {
+            "A": "1200",
+            "B": "900",
+            "C": "875",
+            "D": "720"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Gears"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "A solid disc of radius $r$ rolls without slipping on a horizontal floor with angular velocity $\\omega$ and angular acceleration $\\alpha$. The magnitude of the acceleration of the point of contact on the disc is",
+          "options": {
+            "A": "zero",
+            "B": "$r\\alpha$",
+            "C": "$\\sqrt{(r\\alpha)^2+(r\\omega^2)^2}$",
+            "D": "$r\\omega^2$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mechanics",
+          "topic": "Rolling Motion"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "A thin walled spherical shell is subjected to an internal pressure. If the radius of the shell is increased by 1% and the thickness is reduced by 1%, with the internal pressure remaining the same, the percentage change in the circumferential (hoop) stress is",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "1.08",
+            "D": "2.02"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Mechanics of Materials",
+          "topic": "Thin Cylinders"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "The area enclosed between the straight line $y = x$ and the parabola $y = x^2$ in the $x$-$y$ plane is",
+          "options": {
+            "A": "1/6",
+            "B": "1/4",
+            "C": "1/3",
+            "D": "1/2"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Definite Integrals"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the function $f(x)=|x|$ in the interval $-1\\le x\\le 1$. At the point $x = 0$, $f(x)$ is",
+          "options": {
+            "A": "continuous and differentiable.",
+            "B": "non-continuous and differentiable.",
+            "C": "continuous and non-differentiable.",
+            "D": "neither continuous nor differentiable."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Continuity and Differentiability"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following is NOT a decision taken during the aggregate production planning stage?",
+          "options": {
+            "A": "Scheduling of machines",
+            "B": "Amount of labour to be committed",
+            "C": "Rate at which production should happen",
+            "D": "Inventory to be carried forward"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Industrial Engineering",
+          "topic": "Aggregate Planning"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "$\\lim_{x\\to 0}\\left(\\frac{1-\\cos x}{x^2}\\right)$ is",
+          "options": {
+            "A": "1/4",
+            "B": "1/2",
+            "C": "1",
+            "D": "2"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Limits"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "A CNC vertical milling machine has to cut a straight slot of 10 mm width and 2 mm depth by a cutter of 10 mm diameter between points (0, 0) and (100, 100) on the XY plane (dimensions in mm). The feed rate used for milling is 50 mm/min. Milling time for the slot (in seconds) is",
+          "options": {
+            "A": "120",
+            "B": "170",
+            "C": "180",
+            "D": "240"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "CNC Machines"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "A solid cylinder of diameter 100 mm and height 50 mm is forged between two frictionless flat dies to a height of 25 mm. The percentage change in diameter is",
+          "options": {
+            "A": "0",
+            "B": "2.07",
+            "C": "20.7",
+            "D": "41.4"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metal Forming"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "The velocity triangles at the inlet and exit of the rotor of a turbomachine are shown. $V$ denotes the absolute velocity of the fluid, $W$ denotes the relative velocity of the fluid and $U$ denotes the blade velocity. Subscripts 1 and 2 refer to inlet and outlet respectively. If $V_2 = W_1$ and $V_1 = W_2$, then the degree of reaction is",
+          "image": "q17.png",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "0.5",
+            "D": "0.25"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Hydraulic Machines"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following configurations has the highest fin effectiveness?",
+          "options": {
+            "A": "Thin, closely spaced fins",
+            "B": "Thin, widely spaced fins",
+            "C": "Thick, widely spaced fins",
+            "D": "Thick, closely spaced fins"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Heat Transfer",
+          "topic": "Fins"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "An ideal gas of mass $m$ and temperature $T_1$ undergoes a reversible isothermal process from an initial pressure $P_1$ to final pressure $P_2$. The heat loss during the process is $Q$. The entropy change $\\Delta S$ of the gas is",
+          "options": {
+            "A": "$mR\\ln\\left(\\frac{P_2}{P_1}\\right)$",
+            "B": "$mR\\ln\\left(\\frac{P_1}{P_2}\\right)$",
+            "C": "$mR\\ln\\left(\\frac{P_2}{P_1}\\right)-\\frac{Q}{T_1}$",
+            "D": "zero"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Entropy"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "In the mechanism given below, if the angular velocity of the eccentric circular disc is 1 rad/s, the angular velocity (rad/s) of the follower link for the instant shown in the figure is\n\nNote: All dimensions are in mm.",
+          "image": "q20.png",
+          "options": {
+            "A": "0.05",
+            "B": "0.1",
+            "C": "5.0",
+            "D": "10.0"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Cams"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "A circular solid disc of uniform thickness 20 mm, radius 200 mm and mass 20 kg, is used as a flywheel. If it rotates at 600 rpm, the kinetic energy of the flywheel, in Joules is",
+          "options": {
+            "A": "395",
+            "B": "790",
+            "C": "1580",
+            "D": "3160"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Flywheel"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "A cantilever beam of length $L$ is subjected to a moment $M$ at the free end. The moment of inertia of the beam cross section about the neutral axis is $I$ and the Young’s modulus is $E$. The magnitude of the maximum deflection is",
+          "options": {
+            "A": "$\\frac{ML^2}{2EI}$",
+            "B": "$\\frac{ML^2}{EI}$",
+            "C": "$\\frac{2ML^2}{EI}$",
+            "D": "$\\frac{4ML^2}{EI}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Mechanics of Materials",
+          "topic": "Deflection of Beams"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "For a long slender column of uniform cross section, the ratio of critical buckling load for the case with both ends clamped to the case with both ends hinged is",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "4",
+            "D": "8"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Mechanics of Materials",
+          "topic": "Buckling of Columns"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "At $x = 0$, the function $f(x)=x^3+1$ has",
+          "options": {
+            "A": "a maximum value",
+            "B": "a minimum value",
+            "C": "a singularity",
+            "D": "a point of inflection"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "For the spherical surface $x^2+y^2+z^2=1$, the unit outward normal vector at the point $(\\frac{1}{\\sqrt{2}},\\frac{1}{\\sqrt{2}},0)$ is given by",
+          "options": {
+            "A": "$\\frac{1}{\\sqrt{2}}\\hat{i}+\\frac{1}{\\sqrt{2}}\\hat{j}$",
+            "B": "$\\frac{1}{\\sqrt{2}}\\hat{i}-\\frac{1}{\\sqrt{2}}\\hat{j}$",
+            "C": "$\\hat{k}$",
+            "D": "$\\frac{1}{\\sqrt{3}}\\hat{i}+\\frac{1}{\\sqrt{3}}\\hat{j}+\\frac{1}{\\sqrt{3}}\\hat{k}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "The homogeneous state of stress for a metal part undergoing plastic deformation is\n\n$$T=\\begin{pmatrix}10&5&0\\\\5&20&0\\\\0&0&-10\\end{pmatrix},$$\n\nwhere the stress component values are in MPa. Using von Mises yield criterion, the value of estimated shear yield stress, in MPa is",
+          "options": {
+            "A": "9.50",
+            "B": "16.07",
+            "C": "28.52",
+            "D": "49.41"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Mechanics of Materials",
+          "topic": "Theories of Failure"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "Details pertaining to an orthogonal metal cutting process are given below.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Chip thickness ratio} & 0.4 \\\\ \\hline \\text{Undeformed thickness} & \\text{0.6 mm} \\\\ \\hline \\text{Rake angle} & +10^\\circ \\\\ \\hline \\text{Cutting speed} & \\text{2.5 m/s} \\\\ \\hline \\text{Mean thickness of primary shear zone} & \\text{25 microns} \\\\ \\hline \\end{array}$$\n\nThe shear strain rate in s$^{-1}$ during the process is",
+          "options": {
+            "A": "$0.1781\\times10^5$",
+            "B": "$0.7754\\times10^5$",
+            "C": "$1.0104\\times10^5$",
+            "D": "$4.397\\times10^5$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Orthogonal Cutting"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "In a single pass drilling operation, a through hole of 15 mm diameter is to be drilled in a steel plate of 50 mm thickness. Drill spindle speed is 500 rpm, feed is 0.2 mm/rev and drill point angle is 118°. Assuming 2 mm clearance at approach and exit, the total drill time (in seconds) is",
+          "options": {
+            "A": "35.1",
+            "B": "32.4",
+            "C": "31.2",
+            "D": "30.1"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Drilling"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider two infinitely long thin concentric tubes of circular cross section as shown in the figure. If $D_1$ and $D_2$ are the diameters of the inner and outer tubes respectively, then the view factor $F_{22}$ is given by",
+          "image": "q29.png",
+          "options": {
+            "A": "$\\left(\\frac{D_2}{D_1}\\right)-1$",
+            "B": "zero",
+            "C": "$\\left(\\frac{D_1}{D_2}\\right)$",
+            "D": "$1-\\left(\\frac{D_1}{D_2}\\right)$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Heat Transfer",
+          "topic": "View Factor"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "An incompressible fluid flows over a flat plate with zero pressure gradient. The boundary layer thickness is 1 mm at a location where the Reynolds number is 1000. If the velocity of the fluid alone is increased by a factor of 4, then the boundary layer thickness at the same location, in mm will be",
+          "options": {
+            "A": "4",
+            "B": "2",
+            "C": "0.5",
+            "D": "0.25"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Fluid Mechanics",
+          "topic": "Boundary Layer"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "A room contains 35 kg of dry air and 0.5 kg of water vapor. The total pressure and temperature of air in the room are 100 kPa and 25°C respectively. Given that the saturation pressure for water at 25°C is 3.17 kPa, the relative humidity of the air in the room is",
+          "options": {
+            "A": "67%",
+            "B": "55%",
+            "C": "83%",
+            "D": "71%"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Psychrometry"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "A fillet welded joint is subjected to transverse loading $F$ as shown in the figure. Both legs of the fillets are of 10 mm size and the weld length is 30 mm. If the allowable shear stress of the weld is 94 MPa, considering the minimum throat area of the weld, the maximum allowable transverse load in kN is",
+          "image": "q32.png",
+          "options": {
+            "A": "14.44",
+            "B": "17.92",
+            "C": "19.93",
+            "D": "22.16"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Machine Design",
+          "topic": "Welded Joints"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "A concentrated mass $m$ is attached at the centre of a rod of length $2L$ as shown in the figure. The rod is kept in a horizontal equilibrium position by a spring of stiffness $k$. For very small amplitude of vibration, neglecting the weights of the rod and spring, the undamped natural frequency of the system is",
+          "image": "q33.png",
+          "options": {
+            "A": "$\\sqrt{\\frac{k}{m}}$",
+            "B": "$\\sqrt{\\frac{2k}{m}}$",
+            "C": "$\\sqrt{\\frac{k}{2m}}$",
+            "D": "$\\sqrt{\\frac{4k}{m}}$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Natural Frequency"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "The state of stress at a point under plane stress condition is\n\n$\\sigma_{xx} = 40$ MPa, $\\sigma_{yy} = 100$ MPa and $\\tau_{xy} = 40$ MPa.\n\nThe radius of the Mohr’s circle representing the given state of stress in MPa is",
+          "options": {
+            "A": "40",
+            "B": "50",
+            "C": "60",
+            "D": "100"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Mechanics of Materials",
+          "topic": "Mohr’s Circle"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "The inverse Laplace transform of the function $F(s)=\\frac{1}{s(s+1)}$ is given by",
+          "options": {
+            "A": "$f(t)=\\sin t$",
+            "B": "$f(t)=e^{-t}\\sin t$",
+            "C": "$f(t)=e^{-t}$",
+            "D": "$f(t)=1-e^{-t}$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "For the matrix $\\mathbf{A}=\\begin{bmatrix}5&3\\\\1&3\\end{bmatrix}$, ONE of the normalized eigen vectors is given as",
+          "options": {
+            "A": "$\\begin{pmatrix}\\frac{1}{2}\\\\\\frac{\\sqrt{3}}{2}\\end{pmatrix}$",
+            "B": "$\\begin{pmatrix}\\frac{1}{\\sqrt{2}}\\\\\\frac{-1}{\\sqrt{2}}\\end{pmatrix}$",
+            "C": "$\\begin{pmatrix}\\frac{3}{\\sqrt{10}}\\\\\\frac{-1}{\\sqrt{10}}\\end{pmatrix}$",
+            "D": "$\\begin{pmatrix}\\frac{1}{\\sqrt{5}}\\\\\\frac{2}{\\sqrt{5}}\\end{pmatrix}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "Calculate the punch size in mm, for a circular blanking operation for which details are given below.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Size of the blank} & \\text{25 mm} \\\\ \\hline \\text{Thickness of the sheet} & \\text{2 mm} \\\\ \\hline \\text{Radial clearance between punch and die} & \\text{0.06 mm} \\\\ \\hline \\text{Die allowance} & \\text{0.05 mm} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "24.83",
+            "B": "24.89",
+            "C": "25.01",
+            "D": "25.17"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Sheet Metal Forming"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "In a single pass rolling process using 410 mm diameter steel rollers, a strip of width 140 mm and thickness 8 mm undergoes 10 % reduction of thickness. The angle of bite in radians is",
+          "options": {
+            "A": "0.006",
+            "B": "0.031",
+            "C": "0.062",
+            "D": "0.600"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Rolling"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "In a DC arc welding operation, the voltage-arc length characteristic was obtained as $V_{arc}=20+5l$ where the arc length $l$ was varied between 5 mm and 7 mm. Here $V_{arc}$ denotes the arc voltage in Volts. The arc current was varied from 400 A to 500 A. Assuming linear power source characteristic, the open circuit voltage and the short circuit current for the welding operation are",
+          "options": {
+            "A": "45 V, 450 A",
+            "B": "75 V, 750 A",
+            "C": "95 V, 950 A",
+            "D": "150 V, 1500 A"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Welding"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "A large tank with a nozzle attached contains three immiscible, inviscid fluids as shown. Assuming that the changes in $h_1$, $h_2$ and $h_3$ are negligible, the instantaneous discharge velocity is",
+          "image": "q40.png",
+          "options": {
+            "A": "$\\sqrt{2gh_3\\left(1+\\frac{\\rho_1}{\\rho_3}\\frac{h_1}{h_3}+\\frac{\\rho_2}{\\rho_3}\\frac{h_2}{h_3}\\right)}$",
+            "B": "$\\sqrt{2g\\left(h_1+h_2+h_3\\right)}$",
+            "C": "$\\sqrt{2g\\left(\\frac{\\rho_1h_1+\\rho_2h_2+\\rho_3h_3}{\\rho_1+\\rho_2+\\rho_3}\\right)}$",
+            "D": "$\\sqrt{2g\\left(\\frac{\\rho_1h_2h_3+\\rho_2h_3h_1+\\rho_3h_1h_2}{\\rho_1h_1+\\rho_2h_2+\\rho_3h_3}\\right)}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Fluid Mechanics",
+          "topic": "Bernoulli Equation"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "Water ($C_p = 4.18$ kJ/kg.K) at 80°C enters a counterflow heat exchanger with a mass flow rate of 0.5 kg/s. Air ($C_p = 1$ kJ/kg.K) enters at 30°C with a mass flow rate of 2.09 kg/s. If the effectiveness of the heat exchanger is 0.8, the LMTD (in °C) is",
+          "options": {
+            "A": "40",
+            "B": "20",
+            "C": "10",
+            "D": "5"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Heat Transfer",
+          "topic": "Heat Exchangers"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "A solid steel cube constrained on all six faces is heated so that the temperature rises uniformly by $\\Delta T$. If the thermal coefficient of the material is $\\alpha$, Young’s modulus is $E$ and the Poisson’s ratio is $\\upsilon$, the thermal stress developed in the cube due to heating is",
+          "options": {
+            "A": "$-\\frac{\\alpha(\\Delta T)E}{(1-2\\upsilon)}$",
+            "B": "$-\\frac{2\\alpha(\\Delta T)E}{(1-2\\upsilon)}$",
+            "C": "$-\\frac{3\\alpha(\\Delta T)E}{(1-2\\upsilon)}$",
+            "D": "$-\\frac{\\alpha(\\Delta T)E}{3(1-2\\upsilon)}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Mechanics of Materials",
+          "topic": "Thermal Stresses"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "A solid circular shaft needs to be designed to transmit a torque of 50 N.m. If the allowable shear stress of the material is 140 MPa, assuming a factor of safety of 2, the minimum allowable design diameter in mm is",
+          "options": {
+            "A": "8",
+            "B": "16",
+            "C": "24",
+            "D": "32"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Machine Design",
+          "topic": "Shafts"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "A force of 400 N is applied to the brake drum of 0.5 m diameter in a band-brake system as shown in the figure, where the wrapping angle is 180°. If the coefficient of friction between the drum and the band is 0.25, the braking torque applied, in N.m is",
+          "image": "q44.png",
+          "options": {
+            "A": "100.6",
+            "B": "54.4",
+            "C": "22.1",
+            "D": "15.7"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Machine Design",
+          "topic": "Brakes"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "A box contains 4 red balls and 6 black balls. Three balls are selected randomly from the box one after another, without replacement. The probability that the selected set contains one red ball and two black balls is",
+          "options": {
+            "A": "1/20",
+            "B": "1/12",
+            "C": "3/10",
+            "D": "1/2"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the differential equation $x^2\\frac{d^2y}{dx^2}+x\\frac{dy}{dx}-4y=0$ with the boundary conditions of $y(0)=0$ and $y(1)=1$. The complete solution of the differential equation is",
+          "options": {
+            "A": "$x^2$",
+            "B": "$\\sin\\left(\\frac{\\pi x}{2}\\right)$",
+            "C": "$e^x\\sin\\left(\\frac{\\pi x}{2}\\right)$",
+            "D": "$e^{-x}\\sin\\left(\\frac{\\pi x}{2}\\right)$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "$$\\begin{array}{ll}x+2y+z&=4\\\\2x+y+2z&=5\\\\x-y+z&=1\\end{array}$$\n\nThe system of algebraic equations given above has",
+          "options": {
+            "A": "a unique solution of $x = 1$, $y = 1$ and $z = 1$.",
+            "B": "only the two solutions of ($x = 1$, $y = 1$, $z = 1$) and ($x = 2$, $y = 1$, $z = 0$).",
+            "C": "infinite number of solutions.",
+            "D": "no feasible solution."
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Systems of Linear Equations"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "If $\\mathbf{F} = 1$ kN, the magnitude of the vertical reaction force developed at the point B in kN is",
+          "options": {
+            "A": "0.63",
+            "B": "0.32",
+            "C": "1.26",
+            "D": "1.46"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mechanics",
+          "topic": "Trusses",
+          "passage": "p1"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "The maximum force $\\mathbf{F}$ in kN that can be applied at $C$ such that the axial stress in any of the truss members DOES NOT exceed 100 MPa is",
+          "options": {
+            "A": "8.17",
+            "B": "11.15",
+            "C": "14.14",
+            "D": "22.30"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mechanics",
+          "topic": "Trusses",
+          "passage": "p1"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "The rate at which heat is extracted, in kJ/s from the refrigerated space is",
+          "options": {
+            "A": "28.3",
+            "B": "42.9",
+            "C": "34.4",
+            "D": "14.6"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Refrigeration",
+          "passage": "p2"
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "The power required for the compressor in kW is",
+          "options": {
+            "A": "5.94",
+            "B": "1.83",
+            "C": "7.9",
+            "D": "39.5"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Refrigeration",
+          "passage": "p2"
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "The exit temperature of the air is",
+          "options": {
+            "A": "516 K",
+            "B": "532 K",
+            "C": "484 K",
+            "D": "468 K"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Steady Flow Energy Equation",
+          "passage": "p3"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "The exit area of the nozzle in cm$^2$ is",
+          "options": {
+            "A": "90.1",
+            "B": "56.3",
+            "C": "4.4",
+            "D": "12.9"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Steady Flow Energy Equation",
+          "passage": "p3"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "The critical path for the project is",
+          "options": {
+            "A": "a – b – e – g – h",
+            "B": "a – c – g – h",
+            "C": "a – d – f – h",
+            "D": "a – b – c – f – h"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Industrial Engineering",
+          "topic": "PERT and CPM",
+          "passage": "p4"
+        },
+        {
+          "number": 55,
+          "type": "SINGLE_CORRECT",
+          "text": "If the duration of activity f alone is changed from 9 to 10 days, then the",
+          "options": {
+            "A": "critical path remains the same and the total duration to complete the project changes to 19 days.",
+            "B": "critical path and the total duration to complete the project remain the same.",
+            "C": "critical path changes but the total duration to complete the project remains the same.",
+            "D": "critical path changes and the total duration to complete the project changes to 17 days."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "PERT and CPM",
+          "passage": "p4"
+        }
+      ]
+    },
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 56,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most appropriate alternative from the options given below to complete the following sentence:\n\nSuresh’s dog is the one ______ was hurt in the stampede.",
+          "options": {
+            "A": "that",
+            "B": "which",
+            "C": "who",
+            "D": "whom"
+          },
+          "answer": null,
+          "cancelled": true,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion",
+          "note": "The official key gives \"Marks to All\"."
+        },
+        {
+          "number": 57,
+          "type": "SINGLE_CORRECT",
+          "text": "The cost function for a product in a firm is given by $5q^2$, where $q$ is the amount of production. The firm can sell the product at a market price of ₹ 50 per unit. The number of units to be produced by the firm such that the profit is maximized is",
+          "options": {
+            "A": "5",
+            "B": "10",
+            "C": "15",
+            "D": "25"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 58,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most appropriate alternative from the options given below to complete the following sentence:\n\nDespite several ______ the mission succeeded in its attempt to resolve the conflict.",
+          "options": {
+            "A": "attempts",
+            "B": "setbacks",
+            "C": "meetings",
+            "D": "delegations"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following options is the closest in meaning to the word given below?\n\nMitigate",
+          "options": {
+            "A": "Diminish",
+            "B": "Divulge",
+            "C": "Dedicate",
+            "D": "Denote"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 60,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the grammatically INCORRECT sentence:",
+          "options": {
+            "A": "They gave us the money back less the service charges of Three Hundred rupees.",
+            "B": "This country’s expenditure is not less than that of Bangladesh.",
+            "C": "The committee initially asked for a funding of Fifty Lakh rupees, but later settled for a lesser sum.",
+            "D": "This country’s expenditure on educational reforms is very less."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Grammar"
+        },
+        {
+          "number": 61,
+          "type": "SINGLE_CORRECT",
+          "text": "Given the sequence of terms, AD CG FK JP, the next term is",
+          "options": {
+            "A": "OV",
+            "B": "OW",
+            "C": "PV",
+            "D": "PW"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Letter Series"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "Wanted Temporary, Part-time persons for the post of Field Interviewer to conduct personal interviews to collect and collate economic data. Requirements: High School-pass, must be available for Day, Evening and Saturday work. Transportation paid, expenses reimbursed.\n\nWhich one of the following is the best inference from the above advertisement?",
+          "options": {
+            "A": "Gender-discriminatory",
+            "B": "Xenophobic",
+            "C": "Not designed to make the post attractive",
+            "D": "Not gender-discriminatory"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical Inference"
+        },
+        {
+          "number": 63,
+          "type": "SINGLE_CORRECT",
+          "text": "A political party orders an arch for the entrance to the ground in which the annual convention is being held. The profile of the arch follows the equation $y = 2x - 0.1x^2$ where $y$ is the height of the arch in meters. The maximum possible height of the arch is",
+          "options": {
+            "A": "8 meters",
+            "B": "10 meters",
+            "C": "12 meters",
+            "D": "14 meters"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 64,
+          "type": "SINGLE_CORRECT",
+          "text": "An automobile plant contracted to buy shock absorbers from two suppliers X and Y. X supplies 60% and Y supplies 40% of the shock absorbers. All shock absorbers are subjected to a quality test. The ones that pass the quality test are considered reliable. Of X’s shock absorbers, 96% are reliable. Of Y’s shock absorbers, 72% are reliable.\n\nThe probability that a randomly chosen shock absorber, which is found to be reliable, is made by Y is",
+          "options": {
+            "A": "0.288",
+            "B": "0.334",
+            "C": "0.667",
+            "D": "0.720"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        },
+        {
+          "number": 65,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following assertions are CORRECT?\n\nP: Adding 7 to each entry in a list adds 7 to the mean of the list\nQ: Adding 7 to each entry in a list adds 7 to the standard deviation of the list\nR: Doubling each entry in a list doubles the mean of the list\nS: Doubling each entry in a list leaves the standard deviation of the list unchanged",
+          "options": {
+            "A": "P, Q",
+            "B": "Q, R",
+            "C": "P, R",
+            "D": "R, S"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Averages"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,956 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ce-2025-set-1",
+  "exam": "GATE",
+  "branch": "CE",
+  "year": 2025,
+  "set": 1,
+  "title": "GATE 2025 Civil Engineering, Set 1",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2026.iitg.ac.in",
+    "file": "2025_CE12025.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Is there any good show ______ television tonight?\n\nSelect the most appropriate option to complete the above sentence.",
+          "options": {
+            "A": "in",
+            "B": "at",
+            "C": "within",
+            "D": "on"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Prepositions"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "As the police officer was found guilty of embezzlement, he was ______ dismissed from the service in accordance with the Service Rules.\n\nSelect the most appropriate option to complete the above sentence.",
+          "options": {
+            "A": "sumptuously",
+            "B": "brazenly",
+            "C": "unintentionally",
+            "D": "summarily"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "The sum of the following infinite series is:\n\n$$\\frac{1}{1!} + \\frac{1}{2!} + \\frac{1}{3!} + \\frac{1}{4!} + \\frac{1}{5!} + \\cdots$$",
+          "options": {
+            "A": "$\\pi$",
+            "B": "$1 + e$",
+            "C": "$e - 1$",
+            "D": "$e$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Infinite Series"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "A thin wire is used to construct all the edges of a cube of 1 m side by bending, cutting and soldering the wire. If the wire is 12 m long, what is the minimum number of cuts required to construct the wire frame to form the cube?",
+          "options": {
+            "A": "3",
+            "B": "4",
+            "C": "6",
+            "D": "12"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Spatial Aptitude"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "The figures I, II and III are parts of a sequence. Which one of the following options comes next in the sequence at IV?",
+          "image": "ga-q5.png",
+          "optionImages": {
+            "A": "ga-q5-a.png",
+            "B": "ga-q5-b.png",
+            "C": "ga-q5-c.png",
+            "D": "ga-q5-d.png"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Figure Series"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "“Why do they pull down and do away with crooked streets, I wonder, which are my delight, and hurt no man living? Every day the wealthier nations are pulling down one or another in their capitals and their great towns: they do not know why they do it; neither do I. It ought to be enough, surely, to drive the great broad ways which commerce needs and which are the life-channels of a modern city, without destroying all history and all the humanity in between: the islands of the past.”\n\n(From Hilaire Belloc’s “The Crooked Streets”)\n\nBased only on the information provided in the above passage, which one of the following statements is true?",
+          "options": {
+            "A": "The author of the passage takes delight in wondering.",
+            "B": "The wealthier nations are pulling down the crooked streets in their capitals.",
+            "C": "In the past, crooked streets were only built on islands.",
+            "D": "Great broad ways are needed to protect commerce and history."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Rohit goes to a restaurant for lunch at about 1 PM. When he enters the restaurant, he notices that the hour and minute hands on the wall clock are exactly coinciding. After about an hour, when he leaves the restaurant, he notices that the clock hands are again exactly coinciding. How much time (in minutes) did Rohit spend at the restaurant?",
+          "options": {
+            "A": "$64\\frac{6}{11}$",
+            "B": "$66\\frac{5}{13}$",
+            "C": "$65\\frac{5}{11}$",
+            "D": "$66\\frac{6}{13}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Clocks"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "A color model is shown in the figure with color codes: Yellow (Y), Magenta (M), Cyan (Cy), Red (R), Blue (Bl), Green (G), and Black (K).\n\nWhich one of the following options displays the color codes that are consistent with the color model?",
+          "image": "ga-q8.png",
+          "optionImages": {
+            "A": "ga-q8-a.png",
+            "B": "ga-q8-b.png",
+            "C": "ga-q8-c.png",
+            "D": "ga-q8-d.png"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Venn Diagrams"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "A circle with center at $(x, y) = (0.5, 0)$ and radius = 0.5 intersects with another circle with center at $(x, y) = (1, 1)$ and radius = 1 at two points. One of the points of intersection $(x, y)$ is:",
+          "options": {
+            "A": "$(0, 0)$",
+            "B": "$(0.2, 0.4)$",
+            "C": "$(0.5, 0.5)$",
+            "D": "$(1, 2)$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Coordinate Geometry"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "An object is said to have an $n$-fold rotational symmetry if the object, rotated by an angle of $\\frac{2\\pi}{n}$, is identical to the original.\n\nWhich one of the following objects exhibits 4-fold rotational symmetry about an axis perpendicular to the plane of the screen?\n\nNote: The figures shown are representative.",
+          "optionImages": {
+            "A": "ga-q10-a.png",
+            "B": "ga-q10-b.png",
+            "C": "ga-q10-c.png",
+            "D": "ga-q10-d.png"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Rotational Symmetry"
+        }
+      ]
+    },
+    {
+      "title": "Civil Engineering",
+      "questions": [
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "Suppose $\\lambda$ is an eigenvalue of matrix $A$ and $x$ is the corresponding eigenvector. Let $x$ also be an eigenvector of the matrix $B = A - 2I$, where $I$ is the identity matrix. Then, the eigenvalue of $B$ corresponding to the eigenvector $x$ is equal to",
+          "options": {
+            "A": "$\\lambda$",
+            "B": "$\\lambda + 2$",
+            "C": "$2\\lambda$",
+            "D": "$\\lambda - 2$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $A = \\begin{bmatrix} 1 & 1 \\\\ 1 & 3 \\\\ -2 & -3 \\end{bmatrix}$ and $b = \\begin{bmatrix} b_1 \\\\ b_2 \\\\ b_3 \\end{bmatrix}$. For $Ax = b$ to be solvable, which one of the following options is the correct condition on $b_1$, $b_2$, and $b_3$:",
+          "options": {
+            "A": "$b_1 + b_2 + b_3 = 1$",
+            "B": "$3b_1 + b_2 + 2b_3 = 0$",
+            "C": "$b_1 + 3b_2 + b_3 = 2$",
+            "D": "$b_1 + b_2 + b_3 = 2$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "System of Linear Equations"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following options is the correct Fourier series of the periodic function $f(x)$ described below:\n\n$$f(x) = \\begin{cases} 0 & \\text{if } -2 < x < -1 \\\\ 2k & \\text{if } -1 < x < 1 \\\\ 0 & \\text{if } 1 < x < 2 \\end{cases} \\;; \\quad \\text{period} = 4$$",
+          "options": {
+            "A": "$f(x) = \\frac{k}{2} + \\frac{2k}{\\pi}\\left(\\cos\\frac{\\pi}{2}x - \\frac{1}{3}\\cos\\frac{3\\pi}{2}x + \\frac{1}{5}\\cos\\frac{5\\pi}{2}x - + \\cdots\\right)$",
+            "B": "$f(x) = \\frac{k}{2} + \\frac{2k}{\\pi}\\left(\\sin\\frac{\\pi}{2}x - \\frac{1}{3}\\sin\\frac{3\\pi}{2}x + \\frac{1}{5}\\sin\\frac{5\\pi}{2}x - + \\cdots\\right)$",
+            "C": "$f(x) = k + \\frac{4k}{\\pi}\\left(\\cos\\frac{\\pi}{2}x - \\frac{1}{3}\\cos\\frac{3\\pi}{2}x + \\frac{1}{5}\\cos\\frac{5\\pi}{2}x - + \\cdots\\right)$",
+            "D": "$f(x) = k + \\frac{4k}{\\pi}\\left(\\sin\\frac{\\pi}{2}x - \\frac{1}{3}\\sin\\frac{3\\pi}{2}x + \\frac{1}{5}\\sin\\frac{5\\pi}{2}x - + \\cdots\\right)$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Fourier Series"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "$X$ is a random variable that can take any one of the values 0, 1, 7, 11, and 12. The probability mass function for $X$ is\n\n$P(X = 0) = 0.4$; $P(X = 1) = 0.3$; $P(X = 7) = 0.1$;\n\n$P(X = 11) = 0.1$; $P(X = 12) = 0.1$\n\nThen, the variance of $X$ is",
+          "options": {
+            "A": "20.81",
+            "B": "28.40",
+            "C": "31.70",
+            "D": "10.89"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Random Variables"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "As per IS 456:2000 provisions for two-way slabs with continuous edges, the longitudinal steel reinforcement to be provided in the edge strip is based on",
+          "options": {
+            "A": "the calculated minimum bending moment",
+            "B": "the area of longitudinal steel provided in the middle strip in the shorter span",
+            "C": "the area of longitudinal steel provided in the middle strip in the longer span",
+            "D": "the prescribed minimum cross-sectional area of longitudinal steel for slabs"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Two-Way Slabs"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "Identify the FALSE statement from the following options:",
+          "options": {
+            "A": "The compressive strength of a concrete test specimen can vary depending on its shape and size",
+            "B": "Air-dried and saturated test specimens show the same compressive strength for concrete",
+            "C": "Curing conditions, such as temperature and relative humidity, can influence the compressive strength of concrete",
+            "D": "Compressive strength depends on the water-to-binder ratio used in the concrete mixture"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Construction Materials and Management",
+          "topic": "Concrete Strength"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "The results of a consolidated drained triaxial test on a normally consolidated clay are shown in the figure. The angle of internal friction is",
+          "image": "q17.png",
+          "options": {
+            "A": "$\\sin^{-1}\\left(\\frac{1}{2}\\right)$",
+            "B": "$\\sin^{-1}\\left(\\frac{1}{3}\\right)$",
+            "C": "$\\sin^{-1}\\left(\\frac{2}{3}\\right)$",
+            "D": "$\\sin^{-1}\\left(\\frac{3}{4}\\right)$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Triaxial Test"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "The standard plasticity chart for the classification of a fine-grained soil is shown in the figure. As per the Indian standard soil classification system, X represents",
+          "image": "q18.png",
+          "options": {
+            "A": "inorganic clay with medium plasticity",
+            "B": "inorganic silt with medium plasticity",
+            "C": "inorganic clay with high plasticity",
+            "D": "inorganic silt with high compressibility"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Soil Classification"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "For a flowing fluid, a dimensionless combination of velocity ($V$), length scale ($l$), and acceleration due to gravity ($g$) would be",
+          "options": {
+            "A": "$\\frac{V^2}{gl}$",
+            "B": "$\\frac{Vg}{l}$",
+            "C": "$\\frac{gl^2}{V}$",
+            "D": "$\\frac{l}{V^2 g}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Dimensional Analysis"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "To derive the total flood hydrograph at a catchment outlet from an isolated storm, the order in which the following methods are applied, from the first method to the last method, is\n\nP. Obtaining the hyetograph\nQ. Addition of baseflow\nR. Estimation of initial and infiltration losses\nS. Application of unit hydrograph",
+          "options": {
+            "A": "PRSQ",
+            "B": "PQRS",
+            "C": "RPSQ",
+            "D": "PSQR"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Flood Hydrograph"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "Fecal Coliform (FC) concentration in river water was measured as 10780 cfu/100 ml. The FC concentration after the conventional water treatment, but before chlorination, was measured as 23 cfu/100 ml. The ‘Log Kill’ (inactivation) of FC due to the conventional water treatment is closest to",
+          "options": {
+            "A": "4.00",
+            "B": "2.50",
+            "C": "2.67",
+            "D": "3.00"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Water Treatment"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "A hydrocarbon ($\\text{C}_\\text{n}\\text{H}_\\text{m}$) is burnt in air ($\\text{O}_2 + 3.78\\text{N}_2$). The stoichiometric fuel to air mass ratio for this process is\n\nNote: Atomic Weight: C(12), H(1)\nEffective Molecular Weight: Air(28.8)\nIgnore any conversion of $\\text{N}_2$ in air to the oxides of nitrogen ($\\text{NO}_\\text{x}$)",
+          "options": {
+            "A": "$0.0291\\frac{(4\\text{n} + \\text{m})}{(12\\text{n} + \\text{m})}$",
+            "B": "$34.42\\frac{(12\\text{n} + \\text{m})}{(4\\text{n} + \\text{m})}$",
+            "C": "$34.42\\frac{(4\\text{n} + \\text{m})}{(12\\text{n} + \\text{m})}$",
+            "D": "$0.0291\\frac{(12\\text{n} + \\text{m})}{(4\\text{n} + \\text{m})}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Combustion Stoichiometry"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "All the vehicles that come during a particular peak hour come during a 10-minute period within this hour. The 15-minute peak hour factor for this peak hour is",
+          "options": {
+            "A": "0.25",
+            "B": "0.167",
+            "C": "0.75",
+            "D": "1.0"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Peak Hour Factor"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "In the context of testing bitumen, which one of the following statements is FALSE:",
+          "options": {
+            "A": "The depth of penetration of needle in the standard penetration test is measured in the units of one-tenth of millimeter",
+            "B": "Softening point is measured using a ring and ball apparatus",
+            "C": "Softening point is measured in the units of time",
+            "D": "Ductility is measured in the units of length"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Bitumen Tests"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "The maximum degree of the curve that can be used for railways in a mountainous region is",
+          "options": {
+            "A": "10",
+            "B": "20",
+            "C": "50",
+            "D": "40"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Railway Curves"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "If the horizontal distance between a staff point and the point of observation is $d$, the error due to the curvature of earth is proportional to",
+          "options": {
+            "A": "$d$",
+            "B": "$\\frac{1}{d}$",
+            "C": "$d^2$",
+            "D": "$\\frac{1}{d^2}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geomatics Engineering",
+          "topic": "Levelling"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "If the quadrantal bearing of a line is N30°W, then the whole circle bearing of the line is",
+          "options": {
+            "A": "120°",
+            "B": "210°",
+            "C": "300°",
+            "D": "330°"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geomatics Engineering",
+          "topic": "Bearings"
+        },
+        {
+          "number": 28,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Which of the following equations belong/belongs to the class of second-order, linear, homogeneous partial differential equations:",
+          "options": {
+            "A": "$\\frac{\\partial^2 u}{\\partial t^2} = c^2\\left(\\frac{\\partial^2 u}{\\partial x^2} + \\frac{\\partial^2 u}{\\partial y^2}\\right) + xy$",
+            "B": "$\\frac{\\partial^2 u}{\\partial x^2} + \\frac{\\partial^2 u}{\\partial y^2} + \\frac{\\partial^2 u}{\\partial z^2} = 0$",
+            "C": "$\\frac{\\partial u}{\\partial t} = c\\frac{\\partial u}{\\partial x}$",
+            "D": "$\\left(\\frac{\\partial^2 u}{\\partial t^2}\\right)^2 = c^2\\frac{\\partial^2 u}{\\partial x^2}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Partial Differential Equations"
+        },
+        {
+          "number": 29,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider the frame shown in the figure under the loading of 100 kN.m couples at the joints B and G. Considering only the effects of flexural deformations, which of the following statements is/are true:",
+          "image": "q29.png",
+          "options": {
+            "A": "Axial force is zero in the member CD",
+            "B": "Shear force is zero in the member CD",
+            "C": "There is no rotation in the joint C",
+            "D": "The magnitude of bending moment developed in the member BC at the end C is more than 50 kN.m"
+          },
+          "answer": "B,C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Rigid Frames"
+        },
+        {
+          "number": 30,
+          "type": "MULTIPLE_CORRECT",
+          "text": "For the Bernoulli’s equation to be applicable in a fluid flow situation, which of the following conditions is/are to be satisfied:",
+          "options": {
+            "A": "Fluid should be frictionless",
+            "B": "Fluid should be incompressible",
+            "C": "Flow should be steady",
+            "D": "Flow should be rotational"
+          },
+          "answer": "A,B,C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Bernoulli's Equation"
+        },
+        {
+          "number": 31,
+          "type": "MULTIPLE_CORRECT",
+          "text": "The Surface Overflow Rate (SOR) in a rectangular sedimentation tank is 45 $\\text{m}^3/\\text{m}^2/\\text{d}$. Minimum diameters of spherical inorganic and organic particles expected to be completely removed in this tank are calculated. Assume that Stoke’s law is applicable. Which of the following options is/are correct:\n\nSpecific gravity of inorganic particles = 2.65\n\nSpecific gravity of organic particles = 1.20\n\nAcceleration due to gravity ($g$) = 9.81 $\\text{m/s}^2$\n\nKinematic viscosity ($\\nu$) = $1 \\times 10^{-6}$ $\\text{m}^2/\\text{s}$",
+          "options": {
+            "A": "Minimum diameter of inorganic particles is 24 μm",
+            "B": "Minimum diameter of organic particles is 69 μm",
+            "C": "Minimum diameter of inorganic particles is 15 μm",
+            "D": "Minimum diameter of organic particles is 55 μm"
+          },
+          "answer": "A,B",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Sedimentation"
+        },
+        {
+          "number": 32,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Aeration is employed as a treatment option for the removal of several pollutants from contaminated water.\n\nIdentify the pollutant(s), where aeration is employed as a part of their removal:",
+          "options": {
+            "A": "Iron",
+            "B": "Cadmium",
+            "C": "Manganese",
+            "D": "Zinc"
+          },
+          "answer": "A,C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Aeration"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "If the weights retained on the 2.36 mm, 1.18 mm, 600 μm, and 300 μm sieves are 30%, 35%, 15%, and 20%, respectively, of the total weight of an aggregate sample, then the fineness modulus of the sample is ______ (rounded off to 2 decimal places).",
+          "answer": "3.74,3.76",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Construction Materials and Management",
+          "topic": "Fineness Modulus"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "A water resources project with an expected life of 25 years has to be designed for an acceptable risk of 5% against a design flood. The return period for the design flood (in years) is ______ (rounded off to the nearest integer).",
+          "answer": "476,500",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Return Period and Risk"
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "Road A and Road B are joined by a circular horizontal curve of radius 200 m as shown in the figure. Road A and Road B are tangential to the curve at the points C and D, respectively. Had the curve not been there, straight roads A and B would have met at the point E. The distance from C to E is 92 m. The value of angle $\\theta$ (in degrees) is ______ (rounded off to 1 decimal place).\n\nNote: The value of angle $\\theta$ is to be calculated only from the consideration of Euclidean geometry and the data given in the problem.",
+          "image": "q35.png",
+          "answer": "48,51",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Horizontal Curves"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of $\\lim\\limits_{x \\to \\infty}\\left(x - \\sqrt{x^2 + x}\\right)$ is equal to",
+          "options": {
+            "A": "-1",
+            "B": "-0.5",
+            "C": "-2",
+            "D": "0"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Limits"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "In the rigid-jointed frame shown in the figure, the distribution factor of the member AD is closest to",
+          "image": "q37.png",
+          "options": {
+            "A": "0.254",
+            "B": "0.267",
+            "C": "0.398",
+            "D": "0.421"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Moment Distribution"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "In an oedometer apparatus a specimen of fully saturated clay has been consolidated under a vertical pressure of 100 kPa and is at equilibrium state. Immediately on increasing the vertical pressure to 150 kPa, the effective stress $\\sigma'$ and excess pore water pressure $\\Delta u$ will be",
+          "options": {
+            "A": "$\\sigma' = 50$ kPa, $\\Delta u = 100$ kPa",
+            "B": "$\\sigma' = 100$ kPa, $\\Delta u = 50$ kPa",
+            "C": "$\\sigma' = 150$ kPa, $\\Delta u = 50$ kPa",
+            "D": "$\\sigma' = 100$ kPa, $\\Delta u = 150$ kPa"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Consolidation"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "The mean rainfall over a catchment has to be estimated. The data for four rain gauges located in and around the catchment is listed in the table. Which one of the following statements is correct:\n\n$$\\begin{array}{|l|c|c|c|c|}\\hline \\text{Rain gauge station} & \\text{P} & \\text{Q} & \\text{R} & \\text{S} \\\\ \\hline \\text{Whether located} & \\text{Yes} & \\text{Yes} & \\text{Yes} & \\text{No} \\\\ \\text{inside the catchment} & & & & \\\\ \\hline \\text{Thiessen weightage factor} & 0.25 & 0.50 & 0.10 & 0.15 \\\\ \\hline \\text{Rainfall (mm)} & 100 & 110 & 100 & 125 \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "The estimate obtained from the Thiessen-mean method is greater than that obtained using the arithmetic-mean method",
+            "B": "The estimate obtained from the Thiessen-mean method is equal to that obtained using the arithmetic-mean method",
+            "C": "The estimate obtained from the Thiessen-mean method is less than that obtained using the arithmetic-mean method",
+            "D": "The Thiessen-mean method cannot be applied in this case"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Water Resources Engineering",
+          "topic": "Mean Rainfall"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "The speed-density relation on a one-way, single lane road is shown in the figure, where speed $u$ is in km/hour and density $k$ is in vehicles/km. The maximum flow (in vehicles/hour) on this road is",
+          "image": "q40.png",
+          "options": {
+            "A": "2500",
+            "B": "900",
+            "C": "2250",
+            "D": "2000"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Flow Theory"
+        },
+        {
+          "number": 41,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider the beam ACDEB given in the figure. Which of the following statements is/are correct:",
+          "image": "q41.png",
+          "options": {
+            "A": "Bending moment is zero between the points A and C",
+            "B": "There is a sudden jump in shear force at the point D",
+            "C": "There is a sudden jump in bending moment at the point E",
+            "D": "Bending moment is zero somewhere between the points D and E"
+          },
+          "answer": "A,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Bending Moment and Shear Force"
+        },
+        {
+          "number": 42,
+          "type": "MULTIPLE_CORRECT",
+          "text": "In the context of construction project management, which of the following statements is/are true:",
+          "options": {
+            "A": "A dummy activity will consume time and resources",
+            "B": "The programme evaluation and review technique (PERT) is best suited for projects with large uncertainties in the duration of activities",
+            "C": "A Gantt chart is commonly used for identifying the ‘critical path’ of activities in a project",
+            "D": "Free float is the amount of time by which the start of an activity can be delayed without causing a delay in the start of a following activity"
+          },
+          "answer": "B,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Construction Materials and Management",
+          "topic": "Project Management"
+        },
+        {
+          "number": 43,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Lacey’s regime equations, followed in India for making scour calculations while designing hydraulic structures across alluvial channels, are given below. Regarding these equations, which of the following statements is/are true:\n\n$$D = 0.470 \\times \\left[\\frac{Q}{f_s}\\right]^{1/3}$$\n\n$$P = 4.75 \\times \\sqrt{Q}$$\n\n$$f_s = 1.76 \\times \\sqrt{d}$$\n\nwhere, $Q$ is discharge and $f_s$ is silt factor.",
+          "options": {
+            "A": "$D$ is the depth of scour below the existing riverbed",
+            "B": "$P$ is the Lacey’s waterway width",
+            "C": "$d$ is the average grain size diameter of the bed material in centimetres",
+            "D": "$D$ is the depth of scour below the design flood level"
+          },
+          "answer": "B,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Lacey's Regime Theory"
+        },
+        {
+          "number": 44,
+          "type": "MULTIPLE_CORRECT",
+          "text": "$\\text{MgCl}_2$ and $\\text{CaSO}_4$ salts are added to 1 litre of distilled deionized water and mixed until completely dissolved. Total Dissolved Solids (TDS) concentration is 500 mg/l, and Total Hardness (TH) is 400 mg/l (as $\\text{CaCO}_3$). The amounts of $\\text{MgCl}_2$ and $\\text{CaSO}_4$ added are calculated (rounded off to the nearest integer). Which of the following options is/are true:\n\nAtomic weights: Ca(40), Mg(24), S(32), O(16), Cl(35.5), C(12)",
+          "options": {
+            "A": "Amount of $\\text{MgCl}_2$ added is 143 mg",
+            "B": "Amount of $\\text{CaSO}_4$ added is 357 mg",
+            "C": "Amount of $\\text{MgCl}_2$ added is 103 mg",
+            "D": "Amount of $\\text{CaSO}_4$ added is 397 mg"
+          },
+          "answer": "C,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Hardness and Dissolved Solids"
+        },
+        {
+          "number": 45,
+          "type": "MULTIPLE_CORRECT",
+          "text": "A facultative pond system is employed for wastewater treatment. Which of the following statements is/are true:",
+          "options": {
+            "A": "The dissolved oxygen concentration will be high during daytime compared to night-time",
+            "B": "The pH will be high during daytime compared to night-time",
+            "C": "The dissolved oxygen concentration will be low during daytime compared to night-time",
+            "D": "The pH will be low during daytime compared to night-time"
+          },
+          "answer": "A,B",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Facultative Ponds"
+        },
+        {
+          "number": 46,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Organic fraction of municipal solid waste (OFMSW) with bulk density of 315 $\\text{kg/m}^3$ and water content of 30% is mixed with municipal sludge of bulk density 700 $\\text{kg/m}^3$ and water content of 70%, such that the water content of the mixture is 40%. The amount (in kg) of sludge to be mixed per kg of OFMSW (rounded off to 2 decimal places) and the density of the mixture (in $\\text{kg/m}^3$) (rounded off to the nearest integer) are calculated. Which of the following options is/are true:",
+          "options": {
+            "A": "0.33 kg of sludge added per kg of OFMSW",
+            "B": "Density of the mixture is 365 $\\text{kg/m}^3$",
+            "C": "0.66 kg of sludge added per kg of OFMSW",
+            "D": "Density of the mixture is 450 $\\text{kg/m}^3$"
+          },
+          "answer": "A,B",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Municipal Solid Waste"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "Let $y$ be the solution of the initial value problem $y'' + 0.8y' + 0.16y = 0$, where $y(0) = 3$ and $y'(0) = 4.5$. Then, $y(1)$ is equal to ______ (rounded off to 1 decimal place).",
+          "answer": "5.7,5.9",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Ordinary Differential Equations"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "The maximum value of the function $h(x) = -x^3 + 2x^2$ in the interval [-1,1.5] is equal to ______ (rounded off to 1 decimal place).",
+          "answer": "2.9,3.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "Consider the differential equation given below. Using the Euler method with the step size ($h$) of 0.5, the value of $y$ at $x = 1.0$ is equal to ______ (rounded off to 1 decimal place).\n\n$$\\frac{dy}{dx} = y + 2x - x^2\\;; \\quad y(0) = 1 \\quad (0 \\le x < \\infty)$$",
+          "answer": "2.4,2.8",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Methods"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "For the beam and loading shown in the figure, the second derivative of the deflection curve of the beam at the mid-point of AC is given by $\\alpha M_o/8EI$. The value of $\\alpha$ is ______ (rounded off to the nearest integer).",
+          "image": "q50.png",
+          "answer": "3",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Deflection of Beams"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "Consider the rigid bar ABC supported by the pin-jointed links BD and CE and subjected to a load $P$ at the end A, as shown in the figure. The axial rigidities of BD and CE are 22500 kN and 15000 kN, respectively. If CE elongates by 5 mm due to the load $P$, the magnitude of the downward deflection (in mm) of the end A would be ______ (rounded off to the nearest integer).",
+          "image": "q51.png",
+          "answer": "14",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Axial Deformation"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "Consider a reinforced concrete beam section of 300 mm width and 700 mm depth. The beam is reinforced with the tension steel of 2000 $\\text{mm}^2$ area at an effective cover of 50 mm. Concrete in the tension zone is assumed to be cracked. Assume the modular ratio of 12 and Young’s modulus of 200 GPa for steel. When the extreme fibre in the compression zone undergoes the strain of 0.0004 due to the applied bending moment, the stress in the steel (in MPa) is ______ (rounded off to the nearest integer).",
+          "answer": "125,127",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Reinforced Concrete Beams"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "Consider the beam section shown in the figure, with $\\bar{y}$ indicating the depth of neutral axis (NA). The section is only subjected to an increasing bending moment. It is given that $\\bar{y}$ = 18.75 mm, when the section has not yielded at the top and bottom fibres. Further, $\\bar{y}$ decreases to 5 mm, when the entire section has yielded. The shape factor of the section is ______ (rounded off to 2 decimal places).",
+          "image": "q53.png",
+          "answer": "1.80,1.82",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Shape Factor"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "Consider the built-up column made of two I-sections as shown in the figure, with each batten plate bolted to a component I-section of the column through 6 black bolts. Each connection of the batten plate with the component section is to be designed for a longitudinal shear of 70 kN and moment of 10 kN.m. The minimum bolt value required (in kN) is ______ (rounded off to the nearest integer).",
+          "image": "q54.png",
+          "answer": "21,24",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Bolted Connections"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "A cut slope is made in a silty clay soil for a new road project, as shown in the figure. The locations of ground water table (GWT) and potential failure surface are shown in the figure. After the cut is made, the excess pore water pressure is fully dissipated, and the shear stress at the point A is 60 $\\text{kN/m}^2$. The factor of safety at the point A for long-term stability is ______ (rounded off to 2 decimal places).\n\nNote:\n\nShear strength properties of silty clay: $c' = 15$ $\\text{kN/m}^2$, $\\phi' = 15°$, and $c_u = 75$ $\\text{kN/m}^2$\n\nUnit weight of soil above the GWT ($\\gamma$) = 19 $\\text{kN/m}^3$\n\nUnit weight of soil below the GWT ($\\gamma_{\\text{sat}}$) = 20 $\\text{kN/m}^3$\n\nUnit weight of water ($\\gamma_{\\text{w}}$) = 9.81 $\\text{kN/m}^3$",
+          "image": "q55.png",
+          "answer": "0.96,0.98",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Slope Stability"
+        },
+        {
+          "number": 56,
+          "type": "NUMERIC",
+          "text": "A 6 m × 6 m square footing constructed in clay is subjected to a vertical load of 2500 kN at its centre. The base of the footing is 2 m below the ground surface, as shown in the figure. The footing is made of 2 m thick concrete. The ground water table is at a great depth. Considering Terzaghi’s bearing capacity theory, the factor of safety of footing against the bearing capacity failure is ______ (rounded off to 2 decimal places).\n\nNote:\n\nUnit weight of concrete = 24 $\\text{kN/m}^3$\n\nProperties of clay: $c = 50$ $\\text{kN/m}^2$, $\\phi = 0°$, and $\\gamma = 19$ $\\text{kN/m}^3$\n\nFor $\\phi = 0°$: $N_c = 5.7$, $N_q = 1$, $N_\\gamma = 0$",
+          "image": "q56.png",
+          "answer": "4.62,4.70",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Bearing Capacity"
+        },
+        {
+          "number": 57,
+          "type": "NUMERIC",
+          "text": "A clayey soil has a moisture content of 18%, a specific gravity of soil solids of 2.74, and a degree of saturation of 65%. The soil soaks up water during a rain event, and the degree of saturation increases to 85.2%. The change of the volume during the soaking is negligible. The new moisture content (in %) of the soil will be ______ (rounded off to 2 decimal places).",
+          "answer": "23.30,23.70",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Phase Relationships"
+        },
+        {
+          "number": 58,
+          "type": "NUMERIC",
+          "text": "A single pile with 450 mm diameter has been driven into a homogeneous clay layer, which has an undrained cohesion ($c_u$) of 20 kPa and unit weight of 18 $\\text{kN/m}^3$. The ground water table is found to be at the surface of the clay layer. The adhesion factor ($\\alpha$) of the soil is 0.95 and bearing capacity factor ($N_c$) is 9. The pile is supporting a column load of 144 kN with a factor of safety of 3.0 against ultimate axial pile capacity in compression.\n\nThe required embedment depth of the pile (in m) is ______ (rounded off to the nearest integer).",
+          "answer": "15,16",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Pile Foundations"
+        },
+        {
+          "number": 59,
+          "type": "NUMERIC",
+          "text": "Two soils of permeabilities $k_1$ and $k_2$ are placed in a horizontal flow apparatus, as shown in the figure. For Soil 1, $L_1 = 50$ cm, and $k_1 = 0.055$ cm/s; for Soil 2, $L_2 = 30$ cm, and $k_2 = 0.035$ cm/s. The cross sectional area of the horizontal pipe is 100 $\\text{cm}^2$, and the head difference ($\\Delta h$) is 150 cm. The discharge (in $\\text{cm}^3/\\text{s}$) through the soils is ______ (rounded off to 2 decimal places).",
+          "image": "q59.png",
+          "answer": "8.44,8.56",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Permeability"
+        },
+        {
+          "number": 60,
+          "type": "NUMERIC",
+          "text": "A hydraulic jump is formed in a 5 m wide rectangular channel, which has a horizontal bed and is carrying a discharge of 15 $\\text{m}^3/\\text{s}$. The depth of water upstream of the jump is 0.5 m. The power dissipated by the jump (in kW) is ______ (rounded off to the nearest integer).\n\nNote:\n\nAcceleration due to gravity = 9.81 $\\text{m/s}^2$\n\nDensity of water = 1000 $\\text{kg/m}^3$\n\nKinetic energy correction factor = 1.0",
+          "answer": "69,75",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Hydraulic Jump"
+        },
+        {
+          "number": 61,
+          "type": "NUMERIC",
+          "text": "A symmetrical trapezoidal canal is 100 km long. The bottom width is 10 m and the side slope is 1 Horizontal : 1 Vertical. The average flow depth in the canal is 2.5 m throughout the month of April. The measurement from a Class-A evaporimeter in the vicinity of the canal indicated an average evaporation rate of 0.5 cm/day in April.\n\nThe volume of water evaporated from the canal (in $\\text{m}^3$) in the month of April is close to ______ $\\times 10^3$ (rounded off to 1 decimal place).",
+          "answer": "120.0,180.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Evaporation"
+        },
+        {
+          "number": 62,
+          "type": "NUMERIC",
+          "text": "A 5.0 m wide rectangular channel carries a discharge of 10 $\\text{m}^3/\\text{s}$ at a depth of 1.5 m under uniform flow. To produce critical flow conditions without affecting the upstream conditions, the channel bottom elevation should be raised (in m) by ______ (rounded off to 2 decimal places).\n\nAssume that there is no loss of head at the raise, kinetic energy correction factor is 1.0, and acceleration due to gravity is 9.81 $\\text{m/s}^2$.",
+          "answer": "0.45,0.51",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Critical Flow"
+        },
+        {
+          "number": 63,
+          "type": "NUMERIC",
+          "text": "A one-way, single lane road has traffic that consists of 30% trucks and 70% cars. The speed of trucks (in km/h) is a uniform random variable on the interval (30, 60), and the speed of cars (in km/h) is a uniform random variable on the interval (40, 80). The speed limit on the road is 50 km/h. The percentage of vehicles that exceed the speed limit is ______ (rounded off to 1 decimal place).\n\nNote: $X$ is a uniform random variable on the interval $(\\alpha, \\beta)$, if its probability density function is given by\n\n$$f(x) = \\begin{cases} \\frac{1}{\\beta - \\alpha} & \\alpha < x < \\beta \\\\ 0 & \\text{otherwise} \\end{cases}$$",
+          "answer": "61.0,63.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Speed Distribution"
+        },
+        {
+          "number": 64,
+          "type": "NUMERIC",
+          "text": "In levelling between two points A and B on the opposite banks of a river, the readings are taken by setting the instrument both at A and B, as shown in the table. If the RL of A is 150.000 m, the RL of B (in m) is ______ (rounded off to 3 decimal places).\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Level} & \\text{Staff readings} & \\text{Staff readings} \\\\ \\text{position} & \\text{A} & \\text{B} \\\\ \\hline \\text{A} & 1.800 & 1.350 \\\\ \\hline \\text{B} & 1.450 & 0.950 \\\\ \\hline \\end{array}$$",
+          "answer": "150.470,150.480",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geomatics Engineering",
+          "topic": "Reciprocal Levelling",
+          "note": "The printed table has one heading “Staff readings” over the two columns A and B; here it is repeated in each column."
+        },
+        {
+          "number": 65,
+          "type": "NUMERIC",
+          "text": "During determination of the bulk specific gravity of compacted bituminous specimen, the mass in air of the specimen is 1260 g and volume is 525 $\\text{cm}^3$. The density of water is 1.0 $\\text{g/cm}^3$. The theoretical maximum specific gravity of mix is 2.510.\n\nThe percentage air voids in the compacted specimen is ______ (rounded off to 2 decimal places).",
+          "answer": "4.22,4.56",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Bituminous Mix Design"
+        }
+      ]
+    }
+  ]
+}

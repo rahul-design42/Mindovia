@@ -1,0 +1,933 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-me-2016-set-2",
+  "exam": "GATE",
+  "branch": "ME",
+  "year": 2016,
+  "set": 2,
+  "title": "GATE 2016 Mechanical Engineering, Set 2",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "ME2016.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "The volume of a sphere of diameter 1 unit is ______ than the volume of a cube of side 1 unit.",
+          "options": {
+            "A": "least",
+            "B": "less",
+            "C": "lesser",
+            "D": "low"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Grammar"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The unruly crowd demanded that the accused be ______ without trial.",
+          "options": {
+            "A": "hanged",
+            "B": "hanging",
+            "C": "hankering",
+            "D": "hung"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the statement(s) where the underlined word is used correctly:\n\n(i) A $\\underline{\\text{prone}}$ is a dried plum.\n(ii) He was lying $\\underline{\\text{prone}}$ on the floor.\n(iii) People who eat a lot of fat are $\\underline{\\text{prone}}$ to heart disease.",
+          "options": {
+            "A": "(i) and (iii) only",
+            "B": "(iii) only",
+            "C": "(i) and (ii) only",
+            "D": "(ii) and (iii) only"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Fact: If it rains, then the field is wet.\n\nRead the following statements:\n\n(i) It rains\n(ii) The field is not wet\n(iii) The field is wet\n(iv) It did not rain\n\nWhich one of the options given below is NOT logically possible, based on the given fact?",
+          "options": {
+            "A": "If (iii), then (iv).",
+            "B": "If (i), then (iii).",
+            "C": "If (i), then (ii).",
+            "D": "If (ii), then (iv)."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Logical Reasoning"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "A window is made up of a square portion and an equilateral triangle portion above it. The base of the triangular portion coincides with the upper side of the square. If the perimeter of the window is 6 m, the area of the window in $\\text{m}^2$ is ______.",
+          "options": {
+            "A": "1.43",
+            "B": "2.06",
+            "C": "2.68",
+            "D": "2.88"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Geometry"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Students taking an exam are divided into two groups, P and Q such that each group has the same number of students. The performance of each of the students in a test was evaluated out of 200 marks. It was observed that the mean of group P was 105, while that of group Q was 85. The standard deviation of group P was 25, while that of group Q was 5. Assuming that the marks were distributed on a normal distribution, which of the following statements will have the highest probability of being TRUE?",
+          "options": {
+            "A": "No student in group Q scored less marks than any student in group P.",
+            "B": "No student in group P scored less marks than any student in group Q.",
+            "C": "Most students of group Q scored marks in a narrower range than students in group P.",
+            "D": "The median of the marks of group P is 100."
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Statistics"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "A smart city integrates all modes of transport, uses clean energy and promotes sustainable use of resources. It also uses technology to ensure safety and security of the city, something which critics argue, will lead to a surveillance state.\n\nWhich of the following can be logically inferred from the above paragraph?\n\n(i) All smart cities encourage the formation of surveillance states.\n(ii) Surveillance is an integral part of a smart city.\n(iii) Sustainability and surveillance go hand in hand in a smart city.\n(iv) There is a perception that smart cities promote surveillance.",
+          "options": {
+            "A": "(i) and (iv) only",
+            "B": "(ii) and (iii) only",
+            "C": "(iv) only",
+            "D": "(i) only"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Find the missing sequence in the letter series.\n\nB, FH, LNP, _ _ _ _.",
+          "options": {
+            "A": "SUWY",
+            "B": "TUVW",
+            "C": "TVXZ",
+            "D": "TWXZ"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Letter Series"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "The binary operation □ is defined as $a \\,\\square\\, b = ab+(a+b)$, where $a$ and $b$ are any two real numbers. The value of the identity element of this operation, defined as the number $x$ such that $a \\,\\square\\, x = a$, for any $a$, is ______.",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "2",
+            "D": "10"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Binary Operations"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following curves represents the function $y = \\ln\\left(\\left|e^{[|\\sin(|x|)|]}\\right|\\right)$ for $|x| < 2\\pi$?\n\nHere, $x$ represents the abscissa and $y$ represents the ordinate.",
+          "optionImages": {
+            "A": "ga-q10-a.png",
+            "B": "ga-q10-b.png",
+            "C": "ga-q10-c.png",
+            "D": "ga-q10-d.png"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Graphs of Functions"
+        }
+      ]
+    },
+    {
+      "title": "Mechanical Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "The condition for which the eigenvalues of the matrix\n\n$$A = \\begin{bmatrix} 2 & 1 \\\\ 1 & k \\end{bmatrix}$$\n\nare positive, is",
+          "options": {
+            "A": "$k > 1/2$",
+            "B": "$k > -2$",
+            "C": "$k > 0$",
+            "D": "$k < -1/2$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The values of $x$ for which the function\n\n$$f(x) = \\frac{x^2 - 3x - 4}{x^2 + 3x - 4}$$\n\nis NOT continuous are",
+          "options": {
+            "A": "4 and $-1$",
+            "B": "4 and 1",
+            "C": "$-4$ and 1",
+            "D": "$-4$ and $-1$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Continuity"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Laplace transform of $\\cos(\\omega t)$ is",
+          "options": {
+            "A": "$\\frac{s}{s^2 + \\omega^2}$",
+            "B": "$\\frac{\\omega}{s^2 + \\omega^2}$",
+            "C": "$\\frac{s}{s^2 - \\omega^2}$",
+            "D": "$\\frac{\\omega}{s^2 - \\omega^2}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Laplace Transform",
+          "note": "The page image does not show some characters (every ω, and the minus signs in C and D); they were taken from the text layer of the same PDF."
+        },
+        {
+          "number": 4,
+          "type": "NUMERIC",
+          "text": "A function $f$ of the complex variable $z = x + i\\, y$, is given as $f(x, y) = u(x, y) + i\\, v(x, y)$, where $u(x, y) = 2kxy$ and $v(x, y) = x^2 - y^2$. The value of $k$, for which the function is analytic, is ______",
+          "answer": "-1.1,-0.9",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Analytic Functions"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Numerical integration using trapezoidal rule gives the best result for a single variable function, which is",
+          "options": {
+            "A": "linear",
+            "B": "parabolic",
+            "C": "logarithmic",
+            "D": "hyperbolic"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Integration"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "A point mass having mass $M$ is moving with a velocity $V$ at an angle $\\theta$ to the wall as shown in the figure. The mass undergoes a perfectly elastic collision with the smooth wall and rebounds. The total change (final minus initial) in the momentum of the mass is",
+          "image": "q6.png",
+          "options": {
+            "A": "$-2MV \\cos\\theta \\,\\hat{\\jmath}$",
+            "B": "$2MV \\sin\\theta \\,\\hat{\\jmath}$",
+            "C": "$2MV \\cos\\theta \\,\\hat{\\jmath}$",
+            "D": "$-2MV \\sin\\theta \\,\\hat{\\jmath}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mechanics",
+          "topic": "Impulse and Momentum"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "A shaft with a circular cross-section is subjected to pure twisting moment. The ratio of the maximum shear stress to the largest principal stress is",
+          "options": {
+            "A": "2.0",
+            "B": "1.0",
+            "C": "0.5",
+            "D": "0"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Mechanics of Materials",
+          "topic": "Torsion"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "A thin cylindrical pressure vessel with closed-ends is subjected to internal pressure. The ratio of circumferential (hoop) stress to the longitudinal stress is",
+          "options": {
+            "A": "0.25",
+            "B": "0.50",
+            "C": "1.0",
+            "D": "2.0"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Mechanics of Materials",
+          "topic": "Thin Cylinders"
+        },
+        {
+          "number": 9,
+          "type": "NUMERIC",
+          "text": "The forces $F_1$ and $F_2$ in a brake band and the direction of rotation of the drum are as shown in the figure. The coefficient of friction is 0.25. The angle of wrap is $3\\pi/2$ radians. It is given that $R = 1$ m and $F_2 = 1$ N. The torque (in N-m) exerted on the drum is ______",
+          "image": "q9.png",
+          "answer": "2.2,2.3",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Brakes",
+          "note": "The page image does not show some characters (the π in the angle of wrap); they were taken from the text layer of the same PDF."
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "A single degree of freedom mass-spring-viscous damper system with mass $m$, spring constant $k$ and viscous damping coefficient $q$ is critically damped. The correct relation among $m$, $k$, and $q$ is",
+          "options": {
+            "A": "$q = \\sqrt{2km}$",
+            "B": "$q = 2\\sqrt{km}$",
+            "C": "$q = \\sqrt{\\frac{2k}{m}}$",
+            "D": "$q = 2\\sqrt{\\frac{k}{m}}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Damped Vibration"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "A machine element $XY$, fixed at end $X$, is subjected to an axial load $P$, transverse load $F$, and a twisting moment $T$ at its free end $Y$. The most critical point from the strength point of view is",
+          "image": "q11.png",
+          "options": {
+            "A": "a point on the circumference at location $Y$",
+            "B": "a point at the center at location $Y$",
+            "C": "a point on the circumference at location $X$",
+            "D": "a point at the center at location $X$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Machine Design",
+          "topic": "Combined Loading"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "For the brake shown in the figure, which one of the following is TRUE?",
+          "image": "q12.png",
+          "options": {
+            "A": "Self energizing for clockwise rotation of the drum",
+            "B": "Self energizing for anti-clockwise rotation of the drum",
+            "C": "Self energizing for rotation in either direction of the drum",
+            "D": "Not of the self energizing type"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Machine Design",
+          "topic": "Brakes"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "The volumetric flow rate (per unit depth) between two streamlines having stream functions $\\psi_1$ and $\\psi_2$ is",
+          "options": {
+            "A": "$|\\psi_1 + \\psi_2|$",
+            "B": "$\\psi_1 \\psi_2$",
+            "C": "$\\psi_1/\\psi_2$",
+            "D": "$|\\psi_1 - \\psi_2|$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Stream Function",
+          "note": "The page image does not show some characters (every ψ, and the bars | | in A and D); they were taken from the text layer of the same PDF."
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Assuming constant temperature condition and air to be an ideal gas, the variation in atmospheric pressure with height calculated from fluid statics is",
+          "options": {
+            "A": "linear",
+            "B": "exponential",
+            "C": "quadratic",
+            "D": "cubic"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Fluid Statics"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "A hollow cylinder has length $L$, inner radius $r_1$, outer radius $r_2$, and thermal conductivity $k$. The thermal resistance of the cylinder for radial conduction is",
+          "options": {
+            "A": "$\\frac{\\ln(r_2/r_1)}{2\\pi kL}$",
+            "B": "$\\frac{\\ln(r_1/r_2)}{2\\pi kL}$",
+            "C": "$\\frac{2\\pi kL}{\\ln(r_2/r_1)}$",
+            "D": "$\\frac{2\\pi kL}{\\ln(r_1/r_2)}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Heat Transfer",
+          "topic": "Conduction",
+          "note": "The page image does not show some characters (the π in every option); they were taken from the text layer of the same PDF."
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the radiation heat exchange inside an annulus between two very long concentric cylinders. The radius of the outer cylinder is $R_{\\text{o}}$ and that of the inner cylinder is $R_{\\text{i}}$. The radiation view factor of the outer cylinder onto itself is",
+          "options": {
+            "A": "$1 - \\sqrt{\\frac{R_{\\text{i}}}{R_{\\text{o}}}}$",
+            "B": "$\\sqrt{1 - \\frac{R_{\\text{i}}}{R_{\\text{o}}}}$",
+            "C": "$1 - \\left( \\frac{R_{\\text{i}}}{R_{\\text{o}}} \\right)^{1/3}$",
+            "D": "$1 - \\frac{R_{\\text{i}}}{R_{\\text{o}}}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Heat Transfer",
+          "topic": "Radiation"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "The internal energy of an ideal gas is a function of",
+          "options": {
+            "A": "temperature and pressure",
+            "B": "volume and pressure",
+            "C": "entropy and pressure",
+            "D": "temperature only"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Ideal Gases"
+        },
+        {
+          "number": 18,
+          "type": "NUMERIC",
+          "text": "The heat removal rate from a refrigerated space and the power input to the compressor are 7.2 kW and 1.8 kW, respectively. The coefficient of performance (COP) of the refrigerator is ______",
+          "answer": "3.9,4.1",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Refrigeration"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "Consider a simple gas turbine (Brayton) cycle and a gas turbine cycle with perfect regeneration. In both the cycles, the pressure ratio is 6 and the ratio of the specific heats of the working medium is 1.4. The ratio of minimum to maximum temperatures is 0.3 (with temperatures expressed in K) in the regenerative cycle. The ratio of the thermal efficiency of the simple cycle to that of the regenerative cycle is ______",
+          "answer": "0.79,0.81",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Gas Turbines"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "In a single-channel queuing model, the customer arrival rate is 12 per hour and the serving rate is 24 per hour. The expected time that a customer is in queue is ______ minutes.",
+          "answer": "2.4,2.6",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "Queuing Theory"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "In the phase diagram shown in the figure, four samples of the same composition are heated to temperatures marked by a, b, c and d.\n\nAt which temperature will a sample get solutionized the fastest?",
+          "image": "q21.png",
+          "options": {
+            "A": "a",
+            "B": "b",
+            "C": "c",
+            "D": "d"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Phase Diagrams"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "The welding process which uses a blanket of fusible granular flux is",
+          "options": {
+            "A": "tungsten inert gas welding",
+            "B": "submerged arc welding",
+            "C": "electroslag welding",
+            "D": "thermit welding"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Welding"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of true strain produced in compressing a cylinder to half its original length is",
+          "options": {
+            "A": "0.69",
+            "B": "$-0.69$",
+            "C": "0.5",
+            "D": "$-0.5$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "True Strain"
+        },
+        {
+          "number": 24,
+          "type": "NUMERIC",
+          "text": "The following data is applicable for a turning operation. The length of job is 900 mm, diameter of job is 200 mm, feed rate is 0.25 mm/rev and optimum cutting speed is 300 m/min. The machining time (in min) is ______",
+          "answer": "7.4,7.6",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Turning"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "In an ultrasonic machining (USM) process, the material removal rate (MRR) is plotted as a function of the feed force of the USM tool. With increasing feed force, the MRR exhibits the following behavior:",
+          "options": {
+            "A": "increases linearly",
+            "B": "decreases linearly",
+            "C": "does not change",
+            "D": "first increases and then decreases"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Unconventional Machining"
+        },
+        {
+          "number": 26,
+          "type": "NUMERIC",
+          "text": "A scalar potential $\\varphi$ has the following gradient: $\\nabla\\varphi = yz\\hat{\\imath} + xz\\hat{\\jmath} + xy\\hat{k}$. Consider the integral $\\int_C \\nabla\\varphi . \\mathrm{d}\\vec{r}$ on the curve $\\vec{r} = x\\hat{\\imath} + y\\hat{\\jmath} + z\\hat{k}$.\n\nThe curve $C$ is parameterized as follows: $\\begin{cases} x = t \\\\ y = t^2 \\\\ z = 3t^2 \\end{cases}$ and $1 \\leq t \\leq 3$.\n\nThe value of the integral is ______",
+          "answer": "725.9,726.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of $\\oint_\\Gamma \\frac{3z-5}{(z-1)(z-2)} \\mathrm{d}z$ along a closed path $\\Gamma$ is equal to $(4 \\pi i)$, where $z = x + iy$ and $i = \\sqrt{-1}$. The correct path $\\Gamma$ is",
+          "optionImages": {
+            "A": "q27-a.png",
+            "B": "q27-b.png",
+            "C": "q27-c.png",
+            "D": "q27-d.png"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Integration"
+        },
+        {
+          "number": 28,
+          "type": "NUMERIC",
+          "text": "The probability that a screw manufactured by a company is defective is 0.1. The company sells screws in packets containing 5 screws and gives a guarantee of replacement if one or more screws in the packet are found to be defective. The probability that a packet would have to be replaced is ______",
+          "answer": "0.39,0.43",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 29,
+          "type": "NUMERIC",
+          "text": "The error in numerically computing the integral $\\int_0^\\pi (\\sin x + \\cos x) \\,\\mathrm{d}x$ using the trapezoidal rule with three intervals of equal length between 0 and $\\pi$ is ______",
+          "answer": "0.175,0.195",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Integration"
+        },
+        {
+          "number": 30,
+          "type": "NUMERIC",
+          "text": "A mass of 2000 kg is currently being lowered at a velocity of 2 m/s from the drum as shown in the figure. The mass moment of inertia of the drum is 150 $\\text{kg-m}^2$. On applying the brake, the mass is brought to rest in a distance of 0.5 m. The energy absorbed by the brake (in kJ) is ______",
+          "image": "q30.png",
+          "answer": "14.1,14.3",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Work and Energy"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "A system of particles in motion has mass center $G$ as shown in the figure. The particle $i$ has mass $m_i$ and its position with respect to a fixed point $O$ is given by the position vector $\\mathbf{r}_i$. The position of the particle with respect to $G$ is given by the vector $\\boldsymbol{\\rho}_i$. The time rate of change of the angular momentum of the system of particles about $G$ is\n\n(The quantity $\\ddot{\\boldsymbol{\\rho}}_i$ indicates second derivative of $\\boldsymbol{\\rho}_i$ with respect to time and likewise for $\\mathbf{r}_i$).",
+          "image": "q31.png",
+          "options": {
+            "A": "$\\sum_i \\mathbf{r}_i \\times m_i \\ddot{\\boldsymbol{\\rho}}_i$",
+            "B": "$\\sum_i \\boldsymbol{\\rho}_i \\times m_i \\ddot{\\mathbf{r}}_i$",
+            "C": "$\\sum_i \\mathbf{r}_i \\times m_i \\ddot{\\mathbf{r}}_i$",
+            "D": "$\\sum_i \\boldsymbol{\\rho}_i \\times m_i \\ddot{\\boldsymbol{\\rho}}_i$"
+          },
+          "answer": "B",
+          "alsoAccepted": [
+            "D"
+          ],
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mechanics",
+          "topic": "Angular Momentum",
+          "note": "The official key accepts \"B;D\"."
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "A rigid horizontal rod of length $2L$ is fixed to a circular cylinder of radius $R$ as shown in the figure. Vertical forces of magnitude $P$ are applied at the two ends as shown in the figure. The shear modulus for the cylinder is $G$ and the Young’s modulus is $E$.\n\nThe vertical deflection at point A is",
+          "image": "q32.png",
+          "options": {
+            "A": "$PL^3/(\\pi R^4 G)$",
+            "B": "$PL^3/(\\pi R^4 E)$",
+            "C": "$2PL^3/(\\pi R^4 E)$",
+            "D": "$4PL^3/(\\pi R^4 G)$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Mechanics of Materials",
+          "topic": "Torsion"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "A simply supported beam of length $2L$ is subjected to a moment $M$ at the mid-point $x = 0$ as shown in the figure. The deflection in the domain $0 \\leq x \\leq L$ is given by\n\n$$w = \\frac{-Mx}{12\\,EIL} (L - x)(x + c),$$\n\nwhere $E$ is the Young’s modulus, $I$ is the area moment of inertia and $c$ is a constant (to be determined).\n\nThe slope at the center $x = 0$ is",
+          "image": "q33.png",
+          "options": {
+            "A": "$ML/(2EI)$",
+            "B": "$ML/(3EI)$",
+            "C": "$ML/(6EI)$",
+            "D": "$ML/(12EI)$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Mechanics of Materials",
+          "topic": "Deflection of Beams"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "In the figure, the load $P = 1$ N, length $L = 1$ m, Young’s modulus $E = 70$ GPa, and the cross-section of the links is a square with dimension 10 mm × 10 mm. All joints are pin joints.\n\nThe stress (in Pa) in the link AB is ______\n\n(Indicate compressive stress by a negative sign and tensile stress by a positive sign.)",
+          "image": "q34.png",
+          "answer": "-1,1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Axial Stress"
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "A circular metallic rod of length 250 mm is placed between two rigid immovable walls as shown in the figure. The rod is in perfect contact with the wall on the left side and there is a gap of 0.2 mm between the rod and the wall on the right side. If the temperature of the rod is increased by 200° C, the axial stress developed in the rod is ______ MPa.\n\nYoung’s modulus of the material of the rod is 200 GPa and the coefficient of thermal expansion is $10^{-5}$ per °C.",
+          "image": "q35.png",
+          "answer": "239,241",
+          "alsoAccepted": [
+            "-241,-239"
+          ],
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Thermal Stress",
+          "note": "The official key accepts \"239 : 241 ; -241 : -239\"."
+        },
+        {
+          "number": 36,
+          "type": "NUMERIC",
+          "text": "The rod $AB$, of length 1 m, shown in the figure is connected to two sliders at each end through pins. The sliders can slide along $QP$ and $QR$. If the velocity $V_A$ of the slider at $A$ is 2 m/s, the velocity of the midpoint of the rod at this instant is ______ m/s.",
+          "image": "q36.png",
+          "answer": "0.95,1.05",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Velocity Analysis"
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "The system shown in the figure consists of block $A$ of mass 5 kg connected to a spring through a massless rope passing over pulley $B$ of radius $r$ and mass 20 kg. The spring constant $k$ is 1500 N/m. If there is no slipping of the rope over the pulley, the natural frequency of the system is ______ rad/s.",
+          "image": "q37.png",
+          "answer": "9.9,10.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Free Vibration"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "In a structural member under fatigue loading, the minimum and maximum stresses developed at the critical point are 50 MPa and 150 MPa, respectively. The endurance, yield, and the ultimate strengths of the material are 200 MPa, 300 MPa and 400 MPa, respectively. The factor of safety using modified Goodman criterion is",
+          "options": {
+            "A": "$\\frac{3}{2}$",
+            "B": "$\\frac{8}{5}$",
+            "C": "$\\frac{12}{7}$",
+            "D": "2"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Machine Design",
+          "topic": "Fatigue"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "The large vessel shown in the figure contains oil and water. A body is submerged at the interface of oil and water such that 45 percent of its volume is in oil while the rest is in water. The density of the body is ______ $\\text{kg/m}^3$.\n\nThe specific gravity of oil is 0.7 and density of water is 1000 $\\text{kg/m}^3$.\n\nAcceleration due to gravity $\\text{g} = 10$ $\\text{m/s}^2$.",
+          "image": "q39.png",
+          "answer": "860,870",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Buoyancy"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "Consider fluid flow between two infinite horizontal plates which are parallel (the gap between them being 50 mm). The top plate is sliding parallel to the stationary bottom plate at a speed of 3 m/s. The flow between the plates is solely due to the motion of the top plate. The force per unit area (magnitude) required to maintain the bottom plate stationary is ______ $\\text{N/m}^2$.\n\nViscosity of the fluid $\\mu = 0.44$ kg/m-s and density $\\rho = 888$ $\\text{kg/m}^3$.",
+          "answer": "26.3,26.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Viscous Flow"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a frictionless, massless and leak-proof plug blocking a rectangular hole of dimensions $2R \\times L$ at the bottom of an open tank as shown in the figure. The head of the plug has the shape of a semi-cylinder of radius $R$. The tank is filled with a liquid of density $\\rho$ up to the tip of the plug. The gravitational acceleration is $g$. Neglect the effect of the atmospheric pressure.\n\nThe force $F$ required to hold the plug in its position is",
+          "image": "q41.png",
+          "options": {
+            "A": "$2\\rho R^2 gL \\left( 1 - \\frac{\\pi}{4} \\right)$",
+            "B": "$2\\rho R^2 gL \\left( 1 + \\frac{\\pi}{4} \\right)$",
+            "C": "$\\pi R^2 \\rho gL$",
+            "D": "$\\frac{\\pi}{2} \\rho R^2 gL$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Fluid Mechanics",
+          "topic": "Fluid Statics"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "Consider a parallel-flow heat exchanger with area $A_{\\text{p}}$ and a counter-flow heat exchanger with area $A_{\\text{c}}$. In both the heat exchangers, the hot stream flowing at 1 kg/s cools from 80 °C to 50 °C. For the cold stream in both the heat exchangers, the flow rate and the inlet temperature are 2 kg/s and 10 °C, respectively. The hot and cold streams in both the heat exchangers are of the same fluid. Also, both the heat exchangers have the same overall heat transfer coefficient. The ratio $A_{\\text{c}}/A_{\\text{p}}$ is ______",
+          "answer": "0.91,0.95",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Heat Exchangers"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "Two cylindrical shafts A and B at the same initial temperature are simultaneously placed in a furnace. The surfaces of the shafts remain at the furnace gas temperature at all times after they are introduced into the furnace. The temperature variation in the axial direction of the shafts can be assumed to be negligible. The data related to shafts A and B is given in the following Table.\n\n$$\\begin{array}{|l|l|l|}\\hline \\text{Quantity} & \\text{Shaft A} & \\text{Shaft B} \\\\ \\hline \\text{Diameter (m)} & 0.4 & 0.1 \\\\ \\hline \\text{Thermal conductivity (W/m-K)} & 40 & 20 \\\\ \\hline \\text{Volumetric heat capacity (J/m}^3\\text{-K)} & 2 \\times 10^6 & 2 \\times 10^7 \\\\ \\hline \\end{array}$$\n\nThe temperature at the centerline of the shaft A reaches 400 °C after two hours. The time required (in hours) for the centerline of the shaft B to attain the temperature of 400 °C is ______",
+          "answer": "2.4,2.6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Transient Conduction"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "A piston-cylinder device initially contains 0.4 $\\text{m}^3$ of air (to be treated as an ideal gas) at 100 kPa and 80 °C. The air is now isothermally compressed to 0.1 $\\text{m}^3$. The work done during this process is ______ kJ.\n\n(Take the sign convention such that work done on the system is negative)",
+          "answer": "-55.6,-55.4",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Heat and Work"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "A reversible cycle receives 40 kJ of heat from one heat source at a temperature of 127 °C and 37 kJ from another heat source at 97 °C. The heat rejected (in kJ) to the heat sink at 47 °C is ______",
+          "answer": "63,65",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Reversible Cycles"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "A refrigerator uses R-134a as its refrigerant and operates on an ideal vapour-compression refrigeration cycle between 0.14 MPa and 0.8 MPa. If the mass flow rate of the refrigerant is 0.05 kg/s, the rate of heat rejection to the environment is ______ kW.\n\nGiven data:\nAt $P = 0.14$ MPa, $h = 236.04$ kJ/kg, $s = 0.9322$ kJ/kg-K (saturated vapour)\nAt $P = 0.8$ MPa, $h = 272.05$ kJ/kg, $s = 0.9322$ kJ/kg-K (superheated vapour)\nAt $P = 0.8$ MPa, $h = 93.42$ kJ/kg (saturated liquid)",
+          "answer": "8.90,8.95",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Refrigeration"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "The partial pressure of water vapour in a moist air sample of relative humidity 70% is 1.6 kPa, the total pressure being 101.325 kPa. Moist air may be treated as an ideal gas mixture of water vapour and dry air. The relation between saturation temperature ($T_s$ in K) and saturation pressure ($p_s$ in kPa) for water is given by $\\ln(p_s/p_o) = 14.317 - 5304/T_s$, where $p_o = 101.325$ kPa. The dry bulb temperature of the moist air sample (in °C) is ______",
+          "answer": "19.5,19.9",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Psychrometrics"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "In a binary system of A and B, a liquid of 20% A (80% B) is coexisting with a solid of 70% A (30% B). For an overall composition having 40% A, the fraction of solid is",
+          "options": {
+            "A": "0.40",
+            "B": "0.50",
+            "C": "0.60",
+            "D": "0.75"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Phase Diagrams"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "Gray cast iron blocks of size 100 mm × 50 mm × 10 mm with a central spherical cavity of diameter 4 mm are sand cast. The shrinkage allowance for the pattern is 3%. The ratio of the volume of the pattern to volume of the casting is ______",
+          "answer": "1.08,1.10",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "The voltage-length characteristic of a direct current arc in an arc welding process is $V = (100 + 40l)$, where $l$ is the length of the arc in mm and $V$ is arc voltage in volts. During a welding operation, the arc length varies between 1 and 2 mm and the welding current is in the range 200-250 A. Assuming a linear power source, the short circuit current is ______ A.",
+          "answer": "423,428",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Welding"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "For a certain job, the cost of metal cutting is Rs. $18C/V$ and the cost of tooling is Rs. $270C/(TV)$, where $C$ is a constant, $V$ is the cutting speed in m/min and $T$ is the tool life in minutes. The Taylor's tool life equation is $VT^{0.25} = 150$. The cutting speed (in m/min) for the minimum total cost is ______",
+          "answer": "57.8,58.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Tool Life"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "The surface irregularities of electrodes used in an electrochemical machining (ECM) process are 3 µm and 6 µm as shown in the figure. If the work-piece is of pure iron and 12V DC is applied between the electrodes, the largest feed rate is ______ mm/min.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Conductivity of the electrolyte} & 0.02 \\text{ ohm}^{-1}\\text{mm}^{-1} \\\\ \\hline \\text{Over-potential voltage} & 1.5 \\text{ V} \\\\ \\hline \\text{Density of iron} & 7860 \\text{ kg/m}^3 \\\\ \\hline \\text{Atomic weight of iron} & 55.85 \\text{ gm} \\\\ \\hline \\end{array}$$\n\nAssume the iron to be dissolved as $\\text{Fe}^{+2}$ and the Faraday constant to be 96500 Coulomb.",
+          "image": "q52.png",
+          "answer": "51.0,52.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Unconventional Machining"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "For the situation shown in the figure below the expression for $H$ in terms of $r$, $R$ and $D$ is",
+          "image": "q53.png",
+          "options": {
+            "A": "$H = D + \\sqrt{r^2 + R^2}$",
+            "B": "$H = (R + r) + (D + r)$",
+            "C": "$H = (R + r) + \\sqrt{D^2 - R^2}$",
+            "D": "$H = (R + r) + \\sqrt{2D(R + r) - D^2}$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metrology"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "A food processing company uses 25,000 kg of corn flour every year. The quantity-discount price of corn flour is provided in the table below:\n\n$$\\begin{array}{|c|c|}\\hline \\text{Quantity (kg)} & \\text{Unit price (Rs/kg)} \\\\ \\hline \\text{1-749} & 70 \\\\ \\hline \\text{750-1499} & 65 \\\\ \\hline \\text{1500 and above} & 60 \\\\ \\hline \\end{array}$$\n\nThe order processing charges are Rs. 500/order. The handling plus carry-over charge on an annual basis is 20% of the purchase price of the corn flour per kg. The optimal order quantity (in kg) is ______",
+          "answer": "1499,1501",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "Inventory Control"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "A project consists of 14 activities, A to N. The duration of these activities (in days) are shown in brackets on the network diagram. The latest finish time (in days) for node 10 is ______",
+          "image": "q55.png",
+          "answer": "14",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "PERT and CPM"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1008 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-da-2025",
+  "exam": "GATE",
+  "branch": "DA",
+  "year": 2025,
+  "set": null,
+  "title": "GATE 2025 Data Science and Artificial Intelligence",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "https://gate2026.iitg.ac.in/download.html",
+    "file": "DA2025.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Courage : Bravery :: Yearning : ______\n\nSelect the most appropriate option to complete the analogy.",
+          "options": {
+            "A": "Longing",
+            "B": "Yelling",
+            "C": "Yawning",
+            "D": "Glaring"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Analogies"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "We ______ tennis in the lawn when it suddenly started to rain.\n\nSelect the most appropriate option to complete the above sentence.",
+          "options": {
+            "A": "have been playing",
+            "B": "had been playing",
+            "C": "would have been playing",
+            "D": "could be playing"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Verb tenses"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "A $4 \\times 4$ digital image has pixel intensities ($U$) as shown in the figure. The number of pixels with $U \\le 4$ is:\n$$\\begin{array}{|c|c|c|c|}\\hline 0 & 1 & 0 & 2 \\\\ \\hline 4 & 7 & 3 & 3 \\\\ \\hline 5 & 5 & 4 & 4 \\\\ \\hline 6 & 7 & 3 & 2 \\\\ \\hline\\end{array}$$",
+          "options": {
+            "A": "3",
+            "B": "8",
+            "C": "11",
+            "D": "9"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Counting"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "In the given figure, the numbers associated with the rectangle, triangle, and ellipse are 1, 2, and 3, respectively. Which one among the given options is the most appropriate combination of P, Q, and R ?",
+          "image": "ga-q4.png",
+          "options": {
+            "A": "P = 6; Q = 5; R = 3",
+            "B": "P = 5; Q = 6; R = 3",
+            "C": "P = 3; Q = 6; R = 6",
+            "D": "P = 5; Q = 3; R = 6"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Figure reasoning"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "A rectangle has a length L and a width W, where L > W. If the width, W, is increased by 10%, which one of the following statements is correct for all values of L and W?",
+          "options": {
+            "A": "Perimeter increases by 10%.",
+            "B": "Length of the diagonals increases by 10%.",
+            "C": "Area increases by 10%.",
+            "D": "The rectangle becomes a square."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Mensuration"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Column-I has statements made by Shanthala; and, Column-II has responses given by Kanishk.\n$$\\begin{array}{|l|l|}\\hline \\text{Column-I} & \\text{Column-II} \\\\ \\hline \\text{P. This house is in a} & \\text{1. Alright, I won’t bring} \\\\ \\text{mess.} & \\text{it up during our} \\\\ & \\text{conversations.} \\\\ \\hline \\text{Q. I am not happy with} & \\text{2. Well, you can easily} \\\\ \\text{the marks given to me.} & \\text{look it up.} \\\\ \\hline \\text{R. Politics is a subject} & \\text{3. No problem, let me} \\\\ \\text{I avoid talking about.} & \\text{clear it up for you.} \\\\ \\hline \\text{S. I don’t know what} & \\text{4. Don’t worry, I will take} \\\\ \\text{this word means.} & \\text{it up with your teacher.} \\\\ \\hline\\end{array}$$\nIdentify the option that has the correct match between Column-I and Column-II.",
+          "options": {
+            "A": "P – 2; Q – 3; R – 1; S – 4",
+            "B": "P – 3; Q – 4; R – 1; S – 2",
+            "C": "P – 4; Q – 1; R – 2; S – 3",
+            "D": "P – 1; Q – 2; R – 4; S – 3"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Phrasal verbs"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Weight of a person can be expressed as a function of their age. The function usually varies from person to person. Suppose this function is identical for two brothers, and it monotonically increases till the age of 50 years and then it monotonically decreases. Let $a_1$ and $a_2$ (in years) denote the ages of the brothers and $a_1 < a_2$.\n\nWhich one of the following statements is correct about their age on the day when they attain the same weight?",
+          "options": {
+            "A": "$a_1 < a_2 < 50$",
+            "B": "$a_1 < 50 < a_2$",
+            "C": "$50 < a_1 < a_2$",
+            "D": "Either $a_1 = 50$ or $a_2 = 50$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Functions"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "A regular dodecagon (12-sided regular polygon) is inscribed in a circle of radius $r$ cm as shown in the figure. The side of the dodecagon is $d$ cm. All the triangles (numbered 1 to 12) in the figure are used to form squares of side $r$ cm and each numbered triangle is used only once to form a square.\n\nThe number of squares that can be formed and the number of triangles required to form each square, respectively, are:\n\nNote: The figure shown is representative.",
+          "image": "ga-q8.png",
+          "options": {
+            "A": "3; 4",
+            "B": "4; 3",
+            "C": "3; 3",
+            "D": "3; 2"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Geometry"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "If a real variable $x$ satisfies $3^{x^2} = 27 \\times 9^x$, then the value of $\\frac{2^{x^2}}{(2^x)^2}$ is:",
+          "options": {
+            "A": "$2^{-1}$",
+            "B": "$2^0$",
+            "C": "$2^3$",
+            "D": "$2^{15}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Exponents"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "The number of patients per shift ($X$) consulting Dr. Gita in her past 100 shifts is shown in the figure. If the amount she earns is ₹ $1000(X - 0.2)$, what is the average amount (in ₹) she has earned per shift in the past 100 shifts?\n\nNote: The figure shown is representative.",
+          "image": "ga-q10.png",
+          "options": {
+            "A": "6,100",
+            "B": "6,300",
+            "C": "6,000",
+            "D": "6,500"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Data interpretation"
+        }
+      ]
+    },
+    {
+      "title": "Data Science and Artificial Intelligence",
+      "questions": [
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "Suppose $X$ and $Y$ are random variables. The conditional expectation of $X$ given $Y$ is denoted by $E[X|Y]$. Then $E[E[X|Y]]$ equals",
+          "options": {
+            "A": "$E[X|Y]$",
+            "B": "$\\frac{E[X]}{E[Y]}$",
+            "C": "$E[X]$",
+            "D": "$E[Y]$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Probability and Statistics",
+          "topic": "Conditional expectation"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "The number of additions and multiplications involved in performing Gaussian elimination on any $n \\times n$ upper triangular matrix is of the order",
+          "options": {
+            "A": "$O(n)$",
+            "B": "$O(n^2)$",
+            "C": "$O(n^3)$",
+            "D": "$O(n^4)$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Linear Algebra",
+          "topic": "Gaussian elimination"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "The sum of the elements in each row of $A \\in \\mathbb{R}^{n \\times n}$ is $1$. If $B = A^3 - 2A^2 + A$, which one of the following statements is correct (for $x \\in \\mathbb{R}^n$)?",
+          "options": {
+            "A": "The equation $Bx = 0$ has no solution",
+            "B": "The equation $Bx = 0$ has exactly two solutions",
+            "C": "The equation $Bx = 0$ has infinitely many solutions",
+            "D": "The equation $Bx = 0$ has a unique solution"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Linear Algebra",
+          "topic": "Systems of linear equations"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $f(x) = \\frac{e^x - e^{-x}}{2}, x \\in \\mathbb{R}$. Let $f^{(k)}(a)$ denote the $k^{th}$ derivative of $f$ evaluated at $a$. What is the value of $f^{(10)}(0)$? (Note: $!$ denotes factorial)",
+          "options": {
+            "A": "$0$",
+            "B": "$1$",
+            "C": "$\\frac{1}{10!}$",
+            "D": "$\\frac{2}{10!}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Calculus and Optimization",
+          "topic": "Higher derivatives"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $p$ and $q$ be any two propositions. Consider the following propositional statements.\n\n$S_1 : p \\to q$,\n$S_2 : \\neg p \\wedge q$,\n$S_3 : \\neg p \\vee q$,\n$S_4 : \\neg p \\vee \\neg q$,\n\nwhere $\\wedge$ denotes conjunction (AND operation), $\\vee$ denotes disjunction (OR operation), and $\\neg$ denotes negation (NOT operation). Which one of the following options is correct?\n\n(Note: $\\equiv$ denotes logical equivalence)",
+          "options": {
+            "A": "$S_1 \\equiv S_3$",
+            "B": "$S_2 \\equiv S_3$",
+            "C": "$S_2 \\equiv S_4$",
+            "D": "$S_1 \\equiv S_4$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Artificial Intelligence",
+          "topic": "Propositional logic"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "If a relational decomposition is not dependency-preserving, which one of the following relational operators will be executed more frequently in order to maintain the dependencies?",
+          "options": {
+            "A": "Selection",
+            "B": "Projection",
+            "C": "Join",
+            "D": "Set union"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Database Management and Warehousing",
+          "topic": "Dependency preservation"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following three relations:\n\nCar (model, year, $\\underline{\\text{serial}}$, color)\nMake (maker, $\\underline{\\text{model}}$)\nOwn ($\\underline{\\text{owner}}$, $\\underline{\\text{serial}}$)\n\nA tuple in Car represents a specific car of a given model, made in a given year, with a serial number and a color. A tuple in Make specifies that a maker company makes cars of a certain model. A tuple in Own specifies that an owner owns the car with a given serial number. Keys are underlined; ($\\underline{\\text{owner}}$, $\\underline{\\text{serial}}$) together form key for Own. ($\\bowtie$ denotes natural join)\n$$\\pi_{\\text{owner}}(\\text{Own} \\bowtie (\\sigma_{\\text{color=“red”}}(\\text{Car} \\bowtie (\\sigma_{\\text{maker=“ABC”}}\\text{Make}))))$$\nWhich one of the following options describes what the above expression computes?",
+          "options": {
+            "A": "All owners of a red car, a car made by ABC, or a red car made by ABC",
+            "B": "All owners of more than one car, where at least one car is red and made by ABC",
+            "C": "All owners of a red car made by ABC",
+            "D": "All red cars made by ABC"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Database Management and Warehousing",
+          "topic": "Relational algebra"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a hash table of size $10$ with indices $\\{0, 1, \\ldots, 9\\}$, with the hash function\n$$h(x) = 3x \\; (\\text{mod } 10),$$\nwhere linear probing is used to handle collisions. The hash table is initially empty and then the following sequence of keys is inserted into the hash table: $1, 4, 5, 6, 14, 15$. The indices where the keys 14 and 15 are stored are, respectively",
+          "options": {
+            "A": "2 and 5",
+            "B": "2 and 6",
+            "C": "4 and 5",
+            "D": "4 and 6"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Programming, Data Structures and Algorithms",
+          "topic": "Hashing"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $X$ be a continuous random variable whose cumulative distribution function (CDF) $F_X(x)$, for some $t$, is given as follows:\n$$F_X(x) = \\begin{cases} 0 & x \\le t \\\\ \\frac{x - t}{4 - t} & t \\le x \\le 4 \\\\ 1 & x \\ge 4 \\end{cases}$$\nIf the median of $X$ is $3$, then what is the value of $t$?",
+          "options": {
+            "A": "$2$",
+            "B": "$1$",
+            "C": "$-1$",
+            "D": "$0$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Probability and Statistics",
+          "topic": "Cumulative distribution function"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $X = aZ + b$, where $Z$ is a standard normal random variable, and $a$, $b$ are two unknown constants. It is given that\n$$\\begin{array}{l} E[X] = 1, \\\\ E[(X - E[X])Z] = -2, \\\\ E[(X - E[X])^2] = 4, \\end{array}$$\nwhere $E[X]$ denotes the expectation of random variable $X$. The values of $a, b$ are:",
+          "options": {
+            "A": "$a = -2, b = 1$",
+            "B": "$a = 2, b = -1$",
+            "C": "$a = -2, b = -1$",
+            "D": "$a = 1, b = 1$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Probability and Statistics",
+          "topic": "Normal distribution"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "It is given that $P(X \\ge 2) = 0.25$ for an exponentially distributed random variable $X$ with $E[X] = \\frac{1}{\\lambda}$, where $E[X]$ denotes the expectation of $X$. What is the value of $\\lambda$?\n\n($\\ln$ denotes natural logarithm)",
+          "options": {
+            "A": "$\\ln 2$",
+            "B": "$\\ln 4$",
+            "C": "$\\ln 3$",
+            "D": "$\\ln 0.25$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Probability and Statistics",
+          "topic": "Exponential distribution"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider designing a linear classifier\n$$y = \\text{sign}(f(x; w, b)), \\quad f(x; w, b) = w^\\top x + b$$\non a dataset $D = \\{(x_1, y_1), (x_2, y_2), \\ldots, (x_N, y_N)\\}$, $x_i \\in \\mathbb{R}^d$, $y_i \\in \\{+1, -1\\}$, $i = 1, 2, \\ldots, N$. Recall that the sign function outputs +1 if the argument is positive, and $-1$ if the argument is non-positive. The parameters $w$ and $b$ are updated as per the following training algorithm:\n$$w_{new} = w_{old} + y_n x_n, \\quad b_{new} = b_{old} + y_n$$\nwhenever $\\text{sign}(f(x_n; w_{old}, b_{old})) \\ne y_n$. In other words, whenever the classifier wrongly predicts a sample $(x_n, y_n)$ from the dataset, $w_{old}$ gets updated to $w_{new}$, and likewise $b_{old}$ gets updated to $b_{new}$. Consider the case $(x_n, +1)$, $f(x_n; w_{old}, b_{old}) < 0$. Then",
+          "options": {
+            "A": "$f(x_n; w_{new}, b_{new}) > f(x_n; w_{old}, b_{old})$",
+            "B": "$f(x_n; w_{new}, b_{new}) < f(x_n; w_{old}, b_{old})$",
+            "C": "$f(x_n; w_{new}, b_{new}) = f(x_n; w_{old}, b_{old})$",
+            "D": "$y_n f(x_n; w_{old}, b_{old}) > 1$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Machine Learning",
+          "topic": "Perceptron"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following Python declarations of two lists.\n```\nA=[1,2,3]\nB=[4,5,6]\n```\nWhich one of the following statements results in A= $[1, 2, 3, 4, 5, 6]$?",
+          "options": {
+            "A": "A.extend(B)",
+            "B": "A.append(B)",
+            "C": "A.update(B)",
+            "D": "A.insert(B)"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Programming, Data Structures and Algorithms",
+          "topic": "Python lists"
+        },
+        {
+          "number": 24,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider two functions $f : \\mathbb{R} \\to \\mathbb{R}$ and $g : \\mathbb{R} \\to (1, \\infty)$. Both functions are differentiable at a point $c$. Which of the following functions is/are ALWAYS differentiable at $c$? The symbol $\\cdot$ denotes product and the symbol $\\circ$ denotes composition of functions.",
+          "options": {
+            "A": "$f \\pm g$",
+            "B": "$f \\cdot g$",
+            "C": "$\\frac{f}{g}$",
+            "D": "$f \\circ g + g \\circ f$"
+          },
+          "answer": "A,B,C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Calculus and Optimization",
+          "topic": "Differentiability"
+        },
+        {
+          "number": 25,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Which of the following statements is/are correct?",
+          "options": {
+            "A": "$\\mathbb{R}^n$ has a unique set of orthonormal basis vectors",
+            "B": "$\\mathbb{R}^n$ does not have a unique set of orthonormal basis vectors",
+            "C": "Linearly independent vectors in $\\mathbb{R}^n$ are orthonormal",
+            "D": "Orthonormal vectors $\\mathbb{R}^n$ are linearly independent"
+          },
+          "answer": "B,D",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Linear Algebra",
+          "topic": "Orthonormal vectors",
+          "note": "Option D is printed as \"Orthonormal vectors R^n are linearly independent\"; the word \"in\" is missing in the paper."
+        },
+        {
+          "number": 26,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Which of the following statements is/are correct in a Bayesian network?",
+          "options": {
+            "A": "Variable elimination is an approximate inference algorithm",
+            "B": "Gibbs sampling is an exact inference algorithm",
+            "C": "Variable elimination is used to determine conditional probabilities",
+            "D": "Rejection sampling is an approximate inference algorithm"
+          },
+          "answer": "C,D",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Artificial Intelligence",
+          "topic": "Bayesian network inference"
+        },
+        {
+          "number": 27,
+          "type": "MULTIPLE_CORRECT",
+          "text": "For which of the following inputs does binary search take time $O(\\log n)$ in the worst case?",
+          "options": {
+            "A": "An array of $n$ integers in any order",
+            "B": "A linked list of $n$ integers in any order",
+            "C": "An array of $n$ integers in increasing order",
+            "D": "A linked list of $n$ integers in increasing order"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Programming, Data Structures and Algorithms",
+          "topic": "Binary search"
+        },
+        {
+          "number": 28,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Let $A = I_n + xx^\\top$, where $I_n$ is the $n \\times n$ identity matrix and $x \\in \\mathbb{R}^n$, $x^\\top x = 1$. Which of the following options is/are correct?",
+          "options": {
+            "A": "Rank of $A$ is $n$",
+            "B": "$A$ is invertible",
+            "C": "$0$ is an eigenvalue of $A$",
+            "D": "$A^{-1}$ has a negative eigenvalue"
+          },
+          "answer": "A,B",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Linear Algebra",
+          "topic": "Eigenvalues and rank"
+        },
+        {
+          "number": 29,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Suppose that insertion sort is applied to the array $[1, 3, 5, 7, 9, 11, x, 15, 13]$ and it takes exactly two swaps to sort the array. Select all possible values of $x$.",
+          "options": {
+            "A": "10",
+            "B": "12",
+            "C": "14",
+            "D": "16"
+          },
+          "answer": "A,C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Programming, Data Structures and Algorithms",
+          "topic": "Insertion sort"
+        },
+        {
+          "number": 30,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Let $C_1$ and $C_2$ be two sets of objects. Let $D(x, y)$ be a measure of dissimilarity between two objects $x$ and $y$. Consider the following definitions of dissimilarity between $C_1$ and $C_2$.\n$$\\text{DIS-1}(C_1, C_2) = \\max_{x \\in C_1,\\, y \\in C_2} D(x, y)$$\n$$\\text{DIS-2}(C_1, C_2) = \\min_{x \\in C_1,\\, y \\in C_2} D(x, y)$$\nWhich of the following statements is/are correct?",
+          "options": {
+            "A": "Single Linkage Clustering uses DIS-1",
+            "B": "Single Linkage Clustering uses DIS-2",
+            "C": "Complete Linkage Clustering uses DIS-2",
+            "D": "Complete Linkage Clustering uses DIS-1"
+          },
+          "answer": "B,D",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Machine Learning",
+          "topic": "Hierarchical clustering"
+        },
+        {
+          "number": 31,
+          "type": "NUMERIC",
+          "text": "There are three boxes containing white balls and black balls.\n\nBox-1 contains 2 black and 1 white balls.\nBox-2 contains 1 black and 2 white balls.\nBox-3 contains 3 black and 3 white balls.\n\nIn a random experiment, one of these boxes is selected, where the probability of choosing Box-1 is $\\frac{1}{2}$, Box-2 is $\\frac{1}{6}$, and Box-3 is $\\frac{1}{3}$. A ball is drawn at random from the selected box. Given that the ball drawn is white, the probability that it is drawn from Box-2 is ______ (Round off to two decimal places)",
+          "answer": "0.25",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Probability and Statistics",
+          "topic": "Bayes' theorem"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "$\\lim_{t \\to +\\infty} \\sqrt{t^2 + t} - t =$ ______\n\n(Round off to one decimal place)",
+          "answer": "0.5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Calculus and Optimization",
+          "topic": "Limits"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "On a relation named Loan of a bank:\n\nLoan\n$$\\begin{array}{|c|c|c|}\\hline \\text{loan\\_number} & \\text{branch\\_name} & \\text{amount} \\\\ \\hline \\text{L11} & \\text{Banjara Hills} & 90000 \\\\ \\hline \\text{L14} & \\text{Kondapur} & 50000 \\\\ \\hline \\text{L15} & \\text{SR Nagar} & 40000 \\\\ \\hline \\text{L22} & \\text{SR Nagar} & 25000 \\\\ \\hline \\text{L23} & \\text{Balanagar} & 80000 \\\\ \\hline \\text{L25} & \\text{Kondapur} & 70000 \\\\ \\hline \\text{L19} & \\text{SR Nagar} & 65000 \\\\ \\hline\\end{array}$$\nthe following SQL query is executed.\n```\nSELECT L1.loan_number\nFROM Loan L1\nWHERE L1.amount > (SELECT MAX (L2.amount)\n                   FROM Loan L2\n                   WHERE L2.branch_name = 'SR Nagar');\n```\nThe number of rows returned by the query is ______ (Answer in integer)",
+          "answer": "3",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Database Management and Warehousing",
+          "topic": "SQL"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "Given data $\\{(-1, 1), (2, -5), (3, 5)\\}$ of the form $(x, y)$, we fit a model $y = wx$ using linear least-squares regression. The optimal value of $w$ is ______\n\n(Round off to three decimal places)",
+          "answer": "0.285,0.287",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Machine Learning",
+          "topic": "Linear regression"
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "The naive Bayes classifier is used to solve a two-class classification problem with class-labels $y_1$, $y_2$. Suppose the prior probabilities are $P(y_1) = \\frac{1}{3}$ and $P(y_2) = \\frac{2}{3}$. Assuming a discrete feature space with\n$$P(x|y_1) = \\frac{3}{4} \\quad \\text{and} \\quad P(x|y_2) = \\frac{1}{4}$$\nfor a specific feature vector $x$. The probability of misclassifying $x$ is ______\n\n(Round off to two decimal places)",
+          "answer": "0.39,0.41",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Machine Learning",
+          "topic": "Naive Bayes classifier"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $Y = Z^2$, $Z = \\frac{X - \\mu}{\\sigma}$, where $X$ is a normal random variable with mean $\\mu$ and variance $\\sigma^2$. The variance of $Y$ is",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Probability and Statistics",
+          "topic": "Chi-squared distribution"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $A \\in \\mathbb{R}^{n \\times n}$ be such that $A^3 = A$. Which one of the following statements is ALWAYS correct?",
+          "options": {
+            "A": "$A$ is invertible",
+            "B": "Determinant of $A$ is $0$",
+            "C": "The sum of the diagonal elements of $A$ is $1$",
+            "D": "$A$ and $A^2$ have the same rank"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Linear Algebra",
+          "topic": "Matrix rank"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $\\{x_1, x_2, \\ldots, x_n\\}$ be a set of linearly independent vectors in $\\mathbb{R}^n$. Let the $(i, j)$-th element of matrix $A \\in \\mathbb{R}^{n \\times n}$ be given by $A_{ij} = x_i^\\top x_j$, $1 \\le i, j \\le n$. Which one of the following statements is correct?",
+          "options": {
+            "A": "$A$ is invertible",
+            "B": "$0$ is a singular value of $A$",
+            "C": "Determinant of $A$ is $0$",
+            "D": "$z^\\top Az = 0$ for some non-zero $z \\in \\mathbb{R}^n$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Linear Algebra",
+          "topic": "Gram matrix"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the cumulative distribution function (CDF) of a random variable $X$:\n$$F_X(x) = \\begin{cases} 0 & x \\le -1 \\\\ \\frac{1}{4}(x + 1)^2 & -1 \\le x \\le 1 \\\\ 1 & x \\ge 1 \\end{cases}$$\nThe value of $P(X^2 \\le 0.25)$ is",
+          "options": {
+            "A": "$0.625$",
+            "B": "$0.25$",
+            "C": "$0.5$",
+            "D": "$0.5625$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Probability and Statistics",
+          "topic": "Cumulative distribution function"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "A random variable $X$ is said to be distributed as $Bernoulli(\\theta)$, denoted by $X \\sim Bernoulli(\\theta)$, if\n$$P(X = 1) = \\theta, \\quad P(X = 0) = 1 - \\theta$$\nfor $0 < \\theta < 1$. Let $Y = \\sum\\limits_{i=1}^{300} X_i$, where $X_i \\sim Bernoulli(\\theta)$, $i = 1, 2, \\ldots, 300$ be independent and identically distributed random variables with $\\theta = 0.25$. The value of $P(60 \\le Y \\le 90)$, after approximation through Central Limit Theorem, is given by\n\n(Recall that $\\phi(x) = \\frac{1}{\\sqrt{2\\pi}} \\int_{-\\infty}^{x} e^{-\\frac{t^2}{2}} \\, dt$)",
+          "options": {
+            "A": "$\\phi(2) - \\phi(-2)$",
+            "B": "$\\phi(1) - \\phi(-1)$",
+            "C": "$\\phi(3) - \\phi(-3)$",
+            "D": "$\\phi(90) - \\phi(60)$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Probability and Statistics",
+          "topic": "Central limit theorem"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "For $x \\in \\mathbb{R}$, the floor function is denoted by $f(x) = \\lfloor x \\rfloor$ and defined as follows\n$$\\lfloor x \\rfloor = k, \\;\\; k \\le x < k + 1,$$\nwhere $k$ is an integer. Let $Y = \\lfloor X \\rfloor$, where $X$ is an exponentially distributed random variable with mean $\\frac{1}{\\ln 10}$, where $\\ln$ denotes natural logarithm. For any positive integer $\\ell$, one can write the probability of the event $Y = \\ell$ as follows\n$$P(Y = \\ell) = q^\\ell(1 - q)$$\nThe value of $q$ is",
+          "options": {
+            "A": "$0.1$",
+            "B": "$0.01$",
+            "C": "$0.5$",
+            "D": "$0.434$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Probability and Statistics",
+          "topic": "Exponential distribution"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the neural network shown in the figure with\n\ninputs: $u, v$\nweights: $a, b, c, d, e, f$\noutput: $y$\n\n$R$ denotes the ReLU function, $R(x) = \\max(0, x)$.\n\nGiven $u = 2, v = 3$,\n$a = 1, b = 1, c = 1, d = -1, e = 4, f = -1$,\nwhich one of the following is correct?",
+          "image": "q42.png",
+          "options": {
+            "A": "$\\frac{\\partial y}{\\partial a} = 8, \\frac{\\partial y}{\\partial f} = 0$",
+            "B": "$\\frac{\\partial y}{\\partial a} = 1, \\frac{\\partial y}{\\partial f} = 0$",
+            "C": "$\\frac{\\partial y}{\\partial a} = 1, \\frac{\\partial y}{\\partial f} = -1$",
+            "D": "$\\frac{\\partial y}{\\partial a} = 2, \\frac{\\partial y}{\\partial f} = -1$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Machine Learning",
+          "topic": "Backpropagation"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider game trees Tree-1 and Tree-2 as shown. The first level is a MAX agent and the second level is a MIN agent. The value in the square node is the output of the utility function.\n\nFor what ranges of $x$ and $y$, the right child of node $B$ and the right child of node $E$ will be pruned by alpha-beta pruning algorithm?",
+          "image": "q43.png",
+          "options": {
+            "A": "$x \\in [1, \\infty)$ and $y \\in (-\\infty, 2]$",
+            "B": "$x \\in (-\\infty, 2]$ and $y \\in (-\\infty, 5]$",
+            "C": "$x \\in (-\\infty, 2]$ and $y \\in [2, \\infty)$",
+            "D": "$x \\in [1, \\infty)$ and $y \\in (-\\infty, 5]$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Artificial Intelligence",
+          "topic": "Alpha-beta pruning"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "The state graph shows the action cost along the edges and the heuristic function h associated with each state.\n\nSuppose $A^*$ algorithm is applied on this state graph using priority queue to store the frontier. In what sequence are the nodes expanded?",
+          "image": "q44.png",
+          "options": {
+            "A": "S,A,E,C,B,D,G",
+            "B": "S,E,A,C,B,D,G",
+            "C": "S,A,E,B,C,D,G",
+            "D": "S,A,B,E,C,D,G"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Artificial Intelligence",
+          "topic": "A* search"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "A random experiment consists of throwing 100 fair dice, each die having six faces numbered 1 to 6. An event $A$ represents the set of all outcomes where at least one of the dice shows a $1$. Then, $P(A) =$",
+          "options": {
+            "A": "$0$",
+            "B": "$1$",
+            "C": "$1 - \\left(\\frac{5}{6}\\right)^{100}$",
+            "D": "$\\left(\\frac{5}{6}\\right)^{100}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Probability and Statistics",
+          "topic": "Probability of events"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a fact table in an OLAP application: Facts(D1, D2, val), where D1 and D2 are its dimension attributes and val is a dependent attribute. Suppose attribute D1 takes 3 values and D2 takes 2 values, and all combinations of these values are present in the table Facts. How many tuples are there in the result of the following query?\n```\nSELECT D1, D2, sum(val)\nFROM Facts\nGROUP BY CUBE (D1, D2);\n```",
+          "options": {
+            "A": "1",
+            "B": "6",
+            "C": "9",
+            "D": "12"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Database Management and Warehousing",
+          "topic": "OLAP and data cube"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following Python code snippet.\n```\nA={\"this\",\"that\"}\nB={\"that\",\"other\"}\nC={\"other\",\"this\"}\nwhile \"other\" in C:\n    if \"this\" in A:\n        A,B,C=A-B,B-C,C-A\n    if \"that\" in B:\n        A,B,C=C|A,A|B,B|C\n```\nWhen the above program is executed, at the end, which of the following sets contains \"this\"?",
+          "options": {
+            "A": "Only A",
+            "B": "Only B",
+            "C": "Only C",
+            "D": "A, C"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Programming, Data Structures and Algorithms",
+          "topic": "Python sets"
+        },
+        {
+          "number": 48,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Which of the following statements is/are correct about the rectified linear unit (ReLU) activation function defined as $\\text{ReLU}(x) = \\max(x, 0)$, where $x \\in \\mathbb{R}$?",
+          "options": {
+            "A": "ReLU is continuous everywhere",
+            "B": "ReLU is differentiable everywhere",
+            "C": "ReLU is not differentiable at $x = 0$",
+            "D": "$\\text{ReLU}(x) = \\text{ReLU}(ax)$, for all $a \\in \\mathbb{R}$"
+          },
+          "answer": "A,C",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Machine Learning",
+          "topic": "Activation functions"
+        },
+        {
+          "number": 49,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider the function $f(x) = \\frac{x^3}{3} + \\frac{7}{2}x^2 + 10x + \\frac{133}{2}$, $x \\in [-8, 0]$. Which of the following statements is/are correct?",
+          "options": {
+            "A": "The maximum value of $f$ is attained at $x = -5$",
+            "B": "The minimum value of $f$ is attained at $x = -2$",
+            "C": "The maximum value of $f$ is $\\frac{133}{2}$",
+            "D": "The minimum value of the derivative of $f$ is attained at $x = -\\frac{7}{2}$"
+          },
+          "answer": "C,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Calculus and Optimization",
+          "topic": "Maxima and minima"
+        },
+        {
+          "number": 50,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Let $x_1, x_2, x_3, x_4, x_5$ be a system of orthonormal vectors in $\\mathbb{R}^{10}$. Consider the matrix $A = x_1 x_1^\\top + \\ldots + x_5 x_5^\\top$. Which of the following statements is/are correct?",
+          "options": {
+            "A": "Singular values of $A$ are also its eigenvalues",
+            "B": "Singular values of $A$ are either $0$ or $1$",
+            "C": "Determinant of $A$ is $1$",
+            "D": "$A$ is invertible"
+          },
+          "answer": "A,B",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Linear Algebra",
+          "topic": "Singular values"
+        },
+        {
+          "number": 51,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Let $f : \\mathbb{R} \\to \\mathbb{R}$ be a twice-differentiable function and suppose its second derivative satisfies $f''(x) > 0$ for all $x \\in \\mathbb{R}$. Which of the following statements is/are ALWAYS correct?",
+          "options": {
+            "A": "$f$ has a local minima",
+            "B": "There does not exist $x$ and $y$, $x \\ne y$, such that $f'(x) = f'(y) = 0$",
+            "C": "$f$ has at most one global minimum",
+            "D": "$f$ has at most one local minimum"
+          },
+          "answer": "B,C,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Calculus and Optimization",
+          "topic": "Convex functions",
+          "note": "Option A is printed \"a local minima\" (for \"a local minimum\")."
+        },
+        {
+          "number": 52,
+          "type": "MULTIPLE_CORRECT",
+          "text": "An $n \\times n$ matrix $A$ with real entries satisfies the property: $\\|Ax\\|^2 = \\|x\\|^2$, for all $x \\in \\mathbb{R}^n$, where $\\| \\cdot \\|$ denotes the Euclidean norm. Which of the following statements is/are ALWAYS correct?",
+          "options": {
+            "A": "$A$ must be orthogonal",
+            "B": "$A = I$, where $I$ denotes the identity matrix, is the only solution",
+            "C": "The eigenvalues of $A$ are either +1 or $-1$",
+            "D": "$A$ has full rank"
+          },
+          "answer": "A,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Linear Algebra",
+          "topic": "Orthogonal matrices"
+        },
+        {
+          "number": 53,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider designing a linear binary classifier $f(x) = \\text{sign}(w^\\top x + b)$, $x \\in \\mathbb{R}^2$ on the following training data:\n\nClass-1: $\\left\\{\\begin{pmatrix} 2 \\\\ 0 \\end{pmatrix}, \\begin{pmatrix} 0 \\\\ 2 \\end{pmatrix}, \\begin{pmatrix} 2 \\\\ 2 \\end{pmatrix}\\right\\}$,\nClass-2: $\\left\\{\\begin{pmatrix} 0 \\\\ 0 \\end{pmatrix}\\right\\}$\n\nHard-margin support vector machine (SVM) formulation is solved to obtain $w$ and $b$. Which of the following options is/are correct?",
+          "options": {
+            "A": "$w = \\begin{pmatrix} 4 \\\\ 4 \\end{pmatrix}$ and $b = 1$",
+            "B": "The number of support vectors is $3$",
+            "C": "The margin is $\\sqrt{2}$",
+            "D": "Training accuracy is 98%"
+          },
+          "answer": "B,C",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Machine Learning",
+          "topic": "Support vector machines"
+        },
+        {
+          "number": 54,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider a coin-toss experiment where the probability of head showing up is $p$. In the $i^{\\text{th}}$ coin toss, let $X_i = 1$ if head appears, and $X_i = 0$ if tail appears. Consider\n$$\\hat{p} = \\frac{1}{n} \\sum_{i=1}^{n} X_i$$\nwhere $n$ is the total number of independent coin tosses.\n\nWhich of the following statements is/are correct?",
+          "options": {
+            "A": "$E[\\,\\hat{p}\\,] = p$",
+            "B": "$E[\\,\\hat{p}\\,] = \\frac{p}{n}$",
+            "C": "As $n$ increases, variance of $\\hat{p}$ decreases",
+            "D": "Variance of $\\hat{p}$ does not depend on $n$"
+          },
+          "answer": "A,C",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Probability and Statistics",
+          "topic": "Estimators"
+        },
+        {
+          "number": 55,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider a two-class problem in $\\mathbb{R}^d$ with class labels red and green. Let $\\mu_{red}$ and $\\mu_{green}$ be the means of the two classes. Given test sample $x \\in \\mathbb{R}^d$, a classifier calculates the squared Euclidean distance (denoted by $\\| \\cdot \\|^2$) between $x$ and the means of the two classes and assigns the class label that the sample $x$ is closest to. That is, the classifier computes\n$$f(x) = \\|\\mu_{red} - x\\|^2 - \\|\\mu_{green} - x\\|^2$$\nand assigns the label red to $x$ if $f(x) < 0$, and green otherwise. Which of the following statements is/are correct?",
+          "options": {
+            "A": "The sample $x = 0$ is assigned the label green if $\\|\\mu_{red}\\| < \\|\\mu_{green}\\|$",
+            "B": "$f$ is a linear function of $x$",
+            "C": "$f(x) = w^\\top x + b$, where $w$ and $b$ are functions of $\\mu_{red}$ and $\\mu_{green}$",
+            "D": "$f$ is a quadratic polynomial in $x$"
+          },
+          "answer": "B,C",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Machine Learning",
+          "topic": "Nearest mean classifier"
+        },
+        {
+          "number": 56,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider the following two relations, named Customer and Person, in a database:\n```\nPerson (\n      aadhaar CHAR(12) PRIMARY KEY,\n      name VARCHAR(32));\nCustomer (\n      name VARCHAR(32),\n      email VARCHAR(32) PRIMARY KEY,\n      phone CHAR(10),\n      aadhaar CHAR(12),\n        FOREIGN KEY (aadhaar) REFERENCES Person(aadhaar));\n```\nWhich of the following statements is/are correct?",
+          "options": {
+            "A": "aadhaar is a candidate key in the Customer relation",
+            "B": "phone can be NULL in the Customer relation",
+            "C": "aadhaar is a candidate key in the Person relation",
+            "D": "aadhaar can be NULL in the Person relation"
+          },
+          "answer": "B,C",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Database Management and Warehousing",
+          "topic": "Keys and constraints"
+        },
+        {
+          "number": 57,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider a database relation R with attributes ABCDEFG, and having the following functional dependencies:\n\nA $\\to$ BCEF\nE $\\to$ DG\nBC $\\to$ A\n\nWhich of the following statements is/are correct?",
+          "options": {
+            "A": "A is the only candidate key of R",
+            "B": "A, BC are the candidate keys of R",
+            "C": "A, BC, E are the candidate keys of R",
+            "D": "Relation R is not in Boyce-Codd Normal Form (BCNF)"
+          },
+          "answer": "B,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Database Management and Warehousing",
+          "topic": "Functional dependencies and normal forms"
+        },
+        {
+          "number": 58,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Let $G$ be a simple, unweighted, and undirected graph. A subset of the vertices and edges of $G$ are shown below.\n\nIt is given that $a - b - c - d$ is a shortest path between $a$ and $d$; $e - f - g - h$ is a shortest path between $e$ and $h$; $a - f - c - h$ is a shortest path between $a$ and $h$. Which of the following is/are NOT the edges of $G$?",
+          "image": "q58.png",
+          "options": {
+            "A": "$(b, d)$",
+            "B": "$(b, g)$",
+            "C": "$(b, h)$",
+            "D": "$(e, g)$"
+          },
+          "answer": "A,C,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Programming, Data Structures and Algorithms",
+          "topic": "Shortest paths"
+        },
+        {
+          "number": 59,
+          "type": "NUMERIC",
+          "text": "Let $f : \\mathbb{R} \\to \\mathbb{R}$ be such that $|f(x) - f(y)| \\le (x - y)^2$ for all $x, y \\in \\mathbb{R}$. Then $f(1) - f(0) =$ ______ (Answer in integer)",
+          "answer": "0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Calculus and Optimization",
+          "topic": "Differentiability"
+        },
+        {
+          "number": 60,
+          "type": "NUMERIC",
+          "text": "Let $D = \\{x^{(1)}, \\ldots, x^{(n)}\\}$ be a dataset of $n$ observations where each $x^{(i)} \\in \\mathbb{R}^{100}$. It is given that $\\sum\\limits_{i=1}^{n} x^{(i)} = 0$. The covariance matrix computed from $D$ has eigenvalues $\\lambda_i = 100^{2-i}$, $1 \\le i \\le 100$. Let $u \\in \\mathbb{R}^{100}$ be the direction of maximum variance with $u^\\top u = 1$.\n\nThe value of\n$$\\frac{1}{n} \\sum_{i=1}^{n} \\left(u^\\top x^{(i)}\\right)^2 =$$\n______\n\n(Answer in integer)",
+          "answer": "100",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Machine Learning",
+          "topic": "Principal component analysis"
+        },
+        {
+          "number": 61,
+          "type": "NUMERIC",
+          "text": "A bag contains $5$ white balls and $10$ black balls. In a random experiment, $n$ balls are drawn from the bag one at a time with replacement. Let $S_n$ denote the total number of black balls drawn in the experiment.\n\nThe expectation of $S_{100}$ denoted by $E[S_{100}] =$ ______\n\n(Round off to one decimal place)",
+          "answer": "66.6,66.7",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Probability and Statistics",
+          "topic": "Expectation"
+        },
+        {
+          "number": 62,
+          "type": "NUMERIC",
+          "text": "Consider the following tables, Loan and Borrower, of a bank.\n\nLoan\n$$\\begin{array}{|c|c|c|}\\hline \\text{loan\\_num} & \\text{branch\\_name} & \\text{amount} \\\\ \\hline \\text{L11} & \\text{Banjara Hills} & 90000 \\\\ \\hline \\text{L14} & \\text{Kondapur} & 50000 \\\\ \\hline \\text{L15} & \\text{SR Nagar} & 40000 \\\\ \\hline \\text{L22} & \\text{SR Nagar} & 25000 \\\\ \\hline \\text{L23} & \\text{Balanagar} & 80000 \\\\ \\hline \\text{L25} & \\text{Kondapur} & 70000 \\\\ \\hline \\text{L19} & \\text{SR Nagar} & 65000 \\\\ \\hline\\end{array}$$\nBorrower\n$$\\begin{array}{|c|c|}\\hline \\text{customer\\_name} & \\text{loan\\_num} \\\\ \\hline \\text{Anand} & \\text{L11} \\\\ \\hline \\text{Karteek} & \\text{L11} \\\\ \\hline \\text{Karteek} & \\text{L14} \\\\ \\hline \\text{Ankita} & \\text{L15} \\\\ \\hline \\text{Gopal} & \\text{L19} \\\\ \\hline \\text{Karteek} & \\text{L22} \\\\ \\hline \\text{Karteek} & \\text{L23} \\\\ \\hline \\text{Sunil} & \\text{L23} \\\\ \\hline \\text{Sunil} & \\text{L25} \\\\ \\hline\\end{array}$$\nQuery:\n$$\\begin{array}{l}\\pi_{\\text{branch\\_name, customer\\_name}}(\\text{Loan} \\bowtie \\text{Borrower}) \\\\ \\quad \\div \\; \\pi_{\\text{branch\\_name}}(\\text{Loan})\\end{array}$$\nwhere $\\bowtie$ denotes natural join.\n\nThe number of tuples returned by the above relational algebra query is ______\n\n(Answer in integer)",
+          "answer": "1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Database Management and Warehousing",
+          "topic": "Relational algebra"
+        },
+        {
+          "number": 63,
+          "type": "NUMERIC",
+          "text": "Consider the following Python code snippet.\n```\ndef f(a,b):\n    if (a==0):\n        return b\n    if (a%2==1):\n        return 2*f((a-1)/2,b)\n    return b+f(a-1,b)\nprint(f(15,10))\n```\nThe value printed by the code snippet is ______ (Answer in integer)",
+          "answer": "160",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Programming, Data Structures and Algorithms",
+          "topic": "Recursion"
+        },
+        {
+          "number": 64,
+          "type": "NUMERIC",
+          "text": "Consider the following pseudocode.\n```\nCreate empty stack S\nSet x=0, flag=0, sum=0\nPush x onto S\nwhile (S is not empty){\n    if (flag equals 0){\n        Set x = x+1\n        Push x onto S}\n    if (x equals 8):\n        Set flag=1\n    if (flag equals 1){\n        x = Pop(S)\n        if (x is odd):\n            Pop(S)\n        Set sum = sum + x}\n}\nOutput sum\n```\nThe value of sum output by a program executing the above pseudocode is ______\n\n(Answer in integer)",
+          "answer": "24",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Programming, Data Structures and Algorithms",
+          "topic": "Stacks"
+        },
+        {
+          "number": 65,
+          "type": "NUMERIC",
+          "text": "Consider a directed graph $G = (V, E)$, where $V = \\{0, 1, 2, \\ldots, 100\\}$ and $E = \\{(i, j) : 0 < j - i \\le 2, \\text{for all } i, j \\in V\\}$. Suppose the adjacency list of each vertex is in decreasing order of vertex number, and depth-first search (DFS) is performed at vertex $0$. The number of vertices that will be discovered after vertex 50 is ______ (Answer in integer)",
+          "answer": "75",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Programming, Data Structures and Algorithms",
+          "topic": "Depth-first search"
+        }
+      ]
+    }
+  ]
+}

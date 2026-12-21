@@ -1,0 +1,942 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-me-2025",
+  "exam": "GATE",
+  "branch": "ME",
+  "year": 2025,
+  "set": null,
+  "title": "GATE 2025 Mechanical Engineering",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2026.iitg.ac.in",
+    "file": "ME2025.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Fish : Shoal :: Lion : ______\n\nSelect the correct option to complete the analogy.",
+          "options": {
+            "A": "Pride",
+            "B": "School",
+            "C": "Forest",
+            "D": "Series"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Verbal Analogy"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Identify the grammatically correct sentence:",
+          "options": {
+            "A": "It is I who am responsible for this fiasco.",
+            "B": "It is myself who is responsible for this fiasco.",
+            "C": "It is I who is responsible for this fiasco.",
+            "D": "It is I who are responsible for this fiasco."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Grammar"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Two cars, P and Q, start from a point X in India at 10 AM. Car P travels North with a speed of 25 km/h and car Q travels East with a speed of 30 km/h. Car P travels continuously but car Q stops for some time after travelling for one hour. If both the cars are at the same distance from X at 11:30 AM, for how long (in minutes) did car Q stop?",
+          "options": {
+            "A": "10",
+            "B": "12",
+            "C": "15",
+            "D": "18"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Speed and Distance"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "The ceiling function of a real number $x$, denoted by $ce(x)$, is defined as the smallest integer that is greater than or equal to $x$. Similarly, the floor function, denoted by $fl(x)$, is defined as the largest integer that is smaller than or equal to $x$. Which one of the following statements is NOT correct for all possible values of $x$?",
+          "options": {
+            "A": "$ce(x) \\ge x$",
+            "B": "$fl(x) \\le x$",
+            "C": "$ce(x) \\ge fl(x)$",
+            "D": "$fl(x) < ce(x)$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Functions"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "P and Q play chess frequently against each other. Of these matches, P has won 80% of the matches, drawn 15% of the matches and lost 5% of the matches.\n\nIf they play 3 more matches, what is the probability of P winning exactly 2 of these 3 matches?",
+          "options": {
+            "A": "$\\frac{48}{125}$",
+            "B": "$\\frac{16}{125}$",
+            "C": "$\\frac{16}{25}$",
+            "D": "$\\frac{25}{48}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Identify the option that has the most appropriate sequence such that a coherent paragraph is formed:\n\nP. At once, without thinking much, people rushed towards the city in hordes with the sole aim of grabbing as much gold as they could.\nQ. However, little did they realize about the impending hardships they would have to face on their way to the city: miles of mud, unfriendly forests, hungry beasts and inimical local lords – all of which would reduce their chances of getting gold to almost zero.\nR. All of them thought that easily they could lay their hands on gold and become wealthy overnight.\nS. About a hundred years ago, the news that gold had been discovered in Kolar spread like wildfire and the whole State was in raptures.",
+          "options": {
+            "A": "P → Q → R → S",
+            "B": "Q → S → R → P",
+            "C": "S → Q → P → R",
+            "D": "S → P → R → Q"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Paragraph Sequence"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "If HIDE and CAGE are coded as 19-23-7-11 and 5-2-17-11 respectively, then what is the code for HIGH?",
+          "options": {
+            "A": "5-17-1-2",
+            "B": "17-19-13-17",
+            "C": "13-3-1-2",
+            "D": "19-23-17-19"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Coding and Decoding"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "The given figure is reflected about the horizontal dashed line and then rotated clockwise by 90° about an axis perpendicular to the plane of the figure.\n\nWhich one of the following options correctly shows the resultant figure?\n\nNote: The figures shown are representative.",
+          "image": "ga-q8.png",
+          "optionImages": {
+            "A": "ga-q8-a.png",
+            "B": "ga-q8-b.png",
+            "C": "ga-q8-c.png",
+            "D": "ga-q8-d.png"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reflection and Rotation"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following options has the correct sequence of objects arranged in the increasing number of mirror lines (lines of symmetry)?",
+          "options": {
+            "A": "Circle; Square; Equilateral triangle; Isosceles triangle",
+            "B": "Isosceles triangle; Equilateral triangle; Square; Circle",
+            "C": "Equilateral triangle; Isosceles triangle; Square; Circle",
+            "D": "Isosceles triangle; Square; Equilateral triangle; Circle"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Lines of Symmetry"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "A final year student appears for placement interview in two companies, S and T. Based on her interview performance, she estimates the probability of receiving job offers from companies S and T to be 0.8 and 0.6, respectively. Let $p$ be the probability that she receives job offers from both the companies. Select the most appropriate option.",
+          "options": {
+            "A": "$0 \\le p \\le 0.2$",
+            "B": "$0.4 \\le p \\le 0.6$",
+            "C": "$0.2 \\le p \\le 0.4$",
+            "D": "$0.6 \\le p \\le 1.0$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        }
+      ]
+    },
+    {
+      "title": "Mechanical Engineering",
+      "questions": [
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $\\mathbf{A}$ and $\\mathbf{B}$ be real symmetric matrices of same size. Which one of the following options is correct?",
+          "options": {
+            "A": "$\\mathbf{A}^{\\text{T}} = \\mathbf{A}^{-1}$",
+            "B": "$\\mathbf{AB} = \\mathbf{BA}$",
+            "C": "$(\\mathbf{AB})^{\\text{T}} = \\mathbf{B}^{\\text{T}}\\mathbf{A}^{\\text{T}}$",
+            "D": "$\\mathbf{A} = \\mathbf{A}^{-1}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrices"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "For the differential equation given below, which one of the following options is correct?\n\n$$\\frac{\\partial^2 u}{\\partial x^2} + \\frac{\\partial^2 u}{\\partial y^2} = 0 \\qquad 0 \\le x \\le 1, 0 \\le y \\le 1$$",
+          "options": {
+            "A": "$u = e^{x+y}$ is a solution for all $x$ and $y$",
+            "B": "$u = e^x \\sin y$ is a solution for all $x$ and $y$",
+            "C": "$u = \\sin x \\sin y$ is a solution for all $x$ and $y$",
+            "D": "$u = \\cos x \\cos y$ is a solution for all $x$ and $y$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Partial Differential Equations"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "The divergence of the curl of a vector field is",
+          "options": {
+            "A": "the magnitude of this vector field",
+            "B": "the argument of this vector field",
+            "C": "the magnitude of the curl of this vector field",
+            "D": "zero"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "If two unbiased coins are tossed, then what is the probability of having at least one head?",
+          "options": {
+            "A": "0.25",
+            "B": "0.5",
+            "C": "0.675",
+            "D": "0.75"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "Let a spherical block of ice at –7 °C be exposed to atmospheric air at 30 °C with the gravitational direction as shown in the figure below. What will be the overall direction of air flow in this situation?",
+          "image": "q15.png",
+          "options": {
+            "A": "Upward",
+            "B": "Downward",
+            "C": "NO motion",
+            "D": "Sideward"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Heat Transfer",
+          "topic": "Natural Convection"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider two identical tanks with a bottom hole of diameter $d$. One tank is filled with water and the other tank is filled with engine oil. The height of the fluid column $h$ is same in both the cases. The fluid exit velocity in the two tanks are $V_1$ and $V_2$. Neglecting all losses, which one of the following options is correct?",
+          "image": "q16.png",
+          "options": {
+            "A": "$V_2 > V_1$",
+            "B": "$V_2 = V_1$",
+            "C": "$V_2 < V_1$",
+            "D": "Insufficient data to definitively conclude the relationship between $V_1$ and $V_2$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Bernoulli Equation"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "In a laboratory experiment using a scaled down model to measure scour at a bridge pier, the Froude number is important. The ratio of the prototype length to the model length is 100. If the velocity of the model is 1 $\\text{m s}^{-1}$, the velocity (in $\\text{m s}^{-1}$) of the prototype is",
+          "options": {
+            "A": "0.1",
+            "B": "1",
+            "C": "10",
+            "D": "100"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Dimensional Analysis and Similitude"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "Air inside a rigid, thermally-insulated tank undergoes stirring as shown in the figure below. Which one of the following options is correct?",
+          "image": "q18.png",
+          "options": {
+            "A": "The enthalpy of the air increases while the entropy of the air remains constant",
+            "B": "Both the enthalpy and the entropy of the air remain constant",
+            "C": "Both the enthalpy and the entropy of the air increase",
+            "D": "The enthalpy of the air decreases while the entropy of the air increases"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "First and Second Laws"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "In a psychrometric chart, one axis represents dry-bulb temperature. The axis, that is perpendicular to the dry-bulb temperature axis, represents",
+          "options": {
+            "A": "wet-bulb temperature",
+            "B": "specific humidity",
+            "C": "relative humidity",
+            "D": "enthalpy"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Psychrometry"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "Among the following surface hardening processes, steel is heated to the lowest temperature in",
+          "options": {
+            "A": "carburizing",
+            "B": "cyaniding",
+            "C": "nitriding",
+            "D": "carbonitriding"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Surface Hardening"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "The welding process commonly used for fabricating tailor-welded blanks of dissimilar thickness for automotive applications is",
+          "options": {
+            "A": "gas welding",
+            "B": "laser welding",
+            "C": "arc welding",
+            "D": "friction welding"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Welding"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "The yield stress of a metal in uniaxial tension is 200 MPa. According to von Mises yield criterion, the yield stress (in MPa) of the metal in pure shear is closest to",
+          "options": {
+            "A": "115.5",
+            "B": "100.0",
+            "C": "66.7",
+            "D": "141.4"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Mechanics of Materials",
+          "topic": "Theories of Failure"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "In computer aided design (CAD), solid models can be constructed using",
+          "options": {
+            "A": "boundary representation (B-rep)",
+            "B": "Bezier curves",
+            "C": "B-splines",
+            "D": "nonuniform rational B-splines (NURBS)"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Computer Aided Design"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "Ceramics and glass are machined by",
+          "options": {
+            "A": "electric discharge machining",
+            "B": "ultrasonic machining",
+            "C": "electrochemical machining",
+            "D": "transferred arc plasma machining"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Unconventional Machining"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "When assembled, the hole $30^{+0.030}_{+0.000}$ mm and shaft $30^{+0.020}_{-0.020}$ mm will result in",
+          "options": {
+            "A": "loose fit",
+            "B": "interference fit",
+            "C": "transition fit",
+            "D": "clearance fit"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Limits, Fits and Tolerances"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "A rigid circular disc of radius $r$ (in m) is rolling without slipping on a flat surface as shown in the figure below. The angular velocity of the disc is $\\omega$ (in $\\text{rad s}^{-1}$). The velocities (in $\\text{m s}^{-1}$) at points $O$ and $A$, respectively, are",
+          "image": "q26.png",
+          "options": {
+            "A": "$r\\omega\\,\\hat{\\imath}$ and $0\\,\\hat{\\imath}$",
+            "B": "$-r\\omega\\,\\hat{\\imath}$ and $0\\,\\hat{\\imath}$",
+            "C": "$-r\\omega\\,\\hat{\\imath}$ and $-r\\omega\\,\\hat{\\imath}$",
+            "D": "$r\\omega\\,\\hat{\\imath}$ and $r\\omega\\,\\hat{\\imath}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mechanics",
+          "topic": "Rolling Motion"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "A truss structure is loaded as shown in the figure below. Among the options given, which member in the truss is a zero-force member?",
+          "image": "q27.png",
+          "options": {
+            "A": "$BD$",
+            "B": "$BC$",
+            "C": "$BA$",
+            "D": "$AD$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mechanics",
+          "topic": "Trusses"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "A metallic square plate is subjected to a uniform hydrostatic pressure ($P$). Choose the correct Mohr’s circle representing the state of stress at any point in the plate from the options given below.\n\nFor the Mohr’s circle, normal stress is positive towards right and shear stress is positive in the upward direction.",
+          "optionImages": {
+            "A": "q28-a.png",
+            "B": "q28-b.png",
+            "C": "q28-c.png",
+            "D": "q28-d.png"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Mechanics of Materials",
+          "topic": "Mohr's Circle"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "In the context of balancing of rotating and reciprocating masses, which one of the following options is true?",
+          "options": {
+            "A": "An unbalanced rigid rotor can be completely balanced using a single balancing mass",
+            "B": "An unbalanced rigid rotor can be completely balanced using two balancing masses attached in two distinct planes",
+            "C": "A single-cylinder internal combustion engine can be completely balanced using a single balancing mass",
+            "D": "A single-cylinder internal combustion engine can be completely balanced using two balancing masses"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Balancing"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "A shaft carries a helical spur gear. Which one of the following bearings can NOT be used to support it?",
+          "options": {
+            "A": "Angular contact bearing",
+            "B": "Double-row ball bearing",
+            "C": "Straight roller bearing",
+            "D": "Tapered roller bearing"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Machine Design",
+          "topic": "Bearings"
+        },
+        {
+          "number": 31,
+          "type": "NUMERIC",
+          "text": "The values of a function $f$ obtained for different values of $x$ are shown in the table below.\n\n$$\\begin{array}{|c|c|c|c|c|c|}\\hline x & 0 & 0.25 & 0.5 & 0.75 & 1.0 \\\\ \\hline f(x) & 0.9 & 2.0 & 1.5 & 1.8 & 0.4 \\\\ \\hline \\end{array}$$\n\nUsing Simpson’s one-third rule,\n\n$\\int_0^1 f(x)\\,dx \\approx$ ______ (rounded off to 2 decimal places).",
+          "answer": "1.61,1.65",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Integration"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "The thermal efficiency of an ideal air-standard Otto cycle is 0.5. The value of specific heat ratio of air is 1.4. The compression ratio of the cycle is ______ (rounded off to 1 decimal place).",
+          "answer": "5.5,5.9",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Otto Cycle"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "During a welding operation, thermal power of 2500 W is incident normally on a metallic surface. As shown in the figure below (figure is NOT to scale), the heated area is circular. Out of the incident power, 85% of the power is absorbed within a circle of radius 5 mm while 65% is absorbed within an inner concentric circle of radius 3 mm. The power density in the shaded area is ______ $\\text{W mm}^{-2}$ (rounded off to 2 decimal places).",
+          "image": "q33.png",
+          "answer": "9.92,9.98",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Welding"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "A liquid metal is poured in a mold cavity of size 200 mm × 200 mm × 200 mm. The cooling is uniform in all directions with NO additional compensation for shrinkage. Considering the volumetric shrinkage during solidification and solid contraction as 7% and 8%, respectively, the length of the cube edge after cooling down to the room temperature is ______ mm (rounded off to 1 decimal place).",
+          "answer": "189.8,190.0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting"
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "A block of mass 1 kg connected to a spring of stiffness $10\\ \\text{N m}^{-1}$ is operating in a viscous medium such that the damping ratio (or damping factor) is equal to the ratio of the damped frequency to the natural frequency. The magnitude of the damping ratio for this system is ______ (rounded off to 2 decimal places).",
+          "answer": "0.70,0.72",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Damped Vibration"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "In the closed interval $[0, 3]$, the minimum value of the function $f$ given below is\n\n$$f(x) = 2x^3 - 9x^2 + 12x$$",
+          "options": {
+            "A": "0",
+            "B": "4",
+            "C": "5",
+            "D": "9"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "Considering the actual demand and the forecast for a product given in the table below, the mean forecast error and the mean absolute deviation, respectively, are\n\n$$\\begin{array}{|l|c|c|c|c|c|c|c|c|c|c|}\\hline \\text{Period} & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 \\\\ \\hline \\text{Actual demand} & 425 & 415 & 420 & 430 & 427 & 418 & 422 & 416 & 426 & 421 \\\\ \\hline \\text{Forecast} & 427 & 422 & 416 & 422 & 423 & 420 & 419 & 418 & 430 & 415 \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "0.8 and 42.0",
+            "B": "0.8 and 4.2",
+            "C": "8.0 and 42.0",
+            "D": "8.0 and 4.2"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Industrial Engineering",
+          "topic": "Forecasting"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the mold elements in the casting process with the most suitable function\n\n$$\\begin{array}{|c|l|c|l|}\\hline & \\text{Mold element} & & \\text{Function} \\\\ \\hline \\text{P} & \\text{Blind riser} & \\text{I} & \\text{Casting with internal cavity} \\\\ \\hline \\text{Q} & \\text{Chill} & \\text{II} & \\text{Molten metal reservoir} \\\\ \\hline \\text{R} & \\text{Skim bob} & \\text{III} & \\text{Nucleating agent} \\\\ \\hline \\text{S} & \\text{Core} & \\text{IV} & \\text{Assisting in faster heat removal from melt} \\\\ \\hline \\text{T} & \\text{Insulating sleeve} & \\text{V} & \\text{Removal of impurities} \\\\ \\hline \\text{U} & \\text{Inoculant} & \\text{VI} & \\text{Increasing the solidification time} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P-II, Q-IV, R-V, S-I, T-VI, U-III",
+            "B": "P-II, Q-V, R-VI, S-I, T-III, U-IV",
+            "C": "P-V, Q-I, R-VI, S-III, T-II, U-IV",
+            "D": "P-II, Q-IV, R-I, S-V, T-VI, U-III"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "Wire drawing operation is performed on a perfectly plastic metal without any strain hardening. Assuming no friction and no redundant work, the maximum possible percentage reduction in area in a single pass is closest to",
+          "options": {
+            "A": "51.2",
+            "B": "63.2",
+            "C": "75.0",
+            "D": "93.2"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Wire Drawing"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "In relation to additive manufacturing, match the following\n\n$$\\begin{array}{|c|l|c|l|c|l|}\\hline & \\text{Process} & & \\text{Layer creation} & & \\text{Material} \\\\ & & & \\text{technique} & & \\\\ \\hline \\text{P} & \\text{Stereolithography} & \\text{1} & \\text{Injection of} & \\text{I} & \\text{Paper} \\\\ & & & \\text{powder stream} & & \\\\ \\hline \\text{Q} & \\text{Fused deposition} & \\text{2} & \\text{Extrusion of} & \\text{II} & \\text{Epoxy} \\\\ & \\text{modeling} & & \\text{melted polymer} & & \\\\ \\hline \\text{R} & \\text{Laminated object} & \\text{3} & \\text{Liquid layer} & \\text{III} & \\text{Titanium} \\\\ & \\text{manufacturing} & & \\text{curing} & & \\\\ \\hline \\text{S} & \\text{Laser-engineered} & \\text{4} & \\text{Sheet material} & \\text{IV} & \\text{Acrylonitrile butadiene} \\\\ & \\text{net shaping} & & \\text{deposition} & & \\text{styrene (ABS)} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P-3-III, Q-1-IV, R-4-I, S-2-II",
+            "B": "P-3-II, Q-2-IV, R-4-I, S-1-III",
+            "C": "P-4-III, Q-2-IV, R-1-II, S-3-I",
+            "D": "P-3-II, Q-2-IV, R-1-I, S-4-III"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Additive Manufacturing"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "A plate of 30 mm thickness is fed through a rolling mill with two powered rolls. Each roll has a diameter of 500 mm. The plate thickness is to be reduced to 27 mm in a single pass. Assume no change in width. The process feasibility and the maximum draft (in mm) can be represented, respectively, as\n\nUse the coefficient of friction as 0.12",
+          "options": {
+            "A": "feasible and 3.6",
+            "B": "NOT feasible and 2.6",
+            "C": "feasible and 3.0",
+            "D": "NOT feasible and 6.0"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Rolling"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "The system shown in the figure below consists of a cantilever beam (with flexural rigidity $EI$ and negligible mass), a spring (with spring constant $K$ and negligible mass) and a block of mass $m$. Assuming a lumped parameter model for the system, the fundamental natural frequency ($\\omega_n$) of the system is",
+          "image": "q42.png",
+          "options": {
+            "A": "$\\sqrt{\\frac{\\frac{3EI}{L^3} + K}{m}}$",
+            "B": "$\\sqrt{\\frac{\\frac{EI}{L^3} + K}{m}}$",
+            "C": "$\\sqrt{\\frac{\\frac{3EI}{L^3} + K}{2m}}$",
+            "D": "$\\sqrt{\\frac{\\frac{EI}{L^3} + K}{2m}}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Free Vibration"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "The endurance limit of a specific grade of steel is same as its yield strength. The ultimate strength of this grade of steel is twice of its yield strength. A component made of this steel is loaded in tension and unloaded periodically. It is required that the component does NOT fail for at least $10^6$ loading cycles, as per the Soderberg law. Considering a factor of safety of 2, the maximum applied tensile principal stress is",
+          "options": {
+            "A": "one-fourth of the endurance limit",
+            "B": "half of the endurance limit",
+            "C": "the endurance limit",
+            "D": "twice the endurance limit"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Machine Design",
+          "topic": "Fatigue"
+        },
+        {
+          "number": 44,
+          "type": "MULTIPLE_CORRECT",
+          "text": "For a fully-developed pipe flow, which of the following options is/are correct?",
+          "options": {
+            "A": "For the same maximum velocity, the average velocity is higher in the turbulent regime than that of the laminar regime",
+            "B": "Compressibility effects are important if Mach number is less than 0.3",
+            "C": "For laminar flow, the friction factor is independent of surface roughness",
+            "D": "For laminar flow, friction factor decreases with decrease in Reynolds number"
+          },
+          "answer": "A,C",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Pipe Flow"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "If $C$ is the unit circle in the complex plane with its center at the origin, then the value of $n$ in the equation given below is ______ (rounded off to 1 decimal place).\n\n$$\\oint_C \\frac{z^3}{(z^2 + 4)\\,(z^2 - 4)}\\,dz = 2\\,\\pi\\,i\\,n$$",
+          "answer": "-0.1,0.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Integration"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "The directional derivative of the function $f$ given below at the point $(1, 0)$ in the direction of $\\frac{1}{2}\\left(\\hat{\\imath} + \\sqrt{3}\\,\\hat{\\jmath}\\right)$ is ______ (rounded off to 1 decimal place).\n\n$$f(x, y) = x^2 + xy^2$$",
+          "answer": "0.9,1.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Directional Derivative"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "Let $y$ be the solution of the differential equation with the initial conditions given below. If $y(x = 2) = A \\ln 2$, then the value of $A$ is ______ (rounded off to 2 decimal places).\n\n$$x^2\\frac{d^2y}{dx^2} + 3x\\frac{dy}{dx} + y = 0$$\n\n$$y(x = 1) = 0 \\qquad \\frac{dy}{dx}(x = 1) = 1$$",
+          "answer": "0.45,0.55",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "Consider a cylindrical furnace of 5 m diameter and 5 m length with bottom, top and curved surfaces maintained at uniform temperatures of 800 K, 1500 K and 500 K, respectively. The view factor between the bottom and top surfaces, $\\text{F}_{12}$ is 0.2. The magnitude of net radiation heat transfer rate between the bottom surface and the curved surface is ______ kW (rounded off to 1 decimal place).\n\nAll surfaces of the furnace can be assumed as black.\n\nThe Stefan-Boltzmann constant, $\\sigma = 5.67 \\times 10^{-8}\\ \\text{W m}^{-2}\\,\\text{K}^{-4}$.",
+          "image": "q48.png",
+          "answer": "308,310",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Radiation"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "A pitot tube connected to a U-tube mercury manometer measures the speed of air flowing in the wind tunnel as shown in the figure below. The density of air is 1.23 $\\text{kg m}^{-3}$ while the density of water is 1000 $\\text{kg m}^{-3}$. For the manometer reading of $h$ = 30 mm of mercury, the speed of air in the wind tunnel is ______ $\\text{m s}^{-1}$ (rounded off to 1 decimal place).\n\nAssume: Specific gravity of mercury =13.6\nAcceleration due to gravity = 10 $\\text{m s}^{-2}$",
+          "image": "q49.png",
+          "answer": "80,83",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Flow Measurement"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "Consider a velocity field $\\vec{V} = 3z\\,\\hat{\\imath} + 0\\,\\hat{\\jmath} + Cx\\,\\hat{k}$, where $C$ is a constant. If the flow is irrotational, the value of $C$ is ______ (rounded off to 1 decimal place).",
+          "answer": "2.9,3.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Fluid Kinematics"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "Water enters a tube of diameter, D = 60 mm with mass flow rate of 0.01 $\\text{kg s}^{-1}$ as shown in the figure below. The inlet mean temperature is $\\text{T}_{\\text{m,i}}$ = 293 K and the uniform heat flux at the surface of the tube is 2000 $\\text{W m}^{-2}$. For the exit mean temperature of $\\text{T}_{\\text{m,o}}$ = 353 K, the length of the tube, $L$ is ______ m (rounded off to 1 decimal place).\n\nUse the specific heat of water as 4181 $\\text{J kg}^{-1}\\,\\text{K}^{-1}$.",
+          "image": "q51.png",
+          "answer": "6.5,6.8",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Internal Convection"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "A thermal power plant is running with no reheat or regeneration. The specific enthalpy and specific entropy of steam at the turbine inlet are 3344 $\\text{kJ kg}^{-1}$ and 6.5 $\\text{kJ kg}^{-1}\\,\\text{K}^{-1}$, respectively. The turbine isentropic efficiency is 0.9, and the mass flow rate of steam at the turbine inlet is 102 $\\text{kg s}^{-1}$. The turbine power output is ______ MW (rounded off to 1 decimal place).\n\nProperties of saturated liquid and saturated vapor at turbine exit pressure\n\n$$\\begin{array}{|c|c|c|c|}\\hline \\text{Saturated} & \\text{Saturated} & \\text{Saturated} & \\text{Saturated} \\\\ \\text{liquid water} & \\text{liquid water} & \\text{water vapor} & \\text{water vapor} \\\\ \\hline \\text{Specific} & \\text{Specific} & \\text{Specific} & \\text{Specific} \\\\ \\text{enthalpy} & \\text{entropy} & \\text{enthalpy} & \\text{entropy} \\\\ (\\text{kJ kg}^{-1}) & (\\text{kJ kg}^{-1}\\,\\text{K}^{-1}) & (\\text{kJ kg}^{-1}) & (\\text{kJ kg}^{-1}\\,\\text{K}^{-1}) \\\\ \\hline 341 & 1.1 & 2645 & 7.6 \\\\ \\hline \\end{array}$$",
+          "answer": "98.5,101.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Rankine Cycle",
+          "note": "In the printed table \"Properties of saturated liquid and saturated vapor at turbine exit pressure\" is a row across the whole table, and \"Saturated liquid water\" and \"Saturated water vapor\" each span two columns; here the first is a line above the table and the other two are repeated in each column."
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "Consider a Pelton wheel of 1 m diameter. The magnitude of relative velocity of water at the bucket inlet is same as the magnitude of relative velocity of water at the bucket exit. The absolute speed of water at the bucket inlet is 125.66 $\\text{m s}^{-1}$. For maximum power output from the Pelton wheel, the rpm of the Pelton wheel is ______ (rounded off to 1 decimal place).",
+          "answer": "1197,1203",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Hydraulic Turbines"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "A thermodynamically closed system contains 1 kg of hydrogen. The system undergoes a reversible polytropic process with polytropic index 1.3. The work output during the process is 400 kJ. During the process, hydrogen behaves as an ideal gas with constant specific heats. The absolute value of heat transfer during the process is ______ kJ (rounded off to 1 decimal place).\n\nSpecific heat of hydrogen at constant pressure = 14.56 $\\text{kJ kg}^{-1}\\,\\text{K}^{-1}$\n\nSpecific heat of hydrogen at constant volume = 10.4 $\\text{kJ kg}^{-1}\\,\\text{K}^{-1}$",
+          "answer": "99,101",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Polytropic Process"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "A heat pump, operating in reversed Carnot cycle, maintains a steady air temperature of 300 K inside an auditorium. The heat pump receives heat from the ambient air. The ambient air temperature is 280 K. Heat loss from the auditorium is 15 kW. The power consumption of the heat pump is ______ kW (rounded off to 2 decimal places).",
+          "answer": "0.95,1.10",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Heat Pump"
+        },
+        {
+          "number": 56,
+          "type": "NUMERIC",
+          "text": "The state of stress at a point is shown in the figure given below. Under plane stress assumption, the normal strain along the thickness direction ($\\varepsilon_{zz}$) is ______ (rounded off to 2 decimal places).\n\nUse the Young’s Modulus $\\text{E} = 200\\ \\text{GPa}$ and Poisson’s ratio $\\nu = 0.27$.",
+          "image": "q56.png",
+          "answer": "-0.29,-0.25",
+          "alsoAccepted": [
+            "0.25,0.29"
+          ],
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Plane Stress",
+          "note": "Official key: -0.29 to -0.25 OR 0.25 to 0.29."
+        },
+        {
+          "number": 57,
+          "type": "NUMERIC",
+          "text": "A simply supported beam of length 1 m is subjected to a uniformly distributed bending moment of 1 N m per m throughout the length as shown in the figure given below. The bending moment at the mid-point of the beam is ______ N m (rounded off to the nearest integer).",
+          "image": "q57.png",
+          "answer": "0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Bending Moment"
+        },
+        {
+          "number": 58,
+          "type": "NUMERIC",
+          "text": "An isotropic brittle material is tested in the universal testing machine. The stress-strain diagram for the material shows a bi-linear elastic behavior as shown in the figure given below. The strain energy density is ______ $\\text{MJ m}^{-3}$ (rounded off to 2 decimal places).",
+          "image": "q58.png",
+          "answer": "1.00,1.10",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Strain Energy"
+        },
+        {
+          "number": 59,
+          "type": "NUMERIC",
+          "text": "A pair of spur gears is required to maintain a velocity ratio of 1:2. The module of the gears is 10 mm and the addendum is 10 mm. If the operating pressure angle is 15°, the minimum number of teeth required on the pinion to ensure NO interference/undercutting is ______ (answer in integer).",
+          "answer": "25",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Gears"
+        },
+        {
+          "number": 60,
+          "type": "NUMERIC",
+          "text": "An offset slider-crank mechanism is shown in the figure below. The length of the stroke of the slider is ______ mm (rounded off to nearest integer).",
+          "image": "q60.png",
+          "answer": "61,63",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Mechanisms"
+        },
+        {
+          "number": 61,
+          "type": "NUMERIC",
+          "text": "Two plates of thickness 10 mm each are to be joined by a transverse fillet weld on one side and the resulting structure is loaded as shown in the figure below.\n\nIf the ultimate tensile strength of the weld material is 150 MPa and the factor of safety to be used is 3, the minimum length of the weld required to ensure that the weld does NOT fail is ______ mm (rounded off to 2 decimal places).",
+          "image": "q61.png",
+          "answer": "12.00,14.20",
+          "alsoAccepted": [
+            "18.00,28.40",
+            "32.00,34.20"
+          ],
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Welded Joints",
+          "note": "Official key: 12.00 to 14.20 OR 18.00 to 28.40 OR 32.00 to 34.20."
+        },
+        {
+          "number": 62,
+          "type": "NUMERIC",
+          "text": "Two metal parts (a cylinder and a cube) of same volume are cast under identical conditions. The diameter of the cylinder is equal to its height. The ratio of the solidification time of the cube to that of the cylinder is ______ (rounded off to 2 decimal places).\n\nAssume that solidification time follows Chvorinov’s rule with an exponent of 2.",
+          "answer": "0.83,0.87",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting"
+        },
+        {
+          "number": 63,
+          "type": "NUMERIC",
+          "text": "Cylindrical workpieces of diameter 60 mm and length 400 mm are machined on a lathe at a cutting speed of 25 $\\text{m min}^{-1}$ and a feed of 0.2 $\\text{mm rev}^{-1}$. The Taylor’s tool life parameters $C$ and $n$ for this setup are 75 and 0.25, respectively. The tool changing time is 3 minutes. With a labor and overhead cost of ₹ 5 per minute, the tool changing cost per piece is ₹ ______ (rounded off to 2 decimal places).",
+          "answer": "2.65,2.95",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Tool Life and Machining Economics"
+        },
+        {
+          "number": 64,
+          "type": "NUMERIC",
+          "text": "A company uses 3000 units of a part annually. The units are priced as given in the table below. It costs ₹ 150 to place an order. Carrying costs are 40 percent of the purchase price per unit on an annual basis. The minimum total annual cost is ₹ ______ (rounded off to 1 decimal place).\n\n$$\\begin{array}{|l|l|}\\hline \\text{Order quantity} & \\text{Unit price (Rs.)} \\\\ \\hline \\text{1 to 499} & 9.0 \\\\ \\hline \\text{500 to 999} & 8.5 \\\\ \\hline \\text{1000 or more} & 8.0 \\\\ \\hline \\end{array}$$",
+          "answer": "26000.0,26100.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "Inventory Control",
+          "note": "In the table heading \"Rs.\" stands for the printed rupee sign."
+        },
+        {
+          "number": 65,
+          "type": "NUMERIC",
+          "text": "A project involves eight activities with the precedence relationship and duration as shown in the table below. The slack for the activity D is ______ hours (answer in integer).\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Activity} & \\text{Immediate} & \\text{Duration} \\\\ & \\text{predecessor} & \\text{(hours)} \\\\ \\hline \\text{A} & \\text{-} & 4 \\\\ \\hline \\text{B} & \\text{A} & 8 \\\\ \\hline \\text{C} & \\text{A} & 5 \\\\ \\hline \\text{D} & \\text{B} & 2 \\\\ \\hline \\text{E} & \\text{B} & 7 \\\\ \\hline \\text{F} & \\text{C} & 6 \\\\ \\hline \\text{G} & \\text{D} & 3 \\\\ \\hline \\text{H} & \\text{E, F, G} & 9 \\\\ \\hline \\end{array}$$",
+          "answer": "2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "PERT and CPM"
+        }
+      ]
+    }
+  ]
+}

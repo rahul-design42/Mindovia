@@ -1,0 +1,923 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-me-2021-set-2",
+  "exam": "GATE",
+  "branch": "ME",
+  "year": 2021,
+  "set": 2,
+  "title": "GATE 2021 Mechanical Engineering, Set 2",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2026.iitg.ac.in",
+    "file": "ME2-2021.pdf",
+    "answerKey": "official"
+  },
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Five persons P, Q, R, S and T are to be seated in a row, all facing the same direction, but not necessarily in the same order. P and T cannot be seated at either end of the row. P should not be seated adjacent to S. R is to be seated at the second position from the left end of the row. The number of distinct seating arrangements possible is:",
+          "options": {
+            "A": "2",
+            "B": "3",
+            "C": "4",
+            "D": "5"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Seating Arrangement"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following sentences:\n\n(i) The number of candidates who appear for the GATE examination is staggering.\n(ii) A number of candidates from my class are appearing for the GATE examination.\n(iii) The number of candidates who appear for the GATE examination are staggering.\n(iv) A number of candidates from my class is appearing for the GATE examination.\n\nWhich of the above sentences are grammatically CORRECT?",
+          "options": {
+            "A": "(i) and (ii)",
+            "B": "(i) and (iii)",
+            "C": "(ii) and (iii)",
+            "D": "(ii) and (iv)"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Grammar"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "A digital watch X beeps every 30 seconds while watch Y beeps every 32 seconds. They beeped together at 10 AM.\n\nThe immediate next time that they will beep together is ______",
+          "options": {
+            "A": "10.08 AM",
+            "B": "10.42 AM",
+            "C": "11.00 AM",
+            "D": "10.00 PM"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "LCM and HCF"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "If $\\oplus \\div \\odot = 2$; $\\oplus \\div \\Delta = 3$; $\\odot + \\Delta = 5$; $\\Delta \\times \\otimes = 10$,\n\nThen, the value of $(\\otimes - \\oplus)^2$, is:",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "4",
+            "D": "16"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Coded Operations"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "The front door of Mr. X’s house faces East. Mr. X leaves the house, walking 50 m straight from the back door that is situated directly opposite to the front door. He then turns to his right, walks for another 50 m and stops. The direction of the point Mr. X is now located at with respect to the starting point is ______",
+          "options": {
+            "A": "South-East",
+            "B": "North-East",
+            "C": "West",
+            "D": "North-West"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Directions"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Given below are two statements 1 and 2, and two conclusions I and II.\n\nStatement 1: All entrepreneurs are wealthy.\nStatement 2: All wealthy are risk seekers.\nConclusion I: All risk seekers are wealthy.\nConclusion II: Only some entrepreneurs are risk seekers.\n\nBased on the above statements and conclusions, which one of the following options is CORRECT?",
+          "options": {
+            "A": "Only conclusion I is correct",
+            "B": "Only conclusion II is correct",
+            "C": "Neither conclusion I nor II is correct",
+            "D": "Both conclusions I and II are correct"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Syllogism"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "A box contains 15 blue balls and 45 black balls. If 2 balls are selected randomly, without replacement, the probability of an outcome in which the first selected is a blue ball and the second selected is a black ball, is ______",
+          "options": {
+            "A": "$\\frac{3}{16}$",
+            "B": "$\\frac{45}{236}$",
+            "C": "$\\frac{1}{4}$",
+            "D": "$\\frac{3}{4}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "The ratio of the area of the inscribed circle to the area of the circumscribed circle of an equilateral triangle is ______",
+          "image": "ga-q8.png",
+          "options": {
+            "A": "$\\frac{1}{8}$",
+            "B": "$\\frac{1}{6}$",
+            "C": "$\\frac{1}{4}$",
+            "D": "$\\frac{1}{2}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Geometry"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a square sheet of side 1 unit. The sheet is first folded along the main diagonal. This is followed by a fold along its line of symmetry. The resulting folded shape is again folded along its line of symmetry. The area of each face of the final folded shape, in square units, equal to ______",
+          "options": {
+            "A": "$\\frac{1}{4}$",
+            "B": "$\\frac{1}{8}$",
+            "C": "$\\frac{1}{16}$",
+            "D": "$\\frac{1}{32}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Paper Folding"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "The world is going through the worst pandemic in the past hundred years. The air travel industry is facing a crisis, as the resulting quarantine requirement for travelers led to weak demand.\n\nIn relation to the first sentence above, what does the second sentence do?",
+          "options": {
+            "A": "Restates an idea from the first sentence.",
+            "B": "Second sentence entirely contradicts the first sentence.",
+            "C": "The two statements are unrelated.",
+            "D": "States an effect of the first sentence."
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        }
+      ]
+    },
+    {
+      "title": "Mechanical Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider an $n \\times n$ matrix $A$ and a non-zero $n \\times 1$ vector $p$. Their product $Ap = \\alpha^2 p$, where $\\alpha \\in \\Re$ and $\\alpha \\notin \\{-1, 0, 1\\}$. Based on the given information, the eigen value of $A^2$ is:",
+          "options": {
+            "A": "$\\alpha$",
+            "B": "$\\alpha^2$",
+            "C": "$\\sqrt{\\alpha}$",
+            "D": "$\\alpha^4$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "If the Laplace transform of a function $f(t)$ is given by $\\frac{s+3}{(s+1)(s+2)}$, then $f(0)$ is",
+          "options": {
+            "A": "0",
+            "B": "$\\frac{1}{2}$",
+            "C": "1",
+            "D": "$\\frac{3}{2}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "The mean and variance, respectively, of a binomial distribution for $n$ independent trials with the probability of success as $p$, are",
+          "options": {
+            "A": "$\\sqrt{np}$, $np(1-2p)$",
+            "B": "$\\sqrt{np}$, $\\sqrt{np(1-p)}$",
+            "C": "$np$, $np$",
+            "D": "$np$, $np(1-p)$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability and Statistics"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "The Cast Iron which possesses all the carbon in the combined form as cementite is known as",
+          "options": {
+            "A": "Grey Cast Iron",
+            "B": "Spheroidal Cast Iron",
+            "C": "Malleable Cast Iron",
+            "D": "White Cast Iron"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Engineering Materials"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "The size distribution of the powder particles used in Powder Metallurgy process can be determined by",
+          "options": {
+            "A": "Laser scattering",
+            "B": "Laser reflection",
+            "C": "Laser absorption",
+            "D": "Laser penetration"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Powder Metallurgy"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "In a CNC machine tool, the function of an interpolator is to generate",
+          "options": {
+            "A": "signal for the lubrication pump during machining",
+            "B": "error signal for tool radius compensation during machining",
+            "C": "NC code from the part drawing during post processing",
+            "D": "reference signal prescribing the shape of the part to be machined"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "CNC Machines"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "The machining process that involves ablation is",
+          "options": {
+            "A": "Abrasive Jet Machining",
+            "B": "Chemical Machining",
+            "C": "Electrochemical Machining",
+            "D": "Laser Beam Machining"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Non-traditional Machining"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "A PERT network has 9 activities on its critical path. The standard deviation of each activity on the critical path is 3. The standard deviation of the critical path is",
+          "options": {
+            "A": "3",
+            "B": "9",
+            "C": "27",
+            "D": "81"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Industrial Engineering",
+          "topic": "PERT and CPM"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "The allowance provided in between a hole and a shaft is calculated from the difference between",
+          "options": {
+            "A": "lower limit of the shaft and the upper limit of the hole",
+            "B": "upper limit of the shaft and the upper limit of the hole",
+            "C": "upper limit of the shaft and the lower limit of the hole",
+            "D": "lower limit of the shaft and the lower limit of the hole"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Limits, Fits and Tolerances"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "In forced convective heat transfer, Stanton number (St), Nusselt number (Nu), Reynolds number (Re) and Prandtl number (Pr) are related as",
+          "options": {
+            "A": "$\\text{St} = \\frac{\\text{Nu}}{\\text{Re Pr}}$",
+            "B": "$\\text{St} = \\frac{\\text{Nu Pr}}{\\text{Re}}$",
+            "C": "$\\text{St} = \\text{Nu Pr Re}$",
+            "D": "$\\text{St} = \\frac{\\text{Nu Re}}{\\text{Pr}}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Heat Transfer",
+          "topic": "Forced Convection"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "For a two-dimensional, incompressible flow having velocity components $u$ and $v$ in the $x$ and $y$ directions, respectively, the expression\n\n$$\\frac{\\partial(u^2)}{\\partial x} + \\frac{\\partial(uv)}{\\partial y}$$\n\ncan be simplified to",
+          "options": {
+            "A": "$u\\frac{\\partial u}{\\partial x} + u\\frac{\\partial v}{\\partial y}$",
+            "B": "$2u\\frac{\\partial u}{\\partial x} + u\\frac{\\partial v}{\\partial y}$",
+            "C": "$2u\\frac{\\partial u}{\\partial x} + v\\frac{\\partial u}{\\partial y}$",
+            "D": "$u\\frac{\\partial u}{\\partial x} + v\\frac{\\partial u}{\\partial y}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Fluid Kinematics"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following is responsible for eddy viscosity (or turbulent viscosity) in a turbulent boundary layer on a flat plate?",
+          "options": {
+            "A": "Nikuradse stresses",
+            "B": "Reynolds stresses",
+            "C": "Boussinesq stresses",
+            "D": "Prandtl stresses"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Turbulent Flow"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "A two dimensional flow has velocities in $x$ and $y$ directions given by $u = 2xyt$ and $v = -y^2t$, where $t$ denotes time. The equation for streamline passing through $x = 1$, $y = 1$ is",
+          "options": {
+            "A": "$x^2y = 1$",
+            "B": "$xy^2 = 1$",
+            "C": "$x^2y^2 = 1$",
+            "D": "$x/y^2 = 1$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Fluid Kinematics"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "A plane truss $PQRS$ ($PQ = RS$, and $\\angle PQR = 90^\\circ$) is shown in the figure.\n\nThe forces in the members $PR$ and $RS$, respectively, are ______",
+          "image": "q14.png",
+          "options": {
+            "A": "$F\\sqrt{2}$ (tensile) and $F$ (tensile)",
+            "B": "$F\\sqrt{2}$ (tensile) and $F$ (compressive)",
+            "C": "$F$ (compressive) and $F\\sqrt{2}$ (compressive)",
+            "D": "$F$ (tensile) and $F\\sqrt{2}$ (tensile)"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mechanics",
+          "topic": "Trusses"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the mechanism shown in the figure. There is rolling contact without slip between the disc and ground.\n\nSelect the correct statement about instantaneous centers in the mechanism.",
+          "image": "q15.png",
+          "options": {
+            "A": "Only points $P$, $Q$, and $S$ are instantaneous centers of mechanism",
+            "B": "Only points $P$, $Q$, $S$ and $T$ are instantaneous centers of mechanism",
+            "C": "Only points $P$, $Q$, $R$, $S$, and $U$ are instantaneous centers of mechanism",
+            "D": "All points $P$, $Q$, $R$, $S$, $T$ and $U$ are instantaneous centers of mechanism"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Instantaneous Centers"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "The controlling force curves P, Q and R for a spring controlled governor are shown in the figure, where $r_1$ and $r_2$ are any two radii of rotation.\n\nThe characteristics shown by the curves are",
+          "image": "q16.png",
+          "options": {
+            "A": "P – Unstable; Q – Stable; R – Isochronous",
+            "B": "P – Unstable; Q – Isochronous; R – Stable",
+            "C": "P – Stable; Q – Isochronous; R – Unstable",
+            "D": "P – Stable; Q – Unstable; R – Isochronous"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Governors"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "The von Mises stress at a point in a body subjected to forces is proportional to the square root of the",
+          "options": {
+            "A": "total strain energy per unit volume",
+            "B": "plastic strain energy per unit volume",
+            "C": "dilatational strain energy per unit volume",
+            "D": "distortional strain energy per unit volume"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Machine Design",
+          "topic": "Theories of Failure"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "Value of $\\int_4^{5.2} \\ln x\\,dx$ using Simpson’s one-third rule with interval size 0.3 is",
+          "options": {
+            "A": "1.83",
+            "B": "1.60",
+            "C": "1.51",
+            "D": "1.06"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Methods"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "Value of $(1+i)^8$, where $i = \\sqrt{-1}$, is equal to",
+          "options": {
+            "A": "4",
+            "B": "16",
+            "C": "$4i$",
+            "D": "$16i$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Analysis"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "Consider adiabatic flow of air through a duct. At a given point in the duct, velocity of air is 300 m/s, temperature is 330 K and pressure is 180 kPa. Assume that the air behaves as a perfect gas with constant $c_p$ = 1.005 kJ/kg.K. The stagnation temperature at this point is ______ K (round off to two decimal places).",
+          "answer": "373.00,377.00",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Compressible Flow"
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "Consider an ideal vapour compression refrigeration cycle working on R-134a refrigerant. The COP of the cycle is 10 and the refrigeration capacity is 150 kJ/kg. The heat rejected by the refrigerant in the condenser is ______ kJ/kg (round off to the nearest integer).",
+          "answer": "165",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Refrigeration"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "A rigid tank of volume 50 $\\text{m}^3$ contains a pure substance as a saturated liquid vapour mixture at 400 kPa. Of the total mass of the mixture, 20% mass is liquid and 80% mass is vapour. Properties at 400 kPa are: $T_{sat}$ = 143.61 °C, $v_f$ = 0.001084 $\\text{m}^3\\text{/kg}$, $v_g$ = 0.46242 $\\text{m}^3\\text{/kg}$. The total mass of liquid vapour mixture in the tank is ______ kg (round off to the nearest integer).",
+          "answer": "134,136",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Pure Substances"
+        },
+        {
+          "number": 23,
+          "type": "NUMERIC",
+          "text": "An object is moving with a Mach number of 0.6 in an ideal gas environment, which is at a temperature of 350 K. The gas constant is 320 J/kg.K and ratio of specific heats is 1.3. The speed of object is ______ m/s (round off to the nearest integer).",
+          "answer": "228,230",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Compressible Flow"
+        },
+        {
+          "number": 24,
+          "type": "NUMERIC",
+          "text": "A column with one end fixed and one end free has a critical buckling load of 100 N. For the same column, if the free end is replaced with a pinned end then the critical buckling load will be ______ N (round off to the nearest integer).",
+          "answer": "800,840",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Columns"
+        },
+        {
+          "number": 25,
+          "type": "NUMERIC",
+          "text": "A steel cubic block of side 200 mm is subjected to hydrostatic pressure of 250 $\\text{N/mm}^2$. The elastic modulus is $2 \\times 10^5\\ \\text{N/mm}^2$ and Poisson ratio is 0.3 for steel. The side of the block is reduced by ______ mm (round off to two decimal places).",
+          "answer": "0.08,0.12",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Elastic Constants"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of $\\int_0^{\\pi/2} \\int_0^{\\cos\\theta} r\\sin\\theta\\,dr\\,d\\theta$ is",
+          "options": {
+            "A": "0",
+            "B": "$\\frac{1}{6}$",
+            "C": "$\\frac{4}{3}$",
+            "D": "$\\pi$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Multiple Integrals"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "Let the superscript $T$ represent the transpose operation. Consider the function $f(x) = \\frac{1}{2}x^TQx - r^Tx$, where $x$ and $r$ are $n \\times 1$ vectors and $Q$ is a symmetric $n \\times n$ matrix. The stationary point of $f(x)$ is",
+          "options": {
+            "A": "$Q^Tr$",
+            "B": "$Q^{-1}r$",
+            "C": "$\\frac{r}{r^Tr}$",
+            "D": "$r$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrix Algebra"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following differential equation\n\n$$(1+y)\\frac{dy}{dx} = y.$$\n\nThe solution of the equation that satisfies the condition $y(1) = 1$ is",
+          "options": {
+            "A": "$2ye^y = e^x + e$",
+            "B": "$y^2e^y = e^x$",
+            "C": "$ye^y = e^x$",
+            "D": "$(1+y)e^y = 2e^x$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "A factory produces $m$ $(i = 1, 2, \\ldots, m)$ products, each of which requires processing on $n$ $(j = 1, 2, \\ldots, n)$ workstations. Let $a_{ij}$ be the amount of processing time that one unit of the $i^{th}$ product requires on the $j^{th}$ workstation. Let the revenue from selling one unit of the $i^{th}$ product be $r_i$ and $h_i$ be the holding cost per unit per time period for the $i^{th}$ product. The planning horizon consists of $T$ $(t = 1, 2, \\ldots, T)$ time periods. The minimum demand that must be satisfied in time period $t$ is $d_{it}$, and the capacity of the $j^{th}$ workstation in time period $t$ is $c_{jt}$. Consider the aggregate planning formulation below, with decision variables $S_{it}$ (amount of product $i$ sold in time period $t$), $X_{it}$ (amount of product $i$ manufactured in time period $t$) and $I_{it}$ (amount of product $i$ held in inventory at the end of time period $t$.\n\n$$\\max \\sum_{t=1}^{T} \\sum_{i=1}^{m} (r_iS_{it} - h_iI_{it})$$\n\nsubject to\n\n$S_{it} \\ge d_{it} \\quad \\forall\\ i, t$\n< capacity constraint >\n< inventory balance constraint >\n$X_{it}, S_{it}, I_{it} \\ge 0; I_{i0} = 0$\n\nThe capacity constraints and inventory balance constraints for this formulation are",
+          "options": {
+            "A": "$\\sum_{i}^{m} a_{ij}X_{it} \\le c_{jt}\\ \\forall\\ j, t$ and $I_{it} = I_{i,t-1} + X_{it} - S_{it}\\ \\forall\\ i, t$",
+            "B": "$\\sum_{i}^{m} a_{ij}X_{it} \\le c_{jt}\\ \\forall\\ i, t$ and $I_{it} = I_{i,t-1} + X_{it} - d_{it}\\ \\forall\\ i, t$",
+            "C": "$\\sum_{i}^{m} a_{ij}X_{it} \\le d_{it}\\ \\forall\\ i, t$ and $I_{it} = I_{i,t-1} + X_{it} - S_{it}\\ \\forall\\ i, t$",
+            "D": "$\\sum_{i}^{m} a_{ij}X_{it} \\le d_{it}\\ \\forall\\ i, t$ and $I_{it} = I_{i,t-1} + S_{it} - X_{it}\\ \\forall\\ i, t$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Industrial Engineering",
+          "topic": "Aggregate Planning",
+          "note": "The bracket opened at \"(amount of product i held in inventory\" is not closed in the printed paper."
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "Ambient pressure, temperature, and relative humidity at a location are 101 kPa, 300 K, and 60%, respectively. The saturation pressure of water at 300 K is 3.6 kPa. The specific humidity of ambient air is ______ g/kg of dry air.",
+          "options": {
+            "A": "21.4",
+            "B": "35.1",
+            "C": "21.9",
+            "D": "13.6"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Psychrometry"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "A plane frame $PQR$ (fixed at $P$ and free at $R$) is shown in the figure. Both members ($PQ$ and $QR$) have length, $L$, and flexural rigidity, $EI$. Neglecting the effect of axial stress and transverse shear, the horizontal deflection at free end, $R$, is",
+          "image": "q31.png",
+          "options": {
+            "A": "$\\frac{5FL^3}{3EI}$",
+            "B": "$\\frac{4FL^3}{3EI}$",
+            "C": "$\\frac{2FL^3}{3EI}$",
+            "D": "$\\frac{FL^3}{3EI}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Mechanics of Materials",
+          "topic": "Deflection of Beams"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "A power transmission mechanism consists of a belt drive and a gear train as shown in the figure.\n\nDiameters of pulleys of belt drive and number of teeth ($T$) on the gears 2 to 7 are indicated in the figure. The speed and direction of rotation of gear 7, respectively, are",
+          "image": "q32.png",
+          "options": {
+            "A": "255.68 rpm; clockwise",
+            "B": "255.68 rpm; anticlockwise",
+            "C": "575.28 rpm; clockwise",
+            "D": "575.28 rpm; anticlockwise"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Gear Trains"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "A machine of mass 100 kg is subjected to an external harmonic force with a frequency of 40 rad/s. The designer decides to mount the machine on an isolator to reduce the force transmitted to the foundation. The isolator can be considered as a combination of stiffness ($K$) and damper (damping factor, $\\xi$) in parallel. The designer has the following four isolators:\n\n1) $K$ = 640 kN/m, $\\xi$ = 0.70\n2) $K$ = 640 kN/m, $\\xi$ = 0.07\n3) $K$ = 22.5 kN/m, $\\xi$ = 0.70\n4) $K$ = 22.5 kN/m, $\\xi$ = 0.07\n\nArrange the isolators in the ascending order of the force transmitted to the foundation.",
+          "options": {
+            "A": "1-3-4-2",
+            "B": "1-3-2-4",
+            "C": "4-3-1-2",
+            "D": "3-1-2-4"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Vibration Isolation"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the system shown in the figure. A rope goes over a pulley. A mass, $m$, is hanging from the rope. A spring of stiffness, $k$, is attached at one end of the rope. Assume rope is inextensible, massless and there is no slip between pulley and rope.\n\nThe pulley radius is $r$ and its mass moment of inertia is $J$. Assume that the mass is vibrating harmonically about its static equilibrium position. The natural frequency of the system is",
+          "image": "q34.png",
+          "options": {
+            "A": "$\\sqrt{\\frac{kr^2}{J - mr^2}}$",
+            "B": "$\\sqrt{\\frac{kr^2}{J + mr^2}}$",
+            "C": "$\\sqrt{k/m}$",
+            "D": "$\\sqrt{\\frac{kr^2}{J}}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Natural Frequency"
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "Find the positive real root of $x^3 - x - 3 = 0$ using Newton-Raphson method. If the starting guess ($x_0$) is 2, the numerical value of the root after two iterations ($x_2$) is ______ (round off to two decimal places).",
+          "answer": "1.66,1.68",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Methods"
+        },
+        {
+          "number": 36,
+          "type": "NUMERIC",
+          "text": "Daily production capacity of a bearing manufacturing company is 30000 bearings. The daily demand of the bearing is 15000. The holding cost per year of keeping a bearing in the inventory is ₹ 20. The setup cost for the production of a batch is ₹ 1800. Assuming 300 working days in a year, the economic batch quantity in number of bearings is ______ (in integer).",
+          "answer": "40200,40300",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "Inventory Control"
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "A cast product of a particular material has dimensions 75 mm × 125 mm × 20 mm. The total solidification time for the cast product is found to be 2.0 minutes as calculated using Chvorinov’s rule having the index, $n$ = 2. If under the identical casting conditions, the cast product shape is changed to a cylinder having diameter = 50 mm and height = 50 mm, the total solidification time will be ______ minutes (round off to two decimal places).",
+          "answer": "2.60,3.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting"
+        },
+        {
+          "number": 38,
+          "type": "NUMERIC",
+          "text": "A spot welding operation performed on two pieces of steel yielded a nugget with a diameter of 5 mm and a thickness of 1 mm. The welding time was 0.1 s. The melting energy for the steel is 20 $\\text{J/mm}^3$. Assuming the heat conversion efficiency as 10%, the power required for performing the spot welding operation is ______ kW (round off to two decimal places).",
+          "answer": "39.00,40.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Welding"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "A surface grinding operation has been performed on a Cast Iron plate having dimensions 300 mm (length) × 10 mm (width) × 50 mm (height). The grinding was performed using an alumina wheel having a wheel diameter of 150 mm and wheel width of 12 mm. The grinding velocity used is 40 m/s, table speed is 5 m/min, depth of cut per pass is 50 μm and the number of grinding passes is 20. The average tangential and average normal force for each pass is found to be 40 N and 60 N respectively. The value of the specific grinding energy under the aforesaid grinding conditions is ______ $\\text{J/mm}^3$ (round off to one decimal place).",
+          "answer": "38.0,39.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Grinding"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "In a pure orthogonal turning by a zero rake angle single point carbide cutting tool, the shear force has been computed to be 400 N. The cutting velocity, $V_c$ = 100 m/min, depth of cut, $t$ = 2.0 mm, feed, $s_0$ = 0.1 mm/revolution and chip velocity, $V_f$ = 20 m/min, the shear strength, $\\tau_s$ of the material will be ______ MPa (round off to two decimal places).",
+          "answer": "388.00,400.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metal Cutting"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "The thickness, width and length of a metal slab are 50 mm, 250 mm and 3600 mm, respectively. A rolling operation on this slab reduces the thickness by 10% and increases the width by 3%. The length of the rolled slab is ______ mm (round off to one decimal place).",
+          "answer": "3880.0,3886.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metal Forming"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "A 76.2 mm gauge block is used under one end of a 254 mm sine bar with roll diameter of 25.4 mm. The height of gauge blocks required at the other end of the sine bar to measure an angle of 30° is ______ mm (round off to two decimal places).",
+          "answer": "200.00,206.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metrology"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "The demand and forecast of an item for five months are given in the table.\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Month} & \\text{Demand} & \\text{Forecast} \\\\ \\hline \\text{April} & 225 & 200 \\\\ \\hline \\text{May} & 220 & 240 \\\\ \\hline \\text{June} & 285 & 300 \\\\ \\hline \\text{July} & 290 & 270 \\\\ \\hline \\text{August} & 250 & 230 \\\\ \\hline \\end{array}$$\n\nThe Mean Absolute Percent Error (MAPE) in the forecast is ______ % (round off to two decimal places)",
+          "answer": "6.00,10.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "Forecasting"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "A shell and tube heat exchanger is used as a steam condenser. Coolant water enters the tube at 300 K at a rate of 100 kg/s. The overall heat transfer coefficient is 1500 $\\text{W/m}^2\\text{.K}$, and total heat transfer area is 400 $\\text{m}^2$. Steam condenses at a saturation temperature of 350 K. Assume that the specific heat of coolant water is 4000 J/kg.K. The temperature of the coolant water coming out of the condenser is ______ K (round off to the nearest integer).",
+          "answer": "337,341",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Heat Exchangers"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "Ambient air flows over a heated slab having flat, top surface at $y = 0$. The local temperature (in Kelvin) profile within the thermal boundary layer is given by $T(y) = 300 + 200\\exp(-5y)$, where $y$ is the distance measured from the slab surface in meter. If the thermal conductivity of air is 1.0 W/m.K and that of the slab is 100 W/m.K, then the magnitude of temperature gradient $|dT/dy|$ within the slab at $y = 0$ is ______ K/m (round off to the nearest integer).",
+          "answer": "10",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Thermal Boundary Layer"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "Water flows out from a large tank of cross-sectional area $A_t = 1\\ \\text{m}^2$ through a small rounded orifice of cross-sectional area $A_o = 1\\ \\text{cm}^2$, located at $y = 0$. Initially the water level, measured from $y = 0$, is $H = 1$ m. The acceleration due to gravity is 9.8 $\\text{m/s}^2$.\n\nNeglecting any losses, the time taken by water in the tank to reach a level of $y = H/4$ is ______ seconds (round off to one decimal place).",
+          "image": "q46.png",
+          "answer": "2257.0,2259.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Bernoulli Equation"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "Consider the open feed water heater (FWH) shown in the figure given below:\n\nSpecific enthalpy of steam at location 2 is 2624 kJ/kg, specific enthalpy of water at location 5 is 226.7 kJ/kg and specific enthalpy of saturated water at location 6 is 708.6 kJ/kg. If the mass flow rate of water entering the open feed water heater (at location 5) is 100 kg/s then the mass flow rate of steam at location 2 will be ______ kg/s (round off to one decimal place).",
+          "image": "q47.png",
+          "answer": "25.0,25.4",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Rankine Cycle"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "A high velocity water jet of cross section area = 0.01 $\\text{m}^2$ and velocity = 35 m/s enters a pipe filled with stagnant water. The diameter of the pipe is 0.32 m. This high velocity water jet entrains additional water from the pipe and the total water leaves the pipe with a velocity 6m/s as shown in the figure.\n\nThe flow rate of entrained water is ______ litres/s (round off to two decimal places).",
+          "image": "q48.png",
+          "answer": "130.00,134.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Continuity Equation"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "A vertical shaft Francis turbine rotates at 300 rpm. The available head at the inlet to the turbine is 200 m. The tip speed of the rotor is 40 m/s. Water leaves the runner of the turbine without whirl. Velocity at the exit of the draft tube is 3.5 m/s. The head losses in different components of the turbine are: (i) stator and guide vanes: 5.0 m, (ii) rotor: 10 m, and (iii) draft tube: 2 m. Flow rate through the turbine is 20 $\\text{m}^3\\text{/s}$. Take $g$ = 9.8 $\\text{m/s}^2$. The hydraulic efficiency of the turbine is ______ % (round off to one decimal place).",
+          "answer": "90.0,92.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Hydraulic Turbines"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "An adiabatic vortex tube, shown in the figure given below is supplied with 5 kg/s of air (inlet 1) at 500 kPa and 300 K. Two separate streams of air are leaving the device from outlets 2 and 3. Hot air leaves the device at a rate of 3 kg/s from outlet 2 at 100 kPa and 340 K, and 2 kg/s of cold air stream is leaving the device from outlet 3 at 100 kPa and 240 K.\n\nAssume constant specific heat of air is 1005 J/kg.K and gas constant is 287 J/kg.K. There is no work transfer across the boundary of this device. The rate of entropy generation is ______ kW/K (round off to one decimal place).",
+          "image": "q50.png",
+          "answer": "2.1,2.3",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Entropy"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "A block of negligible mass rests on a surface that is inclined at 30° to the horizontal plane as shown in the figure. When a vertical force of 900 N and a horizontal force of 750 N are applied, the block is just about to slide.\n\nThe coefficient of static friction between the block and surface is ______ (round off to two decimal places).",
+          "image": "q51.png",
+          "answer": "0.16,0.19",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Friction"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "The wheels and axle system lying on a rough surface is shown in the figure.\n\nEach wheel has diameter 0.8 m and mass 1 kg. Assume that the mass of the wheel is concentrated at rim and neglect the mass of the spokes. The diameter of axle is 0.2 m and its mass is 1.5 kg. Neglect the moment of inertia of the axle and assume $g$ = 9.8 $\\text{m/s}^2$. An effort of 10 N is applied on the axle in the horizontal direction shown at mid span of the axle. Assume that the wheels move on a horizontal surface without slip. The acceleration of the wheel axle system in horizontal direction is ______ $\\text{m/s}^2$ (round off to one decimal place).",
+          "image": "q52.png",
+          "answer": "1.3,1.4",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Rigid Body Dynamics"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "A cantilever beam with a uniform flexural rigidity ($EI = 200 \\times 10^6\\ \\text{N.m}^2$) is loaded with a concentrated force at its free end. The area of the bending moment diagram corresponding to the full length of the beam is 10000 $\\text{N.m}^2$. The magnitude of the slope of the beam at its free end is ______ micro radian (round off to the nearest integer).",
+          "answer": "48,52",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Deflection of Beams"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "The torque provided by an engine is given by $T(\\theta) = 12000 + 2500\\sin(2\\theta)$ N.m, where $\\theta$ is the angle turned by the crank from inner dead center. The mean speed of the engine is 200 rpm and it drives a machine that provides a constant resisting torque. If variation of the speed from the mean speed is not to exceed ±0.5%, the minimum mass moment of inertia of the flywheel should be ______ $\\text{kg.m}^2$ (round off to the nearest integer).",
+          "answer": "560,580",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Flywheels"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "The figure shows the relationship between fatigue strength ($S$) and fatigue life ($N$) of a material. The fatigue strength of the material for a life of 1000 cycles is 450 MPa, while its fatigue strength for a life of $10^6$ cycles is 150 MPa.\n\nThe life of a cylindrical shaft made of this material subjected to an alternating stress of 200 MPa will then be ______ cycles (round off to the nearest integer).",
+          "image": "q55.png",
+          "answer": "152000,165000",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Fatigue"
+        }
+      ]
+    }
+  ]
+}

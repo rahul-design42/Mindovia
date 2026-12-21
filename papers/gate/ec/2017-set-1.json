@@ -1,0 +1,953 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ec-2017-set-1",
+  "exam": "GATE",
+  "branch": "EC",
+  "year": 2017,
+  "set": 1,
+  "title": "GATE 2017 Electronics and Communication Engineering, Set 1",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "EC1-2017.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "Electronics and Communication Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the $5 \\times 5$ matrix\n\n$$\\boldsymbol{A} = \\begin{bmatrix} 1 & 2 & 3 & 4 & 5 \\\\ 5 & 1 & 2 & 3 & 4 \\\\ 4 & 5 & 1 & 2 & 3 \\\\ 3 & 4 & 5 & 1 & 2 \\\\ 2 & 3 & 4 & 5 & 1 \\end{bmatrix}.$$\n\nIt is given that $\\boldsymbol{A}$ has only one real eigenvalue. Then the real eigenvalue of $\\boldsymbol{A}$ is",
+          "options": {
+            "A": "$-2.5$",
+            "B": "0",
+            "C": "15",
+            "D": "25"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The rank of the matrix $\\mathbf{M} = \\begin{bmatrix} 5 & 10 & 10 \\\\ 1 & 0 & 2 \\\\ 3 & 6 & 6 \\end{bmatrix}$ is",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "2",
+            "D": "3"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Rank of a Matrix"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following statements about the linear dependence of the real valued functions $y_1 = 1$, $y_2 = x$ and $y_3 = x^2$, over the field of real numbers.\n\nI. $y_1$, $y_2$ and $y_3$ are linearly independent on $-1 \\le x \\le 0$\nII. $y_1$, $y_2$ and $y_3$ are linearly dependent on $0 \\le x \\le 1$\nIII. $y_1$, $y_2$ and $y_3$ are linearly independent on $0 \\le x \\le 1$\nIV. $y_1$, $y_2$ and $y_3$ are linearly dependent on $-1 \\le x \\le 0$\n\nWhich one among the following is correct?",
+          "options": {
+            "A": "Both I and II are true",
+            "B": "Both I and III are true",
+            "C": "Both II and IV are true",
+            "D": "Both III and IV are true"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Linear Independence"
+        },
+        {
+          "number": 4,
+          "type": "NUMERIC",
+          "text": "Three fair cubical dice are thrown simultaneously. The probability that all three dice have the same number of dots on the faces showing up is (up to third decimal place) ______.",
+          "answer": "0.027,0.028",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following statements for continuous-time linear time invariant (LTI) systems.\n\nI. There is no bounded input bounded output (BIBO) stable system with a pole in the right half of the complex plane.\nII. There is no causal and BIBO stable system with a pole in the right half of the complex plane.\n\nWhich one among the following is correct?",
+          "options": {
+            "A": "Both I and II are true",
+            "B": "Both I and II are not true",
+            "C": "Only I is true",
+            "D": "Only II is true"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "BIBO Stability"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a single input single output discrete-time system with $x[n]$ as input and $y[n]$ as output, where the two are related as\n\n$$y[n] = \\begin{cases} n|x[n]|, & \\text{for } 0 \\le n \\le 10 \\\\ x[n] - x[n-1], & \\text{otherwise.} \\end{cases}$$\n\nWhich one of the following statements is true about the system?",
+          "options": {
+            "A": "It is causal and stable",
+            "B": "It is causal but not stable",
+            "C": "It is not causal but stable",
+            "D": "It is neither causal nor stable"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "System Properties"
+        },
+        {
+          "number": 7,
+          "type": "NUMERIC",
+          "text": "In the circuit shown, the positive angular frequency $\\omega$ (in radians per second) at which the magnitude of the phase difference between the voltages $V_1$ and $V_2$ equals $\\frac{\\pi}{4}$ radians, is ______.",
+          "image": "q7.png",
+          "answer": "0.9,1.1",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "AC Circuits"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "A periodic signal $x(t)$ has a trigonometric Fourier series expansion\n\n$$x(t) = a_0 + \\sum_{n=1}^{\\infty} (a_n \\cos n\\omega_0 t + b_n \\sin n\\omega_0 t)$$\n\nIf $x(t) = -x(-t) = -x(t - \\pi/\\omega_0)$, we can conclude that",
+          "options": {
+            "A": "$a_n$ are zero for all $n$ and $b_n$ are zero for $n$ even",
+            "B": "$a_n$ are zero for all $n$ and $b_n$ are zero for $n$ odd",
+            "C": "$a_n$ are zero for $n$ even and $b_n$ are zero for $n$ odd",
+            "D": "$a_n$ are zero for $n$ odd and $b_n$ are zero for $n$ even"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Fourier Series"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "A bar of Gallium Arsenide (GaAs) is doped with Silicon such that the Silicon atoms occupy Gallium and Arsenic sites in the GaAs crystal. Which one of the following statements is true?",
+          "options": {
+            "A": "Silicon atoms act as $p$-type dopants in Arsenic sites and $n$-type dopants in Gallium sites",
+            "B": "Silicon atoms act as $n$-type dopants in Arsenic sites and $p$-type dopants in Gallium sites",
+            "C": "Silicon atoms act as $p$-type dopants in Arsenic as well as Gallium sites",
+            "D": "Silicon atoms act as $n$-type dopants in Arsenic as well as Gallium sites"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electronic Devices",
+          "topic": "Doping"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "An $n^+$-$n$ Silicon device is fabricated with uniform and non-degenerate donor doping concentrations of $N_{D1} = 1 \\times 10^{18}\\ \\text{cm}^{-3}$ and $N_{D2} = 1 \\times 10^{15}\\ \\text{cm}^{-3}$ corresponding to the $n^+$ and $n$ regions respectively. At the operational temperature $T$, assume complete impurity ionization, $kT/q = 25$ mV, and intrinsic carrier concentration to be $n_i = 1 \\times 10^{10}\\ \\text{cm}^{-3}$. What is the magnitude of the built-in potential of this device?",
+          "options": {
+            "A": "0.748 V",
+            "B": "0.460 V",
+            "C": "0.288 V",
+            "D": "0.173 V"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electronic Devices",
+          "topic": "Built-in Potential"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "For a narrow base PNP BJT, the excess minority carrier concentrations ($\\Delta n_E$ for emitter, $\\Delta p_B$ for base, $\\Delta n_C$ for collector) normalized to equilibrium minority carrier concentrations ($n_{E0}$ for emitter, $p_{B0}$ for base, $n_{C0}$ for collector) in the quasi-neutral emitter, base and collector regions are shown below. Which one of the following biasing modes is the transistor operating in?",
+          "image": "q11.png",
+          "options": {
+            "A": "Forward active",
+            "B": "Saturation",
+            "C": "Inverse active",
+            "D": "Cutoff"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electronic Devices",
+          "topic": "BJT Operating Modes"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "For the operational amplifier circuit shown, the output saturation voltages are $\\pm 15$ V. The upper and lower threshold voltages for the circuit are, respectively,",
+          "image": "q12.png",
+          "options": {
+            "A": "+5 V and -5 V",
+            "B": "+7 V and -3 V",
+            "C": "+3 V and -7 V",
+            "D": "+3 V and -3 V"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog Circuits",
+          "topic": "Schmitt Trigger"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "A good transconductance amplifier should have",
+          "options": {
+            "A": "high input resistance and low output resistance",
+            "B": "low input resistance and high output resistance",
+            "C": "high input and output resistances",
+            "D": "low input and output resistances"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog Circuits",
+          "topic": "Amplifier Types"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "The Miller effect in the context of a Common Emitter amplifier explains",
+          "options": {
+            "A": "an increase in the low-frequency cutoff frequency",
+            "B": "an increase in the high-frequency cutoff frequency",
+            "C": "a decrease in the low-frequency cutoff frequency",
+            "D": "a decrease in the high-frequency cutoff frequency"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog Circuits",
+          "topic": "Miller Effect"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "In the latch circuit shown, the NAND gates have non-zero, but unequal propagation delays. The present input condition is: P = Q = ‘0’. If the input condition is changed simultaneously to P = Q = ‘1’, the outputs X and Y are",
+          "image": "q15.png",
+          "options": {
+            "A": "X = ‘1’, Y = ‘1’",
+            "B": "either X = ‘1’, Y = ‘0’ or X = ‘0’, Y = ‘1’",
+            "C": "either X = ‘1’, Y = ‘1’ or X = ‘0’, Y = ‘0’",
+            "D": "X = ‘0’, Y = ‘0’"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "Latches"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "The clock frequency of an 8085 microprocessor is 5 MHz. If the time required to execute an instruction is 1.4 µs, then the number of T-states needed for executing the instruction is",
+          "options": {
+            "A": "1",
+            "B": "6",
+            "C": "7",
+            "D": "8"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "8085 Microprocessor"
+        },
+        {
+          "number": 17,
+          "type": "NUMERIC",
+          "text": "Consider the D-Latch shown in the figure, which is transparent when its clock input CK is high and has zero propagation delay. In the figure, the clock signal CLK1 has a 50% duty cycle and CLK2 is a one-fifth period delayed version of CLK1. The duty cycle at the output of the latch in percentage is ______.",
+          "image": "q17.png",
+          "answer": "29.9,30.1",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Digital Circuits",
+          "topic": "Latches"
+        },
+        {
+          "number": 18,
+          "type": "NUMERIC",
+          "text": "The open loop transfer function\n\n$$G(s) = \\frac{(s+1)}{s^p (s+2)(s+3)}$$\n\nwhere $p$ is an integer, is connected in unity feedback configuration as shown in the figure.\n\nGiven that the steady state error is zero for unit step input and is 6 for unit ramp input, the value of the parameter $p$ is ______.",
+          "image": "q18.png",
+          "answer": "0.99,1.01",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Steady State Error"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a stable system with transfer function\n\n$$G(s) = \\frac{s^p + b_1 s^{p-1} + \\cdots + b_p}{s^q + a_1 s^{q-1} + \\cdots + a_q}$$\n\nwhere $b_1, \\ldots, b_p$ and $a_1, \\ldots, a_q$ are real valued constants. The slope of the Bode log magnitude curve of $G(s)$ converges to $-60$ dB/decade as $\\omega \\to \\infty$. A possible pair of values for $p$ and $q$ is",
+          "options": {
+            "A": "$p = 0$ and $q = 3$",
+            "B": "$p = 1$ and $q = 7$",
+            "C": "$p = 2$ and $q = 3$",
+            "D": "$p = 3$ and $q = 5$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Bode Plot"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following can be the pole-zero configuration of a phase-lag controller (lag compensator)?",
+          "optionImages": {
+            "A": "q20-a.png",
+            "B": "q20-b.png",
+            "C": "q20-c.png",
+            "D": "q20-d.png"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Compensators"
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "Let $(X_1, X_2)$ be independent random variables. $X_1$ has mean 0 and variance 1, while $X_2$ has mean 1 and variance 4. The mutual information $I(X_1; X_2)$ between $X_1$ and $X_2$ in bits is ______.",
+          "answer": "0.0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Information Theory"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following statements about differential pulse code modulation (DPCM) is true?",
+          "options": {
+            "A": "The sum of message signal sample with its prediction is quantized",
+            "B": "The message signal sample is directly quantized, and its prediction is not used",
+            "C": "The difference of message signal sample and a random signal is quantized",
+            "D": "The difference of message signal sample with its prediction is quantized"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Communications",
+          "topic": "DPCM"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "In a digital communication system, the overall pulse shape $p(t)$ at the receiver before the sampler has the Fourier transform $P(f)$. If the symbols are transmitted at the rate of 2000 symbols per second, for which of the following cases is the inter symbol interference zero?",
+          "optionImages": {
+            "A": "q23-a.png",
+            "B": "q23-b.png",
+            "C": "q23-c.png",
+            "D": "q23-d.png"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Communications",
+          "topic": "Inter Symbol Interference"
+        },
+        {
+          "number": 24,
+          "type": "NUMERIC",
+          "text": "The voltage of an electromagnetic wave propagating in a coaxial cable with uniform characteristic impedance is $V(l) = e^{-\\gamma l + j\\omega t}$ Volts, where $l$ is the distance along the length of the cable in metres, $\\gamma = (0.1 + j40)\\ \\text{m}^{-1}$ is the complex propagation constant, and $\\omega = 2\\pi \\times 10^9$ rad/s is the angular frequency. The absolute value of the attenuation in the cable in dB/metre is ______.",
+          "answer": "0.85,0.88",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Transmission Lines"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a wireless communication link between a transmitter and a receiver located in free space, with finite and strictly positive capacity. If the effective areas of the transmitter and the receiver antennas, and the distance between them are all doubled, and everything else remains unchanged, the maximum capacity of the wireless link",
+          "options": {
+            "A": "increases by a factor of 2",
+            "B": "decreases by a factor of 2",
+            "C": "remains unchanged",
+            "D": "decreases by a factor of $\\sqrt{2}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetics",
+          "topic": "Antennas"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $f(x) = e^{x+x^2}$ for real $x$. From among the following, choose the Taylor series approximation of $f(x)$ around $x = 0$, which includes all powers of $x$ less than or equal to 3.",
+          "options": {
+            "A": "$1 + x + x^2 + x^3$",
+            "B": "$1 + x + \\frac{3}{2}x^2 + x^3$",
+            "C": "$1 + x + \\frac{3}{2}x^2 + \\frac{7}{6}x^3$",
+            "D": "$1 + x + 3x^2 + 7x^3$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Engineering Mathematics",
+          "topic": "Taylor Series"
+        },
+        {
+          "number": 27,
+          "type": "NUMERIC",
+          "text": "A three dimensional region R of finite volume is described by\n\n$$x^2 + y^2 \\le z^3; \\; 0 \\le z \\le 1,$$\n\nwhere $x, y, z$ are real. The volume of R (up to two decimal places) is ______.",
+          "answer": "0.70,0.85",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Multiple Integrals"
+        },
+        {
+          "number": 28,
+          "type": "NUMERIC",
+          "text": "Let $I = \\int_C (2z\\,dx + 2y\\,dy + 2x\\,dz)$ where $x, y, z$ are real, and let $C$ be the straight line segment from point $A$: $(0, 2, 1)$ to point $B$: $(4, 1, -1)$. The value of $I$ is ______.",
+          "answer": "-11.1,-10.9",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Line Integrals"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following is the general solution of the first order differential equation\n\n$$\\frac{dy}{dx} = (x + y - 1)^2,$$\n\nwhere $x, y$ are real?",
+          "options": {
+            "A": "$y = 1 + x + \\tan^{-1}(x + c)$, where $c$ is a constant.",
+            "B": "$y = 1 + x + \\tan(x + c)$, where $c$ is a constant.",
+            "C": "$y = 1 - x + \\tan^{-1}(x + c)$, where $c$ is a constant.",
+            "D": "$y = 1 - x + \\tan(x + c)$, where $c$ is a constant."
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 30,
+          "type": "NUMERIC",
+          "text": "Starting with $x = 1$, the solution of the equation $x^3 + x = 1$, after two iterations of Newton-Raphson’s method (up to two decimal places) is ______",
+          "answer": "0.65,0.72",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Methods"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $x(t)$ be a continuous time periodic signal with fundamental period $T = 1$ seconds. Let $\\{a_k\\}$ be the complex Fourier series coefficients of $x(t)$, where $k$ is integer valued. Consider the following statements about $x(3t)$:\n\nI. The complex Fourier series coefficients of $x(3t)$ are $\\{a_k\\}$ where $k$ is integer valued\nII. The complex Fourier series coefficients of $x(3t)$ are $\\{3a_k\\}$ where $k$ is integer valued\nIII. The fundamental angular frequency of $x(3t)$ is $6\\pi$ rad/s\n\nFor the three statements above, which one of the following is correct?",
+          "options": {
+            "A": "only II and III are true",
+            "B": "only I and III are true",
+            "C": "only III is true",
+            "D": "only I is true"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Fourier Series"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "Two discrete-time signals $x[n]$ and $h[n]$ are both non-zero only for $n = 0, 1, 2$, and are zero otherwise. It is given that\n\n$$x[0] = 1, \\quad x[1] = 2, \\quad x[2] = 1, \\quad h[0] = 1.$$\n\nLet $y[n]$ be the linear convolution of $x[n]$ and $h[n]$. Given that $y[1] = 3$ and $y[2] = 4$, the value of the expression $(10y[3] + y[4])$ is ______.",
+          "answer": "31.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Convolution"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "Let $h[n]$ be the impulse response of a discrete-time linear time invariant (LTI) filter. The impulse response is given by\n\n$$h[0] = \\frac{1}{3}; \\; h[1] = \\frac{1}{3}; \\; h[2] = \\frac{1}{3}; \\text{ and } h[n] = 0 \\text{ for } n < 0 \\text{ and } n > 2.$$\n\nLet $H(\\omega)$ be the discrete-time Fourier transform (DTFT) of $h[n]$, where $\\omega$ is the normalized angular frequency in radians. Given that $H(\\omega_0) = 0$ and $0 < \\omega_0 < \\pi$, the value of $\\omega_0$ (in radians) is equal to ______.",
+          "answer": "2.05,2.15",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "DTFT"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "The figure shows an RLC circuit excited by the sinusoidal voltage $100\\cos(3t)$ Volts, where $t$ is in seconds. The ratio $\\frac{\\text{amplitude of } V_2}{\\text{amplitude of } V_1}$ is ______.",
+          "image": "q34.png",
+          "answer": "2.55,2.65",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "AC Circuits"
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "In the circuit shown, the voltage $V_{IN}(t)$ is described by:\n\n$$V_{IN}(t) = \\begin{cases} 0, & \\text{for } t < 0 \\\\ 15 \\text{ Volts}, & \\text{for } t \\ge 0 \\end{cases}$$\n\nwhere $t$ is in seconds. The time (in seconds) at which the current $\\mathbf{I}$ in the circuit will reach the value 2 Amperes is ______.",
+          "image": "q35.png",
+          "answer": "0.30,0.40",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Transient Analysis"
+        },
+        {
+          "number": 36,
+          "type": "NUMERIC",
+          "text": "The dependence of drift velocity of electrons on electric field in a semiconductor is shown below. The semiconductor has a uniform electron concentration of $n = 1 \\times 10^{16}\\ \\text{cm}^{-3}$ and electronic charge $q = 1.6 \\times 10^{-19}$ C. If a bias of 5 V is applied across a 1 µm region of this semiconductor, the resulting current density in this region, in $\\text{kA/cm}^2$, is ______.",
+          "image": "q36.png",
+          "answer": "1.5,1.7",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "Carrier Drift"
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "As shown, a uniformly doped Silicon (Si) bar of length $L = 0.1$ µm with a donor concentration $N_D = 10^{16}\\ \\text{cm}^{-3}$ is illuminated at $x = 0$ such that electron and hole pairs are generated at the rate of $G_L = G_{L0}\\left(1 - \\frac{x}{L}\\right), 0 \\le x \\le L$, where $G_{L0} = 10^{17}\\ \\text{cm}^{-3}\\text{s}^{-1}$. Hole lifetime is $10^{-4}$ s, electronic charge $q = 1.6 \\times 10^{-19}$ C, hole diffusion coefficient $D_p = 100\\ \\text{cm}^2/\\text{s}$ and low level injection condition prevails. Assuming a linearly decaying steady state excess hole concentration that goes to 0 at $x = L$, the magnitude of the diffusion current density at $x = L/2$, in $\\text{A/cm}^2$, is ______.",
+          "image": "q37.png",
+          "answer": "15.9,16.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "Carrier Diffusion"
+        },
+        {
+          "number": 38,
+          "type": "NUMERIC",
+          "text": "As shown, two Silicon (Si) abrupt $p$-$n$ junction diodes are fabricated with uniform donor doping concentrations of $N_{D1} = 10^{14}\\ \\text{cm}^{-3}$ and $N_{D2} = 10^{16}\\ \\text{cm}^{-3}$ in the $n$-regions of the diodes, and uniform acceptor doping concentrations of $N_{A1} = 10^{14}\\ \\text{cm}^{-3}$ and $N_{A2} = 10^{16}\\ \\text{cm}^{-3}$ in the $p$-regions of the diodes, respectively. Assuming that the reverse bias voltage is $\\gg$ built-in potentials of the diodes, the ratio $C_2/C_1$ of their reverse bias capacitances for the same applied reverse bias, is ______.",
+          "image": "q38.png",
+          "answer": "10.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "Junction Capacitance"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "In the figure shown, the $npn$ transistor acts as a switch.\n\nFor the input $V_{\\text{in}}(t)$ as shown in the figure, the transistor switches between the cut-off and saturation regions of operation, when T is large. Assume collector-to-emitter voltage at saturation $V_{\\text{CE(sat)}}$ = 0.2V and base-to-emitter voltage $V_{\\text{BE}}$ = 0.7V. The minimum value of the common-base current gain ($\\alpha$) of the transistor for the switching should be ______.",
+          "image": "q39.png",
+          "answer": "0.89,0.91",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "BJT Switch"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "For the circuit shown, assume that the NMOS transistor is in saturation. Its threshold voltage $V_{tn} = 1\\ V$ and its transconductance parameter $\\mu_n C_{ox}\\left(\\frac{W}{L}\\right) = 1\\ mA/V^2$. Neglect channel length modulation and body bias effects. Under these conditions, the drain current $I_D$ in mA is ______.",
+          "image": "q40.png",
+          "answer": "1.9,2.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "MOSFET Biasing"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "For the DC analysis of the Common-Emitter amplifier shown, neglect the base current and assume that the emitter and collector currents are equal. Given that $V_T = 25$ mV, $V_{BE} = 0.7$ V, and the BJT output resistance $r_o$ is practically infinite. Under these conditions, the midband voltage gain magnitude, $A_v = |v_o/v_i|$ V/V, is ______.",
+          "image": "q41.png",
+          "answer": "127.0,129.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Common Emitter Amplifier"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "The amplifier circuit shown in the figure is implemented using a compensated operational amplifier (op-amp), and has an open-loop voltage gain, $A_0 = 10^5$ V/V and an open-loop cut-off frequency, $f_c = 8$ Hz. The voltage gain of the amplifier at 15 kHz, in V/V, is ______.",
+          "image": "q42.png",
+          "answer": "43.3,45.3",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Op-Amp Frequency Response"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following gives the simplified sum of products expression for the Boolean function $F = m_0 + m_2 + m_3 + m_5$, where $m_0$, $m_2$, $m_3$ and $m_5$ are minterms corresponding to the inputs $A$, $B$ and $C$ with $A$ as the MSB and $C$ as the LSB?",
+          "options": {
+            "A": "$\\bar{A}B + \\bar{A}\\bar{B}\\bar{C} + A\\bar{B}C$",
+            "B": "$\\bar{A}\\bar{C} + \\bar{A}B + A\\bar{B}C$",
+            "C": "$\\bar{A}\\bar{C} + A\\bar{B} + A\\bar{B}C$",
+            "D": "$\\bar{A}BC + \\bar{A}\\bar{C} + A\\bar{B}C$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Digital Circuits",
+          "topic": "Boolean Minimization"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "A 4-bit shift register circuit configured for right-shift operation, i.e. $D_{in} \\to A,\\ A \\to B,\\ B \\to C,\\ C \\to D$, is shown. If the present state of the shift register is $ABCD = 1101$, the number of clock cycles required to reach the state $ABCD = 1111$ is ______.",
+          "image": "q44.png",
+          "answer": "10.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Digital Circuits",
+          "topic": "Shift Registers"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "The following FIVE instructions were executed on an 8085 microprocessor.\n\n```\nMVI A, 33H\nMVI B, 78H\nADD B\nCMA\nANI 32H\n```\n\nThe Accumulator value immediately after the execution of the fifth instruction is",
+          "options": {
+            "A": "00H",
+            "B": "10H",
+            "C": "11H",
+            "D": "32H"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Digital Circuits",
+          "topic": "8085 Microprocessor"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "A finite state machine (FSM) is implemented using the D flip-flops A and B, and logic gates, as shown in the figure below. The four possible states of the FSM are $Q_A Q_B = 00, 01, 10,$ and 11.\n\nAssume that $X_{IN}$ is held at a constant logic level throughout the operation of the FSM. When the FSM is initialized to the state $Q_A Q_B = 00$ and clocked, after a few clock cycles, it starts cycling through",
+          "image": "q46.png",
+          "options": {
+            "A": "all of the four possible states if $X_{IN} = 1$",
+            "B": "three of the four possible states if $X_{IN} = 0$",
+            "C": "only two of the four possible states if $X_{IN} = 1$",
+            "D": "only two of the four possible states if $X_{IN} = 0$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Digital Circuits",
+          "topic": "Finite State Machines"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "A linear time invariant (LTI) system with the transfer function\n\n$$G(s) = \\frac{K(s^2 + 2s + 2)}{(s^2 - 3s + 2)}$$\n\nis connected in unity feedback configuration as shown in the figure.\n\nFor the closed loop system shown, the root locus for $0 < K < \\infty$ intersects the imaginary axis for $K = 1.5$. The closed loop system is stable for",
+          "image": "q47.png",
+          "options": {
+            "A": "$K > 1.5$",
+            "B": "$1 < K < 1.5$",
+            "C": "$0 < K < 1$",
+            "D": "no positive value of $K$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Control Systems",
+          "topic": "Root Locus"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following options correctly describes the locations of the roots of the equation $s^4 + s^2 + 1 = 0$ on the complex plane?",
+          "options": {
+            "A": "Four left half plane (LHP) roots",
+            "B": "One right half plane (RHP) root, one LHP root and two roots on the imaginary axis",
+            "C": "Two RHP roots and two LHP roots",
+            "D": "All four roots are on the imaginary axis"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Control Systems",
+          "topic": "Location of Roots"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "The Nyquist plot of the transfer function\n\n$$G(s) = \\frac{K}{(s^2 + 2s + 2)(s + 2)}$$\n\ndoes not encircle the point $(-1 + j0)$ for $K = 10$ but does encircle the point $(-1 + j0)$ for $K = 100$. Then the closed loop system (having unity gain feedback) is",
+          "options": {
+            "A": "stable for $K = 10$ and stable for $K = 100$",
+            "B": "stable for $K = 10$ and unstable for $K = 100$",
+            "C": "unstable for $K = 10$ and stable for $K = 100$",
+            "D": "unstable for $K = 10$ and unstable for $K = 100$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Control Systems",
+          "topic": "Nyquist Criterion"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "In binary frequency shift keying (FSK), the given signal waveforms are\n\n$$u_0(t) = 5\\cos(20000\\pi t); \\; 0 \\le t \\le T, \\text{and}$$\n\n$$u_1(t) = 5\\cos(22000\\pi t); \\; 0 \\le t \\le T,$$\n\nwhere $T$ is the bit-duration interval and $t$ is in seconds. Both $u_0(t)$ and $u_1(t)$ are zero outside the interval $0 \\le t \\le T$. With a matched filter (correlator) based receiver, the smallest positive value of $T$ (in milliseconds) required to have $u_0(t)$ and $u_1(t)$ uncorrelated is",
+          "options": {
+            "A": "0.25 ms",
+            "B": "0.5 ms",
+            "C": "0.75 ms",
+            "D": "1.0 ms"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Communications",
+          "topic": "FSK"
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $X(t)$ be a wide sense stationary random process with the power spectral density $S_X(f)$ as shown in Figure (a), where $f$ is in Hertz (Hz). The random process $X(t)$ is input to an ideal lowpass filter with the frequency response\n\n$$H(f) = \\begin{cases} 1, & |f| \\le \\frac{1}{2} \\text{ Hz} \\\\ 0, & |f| > \\frac{1}{2} \\text{ Hz} \\end{cases}$$\n\nas shown in Figure (b). The output of the lowpass filter is $Y(t)$.\n\nLet $E$ be the expectation operator and consider the following statements:\n\nI. $E(X(t)) = E(Y(t))$\nII. $E(X^2(t)) = E(Y^2(t))$\nIII. $E(Y^2(t)) = 2$\n\nSelect the correct option:",
+          "image": "q51.png",
+          "options": {
+            "A": "only I is true",
+            "B": "only II and III are true",
+            "C": "only I and II are true",
+            "D": "only I and III are true"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Communications",
+          "topic": "Random Processes"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "A continuous time signal $x(t) = 4\\cos(200\\pi t) + 8\\cos(400\\pi t)$, where $t$ is in seconds, is the input to a linear time invariant (LTI) filter with the impulse response\n\n$$h(t) = \\begin{cases} \\frac{2\\sin(300\\pi t)}{\\pi t}, & t \\neq 0 \\\\ 600, & t = 0. \\end{cases}$$\n\nLet $y(t)$ be the output of this filter. The maximum value of $|y(t)|$ is ______.",
+          "answer": "7.90,8.10",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "LTI Filters"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "An optical fiber is kept along the $\\hat{z}$ direction. The refractive indices for the electric fields along $\\hat{x}$ and $\\hat{y}$ directions in the fiber are $n_x = 1.5000$ and $n_y = 1.5001$, respectively ($n_x \\neq n_y$ due to the imperfection in the fiber cross-section). The free space wavelength of a light wave propagating in the fiber is 1.5 µm. If the lightwave is circularly polarized at the input of the fiber, the minimum propagation distance after which it becomes linearly polarized, in centimetres, is ______.",
+          "answer": "0.36,0.38",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Wave Polarization"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "The expression for an electric field in free space is $\\mathbf{E} = E_0(\\hat{x} + \\hat{y} + j2\\hat{z})\\,e^{-j(\\omega t - kx + ky)}$, where $x, y, z$ represent the spatial coordinates, $t$ represents time, and $\\omega, k$ are constants. This electric field",
+          "options": {
+            "A": "does not represent a plane wave.",
+            "B": "represents a circularly polarized plane wave propagating normal to the $z$-axis.",
+            "C": "represents an elliptically polarized plane wave propagating along the $x$-$y$ plane.",
+            "D": "represents a linearly polarized plane wave."
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Electromagnetics",
+          "topic": "Wave Polarization"
+        },
+        {
+          "number": 55,
+          "type": "SINGLE_CORRECT",
+          "text": "A half wavelength dipole is kept in the $x$-$y$ plane and oriented along 45° from the $x$-axis. Determine the direction of null in the radiation pattern for $0 \\le \\phi \\le \\pi$. Here the angle $\\theta$ ($0 \\le \\theta \\le \\pi$) is measured from the $z$-axis, and the angle $\\phi$ ($0 \\le \\phi \\le 2\\pi$) is measured from the $x$-axis in the $x$-$y$ plane.",
+          "options": {
+            "A": "$\\theta = 90^\\circ, \\phi = 45^\\circ$",
+            "B": "$\\theta = 45^\\circ, \\phi = 90^\\circ$",
+            "C": "$\\theta = 90^\\circ, \\phi = 135^\\circ$",
+            "D": "$\\theta = 45^\\circ, \\phi = 135^\\circ$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Electromagnetics",
+          "topic": "Antennas"
+        }
+      ]
+    },
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 56,
+          "type": "SINGLE_CORRECT",
+          "text": "She has a sharp tongue and it can occasionally turn ______",
+          "options": {
+            "A": "hurtful",
+            "B": "left",
+            "C": "methodical",
+            "D": "vital"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 57,
+          "type": "SINGLE_CORRECT",
+          "text": "I ______ made arrangements had I ______ informed earlier.",
+          "options": {
+            "A": "could have, been",
+            "B": "would have, being",
+            "C": "had, have",
+            "D": "had been, been"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 58,
+          "type": "SINGLE_CORRECT",
+          "text": "In the summer, water consumption is known to decrease overall by 25%. A Water Board official states that in the summer household consumption decreases by 20%, while other consumption increases by 70%.\n\nWhich of the following statements is correct?",
+          "options": {
+            "A": "The ratio of household to other consumption is 8/17",
+            "B": "The ratio of household to other consumption is 1/17",
+            "C": "The ratio of household to other consumption is 17/8",
+            "D": "There are errors in the official’s statement."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Percentages"
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "40% of deaths on city roads may be attributed to drunken driving. The number of degrees needed to represent this as a slice of a pie chart is",
+          "options": {
+            "A": "120",
+            "B": "144",
+            "C": "160",
+            "D": "212"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Pie Charts"
+        },
+        {
+          "number": 60,
+          "type": "SINGLE_CORRECT",
+          "text": "Some tables are shelves. Some shelves are chairs. All chairs are benches. Which of the following conclusions can be deduced from the preceding sentences?\n\ni. At least one bench is a table\nii. At least one shelf is a bench\niii. At least one chair is a table\niv. All benches are chairs",
+          "options": {
+            "A": "Only i",
+            "B": "Only ii",
+            "C": "Only ii and iii",
+            "D": "Only iv"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Logical Deduction"
+        },
+        {
+          "number": 61,
+          "type": "SINGLE_CORRECT",
+          "text": "“If you are looking for a history of India, or for an account of the rise and fall of the British Raj, or for the reason of the cleaving of the subcontinent into two mutually antagonistic parts and the effects this mutilation will have in the respective sections, and ultimately on Asia, you will not find it in these pages; for though I have spent a lifetime in the country, I lived too near the seat of events, and was too intimately associated with the actors, to get the perspective needed for the impartial recording of these matters”.\n\nHere, the word ‘antagonistic’ is closest in meaning to",
+          "options": {
+            "A": "impartial",
+            "B": "argumentative",
+            "C": "separated",
+            "D": "hostile"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "S, T, U, V, W, X, Y, and Z are seated around a circular table. T’s neighbours are Y and V. Z is seated third to the left of T and second to the right of S. U’s neighbours are S and Y; and T and W are not seated opposite each other. Who is third to the left of V?",
+          "options": {
+            "A": "X",
+            "B": "W",
+            "C": "U",
+            "D": "T"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Seating Arrangement"
+        },
+        {
+          "number": 63,
+          "type": "SINGLE_CORRECT",
+          "text": "Trucks (10 m long) and cars (5 m long) go on a single lane bridge. There must be a gap of at least 20 m after each truck and a gap of at least 15 m after each car. Trucks and cars travel at a speed of 36 km/h. If cars and trucks go alternately, what is the maximum number of vehicles that can use the bridge in one hour?",
+          "options": {
+            "A": "1440",
+            "B": "1200",
+            "C": "720",
+            "D": "600"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Speed and Distance"
+        },
+        {
+          "number": 64,
+          "type": "SINGLE_CORRECT",
+          "text": "There are 3 Indians and 3 Chinese in a group of 6 people. How many subgroups of this group can we choose so that every subgroup has at least one Indian?",
+          "options": {
+            "A": "56",
+            "B": "52",
+            "C": "48",
+            "D": "44"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Combinations"
+        },
+        {
+          "number": 65,
+          "type": "SINGLE_CORRECT",
+          "text": "A contour line joins locations having the same height above the mean sea level. The following is a contour plot of a geographical region. Contour lines are shown at 25 m intervals in this plot.\n\nThe path from P to Q is best described by",
+          "image": "ga-q65.png",
+          "options": {
+            "A": "Up-Down-Up-Down",
+            "B": "Down-Up-Down-Up",
+            "C": "Down-Up-Down",
+            "D": "Up-Down-Up"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Contour Plots"
+        }
+      ]
+    }
+  ]
+}

@@ -4,7 +4,7 @@ import { View } from 'react-native';
 
 import api, { errorText } from '@/services/api';
 import { Note, useAction, Waiting } from '@/ui/data';
-import { answerText, letterAt, type Passage, type PaperQuestion, plural } from '@/ui/exams';
+import { letterAt, type Passage, type PaperQuestion, plural, rightText } from '@/ui/exams';
 import { Icon } from '@/ui/icons';
 import { back, Body, Button, Card, Footer, Header, IconButton, Option, Row, Screen, T, Tag } from '@/ui/kit';
 import { Words } from '@/ui/maths';
@@ -13,7 +13,7 @@ import { c } from '@/ui/theme';
 import { optionOf, useKeys } from '@/ui/wide';
 
 type Q = PaperQuestion & { subject: string; topic: string; bookmarked: boolean };
-type Checked = { state: 'right' | 'wrong' | 'skipped'; correct: string[]; explanation: string };
+type Checked = { state: 'right' | 'wrong' | 'skipped'; correct: string[]; also: string[][]; explanation: string };
 const SECONDS = 60;
 
 /**
@@ -216,11 +216,11 @@ function Sitting({ title, questions, passages, timed, onAgain }: { title: string
             <QuestionText q={q} />
           </Card>
           {numeric ? <NumberField value={number} onChange={setNumber} off={!!checked} /> : null}
-          {numeric && checked ? <Tag title={`Right answer: ${answerText(q, checked.correct)}`} bg={c.green} style={{ alignSelf: 'flex-start' }} /> : null}
+          {numeric && checked ? <Tag title={`Right answer: ${rightText(q, checked.correct, checked.also)}`} bg={c.green} style={{ alignSelf: 'flex-start' }} /> : null}
           <View style={{ gap: 10 }}>
             {q.options.map((o, i) => {
               const chosen = picked.includes(o.key);
-              const right = checked?.correct.includes(o.key);
+              const right = !!checked && [checked.correct, ...checked.also].some((a) => a.includes(o.key));
               return (
                 <Option
                   key={o.key}

@@ -1,0 +1,966 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ec-2020",
+  "exam": "GATE",
+  "branch": "EC",
+  "year": 2020,
+  "set": null,
+  "title": "GATE 2020 Electronics and Communication Engineering",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2026.iitg.ac.in",
+    "file": "EC2020.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "The untimely loss of life is a cause of serious global concern as thousands of people get killed ______ accidents every year while many other die ______ diseases like cardio vascular disease, cancer, etc.",
+          "options": {
+            "A": "in, of",
+            "B": "from, of",
+            "C": "during, from",
+            "D": "from, from"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Prepositions"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "He was not only accused of theft ______ of conspiracy.",
+          "options": {
+            "A": "rather",
+            "B": "but also",
+            "C": "but even",
+            "D": "rather than"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Conjunctions"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Select the word that fits the analogy:\n\nExplicit: Implicit :: Express: ______",
+          "options": {
+            "A": "Impress",
+            "B": "Repress",
+            "C": "Compress",
+            "D": "Suppress"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Verbal Analogy"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "The Canadian constitution requires that equal importance be given to English and French. Last year, Air Canada lost a lawsuit, and had to pay a six-figure fine to a French-speaking couple after they filed complaints about formal in-flight announcements in English lasting 15 seconds, as opposed to informal 5 second messages in French.\n\nThe French-speaking couple were upset at ______.",
+          "options": {
+            "A": "the in-flight announcements being made in English.",
+            "B": "the English announcements being clearer than the French ones.",
+            "C": "the English announcements being longer than the French ones.",
+            "D": "equal importance being given to English and French."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "A superadditive function $f(\\cdot)$ satisfies the following property\n\n$$f(x_1+x_2)\\ge f(x_1)+f(x_2)$$\n\nWhich of the following functions is a superadditive function for $x>1$?",
+          "options": {
+            "A": "$e^x$",
+            "B": "$\\sqrt{x}$",
+            "C": "$1/x$",
+            "D": "$e^{-x}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Functions"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "The global financial crisis in 2008 is considered to be the most serious world-wide financial crisis, which started with the sub-prime lending crisis in USA in 2007. The sub-prime lending crisis led to the banking crisis in 2008 with the collapse of Lehman Brothers in 2008. The sub-prime lending refers to the provision of loans to those borrowers who may have difficulties in repaying loans, and it arises because of excess liquidity following the East Asian crisis.\n\nWhich one of the following sequences shows the correct precedence as per the given passage?",
+          "options": {
+            "A": "East Asian crisis → subprime lending crisis → banking crisis → global financial crisis.",
+            "B": "Subprime lending crisis → global financial crisis → banking crisis → East Asian crisis.",
+            "C": "Banking crisis → subprime lending crisis → global financial crisis → East Asian crisis.",
+            "D": "Global financial crisis → East Asian crisis → banking crisis → subprime lending crisis."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "It is quarter past three in your watch. The angle between the hour hand and the minute hand is ______.",
+          "options": {
+            "A": "$0^\\circ$",
+            "B": "$7.5^\\circ$",
+            "C": "$15^\\circ$",
+            "D": "$22.5^\\circ$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Clocks"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "A circle with centre O is shown in the figure. A rectangle PQRS of maximum possible area is inscribed in the circle. If the radius of the circle is $a$, then the area of the shaded portion is ______.",
+          "image": "ga-q8.png",
+          "options": {
+            "A": "$\\pi a^2-a^2$",
+            "B": "$\\pi a^2-\\sqrt{2}a^2$",
+            "C": "$\\pi a^2-2a^2$",
+            "D": "$\\pi a^2-3a^2$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Geometry"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "$a, b, c$ are real numbers. The quadratic equation $ax^2-bx+c=0$ has equal roots, which is $\\beta$, then",
+          "options": {
+            "A": "$\\beta=b/a$",
+            "B": "$\\beta^2=ac$",
+            "C": "$\\beta^3=bc/(2a^2)$",
+            "D": "$b^2\\ne 4ac$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Quadratic Equations"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "The following figure shows the data of students enrolled in 5 years (2014 to 2018) for two schools P and Q. During this period, the ratio of the average number of the students enrolled in school P to the average of the difference of the number of students enrolled in schools P and Q is ______.",
+          "image": "ga-q10.png",
+          "options": {
+            "A": "8 : 23",
+            "B": "23 : 8",
+            "C": "23 : 31",
+            "D": "31 : 23"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Data Interpretation"
+        }
+      ]
+    },
+    {
+      "title": "Electronics and Communication Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "If $\\mathbf{v}_1, \\mathbf{v}_2, \\ldots, \\mathbf{v}_6$ are six vectors in $\\mathbb{R}^4$, which one of the following statements is FALSE?",
+          "options": {
+            "A": "It is not necessary that these vectors span $\\mathbb{R}^4$.",
+            "B": "These vectors are not linearly independent.",
+            "C": "Any four of these vectors form a basis for $\\mathbb{R}^4$.",
+            "D": "If $\\{\\mathbf{v}_1, \\mathbf{v}_3, \\mathbf{v}_5, \\mathbf{v}_6\\}$ spans $\\mathbb{R}^4$, then it forms a basis for $\\mathbb{R}^4$."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Space"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "For a vector field $\\vec{A}$, which one of the following is FALSE?",
+          "options": {
+            "A": "$\\vec{A}$ is solenoidal if $\\nabla\\cdot\\vec{A}=0$.",
+            "B": "$\\nabla\\times\\vec{A}$ is another vector field.",
+            "C": "$\\vec{A}$ is irrotational if $\\nabla^2\\vec{A}=0$.",
+            "D": "$\\nabla\\times(\\nabla\\times\\vec{A})=\\nabla(\\nabla\\cdot\\vec{A})-\\nabla^2\\vec{A}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "The partial derivative of the function\n\n$$f(x,y,z)=e^{1-x\\cos y}+xze^{-1/(1+y^2)}$$\n\nwith respect to $x$ at the point $(1,0,e)$ is",
+          "options": {
+            "A": "$-1$",
+            "B": "0",
+            "C": "1",
+            "D": "$\\frac{1}{e}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Partial Derivatives"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "The general solution of $\\frac{d^2y}{dx^2}-6\\frac{dy}{dx}+9y=0$ is",
+          "options": {
+            "A": "$y=C_1e^{3x}+C_2e^{-3x}$",
+            "B": "$y=(C_1+C_2x)e^{-3x}$",
+            "C": "$y=(C_1+C_2x)e^{3x}$",
+            "D": "$y=C_1e^{3x}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "The output $y[n]$ of a discrete-time system for an input $x[n]$ is\n\n$$y[n]=\\max_{-\\infty\\le k\\le n}|x[k]|.$$\n\nThe unit impulse response of the system is",
+          "options": {
+            "A": "0 for all $n$.",
+            "B": "1 for all $n$.",
+            "C": "unit step signal $u[n]$.",
+            "D": "unit impulse signal $\\delta[n]$."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Impulse Response"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "A single crystal intrinsic semiconductor is at a temperature of 300 K with effective density of states for holes twice that of electrons. The thermal voltage is 26 mV. The intrinsic Fermi level is shifted from mid-bandgap energy level by",
+          "options": {
+            "A": "18.02 meV.",
+            "B": "9.01 meV.",
+            "C": "13.45 meV.",
+            "D": "26.90 meV."
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electronic Devices",
+          "topic": "Intrinsic Fermi Level"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the recombination process via bulk traps in a forward biased $pn$ homojunction diode. The maximum recombination rate is $U_{\\text{max}}$. If the electron and the hole capture cross-sections are equal, which one of the following is FALSE?",
+          "options": {
+            "A": "With all other parameters unchanged, $U_{\\text{max}}$ decreases if the intrinsic carrier density is reduced.",
+            "B": "$U_{\\text{max}}$ occurs at the edges of the depletion region in the device.",
+            "C": "$U_{\\text{max}}$ depends exponentially on the applied bias.",
+            "D": "With all other parameters unchanged, $U_{\\text{max}}$ increases if the thermal velocity of the carriers increases."
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electronic Devices",
+          "topic": "Carrier Recombination"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "The components in the circuit shown below are ideal. If the op-amp is in positive feedback and the input voltage $V_i$ is a sine wave of amplitude 1 V, the output voltage $V_o$ is",
+          "image": "q8.png",
+          "options": {
+            "A": "a non-inverted sine wave of 2 V amplitude.",
+            "B": "an inverted sine wave of 1 V amplitude.",
+            "C": "a square wave of 5 V amplitude.",
+            "D": "a constant of either $+5$ V or $-5$ V."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog Circuits",
+          "topic": "Schmitt Trigger"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown below, the Thevenin voltage $V_{TH}$ is",
+          "image": "q9.png",
+          "options": {
+            "A": "2.4 V",
+            "B": "2.8 V",
+            "C": "3.6 V",
+            "D": "4.5 V"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Thevenin's Theorem"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "The figure below shows a multiplexer where $S_1$ and $S_0$ are the select lines, $I_0$ to $I_3$ are the input data lines, EN is the enable line, and $F(P, Q, R)$ is the output. $F$ is",
+          "image": "q10.png",
+          "options": {
+            "A": "$PQ+\\bar{Q}R$.",
+            "B": "$P+Q\\bar{R}$.",
+            "C": "$P\\bar{Q}R+\\bar{P}Q$.",
+            "D": "$\\bar{Q}+PR$."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "Multiplexer"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "The pole-zero map of a rational function $G(s)$ is shown below. When the closed contour $\\Gamma$ is mapped into the $G(s)$-plane, then the mapping encircles",
+          "image": "q11.png",
+          "options": {
+            "A": "the origin of the $G(s)$-plane once in the counter-clockwise direction.",
+            "B": "the origin of the $G(s)$-plane once in the clockwise direction.",
+            "C": "the point $-1+j0$ of the $G(s)$-plane once in the counter-clockwise direction.",
+            "D": "the point $-1+j0$ of the $G(s)$-plane once in the clockwise direction."
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Nyquist Criterion"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "A digital communication system transmits a block of $N$ bits. The probability of error in decoding a bit is $\\alpha$. The error event of each bit is independent of the error events of the other bits. The received block is declared erroneous if at least one of its bits is decoded wrongly. The probability that the received block is erroneous is",
+          "options": {
+            "A": "$N(1-\\alpha)$",
+            "B": "$\\alpha^N$",
+            "C": "$1-\\alpha^N$",
+            "D": "$1-(1-\\alpha)^N$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Communications",
+          "topic": "Bit Error Probability"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "The impedances $Z=jX$, for all $X$ in the range $(-\\infty, \\infty)$, map to the Smith chart as",
+          "options": {
+            "A": "a circle of radius 1 with centre at (0, 0).",
+            "B": "a point at the centre of the chart.",
+            "C": "a line passing through the centre of the chart.",
+            "D": "a circle of radius 0.5 with centre at (0.5, 0)."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetics",
+          "topic": "Smith Chart"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following pole-zero plots corresponds to the transfer function of an LTI system characterized by the input-output difference equation given below?\n\n$$y[n]=\\sum_{k=0}^{3}(-1)^k x[n-k]$$",
+          "optionImages": {
+            "A": "q14-a.png",
+            "B": "q14-b.png",
+            "C": "q14-c.png",
+            "D": "q14-d.png"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Pole-Zero Plot"
+        },
+        {
+          "number": 15,
+          "type": "NUMERIC",
+          "text": "In the given circuit, the two-port network has the impedance matrix $[Z]=\\begin{bmatrix}40&60\\\\60&120\\end{bmatrix}$. The value of $Z_L$ for which maximum power is transferred to the load is ______ $\\Omega$.",
+          "image": "q15.png",
+          "answer": "48",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Two-Port Networks"
+        },
+        {
+          "number": 16,
+          "type": "NUMERIC",
+          "text": "The current in the RL-circuit shown below is $i(t)=10\\cos(5t-\\pi/4)$ A.\n\nThe value of the inductor (rounded off to two decimal places) is ______ H.",
+          "image": "q16.png",
+          "answer": "2.80,2.85",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "AC Circuits"
+        },
+        {
+          "number": 17,
+          "type": "NUMERIC",
+          "text": "In the circuit shown below, all the components are ideal and the input voltage is sinusoidal. The magnitude of the steady-state output $V_o$ (rounded off to two decimal places) is ______ V.",
+          "image": "q17.png",
+          "answer": "644,657",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Voltage Doubler"
+        },
+        {
+          "number": 18,
+          "type": "NUMERIC",
+          "text": "In the circuit shown below, all the components are ideal. If $V_i$ is $+2$ V, the current $I_o$ sourced by the op-amp is ______ mA.",
+          "image": "q18.png",
+          "answer": "6",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Operational Amplifier"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "In an 8085 microprocessor, the number of address lines required to access a 16 K byte memory bank is ______.",
+          "answer": "14",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Digital Circuits",
+          "topic": "8085 Microprocessor"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "A 10-bit D/A converter is calibrated over the full range from 0 to 10 V. If the input to the D/A converter is 13A (in hex), the output (rounded off to three decimal places) is ______ V.",
+          "answer": "3.050,3.080",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Digital Circuits",
+          "topic": "D/A Converter"
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "A transmission line of length $3\\lambda/4$ and having a characteristic impedance of 50 $\\Omega$ is terminated with a load of 400 $\\Omega$. The impedance (rounded off to two decimal places) seen at the input end of the transmission line is ______ $\\Omega$.",
+          "answer": "6.25",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Transmission Lines"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "A binary random variable $X$ takes the value $+2$ or $-2$. The probability $P(X=+2)=\\alpha$. The value of $\\alpha$ (rounded off to one decimal place), for which the entropy of $X$ is maximum, is ______.",
+          "answer": "0.5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Entropy"
+        },
+        {
+          "number": 23,
+          "type": "NUMERIC",
+          "text": "The loop transfer function of a negative feedback system is\n\n$$G(s)H(s)=\\frac{K(s+11)}{s(s+2)(s+8)}.$$\n\nThe value of $K$, for which the system is marginally stable, is ______.",
+          "answer": "160",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Routh-Hurwitz Criterion"
+        },
+        {
+          "number": 24,
+          "type": "NUMERIC",
+          "text": "The random variable\n\n$$Y=\\int_{-\\infty}^{\\infty}W(t)\\phi(t)dt, \\text{ where } \\phi(t)=\\begin{cases}1; & 5\\le t\\le 7\\\\0; & \\text{otherwise}\\end{cases}$$\n\nand $W(t)$ is a real white Gaussian noise process with two-sided power spectral density $S_W(f)=3$ W/Hz, for all $f$. The variance of $Y$ is ______.",
+          "answer": "6",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Random Processes"
+        },
+        {
+          "number": 25,
+          "type": "NUMERIC",
+          "text": "The two sides of a fair coin are labelled as 0 and 1. The coin is tossed two times independently. Let $M$ and $N$ denote the labels corresponding to the outcomes of those tosses. For a random variable $X$, defined as $X=\\min(M,N)$, the expected value $E(X)$ (rounded off to two decimal places) is ______.",
+          "answer": "0.25",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Expectation"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following system of linear equations.\n\n$x_1+2x_2=b_1$ ; $2x_1+4x_2=b_2$ ; $3x_1+7x_2=b_3$ ; $3x_1+9x_2=b_4$\n\nWhich one of the following conditions ensures that a solution exists for the above system?",
+          "options": {
+            "A": "$b_2=2b_1$ and $6b_1-3b_3+b_4=0$",
+            "B": "$b_3=2b_1$ and $6b_1-3b_3+b_4=0$",
+            "C": "$b_2=2b_1$ and $3b_1-6b_3+b_4=0$",
+            "D": "$b_3=2b_1$ and $3b_1-6b_3+b_4=0$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Linear Equations"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following options contains two solutions of the differential equation $\\frac{dy}{dx}=(y-1)x$?",
+          "options": {
+            "A": "$\\ln|y-1|=0.5x^2+C$ and $y=1$",
+            "B": "$\\ln|y-1|=2x^2+C$ and $y=1$",
+            "C": "$\\ln|y-1|=0.5x^2+C$ and $y=-1$",
+            "D": "$\\ln|y-1|=2x^2+C$ and $y=-1$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "The current I in the given network is",
+          "image": "q28.png",
+          "options": {
+            "A": "0 A.",
+            "B": "$2.38\\angle -96.37^\\circ$ A.",
+            "C": "$2.38\\angle 143.63^\\circ$ A.",
+            "D": "$2.38\\angle -23.63^\\circ$ A."
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "AC Circuits"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "A finite duration discrete-time signal $x[n]$ is obtained by sampling the continuous-time signal $x(t)=\\cos(200\\pi t)$ at sampling instants $t=n/400$, $n=0,1,\\cdots,7$. The 8-point discrete Fourier transform (DFT) of $x[n]$ is defined as\n\n$$X[k]=\\sum_{n=0}^{7}x[n]e^{-j\\frac{\\pi kn}{4}},\\quad k=0,1,\\cdots,7.$$\n\nWhich one of the following statements is TRUE?",
+          "options": {
+            "A": "All $X[k]$ are non-zero.",
+            "B": "Only $X[4]$ is non-zero.",
+            "C": "Only $X[2]$ and $X[6]$ are non-zero.",
+            "D": "Only $X[3]$ and $X[5]$ are non-zero."
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Discrete Fourier Transform"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "For the given circuit, which one of the following is the correct state equation?",
+          "image": "q30.png",
+          "options": {
+            "A": "$\\frac{d}{dt}\\begin{bmatrix}v\\\\i\\end{bmatrix}=\\begin{bmatrix}-4&4\\\\-2&-4\\end{bmatrix}\\begin{bmatrix}v\\\\i\\end{bmatrix}+\\begin{bmatrix}0&4\\\\4&0\\end{bmatrix}\\begin{bmatrix}i_1\\\\i_2\\end{bmatrix}$",
+            "B": "$\\frac{d}{dt}\\begin{bmatrix}v\\\\i\\end{bmatrix}=\\begin{bmatrix}-4&-4\\\\-2&4\\end{bmatrix}\\begin{bmatrix}v\\\\i\\end{bmatrix}+\\begin{bmatrix}4&4\\\\4&0\\end{bmatrix}\\begin{bmatrix}i_1\\\\i_2\\end{bmatrix}$",
+            "C": "$\\frac{d}{dt}\\begin{bmatrix}v\\\\i\\end{bmatrix}=\\begin{bmatrix}4&-4\\\\-2&-4\\end{bmatrix}\\begin{bmatrix}v\\\\i\\end{bmatrix}+\\begin{bmatrix}0&4\\\\4&4\\end{bmatrix}\\begin{bmatrix}i_1\\\\i_2\\end{bmatrix}$",
+            "D": "$\\frac{d}{dt}\\begin{bmatrix}v\\\\i\\end{bmatrix}=\\begin{bmatrix}-4&-4\\\\-2&-4\\end{bmatrix}\\begin{bmatrix}v\\\\i\\end{bmatrix}+\\begin{bmatrix}4&0\\\\0&4\\end{bmatrix}\\begin{bmatrix}i_1\\\\i_2\\end{bmatrix}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "State Equations"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "A one-sided abrupt $pn$ junction diode has a depletion capacitance $C_D$ of 50 pF at a reverse bias of 0.2 V. The plot of $1/C_D^2$ versus the applied voltage $V$ for this diode is a straight line as shown in the figure below. The slope of the plot is ______ $\\times\\,10^{20}\\ \\text{F}^{-2}\\text{V}^{-1}$.",
+          "image": "q31.png",
+          "options": {
+            "A": "$-5.7$",
+            "B": "$-3.8$",
+            "C": "$-1.2$",
+            "D": "$-0.4$"
+          },
+          "answer": null,
+          "cancelled": true,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electronic Devices",
+          "topic": "Junction Capacitance",
+          "note": "Official key: MTA (marks to all)."
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "The band diagram of a $p$-type semiconductor with a band-gap of 1 eV is shown. Using this semiconductor, a MOS capacitor having $V_{TH}$ of $-0.16$ V, $C'_{ox}$ of $100\\ \\text{nF/cm}^2$ and a metal work function of 3.87 eV is fabricated. There is no charge within the oxide. If the voltage across the capacitor is $V_{TH}$, the magnitude of depletion charge per unit area (in $\\text{C/cm}^2$) is",
+          "image": "q32.png",
+          "options": {
+            "A": "$1.70\\times 10^{-8}$",
+            "B": "$0.52\\times 10^{-8}$",
+            "C": "$1.41\\times 10^{-8}$",
+            "D": "$0.93\\times 10^{-8}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electronic Devices",
+          "topic": "MOS Capacitor"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "The base of an $npn$ BJT T1 has a linear doping profile $N_B(x)$ as shown below. The base of another $npn$ BJT T2 has a uniform doping $N_B$ of $10^{17}\\ \\text{cm}^{-3}$. All other parameters are identical for both the devices. Assuming that the hole density profile is the same as that of doping, the common-emitter current gain of T2 is",
+          "image": "q33.png",
+          "options": {
+            "A": "approximately 2.0 times that of T1.",
+            "B": "approximately 0.3 times that of T1.",
+            "C": "approximately 2.5 times that of T1.",
+            "D": "approximately 0.7 times that of T1."
+          },
+          "answer": null,
+          "cancelled": true,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electronic Devices",
+          "topic": "BJT Current Gain",
+          "note": "Official key: MTA (marks to all)."
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "A $pn$ junction solar cell of area $1.0\\ \\text{cm}^2$, illuminated uniformly with $100\\ \\text{mW cm}^{-2}$, has the following parameters: Efficiency = 15%, open circuit voltage = 0.7 V, fill factor = 0.8, and thickness = 200 $\\mu$m. The charge of an electron is $1.6\\times 10^{-19}$ C. The average optical generation rate (in $\\text{cm}^{-3}\\text{s}^{-1}$) is",
+          "options": {
+            "A": "$0.84\\times 10^{19}$.",
+            "B": "$5.57\\times 10^{19}$.",
+            "C": "$1.04\\times 10^{19}$.",
+            "D": "$83.60\\times 10^{19}$."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electronic Devices",
+          "topic": "Solar Cell"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "For the BJT in the amplifier shown below, $V_{BE}=0.7$ V, $kT/q=26$ mV. Assume that BJT output resistance ($r_o$) is very high and the base current is negligible. The capacitors are also assumed to be short circuited at signal frequencies. The input $v_i$ is direct coupled. The low frequency voltage gain $v_o/v_i$ of the amplifier is",
+          "image": "q35.png",
+          "options": {
+            "A": "$-89.42$",
+            "B": "$-128.21$",
+            "C": "$-178.85$",
+            "D": "$-256.42$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog Circuits",
+          "topic": "BJT Amplifier"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "An enhancement MOSFET of threshold voltage 3 V is being used in the sample and hold circuit given below. Assume that the substrate of the MOS device is connected to $-10$ V. If the input voltage $V_I$ lies between $\\pm 10$ V, the minimum and the maximum values of $V_G$ required for proper sampling and holding respectively, are",
+          "image": "q36.png",
+          "options": {
+            "A": "3 V and $-3$ V.",
+            "B": "10 V and $-10$ V.",
+            "C": "13 V and $-7$ V.",
+            "D": "10 V and $-13$ V."
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog Circuits",
+          "topic": "Sample and Hold"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "Using the incremental low frequency small-signal model of the MOS device, the Norton equivalent resistance of the following circuit is",
+          "image": "q37.png",
+          "options": {
+            "A": "$r_{ds}+R+g_mr_{ds}R$",
+            "B": "$\\frac{r_{ds}+R}{1+g_mr_{ds}}$",
+            "C": "$r_{ds}+\\frac{1}{g_m}+R$",
+            "D": "$r_{ds}+R$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog Circuits",
+          "topic": "MOSFET Small-Signal Model"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "P, Q, and R are the decimal integers corresponding to the 4-bit binary number 1100 considered in signed magnitude, 1’s complement, and 2’s complement representations, respectively. The 6-bit 2’s complement representation of (P + Q + R) is",
+          "options": {
+            "A": "110101",
+            "B": "110010",
+            "C": "111101",
+            "D": "111001"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "Number Representation"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "The state diagram of a sequence detector is shown below. State $S_0$ is the initial state of the sequence detector. If the output is 1, then",
+          "image": "q39.png",
+          "options": {
+            "A": "the sequence 01010 is detected.",
+            "B": "the sequence 01011 is detected.",
+            "C": "the sequence 01110 is detected.",
+            "D": "the sequence 01001 is detected."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "Sequence Detector"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "The characteristic equation of a system is\n\n$$s^3+3s^2+(K+2)s+3K=0.$$\n\nIn the root locus plot for the given system, as $K$ varies from 0 to $\\infty$, the break-away or break-in point(s) lie within",
+          "options": {
+            "A": "$(-1,0)$.",
+            "B": "$(-2,-1)$.",
+            "C": "$(-3,-2)$.",
+            "D": "$(-\\infty,-3)$."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Root Locus"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "The components in the circuit given below are ideal. If $R=2\\ \\text{k}\\Omega$ and $C=1\\ \\mu\\text{F}$, the $-3$ dB cut-off frequency of the circuit in Hz is",
+          "image": "q41.png",
+          "options": {
+            "A": "14.92",
+            "B": "34.46",
+            "C": "59.68",
+            "D": "79.58"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog Circuits",
+          "topic": "Active Filters"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "For the modulated signal $x(t)=m(t)\\cos(2\\pi f_ct)$, the message signal $m(t)=4\\cos(1000\\pi t)$ and the carrier frequency $f_c$ is 1 MHz. The signal $x(t)$ is passed through a demodulator, as shown in the figure below. The output $y(t)$ of the demodulator is",
+          "image": "q42.png",
+          "options": {
+            "A": "$\\cos(460\\pi t)$.",
+            "B": "$\\cos(920\\pi t)$.",
+            "C": "$\\cos(1000\\pi t)$.",
+            "D": "$\\cos(540\\pi t)$."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Communications",
+          "topic": "Demodulation"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "For an infinitesimally small dipole in free space, the electric field $E_\\theta$ in the far field is proportional to $(e^{-jkr}/r)\\sin\\theta$, where $k=2\\pi/\\lambda$. A vertical infinitesimally small electric dipole ($\\delta l\\ll\\lambda$) is placed at a distance $h$ ($h>0$) above an infinite ideal conducting plane, as shown in the figure. The minimum value of $h$, for which one of the maxima in the far field radiation pattern occurs at $\\theta=60^\\circ$, is",
+          "image": "q43.png",
+          "options": {
+            "A": "$\\lambda$",
+            "B": "$0.5\\lambda$",
+            "C": "$0.25\\lambda$",
+            "D": "$0.75\\lambda$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetics",
+          "topic": "Dipole Antenna"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "In the voltage regulator shown below, $V_I$ is the unregulated input at 15 V. Assume $V_{BE}=0.7$ V and the base current is negligible for both the BJTs. If the regulated output $V_O$ is 9 V, the value of $R_2$ is ______ $\\Omega$.",
+          "image": "q44.png",
+          "answer": "800",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Voltage Regulator"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "The magnetic field of a uniform plane wave in vacuum is given by\n\n$$\\vec{H}(x,y,z,t)=(\\hat{a}_x+2\\hat{a}_y+b\\hat{a}_z)\\cos(\\omega t+3x-y-z).$$\n\nThe value of $b$ is ______.",
+          "answer": "1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Plane Waves"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "For a 2-port network consisting of an ideal lossless transformer, the parameter $S_{21}$ (rounded off to two decimal places) for a reference impedance of 10 $\\Omega$, is ______.",
+          "image": "q46.png",
+          "answer": "0.8",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "S-Parameters"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "$S_{PM}(t)$ and $S_{FM}(t)$ as defined below, are the phase modulated and the frequency modulated waveforms, respectively, corresponding to the message signal $m(t)$ shown in the figure.\n\n$$S_{PM}(t)=\\cos\\left(1000\\pi t+K_pm(t)\\right)$$\n\n$$\\text{and } S_{FM}(t)=\\cos\\left(1000\\pi t+K_f\\int_{-\\infty}^{t}m(\\tau)d\\tau\\right)$$\n\nwhere $K_p$ is the phase deviation constant in radians/volt and $K_f$ is the frequency deviation constant in radians/second/volt. If the highest instantaneous frequencies of $S_{PM}(t)$ and $S_{FM}(t)$ are same, then the value of the ratio $\\frac{K_p}{K_f}$ is ______ seconds.",
+          "image": "q47.png",
+          "answer": "2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Angle Modulation"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "In a digital communication system, a symbol $S$ randomly chosen from the set $\\{s_1, s_2, s_3, s_4\\}$ is transmitted. It is given that $s_1=-3$, $s_2=-1$, $s_3=+1$ and $s_4=+2$. The received symbol is $Y=S+W$. $W$ is a zero-mean unit-variance Gaussian random variable and is independent of $S$. $P_i$ is the conditional probability of symbol error for the maximum likelihood (ML) decoding when the transmitted symbol $S=s_i$. The index $i$ for which the conditional symbol error probability $P_i$ is the highest is ______.",
+          "answer": "3",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Maximum Likelihood Decoding"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "A system with transfer function $G(s)=\\frac{1}{(s+1)(s+a)}$, $a>0$ is subjected to an input $5\\cos 3t$. The steady state output of the system is $\\frac{1}{\\sqrt{10}}\\cos(3t-1.892)$. The value of $a$ is ______.",
+          "answer": "3.95,4.05",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Frequency Response"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "For the components in the sequential circuit shown below, $t_{\\text{pd}}$ is the propagation delay, $t_{\\text{setup}}$ is the setup time, and $t_{\\text{hold}}$ is the hold time. The maximum clock frequency (rounded off to the nearest integer), at which the given circuit can operate reliably, is ______ MHz.",
+          "image": "q50.png",
+          "answer": "76,77",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Digital Circuits",
+          "topic": "Sequential Circuit Timing"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "For the solid $S$ shown below, the value of $\\iiint_S xdxdydz$ (rounded off to two decimal places) is ______.",
+          "image": "q51.png",
+          "answer": "2.25",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Triple Integral"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "$X(\\omega)$ is the Fourier transform of $x(t)$ shown below. The value of $\\int_{-\\infty}^{\\infty}|X(\\omega)|^2\\,d\\omega$ (rounded off to two decimal places) is ______.",
+          "image": "q52.png",
+          "answer": "58.50,58.80",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Parseval's Theorem"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "The transfer function of a stable discrete-time LTI system is $H(z)=\\frac{K(z-\\alpha)}{z+0.5}$, where $K$ and $\\alpha$ are real numbers. The value of $\\alpha$ (rounded off to one decimal place) with $|\\alpha|>1$, for which the magnitude response of the system is constant over all frequencies, is ______.",
+          "answer": "-2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "All-Pass System"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "$X$ is a random variable with uniform probability density function in the interval $[-2,10]$. For $Y=2X-6$, the conditional probability $P(Y\\le 7|X\\ge 5)$ (rounded off to three decimal places) is ______.",
+          "answer": "0.299,0.301",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Conditional Probability"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "Consider the following closed loop control system\n\nwhere $G(s)=\\frac{1}{s(s+1)}$ and $C(s)=K\\frac{s+1}{s+3}$. If the steady state error for a unit ramp input is 0.1, then the value of $K$ is ______.",
+          "image": "q55.png",
+          "answer": "30",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Steady-State Error"
+        }
+      ]
+    }
+  ]
+}

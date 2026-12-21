@@ -1,0 +1,943 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-cse-2020",
+  "exam": "GATE",
+  "branch": "CSE",
+  "year": 2020,
+  "set": null,
+  "title": "GATE 2020 Computer Science and Information Technology",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "https://gate2024.iisc.ac.in/download/",
+    "file": "CS2020.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Raman is confident of speaking English ______ six months as he has been practising regularly ______ the last three weeks.",
+          "options": {
+            "A": "during, for",
+            "B": "for, since",
+            "C": "for, in",
+            "D": "within, for"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Prepositions"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "His knowledge of the subject was excellent but his classroom performance was ______.",
+          "options": {
+            "A": "extremely poor",
+            "B": "good",
+            "C": "desirable",
+            "D": "praiseworthy"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence completion"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Select the word that fits the analogy:\n\nCook : Cook :: Fly : ______",
+          "options": {
+            "A": "Flyer",
+            "B": "Flying",
+            "C": "Flew",
+            "D": "Flighter"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Analogies"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "The dawn of the 21st century witnessed the melting glaciers oscillating between giving too much and too little to billions of people who depend on them for fresh water. The UN climate report estimates that without deep cuts to man-made emissions, at least 30% of the northern hemisphere’s surface permafrost could melt by the end of the century. Given this situation of imminent global exodus of billions of people displaced by rising seas, nation-states need to rethink their carbon footprint for political concerns, if not for environmental ones.\n\nWhich one of the following statements can be inferred from the given passage?",
+          "options": {
+            "A": "Nation-states do not have environmental concerns.",
+            "B": "Nation-states are responsible for providing fresh water to billions of people.",
+            "C": "Billions of people are responsible for man-made emissions.",
+            "D": "Billions of people are affected by melting glaciers."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Reading comprehension"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "There are multiple routes to reach from node 1 to node 2, as shown in the network.\n\nThe cost of travel on an edge between two nodes is given in rupees. Nodes ‘a’, ‘b’, ‘c’, ‘d’, ‘e’, and ‘f’ are toll booths. The toll price at toll booths marked ‘a’ and ‘e’ is Rs. 200, and is Rs. 100 for the other toll booths. Which is the cheapest route from node 1 to node 2?",
+          "image": "ga-q5.png",
+          "options": {
+            "A": "1-a-c-2",
+            "B": "1-f-b-2",
+            "C": "1-b-2",
+            "D": "1-f-e-2"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Shortest route"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Goods and Services Tax (GST) is an indirect tax introduced in India in 2017 that is imposed on the supply of goods and services, and it subsumes all indirect taxes except few. It is a destination-based tax imposed on goods and services used, and it is not imposed at the point of origin from where goods come. GST also has a few components specific to state governments, central government and Union Territories (UTs).\n\nWhich one of the following statements can be inferred from the given passage?",
+          "options": {
+            "A": "GST is imposed on the production of goods and services.",
+            "B": "GST includes all indirect taxes.",
+            "C": "GST does not have a component specific to UT.",
+            "D": "GST is imposed at the point of usage of goods and services."
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading comprehension"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "If P = 3, R = 27, T = 243, then Q + S = ______.",
+          "options": {
+            "A": "40",
+            "B": "80",
+            "C": "90",
+            "D": "110"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Number series"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "The figure below shows an annular ring with outer and inner radii as $b$ and $a$, respectively. The annular space has been painted in the form of blue colour circles touching the outer and inner periphery of annular space. If maximum $n$ number of circles can be painted, then the unpainted area available in annular space is ______.",
+          "image": "ga-q8.png",
+          "options": {
+            "A": "$\\pi\\left[(b^2 - a^2) - \\frac{n}{4}(b - a)^2\\right]$",
+            "B": "$\\pi[(b^2 - a^2) - n(b - a)^2]$",
+            "C": "$\\pi\\left[(b^2 - a^2) + \\frac{n}{4}(b - a)^2\\right]$",
+            "D": "$\\pi[(b^2 - a^2) + n(b - a)^2]$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Mensuration"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Two straight lines are drawn perpendicular to each other in X-Y plane. If $\\alpha$ and $\\beta$ are the acute angles the straight lines make with the X-axis, then $\\alpha + \\beta$ is ______.",
+          "options": {
+            "A": "$60^\\circ$",
+            "B": "$90^\\circ$",
+            "C": "$120^\\circ$",
+            "D": "$180^\\circ$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Geometry"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "The total revenue of a company during 2014-2018 is shown in the bar graph. If the total expenditure of the company in each year is 500 million rupees, then the aggregate profit or loss (in percentage) on the total expenditure of the company during 2014-2018 is ______.",
+          "image": "ga-q10.png",
+          "options": {
+            "A": "16.67 % profit",
+            "B": "16.67 % loss",
+            "C": "20 % profit",
+            "D": "20 % loss"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Data interpretation"
+        }
+      ]
+    },
+    {
+      "title": "Computer Science and Information Technology",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the functions\n\nI. $e^{-x}$\nII. $x^2 - \\sin x$\nIII. $\\sqrt{x^3 + 1}$\n\nWhich of the above functions is/are increasing everywhere in $[0,1]$?",
+          "options": {
+            "A": "III only",
+            "B": "II only",
+            "C": "II and III only",
+            "D": "I and III only"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Calculus"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "For parameters $a$ and $b$, both of which are $\\omega(1)$, $T(n) = T(n^{1/a}) + 1$, and $T(b) = 1$. Then $T(n)$ is",
+          "options": {
+            "A": "$\\Theta(\\log_a \\log_b n)$",
+            "B": "$\\Theta(\\log_{ab} n)$",
+            "C": "$\\Theta(\\log_b \\log_a n)$",
+            "D": "$\\Theta(\\log_2 \\log_2 n)$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Algorithms",
+          "topic": "Recurrence relations"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following statements.\n\nI. Daisy chaining is used to assign priorities in attending interrupts.\nII. When a device raises a vectored interrupt, the CPU does polling to identify the source of interrupt.\nIII. In polling, the CPU periodically checks the status bits to know if any device needs its attention.\nIV. During DMA, both the CPU and DMA controller can be bus masters at the same time.\n\nWhich of the above statements is/are TRUE?",
+          "options": {
+            "A": "I and II only",
+            "B": "I and IV only",
+            "C": "I and III only",
+            "D": "III only"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Interrupts and DMA"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following data path diagram.\n\nConsider an instruction: $\\text{R0} \\leftarrow \\text{R1} + \\text{R2}$. The following steps are used to execute it over the given data path. Assume that PC is incremented appropriately. The subscripts r and w indicate read and write operations, respectively.\n\n1. $\\text{R2}_\\text{r}$, $\\text{TEMP1}_\\text{r}$, $\\text{ALU}_\\text{add}$, $\\text{TEMP2}_\\text{w}$\n2. $\\text{R1}_\\text{r}$, $\\text{TEMP1}_\\text{w}$\n3. $\\text{PC}_\\text{r}$, $\\text{MAR}_\\text{w}$, $\\text{MEM}_\\text{r}$\n4. $\\text{TEMP2}_\\text{r}$, $\\text{R0}_\\text{w}$\n5. $\\text{MDR}_\\text{r}$, $\\text{IR}_\\text{w}$\n\nWhich one of the following is the correct order of execution of the above steps?",
+          "image": "q4.png",
+          "options": {
+            "A": "2, 1, 4, 5, 3",
+            "B": "1, 2, 4, 3, 5",
+            "C": "3, 5, 2, 1, 4",
+            "D": "3, 5, 1, 2, 4"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Data path"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "The preorder traversal of a binary search tree is 15, 10, 12, 11, 20, 18, 16, 19. Which one of the following is the postorder traversal of the tree?",
+          "options": {
+            "A": "10, 11, 12, 15, 16, 18, 19, 20",
+            "B": "11, 12, 10, 16, 19, 18, 20, 15",
+            "C": "20, 19, 18, 16, 15, 12, 11, 10",
+            "D": "19, 16, 18, 20, 11, 12, 10, 15"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Programming and Data Structures",
+          "topic": "Binary search trees"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "What is the worst case time complexity of inserting $n^2$ elements into an AVL-tree with $n$ elements initially?",
+          "options": {
+            "A": "$\\Theta(n^4)$",
+            "B": "$\\Theta(n^2)$",
+            "C": "$\\Theta(n^2 \\log n)$",
+            "D": "$\\Theta(n^3)$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Programming and Data Structures",
+          "topic": "AVL trees"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following regular expressions represents the set of all binary strings with an odd number of 1’s?",
+          "options": {
+            "A": "$((0 + 1)^*1(0 + 1)^*1)^*10^*$",
+            "B": "$(0^*10^*10^*)^*0^*1$",
+            "C": "$10^*(0^*10^*10^*)^*$",
+            "D": "$(0^*10^*10^*)^*10^*$"
+          },
+          "answer": null,
+          "cancelled": true,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Computation",
+          "topic": "Regular expressions"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following statements.\n\nI. If $L_1 \\cup L_2$ is regular, then both $L_1$ and $L_2$ must be regular.\nII. The class of regular languages is closed under infinite union.\n\nWhich of the above statements is/are TRUE?",
+          "options": {
+            "A": "I only",
+            "B": "II only",
+            "C": "Both I and II",
+            "D": "Neither I nor II"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Computation",
+          "topic": "Regular languages"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following statements.\n\nI. Symbol table is accessed only during lexical analysis and syntax analysis.\nII. Compilers for programming languages that support recursion necessarily need heap storage for memory allocation in the run-time environment.\nIII. Errors violating the condition ‘any variable must be declared before its use’ are detected during syntax analysis.\n\nWhich of the above statements is/are TRUE?",
+          "options": {
+            "A": "I only",
+            "B": "I and III only",
+            "C": "II only",
+            "D": "None of I, II, and III"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Compiler Design",
+          "topic": "Phases of a compiler"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the language $L = \\{a^n \\mid n \\ge 0\\} \\cup \\{a^n b^n \\mid n \\ge 0\\}$ and the following statements.\n\nI. $L$ is deterministic context-free.\nII. $L$ is context-free but not deterministic context-free.\nIII. $L$ is not LL($k$) for any $k$.\n\nWhich of the above statements is/are TRUE?",
+          "options": {
+            "A": "I only",
+            "B": "II only",
+            "C": "I and III only",
+            "D": "III only"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Computation",
+          "topic": "Context-free languages"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider allocation of memory to a new process. Assume that none of the existing holes in the memory will exactly fit the process’s memory requirement. Hence, a new hole of smaller size will be created if allocation is made in any of the existing holes. Which one of the following statements is TRUE?",
+          "options": {
+            "A": "The hole created by first fit is always larger than the hole created by next fit.",
+            "B": "The hole created by worst fit is always larger than the hole created by first fit.",
+            "C": "The hole created by best fit is never larger than the hole created by first fit.",
+            "D": "The hole created by next fit is never larger than the hole created by best fit."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Operating Systems",
+          "topic": "Memory allocation"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following statements about process state transitions for a system using preemptive scheduling.\n\nI. A running process can move to ready state.\nII. A ready process can move to running state.\nIII. A blocked process can move to running state.\nIV. A blocked process can move to ready state.\n\nWhich of the above statements are TRUE?",
+          "options": {
+            "A": "I, II, and III only",
+            "B": "II and III only",
+            "C": "I, II, and IV only",
+            "D": "I, II, III, and IV"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Operating Systems",
+          "topic": "Process states"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a relational database containing the following schemas.\n\nCatalogue\n$$\\begin{array}{|c|c|c|}\\hline \\underline{\\text{sno}} & \\underline{\\text{pno}} & \\text{cost} \\\\ \\hline \\text{S1} & \\text{P1} & \\text{150} \\\\ \\hline \\text{S1} & \\text{P2} & \\text{50} \\\\ \\hline \\text{S1} & \\text{P3} & \\text{100} \\\\ \\hline \\text{S2} & \\text{P4} & \\text{200} \\\\ \\hline \\text{S2} & \\text{P5} & \\text{250} \\\\ \\hline \\text{S3} & \\text{P1} & \\text{250} \\\\ \\hline \\text{S3} & \\text{P2} & \\text{150} \\\\ \\hline \\text{S3} & \\text{P5} & \\text{300} \\\\ \\hline \\text{S3} & \\text{P4} & \\text{250} \\\\ \\hline \\end{array}$$\n\nSuppliers\n$$\\begin{array}{|c|l|l|}\\hline \\underline{\\text{sno}} & \\text{sname} & \\text{location} \\\\ \\hline \\text{S1} & \\text{M/s Royal furniture} & \\text{Delhi} \\\\ \\hline \\text{S2} & \\text{M/s Balaji furniture} & \\text{Bangalore} \\\\ \\hline \\text{S3} & \\text{M/s Premium furniture} & \\text{Chennai} \\\\ \\hline \\end{array}$$\n\nParts\n$$\\begin{array}{|c|l|l|}\\hline \\underline{\\text{pno}} & \\text{pname} & \\text{part\\_spec} \\\\ \\hline \\text{P1} & \\text{Table} & \\text{Wood} \\\\ \\hline \\text{P2} & \\text{Chair} & \\text{Wood} \\\\ \\hline \\text{P3} & \\text{Table} & \\text{Steel} \\\\ \\hline \\text{P4} & \\text{Almirah} & \\text{Steel} \\\\ \\hline \\text{P5} & \\text{Almirah} & \\text{Wood} \\\\ \\hline \\end{array}$$\n\nThe primary key of each table is indicated by underlining the constituent fields.\n\n```\nSELECT s.sno, s.sname\nFROM   Suppliers s, Catalogue c\nWHERE  s.sno = c.sno AND\n       cost > (SELECT AVG (cost)\n               FROM Catalogue\n               WHERE pno = 'P4'\n               GROUP BY pno);\n```\n\nThe number of rows returned by the above SQL query is",
+          "options": {
+            "A": "4",
+            "B": "5",
+            "C": "0",
+            "D": "2"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Databases",
+          "topic": "SQL"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following is used to represent the supporting many-one relationships of a weak entity set in an entity-relationship diagram?",
+          "options": {
+            "A": "Diamonds with double/bold border",
+            "B": "Rectangles with double/bold border",
+            "C": "Ovals with double/bold border",
+            "D": "Ovals that contain underlined identifiers"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Databases",
+          "topic": "ER model"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following statements about the functionality of an IP based router.\n\nI. A router does not modify the IP packets during forwarding.\nII. It is not necessary for a router to implement any routing protocol.\nIII. A router should reassemble IP fragments if the MTU of the outgoing link is larger than the size of the incoming IP packet.\n\nWhich of the above statements is/are TRUE?",
+          "options": {
+            "A": "I and II only",
+            "B": "I only",
+            "C": "II and III only",
+            "D": "II only"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Computer Networks",
+          "topic": "IP routers"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "What is the worst case time complexity of inserting $n$ elements into an empty linked list, if the linked list needs to be maintained in sorted order?",
+          "options": {
+            "A": "$\\Theta(n)$",
+            "B": "$\\Theta(n \\log n)$",
+            "C": "$\\Theta(n^2)$",
+            "D": "$\\Theta(1)$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Programming and Data Structures",
+          "topic": "Linked lists"
+        },
+        {
+          "number": 17,
+          "type": "NUMERIC",
+          "text": "Let $\\mathcal{R}$ be the set of all binary relations on the set $\\{1,2,3\\}$. Suppose a relation is chosen from $\\mathcal{R}$ at random. The probability that the chosen relation is reflexive (round off to 3 decimal places) is ______.",
+          "answer": "0.125",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Discrete Mathematics",
+          "topic": "Relations"
+        },
+        {
+          "number": 18,
+          "type": "NUMERIC",
+          "text": "Let $G$ be a group of 35 elements. Then the largest possible size of a subgroup of $G$ other than $G$ itself is ______.",
+          "answer": "7",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Discrete Mathematics",
+          "topic": "Group theory"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "A multiplexer is placed between a group of 32 registers and an accumulator to regulate data movement such that at any given point in time the content of only one register will move to the accumulator. The minimum number of select lines needed for the multiplexer is ______.",
+          "answer": "5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Digital Logic",
+          "topic": "Multiplexers"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "If there are $m$ input lines and $n$ output lines for a decoder that is used to uniquely address a byte addressable 1 KB RAM, then the minimum value of $m + n$ is ______.",
+          "answer": "1034",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Digital Logic",
+          "topic": "Decoders"
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "A direct mapped cache memory of 1 MB has a block size of 256 bytes. The cache has an access time of 3 ns and a hit rate of 94%. During a cache miss, it takes 20 ns to bring the first word of a block from the main memory, while each subsequent word takes 5 ns. The word size is 64 bits. The average memory access time in ns (round off to 1 decimal place) is ______.",
+          "answer": "13.3",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Cache memory",
+          "note": "The official key accepts two values: \"13.3 to 13.3 OR 13.5 to 13.5\".",
+          "alsoAccepted": [
+            "13.5"
+          ]
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "Consider the following C program.\n\n```\n#include <stdio.h>\nint main() {\n    int a[4][5]={{1, 2, 3, 4, 5},\n                {6, 7, 8, 9, 10},\n                {11, 12, 13, 14, 15},\n                {16, 17, 18 , 19, 20}};\n    printf(\"%d\\n\", *(*(a+**a+2)+3));\n    return(0);\n}\n```\n\nThe output of the program is ______.",
+          "answer": "19",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Programming and Data Structures",
+          "topic": "Pointers and arrays"
+        },
+        {
+          "number": 23,
+          "type": "NUMERIC",
+          "text": "Consider a double hashing scheme in which the primary hash function is $h_1(k) = k \\bmod 23$, and the secondary hash function is $h_2(k) = 1 + (k \\bmod 19)$. Assume that the table size is 23. Then the address returned by probe 1 in the probe sequence (assume that the probe sequence begins at probe 0) for key value $k = 90$ is ______.",
+          "answer": "13",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Algorithms",
+          "topic": "Hashing"
+        },
+        {
+          "number": 24,
+          "type": "NUMERIC",
+          "text": "Consider the following grammar.\n\n$S \\rightarrow aSB \\mid d$\n$B \\rightarrow b$\n\nThe number of reduction steps taken by a bottom-up parser while accepting the string $aaadbbb$ is ______.",
+          "answer": "7",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Compiler Design",
+          "topic": "Bottom-up parsing"
+        },
+        {
+          "number": 25,
+          "type": "NUMERIC",
+          "text": "Assume that you have made a request for a web page through your web browser to a web server. Initially the browser cache is empty. Further, the browser is configured to send HTTP requests in non-persistent mode. The web page contains text and five very small images. The minimum number of TCP connections required to display the web page completely in your browser is ______.",
+          "answer": "6",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Computer Networks",
+          "topic": "HTTP"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following languages are undecidable? Note that $\\langle M \\rangle$ indicates encoding of the Turing machine M.\n\n$L_1 = \\{\\langle M \\rangle \\mid L(M) = \\emptyset\\}$\n$L_2 = \\{\\langle M, w, q \\rangle \\mid M \\text{ on input } w \\text{ reaches state } q \\text{ in exactly 100 steps}\\}$\n$L_3 = \\{\\langle M \\rangle \\mid L(M) \\text{ is not recursive}\\}$\n$L_4 = \\{\\langle M \\rangle \\mid L(M) \\text{ contains at least 21 members}\\}$",
+          "options": {
+            "A": "$L_1$, $L_3$, and $L_4$ only",
+            "B": "$L_1$ and $L_3$ only",
+            "C": "$L_2$ and $L_3$ only",
+            "D": "$L_2$, $L_3$, and $L_4$ only"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Computation",
+          "topic": "Undecidability"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $A$ and $B$ be two $n \\times n$ matrices over real numbers. Let $\\text{rank}(M)$ and $\\det(M)$ denote the rank and determinant of a matrix $M$, respectively. Consider the following statements.\n\nI. $\\text{rank}(AB) = \\text{rank}(A)\\,\\text{rank}(B)$\nII. $\\det(AB) = \\det(A)\\det(B)$\nIII. $\\text{rank}(A + B) \\le \\text{rank}(A) + \\text{rank}(B)$\nIV. $\\det(A + B) \\le \\det(A) + \\det(B)$\n\nWhich of the above statements are TRUE?",
+          "options": {
+            "A": "I and II only",
+            "B": "I and IV only",
+            "C": "II and III only",
+            "D": "III and IV only"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrices"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the Boolean function $z(a, b, c)$.\n\nWhich one of the following minterm lists represents the circuit given above?",
+          "image": "q28.png",
+          "options": {
+            "A": "$z = \\sum(0, 1, 3, 7)$",
+            "B": "$z = \\sum(1, 4, 5, 6, 7)$",
+            "C": "$z = \\sum(2, 4, 5, 6, 7)$",
+            "D": "$z = \\sum(2, 3, 5)$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Logic",
+          "topic": "Minterms"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider three registers R1, R2, and R3 that store numbers in IEEE-754 single precision floating point format. Assume that R1 and R2 contain the values (in hexadecimal notation) 0x42200000 and 0xC1200000, respectively.\n\nIf $R3 = \\frac{R1}{R2}$, what is the value stored in R3?",
+          "options": {
+            "A": "0x40800000",
+            "B": "0xC0800000",
+            "C": "0x83400000",
+            "D": "0xC8500000"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Floating point representation"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "A computer system with a word length of 32 bits has a 16 MB byte-addressable main memory and a 64 KB, 4-way set associative cache memory with a block size of 256 bytes. Consider the following four physical addresses represented in hexadecimal notation.\n\nA1 = 0x42C8A4, A2 = 0x546888, A3 = 0x6A289C, A4 = 0x5E4880\n\nWhich one of the following is TRUE?",
+          "options": {
+            "A": "A1 and A4 are mapped to different cache sets.",
+            "B": "A2 and A3 are mapped to the same cache set.",
+            "C": "A3 and A4 are mapped to the same cache set.",
+            "D": "A1 and A3 are mapped to the same cache set."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Cache mapping"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $G = (V, E)$ be a weighted undirected graph and let $T$ be a Minimum Spanning Tree (MST) of $G$ maintained using adjacency lists. Suppose a new weighted edge $(u, v) \\in V \\times V$ is added to $G$. The worst case time complexity of determining if $T$ is still an MST of the resultant graph is",
+          "options": {
+            "A": "$\\Theta(|E| + |V|)$",
+            "B": "$\\Theta(|E||V|)$",
+            "C": "$\\Theta(|E| \\log |V|)$",
+            "D": "$\\Theta(|V|)$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Algorithms",
+          "topic": "Minimum spanning trees"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following languages.\n\n$L_1 = \\{wxyx \\mid w, x, y \\in (0 + 1)^+\\}$\n$L_2 = \\{xy \\mid x, y \\in (a + b)^*, |x| = |y|, x \\ne y\\}$\n\nWhich one of the following is TRUE?",
+          "options": {
+            "A": "$L_1$ is regular and $L_2$ is context-free.",
+            "B": "$L_1$ is context-free but not regular and $L_2$ is context-free.",
+            "C": "Neither $L_1$ nor $L_2$ is context-free.",
+            "D": "$L_1$ is context-free but $L_2$ is not context-free."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Computation",
+          "topic": "Classification of languages"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the productions $\\text{A} \\rightarrow \\text{PQ}$ and $\\text{A} \\rightarrow \\text{XY}$. Each of the five non-terminals A, P, Q, X, and Y has two attributes: $s$ is a synthesized attribute, and $i$ is an inherited attribute. Consider the following rules.\n\nRule 1: P.$i$ = A.$i$ + 2, Q.$i$ = P.$i$ + A.$i$, and A.$s$ = P.$s$ + Q.$s$\nRule 2: X.$i$ = A.$i$ + Y.$s$ and Y.$i$ = X.$s$ + A.$i$\n\nWhich one of the following is TRUE?",
+          "options": {
+            "A": "Both Rule 1 and Rule 2 are L-attributed.",
+            "B": "Only Rule 1 is L-attributed.",
+            "C": "Only Rule 2 is L-attributed.",
+            "D": "Neither Rule 1 nor Rule 2 is L-attributed."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Compiler Design",
+          "topic": "Syntax-directed translation"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "Each of a set of $n$ processes executes the following code using two semaphores a and b initialized to 1 and 0, respectively. Assume that count is a shared variable initialized to 0 and not used in CODE SECTION P.\n\n```\nCODE SECTION P\n\nwait(a); count=count+1;\nif (count==n) signal(b);\nsignal(a); wait(b); signal(b);\n\nCODE SECTION Q\n```\n\nWhat does the code achieve?",
+          "options": {
+            "A": "It ensures that no process executes CODE SECTION Q before every process has finished CODE SECTION P.",
+            "B": "It ensures that at most two processes are in CODE SECTION Q at any time.",
+            "C": "It ensures that all processes execute CODE SECTION P mutually exclusively.",
+            "D": "It ensures that at most $n - 1$ processes are in CODE SECTION P at any time."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Operating Systems",
+          "topic": "Semaphores"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following five disk access requests of the form (request id, cylinder number) that are present in the disk scheduler queue at a given time.\n\n(P, 155), (Q, 85), (R, 110), (S, 30), (T, 115)\n\nAssume the head is positioned at cylinder 100. The scheduler follows Shortest Seek Time First scheduling to service the requests.\n\nWhich one of the following statements is FALSE?",
+          "options": {
+            "A": "T is serviced before P.",
+            "B": "Q is serviced after S, but before T.",
+            "C": "The head reverses its direction of movement between servicing of Q and P.",
+            "D": "R is serviced before P."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Operating Systems",
+          "topic": "Disk scheduling"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a relational table $R$ that is in 3NF, but not in BCNF. Which one of the following statements is TRUE?",
+          "options": {
+            "A": "$R$ has a nontrivial functional dependency $X \\rightarrow A$, where $X$ is not a superkey and $A$ is a prime attribute.",
+            "B": "$R$ has a nontrivial functional dependency $X \\rightarrow A$, where $X$ is not a superkey and $A$ is a non-prime attribute and $X$ is not a proper subset of any key.",
+            "C": "$R$ has a nontrivial functional dependency $X \\rightarrow A$, where $X$ is not a superkey and $A$ is a non-prime attribute and $X$ is a proper subset of some key.",
+            "D": "A cell in $R$ holds a set instead of an atomic value."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Databases",
+          "topic": "Normal forms"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a schedule of transactions $T_1$ and $T_2$:\n\n$$\\begin{array}{|c|c|c|c|c|c|c|c|c|c|c|}\\hline T_1 & \\text{RA} &  &  & \\text{RC} &  & \\text{WD} &  & \\text{WB} & \\text{Commit} &  \\\\ \\hline T_2 &  & \\text{RB} & \\text{WB} &  & \\text{RD} &  & \\text{WC} &  &  & \\text{Commit} \\\\ \\hline \\end{array}$$\n\nHere, RX stands for “Read(X)” and WX stands for “Write(X)”. Which one of the following schedules is conflict equivalent to the above schedule?",
+          "options": {
+            "A": "$$\\begin{array}{|c|c|c|c|c|c|c|c|c|c|c|}\\hline T_1 &  &  &  & \\text{RA} & \\text{RC} & \\text{WD} & \\text{WB} &  & \\text{Commit} &  \\\\ \\hline T_2 & \\text{RB} & \\text{WB} & \\text{RD} &  &  &  &  & \\text{WC} &  & \\text{Commit} \\\\ \\hline \\end{array}$$",
+            "B": "$$\\begin{array}{|c|c|c|c|c|c|c|c|c|c|c|}\\hline T_1 & \\text{RA} & \\text{RC} & \\text{WD} & \\text{WB} &  &  &  &  & \\text{Commit} &  \\\\ \\hline T_2 &  &  &  &  & \\text{RB} & \\text{WB} & \\text{RD} & \\text{WC} &  & \\text{Commit} \\\\ \\hline \\end{array}$$",
+            "C": "$$\\begin{array}{|c|c|c|c|c|c|c|c|c|c|c|}\\hline T_1 & \\text{RA} & \\text{RC} & \\text{WD} &  &  &  & \\text{WB} &  & \\text{Commit} &  \\\\ \\hline T_2 &  &  &  & \\text{RB} & \\text{WB} & \\text{RD} &  & \\text{WC} &  & \\text{Commit} \\\\ \\hline \\end{array}$$",
+            "D": "$$\\begin{array}{|c|c|c|c|c|c|c|c|c|c|c|}\\hline T_1 &  &  &  &  & \\text{RA} & \\text{RC} & \\text{WD} & \\text{WB} & \\text{Commit} &  \\\\ \\hline T_2 & \\text{RB} & \\text{WB} & \\text{RD} & \\text{WC} &  &  &  &  &  & \\text{Commit} \\\\ \\hline \\end{array}$$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Databases",
+          "topic": "Conflict serializability"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "An organization requires a range of IP addresses to assign one to each of its 1500 computers. The organization has approached an Internet Service Provider (ISP) for this task. The ISP uses CIDR and serves the requests from the available IP address space 202.61.0.0/17. The ISP wants to assign an address space to the organization which will minimize the number of routing entries in the ISP’s router using route aggregation. Which of the following address spaces are potential candidates from which the ISP can allot any one to the organization?\n\nI. 202.61.84.0/21\nII. 202.61.104.0/21\nIII. 202.61.64.0/21\nIV. 202.61.144.0/21",
+          "options": {
+            "A": "I and II only",
+            "B": "II and III only",
+            "C": "III and IV only",
+            "D": "I and IV only"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Computer Networks",
+          "topic": "IP addressing"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following predicate formulae is NOT logically valid?\n\nNote that $W$ is a predicate formula without any free occurrence of $x$.",
+          "options": {
+            "A": "$\\forall x(p(x) \\lor W) \\equiv \\forall x\\, p(x) \\lor W$",
+            "B": "$\\exists x(p(x) \\land W) \\equiv \\exists x\\, p(x) \\land W$",
+            "C": "$\\forall x(p(x) \\rightarrow W) \\equiv \\forall x\\, p(x) \\rightarrow W$",
+            "D": "$\\exists x(p(x) \\rightarrow W) \\equiv \\forall x\\, p(x) \\rightarrow W$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Discrete Mathematics",
+          "topic": "Predicate logic"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $G = (V, E)$ be a directed, weighted graph with weight function $w: E \\rightarrow \\mathbb{R}$. For some function $f: V \\rightarrow \\mathbb{R}$, for each edge $(u, v) \\in E$, define $w'(u, v)$ as $w(u, v) + f(u) - f(v)$.\n\nWhich one of the options completes the following sentence so that it is TRUE?\n\n“The shortest paths in $G$ under $w$ are shortest paths under $w'$ too, ______”.",
+          "options": {
+            "A": "for every $f: V \\rightarrow \\mathbb{R}$",
+            "B": "if and only if $\\forall u \\in V$, $f(u)$ is positive",
+            "C": "if and only if $\\forall u \\in V$, $f(u)$ is negative",
+            "D": "if and only if $f(u)$ is the distance from $s$ to $u$ in the graph obtained by adding a new vertex $s$ to $G$ and edges of zero weight from $s$ to every vertex of $G$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Algorithms",
+          "topic": "Shortest paths"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "In a balanced binary search tree with $n$ elements, what is the worst case time complexity of reporting all elements in range $[a, b]$? Assume that the number of reported elements is $k$.",
+          "options": {
+            "A": "$\\Theta(\\log n)$",
+            "B": "$\\Theta(\\log n + k)$",
+            "C": "$\\Theta(k \\log n)$",
+            "D": "$\\Theta(n \\log k)$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Programming and Data Structures",
+          "topic": "Binary search trees"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "The number of permutations of the characters in LILAC so that no character appears in its original position, if the two L’s are indistinguishable, is ______.",
+          "answer": "12",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Discrete Mathematics",
+          "topic": "Combinatorics"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "Consider a non-pipelined processor operating at 2.5 GHz. It takes 5 clock cycles to complete an instruction. You are going to make a 5-stage pipeline out of this processor. Overheads associated with pipelining force you to operate the pipelined processor at 2 GHz. In a given program, assume that 30% are memory instructions, 60% are ALU instructions and the rest are branch instructions. 5% of the memory instructions cause stalls of 50 clock cycles each due to cache misses and 50% of the branch instructions cause stalls of 2 cycles each. Assume that there are no stalls associated with the execution of ALU instructions. For this program, the speedup achieved by the pipelined processor over the non-pipelined processor (round off to 2 decimal places) is ______.",
+          "answer": "2.15,2.18",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Pipelining"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "A processor has 64 registers and uses 16-bit instruction format. It has two types of instructions: I-type and R-type. Each I-type instruction contains an opcode, a register name, and a 4-bit immediate value. Each R-type instruction contains an opcode and two register names. If there are 8 distinct I-type opcodes, then the maximum number of distinct R-type opcodes is ______.",
+          "answer": "14",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Instruction formats"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "For $n > 2$, let $a \\in \\{0,1\\}^n$ be a non-zero vector. Suppose that $x$ is chosen uniformly at random from $\\{0,1\\}^n$. Then, the probability that $\\sum_{i=1}^{n} a_i x_i$ is an odd number is ______.",
+          "answer": "0.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "Consider the following C functions.\n\n```\nint fun1(int n) {\n  static int i = 0;\n  if (n > 0) {\n     ++i;\n     fun1(n-1);\n  }\n  return(i);\n}\n```\n\n```\nint fun2(int n) {\n  static int i = 0;\n  if (n > 0) {\n     i = i + fun1(n);\n     fun2(n-1);\n  }\n  return(i);\n}\n```\n\nThe return value of fun2(5) is ______.",
+          "answer": "55",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Programming and Data Structures",
+          "topic": "Recursion"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "Consider the array representation of a binary min-heap containing 1023 elements. The minimum number of comparisons required to find the maximum in the heap is ______.",
+          "answer": "511",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Programming and Data Structures",
+          "topic": "Heaps"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "Consider the following C functions.\n\n```\nint tob(int b, int* arr){\n   int i;\n   for(i=0; b>0; i++){\n      if(b%2) arr[i]=1;\n      else    arr[i]=0;\n      b = b/2;\n   }\n   return(i);\n\n}\n```\n\n```\nint pp(int a,int b) {\n    int arr[20];\n    int i, tot = 1, ex, len;\n    ex = a;\n    len = tob(b,arr);\n    for(i=0; i<len; i++){\n       if(arr[i]==1)\n          tot = tot * ex;\n       ex = ex * ex;\n    }\n    return(tot);\n}\n```\n\nThe value returned by pp(3,4) is ______.",
+          "answer": "81",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Programming and Data Structures",
+          "topic": "C functions"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "Consider a graph $G = (V, E)$, where $V = \\{v_1, v_2, \\ldots, v_{100}\\}$, $E = \\{(v_i, v_j) \\mid 1 \\le i < j \\le 100\\}$, and weight of the edge $(v_i, v_j)$ is $|i - j|$. The weight of minimum spanning tree of $G$ is ______.",
+          "answer": "99",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Algorithms",
+          "topic": "Minimum spanning trees"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "Consider the following set of processes, assumed to have arrived at time 0. Consider the CPU scheduling algorithms Shortest Job First (SJF) and Round Robin (RR). For RR, assume that the processes are scheduled in the order $P_1, P_2, P_3, P_4$.\n\n$$\\begin{array}{|l|c|c|c|c|}\\hline \\text{Processes} & P_1 & P_2 & P_3 & P_4 \\\\ \\hline \\text{Burst time (in ms)} & 8 & 7 & 2 & 4 \\\\ \\hline \\end{array}$$\n\nIf the time quantum for RR is 4 ms, then the absolute value of the difference between the average turnaround times (in ms) of SJF and RR (round off to 2 decimal places) is ______.",
+          "answer": "5.25",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Operating Systems",
+          "topic": "CPU scheduling"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "Consider the following language.\n\n$$L = \\{x \\in \\{a, b\\}^* \\mid \\text{number of } a\\text{'s in } x \\text{ is divisible by 2 but not divisible by 3}\\}$$\n\nThe minimum number of states in a DFA that accepts $L$ is ______.",
+          "answer": "6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Computation",
+          "topic": "Finite automata"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "Graph $G$ is obtained by adding vertex $s$ to $K_{3,4}$ and making $s$ adjacent to every vertex of $K_{3,4}$. The minimum number of colours required to edge-colour $G$ is ______.",
+          "answer": "7",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Discrete Mathematics",
+          "topic": "Graph colouring"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "Consider a paging system that uses 1-level page table residing in main memory and a TLB for address translation. Each main memory access takes 100 ns and TLB lookup takes 20 ns. Each page transfer to/from the disk takes 5000 ns. Assume that the TLB hit ratio is 95%, page fault rate is 10%. Assume that for 20% of the total page faults, a dirty page has to be written back to disk before the required page is read in from disk. TLB update time is negligible. The average memory access time in ns (round off to 1 decimal places) is ______.",
+          "answer": "154.5,155.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Operating Systems",
+          "topic": "Paging and TLB"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "Consider a database implemented using B+ tree for file indexing and installed on a disk drive with block size of 4 KB. The size of search key is 12 bytes and the size of tree/disk pointer is 8 bytes. Assume that the database has one million records. Also assume that no node of the B+ tree and no records are present initially in main memory. Consider that each record fits into one disk block. The minimum number of disk accesses required to retrieve any record in the database is ______.",
+          "answer": "4",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Databases",
+          "topic": "B+ trees"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "Consider a TCP connection between a client and a server with the following specifications: the round trip time is 6 ms, the size of the receiver advertised window is 50 KB, slow-start threshold at the client is 32 KB, and the maximum segment size is 2 KB. The connection is established at time $t = 0$. Assume that there are no timeouts and errors during transmission. Then the size of the congestion window (in KB) at time $t + 60$ ms after all acknowledgements are processed is ______.",
+          "answer": "44",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Networks",
+          "topic": "TCP congestion control"
+        }
+      ]
+    }
+  ]
+}

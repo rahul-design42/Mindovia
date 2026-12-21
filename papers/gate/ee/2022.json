@@ -1,0 +1,974 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ee-2022",
+  "exam": "GATE",
+  "branch": "EE",
+  "year": 2022,
+  "set": null,
+  "title": "GATE 2022 Electrical Engineering",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2026.iitg.ac.in",
+    "file": "EE2022.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "As you grow older, an injury to your ______ may take longer to ______.",
+          "options": {
+            "A": "heel / heel",
+            "B": "heal / heel",
+            "C": "heal / heal",
+            "D": "heel / heal"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "In a 500 m race, P and Q have speeds in the ratio of $3 : 4$. Q starts the race when P has already covered 140 m.\n\nWhat is the distance between P and Q (in m) when P wins the race?",
+          "options": {
+            "A": "20",
+            "B": "40",
+            "C": "60",
+            "D": "140"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Speed and Distance"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Three bells P, Q, and R are rung periodically in a school. P is rung every 20 minutes; Q is rung every 30 minutes and R is rung every 50 minutes.\n\nIf all the three bells are rung at 12:00 PM, when will the three bells ring together again the next time?",
+          "options": {
+            "A": "5:00 PM",
+            "B": "5:30 PM",
+            "C": "6:00 PM",
+            "D": "6:30 PM"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "LCM"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Given below are two statements and four conclusions drawn based on the statements.\n\nStatement 1: Some bottles are cups.\nStatement 2: All cups are knives.\n\nConclusion I: Some bottles are knives.\nConclusion II: Some knives are cups.\nConclusion III: All cups are bottles.\nConclusion IV: All knives are cups.\n\nWhich one of the following options can be logically inferred?",
+          "options": {
+            "A": "Only conclusion I and conclusion II are correct",
+            "B": "Only conclusion II and conclusion III are correct",
+            "C": "Only conclusion II and conclusion IV are correct",
+            "D": "Only conclusion III and conclusion IV are correct"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Syllogism"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "The figure below shows the front and rear view of a disc, which is shaded with identical patterns. The disc is flipped once with respect to any one of the fixed axes 1-1, 2-2 or 3-3 chosen uniformly at random.\n\nWhat is the probability that the disc DOES NOT retain the same front and rear views after the flipping operation?",
+          "image": "ga-q5.png",
+          "options": {
+            "A": "0",
+            "B": "$\\frac{1}{3}$",
+            "C": "$\\frac{2}{3}$",
+            "D": "1"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Spatial Aptitude"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Altruism is the human concern for the wellbeing of others. Altruism has been shown to be motivated more by social bonding, familiarity and identification of belongingness to a group. The notion that altruism may be attributed to empathy or guilt has now been rejected.\n\nWhich one of the following is the CORRECT logical inference based on the information in the above passage?",
+          "options": {
+            "A": "Humans engage in altruism due to guilt but not empathy",
+            "B": "Humans engage in altruism due to empathy but not guilt",
+            "C": "Humans engage in altruism due to group identification but not empathy",
+            "D": "Humans engage in altruism due to empathy but not familiarity"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Inference"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "There are two identical dice with a single letter on each of the faces. The following six letters: Q, R, S, T, U, and V, one on each of the faces. Any of the six outcomes are equally likely.\n\nThe two dice are thrown once independently at random.\n\nWhat is the probability that the outcomes on the dice were composed only of any combination of the following possible outcomes: Q, U and V?",
+          "options": {
+            "A": "$\\frac{1}{4}$",
+            "B": "$\\frac{3}{4}$",
+            "C": "$\\frac{1}{6}$",
+            "D": "$\\frac{5}{36}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "The price of an item is 10% cheaper in an online store S compared to the price at another online store M. Store S charges ₹ 150 for delivery. There are no delivery charges for orders from the store M. A person bought the item from the store S and saved ₹ 100.\n\nWhat is the price of the item at the online store S (in ₹) if there are no other charges than what is described above?",
+          "options": {
+            "A": "2500",
+            "B": "2250",
+            "C": "1750",
+            "D": "1500"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Percentages"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "The letters P, Q, R, S, T and U are to be placed one per vertex on a regular convex hexagon, but not necessarily in the same order.\n\nConsider the following statements:\n\n• The line segment joining R and S is longer than the line segment joining P and Q.\n• The line segment joining R and S is perpendicular to the line segment joining P and Q.\n• The line segment joining R and U is parallel to the line segment joining T and Q.\n\nBased on the above statements, which one of the following options is CORRECT?",
+          "options": {
+            "A": "The line segment joining R and T is parallel to the line segment joining Q and S",
+            "B": "The line segment joining T and Q is parallel to the line joining P and U",
+            "C": "The line segment joining R and P is perpendicular to the line segment joining U and Q",
+            "D": "The line segment joining Q and S is perpendicular to the line segment joining R and P"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Geometry"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "An ant is at the bottom-left corner of a grid (point P) as shown above. It aims to move to the top-right corner of the grid. The ant moves only along the lines marked in the grid such that the current distance to the top-right corner strictly decreases.\n\nWhich one of the following is a part of a possible trajectory of the ant during the movement?",
+          "image": "ga-q10.png",
+          "optionImages": {
+            "A": "ga-q10-a.png",
+            "B": "ga-q10-b.png",
+            "C": "ga-q10-c.png",
+            "D": "ga-q10-d.png"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Spatial Aptitude"
+        }
+      ]
+    },
+    {
+      "title": "Electrical Engineering",
+      "questions": [
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "The transfer function of a real system, $H(s)$, is given as:\n\n$$H(s)=\\frac{As+B}{s^2+Cs+D},$$\n\nwhere $A,B,C$ and $D$ are positive constants. This system cannot operate as",
+          "options": {
+            "A": "low pass filter.",
+            "B": "high pass filter.",
+            "C": "band pass filter.",
+            "D": "an integrator."
+          },
+          "answer": "B",
+          "alsoAccepted": [
+            "D"
+          ],
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Signals and Systems",
+          "topic": "Filters",
+          "note": "The official key is \"B OR D\"."
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "For an ideal MOSFET biased in saturation, the magnitude of the small signal current gain for a common drain amplifier is",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "100",
+            "D": "infinite"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "MOSFET Amplifiers"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "The most commonly used relay, for the protection of an alternator against loss of excitation, is",
+          "options": {
+            "A": "offset Mho relay.",
+            "B": "over current relay.",
+            "C": "differential relay.",
+            "D": "Buchholz relay."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Systems",
+          "topic": "Protection"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "The geometric mean radius of a conductor, having four equal strands with each strand of radius ‘$r$’, as shown in the figure below, is",
+          "image": "q14.png",
+          "options": {
+            "A": "$4\\ r$",
+            "B": "$1.414\\ r$",
+            "C": "$2\\ r$",
+            "D": "$1.723\\ r$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Systems",
+          "topic": "Transmission Line Parameters"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "The valid positive, negative and zero sequence impedances (in p.u.), respectively, for a 220 kV, fully transposed three-phase transmission line, from the given choices are",
+          "options": {
+            "A": "1.1, 0.15 and 0.08",
+            "B": "0.15, 0.15 and 0.35",
+            "C": "0.2, 0.2 and 0.2",
+            "D": "0.1, 0.3 and 0.1"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Systems",
+          "topic": "Sequence Impedances"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "The steady state output ($V_{out}$), of the circuit shown below, will",
+          "image": "q16.png",
+          "options": {
+            "A": "saturate to $+\\mathrm{V_{DD}}$",
+            "B": "saturate to $-\\mathrm{V_{EE}}$",
+            "C": "become equal to 0.1 V",
+            "D": "become equal to –0.1 V"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "The Bode magnitude plot of a first order stable system is constant with frequency. The asymptotic value of the high frequency phase, for the system, is $-180^\\circ$. This system has",
+          "image": "q17.png",
+          "options": {
+            "A": "one LHP pole and one RHP zero at the same frequency.",
+            "B": "one LHP pole and one LHP zero at the same frequency.",
+            "C": "two LHP poles and one RHP zero.",
+            "D": "two RHP poles and one LHP zero."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Bode Plot"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "A balanced Wheatstone bridge $ABCD$ has the following arm resistances:\n\n$R_{AB}=1\\ k\\Omega\\pm2.1\\%$; $R_{BC}=100\\ \\Omega\\pm0.5\\%$; $R_{CD}$ is an unknown resistance; $R_{DA}=300\\ \\Omega\\pm0.4\\%$. The value of $R_{CD}$ and its accuracy is",
+          "options": {
+            "A": "$30\\ \\Omega\\pm3\\ \\Omega$",
+            "B": "$30\\ \\Omega\\pm0.9\\ \\Omega$",
+            "C": "$3000\\ \\Omega\\pm90\\ \\Omega$",
+            "D": "$3000\\ \\Omega\\pm3\\ \\Omega$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Bridges"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "The open loop transfer function of a unity gain negative feedback system is given by $G(s)=\\frac{k}{s^2+4s-5}$. The range of $k$ for which the system is stable, is",
+          "options": {
+            "A": "$k>3$",
+            "B": "$k<3$",
+            "C": "$k>5$",
+            "D": "$k<5$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Stability"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a 3 x 3 matrix $A$ whose $(i,j)$-th element, $a_{i,j}=(i-j)^3$. Then the matrix $A$ will be",
+          "options": {
+            "A": "symmetric.",
+            "B": "skew-symmetric.",
+            "C": "unitary.",
+            "D": "null."
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrices"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown below, a three-phase star-connected unbalanced load is connected to a balanced three-phase supply of $100\\sqrt{3}\\ V$ with phase sequence $ABC$. The star connected load has $Z_A=10\\ \\Omega$ and $Z_B=20\\angle60^\\circ\\ \\Omega$. The value of $Z_C$ in Ω, for which the voltage difference across the nodes $n$ and $n'$ is zero, is",
+          "image": "q21.png",
+          "options": {
+            "A": "$20\\angle-30^\\circ$",
+            "B": "$20\\angle30^\\circ$",
+            "C": "$20\\angle-60^\\circ$",
+            "D": "$20\\angle60^\\circ$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "Three-Phase Circuits"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "A charger supplies 100 W at 20 V for charging the battery of a laptop. The power devices, used in the converter inside the charger, operate at a switching frequency of 200 kHz. Which power device is best suited for this purpose?",
+          "options": {
+            "A": "IGBT",
+            "B": "Thyristor",
+            "C": "MOSFET",
+            "D": "BJT"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Electronics",
+          "topic": "Power Devices"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "A long conducting cylinder having a radius ‘b’ is placed along the z axis. The current density is $\\mathbf{J}=\\mathrm{J_a\\,r^3}\\,\\hat{\\mathrm{z}}$ for the region r < b where r is the distance in the radial direction. The magnetic field intensity ($\\mathbf{H}$) for the region inside the conductor (i.e. for r < b) is",
+          "options": {
+            "A": "$\\mathrm{\\frac{J_a}{4}\\,r^4}$",
+            "B": "$\\mathrm{\\frac{J_a}{3}\\,r^3}$",
+            "C": "$\\mathrm{\\frac{J_a}{5}\\,r^4}$",
+            "D": "$\\mathrm{J_a\\,r^3}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetic Fields",
+          "topic": "Ampere's Law"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "The type of single-phase induction motor, expected to have the maximum power factor during steady state running condition, is",
+          "options": {
+            "A": "split phase (resistance start).",
+            "B": "shaded pole.",
+            "C": "capacitor start.",
+            "D": "capacitor start, capacitor run."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical Machines",
+          "topic": "Single-Phase Induction Motor"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "For the circuit shown below with ideal diodes, the output will be",
+          "image": "q25.png",
+          "options": {
+            "A": "$V_{out}=V_{in}$ for $V_{in}>0$",
+            "B": "$V_{out}=V_{in}$ for $V_{in}<0$",
+            "C": "$V_{out}=-V_{in}$ for $V_{in}>0$",
+            "D": "$V_{out}=-V_{in}$ for $V_{in}<0$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Diode Circuits"
+        },
+        {
+          "number": 26,
+          "type": "NUMERIC",
+          "text": "A MOD 2 and a MOD 5 up-counter when cascaded together results in a MOD ______ counter. (in integer)",
+          "answer": "10",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Counters"
+        },
+        {
+          "number": 27,
+          "type": "NUMERIC",
+          "text": "An inductor having a $Q$-factor of 60 is connected in series with a capacitor having a $Q$-factor of 240. The overall $Q$-factor of the circuit is ______. (round off to nearest integer)",
+          "answer": "48",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Quality Factor"
+        },
+        {
+          "number": 28,
+          "type": "NUMERIC",
+          "text": "The network shown below has a resonant frequency of 150 kHz and a bandwidth of 600 Hz. The $Q$-factor of the network is ______. (round off to nearest integer)",
+          "image": "q28.png",
+          "answer": "250",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Resonance"
+        },
+        {
+          "number": 29,
+          "type": "NUMERIC",
+          "text": "The maximum clock frequency in MHz of a 4-stage ripple counter, utilizing flip-flops, with each flip-flop having a propagation delay of 20 ns, is ______. (round off to one decimal place)",
+          "answer": "12.3,12.7",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Counters"
+        },
+        {
+          "number": 30,
+          "type": "NUMERIC",
+          "text": "If only 5% of the supplied power to a cable reaches the output terminal, the power loss in the cable, in decibels, is ______. (round off to nearest integer)",
+          "answer": "13",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Cables"
+        },
+        {
+          "number": 31,
+          "type": "NUMERIC",
+          "text": "In the circuit shown below, the switch $S$ is closed at $t=0$. The magnitude of the steady state voltage, in volts, across the 6 Ω resistor is ______. (round off to two decimal places).",
+          "image": "q31.png",
+          "answer": "4.95,5.05",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Steady State Analysis"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "A single-phase full-bridge diode rectifier feeds a resistive load of 50 Ω from a 200 V, 50 Hz single phase AC supply. If the diodes are ideal, then the active power, in watts, drawn by the load is ______. (round off to nearest integer).",
+          "answer": "795,805",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Diode Rectifiers"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "The voltage at the input of an AC-DC rectifier is given by $v(t)=230\\sqrt{2}\\sin\\omega t$ where $\\omega=2\\pi\\times50$ rad/s. The input current drawn by the rectifier is given by\n\n$i(t)=10\\sin\\left(\\omega t-\\frac{\\pi}{3}\\right)+4\\sin\\left(3\\omega t-\\frac{\\pi}{6}\\right)+3\\sin\\left(5\\omega t-\\frac{\\pi}{3}\\right).$\n\nThe input power factor, (rounded off to two decimal places), is, ______ lag.",
+          "answer": "0.43,0.47",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Power Factor"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "Two balanced three-phase loads, as shown in the figure, are connected to a $100\\sqrt{3}$ V, three-phase, 50 Hz main supply. Given $Z_1=(18+j24)\\ \\Omega$ and $Z_2=(6+j8)\\ \\Omega$. The ammeter reading, in amperes, is ______. (round off to nearest integer)",
+          "image": "q34.png",
+          "answer": "20",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Three-Phase Circuits"
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "The frequencies of the stator and rotor currents flowing in a three-phase 8-pole induction motor are 40 Hz and 1 Hz, respectively. The motor speed, in rpm, is ______. (round off to nearest integer)",
+          "answer": "580,590",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Induction Motor"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "The output impedance of a non-ideal operational amplifier is denoted by $\\mathrm{Z_{out}}$. The variation in the magnitude of $\\mathrm{Z_{out}}$ with increasing frequency, f, in the circuit shown below, is best represented by",
+          "image": "q36.png",
+          "optionImages": {
+            "A": "q36-a.png",
+            "B": "q36-b.png",
+            "C": "q36-c.png",
+            "D": "q36-d.png"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "An LTI system is shown in the figure where\n\n$$G(s)=\\frac{100}{s^2+0.1s+10}.$$\n\nThe steady state output of the system, to the input $r(t)$, is given as $y(t)=a+b\\sin(10t+\\theta)$. The values of ‘$a$’ and ‘$b$’ will be",
+          "image": "q37.png",
+          "options": {
+            "A": "$a=1,b=10$",
+            "B": "$a=10,b=1$",
+            "C": "$a=1,b=100$",
+            "D": "$a=100,b=1$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Frequency Response"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "The open loop transfer function of a unity gain negative feedback system is given as\n\n$$G(s)=\\frac{1}{s(s+1)}.$$\n\nThe Nyquist contour in the $s$-plane encloses the entire right half plane and a small neighbourhood around the origin in the left half plane, as shown in the figure below. The number of encirclements of the point $(-1+j0)$ by the Nyquist plot of $G(s)$, corresponding to the Nyquist contour, is denoted as $N$. Then $N$ equals to",
+          "image": "q38.png",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "2",
+            "D": "3"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Nyquist Plot"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "The damping ratio and undamped natural frequency of a closed loop system as shown in the figure, are denoted as $\\zeta$ and $\\omega_n$, respectively. The values of $\\zeta$ and $\\omega_n$ are",
+          "image": "q39.png",
+          "options": {
+            "A": "$\\zeta=0.5$ and $\\omega_n=10$ rad/s",
+            "B": "$\\zeta=0.1$ and $\\omega_n=10$ rad/s",
+            "C": "$\\zeta=0.707$ and $\\omega_n=10$ rad/s",
+            "D": "$\\zeta=0.707$ and $\\omega_n=100$ rad/s"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Time Response"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "$e^A$ denotes the exponential of a square matrix A. Suppose $\\lambda$ is an eigenvalue and $v$ is the corresponding eigen-vector of matrix A.\n\nConsider the following two statements:\n\nStatement 1: $e^\\lambda$ is an eigenvalue of $e^A$.\nStatement 2: $v$ is an eigen-vector of $e^A$.\n\nWhich one of the following options is correct?",
+          "options": {
+            "A": "Statement 1 is true and statement 2 is false.",
+            "B": "Statement 1 is false and statement 2 is true.",
+            "C": "Both the statements are correct.",
+            "D": "Both the statements are false."
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $f(x)=\\int_0^x e^t(t-1)(t-2)dt$. Then $f(x)$ decreases in the interval",
+          "options": {
+            "A": "$x\\in(1,2)$",
+            "B": "$x\\in(2,3)$",
+            "C": "$x\\in(0,1)$",
+            "D": "$x\\in(0.5,1)$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Calculus"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a matrix $A=\\begin{bmatrix}1 & 0 & 0 \\\\ 0 & 4 & -2 \\\\ 0 & 1 & 1\\end{bmatrix}$.\n\nThe matrix $A$ satisfies the equation $6A^{-1}=A^2+cA+dI$, where $c$ and $d$ are scalars and $I$ is the identity matrix.\n\nThen $(c+d)$ is equal to",
+          "options": {
+            "A": "5",
+            "B": "17",
+            "C": "$-6$",
+            "D": "11"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Cayley-Hamilton Theorem"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "The fuel cost functions in rupees/hour for two 600 MW thermal power plants are given by\n\nPlant 1: $C_1=350+6P_1+0.004P_1^2$\nPlant 2: $C_2=450+aP_2+0.003P_2^2$\n\nwhere $P_1$ and $P_2$ are power generated by plant 1 and plant 2, respectively, in MW and $a$ is constant. The incremental cost of power ($\\lambda$) is 8 rupees per MWh. The two thermal power plants together meet a total power demand of 550 MW. The optimal generation of plant 1 and plant 2 in MW, respectively, are",
+          "options": {
+            "A": "200, 350",
+            "B": "250, 300",
+            "C": "325, 225",
+            "D": "350, 200"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Systems",
+          "topic": "Economic Dispatch"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "The current gain ($\\mathrm{I_{out}/I_{in}}$) in the circuit with an ideal current amplifier given below is",
+          "image": "q44.png",
+          "options": {
+            "A": "$\\frac{C_f}{C_c}$",
+            "B": "$\\frac{-C_f}{C_c}$",
+            "C": "$\\frac{C_c}{C_f}$",
+            "D": "$\\frac{-C_c}{C_f}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "If the magnetic field intensity ($\\mathbf{H}$) in a conducting region is given by the expression, $\\mathbf{H}=x^2\\,\\hat{\\mathrm{\\imath}}+x^2y^2\\,\\hat{\\mathrm{\\jmath}}+x^2y^2z^2\\,\\hat{\\mathrm{k}}$ A/m. The magnitude of the current density, in A/m$^2$, at $x=1$ m, $y=2$ m, and $z=1$ m, is",
+          "options": {
+            "A": "8",
+            "B": "12",
+            "C": "16",
+            "D": "20"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetic Fields",
+          "topic": "Current Density"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "Let a causal LTI system be governed by the following differential equation $y(t)+\\frac{1}{4}\\frac{dy}{dt}=2x(t)$, where $x(t)$ and $y(t)$ are the input and output respectively. Its impulse response is",
+          "options": {
+            "A": "$2e^{-\\frac{1}{4}t}u(t)$",
+            "B": "$2e^{-4t}u(t)$",
+            "C": "$8e^{-\\frac{1}{4}t}u(t)$",
+            "D": "$8e^{-4t}u(t)$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "Impulse Response"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "Let an input $x(t)=2\\sin(10\\pi t)+5\\cos(15\\pi t)+7\\sin(42\\pi t)+4\\cos(45\\pi t)$ is passed through an LTI system having an impulse response,\n\n$$h(t)=2\\left(\\frac{\\sin(10\\pi t)}{\\pi t}\\right)\\cos(40\\pi t).$$\n\nThe output of the system is",
+          "options": {
+            "A": "$2\\sin(10\\pi t)+5\\cos(15\\pi t)$",
+            "B": "$5\\cos(15\\pi t)+7\\sin(42\\pi t)$",
+            "C": "$7\\sin(42\\pi t)+4\\cos(45\\pi t)$",
+            "D": "$2\\sin(10\\pi t)+4\\cos(45\\pi t)$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "Filtering"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the system as shown below\n\nwhere $y(t)=x(e^t)$. The system is",
+          "image": "q48.png",
+          "options": {
+            "A": "linear and causal.",
+            "B": "linear and non-causal.",
+            "C": "non-linear and causal.",
+            "D": "non-linear and non-causal."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "System Properties"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "The discrete time Fourier series representation of a signal $x[n]$ with period $N$ is written as $x[n]=\\sum_{k=0}^{N-1}a_ke^{j(2kn\\pi/N)}$. A discrete time periodic signal with period $N=3$, has the non-zero Fourier series coefficients: $a_{-3}=2$ and $a_4=1$. The signal is",
+          "options": {
+            "A": "$2+2e^{-\\left(j\\frac{2\\pi}{6}n\\right)}\\cos\\left(\\frac{2\\pi}{6}n\\right)$",
+            "B": "$1+2e^{\\left(j\\frac{2\\pi}{6}n\\right)}\\cos\\left(\\frac{2\\pi}{6}n\\right)$",
+            "C": "$1+2e^{\\left(j\\frac{2\\pi}{3}n\\right)}\\cos\\left(\\frac{2\\pi}{6}n\\right)$",
+            "D": "$2+2e^{\\left(j\\frac{2\\pi}{6}n\\right)}\\cos\\left(\\frac{2\\pi}{6}n\\right)$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "Fourier Series"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "Let, $f(x,y,z)=4x^2+7xy+3xz^2$. The direction in which the function $f(x,y,z)$ increases most rapidly at point $P=(1,0,2)$ is",
+          "options": {
+            "A": "$20\\hat{\\imath}+7\\hat{\\jmath}$",
+            "B": "$20\\hat{\\imath}+7\\hat{\\jmath}+12\\hat{k}$",
+            "C": "$20\\hat{\\imath}+12\\hat{k}$",
+            "D": "$20\\hat{\\imath}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Gradient"
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $R$ be a region in the first quadrant of the $xy$ plane enclosed by a closed curve $C$ considered in counter-clockwise direction. Which of the following expressions does not represent the area of the region $R$?",
+          "image": "q51.png",
+          "options": {
+            "A": "$\\iint\\limits_R dxdy$",
+            "B": "$\\oint_C xdy$",
+            "C": "$\\oint_C ydx$",
+            "D": "$\\frac{1}{2}\\oint_C(xdy-ydx)$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Green's Theorem"
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $\\vec{E}(x,y,z)=2x^2\\hat{\\imath}+5y\\hat{\\jmath}+3z\\hat{k}$. The value of $\\iiint_V(\\vec{\\nabla}\\cdot\\vec{E})dV$, where $V$ is the volume enclosed by the unit cube defined by $0\\le x\\le1$, $0\\le y\\le1$, and $0\\le z\\le1$, is",
+          "options": {
+            "A": "3",
+            "B": "8",
+            "C": "10",
+            "D": "5"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Divergence Theorem"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "As shown in the figure below, two concentric conducting spherical shells, centered at $\\mathrm{r=0}$ and having radii $\\mathrm{r=c}$ and $\\mathrm{r=d}$ are maintained at potentials such that the potential $\\mathrm{V(r)}$ at $\\mathrm{r=c}$ is $\\mathrm{V_1}$ and $\\mathrm{V(r)}$ at $\\mathrm{r=d}$ is $\\mathrm{V_2}$. Assume that $\\mathrm{V(r)}$ depends only on r, where r is the radial distance. The expression for $\\mathrm{V(r)}$ in the region between $\\mathrm{r=c}$ and $\\mathrm{r=d}$ is",
+          "image": "q53.png",
+          "options": {
+            "A": "$\\mathrm{V(r)=\\frac{c\\,d\\,(V_2-V_1)}{(d-c)\\,r}-\\frac{V_1\\,c+V_2\\,d-2\\,V_1\\,d}{d-c}}$",
+            "B": "$\\mathrm{V(r)=\\frac{c\\,d\\,(V_1-V_2)}{(d-c)\\,r}+\\frac{V_2\\,d-V_1\\,c}{d-c}}$",
+            "C": "$\\mathrm{V(r)=\\frac{c\\,d\\,(V_1-V_2)}{(d-c)\\,r}-\\frac{V_1\\,c-V_2\\,c}{d-c}}$",
+            "D": "$\\mathrm{V(r)=\\frac{c\\,d\\,(V_2-V_1)}{(d-c)\\,r}-\\frac{V_2\\,c-V_1\\,c}{d-c}}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetic Fields",
+          "topic": "Laplace's Equation"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "Let the probability density function of a random variable $x$ be given as\n\n$$f(x)=ae^{-2|x|}$$\n\nThe value of ‘$a$’ is ______.",
+          "answer": "0.99,1.01",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability Density Function"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "In the circuit shown below, the magnitude of the voltage $\\mathrm{V_1}$ in volts, across the $8\\ k\\Omega$ resistor is ______. (round off to nearest integer)",
+          "image": "q55.png",
+          "answer": "98,102",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Dependent Sources"
+        },
+        {
+          "number": 56,
+          "type": "NUMERIC",
+          "text": "Two generating units rated for 250 MW and 400 MW have governor speed regulations of 6% and 6.4%, respectively, from no load to full load. Both the generating units are operating in parallel to share a load of 500 MW. Assuming free governor action, the load shared in MW, by the 250 MW generating unit is ______. (round off to nearest integer)",
+          "answer": "188,192",
+          "alsoAccepted": [
+            "198,202"
+          ],
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Load Sharing",
+          "note": "The official key is \"188 to 192 OR 198 to 202\"."
+        },
+        {
+          "number": 57,
+          "type": "NUMERIC",
+          "text": "A 20 MVA, 11.2 kV, 4-pole, 50 Hz alternator has an inertia constant of 15 MJ/MVA. If the input and output powers of the alternator are 15 MW and 10 MW, respectively, the angular acceleration in mechanical degree/s$^2$ is ______. (round off to nearest integer)",
+          "answer": "74,76",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Swing Equation"
+        },
+        {
+          "number": 58,
+          "type": "NUMERIC",
+          "text": "Consider an ideal full-bridge single-phase DC-AC inverter with a DC bus voltage magnitude of 1000 V. The inverter output voltage $v(t)$ shown below, is obtained when diagonal switches of the inverter are switched with 50 % duty cycle. The inverter feeds a load with a sinusoidal current given by, $i(t)=10\\sin(\\omega t-\\frac{\\pi}{3})$ A, where $\\omega=\\frac{2\\pi}{T}$. The active power, in watts, delivered to the load is ______. (round off to nearest integer)",
+          "image": "q58.png",
+          "answer": "3170,3190",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Inverters"
+        },
+        {
+          "number": 59,
+          "type": "NUMERIC",
+          "text": "For the ideal AC-DC rectifier circuit shown in the figure below, the load current magnitude is $I_{dc}$ = 15 A and is ripple free. The thyristors are fired with a delay angle of $45^\\circ$. The amplitude of the fundamental component of the source current, in amperes, is ______. (round off to two decimal places)",
+          "image": "q59.png",
+          "answer": "17.3,18",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Controlled Rectifiers"
+        },
+        {
+          "number": 60,
+          "type": "NUMERIC",
+          "text": "A 3-phase grid-connected voltage source converter with DC link voltage of 1000 V is switched using sinusoidal Pulse Width Modulation (PWM) technique. If the grid phase current is 10 A and the 3-phase complex power supplied by the converter is given by $(-4000-j3000)$ VA, then the modulation index used in sinusoidal PWM is ______. (round off to two decimal places)",
+          "answer": "0.46,0.48",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Pulse Width Modulation"
+        },
+        {
+          "number": 61,
+          "type": "NUMERIC",
+          "text": "The steady state current flowing through the inductor of a DC-DC buck boost converter is given in the figure below. If the peak-to-peak ripple in the output voltage of the converter is 1 V, then the value of the output capacitor, in µF, is ______. (round off to nearest integer)",
+          "image": "q61.png",
+          "answer": "165,171",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Buck-Boost Converter"
+        },
+        {
+          "number": 62,
+          "type": "NUMERIC",
+          "text": "A 280 V, separately excited DC motor with armature resistance of 1 Ω and constant field excitation drives a load. The load torque is proportional to the speed. The motor draws a current of 30 A when running at a speed of 1000 rpm. Neglect frictional losses in the motor. The speed, in rpm, at which the motor will run, if an additional resistance of value 10 Ω is connected in series with the armature, is ______. (round off to nearest integer)",
+          "answer": "480,485",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "DC Machines"
+        },
+        {
+          "number": 63,
+          "type": "NUMERIC",
+          "text": "A 4-pole induction motor with inertia of 0.1 kg-m$^2$ drives a constant load torque of 2 Nm. The speed of the motor is increased linearly from 1000 rpm to 1500 rpm in 4 seconds as shown in the figure below. Neglect losses in the motor. The energy, in joules, consumed by the motor during the speed change is ______. (round off to nearest integer)",
+          "image": "q63.png",
+          "answer": "675,700",
+          "alsoAccepted": [
+            "1725,1740"
+          ],
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Motor Dynamics",
+          "note": "The official key is \"675 to 700 OR 1725 to 1740\"."
+        },
+        {
+          "number": 64,
+          "type": "NUMERIC",
+          "text": "A star-connected 3-phase, 400 V, 50 kVA, 50 Hz synchronous motor has a synchronous reactance of 1 ohm per phase with negligible armature resistance. The shaft load on the motor is 10 kW while the power factor is 0.8 leading. The loss in the motor is 2 kW. The magnitude of the per phase excitation emf of the motor, in volts, is ______. (round off to nearest integer).",
+          "answer": "240,248",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Synchronous Machines"
+        },
+        {
+          "number": 65,
+          "type": "NUMERIC",
+          "text": "A 3-phase, 415 V, 4-pole, 50 Hz induction motor draws 5 times the rated current at rated voltage at starting. It is required to bring down the starting current from the supply to 2 times of the rated current using a 3-phase autotransformer. If the magnetizing impedance of the induction motor and no load current of the autotransformer is neglected, then the transformation ratio of the autotransformer is given by ______. (round off to two decimal places).",
+          "answer": "0.61,0.65",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Induction Motor Starting"
+        }
+      ]
+    }
+  ]
+}

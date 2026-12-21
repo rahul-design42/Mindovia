@@ -1,0 +1,934 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-me-2019-set-1",
+  "exam": "GATE",
+  "branch": "ME",
+  "year": 2019,
+  "set": 1,
+  "title": "GATE 2019 Mechanical Engineering, Set 1",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2026.iitg.ac.in",
+    "file": "ME1-2019.pdf",
+    "answerKey": "official"
+  },
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "John Thomas, an ______ writer, passed away in 2018.",
+          "options": {
+            "A": "imminent",
+            "B": "prominent",
+            "C": "eminent",
+            "D": "dominant"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "______ I permitted him to leave, I wouldn’t have had any problem with him being absent, ______ I?",
+          "options": {
+            "A": "Had, wouldn’t",
+            "B": "Have, would",
+            "C": "Had, would",
+            "D": "Have, wouldn’t"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Conditionals"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "A worker noticed that the hour hand on the factory clock had moved by 225 degrees during her stay at the factory. For how long did she stay in the factory?",
+          "options": {
+            "A": "3.75 hours",
+            "B": "4 hours and 15 mins",
+            "C": "8.5 hours",
+            "D": "7.5 hours"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Clocks"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "The sum and product of two integers are 26 and 165 respectively. The difference between these two integers is ______.",
+          "options": {
+            "A": "2",
+            "B": "3",
+            "C": "4",
+            "D": "6"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Algebra"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "The minister avoided any mention of the issue of women’s reservation in the private sector. He was accused of ______ the issue.",
+          "options": {
+            "A": "collaring",
+            "B": "skirting",
+            "C": "tying",
+            "D": "belting"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Under a certain legal system, prisoners are allowed to make one statement. If their statement turns out to be true then they are hanged. If the statement turns out to be false then they are shot. One prisoner made a statement and the judge had no option but to set him free. Which one of the following could be that statement?",
+          "options": {
+            "A": "I did not commit the crime",
+            "B": "I committed the crime",
+            "C": "I will be shot",
+            "D": "You committed the crime"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical Reasoning"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "A person divided an amount of Rs. 100,000 into two parts and invested in two different schemes. In one he got 10% profit and in the other he got 12%. If the profit percentages are interchanged with these investments he would have got Rs.120 less. Find the ratio between his investments in the two schemes.",
+          "options": {
+            "A": "9 : 16",
+            "B": "11 : 14",
+            "C": "37 : 63",
+            "D": "47 : 53"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Profit and Loss"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Congo was named by Europeans. Congo’s dictator Mobuto later changed the name of the country and the river to Zaire with the objective of Africanising names of persons and spaces. However, the name Zaire was a Portuguese alteration of Nzadi o Nzere, a local African term meaning ‘River that swallows Rivers’. Zaire was the Portuguese name for the Congo river in the 16th and 17th centuries.\n\nWhich one of the following statements can be inferred from the paragraph above?",
+          "options": {
+            "A": "Mobuto was not entirely successful in Africanising the name of his country",
+            "B": "The term Nzadi o Nzere was of Portuguese origin",
+            "C": "Mobuto’s desire to Africanise names was prevented by the Portuguese",
+            "D": "As a dictator Mobuto ordered the Portuguese to alter the name of the river to Zaire"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "A firm hires employees at five different skill levels P, Q, R, S, T. The shares of employment at these skill levels of total employment in 2010 is given in the pie chart as shown. There were a total of 600 employees in 2010 and the total employment increased by 15% from 2010 to 2016. The total employment at skill levels P, Q and R remained unchanged during this period. If the employment at skill level S increased by 40% from 2010 to 2016, how many employees were there at skill level T in 2016?",
+          "image": "ga-q9.png",
+          "options": {
+            "A": "30",
+            "B": "35",
+            "C": "60",
+            "D": "72"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Data Interpretation"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "M and N had four children P, Q, R and S. Of them, only P and R were married. They had children X and Y respectively. If Y is a legitimate child of W, which one of the following statements is necessarily FALSE?",
+          "options": {
+            "A": "M is the grandmother of Y",
+            "B": "R is the father of Y",
+            "C": "W is the wife of R",
+            "D": "W is the wife of P"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Blood Relations"
+        }
+      ]
+    },
+    {
+      "title": "Mechanical Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the matrix\n\n$$\\text{P} = \\begin{bmatrix} 1 & 1 & 0 \\\\ 0 & 1 & 1 \\\\ 0 & 0 & 1 \\end{bmatrix}$$\n\nThe number of distinct eigenvalues of P is",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "2",
+            "D": "3"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "A parabola $x = y^2$ with $0 \\le x \\le 1$ is shown in the figure. The volume of the solid of rotation obtained by rotating the shaded area by 360° around the $x$-axis is",
+          "image": "q2.png",
+          "options": {
+            "A": "$\\frac{\\pi}{4}$",
+            "B": "$\\frac{\\pi}{2}$",
+            "C": "$\\pi$",
+            "D": "$2\\pi$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Volume of Revolution"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "For the equation $\\frac{\\text{d}y}{\\text{d}x} + 7x^2y = 0$, if $y(0) = 3/7$, then the value of $y(1)$ is",
+          "options": {
+            "A": "$\\frac{7}{3}e^{-7/3}$",
+            "B": "$\\frac{7}{3}e^{-3/7}$",
+            "C": "$\\frac{3}{7}e^{-7/3}$",
+            "D": "$\\frac{3}{7}e^{-3/7}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "The lengths of a large stock of titanium rods follow a normal distribution with a mean ($\\mu$) of 440 mm and a standard deviation ($\\sigma$) of 1 mm. What is the percentage of rods whose lengths lie between 438 mm and 441 mm?",
+          "options": {
+            "A": "81.85%",
+            "B": "68.4%",
+            "C": "99.75%",
+            "D": "86.64%"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Normal Distribution"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "A flat-faced follower is driven using a circular eccentric cam rotating at a constant angular velocity $\\omega$. At time $t = 0$, the vertical position of the follower is $y(0) = 0$, and the system is in the configuration shown below.\n\nThe vertical position of the follower face, $y(t)$ is given by",
+          "image": "q5.png",
+          "options": {
+            "A": "$e \\sin \\omega t$",
+            "B": "$e(1 + \\cos 2\\omega t)$",
+            "C": "$e(1 - \\cos \\omega t)$",
+            "D": "$e \\sin 2\\omega t$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Cams"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "The natural frequencies corresponding to the spring-mass systems I and II are $\\omega_{I}$ and $\\omega_{II}$, respectively. The ratio $\\frac{\\omega_{I}}{\\omega_{II}}$ is",
+          "image": "q6.png",
+          "options": {
+            "A": "$\\frac{1}{4}$",
+            "B": "$\\frac{1}{2}$",
+            "C": "2",
+            "D": "4"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Natural Frequency"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "A spur gear with 20° full depth teeth is transmitting 20 kW at 200 rad/s. The pitch circle diameter of the gear is 100 mm. The magnitude of the force applied on the gear in the radial direction is",
+          "options": {
+            "A": "0.36 kN",
+            "B": "0.73 kN",
+            "C": "1.39 kN",
+            "D": "2.78 kN"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Machine Design",
+          "topic": "Spur Gears"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "During a non-flow thermodynamic process (1-2) executed by a perfect gas, the heat interaction is equal to the work interaction ($\\text{Q}_{1\\text{-}2} = \\text{W}_{1\\text{-}2}$) when the process is",
+          "options": {
+            "A": "Isentropic",
+            "B": "Polytropic",
+            "C": "Isothermal",
+            "D": "Adiabatic"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "First Law of Thermodynamics"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "For a hydrodynamically and thermally fully developed laminar flow through a circular pipe of constant cross-section, the Nusselt number at constant wall heat flux ($\\text{Nu}_{\\text{q}}$) and that at constant wall temperature ($\\text{Nu}_{\\text{T}}$) are related as",
+          "options": {
+            "A": "$\\text{Nu}_{\\text{q}} > \\text{Nu}_{\\text{T}}$",
+            "B": "$\\text{Nu}_{\\text{q}} < \\text{Nu}_{\\text{T}}$",
+            "C": "$\\text{Nu}_{\\text{q}} = \\text{Nu}_{\\text{T}}$",
+            "D": "$\\text{Nu}_{\\text{q}} = \\left(\\text{Nu}_{\\text{T}}\\right)^2$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Heat Transfer",
+          "topic": "Nusselt Number"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "As per common design practice, the three types of hydraulic turbines, in descending order of flow rate, are",
+          "options": {
+            "A": "Kaplan, Francis, Pelton",
+            "B": "Pelton, Francis, Kaplan",
+            "C": "Francis, Kaplan, Pelton",
+            "D": "Pelton, Kaplan, Francis"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Hydraulic Turbines"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "A slender rod of length $L$, diameter $d$ ($L >> d$) and thermal conductivity $k_1$ is joined with another rod of identical dimensions, but of thermal conductivity $k_2$, to form a composite cylindrical rod of length $2L$. The heat transfer in radial direction and contact resistance are negligible. The effective thermal conductivity of the composite rod is",
+          "options": {
+            "A": "$k_1 + k_2$",
+            "B": "$\\sqrt{k_1 k_2}$",
+            "C": "$\\frac{k_1 k_2}{k_1 + k_2}$",
+            "D": "$\\frac{2 k_1 k_2}{k_1 + k_2}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Heat Transfer",
+          "topic": "Conduction"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider an ideal vapor compression refrigeration cycle. If the throttling process is replaced by an isentropic expansion process, keeping all the other processes unchanged, which one of the following statements is true for the modified cycle?",
+          "options": {
+            "A": "Coefficient of performance is higher than that of the original cycle.",
+            "B": "Coefficient of performance is lower than that of the original cycle.",
+            "C": "Coefficient of performance is the same as that of the original cycle.",
+            "D": "Refrigerating effect is lower than that of the original cycle."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Refrigeration"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "In a casting process, a vertical channel through which molten metal flows downward from pouring basin to runner for reaching the mold cavity is called",
+          "options": {
+            "A": "blister",
+            "B": "sprue",
+            "C": "riser",
+            "D": "pin hole"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following welding methods provides the highest heat flux ($\\text{W/mm}^2$)?",
+          "options": {
+            "A": "Oxy-acetylene gas welding",
+            "B": "Tungsten inert gas welding",
+            "C": "Plasma arc welding",
+            "D": "Laser beam welding"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Welding"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "The length, width and thickness of a steel sample are 400 mm, 40 mm and 20 mm, respectively. Its thickness needs to be uniformly reduced by 2 mm in a single pass by using horizontal slab milling. The milling cutter (diameter: 100 mm, width: 50 mm) has 20 teeth and rotates at 1200 rpm. The feed per tooth is 0.05 mm. The feed direction is along the length of the sample. If the over-travel distance is the same as the approach distance, the approach distance and time taken to complete the required machining task are",
+          "options": {
+            "A": "14 mm, 18.4 s",
+            "B": "21 mm, 28.9 s",
+            "C": "21 mm, 39.4 s",
+            "D": "14 mm, 21.4 s"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Milling"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "The position vector $\\overrightarrow{\\text{OP}}$ of point P (20, 10) is rotated anti-clockwise in X-Y plane by an angle $\\theta = 30°$ such that point P occupies position Q, as shown in the figure. The coordinates $(x, y)$ of Q are",
+          "image": "q16.png",
+          "options": {
+            "A": "(13.40, 22.32)",
+            "B": "(22.32, 8.26)",
+            "C": "(12.32, 18.66)",
+            "D": "(18.66, 12.32)"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Rotation of Vectors"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "The table presents the demand of a product. By simple three-months moving average method, the demand-forecast of the product for the month of September is\n\n$$\\begin{array}{|l|c|}\\hline \\text{Month} & \\text{Demand} \\\\ \\hline \\text{January} & 450 \\\\ \\hline \\text{February} & 440 \\\\ \\hline \\text{March} & 460 \\\\ \\hline \\text{April} & 510 \\\\ \\hline \\text{May} & 520 \\\\ \\hline \\text{June} & 495 \\\\ \\hline \\text{July} & 475 \\\\ \\hline \\text{August} & 560 \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "490",
+            "B": "510",
+            "C": "530",
+            "D": "536.67"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Industrial Engineering",
+          "topic": "Forecasting"
+        },
+        {
+          "number": 18,
+          "type": "NUMERIC",
+          "text": "Evaluation of $\\int_2^4 x^3 dx$ using a 2-equal-segment trapezoidal rule gives a value of ______",
+          "answer": "63",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Integration"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "A block of mass 10 kg rests on a horizontal floor. The acceleration due to gravity is 9.81 $\\text{m/s}^2$. The coefficient of static friction between the floor and the block is 0.2. A horizontal force of 10 N is applied on the block as shown in the figure. The magnitude of force of friction (in N) on the block is ______",
+          "image": "q19.png",
+          "answer": "10",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Friction"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "A cylindrical rod of diameter 10 mm and length 1.0 m is fixed at one end. The other end is twisted by an angle of 10° by applying a torque. If the maximum shear strain in the rod is $p \\times 10^{-3}$, then $p$ is equal to ______ (round off to two decimal places).",
+          "answer": "0.80,0.90",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Torsion"
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "A solid cube of side 1 m is kept at a room temperature of 32 °C. The coefficient of linear thermal expansion of the cube material is $1 \\times 10^{-5}$ /°C and the bulk modulus is 200 GPa. If the cube is constrained all around and heated uniformly to 42 °C, then the magnitude of volumetric (mean) stress (in MPa) induced due to heating is ______",
+          "answer": "59.5,60.5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Thermal Stress"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "During a high cycle fatigue test, a metallic specimen is subjected to cyclic loading with a mean stress of $+140$ MPa, and a minimum stress of $-70$ MPa. The $R$-ratio (minimum stress to maximum stress) for this cyclic loading is ______ (round off to one decimal place)",
+          "answer": "-0.2",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Fatigue"
+        },
+        {
+          "number": 23,
+          "type": "NUMERIC",
+          "text": "Water flows through a pipe with a velocity given by $\\vec{V} = \\left(\\frac{4}{t} + x + y\\right)\\hat{j}$ m/s, where $\\hat{j}$ is the unit vector in the $y$ direction, $t$ (> 0) is in seconds, and $x$ and $y$ are in meters. The magnitude of total acceleration at the point $(x, y) = (1, 1)$ at $t = 2$ s is ______ $\\text{m/s}^2$.",
+          "answer": "3",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Fluid Kinematics"
+        },
+        {
+          "number": 24,
+          "type": "NUMERIC",
+          "text": "Air of mass 1 kg, initially at 300 K and 10 bar, is allowed to expand isothermally till it reaches a pressure of 1 bar. Assuming air as an ideal gas with gas constant of 0.287 kJ/kg.K, the change in entropy of air (in kJ/kg.K, round off to two decimal places) is ______",
+          "answer": "0.64,0.68",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Entropy"
+        },
+        {
+          "number": 25,
+          "type": "NUMERIC",
+          "text": "Consider the stress-strain curve for an ideal elastic-plastic strain hardening metal as shown in the figure. The metal was loaded in uniaxial tension starting from O. Upon loading, the stress-strain curve passes through initial yield point at P, and then strain hardens to point Q, where the loading was stopped. From point Q, the specimen was unloaded to point R, where the stress is zero. If the same specimen is reloaded in tension from point R, the value of stress at which the material yields again is ______ MPa.",
+          "image": "q25.png",
+          "answer": "210",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Stress-Strain Curve"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "The set of equations\n\n$$x + y + z = 1$$\n\n$$ax - ay + 3z = 5$$\n\n$$5x - 3y + az = 6$$\n\nhas infinite solutions, if $a =$",
+          "options": {
+            "A": "$-3$",
+            "B": "$3$",
+            "C": "$4$",
+            "D": "$-4$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Systems of Linear Equations"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "A harmonic function is analytic if it satisfies the Laplace equation.\n\nIf $u(x, y) = 2x^2 - 2y^2 + 4xy$ is a harmonic function, then its conjugate harmonic function $v(x, y)$ is",
+          "options": {
+            "A": "$4xy - 2x^2 + 2y^2 + \\text{constant}$",
+            "B": "$4y^2 - 4xy + \\text{constant}$",
+            "C": "$2x^2 - 2y^2 + xy + \\text{constant}$",
+            "D": "$-4xy + 2y^2 - 2x^2 + \\text{constant}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Variables"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "The variable $x$ takes a value between 0 and 10 with uniform probability distribution. The variable $y$ takes a value between 0 and 20 with uniform probability distribution. The probability of the sum of variables $(x + y)$ being greater than 20 is",
+          "options": {
+            "A": "0",
+            "B": "0.25",
+            "C": "0.33",
+            "D": "0.50"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Uniform Distribution"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "A car having weight $W$ is moving in the direction as shown in the figure. The center of gravity (CG) of the car is located at height $h$ from the ground, midway between the front and rear wheels. The distance between the front and rear wheels is $l$. The acceleration of the car is $a$, and acceleration due to gravity is $g$. The reactions on the front wheels ($R_f$) and rear wheels ($R_r$) are given by",
+          "image": "q29.png",
+          "options": {
+            "A": "$R_f = R_r = \\frac{W}{2} - \\frac{W}{g}\\left(\\frac{h}{l}\\right)a$",
+            "B": "$R_f = \\frac{W}{2} + \\frac{W}{g}\\left(\\frac{h}{l}\\right)a$; $R_r = \\frac{W}{2} - \\frac{W}{g}\\left(\\frac{h}{l}\\right)a$",
+            "C": "$R_f = \\frac{W}{2} - \\frac{W}{g}\\left(\\frac{h}{l}\\right)a$; $R_r = \\frac{W}{2} + \\frac{W}{g}\\left(\\frac{h}{l}\\right)a$",
+            "D": "$R_f = R_r = \\frac{W}{2} + \\frac{W}{g}\\left(\\frac{h}{l}\\right)a$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mechanics",
+          "topic": "Dynamics"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "In a four bar planar mechanism shown in the figure, AB = 5 cm, AD = 4 cm and DC = 2 cm. In the configuration shown, both AB and DC are perpendicular to AD. The bar AB rotates with an angular velocity of 10 rad/s. The magnitude of angular velocity (in rad/s) of bar DC at this instant is",
+          "image": "q30.png",
+          "options": {
+            "A": "0",
+            "B": "10",
+            "C": "15",
+            "D": "25"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Four Bar Mechanism"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "The rotor of a turbojet engine of an aircraft has a mass 180 kg and polar moment of inertia 10 $\\text{kg}\\cdot\\text{m}^2$ about the rotor axis. The rotor rotates at a constant speed of 1100 rad/s in the clockwise direction when viewed from the front of the aircraft. The aircraft while flying at a speed of 800 km per hour takes a turn with a radius of 1.5 km to the left. The gyroscopic moment exerted by the rotor on the aircraft structure and the direction of motion of the nose when the aircraft turns, are",
+          "options": {
+            "A": "1629.6 N·m and the nose goes up",
+            "B": "1629.6 N·m and the nose goes down",
+            "C": "162.9 N·m and the nose goes up",
+            "D": "162.9 N·m and the nose goes down"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Gyroscope"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "The wall of a constant diameter pipe of length 1 m is heated uniformly with flux $q''$ by wrapping a heater coil around it. The flow at the inlet to the pipe is hydrodynamically fully developed. The fluid is incompressible and the flow is assumed to be laminar and steady all through the pipe. The bulk temperature of the fluid is equal to 0 °C at the inlet and 50 °C at the exit. The wall temperatures are measured at three locations, P, Q and R, as shown in the figure. The flow thermally develops after some distance from the inlet. The following measurements are made:\n\n$$\\begin{array}{|l|l|l|l|}\\hline \\text{Point} & \\text{P} & \\text{Q} & \\text{R} \\\\ \\hline \\text{Wall Temp (°C)} & 50 & 80 & 90 \\\\ \\hline \\end{array}$$\n\nAmong the locations P, Q and R, the flow is thermally developed at",
+          "image": "q32.png",
+          "options": {
+            "A": "P, Q and R",
+            "B": "P and Q only",
+            "C": "Q and R only",
+            "D": "R only"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Heat Transfer",
+          "topic": "Internal Convection"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "A gas is heated in a duct as it flows over a resistance heater. Consider a 101 kW electric heating system. The gas enters the heating section of the duct at 100 kPa and 27 °C with a volume flow rate of 15 $\\text{m}^3\\text{/s}$. If heat is lost from the gas in the duct to the surroundings at a rate of 51 kW, the exit temperature of the gas is\n\n(Assume constant pressure, ideal gas, negligible change in kinetic and potential energies and constant specific heat; $C_{\\text{p}}$ = 1 kJ/kg·K; $R$ = 0.5 kJ/kg·K.)",
+          "options": {
+            "A": "32 °C",
+            "B": "37 °C",
+            "C": "53 °C",
+            "D": "76 °C"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Steady Flow Energy Equation"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "A plane-strain compression (forging) of a block is shown in the figure. The strain in the $z$-direction is zero. The yield strength ($S_y$) in uniaxial tension/compression of the material of the block is 300 MPa and it follows the Tresca (maximum shear stress) criterion. Assume that the entire block has started yielding. At a point where $\\sigma_x = 40$ MPa (compressive) and $\\tau_{xy} = 0$, the stress component $\\sigma_y$ is",
+          "image": "q34.png",
+          "options": {
+            "A": "340 MPa (compressive)",
+            "B": "340 MPa (tensile)",
+            "C": "260 MPa (compressive)",
+            "D": "260 MPa (tensile)"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Forging"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "In orthogonal turning of a cylindrical tube of wall thickness 5 mm, the axial and the tangential cutting forces were measured as 1259 N and 1601 N, respectively. The measured chip thickness after machining was found to be 0.3 mm. The rake angle was 10° and the axial feed was 100 mm/min. The rotational speed of the spindle was 1000 rpm. Assuming the material to be perfectly plastic and Merchant’s first solution, the shear strength of the material is closest to",
+          "options": {
+            "A": "722 MPa",
+            "B": "920 MPa",
+            "C": "200 MPa",
+            "D": "875 MPa"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Orthogonal Cutting"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "A circular shaft having diameter $65.00^{+0.01}_{-0.05}$ mm is manufactured by turning process. A 50 µm thick coating of TiN is deposited on the shaft. Allowed variation in TiN film thickness is ± 5 µm. The minimum hole diameter (in mm) to just provide clearance fit is",
+          "options": {
+            "A": "65.01",
+            "B": "65.12",
+            "C": "64.95",
+            "D": "65.10"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Limits, Fits and Tolerances"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the following sand mold casting defects with their respective causes.\n\n$$\\begin{array}{|c|l|c|l|}\\hline & \\text{Defect} & & \\text{Cause} \\\\ \\hline \\text{P} & \\text{Blow hole} & 1 & \\text{Poor collapsibility} \\\\ \\hline \\text{Q} & \\text{Misrun} & 2 & \\text{Mold erosion} \\\\ \\hline \\text{R} & \\text{Hot tearing} & 3 & \\text{Poor permeability} \\\\ \\hline \\text{S} & \\text{Wash} & 4 & \\text{Insufficient fluidity} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P-4, Q-3, R-1, S-2",
+            "B": "P-3, Q-4, R-2, S-1",
+            "C": "P-2, Q-4, R-1, S-3",
+            "D": "P-3, Q-4, R-1, S-2"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting Defects"
+        },
+        {
+          "number": 38,
+          "type": "NUMERIC",
+          "text": "A truss is composed of members AB, BC, CD, AD and BD, as shown in the figure. A vertical load of 10 kN is applied at point D. The magnitude of force (in kN) in the member BC is ______",
+          "image": "q38.png",
+          "answer": "4.98,5.02",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Trusses"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "Consider an elastic straight beam of length $L = 10\\,\\pi$ m, with square cross-section of side $a = 5$ mm, and Young’s modulus $E = 200$ GPa. This straight beam was bent in such a way that the two ends meet, to form a circle of mean radius $R$. Assuming that Euler-Bernoulli beam theory is applicable to this bending problem, the maximum tensile bending stress in the bent beam is ______ MPa.",
+          "image": "q39.png",
+          "answer": "99,101",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Bending of Beams"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "Consider a prismatic straight beam of length $L = \\pi$ m, pinned at the two ends as shown in the figure. The beam has a square cross-section of side $p = 6$ mm. The Young’s modulus $E = 200$ GPa, and the coefficient of thermal expansion $\\alpha = 3 \\times 10^{-6}\\ \\text{K}^{-1}$. The minimum temperature rise required to cause Euler buckling of the beam is ______ K.",
+          "image": "q40.png",
+          "answer": "1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Buckling"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "In a UTM experiment, a sample of length 100 mm, was loaded in tension until failure. The failure load was 40 kN. The displacement, measured using the cross-head motion, at failure, was 15 mm. The compliance of the UTM is constant and is given by $5 \\times 10^{-8}$ m/N. The strain at failure in the sample is ______%.",
+          "answer": "12,14",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Tensile Test"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "At a critical point in a component, the state of stress is given as $\\sigma_{xx} = 100$ MPa, $\\sigma_{yy} = 220$ MPa, $\\sigma_{xy} = \\sigma_{yx} = 80$ MPa and all other stress components are zero. The yield strength of the material is 468 MPa. The factor of safety on the basis of maximum shear stress theory is ______ (round off to one decimal place).",
+          "answer": "1.7,1.9",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Theories of Failure"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "A uniform thin disk of mass 1 kg and radius 0.1 m is kept on a surface as shown in the figure. A spring of stiffness $k_1 = 400$ N/m is connected to the disk center A and another spring of stiffness $k_2 = 100$ N/m is connected at point B just above point A on the circumference of the disk. Initially, both the springs are unstretched. Assume pure rolling of the disk. For small disturbance from the equilibrium, the natural frequency of vibration of the system is ______ rad/s (round off to one decimal place).",
+          "image": "q43.png",
+          "answer": "23.0,24.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Free Vibration"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "A single block brake with a short shoe and torque capacity of 250 N·m is shown. The cylindrical brake drum rotates anticlockwise at 100 rpm and the coefficient of friction is 0.25. The value of $a$, in mm (round off to one decimal place), such that the maximum actuating force $P$ is 2000 N, is ______",
+          "image": "q44.png",
+          "answer": "212.0,213.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Brakes"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "Two immiscible, incompressible, viscous fluids having same densities but different viscosities are contained between two infinite horizontal parallel plates, 2 m apart as shown below. The bottom plate is fixed and the upper plate moves to the right with a constant velocity of 3 m/s. With the assumptions of Newtonian fluid, steady, and fully developed laminar flow with zero pressure gradient in all directions, the momentum equations simplify to\n\n$$\\frac{\\text{d}^2 u}{\\text{d}y^2} = 0.$$\n\nIf the dynamic viscosity of the lower fluid, $\\mu_2$, is twice that of the upper fluid, $\\mu_1$, then the velocity at the interface (round off to two decimal places) is ______ m/s.",
+          "image": "q45.png",
+          "answer": "0.98,1.02",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Viscous Flow"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "A cube of side 100 mm is placed at the bottom of an empty container on one of its faces. The density of the material of the cube is 800 $\\text{kg/m}^3$. Liquid of density 1000 $\\text{kg/m}^3$ is now poured into the container. The minimum height to which the liquid needs to be poured into the container for the cube to just lift up is ______ mm.",
+          "answer": "80",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Buoyancy"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "Three slabs are joined together as shown in the figure. There is no thermal contact resistance at the interfaces. The center slab experiences a non-uniform internal heat generation with an average value equal to 10000 $\\text{Wm}^{-3}$, while the left and right slabs have no internal heat generation. All slabs have thickness equal to 1 m and thermal conductivity of each slab is equal to 5 $\\text{Wm}^{-1}\\text{K}^{-1}$. The two extreme faces are exposed to fluid with heat transfer coefficient 100 $\\text{Wm}^{-2}\\text{K}^{-1}$ and bulk temperature 30 °C as shown. The heat transfer in the slabs is assumed to be one dimensional and steady, and all properties are constant. If the left extreme face temperature $T_1$ is measured to be 100 °C, the right extreme face temperature $T_2$ is ______ °C.",
+          "image": "q47.png",
+          "answer": "60",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Conduction with Heat Generation"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "If one mole of $\\text{H}_2$ gas occupies a rigid container with a capacity of 1000 litres and the temperature is raised from 27 °C to 37 °C, the change in pressure of the contained gas (round off to two decimal places), assuming ideal gas behaviour, is ______ Pa. ($R$=8.314 J/mol·K)",
+          "answer": "82.14,84.14",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Ideal Gas"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "A steam power cycle with regeneration as shown below on the $T$-$s$ diagram employs a single open feedwater heater for efficiency improvement. The fluids mix with each other in an open feedwater heater. The turbine is isentropic and the input (bleed) to the feedwater heater from the turbine is at state 2 as shown in the figure. Process 3-4 occurs in the condenser. The pump work is negligible. The input to the boiler is at state 5. The following information is available from the steam tables:\n\n$$\\begin{array}{|c|c|}\\hline \\text{State} & \\text{Enthalpy (kJ/kg)} \\\\ \\hline 1 & 3350 \\\\ \\hline 2 & 2800 \\\\ \\hline 3 & 2300 \\\\ \\hline 4 & 175 \\\\ \\hline 5 & 700 \\\\ \\hline 6 & 1000 \\\\ \\hline \\end{array}$$\n\nThe mass flow rate of steam bled from the turbine as a percentage of the total mass flow rate at the inlet to the turbine at state 1 is ______",
+          "image": "q49.png",
+          "answer": "19,21",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Regenerative Rankine Cycle",
+          "note": "The table is printed with the states across; it is typed with one state per line to stay narrow."
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "A gas turbine with air as the working fluid has an isentropic efficiency of 0.70 when operating at a pressure ratio of 3. Now, the pressure ratio of the turbine is increased to 5, while maintaining the same inlet conditions. Assume air as a perfect gas with specific heat ratio $\\gamma = 1.4$. If the specific work output remains the same for both the cases, the isentropic efficiency of the turbine at the pressure ratio of 5 is ______ (round off to two decimal places)",
+          "answer": "0.50,0.52",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Gas Turbine"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "The value of the following definite integral is ______ (round off to three decimal places)\n\n$$\\int_1^{\\text{e}} (x \\ln x)\\,\\text{d}x$$",
+          "answer": "2.090,2.104",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Definite Integrals"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "In ASA system, the side cutting and end cutting edge angles of a sharp turning tool are 45° and 10°, respectively. The feed during cylindrical turning is 0.1 mm/rev. The center line average surface roughness (in µm, round off to one decimal place) of the generated surface is ______",
+          "answer": "3.5,3.9",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Surface Roughness"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "Taylor’s tool life equation is given by $VT^n = C$, where $V$ is in m/min and $T$ is in min. In a turning operation, two tools X and Y are used. For tool X, $n = 0.3$ and $C = 60$ and for tool Y, $n = 0.6$ and $C = 90$. Both the tools will have the same tool life for the cutting speed (in m/min, round off to one decimal place) of ______",
+          "answer": "38.0,42.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Tool Life"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "Five jobs (J1, J2, J3, J4 and J5) need to be processed in a factory. Each job can be assigned to any of the five different machines (M1, M2, M3, M4 and M5). The time durations taken (in minutes) by the machines for each of the jobs, are given in the table. However, each job is assigned to a specific machine in such a way that the total processing time is minimum. The total processing time is ______ minutes.\n\n$$\\begin{array}{|l|l|l|l|l|l|}\\hline & \\text{M1} & \\text{M2} & \\text{M3} & \\text{M4} & \\text{M5} \\\\ \\hline \\text{J1} & 40 & 30 & 50 & 50 & 58 \\\\ \\hline \\text{J2} & 26 & 38 & 60 & 26 & 38 \\\\ \\hline \\text{J3} & 40 & 34 & 28 & 24 & 30 \\\\ \\hline \\text{J4} & 28 & 40 & 40 & 32 & 48 \\\\ \\hline \\text{J5} & 28 & 32 & 38 & 22 & 44 \\\\ \\hline \\end{array}$$",
+          "answer": "146",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "Assignment Problem"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "A project consists of six activities. The immediate predecessor of each activity and the estimated duration is also provided in the table below:\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Activity} & \\text{Immediate} & \\text{Estimated} \\\\ & \\text{predecessor} & \\text{duration (weeks)} \\\\ \\hline \\text{P} & \\text{-} & 5 \\\\ \\hline \\text{Q} & \\text{-} & 1 \\\\ \\hline \\text{R} & \\text{Q} & 2 \\\\ \\hline \\text{S} & \\text{P, R} & 4 \\\\ \\hline \\text{T} & \\text{P} & 6 \\\\ \\hline \\text{U} & \\text{S, T} & 3 \\\\ \\hline \\end{array}$$\n\nIf all activities other than S take the estimated amount of time, the maximum duration (in weeks) of the activity S without delaying the completion of the project is ______",
+          "answer": "6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "Project Scheduling"
+        }
+      ]
+    }
+  ]
+}

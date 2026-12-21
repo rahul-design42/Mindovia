@@ -5,6 +5,8 @@ import { Gesture, GestureDetector, GestureHandlerRootView } from 'react-native-g
 import Animated, { useAnimatedStyle, useSharedValue } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
+import { API_URL } from '@/services/api';
+
 import { Note, useAction } from './data';
 import type { Choice, Passage, PaperQuestion, Pic } from './exams';
 import { Icon } from './icons';
@@ -15,8 +17,8 @@ import { c } from './theme';
 
 /* How a question looks, the same wherever it is shown: while taking an exam, in solutions, practice and the editor. */
 
-/** The link to a picture changes every hour; the key does not, so the phone keeps what it has loaded. */
-const source = (pic: Pic) => ({ uri: pic.url, cacheKey: pic.key });
+/** The link to a picture changes every hour; the key does not, so the phone keeps what it has loaded. Pictures of past papers come from our own server. */
+const source = (pic: Pic) => ({ uri: pic.url.startsWith('/') ? API_URL + pic.url : pic.url, cacheKey: pic.key });
 
 /** A picture as wide as its place allows, and not too tall. Pressing it opens it large; in an option only its corner does, as the rest chooses the option. */
 export function Picture({ pic, tall = 260, corner }: { pic: Pic; tall?: number; corner?: boolean }) {
@@ -160,7 +162,7 @@ export function QuestionText({ q, size = 17, lh = 25, w = 600 }: { q: { text: st
 export const OptionText = ({ o }: { o: Choice }) => (
   <View style={{ gap: 6 }}>
     {o.text ? (
-      <Words size={17} lh={24} w={600}>
+      <Words size={17} lh={24} w={600} left>
         {o.text}
       </Words>
     ) : null}

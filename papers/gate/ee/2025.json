@@ -1,0 +1,985 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ee-2025",
+  "exam": "GATE",
+  "branch": "EE",
+  "year": 2025,
+  "set": null,
+  "title": "GATE 2025 Electrical Engineering",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2026.iitg.ac.in",
+    "file": "EE2025.pdf",
+    "answerKey": "official"
+  },
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Kavya ______ go to work yesterday as she ______ feeling well.\n\nSelect the most appropriate option to complete the above sentence.",
+          "options": {
+            "A": "didn’t; isn’t",
+            "B": "wouldn’t; wasn’t",
+            "C": "wasn’t; wasn’t",
+            "D": "couldn’t; wasn’t"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Verbal Ability"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Good : Evil :: Genuine : ______\n\nSelect the most appropriate option to complete the analogy.",
+          "options": {
+            "A": "Counterfeit",
+            "B": "Contraband",
+            "C": "Counterfoil",
+            "D": "Counterpart"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Verbal Analogy"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "The relationship between two variables $x$ and $y$ is given by $x + py + q = 0$ and is shown in the figure. Find the values of $p$ and $q$.\n\nNote: The figure shown is representative.",
+          "image": "ga-q3.png",
+          "options": {
+            "A": "$p = -\\frac{1}{2}$; $q = 2$",
+            "B": "$p = 2$; $q = -2$",
+            "C": "$p = \\frac{1}{2}$; $q = 4$",
+            "D": "$p = 2$; $q = 4$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Straight Lines"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Each row of Column-I has three items and each item is represented by a circle in Column-II. The arrangement of circles in Column-II represents the relationship among the items in Column-I.\n\nIdentify the option that has the most appropriate match between Column-I and Column-II.\n\nNote: The figures shown are representative.",
+          "image": "ga-q4.png",
+          "options": {
+            "A": "(1) – (Q); (2) – (P); (3) – (S); (4) – (R)",
+            "B": "(1) – (Q); (2) – (R); (3) – (S); (4) – (P)",
+            "C": "(1) – (S); (2) – (P); (3) – (R); (4) – (Q)",
+            "D": "(1) – (R); (2) – (S); (3) – (Q); (4) – (P)"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Venn Diagrams"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "What is the value of $\\left(\\frac{3^{81}}{27^4}\\right)^{\\frac{1}{3}}$ ?",
+          "options": {
+            "A": "$3^{13}$",
+            "B": "$3^{96}$",
+            "C": "$3^{23}$",
+            "D": "$3^{69}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Indices"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Identify the option that has the most appropriate sequence such that a coherent paragraph is formed:\n\nP. It is because deer, like most of the animals that tigers normally prey on, run much faster! It simply means, another day of empty stomach for the big cats.\nQ. Tigers spend most of their life searching for food.\nR. If they trace the scent of deer, tigers follow the trail, chase the deer for a mile or two in the dark, and yet may not catch them.\nS. For several nights, they relentlessly prowl through the forest, hunting for a trail that may lead to their prey.",
+          "options": {
+            "A": "S → P → R → Q",
+            "B": "R → P → S → Q",
+            "C": "Q → S → R → P",
+            "D": "P → Q → S → R"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Paragraph Ordering"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "In the given figure, EF and HJ are coded as 30 and 80, respectively. Which one among the given options is most appropriate for the entries marked (i) and (ii) ?",
+          "image": "ga-q7.png",
+          "options": {
+            "A": "(i) EH; (ii) 40",
+            "B": "(i) JK; (ii) 36",
+            "C": "(i) EG; (ii) 42",
+            "D": "(i) PS; (ii) 14"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Coding and Decoding"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Scores obtained by two students P and Q in seven courses are given in the table below. Based on the information given in the table, which one of the following statements is INCORRECT?\n\n$$\\begin{array}{|c|c|c|c|c|c|c|c|}\\hline \\text{P} & 22 & 89 & 50 & 45 & 78 & 60 & 39 \\\\ \\hline \\text{Q} & 35 & 65 & 60 & 56 & 81 & 45 & 50 \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "Average score of P is less than the average score of Q.",
+            "B": "Median score of P is same as the median score of Q.",
+            "C": "Difference between the maximum and minimum scores of P is greater than the difference between the maximum and minimum scores of Q.",
+            "D": "Median score and the average score of Q are same."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Mean and Median"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Spheres of unit diameter are centered at $(l, m, n)$ where $l$, $m$, and $n$ take every possible integer values.\n\nThe distance between two spheres is computed from the center of one sphere to the center of the other sphere. For a given sphere, $x$ is the distance to its nearest sphere and $y$ is the distance to its next nearest sphere. The value of $\\frac{y}{x}$ is:",
+          "options": {
+            "A": "$2\\sqrt{2}$",
+            "B": "$\\frac{1}{\\sqrt{2}}$",
+            "C": "$\\sqrt{2}$",
+            "D": "2"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Solid Geometry"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "In the triangle PQR, the lengths of PT and TR are in the ratio of 3:2.\n\nST is parallel to QR. Two semicircles are drawn with PS and PQ as diameters, as shown in the figure.\n\nWhich one of the following statements is true about the shaded area PQS?\n\nNote: The figure shown is representative.",
+          "image": "ga-q10.png",
+          "options": {
+            "A": "The shaded area is $\\frac{16}{9}$ times the area of the semicircle with the diameter PS.",
+            "B": "The shaded area is equal to the area of the semicircle with the diameter PS.",
+            "C": "The shaded area is $\\frac{14}{9}$ times the area of the semicircle with the diameter PS.",
+            "D": "The shaded area is $\\frac{14}{25}$ times the area of the semicircle with the diameter PQ."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Similar Triangles"
+        }
+      ]
+    },
+    {
+      "title": "Electrical Engineering",
+      "questions": [
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the set $S$ of points $(x, y) \\in \\Re^2$ which minimize the real valued function\n\n$$f(x, y) = (x + y - 1)^2 + (x + y)^2$$\n\nWhich of the following statements is true about the set $S$?",
+          "options": {
+            "A": "The number of elements in the set $S$ is finite and more than one.",
+            "B": "The number of elements in the set $S$ is infinite.",
+            "C": "The set $S$ is empty.",
+            "D": "The number of elements in the set $S$ is exactly one."
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $\\boldsymbol{v_1}$ and $\\boldsymbol{v_2}$ be the two eigenvectors corresponding to distinct eigenvalues of a $3 \\times 3$ real symmetric matrix. Which one of the following statements is true?",
+          "options": {
+            "A": "$\\boldsymbol{v}_1^T \\boldsymbol{v}_2 \\neq 0$",
+            "B": "$\\boldsymbol{v}_1^T \\boldsymbol{v}_2 = 0$",
+            "C": "$\\boldsymbol{v}_1 + \\boldsymbol{v}_2 = \\mathbf{0}$",
+            "D": "$\\boldsymbol{v}_1 - \\boldsymbol{v}_2 = \\mathbf{0}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvectors"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $\\boldsymbol{A} = \\begin{bmatrix} 1 & 1 & 1 \\\\ -1 & -1 & -1 \\\\ 0 & 1 & -1 \\end{bmatrix}$, and $\\boldsymbol{b} = \\begin{bmatrix} 1/3 \\\\ -1/3 \\\\ 0 \\end{bmatrix}$. Then, the system of linear equations $\\boldsymbol{Ax} = \\boldsymbol{b}$ has",
+          "options": {
+            "A": "a unique solution.",
+            "B": "infinitely many solutions.",
+            "C": "a finite number of solutions.",
+            "D": "no solution."
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Systems of Linear Equations"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $P = \\begin{bmatrix} 2 & 1 & 0 \\\\ -1 & 0 & 0 \\\\ 0 & 0 & 1 \\end{bmatrix}$ and let $I$ be the identity matrix. Then $P^2$ is equal to",
+          "options": {
+            "A": "$2P - I$",
+            "B": "$P$",
+            "C": "$I$",
+            "D": "$P + I$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrix Algebra"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider discrete random variables $X$ and $Y$ with probabilities as follows:\n\n$$P(X = 0 \\text{ and } Y = 0) = \\frac{1}{4}$$\n\n$$P(X = 1 \\text{ and } Y = 0) = \\frac{1}{8}$$\n\n$$P(X = 0 \\text{ and } Y = 1) = \\frac{1}{2}$$\n\n$$P(X = 1 \\text{ and } Y = 1) = \\frac{1}{8}$$\n\nGiven $X = 1$, the expected value of $Y$ is",
+          "options": {
+            "A": "$\\frac{1}{4}$",
+            "B": "$\\frac{1}{2}$",
+            "C": "$\\frac{1}{8}$",
+            "D": "$\\frac{1}{3}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Conditional Expectation"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following statements is true about the small signal voltage gain of a MOSFET based single stage amplifier?",
+          "options": {
+            "A": "Common source and common gate amplifiers are both inverting amplifiers",
+            "B": "Common source and common gate amplifiers are both non-inverting amplifiers",
+            "C": "Common source amplifier is inverting and common gate amplifier is non-inverting amplifier",
+            "D": "Common source amplifier is non-inverting and common gate amplifier is inverting amplifier"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "MOSFET Amplifiers"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "Assuming ideal op-amps, the circuit represents a",
+          "image": "q17.png",
+          "options": {
+            "A": "summing amplifier.",
+            "B": "difference amplifier.",
+            "C": "logarithmic amplifier.",
+            "D": "buffer."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "The I-V characteristics of the element between the nodes X and Y is best depicted by",
+          "image": "q18.png",
+          "optionImages": {
+            "A": "q18-a.png",
+            "B": "q18-b.png",
+            "C": "q18-c.png",
+            "D": "q18-d.png"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "I-V Characteristics"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "A nullator is defined as a circuit element where the voltage across the device and the current through the device are both zero. A series combination of a nullator and a resistor of value, R, will behave as a",
+          "options": {
+            "A": "resistor of value R.",
+            "B": "nullator.",
+            "C": "open circuit.",
+            "D": "short circuit."
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "Circuit Elements"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a discrete-time linear time-invariant (LTI) system $\\boldsymbol{S}$, where\n\n$$y[n] = \\boldsymbol{S}\\{x[n]\\}$$\n\nLet\n\n$$\\boldsymbol{S}\\{\\delta[n]\\} = \\begin{cases} 1, & n \\in \\{0, 1, 2\\} \\\\ 0, & \\text{otherwise} \\end{cases}$$\n\nwhere $\\delta[n]$ is the discrete-time unit impulse function. For an input signal $x[n]$, the output $y[n]$ is",
+          "options": {
+            "A": "$x[n] + x[n-1] + x[n-2]$",
+            "B": "$x[n-1] + x[n] + x[n+1]$",
+            "C": "$x[n] + x[n+1] + x[n+2]$",
+            "D": "$x[n+1] + x[n+2] + x[n+3]$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Signals and Systems",
+          "topic": "LTI Systems"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a continuous-time signal\n\n$$x(t) = -t^2 \\{u(t + 4) - u(t - 4)\\}$$\n\nwhere $u(t)$ is the continuous-time unit step function. Let $\\delta(t)$ be the continuous-time unit impulse function. The value of\n\n$$\\int_{-\\infty}^{\\infty} x(t)\\delta(t + 3)dt$$\n\nis",
+          "options": {
+            "A": "$-9$",
+            "B": "9",
+            "C": "3",
+            "D": "$-3$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Signals and Systems",
+          "topic": "Impulse Function"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "Selected data points of the step response of a stable first-order linear time-invariant (LTI) system are given below. The closest value of the time-constant, in sec, of the system is\n\n$$\\begin{array}{|l|c|c|c|c|c|}\\hline \\text{Time (sec)} & 0.6 & 1.6 & 2.6 & 10 & \\infty \\\\ \\hline \\text{Output} & 0.78 & 1.65 & 2.18 & 2.98 & 3 \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Time Response"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "The Nyquist plot of a strictly stable $G(s)$ having the numerator polynomial as $(s - 3)$ encircles the critical point $-1$ once in the anti-clockwise direction. Which one of the following statements on the closed-loop system shown in figure, is correct?",
+          "image": "q23.png",
+          "options": {
+            "A": "The system stability cannot be ascertained.",
+            "B": "The system is marginally stable.",
+            "C": "The system is stable.",
+            "D": "The system is unstable."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Nyquist Stability"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "During a power failure, a domestic household uninterruptible power supply (UPS) supplies AC power to a limited number of lights and fans in various rooms. As per a Newton-Raphson load-flow formulation, the UPS would be represented as a",
+          "options": {
+            "A": "Slack bus",
+            "B": "PV bus",
+            "C": "PQ bus",
+            "D": "PQV bus"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Systems",
+          "topic": "Load Flow"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following figures represents the radial electric field distribution $E_R$ caused by a spherical cloud of electrons with a volume charge density, $\\rho = -3\\rho_0$ for $0 \\leq R \\leq a$ (both $\\rho_0$, $a$ are positive and $R$ is the radial distance) and $\\rho = 0$ for $R > a$ ?",
+          "image": "q25.png",
+          "options": {
+            "A": "Fig. (i)",
+            "B": "Fig. (ii)",
+            "C": "Fig. (iii)",
+            "D": "Fig. (iv)"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetic Fields",
+          "topic": "Gauss's Law"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "The operating region of the developed torque ($T_{em}$) and speed ($\\omega$) of an induction motor drive is given by the shaded region OQRE in the figure. The load torque ($T_L$) characteristic is also shown. The motor drive moves from the initial operating point O to the final operating point S. Which one of the following trajectories will take the shortest time?",
+          "image": "q26.png",
+          "options": {
+            "A": "$O - Q - R - S$",
+            "B": "$O - P - S$",
+            "C": "$O - E - S$",
+            "D": "$O - F - S$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical Machines",
+          "topic": "Induction Motor Drives"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "The input voltage $v(t)$ and current $i(t)$ of a converter are given by,\n\n$$v(t) = 300 \\sin(\\omega t) \\text{ V}$$\n\n$$i(t) = 10 \\sin\\left(\\omega t - \\frac{\\pi}{6}\\right) + 2 \\sin\\left(3\\omega t + \\frac{\\pi}{6}\\right) + \\sin\\left(5\\omega t + \\frac{\\pi}{2}\\right) \\text{ A}$$\n\nwhere, $\\omega = 2\\pi \\times 50$ rad/s. The input power factor of the converter is closest to",
+          "options": {
+            "A": "0.845",
+            "B": "0.867",
+            "C": "0.887",
+            "D": "1.0"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Electronics",
+          "topic": "Power Factor"
+        },
+        {
+          "number": 28,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Instrument(s) required to synchronize an alternator to the grid is/are",
+          "options": {
+            "A": "Voltmeter",
+            "B": "Wattmeter",
+            "C": "Synchroscope",
+            "D": "Stroboscope"
+          },
+          "answer": "A,C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Synchronization of Alternators"
+        },
+        {
+          "number": 29,
+          "type": "MULTIPLE_CORRECT",
+          "text": "The open-loop transfer function of the system shown in the figure, is\n\n$$G(s) = \\frac{Ks(s + 2)}{(s + 5)(s + 7)}$$\n\nFor $K \\geq 0$, which of the following real axis point(s) is/are on the root locus?",
+          "image": "q29.png",
+          "options": {
+            "A": "$-1$",
+            "B": "$-4$",
+            "C": "$-6$",
+            "D": "$-10$"
+          },
+          "answer": "A,C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Root Locus"
+        },
+        {
+          "number": 30,
+          "type": "NUMERIC",
+          "text": "A continuous time periodic signal $x(t)$ is\n\n$$x(t) = 1 + 2\\cos 2\\pi t + 2\\cos 4\\pi t + 2\\cos 6\\pi t.$$\n\nIf $T$ is the period of $x(t)$, then $\\frac{1}{T}\\int_0^T |x(t)|^2 dt =$ ______ (round off to the nearest integer).",
+          "answer": "7",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Signals and Systems",
+          "topic": "Signal Power"
+        },
+        {
+          "number": 31,
+          "type": "NUMERIC",
+          "text": "The maximum percentage error in the equivalent resistance of two parallel-connected resistors of 100 $\\Omega$ and 900 $\\Omega$ with each having a maximum 5% error is ______ % (round off to nearest integer value).",
+          "answer": "5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Error Analysis"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "Consider a distribution feeder, with $R/X$ ratio of 5. At the receiving end, a 350 kVA load is connected. The maximum voltage drop will occur from the sending end to the receiving end, when the power factor of the load is ______ (round off to three decimal places).",
+          "answer": "0.975,0.985",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Distribution Systems"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "The bus impedance matrix of a 3-bus system (in pu) is\n\n$$Z_{bus} = \\begin{bmatrix} j0.059 & j0.061 & j0.038 \\\\ j0.061 & j0.093 & j0.066 \\\\ j0.038 & j0.066 & j0.110 \\end{bmatrix}$$\n\nA symmetrical fault (through a fault impedance of $j0.007$ pu) occurs at bus 2. Neglecting pre-fault loading conditions, the voltage at bus 1, during the fault is ______ pu (round off to three decimal places).",
+          "answer": "0.380,0.400",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Symmetrical Faults"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "In the circuit with ideal devices, the power MOSFET is operated with a duty cycle of 0.4 in a switching cycle with $I = 10$ A and $V = 15$ V. The power delivered by the current source, in W, is ______ (round off to the nearest integer).",
+          "image": "q34.png",
+          "answer": "90",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "DC-DC Converters"
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "The induced emf in a 3.3 kV, 4 pole, 3-phase star connected synchronous motor is considered to be equal and in phase with the terminal voltage under no load condition. On application of a mechanical load, the induced emf phasor is deflected by an angle of $2^\\circ$ mechanical with respect to the terminal voltage phasor. If the synchronous reactance is 2 $\\Omega$, and stator resistance is negligible, then the motor armature current magnitude, in ampere, during loaded condition is closest to, ______ (round off to two decimal places).",
+          "answer": "66.25,66.75",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Synchronous Motors"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $X$ and $Y$ be continuous random variables with probability density functions $P_X(x)$ and $P_Y(y)$, respectively. Further, let $Y = X^2$ and\n\n$$P_X(x) = \\begin{cases} 1, & x \\in (0,1] \\\\ 0, & \\text{otherwise} \\end{cases}.$$\n\nWhich one of the following options is correct?",
+          "options": {
+            "A": "$P_Y(y) = \\begin{cases} \\frac{1}{2\\sqrt{y}}, & y \\in (0,1] \\\\ 0, & \\text{otherwise} \\end{cases}$",
+            "B": "$P_Y(y) = \\begin{cases} 1, & y \\in (0,1] \\\\ 0, & \\text{otherwise} \\end{cases}$",
+            "C": "$P_Y(y) = \\begin{cases} 1.5\\sqrt{y}, & y \\in (0,1] \\\\ 0, & \\text{otherwise} \\end{cases}$",
+            "D": "$P_Y(y) = \\begin{cases} 2y, & y \\in (0,1] \\\\ 0, & \\text{otherwise} \\end{cases}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Random Variables"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "A Boolean function is given as\n\n$$f = (\\bar{u}+\\bar{v}+\\bar{w}+\\bar{x}).(\\bar{u}+\\bar{v}+\\bar{w}+x).(\\bar{u}+v+\\bar{w}+\\bar{x}).(\\bar{u}+v+\\bar{w}+x)$$\n\nThe simplified form of this function is represented by",
+          "optionImages": {
+            "A": "q37-a.png",
+            "B": "q37-b.png",
+            "C": "q37-c.png",
+            "D": "q37-d.png"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Boolean Algebra"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit, $I_{DC}$ is an ideal current source. The transistors $M_1$ and $M_2$ are assumed to be biased in saturation, wherein $V_{in}$ is the input signal and $V_{DC}$ is fixed DC voltage. Both transistors have a small signal resistance of $r_{ds}$ and trans-conductance of $g_m$. The small signal output impedance of this circuit is",
+          "image": "q38.png",
+          "options": {
+            "A": "$2r_{ds}$",
+            "B": "$\\frac{1}{g_m} + r_{ds}$",
+            "C": "$g_m r_{ds}^2 + 2r_{ds}$",
+            "D": "infinity"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "MOSFET Amplifiers"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit, shown below, if the values of R and C are very large, the form of the output voltage for a very high frequency square wave input, is best represented by",
+          "image": "q39.png",
+          "optionImages": {
+            "A": "q39-a.png",
+            "B": "q39-b.png",
+            "C": "q39-c.png",
+            "D": "q39-d.png"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electric Circuits",
+          "topic": "RC Circuits"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "Let continuous-time signals $x_1(t)$ and $x_2(t)$ be\n\n$$x_1(t) = \\begin{cases} 1, & t \\in [0,1] \\\\ 2 - t, & t \\in [1,2] \\\\ 0, & \\text{otherwise} \\end{cases}$$\n\nand\n\n$$x_2(t) = \\begin{cases} t, & t \\in [0,1] \\\\ 2 - t, & t \\in [1,2] \\\\ 0, & \\text{otherwise} \\end{cases}$$\n\nConsider the convolution $y(t) = x_1(t) * x_2(t)$. Then $\\int_{-\\infty}^{\\infty} y(t)dt$ is",
+          "options": {
+            "A": "1.5",
+            "B": "2.5",
+            "C": "3.5",
+            "D": "4"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "Convolution"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $G(s) = \\frac{1}{(s+1)(s+2)}$. Then the closed-loop system shown in the figure below, is",
+          "image": "q41.png",
+          "options": {
+            "A": "stable for all $K > 2$.",
+            "B": "unstable for all $K > 2$.",
+            "C": "unstable for all $K > 1$.",
+            "D": "stable for all $K > 1$."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Stability"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "The continuous-time unit impulse signal is applied as an input to a continuous-time linear time-invariant system $\\boldsymbol{S}$. The output is observed to be the continuous-time unit step signal $u(t)$. Which one of the following statements is true?",
+          "options": {
+            "A": "Every bounded input signal applied to $\\boldsymbol{S}$ results in a bounded output signal.",
+            "B": "It is possible to find a bounded input signal which when applied to $\\boldsymbol{S}$ results in an unbounded output signal.",
+            "C": "On applying any input signal to $\\boldsymbol{S}$, the output signal is always bounded.",
+            "D": "On applying any input signal to $\\boldsymbol{S}$ the output signal is always unbounded."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "BIBO Stability"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "The transformer connection given in the figure is part of a balanced 3-phase circuit where the phase sequence is “$abc$”. The primary to secondary turns ratio is 2:1. If ($I_a + I_b + I_c = 0$), then the relationship between $I_A$ and $I_{ad}$ will be",
+          "image": "q43.png",
+          "options": {
+            "A": "$\\frac{|I_A|}{|I_{ad}|} = \\frac{1}{2\\sqrt{3}}$ and $I_{ad}$ lags $I_A$ by $30^\\circ$.",
+            "B": "$\\frac{|I_A|}{|I_{ad}|} = \\frac{1}{2\\sqrt{3}}$ and $I_{ad}$ leads $I_A$ by $30^\\circ$.",
+            "C": "$\\frac{|I_A|}{|I_{ad}|} = 2\\sqrt{3}$ and $I_{ad}$ lags $I_A$ by $30^\\circ$.",
+            "D": "$\\frac{|I_A|}{|I_{ad}|} = 2\\sqrt{3}$ and $I_{ad}$ leads $I_A$ by $30^\\circ$."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical Machines",
+          "topic": "Three-Phase Transformers"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "A DC series motor with negligible series resistance is running at a certain speed driving a load, where the load torque varies as cube of the speed. The motor is fed from a 400 V DC source and draws 40 A armature current. Assume linear magnetic circuit. The external resistance, in $\\Omega$, that must be connected in series with the armature to reduce the speed of the motor by half, is closest to",
+          "options": {
+            "A": "23.28",
+            "B": "4.82",
+            "C": "46.7",
+            "D": "0"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical Machines",
+          "topic": "DC Motors"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "A 3-phase, 400 V, 4 pole, 50 Hz star connected induction motor has the following parameters referred to the stator:\n\n$$R_r' = 1\\,\\Omega, \\quad X_s = X_r' = 2\\,\\Omega$$\n\nStator resistance, magnetizing reactance and core loss of the motor are neglected. The motor is run with constant $V/f$ control from a drive. For maximum starting torque, the voltage and frequency output, respectively, from the drive, is closest to,",
+          "options": {
+            "A": "400 V and 50 Hz",
+            "B": "200 V and 25 Hz",
+            "C": "100 V and 12.5 Hz",
+            "D": "300 V and 37.5 Hz"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical Machines",
+          "topic": "Induction Motors"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "The 3-phase modulating waveforms ($v_a(t)$, $v_b(t)$ and $v_c(t)$), used in sinusoidal PWM in a Voltage Source Inverter (VSI) are\n\n$$v_a(t) = 0.8 \\sin(\\omega t) \\text{ V}$$\n\n$$v_b(t) = 0.8 \\sin\\left(\\omega t - \\frac{2\\pi}{3}\\right) \\text{ V}$$\n\n$$v_c(t) = 0.8 \\sin\\left(\\omega t + \\frac{2\\pi}{3}\\right) \\text{ V}$$\n\nwhere $\\omega = 2\\pi \\times 40$ rad/s is the fundamental frequency. The modulating waveforms are compared with a 10 kHz triangular carrier whose magnitude varies between $+1$ and $-1$. The VSI has a DC link voltage of 600 V and feeds a star connected motor. The per phase fundamental RMS motor voltage, in volts, is closest to",
+          "options": {
+            "A": "169.71",
+            "B": "300.00",
+            "C": "424.26",
+            "D": "212.13"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Electronics",
+          "topic": "Inverters"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "An ideal sinusoidal voltage source $v(t) = 230\\sqrt{2} \\sin(2\\pi \\times 50t)$ V feeds an ideal inductor $L$ through an ideal SCR with firing angle $\\alpha = 0^\\circ$. If $L = 100$ mH, then the peak of the inductor current, in ampere, is closest to",
+          "image": "q47.png",
+          "options": {
+            "A": "20.71",
+            "B": "0",
+            "C": "10.35",
+            "D": "7.32"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Electronics",
+          "topic": "SCR Circuits"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "In the following circuit, the average voltage\n\n$$V_o = 400\\left(1 + \\frac{\\cos \\alpha}{3}\\right) \\text{ V},$$\n\nwhere $\\alpha$ is the firing angle. If the power dissipated in the resistor is 64 W, then the closest value of $\\alpha$ in degrees is",
+          "image": "q48.png",
+          "options": {
+            "A": "35.9",
+            "B": "46.4",
+            "C": "41.4",
+            "D": "0"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Electronics",
+          "topic": "Controlled Rectifiers"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "In the system shown below, the generator was initially supplying power to the grid. A temporary LLLG bolted fault occurs at F very close to circuit breaker 1. The circuit breakers open to isolate the line. The fault self-clears. The circuit breakers reclose and restore the line. Which one of the following diagrams best indicates the rotor accelerating and decelerating areas?",
+          "image": "q49.png",
+          "options": {
+            "A": "Fig. (i)",
+            "B": "Fig. (ii)",
+            "C": "Fig. (iii)",
+            "D": "Fig. (iv)"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Systems",
+          "topic": "Power System Stability"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "An air filled cylindrical capacitor (capacitance $C_0$) of length $L$, with $a$ and $b$ as its inner and outer radii, respectively, consists of two coaxial conducting surfaces. Its cross-sectional view is shown in Fig. (i). In order to increase the capacitance, a dielectric material of relative permittivity $\\varepsilon_r$ is inserted inside 50% of the annular region as shown in Fig. (ii). The value of $\\varepsilon_r$ for which the capacitance of the capacitor in Fig. (ii), becomes $5C_0$ is",
+          "image": "q50.png",
+          "options": {
+            "A": "4",
+            "B": "5",
+            "C": "9",
+            "D": "10"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetic Fields",
+          "topic": "Capacitance"
+        },
+        {
+          "number": 51,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Let $\\boldsymbol{a_R}$ be the unit radial vector in the spherical co-ordinate system. For which of the following value(s) of $n$, the divergence of the radial vector field $\\boldsymbol{f(R)} = \\boldsymbol{a_R} \\frac{1}{R^n}$ is independent of $R$?",
+          "options": {
+            "A": "$-2$",
+            "B": "$-1$",
+            "C": "1",
+            "D": "2"
+          },
+          "answer": "B,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetic Fields",
+          "topic": "Divergence"
+        },
+        {
+          "number": 52,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider two coupled circuits, having self-inductances $L_1$ and $L_2$, that carry non-zero currents $I_1$ and $I_2$, respectively. The mutual inductance between the circuits is $M$ with unity coupling coefficient. The stored magnetic energy of the coupled circuits is minimum at which of the following value(s) of $\\frac{I_1}{I_2}$ ?",
+          "options": {
+            "A": "$-\\frac{M}{L_1}$",
+            "B": "$-\\frac{M}{L_2}$",
+            "C": "$-\\frac{L_1}{M}$",
+            "D": "$-\\frac{L_2}{M}$"
+          },
+          "answer": "A,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetic Fields",
+          "topic": "Coupled Inductors"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "Let $(x, y) \\in \\Re^2$. The rate of change of the real valued function,\n\n$$V(x, y) = x^2 + x + y^2 + 1$$\n\nat the origin in the direction of the point $(1,2)$ is ______ (round off to the nearest integer).",
+          "answer": "0,1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Directional Derivative"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "Consider ordinary differential equations given by\n\n$$\\dot{x}_1(t) = 2x_2(t)$$\n\n$$\\dot{x}_2(t) = r(t)$$\n\nwith initial conditions $x_1(0) = 1$ and $x_2(0) = 0$.\n\nIf $r(t) = \\begin{cases} 1, & t \\geq 0 \\\\ 0, & t < 0 \\end{cases}$, then at $t = 1$, $x_1(t) =$ ______ (round off to the nearest integer).",
+          "answer": "2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "Let $C$ be a clockwise oriented closed curve in the complex plane defined by $|z| = 1$. Further, let $f(z) = jz$ be a complex function, where $j = \\sqrt{-1}$. Then, $\\oint_C f(z)dz =$ ______ (round off to the nearest integer).",
+          "answer": "0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Integration"
+        },
+        {
+          "number": 56,
+          "type": "NUMERIC",
+          "text": "The op-amps in the following circuit are ideal. The voltage gain of the circuit is ______ (round off to the nearest integer).",
+          "image": "q56.png",
+          "answer": "2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 57,
+          "type": "NUMERIC",
+          "text": "The switch (S) closes at $t = 0$ sec. The time, in sec, the capacitor takes to charge to 50 V is ______ (round off to one decimal place).",
+          "image": "q57.png",
+          "answer": "4.0,4.2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Transient Analysis"
+        },
+        {
+          "number": 58,
+          "type": "NUMERIC",
+          "text": "In an experiment to measure the active power drawn by a single-phase RL Load connected to an AC source through a 2 $\\Omega$ resistor, three voltmeters are connected as shown in the figure below. The voltmeter readings are as follows: $V_{Source} = 200$ V, $V_R = 9$ V, $V_{Load} = 199$ V. Assuming perfect resistors and ideal voltmeters, the Load-active power measured in this experiment, in W, is ______ (round off to one decimal place).",
+          "image": "q58.png",
+          "answer": "78.0,81.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Power Measurement"
+        },
+        {
+          "number": 59,
+          "type": "NUMERIC",
+          "text": "In the Wheatstone bridge shown below, the sensitivity of the bridge in terms of change in balancing voltage $E$ for unit change in the resistance $R$, in mV/$\\Omega$, is ______ (round off to two decimal places).",
+          "image": "q59.png",
+          "answer": "-2.00,-1.94",
+          "alsoAccepted": [
+            "1.94,2.00"
+          ],
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Bridges",
+          "note": "Official key: -2.00 to -1.94 OR 1.94 to 2.00."
+        },
+        {
+          "number": 60,
+          "type": "NUMERIC",
+          "text": "The steady state capacitor current of a conventional DC-DC buck converter, working in CCM, is shown in one switching cycle. If the input voltage is 30 V, the value of the inductor used, in mH, is ______ (round off to one decimal place).",
+          "image": "q60.png",
+          "answer": "1.7,1.9",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "DC-DC Converters"
+        },
+        {
+          "number": 61,
+          "type": "NUMERIC",
+          "text": "An ideal low pass filter has frequency response given by\n\n$$H(j\\omega) = \\begin{cases} 1, & |\\omega| \\leq 200\\pi \\\\ 0, & \\text{otherwise} \\end{cases}$$\n\nLet $h(t)$ be its time domain representation. Then $h(0) =$ ______ (round off to the nearest integer).",
+          "answer": "200",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Signals and Systems",
+          "topic": "Fourier Transform"
+        },
+        {
+          "number": 62,
+          "type": "NUMERIC",
+          "text": "Consider the state-space model\n\n$$\\dot{\\boldsymbol{x}}(t) = A\\boldsymbol{x}(t) + Br(t),$$\n\n$$y(t) = C\\boldsymbol{x}(t)$$\n\nwhere $\\boldsymbol{x}(t)$, $r(t)$, $y(t)$ are the state, input and output, respectively. The matrices $A, B, C$ are given below\n\n$$A = \\begin{bmatrix} 0 & 1 \\\\ -2 & -3 \\end{bmatrix}, \\; B = \\begin{bmatrix} 0 \\\\ 1 \\end{bmatrix}, \\; C = \\begin{bmatrix} 1 & 0 \\end{bmatrix}$$\n\nThe sum of the magnitudes of the poles is ______ (round off to nearest integer).",
+          "answer": "3",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "State Space"
+        },
+        {
+          "number": 63,
+          "type": "NUMERIC",
+          "text": "Using shunt capacitors, the power factor of a 3-phase, 4 kV induction motor (drawing 390 kVA at 0.77 pf lag) is to be corrected to 0.85 pf lag. The line current of the capacitor bank, in A, is ______ (round off to one decimal place).",
+          "answer": "8.5,10.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Power Factor Correction"
+        },
+        {
+          "number": 64,
+          "type": "NUMERIC",
+          "text": "Two units, rated at 100 MW and 150 MW, are enabled for economic load dispatch. When the overall incremental cost is 10,000 Rs./MWh, the units are dispatched to 50 MW and 80 MW respectively. At an overall incremental cost of 10,600 Rs./MWh, the power output of the units are 80 MW and 92 MW, respectively. The total plant MW-output (without overloading any unit) at an overall incremental cost of 11,800 Rs./MWh is ______ (round off to the nearest integer).",
+          "answer": "216",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Economic Load Dispatch"
+        },
+        {
+          "number": 65,
+          "type": "NUMERIC",
+          "text": "A controller $D(s)$ of the form $(1 + K_D s)$ is to be designed for the plant $G(s) = \\frac{1000\\sqrt{2}}{s(s+10)^2}$ as shown in the figure. The value of $K_D$ that yields a phase margin of $45^\\circ$ at the gain cross-over frequency of 10 rad/sec is ______ (round off to one decimal place).",
+          "image": "q65.png",
+          "answer": "0.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Compensators"
+        }
+      ]
+    }
+  ]
+}
