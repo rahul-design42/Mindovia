@@ -18,14 +18,6 @@ export const tilesOf = (space: Space): SpaceTile[] => [
       note: can(space).student ? 'Yours and others' : plural(space.stats.classes, 'class').replace(/classs$/, 'classes'),
     },
     { title: 'Exams', icon: 'file', bg: c.blue, note: can(space).student ? 'Take and review' : 'Set and mark' },
-    { title: 'Library', icon: 'book', bg: c.yellow, note: 'Notes and lectures' },
-    {
-      title: 'Homework',
-      icon: 'pencil',
-      bg: c.green,
-      note: can(space).student ? 'Hand in your work' : 'Give and check',
-      badge: space.homeworkToDo ? `${space.homeworkToDo} to do` : space.homeworkToCheck ? `${space.homeworkToCheck} to check` : undefined,
-    },
     ...(can(space).student || space.attendance?.see
       ? [
           {
@@ -61,7 +53,6 @@ export const tilesOf = (space: Space): SpaceTile[] => [
       note: `${space.stats.teachers + space.stats.students} here`,
       badge: space.waiting ? `${space.waiting} waiting` : undefined,
     },
-    { title: 'About', icon: 'info', bg: c.white, note: 'Who we are' },
   ];
 
 /** Where a tile leads. */

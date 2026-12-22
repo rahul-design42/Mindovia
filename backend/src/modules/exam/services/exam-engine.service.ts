@@ -49,6 +49,11 @@ export const oid = (value: unknown, what = 'Exam') => {
   return String(value);
 };
 export const text = (value: unknown, max: number) => String(value ?? '').trim().slice(0, max);
+/** Exam rules/instructions: one entry per non-empty line, trimmed and bounded. */
+const cleanRules = (value: unknown): string[] => {
+  const lines = Array.isArray(value) ? value : typeof value === 'string' ? value.split(/\r?\n/) : [];
+  return lines.map((line) => text(line, 500)).filter(Boolean).slice(0, 30);
+};
 /** The options sent in as right, checked against the question, as they are stored. */
 const keyFrom = (question: any, given: unknown) => {
   if (question.questionType === 'DESCRIPTIVE') throw new ApiError(400, 'A written question has no right option');
@@ -90,8 +95,8 @@ const draftExam = async (examId: unknown, userId: Id) => {
 const openExam = async (examId: unknown, userId: Id) => {
   const exam = await Exam.findById(oid(examId));
   if (!exam || exam.status !== 'published') throw new ApiError(404, 'Exam not found');
-  // Taken down by Mindovia: it stays with its owner, who can read it but not take it.
-  if (exam.blocked) throw new ApiError(same(exam.ownerId, userId) ? 403 : 404, same(exam.ownerId, userId) ? 'Mindovia removed this exam' : 'Exam not found');
+  // Taken down by Mindoviaa: it stays with its owner, who can read it but not take it.
+  if (exam.blocked) throw new ApiError(same(exam.ownerId, userId) ? 403 : 404, same(exam.ownerId, userId) ? 'Mindoviaa removed this exam' : 'Exam not found');
   if (exam.visibility === 'institution' && (same(exam.ownerId, userId) || (await membership(exam.institutionId as any, userId)))) await mustBeOpen(exam.institutionId);
   if (same(exam.ownerId, userId)) return exam;
   const m = exam.visibility === 'institution' && exam.institutionId ? await membership(exam.institutionId, userId) : null;
@@ -284,13 +289,15 @@ const OF_A_QUESTION = [
   'questionType', 'questionText', 'options', 'image', 'optionImages', 'files', 'partial', 'correctAnswer', 'alsoAccepted', 'wordLimit', 'marks', 'negativeMarks',
   'explanation', 'modelAnswer', 'evaluationType', 'subject', 'topic', 'doubts'
 ];
-export type Pack = { durationMinutes: number; passages: { text: string; image?: any; files?: string[] }[]; sections: { title: string; questions: any[] }[] };
+export type Pack = { durationMinutes: number; description?: string; instructions?: string[]; passages: { text: string; image?: any; files?: string[] }[]; sections: { title: string; questions: any[] }[] };
 /** Everything in an exam, free of the database. `sound`: without the questions found faulty after publishing. */
 const packOf = async (exam: any, sound = false): Promise<Pack> => {
   const { sections, questions } = await paperOf(exam._id);
   const passages: any[] = await Passage.find({ examId: exam._id }).sort({ createdAt: 1 }).lean();
   return {
     durationMinutes: exam.durationMinutes,
+    ...(exam.description ? { description: exam.description } : {}),
+    ...(exam.instructions?.length ? { instructions: exam.instructions } : {}),
     passages: passages.map((p) => ({ text: p.text, image: p.image, files: p.files })),
     sections: sections.map((s: any) => ({
       title: s.title,
@@ -333,7 +340,8 @@ export class ExamEngine {
     }
     return {
       tags: Object.keys(tags).sort().map((subject) => ({ subject, topics: tags[subject].sort() })),
-      _id: exam._id, title: exam.title, durationMinutes: exam.durationMinutes, status: exam.status,
+      _id: exam._id, title: exam.title, description: exam.description ?? '', instructions: exam.instructions ?? [], language: exam.language ?? 'english',
+      durationMinutes: exam.durationMinutes, status: exam.status,
       totalQuestions: questions.length, totalMarks: round2(questions.reduce((s: number, q: any) => s + (q.marks ?? 0), 0)),
       attempts,
       sections: sections.map((s: any) => ({ _id: s._id, title: s.title })),
@@ -351,6 +359,17 @@ export class ExamEngine {
     if (body.title !== undefined) {
       exam.title = text(body.title, 150);
       if (!exam.title) throw new ApiError(400, 'Give the exam a title');
+    }
+    if (body.description !== undefined) {
+      exam.description = text(body.description, 2000);
+    }
+    if (body.instructions !== undefined) {
+      exam.instructions = cleanRules(body.instructions);
+    }
+    if (body.language !== undefined) {
+      const lang = String(body.language).toLowerCase();
+      if (!['english', 'hindi', 'bilingual'].includes(lang)) throw new ApiError(400, 'Choose a valid language');
+      exam.language = lang;
     }
     if (body.durationMinutes !== undefined) {
       const minutes = Math.round(Number(body.durationMinutes));
@@ -598,7 +617,7 @@ export class ExamEngine {
     const exam: any = await Exam.findById(oid(examId));
     if (!exam) throw new ApiError(404, 'Exam not found');
     const owner = same(exam.ownerId, userId);
-    if (exam.blocked) throw new ApiError(owner ? 403 : 404, owner ? 'Mindovia removed this exam' : 'Exam not found');
+    if (exam.blocked) throw new ApiError(owner ? 403 : 404, owner ? 'Mindoviaa removed this exam' : 'Exam not found');
     if (exam.status === 'published' && exam.visibility === 'institution') {
       if (!owner && !(await isStaff(exam, userId))) {
         if (!(await membership(exam.institutionId, userId))) throw new ApiError(404, 'Exam not found');
@@ -631,7 +650,8 @@ export class ExamEngine {
     const ready = !!sharedFrom && !pack.sections.some((s) => s.questions.some(unfinished));
     // A draft until everything is in it.
     const exam: any = await Exam.create({
-      title, ownerId: userId, status: 'draft', visibility: 'private', examCategory: 'PERSONAL', durationMinutes: pack.durationMinutes, sharedFrom
+      title, ownerId: userId, status: 'draft', visibility: 'private', examCategory: 'PERSONAL', durationMinutes: pack.durationMinutes,
+      description: pack.description, instructions: pack.instructions, sharedFrom
     });
     try {
       const passages: Id[] = [];
@@ -736,7 +756,8 @@ export class ExamEngine {
     const objective = questions.filter((q: any) => q.questionType !== 'DESCRIPTIVE');
     const uniform = (pick: (q: any) => number) => (objective.length && objective.every((q: any) => pick(q) === pick(objective[0])) ? pick(objective[0]) : null);
     return {
-      _id: exam._id, title: exam.title, questions: questions.length, marks: exam.totalMarks, durationMinutes: exam.durationMinutes + extra, extraMinutes: extra,
+      _id: exam._id, title: exam.title, description: exam.description ?? '', instructions: exam.instructions ?? [], language: exam.language ?? 'english',
+      questions: questions.length, marks: exam.totalMarks, durationMinutes: exam.durationMinutes + extra, extraMinutes: extra,
       canShare: !onlyLooking() && (await ExamEngine.shareable(exam._id, userId).then(() => true, () => false)),
       personal, owner: same(exam.ownerId, userId), staff: await isStaff(exam, userId), ...w,
       // Filled only when every objective question is marked the same way.

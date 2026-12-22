@@ -12,6 +12,9 @@ import { c } from '@/ui/theme';
 type Summary = {
   _id: string;
   title: string;
+  description?: string;
+  instructions?: string[];
+  language?: string;
   questions: number;
   marks: number;
   durationMinutes: number;
@@ -124,6 +127,11 @@ export default function InstructionsScreen() {
             <T size={28} lh={34} w={800}>
               {data.title}
             </T>
+            {data.description ? (
+              <T size={16} lh={22} w={600} color={c.soft}>
+                {data.description}
+              </T>
+            ) : null}
             <Row gap={12}>
               {(
                 [
@@ -169,6 +177,25 @@ export default function InstructionsScreen() {
                 </Row>
               ))}
             </Card>
+            {data.instructions?.length ? (
+              <Card lift={5} gap={12}>
+                <T size={19} lh={24} w={800} heading>
+                  {data.personal ? 'Exam rules' : 'Rules from your teacher'}
+                </T>
+                {data.instructions.map((rule, i) => (
+                  <Row key={`${i}-${rule}`} gap={12} style={{ alignItems: 'flex-start' }}>
+                    <Tile size={28} radius={14} bg={c.purple}>
+                      <T size={14} lh={18} w={800}>
+                        {i + 1}
+                      </T>
+                    </Tile>
+                    <T size={16} lh={22} w={600} style={{ flex: 1 }}>
+                      {rule}
+                    </T>
+                  </Row>
+                ))}
+              </Card>
+            ) : null}
             {data.rubric?.length ? (
               <Card lift={4} gap={12}>
                 {data.rubric.map((r) => (

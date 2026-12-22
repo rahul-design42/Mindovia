@@ -63,7 +63,7 @@ export type Message = {
   text: string;
   files: StoredFile[];
   /** Something of the app sent with it, to be copied. */
-  shared?: { kind: SharedKind; title: string; line: string } | null;
+  shared?: { kind: SharedKind; title: string; line: string; by?: string } | null;
   deleted: boolean;
   edited: boolean;
   replyTo: { _id: string; senderId: string; senderName: string; text: string } | null;

@@ -4,10 +4,11 @@ import api from '@/services/api';
 import { day, Note, useAction, useFresh, useLoad, Waiting } from '@/ui/data';
 import { plural, swap } from '@/ui/exams';
 import { type StoredFile } from '@/ui/files';
-import { Body, Button, Card, Footer, Header, Row, Screen, T } from '@/ui/kit';
+import { Body, Button, Card, Footer, Header, Row, Screen, T, Tag } from '@/ui/kit';
 import type { ScreenKey } from '@/ui/routes';
 import { Work } from '@/ui/saved';
 import { SHARED, type SharedKind } from '@/ui/share';
+import { c } from '@/ui/theme';
 
 type Shared = {
   kind: SharedKind;
@@ -22,7 +23,7 @@ type Shared = {
   file: StoredFile | null;
   /** Where the person's own copy, or the original, opens. */
   have: { screen: ScreenKey; id: string } | null;
-  /** Mindovia took the exam down. */
+  /** Mindoviaa took the exam down. */
   removed: boolean;
 };
 
@@ -46,7 +47,7 @@ export default function SharedScreen() {
           <Waiting error={id ? error : 'Open this from a chat.'} retry={reload} />
         ) : (
           <>
-            <Card bg={look.bg} lift={5} gap={6}>
+            <Card bg={look.bg} lift={5} gap={8}>
               <T size={22} lh={28} w={800} heading>
                 {data.title}
               </T>
@@ -54,6 +55,11 @@ export default function SharedScreen() {
                 <T size={15} lh={20} w={700}>
                   {data.line}
                 </T>
+              ) : null}
+              {data.by ? (
+                <Row>
+                  <Tag title={`Shared by ${data.by}`} bg={c.white} />
+                </Row>
               ) : null}
             </Card>
             {data.sections.length ? (
@@ -71,17 +77,17 @@ export default function SharedScreen() {
               </Card>
             ) : null}
             <Work kind={data.kind} text={data.text} url={data.url} file={data.file} />
-            <Note bad text={data.removed ? 'Mindovia removed this exam' : problem} />
+            <Note bad text={data.removed ? 'Mindoviaa removed this exam' : problem} />
           </>
         )}
       </Body>
-      {data && !data.removed ? (
+      {data && !data.removed && (data.have || data.kind === 'exam' || data.kind === 'paper') ? (
         <Footer>
           {data.have ? (
             <Button title="Open" dark arrow flex onPress={() => swap(data.have!.screen, { id: data.have!.id })} />
           ) : (
             <Button
-              title={busy ? 'Adding…' : data.kind === 'exam' || data.kind === 'paper' ? 'Add to My exams' : 'Save'}
+              title={busy ? 'Adding…' : 'Add to My exams'}
               icon="plus"
               dark
               flex

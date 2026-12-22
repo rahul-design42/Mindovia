@@ -72,6 +72,7 @@ router.post('/:id/ownership/transfer', institutionController.transferOwnership);
 // Calendar
 router.get('/:id/calendar', institutionController.getCalendarEvents);
 router.post('/:id/calendar', institutionController.createCalendarEvent);
+router.put('/:id/calendar/settings', institutionController.saveCalendarSettings);
 router.delete('/:id/calendar/:eventId', institutionController.deleteCalendarEvent);
 
 export default router;

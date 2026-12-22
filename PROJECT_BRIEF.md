@@ -1,10 +1,10 @@
-# Mindovia: Project Brief
+# Mindoviaa: Project Brief
 
 > Context for an AI assistant or new developer. Status is based on reading the code in December 2026, not on full end-to-end testing. "Planned" features do not exist yet; do not assume they do.
 
 ## 1. Summary
 
-Mindovia is an educational app for Android, iOS and web. It serves two purposes in one account:
+Mindoviaa is an educational app for Android, iOS and web. It serves two purposes in one account:
 
 1. **Independent preparation:** a student studies alone, turns available question papers into custom exams, practises them repeatedly, and sees which topics are weak.
 2. **Teaching spaces:** a teacher or institution runs a space inside the app. Students join it to access its classes, content, exams and announcements.

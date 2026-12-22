@@ -240,7 +240,7 @@ export function Screen({ children, size = 'form' }: { children: React.ReactNode;
 export function useTitle(title?: string) {
   useFocusEffect(
     useCallback(() => {
-      if (web && title && typeof document !== 'undefined') document.title = title === 'Mindovia' ? title : `${title} · Mindovia`;
+      if (web && title && typeof document !== 'undefined') document.title = title === 'Mindoviaa' ? title : `${title} · Mindoviaa`;
     }, [title]),
   );
 }

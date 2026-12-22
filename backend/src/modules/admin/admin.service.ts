@@ -139,14 +139,14 @@ export const AdminService = {
         await Session.deleteMany({ userId: u._id });
         kick(u._id);
         await log(adminId, 'ADMIN_SUSPEND_USER', `Suspended ${u.displayName}: ${reason}`, { id: u._id, type: 'User' });
-        mail(u.email, 'Your Mindovia account is suspended', `Your account has been suspended.\n\nReason: ${reason}${await help()}`);
+        mail(u.email, 'Your Mindoviaa account is suspended', `Your account has been suspended.\n\nReason: ${reason}${await help()}`);
         return { suspended: true };
     },
     async restoreUser(adminId: string, id: unknown) {
         const u: any = await User.findOneAndUpdate({ _id: oid(id, 'Account'), suspendedAt: { $ne: null } }, { suspendedAt: null, $unset: { suspendReason: 1 } });
         if (!u) throw new ApiError(400, 'This account is not suspended');
         await log(adminId, 'ADMIN_RESTORE_USER', `Restored ${u.displayName}`, { id: u._id, type: 'User' });
-        mail(u.email, 'Your Mindovia account is open again', 'Your account has been restored. You can sign in again.');
+        mail(u.email, 'Your Mindoviaa account is open again', 'Your account has been restored. You can sign in again.');
         return { suspended: false };
     },
     /** Signs the person out of every device. They can sign in again. */
@@ -172,7 +172,7 @@ export const AdminService = {
             await Session.deleteMany({ userId: u._id });
             kick(u._id);
             await log(adminId, 'ADMIN_MAKE_ADMIN', `Added ${u.displayName} to the admin team`, { id: u._id, type: 'User' });
-            mail(u.email, 'You are now a Mindovia admin', 'You were added to the Mindovia admin team. Sign in again to see the admin tools.');
+            mail(u.email, 'You are now a Mindoviaa admin', 'You were added to the Mindoviaa admin team. Sign in again to see the admin tools.');
             return { globalRole: 'Platform Admin' };
         }
         if (same(id, adminId)) throw new ApiError(400, 'Another admin has to remove you');
@@ -241,7 +241,7 @@ export const AdminService = {
         if (!i) throw new ApiError(400, 'Only an open institution can be suspended');
         await log(adminId, 'ADMIN_SUSPEND_INSTITUTION', `Suspended ${i.name}: ${reason}`, { id: i._id, type: 'Institution' }, i._id);
         const owner = await User.findById(i.ownerId).select('email');
-        mail(owner?.email, `${i.name} is suspended`, `${i.name} has been suspended on Mindovia.\n\nReason: ${reason}${await help()}`);
+        mail(owner?.email, `${i.name} is suspended`, `${i.name} has been suspended on Mindoviaa.\n\nReason: ${reason}${await help()}`);
         await NotifyService.send([i.ownerId], { kind: 'platform', title: `${i.name} is suspended`, body: reason });
         return { status: 'Suspended' };
     },
@@ -250,7 +250,7 @@ export const AdminService = {
         if (!i) throw new ApiError(400, 'This institution is not suspended');
         await log(adminId, 'ADMIN_RESTORE_INSTITUTION', `Restored ${i.name}`, { id: i._id, type: 'Institution' }, i._id);
         const owner = await User.findById(i.ownerId).select('email');
-        mail(owner?.email, `${i.name} is open again`, `${i.name} has been restored on Mindovia.`);
+        mail(owner?.email, `${i.name} is open again`, `${i.name} has been restored on Mindoviaa.`);
         await NotifyService.send([i.ownerId], { kind: 'platform', title: `${i.name} is open again` });
         return { status: 'Active' };
     },
@@ -289,7 +289,7 @@ export const AdminService = {
         await log(adminId, on ? 'ADMIN_REMOVE_EXAM' : 'ADMIN_RESTORE_EXAM', on ? `Removed the exam “${e.title}”: ${reason}` : `Put back the exam “${e.title}”`, { id: e._id, type: 'Exam' }, e.institutionId);
         if (e.ownerId) {
             await NotifyService.send([e.ownerId], {
-                kind: 'platform', title: on ? `Mindovia removed your exam “${e.title}”` : `Your exam “${e.title}” is back`, body: reason, screen: 'myExams'
+                kind: 'platform', title: on ? `Mindoviaa removed your exam “${e.title}”` : `Your exam “${e.title}” is back`, body: reason, screen: 'myExams'
             });
         }
         return { removed: on };

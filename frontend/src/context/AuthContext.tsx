@@ -1,6 +1,6 @@
 import React, { createContext, useCallback, useContext, useEffect, useState } from 'react';
 
-import api, { setUnauthorizedHandler } from '../services/api';
+import api, { clearCache, setAuthToken, setUnauthorizedHandler } from '../services/api';
 import { storage } from '../services/storage';
 import { User } from '../types';
 
@@ -21,6 +21,8 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   const [loading, setLoading] = useState(true);
 
   const clear = useCallback(async () => {
+    setAuthToken(null);
+    clearCache();
     setUser(null);
     setToken(null);
     await storage.remove('token');
@@ -39,6 +41,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         const savedToken = await storage.get('token');
         const savedUser = await storage.get('user');
         if (savedToken && savedUser) {
+          setAuthToken(savedToken);
           setUser(JSON.parse(savedUser));
           setToken(savedToken);
           // Show the saved copy at once and refresh it in the background.
@@ -60,6 +63,8 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   }, []);
 
   const signIn = async (userData: User, userToken: string) => {
+    clearCache();
+    setAuthToken(userToken);
     await storage.set('token', userToken);
     await storage.set('user', JSON.stringify(userData));
     setToken(userToken);

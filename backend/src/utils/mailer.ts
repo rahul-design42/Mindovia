@@ -25,7 +25,7 @@ export const sendMail = async (to: string, subject: string, text: string) => {
       headers: { 'api-key': key, 'content-type': 'application/json' },
       signal: AbortSignal.timeout(10000),
       body: JSON.stringify({
-        sender: { name: 'Mindovia', email: from },
+        sender: { name: 'Mindoviaa', email: from },
         to: [{ email: to }],
         subject,
         textContent: text,

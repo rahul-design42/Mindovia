@@ -220,7 +220,7 @@ test('drafts, faulty questions, exams taken down, and requests', async () => {
   assert.match(m.shared.line, /^1 question ·/);
   await Question.updateMany({ examId: e.id }, { cancelled: true });
   assert.equal((await share(s1, { kind: 'exam', id: e.id, conversationIds: [id] })).status, 400);
-  // Taken down by Mindovia: not shared any more, and not added from an earlier message either.
+  // Taken down by Mindoviaa: not shared any more, and not added from an earlier message either.
   await Exam.updateOne({ _id: e.id }, { blocked: true });
   assert.equal((await share(s1, { kind: 'exam', id: e.id, conversationIds: [id] })).status, 403);
   assert.deepEqual([(await look(s2, m._id)).data.removed, (await add(s2, m._id)).status], [true, 403]);

@@ -83,16 +83,16 @@ export default function SpaceScreen() {
         ) : (
           <>
             {data.status === 'Pending Approval' ? (
-              <Note icon="clock" text="Mindovia is checking this institution. It opens once it is approved." />
+              <Note icon="clock" text="Mindoviaa is checking this institution. It opens once it is approved." />
             ) : null}
             {data.status === 'Suspended' ? (
               <Note
                 bad
-                text={data.reviewNote ? `Mindovia suspended this institution: ${data.reviewNote}` : 'Mindovia has suspended this institution.'}
+                text={data.reviewNote ? `Mindoviaa suspended this institution: ${data.reviewNote}` : 'Mindoviaa has suspended this institution.'}
               />
             ) : null}
             {data.status === 'Rejected' ? (
-              <Note bad text={data.reviewNote ? `Not approved: ${data.reviewNote}` : 'Mindovia did not approve this institution.'} />
+              <Note bad text={data.reviewNote ? `Not approved: ${data.reviewNote}` : 'Mindoviaa did not approve this institution.'} />
             ) : null}
             {isShut(data) && data.status !== 'Suspended' && data.status !== 'Rejected' ? <Note bad text="This institution has closed." /> : null}
             <Row gap={12} style={{ alignItems: 'center' }}>

@@ -10,6 +10,13 @@
   "durationMinutes": 180,
   "totalMarks": 300,
   "totalQuestions": 13,
+  "instructions": [
+    "Total duration: 180 minutes (3 hours).",
+    "This paper has 13 questions carrying a total of 300 marks.",
+    "All questions require written (descriptive) answers and carry no negative marking. Stick to the word limit shown with each question.",
+    "Written answers are self-evaluated after submission.",
+    "Qualifying language paper (300 marks): Marks are not counted toward the final merit ranking."
+  ],
   "source": {
     "site": "https://www.upsc.gov.in/archived-exam-documents/question-papers/",
     "file": "HINDI_1.pdf",

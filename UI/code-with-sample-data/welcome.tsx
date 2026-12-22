@@ -14,7 +14,7 @@ export default function WelcomeScreen() {
             </T>
           </Tile>
           <T size={40} lh={44} w={800}>
-            Mindovia
+            Mindoviaa
           </T>
         </Row>
         <T size={32} lh={36} w={800}>

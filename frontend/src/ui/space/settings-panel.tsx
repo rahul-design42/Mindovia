@@ -77,7 +77,7 @@ export function SettingsPanel({ id }: { id: string }) {
         <RolesRow id={data._id} />
       ) : (
         <>
-          {data.status !== 'Active' ? <Note icon="clock" text="These codes start working when Mindovia approves your institution." /> : null}
+          {data.status !== 'Active' ? <Note icon="clock" text="These codes start working when Mindoviaa approves your institution." /> : null}
           <Note bad text={action.error} />
           <DetailsCard key={data._id} place={data} onSaved={reload} />
           <Card lift={4} gap={10}>

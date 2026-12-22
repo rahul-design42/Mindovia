@@ -97,14 +97,30 @@ export const getClassById = asyncHandler(async (req: Request, res: Response) => 
         { path: 'subjects.teacherId', select: 'displayName avatar' }
     ]);
     const c: any = cls;
+    const isStudent = member.role === 'Student';
+    const seesAllSubjects = manages || admin;
+    const visibleSubjects = c.subjects.filter((s: any) => {
+        if (seesAllSubjects) return true;
+        if (isStudent) return (s.mode ?? 'core') !== 'elective' || (s.students ?? []).some((sid: unknown) => same(sid, req.user.id));
+        // Other teachers only see subjects they actually teach.
+        return same(s.teacherId?._id ?? s.teacherId, req.user.id);
+    });
     res.status(200).json(new ApiResponse(200, {
         _id: c._id, institutionId: c.institutionId, name: c.name, section: c.section ?? '', teacher: person(c.teacherId),
         students: c.students.filter(Boolean).map(person).sort((a: any, b: any) => a.displayName.localeCompare(b.displayName)),
-        subjects: c.subjects.map((s: any) => ({ _id: s._id, name: s.name, teacher: person(s.teacherId) })),
-        joining: c.joining ?? 'closed', classCode: manages || viewer ? c.classCode : undefined,
+        subjects: visibleSubjects.map((s: any) => ({
+            _id: s._id, name: s.name, teacher: person(s.teacherId),
+            mode: s.mode === 'elective' ? 'elective' : 'core',
+            students: (s.students ?? []).map(String),
+            teaches: !isStudent && !viewer && (manages || same(s.teacherId?._id, req.user.id)),
+            enrolled: !isStudent || (s.mode ?? 'core') !== 'elective' || (s.students ?? []).some((sid: unknown) => same(sid, req.user.id))
+        })),
+        joining: c.joining ?? 'closed',
+        attendanceBy: c.attendanceBy === 'subject' ? 'subject' : 'class',
+        classCode: manages || viewer ? c.classCode : undefined,
         // A student may walk out of a class they could walk into.
-        canLeave: member.role === 'Student' && (c.joining ?? 'closed') !== 'closed',
-        manages, admin, attendance: member.role !== 'Student' && (manages || can('attendance.manage') || c.subjects.some((s: any) => same(s.teacherId?._id, req.user.id)))
+        canLeave: isStudent && (c.joining ?? 'closed') !== 'closed',
+        manages, admin, attendance: !isStudent && (manages || can('attendance.manage') || c.subjects.some((s: any) => same(s.teacherId?._id, req.user.id)))
     }, 'Class fetched'));
 });
 
@@ -118,12 +134,12 @@ export const updateClass = asyncHandler(async (req: Request, res: Response) => {
         cls.joining = joining;
         if (!cls.classCode) cls.classCode = await InstitutionService.generateUniqueJoinCode('S');
     }
-    if (req.body.teacherId !== undefined) {
-        if (!admin) throw new ApiError(403, 'Only an admin can change the class teacher');
-        cls.teacherId = await teacherIn(cls.institutionId, req.body.teacherId);
+    if (req.body.attendanceBy !== undefined) {
+        if (!['class', 'subject'].includes(String(req.body.attendanceBy))) throw new ApiError(400, 'Choose complete class or per subject attendance');
+        cls.attendanceBy = req.body.attendanceBy;
     }
     await cls.save();
-    res.status(200).json(new ApiResponse(200, null, 'Class saved'));
+    res.status(200).json(new ApiResponse(200, { classCode: cls.classCode, attendanceBy: cls.attendanceBy }, 'Class saved'));
 });
 
 /** Sets who is in the class. Only the institution's own students can be put in one. */
@@ -136,6 +152,10 @@ export const setStudents = asyncHandler(async (req: Request, res: Response) => {
     if (members.length !== wanted.length) throw new ApiError(400, 'Only students of this institution can be added');
     const before = cls.students.map(String);
     cls.students = members.map((m: any) => m.userId);
+    const keep = new Set(wanted);
+    for (const s of cls.subjects as any[]) {
+        if (Array.isArray(s.students)) s.students = s.students.filter((sid: unknown) => keep.has(String(sid)));
+    }
     await cls.save();
     await NotifyService.send(wanted.filter((id) => !before.includes(id)), {
         kind: 'class', title: `You were added to ${cls.name}`, screen: 'classDetail', params: { id: String(cls._id) }
@@ -188,7 +208,8 @@ export const addSubject = asyncHandler(async (req: Request, res: Response) => {
     const { cls } = await mustManage(req.params.id, req.user.id);
     if (cls.subjects.length >= MOST_SUBJECTS) throw new ApiError(400, `A class can have ${MOST_SUBJECTS} subjects`);
     const teacherId = req.body.teacherId ? await teacherIn(cls.institutionId, req.body.teacherId) : cls.teacherId;
-    cls.subjects.push({ name: subjectName(cls, req.body.name), teacherId } as any);
+    const mode = req.body.mode === 'elective' ? 'elective' : 'core';
+    cls.subjects.push({ name: subjectName(cls, req.body.name), teacherId, mode, students: [] } as any);
     await cls.save();
     res.status(201).json(new ApiResponse(201, { _id: cls.subjects[cls.subjects.length - 1]._id }, 'Subject added'));
 });
@@ -199,8 +220,30 @@ export const updateSubject = asyncHandler(async (req: Request, res: Response) =>
     if (!subject) throw new ApiError(404, 'Subject not found');
     if (req.body.name !== undefined) subject.name = subjectName(cls, req.body.name, subject._id);
     if (req.body.teacherId !== undefined) subject.teacherId = await teacherIn(cls.institutionId, req.body.teacherId);
+    if (req.body.mode !== undefined) {
+        if (!['core', 'elective'].includes(String(req.body.mode))) throw new ApiError(400, 'Choose core or elective');
+        subject.mode = req.body.mode;
+    }
     await cls.save();
     res.status(200).json(new ApiResponse(200, null, 'Subject saved'));
+});
+
+/** Sets which class students take an elective subject. Allowed for class manager or the subject's assigned teacher. */
+export const setSubjectStudents = asyncHandler(async (req: Request, res: Response) => {
+    const found = await open(req.params.id, req.user.id);
+    const { cls, manages, member, viewer } = found;
+    const subject = cls.subjects.find((s) => same(s._id, req.params.subjectId));
+    if (!subject) throw new ApiError(404, 'Subject not found');
+    const isSubjectTeacher = member.role !== 'Student' && !viewer && same(subject.teacherId, req.user.id);
+    if (!manages && !isSubjectTeacher) throw new ApiError(403, 'Only the owner, teacher, or assigned person can manage subject students');
+    const ids = req.body.studentIds;
+    if (!Array.isArray(ids) || ids.some((i) => !mongoose.isValidObjectId(String(i)))) throw new ApiError(400, 'Choose the students');
+    const allowed = new Set(cls.students.map(String));
+    const picked = [...new Set(ids.map(String))].filter((id) => allowed.has(id));
+    subject.mode = 'elective';
+    subject.students = picked as any;
+    await cls.save();
+    res.status(200).json(new ApiResponse(200, { students: picked.length }, 'Subject students saved'));
 });
 
 export const removeSubject = asyncHandler(async (req: Request, res: Response) => {

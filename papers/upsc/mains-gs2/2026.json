@@ -10,6 +10,12 @@
   "durationMinutes": 180,
   "totalMarks": 250,
   "totalQuestions": 20,
+  "instructions": [
+    "Total duration: 180 minutes (3 hours).",
+    "This paper has 20 questions carrying a total of 250 marks.",
+    "All questions require written (descriptive) answers and carry no negative marking. Stick to the word limit shown with each question.",
+    "Written answers are self-evaluated after submission."
+  ],
   "source": {
     "site": "https://www.upsc.gov.in/exam-documents/question-papers/",
     "file": "QP-CSM-26-010926-GENERAL-STUDIES-PAPER-II-1.pdf",

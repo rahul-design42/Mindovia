@@ -20,7 +20,7 @@ export default function PublishScreen() {
           items={[
             { icon: 'lock', title: 'Only me', note: 'Private practice' },
             { icon: 'building', title: 'My institution', note: 'Polity batch B · 42 students' },
-            { icon: 'globe', title: 'Everyone', note: 'Listed publicly on Mindovia' },
+            { icon: 'globe', title: 'Everyone', note: 'Listed publicly on Mindoviaa' },
           ]}
         />
         <Row style={{ justifyContent: 'space-between', minHeight: 28 }}>

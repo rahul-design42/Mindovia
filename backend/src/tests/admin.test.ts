@@ -189,7 +189,7 @@ test('institutions and exams: listed, suspended, taken down', async () => {
   // Taken down: students no longer get it, its owner is told, and it can be put back.
   assert.equal((await adm('POST', `/exams/${shared._id}/remove`, {}, boss)).status, 400);
   assert.equal((await adm('POST', `/exams/${shared._id}/remove`, { reason: 'Copied paper' }, boss)).data.removed, true);
-  assert.deepEqual([await seen(s1), await bell(tea)], [[], ['Mindovia removed your exam “Unit test 1”']]);
+  assert.deepEqual([await seen(s1), await bell(tea)], [[], ['Mindoviaa removed your exam “Unit test 1”']]);
   assert.deepEqual([(await adm('GET', '/exams?state=removed', undefined, boss)).data.exams[0].reason, (await adm('GET', '/overview', undefined, boss)).data.stats.exams], ['Copied paper', 0]);
   assert.equal((await adm('POST', `/exams/${shared._id}/restore`, {}, boss)).data.removed, false);
   assert.deepEqual(await seen(s1), ['Unit test 1']);
@@ -273,10 +273,10 @@ test('errors, switches, announcements and the public pages', async () => {
   assert.deepEqual(await status('1.0.0'), { maintenance: false, message: '', mustUpdate: false, storeUrl: '', supportEmail: '' });
   for (const wrong of [{ minVersion: 'two' }, { storeUrl: 'http://x.y' }, { supportEmail: 'nope' }]) assert.equal((await adm('PUT', '/settings', wrong, boss)).status, 400);
   assert.equal((await adm('PUT', '/settings', { minVersion: '1.2' }, tea)).status, 403);
-  assert.equal((await adm('PUT', '/settings', { minVersion: '1.2', storeUrl: 'https://play.google.com/store/apps/details?id=x', supportEmail: 'Help@Mindovia.app' }, boss)).status, 200);
-  assert.deepEqual([(await status('1.1.9')).mustUpdate, (await status('1.2.0')).mustUpdate, (await status('1.10')).mustUpdate, (await status()).mustUpdate, (await status('1.0')).supportEmail], [true, false, false, false, 'help@mindovia.app']);
+  assert.equal((await adm('PUT', '/settings', { minVersion: '1.2', storeUrl: 'https://play.google.com/store/apps/details?id=x', supportEmail: 'Help@Mindoviaa.app' }, boss)).status, 200);
+  assert.deepEqual([(await status('1.1.9')).mustUpdate, (await status('1.2.0')).mustUpdate, (await status('1.10')).mustUpdate, (await status()).mustUpdate, (await status('1.0')).supportEmail], [true, false, false, false, 'help@mindoviaa.app']);
   const page = await fetch(base.replace('/api', '/delete-account'));
-  assert.ok(page.status === 200 && (await page.text()).includes('mailto:help@mindovia.app'));
+  assert.ok(page.status === 200 && (await page.text()).includes('mailto:help@mindoviaa.app'));
   for (const p of ['/privacy', '/terms']) assert.equal((await fetch(base.replace('/api', p))).status, 200);
   const settings = (await adm('GET', '/settings', undefined, boss)).data;
   assert.deepEqual([settings.minVersion, settings.team.map((u: any) => u.username)], ['1.2', ['boss']]);
@@ -294,15 +294,15 @@ test('errors, switches, announcements and the public pages', async () => {
   assert.equal((await adm('POST', '/announce', { title: 'Hi', message: '' }, boss)).status, 400);
   assert.equal((await adm('POST', '/announce', { title: 'New feature', message: 'x', audience: 'parents' }, boss)).status, 400);
   await User.updateOne({ username: 'tess' }, { globalRole: 'Teacher' });
-  assert.equal((await adm('POST', '/announce', { title: 'Welcome to Mindovia', message: 'Thank you for joining.' }, boss)).data.sent, 7);
+  assert.equal((await adm('POST', '/announce', { title: 'Welcome to Mindoviaa', message: 'Thank you for joining.' }, boss)).data.sent, 7);
   assert.equal((await adm('POST', '/announce', { title: 'For teachers', message: 'A new marking screen.', audience: 'teachers' }, boss)).data.sent, 1);
-  assert.deepEqual([await bell(tea), await bell(out), await bell(boss)], [['For teachers', 'Welcome to Mindovia'], ['Welcome to Mindovia'], []]);
+  assert.deepEqual([await bell(tea), await bell(out), await bell(boss)], [['For teachers', 'Welcome to Mindoviaa'], ['Welcome to Mindoviaa'], []]);
   assert.equal((await call('GET', '/chat/unread', undefined, tea.token)).data.notifications, 2);
 
   const said = ((await adm('GET', '/activity', undefined, boss)).data as any[]).map((a) => a.text).reverse();
   assert.deepEqual(said, [
     'Set the oldest allowed app version to 1.2', 'Closed the app for maintenance', 'Opened the app again',
-    'Announced to 7 people: Welcome to Mindovia', 'Announced to 1 person: For teachers'
+    'Announced to 7 people: Welcome to Mindoviaa', 'Announced to 1 person: For teachers'
   ]);
 });
 

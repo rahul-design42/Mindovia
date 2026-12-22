@@ -14,7 +14,7 @@ const WHO = [
   { key: 'institutions', icon: 'building', title: 'Institutions', note: 'Institution accounts only' },
 ] as const;
 
-/** One message from Mindovia to everyone, or to one kind of account. It arrives under each person's bell. */
+/** One message from Mindoviaa to everyone, or to one kind of account. It arrives under each person's bell. */
 export default function AdminAnnounceScreen() {
   const [title, setTitle] = useState('');
   const [message, setMessage] = useState('');

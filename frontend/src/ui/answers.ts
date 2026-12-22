@@ -18,7 +18,7 @@ export type Verdict = 'refused' | 'closed' | 'offline' | 'later';
 export function verdict(e: any): Verdict {
   const res = e?.response;
   if (!res) return e?.request || e?.code || e?.message === 'Network Error' ? 'offline' : 'later';
-  // Only Mindovia's own answers count. A proxy or a Wi-Fi page can say 404 as well.
+  // Only Mindoviaa's own answers count. A proxy or a Wi-Fi page can say 404 as well.
   if (res.data?.success !== false) return 'later';
   if (res.status === 409) return 'closed';
   return [400, 404, 413, 422].includes(res.status) ? 'refused' : 'later';

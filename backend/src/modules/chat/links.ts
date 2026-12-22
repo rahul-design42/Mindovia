@@ -11,7 +11,7 @@ import { isChild } from '../../utils/age';
  * ends at once what it allowed.
  *
  * Two adults: any shared institution. Two children: the same.
- * A platform admin and any other adult: always, so that Mindovia can reach the people who use it.
+ * A platform admin and any other adult: always, so that Mindoviaa can reach the people who use it.
  * An adult and a child: only a class they share (its teacher, a subject's teacher or an adult classmate), unless the
  * institution has turned this off; and the institution's own account, which is the institution and not a person.
  */

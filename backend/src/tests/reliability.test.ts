@@ -206,7 +206,7 @@ test('a backup comes back the same, and a damaged or misdirected one is refused'
   const from: any = mongoose.connection.db;
   const { Long, Decimal128, Binary } = mongoose.mongo;
   await from.collection('odd names/ü').insertOne({ long: Long.fromString('9007199254740993'), dec: Decimal128.fromString('1.10'), bin: new Binary(Buffer.from([0, 1, 2])), date: new Date(5), no: null, nested: [{ a: 1.5 }], int: 3 });
-  const root = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'mindovia-')), 'backups');
+  const root = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'mindoviaa-')), 'backups');
   const { folder } = await backup(client, from, root);
   assert.equal(fs.statSync(root).mode & 0o777, 0o700);
   const to = client.db('restored');

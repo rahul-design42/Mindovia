@@ -7,7 +7,7 @@ import { Note, useAction, useLoad, Waiting } from '@/ui/data';
 import { type ExamForEditing, type FullQuestion, answerText, mark, minutes, plural, type SectionName, toCheck, TYPE_NAMES, TYPES } from '@/ui/exams';
 import { DragList } from '@/ui/drag';
 import { Icon } from '@/ui/icons';
-import { Body, Button, Card, Col, Field, go, Header, Link, Press, Row, Screen, T, Tag, Tile } from '@/ui/kit';
+import { Body, Button, Card, Chips, Col, Field, go, Header, Link, Press, Row, Screen, T, Tag, Tile } from '@/ui/kit';
 import { Words } from '@/ui/maths';
 import { c } from '@/ui/theme';
 
@@ -27,9 +27,15 @@ export default function EditExamScreen() {
   );
 }
 
+const LANGUAGES = ['english', 'hindi', 'bilingual'] as const;
+const LANGUAGE_NAMES = ['English', 'Hindi', 'Bilingual'];
+
 function Editor({ exam, viewing, reload }: { exam: ExamForEditing; viewing: boolean; reload: () => Promise<void> }) {
   const [title, setTitle] = useState(exam.title);
   const [time, setTime] = useState(String(exam.durationMinutes));
+  const [description, setDescription] = useState(exam.description ?? '');
+  const [rules, setRules] = useState((exam.instructions ?? []).join('\n'));
+  const [language, setLanguage] = useState<string>(exam.language ?? 'english');
   const [openId, setOpenId] = useState<string | null>(exam.sections[0]?._id ?? null);
   const [adding, setAdding] = useState(false);
   const [name, setName] = useState('');
@@ -45,11 +51,20 @@ function Editor({ exam, viewing, reload }: { exam: ExamForEditing; viewing: bool
         await reload();
       }
     });
-  /** Saves the title and the time if they were changed. False when the server refused them. */
-  const saveDetails = async () => {
-    const body: { title?: string; durationMinutes?: number } = {};
+  const rulesList = (raw: string) =>
+    raw
+      .split(/\r?\n/)
+      .map((line) => line.trim())
+      .filter(Boolean);
+  /** Saves exam details and rules if they were changed. False when the server refused them. */
+  const saveDetails = async (nextLang = language) => {
+    const body: { title?: string; durationMinutes?: number; description?: string; instructions?: string[]; language?: string } = {};
     if (title.trim() && title.trim() !== exam.title) body.title = title;
     if (Number(time) !== exam.durationMinutes) body.durationMinutes = Number(time);
+    if (description.trim() !== (exam.description ?? '')) body.description = description.trim();
+    const nextRules = rulesList(rules);
+    if (nextRules.join('\n') !== (exam.instructions ?? []).join('\n')) body.instructions = nextRules;
+    if (nextLang !== (exam.language ?? 'english')) body.language = nextLang;
     return Object.keys(body).length === 0 || change(() => api.patch(`/exams/${exam._id}`, body));
   };
   // The time may still be in the box, not yet saved, when Publish is pressed.
@@ -86,15 +101,51 @@ function Editor({ exam, viewing, reload }: { exam: ExamForEditing; viewing: bool
       />
       <Body>
         {locked && !viewing ? <Note text="This exam is published, so only its right answers can be changed." /> : null}
-        <Field label="Exam title" value={title} onChangeText={setTitle} onBlur={saveDetails} maxLength={150} editable={!locked} />
+        <Field label="Exam title" value={title} onChangeText={setTitle} onBlur={() => void saveDetails()} maxLength={150} editable={!locked} />
         <Field
           label="Time allowed, in minutes"
           value={time}
           onChangeText={(v) => setTime(v.replace(/[^0-9]/g, '').slice(0, 3))}
-          onBlur={saveDetails}
+          onBlur={() => void saveDetails()}
           keyboardType="number-pad"
           editable={!locked}
         />
+        <Field
+          label="About this exam (optional)"
+          placeholder="Syllabus, level, or a short note for students"
+          value={description}
+          onChangeText={setDescription}
+          onBlur={() => void saveDetails()}
+          multiline
+          maxLength={2000}
+          editable={!locked}
+        />
+        <Field
+          label="Rules and instructions (optional)"
+          placeholder={'One rule per line, shown before students start\ne.g. No calculators allowed\nRead each question carefully'}
+          value={rules}
+          onChangeText={setRules}
+          onBlur={() => void saveDetails()}
+          multiline
+          maxLength={6000}
+          editable={!locked}
+        />
+        {locked ? null : (
+          <Col gap={8}>
+            <T size={15} lh={20} w={700} color={c.soft}>
+              Language
+            </T>
+            <Chips
+              items={LANGUAGE_NAMES}
+              value={[Math.max(0, LANGUAGES.indexOf(language as (typeof LANGUAGES)[number]))]}
+              onPick={(picked) => {
+                const next = LANGUAGES[picked[0] ?? 0] ?? 'english';
+                setLanguage(next);
+                void saveDetails(next);
+              }}
+            />
+          </Col>
+        )}
         <Row gap={8} style={{ flexWrap: 'wrap' }}>
           <Tag title={plural(exam.totalQuestions, 'question')} bg={c.blue} />
           <Tag title={`${mark(exam.totalMarks)} marks`} bg={c.green} />

@@ -392,7 +392,7 @@ test('a deleted account leaves no messages, files, homework or private exams beh
 test('new passwords must be hard to guess; old ones keep working', async () => {
   const { passwordProblem } = await import('../utils/password');
   const who = { username: 'meera_k', email: 'meera.kapoor@example.com', displayName: 'Meera Kapoor' };
-  for (const bad of ['abc123', 'abcdefgh', '12345678', 'password1', 'Password123', 'P@ssw0rd1', 'qwerty2024', '12345678a', 'a1a1a1a1', 'meera2010', 'kapoor123', 'meera_k99', 'mindovia1', 'iloveyou2']) {
+  for (const bad of ['abc123', 'abcdefgh', '12345678', 'password1', 'Password123', 'P@ssw0rd1', 'qwerty2024', '12345678a', 'a1a1a1a1', 'meera2010', 'kapoor123', 'meera_k99', 'mindoviaa1', 'iloveyou2']) {
     assert.ok(passwordProblem(bad, who), bad);
   }
   for (const good of ['river-lamp-42', 'long-enough-1', 'TeaAt4InPune', 'blue7kites!', 'xK9mPq2vLw']) assert.equal(passwordProblem(good, who), '', good);

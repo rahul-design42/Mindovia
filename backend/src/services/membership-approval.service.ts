@@ -115,7 +115,7 @@ export class MembershipApprovalService {
         if (!owner) continue;
         sendMail(
           owner.email, 'A teacher asked to teach at another institution',
-          `${person?.displayName ?? 'A teacher'} teaches at ${place.name} and has asked to also teach at ${institution.name}.\n\nThey can join only if you allow it. Open People, then Requests, in Mindovia to answer.`
+          `${person?.displayName ?? 'A teacher'} teaches at ${place.name} and has asked to also teach at ${institution.name}.\n\nThey can join only if you allow it. Open People, then Requests, in Mindoviaa to answer.`
         ).catch(() => {});
       }
     }

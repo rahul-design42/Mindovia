@@ -10,6 +10,13 @@
   "durationMinutes": 180,
   "totalMarks": 100,
   "totalQuestions": 65,
+  "instructions": [
+    "Total duration: 180 minutes (3 hours).",
+    "This paper has 65 questions carrying a total of 100 marks.",
+    "Multiple-Choice Questions (MCQ): Only one option is correct. 1-mark MCQ: -0.33 for wrong answer; 2-mark MCQ (linked/no penalty): no negative marking; 2-mark MCQ: -0.67 for wrong answer.",
+    "Unanswered questions carry 0 marks.",
+    "On-screen virtual scientific calculator is permitted; physical calculators and electronic gadgets are not allowed."
+  ],
   "source": {
     "site": "gate2024.iisc.ac.in",
     "file": "CE2012.pdf",

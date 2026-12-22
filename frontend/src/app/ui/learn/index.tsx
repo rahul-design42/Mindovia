@@ -33,7 +33,7 @@ export default function LearnScreen() {
   const owns = !!data?.some((m) => m.role === 'Owner' && m.institution.status !== 'Rejected');
   return (
     <Screen size="page">
-      <TopBar eyebrow={admin ? 'All of Mindovia' : 'Your spaces'} title={admin ? 'Space' : 'Learn'} />
+      <TopBar eyebrow={admin ? 'All of Mindoviaa' : 'Your spaces'} title={admin ? 'Space' : 'Learn'} />
       <Body gap={16}>
         <Press onPress={() => go('personal')}>
           <Card bg={c.yellow} pad={16} lift={5} style={{ flexDirection: 'row', alignItems: 'center' }} gap={12}>

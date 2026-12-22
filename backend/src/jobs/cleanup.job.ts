@@ -78,7 +78,7 @@ export const runPermanentDeletionJob = async () => {
         // An attempt still open has nobody to finish it.
         for (const a of await ExamAttempt.find({ userId: user._id, submitted: false })) await ExamEngine.finish(a);
 
-        user.email = `deleted_${user._id}@deleted.mindovia.com`;
+        user.email = `deleted_${user._id}@deleted.mindoviaa.com`;
         user.username = `del_${user._id}`;
         user.password = undefined; // Remove password hash
         // While an account waits, its picture is kept aside for a restore. An institution may be using the same one.

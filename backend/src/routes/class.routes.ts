@@ -16,6 +16,7 @@ router.post('/:id/join', classController.joinClass);
 router.delete('/:id/join', classController.leaveClass);
 router.post('/:id/subjects', classController.addSubject);
 router.patch('/:id/subjects/:subjectId', classController.updateSubject);
+router.put('/:id/subjects/:subjectId/students', classController.setSubjectStudents);
 router.delete('/:id/subjects/:subjectId', classController.removeSubject);
 
 export default router;

@@ -35,7 +35,7 @@ const world = () => {
   return w;
 };
 
-test('only a real refusal by Mindovia lets go of an answer', () => {
+test('only a real refusal by Mindoviaa lets go of an answer', () => {
   const cases = [
     [offline(), 'offline'], [Object.assign(new Error('timeout'), { code: 'ECONNABORTED' }), 'offline'],
     [reply(409), 'closed'], [reply(400), 'refused'], [reply(404), 'refused'], [reply(413), 'refused'],

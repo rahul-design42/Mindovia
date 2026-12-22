@@ -10,6 +10,15 @@
   "durationMinutes": 180,
   "totalMarks": 100,
   "totalQuestions": 65,
+  "instructions": [
+    "Total duration: 180 minutes (3 hours).",
+    "This paper has 65 questions carrying a total of 100 marks.",
+    "Multiple-Choice Questions (MCQ): Only one option is correct. 1-mark MCQ: -0.33 for wrong answer; 2-mark MCQ: -0.67 for wrong answer.",
+    "Multiple-Select Questions (MSQ, 1 or 2 marks): Full marks only if all correct options are selected; no negative marking and no partial credit.",
+    "Numerical Answer Type (NAT, 1 or 2 marks): Enter a numerical answer; no negative marking.",
+    "Unanswered questions carry 0 marks.",
+    "On-screen virtual scientific calculator is permitted; physical calculators and electronic gadgets are not allowed."
+  ],
   "source": {
     "site": "https://gate2026.iitg.ac.in/download.html",
     "file": "DA2025.pdf",

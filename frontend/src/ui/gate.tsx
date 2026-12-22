@@ -60,12 +60,12 @@ export function Gate() {
           <Icon name={status.mustUpdate ? 'download' : 'clock'} />
         </Tile>
         <T size={26} lh={32} w={800} heading>
-          {status.mustUpdate ? 'Update Mindovia' : 'Back soon'}
+          {status.mustUpdate ? 'Update Mindoviaa' : 'Back soon'}
         </T>
         <T size={16} lh={23} w={600} color={c.soft}>
           {status.mustUpdate
             ? 'This version is too old to go on. Get the new one to continue.'
-            : status.message || 'Mindovia is being updated. Please come back in a little while.'}
+            : status.message || 'Mindoviaa is being updated. Please come back in a little while.'}
         </T>
         {status.mustUpdate ? (
           status.storeUrl ? (

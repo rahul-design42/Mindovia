@@ -141,7 +141,7 @@ const messagesOut = async (list: any[]) => {
             _id: m._id, conversationId: m.conversationId, seq: m.seq, senderId: m.senderId, senderName: nameOf(m.senderId),
             senderAvatar: people.find((p: any) => same(p._id, m.senderId))?.avatar ?? '',
             kind: m.kind, text: wordsOf(m), files: m.deletedAt ? [] : m.files.map(fileOut),
-            shared: !m.deletedAt && m.shared?.itemId ? { kind: m.shared.kind, title: m.shared.title, line: m.shared.line ?? '' } : null, deleted: !!m.deletedAt, edited: !!m.editedAt,
+            shared: !m.deletedAt && m.shared?.itemId ? { kind: m.shared.kind, title: m.shared.title, line: m.shared.line ?? '', by: nameOf(m.senderId) } : null, deleted: !!m.deletedAt, edited: !!m.editedAt,
             replyTo: reply ? { _id: reply._id, senderId: reply.senderId, senderName: nameOf(reply.senderId), text: preview(reply) } : null,
             clientId: m.clientId ?? null, at: m.createdAt
         };
@@ -838,7 +838,7 @@ export const ChatService = {
     },
     async block(userId: string, otherId: unknown, on: boolean) {
         if (!valid(otherId) || same(otherId, userId)) throw new ApiError(400, 'Choose a person');
-        if (on && (await User.exists({ _id: otherId, globalRole: 'Platform Admin' }))) throw new ApiError(403, 'Mindovia’s admins cannot be blocked');
+        if (on && (await User.exists({ _id: otherId, globalRole: 'Platform Admin' }))) throw new ApiError(403, 'Mindoviaa’s admins cannot be blocked');
         if (on) await Block.updateOne({ blockerId: userId, blockedUserId: otherId }, { $setOnInsert: { blockerId: userId, blockedUserId: otherId } }, { upsert: true });
         else await Block.deleteOne({ blockerId: userId, blockedUserId: otherId });
         const conv = await Conversation.findOne({ pair: pairOf(userId, otherId) });

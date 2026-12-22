@@ -43,7 +43,7 @@ const Tip = () => (
 /** The logo. */
 export function Logo({ size = 48 }: { size?: number }) {
   return (
-    <Svg viewBox="0 0 100 100" width={size} height={size} accessibilityRole="image" accessibilityLabel="Mindovia">
+    <Svg viewBox="0 0 100 100" width={size} height={size} accessibilityRole="image" accessibilityLabel="Mindoviaa">
       <Still />
       <Shaft />
       <Corner />

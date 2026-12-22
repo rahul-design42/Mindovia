@@ -1,7 +1,7 @@
 import mongoose, { Schema, Document } from 'mongoose';
 
 /**
- * Someone told Mindovia about a person, a chat message or an institution. Platform admins answer it.
+ * Someone told Mindoviaa about a person, a chat message or an institution. Platform admins answer it.
  * A reported message is copied into `snapshot` when the report is made: messages are stored encrypted and may be deleted later.
  */
 export interface IReport extends Document {

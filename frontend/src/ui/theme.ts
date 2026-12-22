@@ -1,4 +1,4 @@
-/** Mindovia design values. Taken from the approved design; change them here, not in screens. */
+/** Mindoviaa design values. Taken from the approved design; change them here, not in screens. */
 export const c = {
   ink: '#1A1A1A',
   soft: '#4A4436',

@@ -1,7 +1,7 @@
 import * as Clipboard from 'expo-clipboard';
 import { useLocalSearchParams } from 'expo-router';
-import { useState } from 'react';
-import { View } from 'react-native';
+import { useEffect, useState } from 'react';
+import { BackHandler } from 'react-native';
 
 import api from '@/services/api';
 import { Note, TINTS, useAction, useLoad, Waiting } from '@/ui/data';
@@ -10,13 +10,13 @@ import { plural } from '@/ui/exams';
 import { Icon } from '@/ui/icons';
 import { CheckLine, RadioCards } from '@/ui/inputs';
 import { back, Body, Button, Card, Col, Field, Footer, go, Header, IconButton, Link, Press, Row, Screen, T, Tile } from '@/ui/kit';
-import { c } from '@/ui/theme';
-import { Grid, useWide } from '@/ui/wide';
 import { Avatar } from '@/ui/pictures';
 import { Heading, Quiet } from '@/ui/space/shared';
+import { c } from '@/ui/theme';
+import { Grid } from '@/ui/wide';
 
 type Person = { _id: string; displayName: string; avatar?: string };
-type Subject = { _id: string; name: string; teacher: Person | null };
+type Subject = { _id: string; name: string; teacher: Person | null; mode?: 'core' | 'elective'; students?: string[] };
 type ClassData = {
   _id: string;
   institutionId: string;
@@ -26,39 +26,42 @@ type ClassData = {
   students: Person[];
   subjects: Subject[];
   joining: 'closed' | 'code' | 'open';
-  /** Only for those who run the class. */
+  attendanceBy?: 'class' | 'subject';
   classCode?: string;
   canLeave: boolean;
   manages: boolean;
-  /** Whether the person sees the attendance of the class. */
   attendance: boolean;
   admin: boolean;
 };
 type Member = { role: string; userId: Person };
 const WAYS = ['closed', 'code', 'open'] as const;
+const ATTENDANCE_MODES = ['class', 'subject'] as const;
 
-/** Design 35: a class. Its teacher or an admin names it, lists its subjects, chooses its students and, for an admin, its teacher. */
+/** A class: its subjects (tapping enters Subject Hub), its students, and gear-icon Class settings. */
 export default function ClassScreen() {
   const { id } = useLocalSearchParams<{ id?: string }>();
-  const { data, error, viewing, reload } = useLoad<ClassData>(id ? `/classes/${id}` : null);
-  // 'new' or a subject's id while a subject is being added or changed.
-  const [mode, setMode] = useState<'view' | 'details' | 'students' | { subject: string }>('view');
-  const view = () => setMode('view');
-  const wide = useWide();
-  const [copied, setCopied] = useState(false);
+  const { data, error, reload } = useLoad<ClassData>(id ? `/classes/${id}` : null);
+  const [mode, setMode] = useState<'view' | 'settings' | 'students' | 'new-subject'>('view');
   const [leaving, setLeaving] = useState(false);
+  const [codeToast, setCodeToast] = useState('');
   const act = useAction();
-  const newCode = () =>
-    act.run(async () => {
-      await api.post(`/classes/${id}/code`);
-      setCopied(false);
-      await reload();
+
+  // Properly handle Android hardware back button for sub-views inside the class screen.
+  useEffect(() => {
+    if (mode === 'view') return;
+    const sub = BackHandler.addEventListener('hardwareBackPress', () => {
+      setMode('view');
+      return true;
     });
+    return () => sub.remove();
+  }, [mode]);
+
   const leave = async () => {
     const ok = await act.run(() => api.delete(`/classes/${id}/join`));
     setLeaving(false);
     if (ok) back();
   };
+
   return (
     <Screen size="page">
       {!data ? (
@@ -68,92 +71,63 @@ export default function ClassScreen() {
             <Waiting error={id ? error : 'Open a class from your institution.'} retry={reload} />
           </Body>
         </>
-      ) : mode === 'details' ? (
-        <Details cls={data} done={() => reload().then(() => setMode('view'))} cancel={() => setMode('view')} />
+      ) : mode === 'settings' ? (
+        <Settings
+          cls={data}
+          done={async (copiedCode) => {
+            await reload();
+            setMode('view');
+            if (copiedCode) {
+              setCodeToast(`Class code ${copiedCode} copied to clipboard.`);
+              setTimeout(() => setCodeToast(''), 4000);
+            }
+          }}
+          cancel={() => setMode('view')}
+        />
       ) : mode === 'students' ? (
         <Roster cls={data} done={() => reload().then(() => setMode('view'))} cancel={() => setMode('view')} />
-      ) : typeof mode === 'object' ? (
-        <SubjectForm
-          key={mode.subject}
-          cls={data}
-          subject={data.subjects.find((s) => s._id === mode.subject)}
-          done={() => reload().then(view)}
-          cancel={view}
-        />
+      ) : mode === 'new-subject' ? (
+        <NewSubjectForm cls={data} done={() => reload().then(() => setMode('view'))} cancel={() => setMode('view')} />
       ) : (
         <>
           <Header
             title={data.name}
             subtitle={[data.teacher?.displayName, data.section].filter(Boolean).join(' · ')}
-            right={data.manages ? <IconButton icon="pencil" label="Edit class" onPress={() => setMode('details')} /> : undefined}
+            right={data.manages ? <IconButton icon="gear" label="Class settings" onPress={() => setMode('settings')} /> : undefined}
           />
           <Body>
-            {(data.manages || viewing) && data.joining === 'code' ? (
-              <Card bg={c.yellow} lift={5} gap={4}>
-                <T size={14} lh={18} w={600}>
-                  Class code
-                </T>
-                <Row gap={12}>
-                  <T size={30} lh={36} w={800} style={{ flex: 1, minWidth: 0, letterSpacing: 3.5 }}>
-                    {data.classCode}
-                  </T>
-                  <Button
-                    title={copied ? 'Copied' : 'Copy'}
-                    icon={copied ? 'check' : 'copy'}
-                    height={40}
-                    onPress={async () => {
-                      await Clipboard.setStringAsync(data.classCode ?? '');
-                      setCopied(true);
-                    }}
-                  />
-                </Row>
-                {viewing ? null : <Link title="Make a new code" onPress={newCode} style={{ alignSelf: 'flex-start' }} />}
-              </Card>
-            ) : null}
+            {codeToast ? <Note icon="check" text={codeToast} /> : null}
             <Note bad text={act.error} />
-            <View style={wide ? { flexDirection: 'row', gap: 12 } : { gap: 14 }}>
-              <Row gap={12} style={wide && { flex: 2 }}>
-                {(
-                  [
-                    ['Library', 'book', c.yellow],
-                    ['Homework', 'pencil', c.green],
-                  ] as const
-                ).map(([part, icon, bg]) => (
-                  <Press key={part} style={{ flex: 1 }} onPress={() => go('spaceSection', { id: data.institutionId, part, classId: data._id })}>
-                    <Card lift={4} pad={[12, 14]} gap={10} style={{ flexDirection: 'row', alignItems: 'center' }}>
-                      <Tile size={40} bg={bg}>
-                        <Icon name={icon} size={20} />
-                      </Tile>
-                      <T size={16} w={700}>
-                        {part}
-                      </T>
-                    </Card>
-                  </Press>
-                ))}
-              </Row>
-              {data.attendance ? (
-                <Press style={wide && { flex: 1 }} onPress={() => go('attendanceSheet', { id: data._id })}>
-                  <Card lift={4} pad={[12, 14]} gap={10} style={{ flexDirection: 'row', alignItems: 'center' }}>
-                    <Tile size={40} bg={c.blue}>
-                      <Icon name="check" size={20} />
-                    </Tile>
-                    <T size={16} w={700}>
+
+            {data.attendance && data.attendanceBy !== 'subject' ? (
+              <Press onPress={() => go('attendanceSheet', { id: data._id })}>
+                <Card lift={4} pad={[12, 14]} gap={12} style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: c.yellow }}>
+                  <Tile size={42} bg={c.white}>
+                    <Icon name="check" size={20} />
+                  </Tile>
+                  <Col flex>
+                    <T size={16} w={800}>
                       Attendance
                     </T>
-                  </Card>
-                </Press>
-              ) : null}
-            </View>
+                    <T size={13} lh={17} w={600}>
+                      Mark complete class attendance or export Excel
+                    </T>
+                  </Col>
+                  <Icon name="chevron" size={20} stroke={2.5} />
+                </Card>
+              </Press>
+            ) : null}
+
             {data.subjects.length || data.manages ? (
               <Row style={{ justifyContent: 'space-between', minHeight: 28 }}>
                 <Heading title={`Subjects ${data.subjects.length || ''}`.trim()} />
-                {data.manages ? <Link title="Add" onPress={() => setMode({ subject: 'new' })} /> : null}
+                {data.manages ? <Link title="Add" onPress={() => setMode('new-subject')} /> : null}
               </Row>
             ) : null}
             <Grid min={340}>
-              {data.subjects.map((s, i) => {
-                const row = (
-                  <Card lift={3} pad={[10, 14]} gap={12} style={{ flexDirection: 'row', alignItems: 'center' }}>
+              {data.subjects.map((s, i) => (
+                <Press key={s._id} label={`Open ${s.name}`} onPress={() => go('subjectDetail', { classId: data._id, subjectId: s._id })}>
+                  <Card lift={3} pad={[12, 14]} gap={12} style={{ flexDirection: 'row', alignItems: 'center' }}>
                     <Tile size={42} bg={TINTS[i % TINTS.length]}>
                       <Icon name="book" size={20} />
                     </Tile>
@@ -162,21 +136,15 @@ export default function ClassScreen() {
                         {s.name}
                       </T>
                       <T size={14} lh={18} w={600} color={c.soft} lines={1}>
-                        {s.teacher?.displayName ?? ''}
+                        {[s.teacher?.displayName ?? '', s.mode === 'elective' ? `Elective (${s.students?.length ?? 0})` : ''].filter(Boolean).join(' · ')}
                       </T>
                     </Col>
-                    {data.manages ? <Icon name="chevron" size={20} stroke={2.5} /> : null}
+                    <Icon name="chevron" size={20} stroke={2.5} />
                   </Card>
-                );
-                return data.manages ? (
-                  <Press key={s._id} label={`Edit ${s.name}`} onPress={() => setMode({ subject: s._id })}>
-                    {row}
-                  </Press>
-                ) : (
-                  <Col key={s._id}>{row}</Col>
-                );
-              })}
+                </Press>
+              ))}
             </Grid>
+
             <Row style={{ justifyContent: 'space-between', minHeight: 28 }}>
               <Heading title={`Students ${data.students.length}`} />
               {data.manages ? <Link title="Add or remove" onPress={() => setMode('students')} /> : null}
@@ -209,28 +177,57 @@ export default function ClassScreen() {
   );
 }
 
-function Details({ cls, done, cancel }: { cls: ClassData; done: () => void; cancel: () => void }) {
+function Settings({ cls, done, cancel }: { cls: ClassData; done: (copiedCode?: string) => void; cancel: () => void }) {
+  const initialAtt = cls.attendanceBy === 'subject' ? 'subject' : 'class';
   const [name, setName] = useState(cls.name);
   const [section, setSection] = useState(cls.section);
   const [joining, setJoining] = useState(cls.joining);
-  const staff = useLoad<Member[]>(cls.admin ? `/institutions/${cls.institutionId}/members` : null);
-  const teachers = staff.data?.filter((m) => m.role !== 'Student') ?? [];
-  const [teacher, setTeacher] = useState<string>();
-  const [sure, setSure] = useState(false);
+  const [attendanceBy, setAttendanceBy] = useState<'class' | 'subject'>(initialAtt);
+  const [code, setCode] = useState(cls.classCode ?? '');
+  const [copied, setCopied] = useState(false);
+  const [confirmDelete, setConfirmDelete] = useState(false);
   const { busy, error, run } = useAction();
+
+  const dirty =
+    name.trim() !== cls.name ||
+    section.trim() !== (cls.section ?? '') ||
+    joining !== cls.joining ||
+    attendanceBy !== initialAtt;
+
   const save = () =>
     run(async () => {
-      await api.patch(`/classes/${cls._id}`, { name, section, joining, ...(teacher && teacher !== cls.teacher?._id ? { teacherId: teacher } : {}) });
-      done();
+      const res = await api.patch(`/classes/${cls._id}`, {
+        name: name.trim(),
+        section: section.trim(),
+        joining,
+        attendanceBy,
+      });
+      const latestCode: string = res.data?.data?.classCode ?? code;
+      if (joining === 'code' && cls.joining !== 'code' && latestCode) {
+        await Clipboard.setStringAsync(latestCode);
+        done(latestCode);
+      } else {
+        done();
+      }
     });
+
+  const newCode = () =>
+    run(async () => {
+      const res = await api.post(`/classes/${cls._id}/code`);
+      setCode(res.data?.data?.classCode ?? '');
+      setCopied(false);
+    });
+
   const remove = () =>
     run(async () => {
       await api.delete(`/classes/${cls._id}`);
+      setConfirmDelete(false);
       back();
     });
+
   return (
     <>
-      <Header title="Edit class" onBack={cancel} />
+      <Header title="Class settings" subtitle={cls.name} onBack={cancel} />
       <Body>
         <Field label="Class name" value={name} onChangeText={setName} maxLength={80} />
         <Field
@@ -240,91 +237,124 @@ function Details({ cls, done, cancel }: { cls: ClassData; done: () => void; canc
           maxLength={80}
           placeholder="For example: Mon Wed Fri, 10 am"
         />
+
+        <Col gap={8}>
+          <T size={14} lh={18} w={700}>
+            Attendance
+          </T>
+          <RadioCards
+            label="Attendance mode"
+            initial={ATTENDANCE_MODES.indexOf(attendanceBy)}
+            onChange={(i) => setAttendanceBy(ATTENDANCE_MODES[i])}
+            items={[
+              { icon: 'people', title: 'Complete class', note: 'One attendance sheet for the entire class' },
+              { icon: 'book', title: 'Per subject', note: 'Each subject maintains its own attendance' },
+            ]}
+          />
+        </Col>
+
         <Col gap={8}>
           <T size={14} lh={18} w={700}>
             How students get in
           </T>
           <RadioCards
             label="How students get in"
-            initial={WAYS.indexOf(cls.joining)}
+            initial={WAYS.indexOf(joining)}
             onChange={(i) => setJoining(WAYS[i])}
             items={[
               { icon: 'lock', title: 'You add them', note: 'Nobody joins by themselves' },
-              { icon: 'key', title: 'With the class code', note: 'Also for students new to the institution' },
+              { icon: 'key', title: 'With the class code', note: 'Code is copied automatically when you save' },
               { icon: 'people', title: 'Any student here', note: 'They join with one tap' },
             ]}
           />
         </Col>
-        {cls.admin && teachers.length > 1 ? (
-          <Col gap={8}>
-            <T size={14} lh={18} w={700}>
-              Teacher
+
+        {joining === 'code' && code ? (
+          <Card bg={c.yellow} lift={5} gap={4}>
+            <T size={14} lh={18} w={600}>
+              Class code (only visible here)
             </T>
-            <RadioCards
-              label="Teacher"
-              initial={Math.max(
-                0,
-                teachers.findIndex((m) => m.userId._id === cls.teacher?._id),
-              )}
-              onChange={(i) => setTeacher(teachers[i].userId._id)}
-              items={teachers.map((m) => ({
-                icon: 'person' as const,
-                title: m.userId.displayName,
-                note: m.role === 'Institution Admin' ? 'Admin' : m.role,
-              }))}
-            />
-          </Col>
+            <Row gap={12}>
+              <T size={28} lh={34} w={800} style={{ flex: 1, minWidth: 0, letterSpacing: 3.5 }}>
+                {code}
+              </T>
+              <Button
+                title={copied ? 'Copied' : 'Copy'}
+                icon={copied ? 'check' : 'copy'}
+                height={40}
+                onPress={async () => {
+                  await Clipboard.setStringAsync(code);
+                  setCopied(true);
+                }}
+              />
+            </Row>
+            <Link title="Make a new code" onPress={newCode} style={{ alignSelf: 'flex-start' }} />
+          </Card>
         ) : null}
-        <Note bad text={error ?? staff.error ?? ''} />
-        <Link
-          title={sure ? 'Tap again to delete the class' : 'Delete this class'}
-          onPress={() => (busy ? undefined : sure ? void remove() : setSure(true))}
-          style={{ alignSelf: 'center' }}
-        />
+
+        <Note bad text={error} />
+        <Link title="Delete this class" onPress={() => (busy ? undefined : setConfirmDelete(true))} style={{ alignSelf: 'center', marginTop: 8 }} />
       </Body>
-      <Footer>
-        <Button title={busy ? 'Saving…' : 'Save'} dark iconRight="check" flex off={busy || !name.trim()} onPress={save} />
-      </Footer>
+      {dirty ? (
+        <Footer>
+          <Button title={busy ? 'Saving…' : 'Save'} dark iconRight="check" flex off={busy || !name.trim()} onPress={save} />
+        </Footer>
+      ) : null}
+      <Confirm
+        open={confirmDelete}
+        title={`Delete ${cls.name}?`}
+        text="This deletes the class along with all its subjects, library, homework, and attendance records."
+        yes={busy ? 'Deleting…' : 'Delete class'}
+        bad
+        busy={busy}
+        onYes={remove}
+        onNo={() => setConfirmDelete(false)}
+      />
     </>
   );
 }
 
-/** Adds a subject, or changes or removes one. Any teacher of the institution can be given it. */
-function SubjectForm({ cls, subject, done, cancel }: { cls: ClassData; subject?: Subject; done: () => void; cancel: () => void }) {
-  const [name, setName] = useState(subject?.name ?? '');
+function NewSubjectForm({ cls, done, cancel }: { cls: ClassData; done: () => void; cancel: () => void }) {
+  const [name, setName] = useState('');
+  const [mode, setMode] = useState<'core' | 'elective'>('core');
   const staff = useLoad<Member[]>(`/institutions/${cls.institutionId}/members`);
   const teachers = staff.data?.filter((m) => m.role !== 'Student') ?? [];
-  const now = subject?.teacher?._id ?? cls.teacher?._id;
-  const [teacher, setTeacher] = useState<string>();
-  const [sure, setSure] = useState(false);
+  const [teacher, setTeacher] = useState<string>(cls.teacher?._id ?? '');
   const { busy, error, run } = useAction();
   const save = () =>
     run(async () => {
-      const body = { name, teacherId: teacher ?? now };
-      if (subject) await api.patch(`/classes/${cls._id}/subjects/${subject._id}`, body);
-      else await api.post(`/classes/${cls._id}/subjects`, body);
+      await api.post(`/classes/${cls._id}/subjects`, { name: name.trim(), teacherId: teacher || cls.teacher?._id, mode });
       done();
     });
   return (
     <>
-      <Header
-        title={subject ? 'Edit subject' : 'New subject'}
-        subtitle={cls.name}
-        onBack={cancel}
-        right={subject ? <IconButton icon="trash" label="Remove subject" onPress={() => setSure(true)} /> : undefined}
-      />
+      <Header title="New subject" subtitle={cls.name} onBack={cancel} />
       <Body>
-        <Field label="Subject" value={name} onChangeText={setName} maxLength={60} autoFocus={!subject} />
+        <Field label="Subject" value={name} onChangeText={setName} maxLength={60} autoFocus />
+        <Col gap={8}>
+          <T size={14} lh={18} w={700}>
+            Who takes this subject?
+          </T>
+          <RadioCards
+            label="Subject type"
+            initial={mode === 'elective' ? 1 : 0}
+            onChange={(i) => setMode(i === 1 ? 'elective' : 'core')}
+            items={[
+              { icon: 'people', title: 'Core (school style)', note: 'Every student in this class automatically gets it' },
+              { icon: 'target', title: 'Elective (college style)', note: 'Assign specific students inside the subject page' },
+            ]}
+          />
+        </Col>
         {teachers.length > 1 ? (
           <Col gap={8}>
             <T size={14} lh={18} w={700}>
-              Teacher
+              Assigned teacher
             </T>
             <RadioCards
               label="Teacher"
               initial={Math.max(
                 0,
-                teachers.findIndex((m) => m.userId._id === now),
+                teachers.findIndex((m) => m.userId._id === teacher),
               )}
               onChange={(i) => setTeacher(teachers[i].userId._id)}
               items={teachers.map((m) => ({
@@ -337,30 +367,21 @@ function SubjectForm({ cls, subject, done, cancel }: { cls: ClassData; subject?:
         ) : null}
         <Note bad text={error ?? staff.error ?? ''} />
       </Body>
-      <Footer>
-        <Button title={busy ? 'Saving…' : 'Save'} dark iconRight="check" flex off={busy || !name.trim()} onPress={save} />
-      </Footer>
-      <Confirm
-        open={sure}
-        title={`Remove ${subject?.name ?? 'this subject'}?`}
-        yes={busy ? 'Removing…' : 'Remove'}
-        bad
-        busy={busy}
-        onYes={async () => {
-          const ok = await run(() => api.delete(`/classes/${cls._id}/subjects/${subject!._id}`));
-          setSure(false);
-          if (ok) done();
-        }}
-        onNo={() => setSure(false)}
-      />
+      {name.trim() ? (
+        <Footer>
+          <Button title={busy ? 'Saving…' : 'Create subject'} dark iconRight="check" flex off={busy} onPress={save} />
+        </Footer>
+      ) : null}
     </>
   );
 }
 
 function Roster({ cls, done, cancel }: { cls: ClassData; done: () => void; cancel: () => void }) {
   const members = useLoad<Member[]>(`/institutions/${cls.institutionId}/members`);
+  const initialIds = cls.students.map((s) => s._id).sort().join(',');
   const [picked, setPicked] = useState<string[]>(cls.students.map((s) => s._id));
   const { busy, error, run } = useAction();
+  const dirty = [...picked].sort().join(',') !== initialIds;
   const students = (members.data ?? []).filter((m) => m.role === 'Student').sort((a, b) => a.userId.displayName.localeCompare(b.userId.displayName));
   const save = () =>
     run(async () => {
@@ -387,16 +408,18 @@ function Roster({ cls, done, cancel }: { cls: ClassData; done: () => void; cance
         ) : null}
         <Note bad text={error} />
       </Body>
-      <Footer>
-        <Button
-          title={busy ? 'Saving…' : `Save · ${plural(picked.length, 'student')}`}
-          dark
-          iconRight="check"
-          flex
-          off={busy || !members.data}
-          onPress={save}
-        />
-      </Footer>
+      {dirty ? (
+        <Footer>
+          <Button
+            title={busy ? 'Saving…' : `Save · ${plural(picked.length, 'student')}`}
+            dark
+            iconRight="check"
+            flex
+            off={busy || !members.data}
+            onPress={save}
+          />
+        </Footer>
+      ) : null}
     </>
   );
 }

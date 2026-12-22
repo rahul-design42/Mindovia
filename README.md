@@ -1,4 +1,4 @@
-# 🧠 Mindovia
+# 🧠 Mindoviaa
 
 > **The Next-Generation AI-Powered Smart Learning, Adaptive Exam Preparation & Institutional Management Platform**
 
@@ -15,9 +15,9 @@
 
 ## 📌 Overview
 
-**Mindovia** is a unified, intelligent educational ecosystem designed to revolutionize learning, test preparation, and academic administration. Engineered for cross-platform seamlessness across **iOS, Android, and Web**, Mindovia fuses cutting-edge **Generative AI (Google Gemini)**, **Real-Time Communication (Socket.IO)**, **Advanced Spaced Repetition (SRS)**, and a robust **Institutional Management System** into a single cohesive platform.
+**Mindoviaa** is a unified, intelligent educational ecosystem designed to revolutionize learning, test preparation, and academic administration. Engineered for cross-platform seamlessness across **iOS, Android, and Web**, Mindoviaa fuses cutting-edge **Generative AI (Google Gemini)**, **Real-Time Communication (Socket.IO)**, **Advanced Spaced Repetition (SRS)**, and a robust **Institutional Management System** into a single cohesive platform.
 
-Whether you are a student aiming to master competitive exams, an educator managing classrooms, or an educational institution scaling operations, Mindovia provides all the tools required for success.
+Whether you are a student aiming to master competitive exams, an educator managing classrooms, or an educational institution scaling operations, Mindoviaa provides all the tools required for success.
 
 ---
 
@@ -102,7 +102,7 @@ Whether you are a student aiming to master competitive exams, an educator managi
 ## 📁 Repository Directory Structure
 
 ```
-Mindovia/
+Mindoviaa/
 ├── backend/                  # Node.js & Express TypeScript Backend
 │   ├── src/
 │   │   ├── config/           # Database, Cloudinary & App Configurations
@@ -158,7 +158,7 @@ Make sure you have the following installed on your machine:
 3. Create a `.env` file in the `backend` folder and populate it with your configuration:
    ```env
    PORT=5000
-   MONGO_URI=mongodb://localhost:27017/mindovia
+   MONGO_URI=mongodb://localhost:27017/mindoviaa
    DB_NAME=mindovia_dev   # needed when MONGO_URI is on the internet, so that the live data is not used
    JWT_SECRET=your_jwt_secret_key_here
    ENCRYPTION_KEY=64_hex_characters
@@ -237,5 +237,5 @@ This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) f
 ---
 
 <p align="center">
-  Made with ❤️ by the <b>Mindovia</b> Development Team
+  Made with ❤️ by the <b>Mindoviaa</b> Development Team
 </p>

@@ -371,7 +371,11 @@ function Conversation({ id }: { id: string }) {
                   </View>
                 ) : null}
                 {m.shared ? (
-                  <SharedCard item={m.shared} onPress={m.state ? undefined : () => go('shared', { id: m._id })} onLongPress={() => setHeld(m)} />
+                  <SharedCard
+                    item={{ ...m.shared, by: m.shared.by || (m.senderId === me ? 'You' : m.senderName) }}
+                    onPress={m.state ? undefined : () => go('shared', { id: m._id })}
+                    onLongPress={() => setHeld(m)}
+                  />
                 ) : null}
                 {pictures.map((f) => (
                   <Pressable

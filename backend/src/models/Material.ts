@@ -21,6 +21,8 @@ export interface IMaterial extends Document {
   text: string;
   /** One of the class's subjects, by name, or ''. */
   subject: string;
+  /** Optional grouping inside a subject, e.g. "Lecture 1", "Lecture 2". */
+  lectureGroup?: string;
   url: string;
   file?: StoredFile;
   createdBy: mongoose.Types.ObjectId;
@@ -34,6 +36,7 @@ const MaterialSchema: Schema = new Schema({
   title: { type: String, required: true },
   text: { type: String, default: '' },
   subject: { type: String, default: '' },
+  lectureGroup: { type: String, default: '' },
   url: { type: String, default: '' },
   file: { type: FileSchema },
   createdBy: { type: Schema.Types.ObjectId, ref: 'User', required: true }

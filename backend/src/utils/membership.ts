@@ -61,7 +61,7 @@ export const titleOf = (institution: any, member: any): string =>
 
 /** Not yet approved is not closed: its owner prepares it. In all of these nothing of the institution can be used. */
 export const SHUT = ['Suspended', 'Rejected', 'Closing', 'Closed', 'Archived'];
-const shutFor = (status: string) => new ApiError(403, status === 'Suspended' ? 'Mindovia has suspended this institution.' : status === 'Rejected' ? 'Mindovia did not approve this institution.' : 'This institution has closed.');
+const shutFor = (status: string) => new ApiError(403, status === 'Suspended' ? 'Mindoviaa has suspended this institution.' : status === 'Rejected' ? 'Mindoviaa did not approve this institution.' : 'This institution has closed.');
 /** Refuses anything inside an institution that is suspended or closed. */
 export const mustBeOpen = async (institutionId: unknown) => {
   const found: any = await Institution.findById(institutionId).select('status');

@@ -10,8 +10,8 @@ const RESEND_SECONDS = 60;
 const MAX_PER_HOUR = 5;
 
 const SUBJECT: Record<CodePurpose, string> = {
-  verify: 'is your Mindovia code',
-  reset: 'is your Mindovia password reset code'
+  verify: 'is your Mindoviaa code',
+  reset: 'is your Mindoviaa password reset code'
 };
 
 const hash = (userId: string, purpose: CodePurpose, code: string) =>
@@ -48,7 +48,7 @@ export const sendCode = async (userId: string, purpose: CodePurpose, email: stri
     await sendMail(
       email,
       `${code} ${SUBJECT[purpose]}`,
-      `Your Mindovia code is ${code}\n\nIt works for ${CODE_MINUTES} minutes. If you did not ask for it, you can ignore this email. Never share this code with anyone.`
+      `Your Mindoviaa code is ${code}\n\nIt works for ${CODE_MINUTES} minutes. If you did not ask for it, you can ignore this email. Never share this code with anyone.`
     );
   } catch (error) {
     // The person never got this code, so let them try again straight away.

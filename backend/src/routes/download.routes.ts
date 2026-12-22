@@ -8,9 +8,9 @@ import asyncHandler from '../utils/asyncHandler';
 import { type Download, readDownload } from '../utils/download';
 
 /** /api/downloads/<link>: files for a phone's browser. Each maker checks again that the person may have it. */
-const MAKERS: Record<string, (d: Download) => Promise<{ name: string; body: string; type?: string }>> = {
+const MAKERS: Record<string, (d: Download) => Promise<{ name: string; body: string | Buffer; type?: string; ext?: string }>> = {
   exam: (d) => Insight.file(d.id, d.userId),
-  attendance: (d) => AttendanceService.file(d.id, d.userId, d.more?.month),
+  attendance: (d) => AttendanceService.file(d.id, d.userId, d.more?.month, d.more?.from, d.more?.to),
   fees: (d) => FeesService.file(d.id, d.userId),
   receipt: (d) => FeesService.page(d.id, d.userId)
 };
@@ -28,9 +28,11 @@ router.get('/:link', asyncHandler(async (req: Request, res: Response) => {
     res.send(file.body);
     return;
   }
-  const name = `${file.name.replace(/[\\/:*?"<>|\r\n]+/g, ' ').trim().slice(0, 80) || 'Mindovia'}.csv`;
+  const ext = file.ext || 'csv';
+  const contentType = file.type || 'text/csv; charset=utf-8';
+  const name = `${file.name.replace(/[\\/:*?"<>|\r\n]+/g, ' ').trim().slice(0, 80) || 'Mindoviaa'}.${ext}`;
   res.set({
-    'Content-Type': 'text/csv; charset=utf-8', 'Cache-Control': 'no-store', 'Referrer-Policy': 'no-referrer',
+    'Content-Type': contentType, 'Cache-Control': 'no-store', 'Referrer-Policy': 'no-referrer',
     'Content-Disposition': `attachment; filename="${name.replace(/[^\x20-\x7e]/g, '_')}"; filename*=UTF-8''${encodeURIComponent(name)}`
   });
   res.send(file.body);

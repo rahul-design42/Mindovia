@@ -12,7 +12,7 @@ import { memberWith, SHUT } from '../utils/membership';
 import { NotifyService } from './notify.service';
 
 /*
- * Fees. No money passes through Mindovia: a student pays the institution's own UPI ID, or pays at the office, and
+ * Fees. No money passes through Mindoviaa: a student pays the institution's own UPI ID, or pays at the office, and
  * staff with the 'fees' permission confirm that the money arrived. Only that makes a receipt and lowers what is owed.
  * Confirmed payments settle the earliest instalments first.
  */
@@ -425,7 +425,7 @@ h1{font-size:24px;margin:0}p{margin:2px 0}table{width:100%;border-collapse:colla
 <h1>${e(r.institution)}</h1><p>${e(r.address)}</p>${r.state === 'cancelled' ? `<p class="void">Cancelled: ${e(r.reason)}</p>` : ''}
 <table>${row('Receipt', r.receiptNo)}${row('Date', dayText(dayOf(r.decidedAt ?? r.createdAt)))}${row('Student', `${r.student} (${r.payer})`)}${row('Paid on', dayText(r.paidOn))}${row('Paid by', [r.methodName, r.reference].filter(Boolean).join(' · '))}</table>
 <table>${r.lines.map((l: any) => row(l.title, rupees(l.amount))).join('')}<tr class="sum"><th>Total</th><td>${e(rupees(r.amount))}</td></tr></table>
-<p>${e(r.words)}</p>${r.note ? `<p>${e(r.note)}</p>` : ''}<p><small>Made with Mindovia for ${e(r.institution)}. The payment was made to the institution itself.</small></p></main></body></html>`
+<p>${e(r.words)}</p>${r.note ? `<p>${e(r.note)}</p>` : ''}<p><small>Made with Mindoviaa for ${e(r.institution)}. The payment was made to the institution itself.</small></p></main></body></html>`
     };
   },
 

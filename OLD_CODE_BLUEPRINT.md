@@ -1,6 +1,6 @@
 # Blueprint of the old code
 
-What Mindovia's code did before the redesign, written down on 20 December 2026, the day that code was removed from the project. Nothing here runs any more. `ARCHITECTURE.md` describes the app as it is now.
+What Mindoviaa's code did before the redesign, written down on 20 December 2026, the day that code was removed from the project. Nothing here runs any more. `ARCHITECTURE.md` describes the app as it is now.
 
 **No code was lost.** Every removed file is kept whole in git under the tag `old-code-archive`. This file says what was there and how it worked, so you know what to look for; the tag gives you the code itself.
 
@@ -1042,9 +1042,9 @@ Indexes: `{ ownerId: 1, fileHash: 1, status: 1 }`
 | `app/(admin)/user/[id].tsx` | 397 | GET /users/admin/:x; PUT /users/admin/:x/role | /(tabs)/community; /test/:x/result | User Profile / Tests Taken / Avg Score / Day Streak / Send Email / Message / In Contact With / This user has not messaged anyone yet. / Test Performance / Score / Accuracy / Correct / Wrong / This user has not attempted any tests yet. |
 | `app/(admin)/users.tsx` | 135 | GET /users/admin/all | /(admin)/user/:x | View / User Management / No users found. |
 | `app/(auth)/_layout.tsx` | 11 |  |  | exports AuthLayout |
-| `app/(auth)/login.tsx` | 340 | POST /auth/login | /(tabs); /restore; /signup | Mindovia / Welcome back / Continue your exam preparation journey / Sign up free |
+| `app/(auth)/login.tsx` | 340 | POST /auth/login | /(tabs); /restore; /signup | Mindoviaa / Welcome back / Continue your exam preparation journey / Sign up free |
 | `app/(auth)/restore.tsx` | 158 | POST /account/cancel-delete | /(tabs); /login | Account Scheduled for Deletion |
-| `app/(auth)/signup.tsx` | 356 | GET /users/check-username; POST /auth/register | /(tabs); /login | Mindovia / Join the Academic Platform / Create Account / Checking... / Who are you? / Log in |
+| `app/(auth)/signup.tsx` | 356 | GET /users/check-username; POST /auth/register | /(tabs); /login | Mindoviaa / Join the Academic Platform / Create Account / Checking... / Who are you? / Log in |
 | `app/(moderator)/pending.tsx` | 119 | GET /upsc/questions/review; PUT /upsc/questions/:x/status | /(tabs) | Pending Reviews / Reject / Edit / Approve / No pending questions. |
 | `app/(tabs)/_layout.tsx` | 90 |  |  | exports TabsLayout |
 | `app/(tabs)/admin.tsx` | 124 | GET /users/admin/dashboard-stats | /(tabs) | Admin Panel / System Overview & Management / Total Users / Total Exams / Test Attempts / Questions / Management Modules |
@@ -1086,7 +1086,7 @@ Indexes: `{ ownerId: 1, fileHash: 1, status: 1 }`
 | `app/learning/space/[id]/requests.tsx` | 144 | GET /institutions/:x/requests; POST /institutions/:x/requests/:x/:x |  | Pending Requests / No pending requests found. / Reject / Approve |
 | `app/learning/space/[id]/rules.tsx` | 94 |  |  | Assignment Engine / New Rule |
 | `app/learning/space/[id]/workspace.tsx` | 471 | GET /announcements; GET /classes; GET /institutions/:x; GET /institutions/:x/calendar; GET /institutions/:x/dashboard; GET /institutions/:x/members; GET /resources; GET /subjects; GET /upsc/exams; POST /classes | /editor/exam/:x; /editor/exam/create; /profile/educator/:x; /test/:x/instructions | Featured Resources / No resources shared yet. / Recent Announcements / No recent announcements. / Academic Classes / New Class / No classes established. / Faculty & Teachers / Academic Subjects / New Subject / No subjects established. / Learning Resources / Upload Resource / No resources uploaded yet. |
-| `app/old-welcome.tsx` | 419 |  | /(tabs); /login; /signup | Daily Goals / Adaptive / All India Rank / Detailed Analysis / Mindovia / Don't have an account? / Sign up |
+| `app/old-welcome.tsx` | 419 |  | /(tabs); /login; /signup | Daily Goals / Adaptive / All India Rank / Detailed Analysis / Mindoviaa / Don't have an account? / Sign up |
 | `app/preview/home-v1.tsx` | 155 |  |  | Hi Aarav / Coming up / Homework / Tap the pile to see the next one |
 | `app/preview/home.tsx` | 159 |  |  | Hi, Aarav |
 | `app/privacy.tsx` | 96 |  |  | Privacy Policy |

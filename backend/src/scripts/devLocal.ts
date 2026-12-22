@@ -13,7 +13,7 @@ import path from 'path';
     binary: { version: '7.0.14', os: { os: 'linux', dist: 'debian', release: '12' } as any }
   });
   // Always the local database, whatever .env says.
-  process.env.MONGO_URI = db.getUri('mindovia');
+  process.env.MONGO_URI = db.getUri('mindoviaa');
   process.env.DB_NAME = ''; // not the one .env names
   process.env.NODE_ENV = 'development';
   // Past papers straight from the project, without Firebase.

@@ -47,14 +47,21 @@ export function ClassAndSubject({
   );
 }
 
-/** Design 39: add a note or a lecture to a class's library. Params: id (institution), classId (optional). */
+/** Design 39: add a note or a lecture to a class's library. Params: id (institution), classId, subject, lectureGroup, kind. */
 export default function ShareResourceScreen() {
-  const { id, classId: wanted } = useLocalSearchParams<{ id?: string; classId?: string }>();
+  const { id, classId: wanted, subject: wantedSubject, lectureGroup: wantedGroup, kind: wantedKind } = useLocalSearchParams<{
+    id?: string;
+    classId?: string;
+    subject?: string;
+    lectureGroup?: string;
+    kind?: string;
+  }>();
   const { data, error, reload } = useLoad<{ classes: TaughtClass[] }>(id ? `/materials?institutionId=${id}` : null);
   const classes = data?.classes.filter((k) => k.teaches) ?? [];
-  const [kind, setKind] = useState(0);
+  const [kind, setKind] = useState(wantedKind === 'lecture' ? 1 : 0);
   const [picked, setPicked] = useState('');
-  const [subject, setSubject] = useState('');
+  const [subject, setSubject] = useState(wantedSubject ?? '');
+  const [lectureGroup, setLectureGroup] = useState(wantedGroup ?? '');
   const [title, setTitle] = useState('');
   const [text, setText] = useState('');
   const [url, setUrl] = useState('');
@@ -65,7 +72,7 @@ export default function ShareResourceScreen() {
   const ready = !!title.trim() && !!classId && (lecture ? !!url.trim() : !!(text.trim() || url.trim() || file));
   const save = () =>
     run(async () => {
-      const fields = { classId, kind: lecture ? 'lecture' : 'note', title, subject, url, text: lecture ? '' : text };
+      const fields = { classId, kind: lecture ? 'lecture' : 'note', title, subject, lectureGroup: lectureGroup.trim(), url, text: lecture ? '' : text };
       await sendForm('post', '/materials', fields, file && !lecture ? [{ field: 'file', file }] : []);
       back();
     });
@@ -79,7 +86,7 @@ export default function ShareResourceScreen() {
           <Waiting error="You do not teach a class here." retry={reload} />
         ) : (
           <>
-            <Tabs items={['Note', 'Lecture']} onChange={setKind} />
+            <Tabs key={kind} items={['Note', 'Lecture']} initial={kind} onChange={setKind} />
             <ClassAndSubject
               classes={classes}
               classId={classId}
@@ -90,6 +97,7 @@ export default function ShareResourceScreen() {
               }}
               onSubject={setSubject}
             />
+            <Field label="Lecture / chapter (optional)" placeholder="e.g. Lecture 1" value={lectureGroup} onChangeText={setLectureGroup} maxLength={80} />
             <Field label="Title" value={title} onChangeText={setTitle} maxLength={150} />
             {lecture ? (
               <Field

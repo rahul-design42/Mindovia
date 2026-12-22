@@ -12,6 +12,7 @@ import { MembershipApprovalService } from '../services/membership-approval.servi
 import { TeacherPermissionService } from '../services/teacher-permission.service';
 import { OwnershipTransferService } from '../services/ownership-transfer.service';
 import { AcademicCalendarService } from '../services/academic-calendar.service';
+import { NotifyService } from '../services/notify.service';
 
 import crypto from 'crypto';
 import AuditLog from '../models/AuditLog';
@@ -288,7 +289,7 @@ export const getProfile = asyncHandler(async (req: Request, res: Response) => {
     const open = institution.status === 'Active' && (institution.settings?.visibility !== 'Private' || !!way);
     if (!member && !request && !open && req.user.globalRole !== 'Platform Admin') throw new ApiError(404, 'Institution not found');
 
-    // Closed or suspended: who is in it and its classes are not shown, except to Mindovia.
+    // Closed or suspended: who is in it and its classes are not shown, except to Mindoviaa.
     const shut = SHUT.includes(institution.status) && req.user.globalRole !== 'Platform Admin';
     const [staff, students, classes] = await Promise.all([
         InstitutionMember.find(shut ? { _id: null } : { institutionId: id, status: 'Active', role: { $in: STAFF } }).sort({ joinedAt: 1 }).populate('userId', 'displayName avatar globalRole'),
@@ -616,23 +617,98 @@ export const transferOwnership = asyncHandler(async (req: Request, res: Response
 });
 
 // Calendar
-const EVENT_TYPES = ['Lecture', 'Exam', 'Deadline', 'Holiday', 'Workshop', 'Notice'];
+const EVENT_TYPES = ['Lecture', 'Exam', 'Deadline', 'Holiday', 'Workshop', 'Notice', 'Birthday'];
 
-/** What is coming up, and the last month, for every member. */
+const canPostSharedCalendar = (institution: any, member: any, can: (p: string) => boolean) => {
+    if (member.role === 'Owner') return true;
+    const roles: string[] | undefined = institution.settings?.calendarPostingRoles;
+    if (Array.isArray(roles)) {
+        if (member.role === 'Institution Admin') return roles.includes('Institution Admin');
+        if (member.role === 'Student') return roles.includes('Student');
+        if (member.role === 'Teacher') {
+            return member.roleId ? roles.includes(String(member.roleId)) : roles.includes('Teacher');
+        }
+        return false;
+    }
+    if (can('calendar.add')) return true;
+    const posting = institution.settings?.calendarPosting ?? 'staff';
+    return posting === 'everyone' || (posting === 'staff' && member.role !== 'Student');
+};
+
+/** Calendar events (institution, class-targeted, recurring birthdays, and caller's own personal events) + posting settings. */
 export const getCalendarEvents = asyncHandler(async (req: Request, res: Response) => {
-    const { member, can, viewer } = await memberWith(req.params.id, req.user.id);
-    const events = await AcademicCalendar.find({ institutionId: member.institutionId, date: { $gte: new Date(Date.now() - 30 * 86400_000) } })
-        .sort({ date: 1 }).limit(300);
-    const admin = can('calendar.manage') && !viewer;
-    res.status(200).json(new ApiResponse(200, events.map((e: any) => ({
+    const { member, institution, can, viewer } = await memberWith(req.params.id, req.user.id);
+    const posting = institution.settings?.calendarPosting ?? 'staff';
+    const postingRoles: string[] = Array.isArray(institution.settings?.calendarPostingRoles)
+        ? institution.settings.calendarPostingRoles
+        : posting === 'everyone'
+            ? ['Institution Admin', 'Teacher', 'Student', ...(institution.roles ?? []).filter((r: any) => !r.builtIn).map((r: any) => String(r._id))]
+            : posting === 'staff'
+                ? ['Institution Admin', 'Teacher', ...(institution.roles ?? []).filter((r: any) => !r.builtIn).map((r: any) => String(r._id))]
+                : ['Institution Admin'];
+    const isAdmin = can('calendar.manage') && !viewer;
+    const isStaff = member.role !== 'Student';
+    const canPostShared = !viewer && institution.status === 'Active' && canPostSharedCalendar(institution, member, can);
+    const [events, classes] = await Promise.all([
+        AcademicCalendar.find({
+            institutionId: member.institutionId,
+            $or: [
+                { date: { $gte: new Date(Date.now() - 180 * 86400_000) } },
+                { recurringYearly: true },
+                { eventType: 'Birthday' }
+            ]
+        }).sort({ date: 1 }).limit(500),
+        Class.find({ institutionId: member.institutionId }).select('name students').lean<any[]>()
+    ]);
+    const classNames = new Map<string, string>(classes.map((c) => [String(c._id), c.name]));
+    const myClasses = new Set(isStaff ? [] : classes.filter((c) => (c.students ?? []).some((s: unknown) => String(s) === req.user.id)).map((c) => String(c._id)));
+
+    const visible = events.filter((e: any) => {
+        if (e.visibility === 'Personal') return String(e.createdBy) === req.user.id;
+        if (isStaff || isAdmin) return true;
+        if (e.visibility === 'Teachers-only') return false;
+        if (e.visibility === 'Specific-Classes') {
+            return (e.targetClasses ?? []).some((cid: unknown) => myClasses.has(String(cid)));
+        }
+        return true;
+    });
+
+    res.status(200).json(new ApiResponse(200, visible.map((e: any) => ({
         _id: e._id, title: e.title, description: e.description ?? '', eventType: e.eventType, date: e.date,
-        mine: admin || String(e.createdBy) === req.user.id
+        recurringYearly: !!(e.recurringYearly || e.eventType === 'Birthday'),
+        visibility: e.visibility ?? 'Institution-wide',
+        personal: e.visibility === 'Personal',
+        targetClasses: (e.targetClasses ?? []).map((id: unknown) => ({ _id: String(id), name: classNames.get(String(id)) ?? '' })).filter((x: any) => x.name),
+        mine: e.visibility === 'Personal' ? String(e.createdBy) === req.user.id : isAdmin || String(e.createdBy) === req.user.id,
+        canPostShared,
+        calendarPosting: posting,
+        calendarPostingRoles: postingRoles
     })), 'Events fetched'));
 });
 
-/** Staff put dates on the calendar: classes, exams, deadlines, holidays. Everyone in the institution sees them. */
+export const saveCalendarSettings = asyncHandler(async (req: Request, res: Response) => {
+    const { institution } = await memberWith(req.params.id, req.user.id, 'calendar.manage', true);
+    if (Array.isArray(req.body.calendarPostingRoles)) {
+        const validIds = new Set([
+            'Institution Admin',
+            'Teacher',
+            'Student',
+            ...(institution.roles ?? []).filter((r: any) => !r.builtIn).map((r: any) => String(r._id))
+        ]);
+        const picked = [...new Set<string>(req.body.calendarPostingRoles.map(String).filter((k: string) => validIds.has(k)))];
+        await Institution.updateOne({ _id: institution._id }, { $set: { 'settings.calendarPostingRoles': picked } });
+        res.status(200).json(new ApiResponse(200, { calendarPostingRoles: picked }, 'Calendar settings saved'));
+        return;
+    }
+    const mode = String(req.body.calendarPosting ?? '');
+    if (!['admins', 'staff', 'everyone'].includes(mode)) throw new ApiError(400, 'Choose valid calendar posting roles');
+    await Institution.updateOne({ _id: institution._id }, { $set: { 'settings.calendarPosting': mode } });
+    res.status(200).json(new ApiResponse(200, { calendarPosting: mode }, 'Calendar settings saved'));
+});
+
+/** Adds a personal event (always allowed) or a shared institution/class event (if permitted). */
 export const createCalendarEvent = asyncHandler(async (req: Request, res: Response) => {
-    await memberWith(req.params.id, req.user.id, 'calendar.add', true);
+    const { member, institution, can } = await memberWith(req.params.id, req.user.id, undefined, true);
     const title = String(req.body.title ?? '').trim();
     const description = String(req.body.description ?? '').trim();
     const date = new Date(req.body.date);
@@ -640,7 +716,48 @@ export const createCalendarEvent = asyncHandler(async (req: Request, res: Respon
     if (description.length > 500) throw new ApiError(400, 'The note is too long');
     if (!EVENT_TYPES.includes(req.body.eventType)) throw new ApiError(400, 'Choose what kind of event it is');
     if (isNaN(date.getTime())) throw new ApiError(400, 'Choose a day and time');
-    const event = await AcademicCalendarService.createEvent(req.params.id, { title, description, eventType: req.body.eventType, date }, req.user.id);
+
+    const requestedVisibility = String(req.body.visibility ?? 'Institution-wide');
+    const visibility = (['Personal', 'Institution-wide', 'Specific-Classes'].includes(requestedVisibility)
+        ? requestedVisibility
+        : 'Institution-wide') as 'Personal' | 'Institution-wide' | 'Specific-Classes';
+
+    const canPostShared = canPostSharedCalendar(institution, member, can);
+
+    if (visibility !== 'Personal' && !canPostShared) {
+        throw new ApiError(403, 'You can add personal events here. Ask an admin for permission to mark shared events.');
+    }
+
+    const rawClasses = Array.isArray(req.body.targetClasses)
+        ? [...new Set<string>(req.body.targetClasses.map(String).filter((id: string) => mongoose.isValidObjectId(id)))]
+        : [];
+    const matchedClasses: any[] = visibility === 'Specific-Classes' && rawClasses.length
+        ? await Class.find({ _id: { $in: rawClasses }, institutionId: member.institutionId }).select('name students')
+        : [];
+    const targetClasses = matchedClasses.map((c) => c._id);
+
+    const event = await AcademicCalendarService.createEvent(
+        req.params.id,
+        { title, description, eventType: req.body.eventType, date, recurringYearly: req.body.eventType === 'Birthday', visibility, targetClasses },
+        req.user.id
+    );
+
+    const dayLabel = date.toLocaleString('en-IN', { day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit', timeZone: 'Asia/Kolkata' });
+    if (visibility === 'Personal') {
+        await NotifyService.send([req.user.id], {
+            kind: 'class', title: `Personal reminder: ${title}`, body: dayLabel,
+            screen: 'spaceSection', params: { id: String(member.institutionId), part: 'Calendar' }
+        });
+    } else {
+        const recipients = visibility === 'Specific-Classes' && matchedClasses.length
+            ? [...new Set(matchedClasses.flatMap((c) => c.students.map(String)))]
+            : await NotifyService.membersOf(member.institutionId);
+        await NotifyService.send(recipients, {
+            kind: 'class', title: `Calendar: ${title}`, body: dayLabel,
+            screen: 'spaceSection', params: { id: String(member.institutionId), part: 'Calendar' }
+        }, req.user.id);
+    }
+
     res.status(201).json(new ApiResponse(201, { _id: event._id }, 'Event added'));
 });
 
@@ -648,7 +765,10 @@ export const deleteCalendarEvent = asyncHandler(async (req: Request, res: Respon
     const { member, can } = await memberWith(req.params.id, req.user.id);
     const event = mongoose.isValidObjectId(req.params.eventId) ? await AcademicCalendar.findOne({ _id: req.params.eventId, institutionId: member.institutionId }) : null;
     if (!event) throw new ApiError(404, 'Event not found');
-    if (!can('calendar.manage') && String(event.createdBy) !== req.user.id) throw new ApiError(403, 'Only the person who added it or an admin can delete it');
+    const isPersonal = event.visibility === 'Personal';
+    if (isPersonal ? String(event.createdBy) !== req.user.id : (!can('calendar.manage') && String(event.createdBy) !== req.user.id)) {
+        throw new ApiError(403, 'Only the person who added it or an admin can delete it');
+    }
     await AcademicCalendarService.deleteEvent(req.params.eventId, req.params.id, req.user.id);
     res.status(200).json(new ApiResponse(200, null, 'Event deleted'));
 });

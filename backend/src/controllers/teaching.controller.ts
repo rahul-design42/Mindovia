@@ -87,13 +87,24 @@ const myClasses = async (req: Request) => {
 
 // ── Library ─────────────────────────────────────────────────────────────────
 
+/** Students who belong to a subject (all class students for core, enrolled list for elective). */
+const subjectAudience = (cls: any, subjectName: string) => {
+    if (!subjectName) return cls.students;
+    const sub = cls.subjects.find((s: any) => s.name.toLowerCase() === subjectName.toLowerCase());
+    if (sub?.mode === 'elective') return sub.students ?? [];
+    return cls.students;
+};
+
 export const listMaterials = asyncHandler(async (req: Request, res: Response) => {
     const { classes, ids, nameOf } = await myClasses(req);
-    const list = await Material.find({ classId: { $in: ids } }).sort({ createdAt: -1 }).limit(300).populate('createdBy', 'displayName');
+    const subjectFilter = String(req.query.subject ?? '').trim();
+    const filter: any = { classId: { $in: ids } };
+    if (subjectFilter) filter.subject = subjectFilter;
+    const list = await Material.find(filter).sort({ createdAt: -1 }).limit(300).populate('createdBy', 'displayName');
     res.status(200).json(new ApiResponse(200, {
         classes,
         items: list.map((m: any) => ({
-            _id: m._id, kind: m.kind, title: m.title, text: m.text, subject: m.subject, url: m.url, file: fileOut(m.file),
+            _id: m._id, kind: m.kind, title: m.title, text: m.text, subject: m.subject, lectureGroup: m.lectureGroup ?? '', url: m.url, file: fileOut(m.file),
             class: { _id: m.classId, name: nameOf(m.classId) }, by: m.createdBy?.displayName ?? '', createdAt: m.createdAt,
             canRemove: same(m.createdBy?._id, req.user.id) || !!classes.find((k) => same(k._id, m.classId))?.teaches
         }))
@@ -108,12 +119,14 @@ export const addMaterial = withFiles(async (req, res) => {
     const words = text(req.body.text, 'the note', 5000);
     if (kind === 'lecture' && (!url || file)) throw new ApiError(400, 'A lecture needs the link to its video');
     if (kind === 'note' && !url && !file && !words) throw new ApiError(400, 'Add a file, a link or some text');
+    const subject = subjectOf(cls, req.body.subject);
+    const lectureGroup = text(req.body.lectureGroup, 'the lecture group', 80);
     const made = await Material.create({
         institutionId: cls.institutionId, classId: cls._id, kind, title: text(req.body.title, 'a title', 150, true),
-        text: words, subject: subjectOf(cls, req.body.subject), url, file, createdBy: req.user.id
+        text: words, subject, lectureGroup, url, file, createdBy: req.user.id
     });
-    await NotifyService.send(cls.students, {
-        kind: 'library', title: `New ${kind} in ${cls.name}`, body: made.title, screen: 'lecture', params: { id: String(made._id) }
+    await NotifyService.send(subjectAudience(cls, subject), {
+        kind: 'library', title: `New ${kind} in ${subject || cls.name}`, body: made.title, screen: 'lecture', params: { id: String(made._id) }
     });
     res.status(201).json(new ApiResponse(201, { _id: made._id }, 'Added to the library'));
 });
@@ -123,7 +136,7 @@ export const getMaterial = asyncHandler(async (req: Request, res: Response) => {
     if (!m) throw new ApiError(404, 'Not found');
     const { cls, teaches, student } = await openClass(m.classId, req.user.id);
     res.status(200).json(new ApiResponse(200, {
-        _id: m._id, kind: m.kind, title: m.title, text: m.text, subject: m.subject, url: m.url, file: fileOut(m.file),
+        _id: m._id, kind: m.kind, title: m.title, text: m.text, subject: m.subject, lectureGroup: m.lectureGroup ?? '', url: m.url, file: fileOut(m.file),
         class: { _id: cls._id, name: cls.name }, by: m.createdBy?.displayName ?? '', createdAt: m.createdAt,
         canRemove: !student && (teaches || same(m.createdBy?._id, req.user.id))
     }, 'Fetched'));
@@ -167,7 +180,10 @@ const readHomework = (req: Request, cls: any, before?: any) => {
 
 export const listHomework = asyncHandler(async (req: Request, res: Response) => {
     const { student, classes, ids, nameOf } = await myClasses(req);
-    const list = await Homework.find({ classId: { $in: ids } }).sort({ dueAt: -1 }).limit(300);
+    const subjectFilter = String(req.query.subject ?? '').trim();
+    const filter: any = { classId: { $in: ids } };
+    if (subjectFilter) filter.subject = subjectFilter;
+    const list = await Homework.find(filter).sort({ dueAt: -1 }).limit(300);
     const hwIds = list.map((h: any) => h._id);
     const subs = await HomeworkSubmission.find({ homeworkId: { $in: hwIds }, ...(student ? { studentId: req.user.id } : {}) }).select('homeworkId studentId late checked');
     const sizes = student ? [] : await Class.find({ _id: { $in: ids } }).select('students');
@@ -190,8 +206,8 @@ export const addHomework = withFiles(async (req, res) => {
     const made = await Homework.create({
         ...readHomework(req, cls), institutionId: cls.institutionId, classId: cls._id, file: storedFile(req.file), createdBy: req.user.id
     });
-    await NotifyService.send(cls.students, {
-        kind: 'homework', title: `Homework in ${cls.name}`, body: made.title, screen: 'homework', params: { id: String(made._id) }
+    await NotifyService.send(subjectAudience(cls, made.subject), {
+        kind: 'homework', title: `Homework in ${made.subject || cls.name}`, body: made.title, screen: 'homework', params: { id: String(made._id) }
     });
     res.status(201).json(new ApiResponse(201, { _id: made._id }, 'Homework given'));
 });

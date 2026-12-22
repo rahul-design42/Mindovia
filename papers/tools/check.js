@@ -85,6 +85,10 @@ function check(file) {
   if (paper.id !== id) say('paper', `id should be ${id}`);
   const official = ['official', 'provisional'].includes(paper.source?.answerKey);
   if (!official && !['missing', 'none'].includes(paper.source?.answerKey)) say('paper', 'source.answerKey must be official, provisional, missing or none');
+  if (paper.instructions !== undefined) {
+    if (!Array.isArray(paper.instructions)) say('paper', 'instructions must be an array of strings');
+    else paper.instructions.forEach((line, i) => words(`instructions[${i}]`, line));
+  }
   const passages = new Map((paper.passages ?? []).map((p) => [p.id, 0]));
   for (const p of paper.passages ?? []) { words(`passage ${p.id}`, p.text); if (p.image) picture(`passage ${p.id}`, p.image); }
   let marks = 0;

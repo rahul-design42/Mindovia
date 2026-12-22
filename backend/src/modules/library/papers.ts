@@ -64,6 +64,7 @@ export const entryOf = async (id: string) => {
 
 export type LibraryPaper = {
   id: string; hash: string; title: string; exam: string; branch: string; year: number; set: number | null; minutes: number; marks: number; answers: string;
+  instructions: string[];
   sections: { _id: string; title: string; instructions: string; attempt: number | null }[];
   passages: any[];
   /** In the shape of the Question model, so that marking and showing them is the same. `_id` is "<paper>.<place>". */
@@ -77,6 +78,7 @@ const shape = (raw: any, hash: string): LibraryPaper => {
   let at = 0;
   return {
     id: raw.id, hash, title: raw.title, exam: raw.exam, branch: raw.branch, year: raw.year, set: raw.set ?? null, minutes: raw.durationMinutes, marks: raw.totalMarks, answers: raw.source?.answerKey ?? 'missing',
+    instructions: Array.isArray(raw.instructions) ? raw.instructions.filter((s: unknown) => typeof s === 'string' && s.trim()) : [],
     sections: raw.sections.map((s: any, i: number) => ({ _id: `s${i}`, title: s.title, instructions: s.instruction ?? '', attempt: s.attempt ?? null })),
     passages: (raw.passages ?? []).map((p: any) => ({ _id: passageId(p.id), text: p.text, image: picture(p.image) })),
     questions: raw.sections.flatMap((s: any, i: number) => s.questions.map((q: any) => ({

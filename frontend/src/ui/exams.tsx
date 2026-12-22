@@ -34,6 +34,9 @@ export type SectionName = { _id: string; title: string };
 export type ExamForEditing = {
   _id: string;
   title: string;
+  description?: string;
+  instructions?: string[];
+  language?: string;
   durationMinutes: number;
   status: 'draft' | 'published';
   totalQuestions: number;

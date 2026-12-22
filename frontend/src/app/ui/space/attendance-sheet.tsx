@@ -1,6 +1,6 @@
 import { useLocalSearchParams } from 'expo-router';
-import { useState } from 'react';
-import { Pressable, ScrollView, View } from 'react-native';
+import { useRef, useState } from 'react';
+import { Animated, PanResponder, Pressable, ScrollView, View } from 'react-native';
 
 import api from '@/services/api';
 import { Note, TINTS, useAction, useLoad, Waiting } from '@/ui/data';
@@ -121,39 +121,51 @@ function Marking({ data, onSubject, reload }: { data: Sheet; onSubject: (id: str
         {data.rev ? <Quiet text={`Taken by ${data.takenBy} · ${when(data.takenAt!)}`} /> : null}
         {!data.rev && !data.canSave && !data.holiday ? <Quiet text="Not taken." /> : null}
         {!data.students.length ? <Quiet text="No students in this class yet." /> : null}
+        {data.canSave && data.students.length ? (
+          <T size={13} lh={18} w={600} color={c.soft}>
+            Swipe right to mark Present, left to mark Absent — or tap below.
+          </T>
+        ) : null}
         {data.rev || data.canSave ? (
           <Grid rows min={440} gap={10}>
             {data.students.map((s, i) => (
-              <Row key={s._id} gap={10} style={{ minHeight: 50 }}>
-                <Avatar uri={s.avatar} name={s.displayName} size={38} bg={TINTS[i % TINTS.length]} />
-                <T size={16} lh={20} w={700} lines={2} style={{ flex: 1 }}>
-                  {s.displayName}
-                </T>
-                <Row gap={5}>
-                  {MARKS.map((m) => {
-                    const on = marks[s._id] === m;
-                    return (
-                      <Pressable
-                        key={m}
-                        accessibilityRole="radio"
-                        accessibilityState={{ checked: on, disabled: !data.canSave }}
-                        accessibilityLabel={`${s.displayName}: ${MARK[m].name}`}
-                        disabled={!data.canSave}
-                        hitSlop={{ top: 6, bottom: 6, left: 2, right: 2 }}
-                        onPress={() => setMarks({ ...marks, [s._id]: m })}
-                        style={[
-                          { minWidth: 36, height: 36, paddingHorizontal: 6, borderRadius: 11, borderWidth: 2, alignItems: 'center', justifyContent: 'center' },
-                          on ? [{ borderColor: c.ink, backgroundColor: MARK[m].bg }, shadow(2)] : { borderColor: c.line, backgroundColor: c.white },
-                        ]}
-                      >
-                        <T size={13} lh={17} w={800} color={on ? c.ink : c.soft}>
-                          {SHORT[m]}
-                        </T>
-                      </Pressable>
-                    );
-                  })}
+              <SwipeRow
+                key={s._id}
+                enabled={data.canSave}
+                onPresent={() => setMarks((prev) => ({ ...prev, [s._id]: 'P' }))}
+                onAbsent={() => setMarks((prev) => ({ ...prev, [s._id]: 'A' }))}
+              >
+                <Row gap={10} style={{ minHeight: 54, paddingHorizontal: 8, paddingVertical: 6, backgroundColor: c.cream, borderRadius: 14 }}>
+                  <Avatar uri={s.avatar} name={s.displayName} size={38} bg={TINTS[i % TINTS.length]} />
+                  <T size={16} lh={20} w={700} lines={2} style={{ flex: 1 }}>
+                    {s.displayName}
+                  </T>
+                  <Row gap={5}>
+                    {MARKS.map((m) => {
+                      const on = marks[s._id] === m;
+                      return (
+                        <Pressable
+                          key={m}
+                          accessibilityRole="radio"
+                          accessibilityState={{ checked: on, disabled: !data.canSave }}
+                          accessibilityLabel={`${s.displayName}: ${MARK[m].name}`}
+                          disabled={!data.canSave}
+                          hitSlop={{ top: 6, bottom: 6, left: 2, right: 2 }}
+                          onPress={() => setMarks((prev) => ({ ...prev, [s._id]: m }))}
+                          style={[
+                            { minWidth: 36, height: 36, paddingHorizontal: 6, borderRadius: 11, borderWidth: 2, alignItems: 'center', justifyContent: 'center' },
+                            on ? [{ borderColor: c.ink, backgroundColor: MARK[m].bg }, shadow(2)] : { borderColor: c.line, backgroundColor: c.white },
+                          ]}
+                        >
+                          <T size={13} lh={17} w={800} color={on ? c.ink : c.soft}>
+                            {SHORT[m]}
+                          </T>
+                        </Pressable>
+                      );
+                    })}
+                  </Row>
                 </Row>
-              </Row>
+              </SwipeRow>
             ))}
           </Grid>
         ) : null}
@@ -182,5 +194,67 @@ function Marking({ data, onSubject, reload }: { data: Sheet; onSubject: (id: str
         </Footer>
       ) : null}
     </>
+  );
+}
+
+function SwipeRow({
+  enabled,
+  onPresent,
+  onAbsent,
+  children,
+}: {
+  enabled: boolean;
+  onPresent: () => void;
+  onAbsent: () => void;
+  children: React.ReactNode;
+}) {
+  const dx = useRef(new Animated.Value(0)).current;
+  const latest = useRef({ enabled, onPresent, onAbsent });
+  latest.current = { enabled, onPresent, onAbsent };
+  const responder = useRef(
+    PanResponder.create({
+      onMoveShouldSetPanResponder: (_, g) => latest.current.enabled && Math.abs(g.dx) > 14 && Math.abs(g.dx) > Math.abs(g.dy) * 1.4,
+      onPanResponderMove: (_, g) => {
+        dx.setValue(Math.max(-96, Math.min(96, g.dx)));
+      },
+      onPanResponderRelease: (_, g) => {
+        if (g.dx > 52) latest.current.onPresent();
+        else if (g.dx < -52) latest.current.onAbsent();
+        Animated.spring(dx, { toValue: 0, useNativeDriver: true, speed: 22, bounciness: 6 }).start();
+      },
+      onPanResponderTerminate: () => {
+        Animated.spring(dx, { toValue: 0, useNativeDriver: true, speed: 22, bounciness: 6 }).start();
+      },
+    }),
+  ).current;
+
+  return (
+    <View style={{ overflow: 'hidden', borderRadius: 14 }}>
+      <View
+        style={{
+          position: 'absolute',
+          inset: 0,
+          flexDirection: 'row',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          paddingHorizontal: 16,
+          backgroundColor: c.cream,
+        }}
+      >
+        <View style={{ backgroundColor: c.green, paddingHorizontal: 10, paddingVertical: 4, borderRadius: 8, borderWidth: 1.5, borderColor: c.ink }}>
+          <T size={12} lh={16} w={800}>
+            Present
+          </T>
+        </View>
+        <View style={{ backgroundColor: c.coral, paddingHorizontal: 10, paddingVertical: 4, borderRadius: 8, borderWidth: 1.5, borderColor: c.ink }}>
+          <T size={12} lh={16} w={800}>
+            Absent
+          </T>
+        </View>
+      </View>
+      <Animated.View style={{ transform: [{ translateX: dx }] }} {...(enabled ? responder.panHandlers : {})}>
+        {children}
+      </Animated.View>
+    </View>
   );
 }

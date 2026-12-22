@@ -67,7 +67,7 @@ export function ChatList({
               <Empty icon="chat" title="No chats yet" text="Start a chat or make a group." action="New chat" onPress={() => go('findPeople')} />
             </View>
           ) : null}
-          <Col gap={2}>
+          <Col gap={8}>
             {showing.map((row) => (
               <RightClick key={row._id} on={() => setHeld(row)}>
                 <Pressable
@@ -75,30 +75,35 @@ export function ChatList({
                   accessibilityLabel={`${row.name}${row.unread ? `, ${row.unread} new` : ''}`}
                   onPress={() => onOpen(row._id)}
                   onLongPress={() => setHeld(row)}
-                  style={(now) => [s.row, (now.pressed || (now as { hovered?: boolean }).hovered) && { backgroundColor: c.white }, row._id === open && s.open]}
+                  style={(now) => [
+                    s.row,
+                    row.unread ? s.unread : null,
+                    (now.pressed || (now as { hovered?: boolean }).hovered) && s.pressed,
+                    row._id === open && s.open,
+                  ]}
                   accessibilityState={{ selected: row._id === open }}
                 >
-                  <Face uri={row.avatar} name={row.name} size={54} online={row.other?.online} group={row.kind === 'group'} org={row.other?.org} />
-                  <Col flex gap={2} style={{ minWidth: 0 }}>
-                    <Row gap={8}>
-                      <T size={18} lh={24} w={row.unread ? 800 : 700} lines={1} style={{ flex: 1 }}>
+                  <Face uri={row.avatar} name={row.name} size={52} online={row.other?.online} group={row.kind === 'group'} org={row.other?.org} />
+                  <Col flex gap={3} style={{ minWidth: 0 }}>
+                    <Row gap={8} style={{ alignItems: 'baseline' }}>
+                      <T size={17} lh={22} w={row.unread ? 800 : 700} lines={1} style={{ flex: 1 }}>
                         {row.name}
                       </T>
                       {row.last ? (
-                        <T size={13} lh={18} w={row.unread ? 800 : 600} color={row.unread ? c.ink : c.soft}>
+                        <T size={12} lh={16} w={row.unread ? 800 : 600} color={row.unread ? c.ink : c.soft}>
                           {when(row.last.at)}
                         </T>
                       ) : null}
                     </Row>
-                    <Row gap={6}>
+                    <Row gap={6} style={{ alignItems: 'center' }}>
                       {row.last?.tick ? <Ticks tick={row.last.tick} /> : null}
-                      <T size={15} lh={20} w={row.unread ? 700 : 500} color={row.unread ? c.ink : c.soft} lines={1} style={{ flex: 1 }}>
+                      <T size={15} lh={20} w={row.unread ? 600 : 500} color={row.unread ? c.ink : c.soft} lines={1} style={{ flex: 1 }}>
                         {row.request === 'in' ? 'Wants to chat with you' : row.last ? `${row.last.sender ? `${row.last.sender}: ` : ''}${row.last.text}` : ''}
                       </T>
-                      {row.muted ? <Icon name="mute" size={16} color={c.soft} /> : null}
+                      {row.muted ? <Icon name="mute" size={15} color={c.soft} /> : null}
                       {row.unread ? (
-                        <View style={[s.count, row.muted && { backgroundColor: c.white }]}>
-                          <T size={12} lh={16} w={800}>
+                        <View style={[s.count, row.muted && s.countMuted]}>
+                          <T size={11} lh={14} w={800}>
                             {row.unread > 99 ? '99+' : row.unread}
                           </T>
                         </View>
@@ -145,17 +150,39 @@ export function ChatList({
 }
 
 const s = StyleSheet.create({
-  row: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 10, paddingHorizontal: 8, borderRadius: 18 },
-  open: { backgroundColor: c.yellow, boxShadow: `inset 0 0 0 2px ${c.ink}` },
+  row: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 12,
+    paddingVertical: 11,
+    paddingHorizontal: 12,
+    borderRadius: 18,
+    borderWidth: 1.5,
+    borderColor: 'rgba(26,26,26,0.18)',
+    backgroundColor: 'rgba(255,255,255,0.6)',
+  },
+  unread: {
+    borderColor: c.ink,
+    backgroundColor: '#FFF8D6',
+  },
+  pressed: {
+    backgroundColor: '#FFFDF5',
+    borderColor: 'rgba(26,26,26,0.35)',
+  },
+  open: {
+    borderColor: c.ink,
+    backgroundColor: '#FFE89E',
+  },
   count: {
     minWidth: 22,
     height: 22,
-    paddingHorizontal: 5,
+    paddingHorizontal: 6,
     borderRadius: 11,
-    borderWidth: 2,
-    borderColor: c.ink,
     backgroundColor: c.yellow,
+    borderWidth: 1.5,
+    borderColor: c.ink,
     alignItems: 'center',
     justifyContent: 'center',
   },
+  countMuted: { backgroundColor: '#ECEAE2', borderColor: 'rgba(26,26,26,0.3)' },
 });

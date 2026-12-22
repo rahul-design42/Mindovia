@@ -1,4 +1,5 @@
 import mongoose from 'mongoose';
+import * as XLSX from 'xlsx';
 import AcademicCalendar from '../models/AcademicCalendar';
 import Attendance, { type Mark } from '../models/Attendance';
 import AuditLog from '../models/AuditLog';
@@ -69,8 +70,13 @@ const openClass = async (classId: unknown, userId: string) => {
   return { cls, institution, rules: rulesOf(institution), manage, own, teaches, open: institution.status === 'Active' && !viewer };
 };
 /** What there is to mark in a class: each subject, or the day. A class without subjects is always marked by the day. */
+/** Per-class override (`cls.attendanceBy`) wins over the institution default (`rules.by`). */
+const classMode = (cls: any, rules: Rules): 'day' | 'subject' =>
+  cls.attendanceBy === 'subject' ? 'subject' : cls.attendanceBy === 'class' ? 'day' : rules.by;
 const slotsOf = (cls: any, rules: Rules) =>
-  rules.by === 'subject' && cls.subjects.length ? cls.subjects.map((s: any) => ({ subjectId: String(s._id), subject: s.name, teacherId: s.teacherId })) : [{ subjectId: '', subject: '', teacherId: cls.teacherId }];
+  classMode(cls, rules) === 'subject' && cls.subjects.length
+    ? cls.subjects.map((s: any) => ({ subjectId: String(s._id), subject: s.name, teacherId: s.teacherId }))
+    : [{ subjectId: '', subject: '', teacherId: cls.teacherId }];
 
 export const AttendanceService = {
   rulesOf,
@@ -190,10 +196,12 @@ export const AttendanceService = {
     return { rev: now.rev + 1 };
   },
 
-  /** Every student of a class with their count: for one month, or for all the time when no month is given. */
-  async report(classId: string, userId: string, month?: unknown) {
+  /** Every student of a class with their count: for a month, a custom date range (from/to), or all time. */
+  async report(classId: string, userId: string, month?: unknown, from?: unknown, to?: unknown) {
     const { cls, rules, manage, own, teaches } = await openClass(classId, userId);
-    const span = monthOf(month);
+    const customFrom = readDay(from);
+    const customTo = readDay(to);
+    const span = customFrom && customTo && customFrom <= customTo ? { from: customFrom, to: customTo } : monthOf(month);
     // A teacher of one subject sees the count of that subject.
     const sheets = await sheetsOf(cls.institutionId, { classId: cls._id, ...(own ? {} : { subjectId: { $in: teaches.map((s: any) => s._id) } }) }, span?.from, span?.to);
     const count = new Map<string, Count>(cls.students.map((s: unknown) => [String(s), none()]));
@@ -208,20 +216,30 @@ export const AttendanceService = {
       const percent = percentOf(n, rules);
       return { _id: String(p._id), displayName: p.displayName, username: p.username, avatar: p.avatar, ...n, percent, low: percent !== null && percent < rules.low, left: !cls.students.some((s: unknown) => same(s, p._id)) };
     }).sort((a, b) => Number(a.left) - Number(b.left) || a.displayName.localeCompare(b.displayName));
-    return { class: { _id: cls._id, name: cls.name, institutionId: cls.institutionId }, rules, manage, month: span ? String(month) : null, today: dayOf(), taken: sheets.length, students, sheets };
+    const label = customFrom && customTo ? `${customFrom}_to_${customTo}` : span ? String(month) : null;
+    return { class: { _id: cls._id, name: cls.name, institutionId: cls.institutionId }, rules, manage, month: label, today: dayOf(), taken: sheets.length, students, sheets };
   },
 
-  async file(classId: string, userId: string, month?: string) {
-    const r = await this.report(classId, userId, month);
+  async file(classId: string, userId: string, month?: string, from?: string, to?: string) {
+    const r = await this.report(classId, userId, month, from, to);
     const head = r.sheets.map((s) => [s.day, s.subject].filter(Boolean).join(' '));
     const of = (s: any, id: string) => s.marks.find((m: any) => same(m.studentId, id))?.mark ?? '';
+    const rows = [
+      ['Name', 'Username', 'Present', 'Late', 'Absent', 'On leave', 'Percent (%)', ...head],
+      ...r.students.map((s) => [s.displayName, s.username, s.P, s.L, s.A, s.E, s.percent ?? '', ...r.sheets.map((x) => of(x, s._id))]),
+      [],
+      ['Legend', 'P = Present', 'A = Absent', 'L = Late', 'E = On leave']
+    ];
+    const ws = XLSX.utils.aoa_to_sheet(rows);
+    ws['!cols'] = [{ wch: 24 }, { wch: 16 }, { wch: 9 }, { wch: 8 }, { wch: 8 }, { wch: 10 }, { wch: 12 }, ...head.map(() => ({ wch: 14 }))];
+    const wb = XLSX.utils.book_new();
+    XLSX.utils.book_append_sheet(wb, ws, 'Attendance');
+    const body = XLSX.write(wb, { type: 'buffer', bookType: 'xlsx' }) as Buffer;
     return {
-      name: `${r.class.name} attendance ${r.month ?? ''}`.trim(),
-      body: csv([
-        ['Name', 'Username', 'Present', 'Late', 'Absent', 'On leave', 'Percent', ...head],
-        ...r.students.map((s) => [s.displayName, s.username, s.P, s.L, s.A, s.E, s.percent ?? '', ...r.sheets.map((x) => of(x, s._id))]),
-        [], ['P present', 'A absent', 'L late', 'E on leave']
-      ])
+      name: `${r.class.name} attendance ${r.month ?? 'all'}`.trim(),
+      body,
+      type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
+      ext: 'xlsx'
     };
   },
 

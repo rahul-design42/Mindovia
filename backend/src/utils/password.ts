@@ -4,7 +4,7 @@
  */
 const COMMON = new Set(('password passw pass qwerty qwertyuiop qwert asdf asdfgh asdfghjkl zxcvbn zxcvbnm qazwsx abc abcd abcde abcdef abcdefgh '
   + 'admin administrator root user guest login welcome letmein iloveyou love loveyou india bharat hindustan delhi mumbai krishna ganesh jaihind '
-  + 'jaishreeram shriram sairam omsairam cricket football student teacher school college exam examination study mindovia demo test testing secret '
+  + 'jaishreeram shriram sairam omsairam cricket football student teacher school college exam examination study mindovia mindoviaa demo test testing secret '
   + 'master dragon monkey sunshine princess superman batman pokemon google facebook instagram changeme default computer hello').split(' '));
 const plain = (s: string) => s.toLowerCase().replace(/@/g, 'a').replace(/0/g, 'o').replace(/[$5]/g, 's').replace(/3/g, 'e').replace(/[1!]/g, 'i');
 const letters = (s: string) => s.replace(/[^a-z]/g, '');

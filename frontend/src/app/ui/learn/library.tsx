@@ -6,7 +6,7 @@ import api from '@/services/api';
 import { Empty, Note, useAction, useLoad, Waiting } from '@/ui/data';
 import { mark, minutes, plural } from '@/ui/exams';
 import { Icon, type IconName } from '@/ui/icons';
-import { Body, Button, Card, Col, go, Header, Press, Row, Screen, T, Tag, Tile } from '@/ui/kit';
+import { Body, Button, Card, Col, go, Header, IconButton, Press, Row, Screen, T, Tag, Tile } from '@/ui/kit';
 import { c } from '@/ui/theme';
 import { Grid } from '@/ui/wide';
 
@@ -42,9 +42,14 @@ export default function LibraryScreen() {
   const part = exam?.parts.find((p) => p._id === partId);
   const inStage = exam?.parts.filter((p) => !stage || p.group === stage) ?? [];
   const lost = !!data && ((!!examId && !inStage.length) || (!!partId && !part));
+  const admin = user?.globalRole === 'Platform Admin';
   return (
     <Screen size="page">
-      <Header title={part?.name ?? (exam && stage) ?? exam?.name ?? 'Past papers'} subtitle={part ? [exam!.name, part.group].filter(Boolean).join(' · ') : exam && stage ? exam.name : undefined} />
+      <Header
+        title={part?.name ?? (exam && stage) ?? exam?.name ?? 'Past papers'}
+        subtitle={part ? [exam!.name, part.group].filter(Boolean).join(' · ') : exam && stage ? exam.name : undefined}
+        right={admin ? <IconButton icon="plus" label="Upload paper" bg={c.yellow} onPress={() => go('uploadPaper')} /> : undefined}
+      />
       <Body gap={16}>
         {!data ? (
           <Waiting error={error} retry={reload} />

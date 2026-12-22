@@ -1,4 +1,4 @@
-# Mindovia: architecture and progress
+# Mindoviaa: architecture and progress
 
 **Update this file in the same piece of work as every code change:** the phase table, the section the change touches, and one line in the change log. It describes the code as it is now, not as planned. `PROJECT_BRIEF.md` holds the product idea; where its status notes disagree with this file, this file is right.
 
@@ -264,7 +264,7 @@ The front page shows the logo and numbers, then the **tiles** (Classes, Exams, L
 - Routes under `/api/attendance`: `GET /space/:id`, `PUT /space/:id/rules`, `GET /space/:id/record`, `GET, PUT /class/:id`, `GET /class/:id/report`, `POST /class/:id/download`.
 
 ### Fees (`services/fees.service.ts`, models in `models/Fees.ts`, `ui/space/fees.tsx`, screens `space/class-fees`, `fee-plan`, `student-fees`, `pay-fee`, `fee-receipt`)
-**No money passes through Mindovia.** A student pays the institution's own UPI ID, or at its office, and staff confirm that it arrived.
+**No money passes through Mindoviaa.** A student pays the institution's own UPI ID, or at its office, and staff confirm that it arrived.
 - **What is owed.** A class has fees (`FeePlan`) in one or more instalments with due dates. `FeeDue` ties a student to an instalment and holds only a discount, or that it is not charged, with the reason. What is left is always worked out from the dues and the confirmed payments, earliest instalment first; it is stored nowhere. Amounts are whole paise.
 - **Paying.** The student sees a QR code (or opens a UPI app on a phone), pays, and enters the 12-digit UPI reference. Nothing changes until staff answer "Received" or "Not found". A reference belongs to one payment only (unique index on `refKey`). Staff also write down cash, bank transfers and cheques.
 - **Receipts.** Only a confirmed payment gets one: numbered within the financial year (`2026-27/0001`), number and payment saved together, with a page to print. A mistaken receipt is cancelled with a reason and its number is never used again.
@@ -322,10 +322,10 @@ One engine for direct chats and groups. It replaced the old two (`chat.controlle
 ### Platform admin (`modules/admin/admin.service.ts`, `platform.service.ts`, routes in `routes/admin.routes.ts`, screens in `app/ui/admin/`)
 Everything a platform admin does is under `/api/admin` (signed in and `Platform Admin` only) and is written to `AuditLog` (`details.text`), shown in Activity.
 - **Suspending an account**: `User.suspendedAt` and `suspendReason`. Every session is deleted, live sockets are dropped, sign-in is refused with the reason. An admin cannot suspend themselves or another admin, and the last admin cannot be removed from the team.
-- **Suspending an institution**: status `Suspended` with `reviewNote`; its owner is told. **Removing an exam**: `Exam.blocked` and `blockedReason`; students stop seeing it, the owner keeps it marked "Removed by Mindovia".
+- **Suspending an institution**: status `Suspended` with `reviewNote`; its owner is told. **Removing an exam**: `Exam.blocked` and `blockedReason`; students stop seeing it, the owner keeps it marked "Removed by Mindoviaa".
 - **Reports** (`Report`: kind `user`, `message` or `institution`, a reason, optional details, a snapshot of what was reported). Sent from `app/ui/report.tsx`, reached from a chat's info, a group member's menu, a message's long-press menu and an institution's page. One open report per reporter and target. An admin dismisses, deletes the message, or suspends; the reporter is told.
 - **Error reports** (`ErrorReport`): the app sends crashes and failed server calls (`ui/errors.ts`, off in development, at most 8 a run), the server records its own 5xx errors and unhandled rejections. The same fault is one line with a count; kept 60 days.
-- **Platform settings** (`PlatformSetting`, one document, cached 15 s): closed for maintenance and its message, oldest app version allowed, store link, support email. `GET /app/status?version=` is public; `ui/gate.tsx` covers the app with "Back soon" or "Update Mindovia". While closed, every `/api` call but sign-in, status and error reports answers 503 unless the caller is a platform admin.
+- **Platform settings** (`PlatformSetting`, one document, cached 15 s): closed for maintenance and its message, oldest app version allowed, store link, support email. `GET /app/status?version=` is public; `ui/gate.tsx` covers the app with "Back soon" or "Update Mindoviaa". While closed, every `/api` call but sign-in, status and error reports answers 503 unless the caller is a platform admin.
 - **Announcements**: `POST /admin/announce` puts one notification (kind `platform`) under everyone's bell, or one kind of account's.
 - **Public pages** (`routes/pages.ts`): `/privacy`, `/terms`, `/delete-account`, plain HTML from the server, linked from Help.
 - **Final deletion** (`jobs/cleanup.job.ts`) also removes memberships, join requests, class places, notifications, blocks and question records.

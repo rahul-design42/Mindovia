@@ -70,7 +70,7 @@ export class AccountService {
         deletionStatus: 'Active'
       });
       if (platformAdminCount <= 1) {
-        throw new ApiError(400, 'You are currently the only active Platform Administrator. Mindovia must always have at least one active Platform Administrator. Create another Platform Administrator or transfer platform administration before deleting your account.');
+        throw new ApiError(400, 'You are currently the only active Platform Administrator. Mindoviaa must always have at least one active Platform Administrator. Create another Platform Administrator or transfer platform administration before deleting your account.');
       }
     }
 

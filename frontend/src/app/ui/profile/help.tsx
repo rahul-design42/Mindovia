@@ -17,7 +17,7 @@ const JOINING = [
   ],
   [
     'My join code does not work',
-    'Codes stop working when the admin makes a new one, and they do not work until Mindovia has approved the institution. Ask the admin to check the code.',
+    'Codes stop working when the admin makes a new one, and they do not work until Mindoviaa has approved the institution. Ask the admin to check the code.',
   ],
 ];
 const RUNNING = [
@@ -31,7 +31,7 @@ const RUNNING = [
 const QUESTIONS = [
   ['I did not get the email code', 'Look in your spam folder and check the address for typing mistakes. You can ask for a new code after a minute.'],
   ['How do I restore a deleted account?', 'Sign in with the same email and password before the waiting period ends, then tap “Restore my account”.'],
-  ['Who can see my email address?', 'You, the admins of institutions you join or ask to join, and the Mindovia platform admin.'],
+  ['Who can see my email address?', 'You, the admins of institutions you join or ask to join, and the Mindoviaa platform admin.'],
 ];
 
 /** Design 54: Help */

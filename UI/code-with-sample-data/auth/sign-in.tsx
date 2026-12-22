@@ -14,7 +14,7 @@ export default function SignInScreen() {
           Pick up right where you stopped.
         </T>
         <Field label="Email or username" initial="ananya.k@example.com" />
-        <Field label="Password" secure initial="mindovia-demo" />
+        <Field label="Password" secure initial="mindoviaa-demo" />
         <Link title="Forgot password?" onPress={() => go('resetPassword')} style={{ alignSelf: 'flex-start' }} />
       </Body>
       <Footer column gap={8}>

@@ -17,7 +17,7 @@ import { openChat, Sidebar } from './sidebar';
 
 /**
  * What stands around the screens in a wide window: the sidebar, and in Messages the list of chats; before signing in,
- * a side that says what Mindovia is. A running exam has the window to itself. On a phone there is nothing around them.
+ * a side that says what Mindoviaa is. A running exam has the window to itself. On a phone there is nothing around them.
  * The screens stay the same element all the time, so nothing typed is lost when the window changes its width.
  */
 export function Frame({ children, ready }: { children: React.ReactNode; ready: boolean }) {

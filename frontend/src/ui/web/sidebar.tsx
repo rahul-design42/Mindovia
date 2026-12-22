@@ -59,7 +59,7 @@ export function Sidebar() {
   const lines: Line[] = admin
     ? [
       { key: 'adminOverview', title: 'Home', icon: 'home' },
-      { key: 'learn', title: 'Space', icon: 'grid', also: ['personal', 'library', 'saved', 'savedItem', 'myExams', 'practice', 'revision', 'progress', 'session', 'space', 'spaceSection', 'institutionStatus', 'classDetail', 'lecture', 'homework', 'checkHomework', 'spaceMember', 'attendanceSheet', 'attendanceReport', 'attendanceRecord', 'classFees', 'studentFees', 'feeReceipt'] },
+      { key: 'learn', title: 'Space', icon: 'grid', also: ['personal', 'library', 'uploadPaper', 'myExams', 'practice', 'revision', 'progress', 'session', 'space', 'spaceSection', 'institutionStatus', 'classDetail', 'subjectDetail', 'lecture', 'homework', 'checkHomework', 'spaceMember', 'attendanceSheet', 'attendanceReport', 'attendanceRecord', 'classFees', 'studentFees', 'feeReceipt'] },
       { key: 'adminUsers', title: 'Users', icon: 'people', also: ['adminUser'] },
       { key: 'adminInstitutions', title: 'Institutions', icon: 'building', also: ['adminInstitution'] },
       { key: 'adminExams', title: 'Exams', icon: 'file' },
@@ -70,7 +70,7 @@ export function Sidebar() {
     ]
     : [{ key: home, title: 'Home', icon: 'home' }];
   const learning: Line[] = [
-    { key: 'learn', title: 'Learn', icon: 'book', also: ['personal', 'library', 'saved', 'savedItem', 'joinCode', 'createInstitution'] },
+    { key: 'learn', title: 'Learn', icon: 'book', also: ['personal', 'library', 'joinCode', 'createInstitution'] },
     { key: 'myExams', title: 'My exams', icon: 'file', also: place ? [] : ['createExam', 'importPaper', 'reviewImport', 'editExam', 'editQuestion', 'publish', 'instructions', 'result', 'solutions', 'attempts', 'answerKey', 'analysis', 'submissions', 'evaluate', 'allowance'] },
     { key: 'practice', title: 'Practice', icon: 'target', also: ['session'] },
     { key: 'revision', title: 'Revision', icon: 'bookmark' },
@@ -97,10 +97,10 @@ export function Sidebar() {
 
   return (
     <View style={s_.bar} role="navigation" {...mark('sidebar')}>
-      <Pressable accessibilityRole="button" accessibilityLabel="Mindovia, home" onPress={() => path !== R[home] && go(home)} style={s_.brand}>
+      <Pressable accessibilityRole="button" accessibilityLabel="Mindoviaa, home" onPress={() => path !== R[home] && go(home)} style={s_.brand}>
         <Logo size={46} />
         <T size={25} lh={30} w={800}>
-          Mindovia
+          Mindoviaa
         </T>
       </Pressable>
       <ScrollView style={{ flex: 1 }} contentContainerStyle={s_.list}>

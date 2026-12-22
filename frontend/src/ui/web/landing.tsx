@@ -17,7 +17,7 @@ const Brand = ({ size = 56 }: { size?: number }) => (
   <Row gap={12}>
     <Logo size={size} />
     <T size={size * 0.54} lh={size * 0.66} w={800}>
-      Mindovia
+      Mindoviaa
     </T>
   </Row>
 );
@@ -55,7 +55,7 @@ const SUBJECTS: [string, IconName][] = [
 
 /** The first page in a wide window. */
 export function Landing() {
-  useTitle('Mindovia');
+  useTitle('Mindoviaa');
   return (
     <ScrollView style={{ flex: 1, backgroundColor: c.cream }}>
       <View style={s.page}>
@@ -105,7 +105,7 @@ export function Landing() {
         </View>
         <Row gap={22} style={s.foot}>
           <T size={15} w={600} color={c.soft} style={{ flex: 1 }}>
-            Mindovia
+            Mindoviaa
           </T>
           <Link title="Privacy policy" onPress={() => void openLink(`${SITE}/privacy`)} />
           <Link title="Terms of use" onPress={() => void openLink(`${SITE}/terms`)} />
@@ -204,7 +204,7 @@ export function AuthSide() {
         <Thing name="bulb" size={60} delay={900} style={{ bottom: 44, right: 48 }} />
         <Thing name="sums" size={50} how="sway" delay={2100} style={{ bottom: 36, left: 56 }} />
       </Roomy>
-      <Press label="Mindovia, first page" onPress={() => replace('welcome')} style={{ alignSelf: 'flex-start' }}>
+      <Press label="Mindoviaa, first page" onPress={() => replace('welcome')} style={{ alignSelf: 'flex-start' }}>
         <Brand size={62} />
       </Press>
       <Col gap={34} style={{ flex: 1, justifyContent: 'center', maxWidth: 560 }}>

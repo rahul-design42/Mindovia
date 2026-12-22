@@ -106,12 +106,10 @@ const have = async (item: any, userId: string): Promise<{ screen: string; id: st
         const e: any = await Exam.findOne({ ownerId: userId, ...either }).select('status').lean();
         return e ? { screen: e.status === 'draft' ? 'editExam' : 'instructions', id: String(e._id) } : null;
     }
-    const mine: any = await SavedItem.findOne({ ownerId: userId, ...either }).select('_id').lean();
-    if (mine) return { screen: 'savedItem', id: String(mine._id) };
     const there: any = item.kind === 'homework' ? await Homework.findById(item.sourceId).select('classId').lean() : await Material.findById(item.sourceId).select('classId').lean();
     return there && (await inClass(there.classId, userId)) ? { screen: item.kind === 'homework' ? 'homework' : 'lecture', id: String(there._id) } : null;
 };
-/** An exam Mindovia took down is not handed on. */
+/** An exam Mindoviaa took down is not handed on. */
 const takenDown = async (item: any) => item.kind === 'exam' && !!(await Exam.exists({ _id: item.sourceId, blocked: true }));
 
 const savedOut = (x: any) => ({
@@ -146,13 +144,12 @@ export const Share = {
     /** Everything this person could share, for the list in a chat. */
     async mine(userId: string) {
         const classes = await myClassIds(userId);
-        const [own, results, papers, homework, materials, saved]: any[][] = await Promise.all([
+        const [own, results, papers, homework, materials]: any[][] = await Promise.all([
             Exam.find({ ownerId: userId, blocked: { $ne: true }, totalQuestions: { $gt: 0 } }).sort({ updatedAt: -1 }).limit(MOST_LISTED).lean(),
             ExamResult.find({ userId, setAside: { $ne: true } }).sort({ createdAt: -1 }).limit(MOST_LISTED).populate('examId').lean(),
             Library.mine(userId),
             Homework.find({ classId: { $in: classes } }).sort({ createdAt: -1 }).limit(MOST_LISTED).lean(),
-            Material.find({ classId: { $in: classes } }).sort({ createdAt: -1 }).limit(MOST_LISTED).lean(),
-            SavedItem.find({ ownerId: userId }).sort({ createdAt: -1 }).limit(MOST_LISTED).lean()
+            Material.find({ classId: { $in: classes } }).sort({ createdAt: -1 }).limit(MOST_LISTED).lean()
         ]);
         const open = (await myInstitutionIds(userId)).map(String);
         const given = (e: any) => e.status === 'published' && e.visibility === 'institution';
@@ -166,8 +163,7 @@ export const Share = {
             { title: 'Exams', items: may.filter((x) => x.ok).map(({ e }) => ({ kind: 'exam', id: String(e._id), type: 'exam', title: e.title, line: lineOf(e.status === 'draft' && 'Draft', examLine(e.totalQuestions, e.durationMinutes, e.totalMarks)) })) },
             { title: 'Past papers', items: papers.map((p) => ({ kind: 'exam', id: String(p._id), type: 'paper', title: p.title, line: examLine(p.questions, p.durationMinutes, p.marks) })) },
             { title: 'Homework', items: homework.map((h) => classWorkRow('homework', h)) },
-            { title: 'Notes and lectures', items: materials.map((m) => classWorkRow('material', m)) },
-            { title: 'Saved', items: saved.map((x) => ({ ...classWorkRow('saved', x), type: x.kind })) }
+            { title: 'Notes and lectures', items: materials.map((m) => classWorkRow('material', m)) }
         ].filter((g) => g.items.length);
     },
 
@@ -191,16 +187,11 @@ export const Share = {
         if (!item) throw new ApiError(404, 'This is no longer available');
         const already = await have(item, userId);
         if (already) return already;
-        if (await takenDown(item)) throw new ApiError(403, 'Mindovia removed this exam');
+        if (await takenDown(item)) throw new ApiError(403, 'Mindoviaa removed this exam');
         try {
             if (item.kind === 'paper') await Library.add(userId, item.sourceId);
             else if (item.kind === 'exam') await ExamEngine.unpack({ title: item.title, pack: item.pack }, userId, item._id);
-            else {
-                await SavedItem.create({
-                    ownerId: userId, kind: item.kind, title: item.title, text: item.pack.text, subject: item.pack.subject, url: item.pack.url,
-                    file: item.pack.file ?? undefined, sharedFrom: item._id
-                });
-            }
+            else throw new ApiError(400, 'Open shared documents and homework directly from the chat.');
         } catch (e: any) {
             // Pressed twice at the same moment: the first one counts.
             if (e?.code !== 11000) throw e;

@@ -145,7 +145,7 @@ function ExamCard({ exam: e, tint, onOpen, onHold }: { exam: Mine; tint: string;
               ) : null}
               {e.removed ? (
                 <Row style={{ marginTop: 6 }}>
-                  <Tag title="Removed by Mindovia" bg={c.coral} />
+                  <Tag title="Removed by Mindoviaa" bg={c.coral} />
                 </Row>
               ) : null}
             </Col>

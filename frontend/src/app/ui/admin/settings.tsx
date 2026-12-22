@@ -57,7 +57,7 @@ export default function AdminSettingsScreen() {
               {closing ? (
                 <Field
                   label="What people see"
-                  placeholder="Mindovia is being updated. Please come back soon."
+                  placeholder="Mindoviaa is being updated. Please come back soon."
                   initial={data.maintenanceMessage}
                   onChangeText={(v) => set({ maintenanceMessage: v })}
                   maxLength={300}

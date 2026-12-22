@@ -14,7 +14,7 @@ const page = (title: string, body: string, contact: string) => `<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${title} · Mindovia</title>
+<title>${title} · Mindoviaa</title>
 <style>
   body { margin: 0; background: #FFF4D6; color: #1A1A1A; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
   main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
@@ -30,7 +30,7 @@ const page = (title: string, body: string, contact: string) => `<!doctype html>
 <body>
 <main>
 <h1>${title}</h1>
-<p class="soft">Mindovia · last updated ${LEGAL_DATE}</p>
+<p class="soft">Mindoviaa · last updated ${LEGAL_DATE}</p>
 ${body}
 <h2>Contact</h2>
 <p>${contact ? `Write to <a href="mailto:${contact}">${contact}</a>.` : 'Use Help in the app.'}</p>
@@ -40,7 +40,7 @@ ${body}
 </html>`;
 
 const PRIVACY = `
-<p>Mindovia is an app for preparing for exams, alone or with a school, college or coaching centre. This page says what the app keeps about you, why, and what you can do about it.</p>
+<p>Mindoviaa is an app for preparing for exams, alone or with a school, college or coaching centre. This page says what the app keeps about you, why, and what you can do about it.</p>
 
 <h2>What we keep</h2>
 <ul>
@@ -48,7 +48,7 @@ const PRIVACY = `
 <li><b>Your institutions:</b> the institutions and classes you join or ask to join, and your role in them.</li>
 <li><b>Your study work:</b> exams you make, your answers and results, practice and revision history, homework you hand in, and notes or files you share.</li>
 <li><b>Attendance:</b> if your institution takes it here, whether you were present, absent, late or on leave on each day or in each subject, and who marked it.</li>
-<li><b>Fees:</b> if your institution uses them here, what it asks you to pay, discounts and their reason, and your payments with their date, way and reference number. Money never passes through Mindovia: you pay the institution itself, and we do not see your bank account, card or UPI PIN.</li>
+<li><b>Fees:</b> if your institution uses them here, what it asks you to pay, discounts and their reason, and your payments with their date, way and reference number. Money never passes through Mindoviaa: you pay the institution itself, and we do not see your bank account, card or UPI PIN.</li>
 <li><b>Your messages:</b> chats and group messages. Their text is stored encrypted on our servers. Files you attach are stored with our file host. When a message is edited, deleted for everyone or removed with a request, a copy is kept for 90 days. It is opened only if someone who received the message reports it or the person who sent it. When you share an exam, homework, a note or a lecture in a chat, everyone in that chat can keep a copy of it. The copy never includes your answers, marks or results.</li>
 <li><b>Your devices:</b> a record of each device that is signed in, so you can see them and sign them out.</li>
 <li><b>Problems:</b> when the app fails, a short technical report (the error, the screen, the app version and the kind of device) so we can fix it.</li>
@@ -60,9 +60,9 @@ const PRIVACY = `
 <ul>
 <li>People in your institutions see your name, username and picture. The people who run an institution you join, or ask to join, also see your email address.</li>
 <li>Your teachers see your exam results, homework and attendance in their classes. In an exam you may see your own rank, not the names or marks of others.</li>
-<li>Your fees are seen only by you and by the people your institution has chosen to look after fees, and can be looked at by Mindovia’s platform admins.</li>
+<li>Your fees are seen only by you and by the people your institution has chosen to look after fees, and can be looked at by Mindoviaa’s platform admins.</li>
 <li>People you chat with see your messages, when you are online and when you were last seen. People outside your institutions can only send you a request, and you can turn that off in Chat settings. For students under 18 this is stricter: see Children, below.</li>
-<li>To keep Mindovia safe, its platform admins can see account details and everything inside an institution or a teacher’s own space, private ones included: classes, people, exams and results, homework, attendance, fees, notices and files. They cannot change any of it. They see the content of a message only when someone reports it.</li>
+<li>To keep Mindoviaa safe, its platform admins can see account details and everything inside an institution or a teacher’s own space, private ones included: classes, people, exams and results, homework, attendance, fees, notices and files. They cannot change any of it. They see the content of a message only when someone reports it.</li>
 </ul>
 
 <h2>Companies that process it for us</h2>
@@ -79,7 +79,7 @@ const PRIVACY = `
 <ul>
 <li>Change your name, picture and other details in Profile.</li>
 <li>See and sign out your devices in Profile, under Account and security.</li>
-<li>Block a person, or refuse messages from outside your institutions, in Chat settings. Mindovia’s platform admins can write to any adult and cannot be blocked; you can report them like anyone else.</li>
+<li>Block a person, or refuse messages from outside your institutions, in Chat settings. Mindoviaa’s platform admins can write to any adult and cannot be blocked; you can report them like anyone else.</li>
 <li>Delete your account: see <a href="/delete-account">Delete your account</a>.</li>
 </ul>
 
@@ -95,7 +95,7 @@ const PRIVACY = `
 <p>If this page changes in a way that matters, we will say so in the app.</p>`;
 
 const TERMS = `
-<p>These are the rules for using Mindovia. By making an account you agree to them.</p>
+<p>These are the rules for using Mindoviaa. By making an account you agree to them.</p>
 
 <h2>Your account</h2>
 <ul>
@@ -124,7 +124,7 @@ const TERMS = `
 <p>What you make stays yours. You allow us to store it and show it to the people you share it with, which is what the app is for.</p>
 
 <h2>The service</h2>
-<p>We work to keep Mindovia running and correct, but we cannot promise it will never fail. It is provided as it is. Exam results in the app are for study and do not replace an official result.</p>
+<p>We work to keep Mindoviaa running and correct, but we cannot promise it will never fail. It is provided as it is. Exam results in the app are for study and do not replace an official result.</p>
 
 <h2>Leaving</h2>
 <p>You can delete your account at any time: see <a href="/delete-account">Delete your account</a>.</p>
@@ -133,7 +133,7 @@ const TERMS = `
 <p>If these rules change in a way that matters, we will say so in the app.</p>`;
 
 const DELETE = `
-<p>You can delete your Mindovia account, and what belongs to it, yourself.</p>
+<p>You can delete your Mindoviaa account, and what belongs to it, yourself.</p>
 
 <h2>In the app</h2>
 <ol>

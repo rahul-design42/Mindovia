@@ -25,7 +25,7 @@ const ABOUT_PLACES: Reason[] = [
   { key: 'other', icon: 'flag', title: 'Something else', note: 'Tell us below' },
 ];
 
-/** Tells Mindovia about a person, a message or an institution. Opened with `kind`, `id` and the `name` shown at the top. */
+/** Tells Mindoviaa about a person, a message or an institution. Opened with `kind`, `id` and the `name` shown at the top. */
 export default function ReportScreen() {
   const { kind, id, name } = useLocalSearchParams<{ kind: 'user' | 'message' | 'institution'; id: string; name?: string }>();
   const reasons = kind === 'institution' ? ABOUT_PLACES : ABOUT_PEOPLE;

@@ -12,11 +12,20 @@ export interface IClass extends Document {
    * someone not yet in the institution). open: any student of the institution joins with a tap.
    */
   joining: 'closed' | 'code' | 'open';
+  /** How attendance is taken for this class: once for the complete class, or per subject. */
+  attendanceBy?: 'class' | 'subject';
   institutionId: mongoose.Types.ObjectId;
   teacherId: mongoose.Types.ObjectId;
   students: mongoose.Types.ObjectId[];
   /** What is taught in the class, each by one teacher. Optional: a class with one teacher needs none. */
-  subjects: mongoose.Types.DocumentArray<{ _id: mongoose.Types.ObjectId; name: string; teacherId: mongoose.Types.ObjectId }>;
+  subjects: mongoose.Types.DocumentArray<{
+    _id: mongoose.Types.ObjectId;
+    name: string;
+    teacherId: mongoose.Types.ObjectId;
+    /** core: every student in the class takes it (school). elective: only `students` take it (college/optional). */
+    mode?: 'core' | 'elective';
+    students?: mongoose.Types.ObjectId[];
+  }>;
   createdAt: Date;
   updatedAt: Date;
 }
@@ -29,12 +38,15 @@ const ClassSchema: Schema = new Schema({
   inviteLink: { type: String, required: true, unique: true },
   classCode: { type: String, index: true },
   joining: { type: String, enum: ['closed', 'code', 'open'], default: 'closed' },
+  attendanceBy: { type: String, enum: ['class', 'subject'], default: 'class' },
   institutionId: { type: Schema.Types.ObjectId, ref: 'Institution', required: true },
   teacherId: { type: Schema.Types.ObjectId, ref: 'User', required: true },
   students: [{ type: Schema.Types.ObjectId, ref: 'User' }],
   subjects: [{
     name: { type: String, required: true },
-    teacherId: { type: Schema.Types.ObjectId, ref: 'User', required: true }
+    teacherId: { type: Schema.Types.ObjectId, ref: 'User', required: true },
+    mode: { type: String, enum: ['core', 'elective'], default: 'core' },
+    students: [{ type: Schema.Types.ObjectId, ref: 'User' }]
   }]
 }, { timestamps: true });
 

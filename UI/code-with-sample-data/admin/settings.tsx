@@ -14,7 +14,7 @@ export default function AdminSettingsScreen() {
             Platform settings
           </T>
           <T size={14} lh={18} w={600} color={c.soft}>
-            Changes apply to everyone on Mindovia
+            Changes apply to everyone on Mindoviaa
           </T>
         </Col>
         <Button title="Save changes" dark iconRight="check" height={46} padX={18} onPress={() => later('Save changes')} />

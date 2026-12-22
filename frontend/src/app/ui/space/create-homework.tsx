@@ -23,7 +23,7 @@ type Existing = {
 
 /** Design 40: give homework to a class, or change it. Params: id (institution) with optional classId, or homework (to change one). */
 export default function CreateHomeworkScreen() {
-  const { id, classId, homework } = useLocalSearchParams<{ id?: string; classId?: string; homework?: string }>();
+  const { id, classId, subject, homework } = useLocalSearchParams<{ id?: string; classId?: string; subject?: string; homework?: string }>();
   const list = useLoad<{ classes: TaughtClass[] }>(!homework && id ? `/materials?institutionId=${id}` : null);
   const old = useLoad<Existing>(homework ? `/homework/${homework}` : null);
   const classes: TaughtClass[] | undefined = homework
@@ -47,15 +47,15 @@ export default function CreateHomeworkScreen() {
           <Waiting error="You do not teach a class here." retry={list.reload} />
         </Body>
       ) : (
-        <Form key={old.data?._id ?? 'new'} classes={classes} wanted={classId} old={old.data} />
+        <Form key={old.data?._id ?? 'new'} classes={classes} wanted={classId} wantedSubject={subject} old={old.data} />
       )}
     </Screen>
   );
 }
 
-function Form({ classes, wanted, old }: { classes: TaughtClass[]; wanted?: string; old?: Existing }) {
+function Form({ classes, wanted, wantedSubject, old }: { classes: TaughtClass[]; wanted?: string; wantedSubject?: string; old?: Existing }) {
   const [classId, setClassId] = useState(classes.some((k) => k._id === wanted) ? wanted! : classes[0]._id);
-  const [subject, setSubject] = useState(old?.subject ?? '');
+  const [subject, setSubject] = useState(old?.subject ?? wantedSubject ?? '');
   const [title, setTitle] = useState(old?.title ?? '');
   const [instructions, setInstructions] = useState(old?.instructions ?? '');
   const [due, setDue] = useState<Date | null>(old ? new Date(old.dueAt) : null);

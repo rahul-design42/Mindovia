@@ -3,7 +3,7 @@ import { Modal, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 
 import { useLoad, Waiting } from './data';
 import { Icon, type IconName } from './icons';
-import { Card, Col, Field, IconButton, Row, T, Tile } from './kit';
+import { Card, Col, Field, IconButton, Row, T, Tag, Tile } from './kit';
 import { c } from './theme';
 
 /* Sharing exams, past papers, homework, notes and lectures over the chat: what the chat and the screens of these things have in common. */
@@ -21,14 +21,14 @@ export const SHARED: Record<SharedKind, { name: string; icon: IconName; bg: stri
 export type Shareable = { kind: 'exam' | 'homework' | 'material' | 'saved'; id: string; type: SharedKind; title: string; line: string };
 
 /** What a message shares, inside its bubble. Pressing it opens it. */
-export function SharedCard({ item, onPress, onLongPress }: { item: { kind: SharedKind; title: string; line: string }; onPress?: () => void; onLongPress?: () => void }) {
+export function SharedCard({ item, onPress, onLongPress }: { item: { kind: SharedKind; title: string; line: string; by?: string }; onPress?: () => void; onLongPress?: () => void }) {
   const look = SHARED[item.kind];
   return (
-    <Pressable accessibilityRole="button" accessibilityLabel={`${look.name}: ${item.title}`} disabled={!onPress} onPress={onPress} onLongPress={onLongPress} style={s.card}>
+    <Pressable accessibilityRole="button" accessibilityLabel={`${look.name}: ${item.title}${item.by ? `, shared by ${item.by}` : ''}`} disabled={!onPress} onPress={onPress} onLongPress={onLongPress} style={s.card}>
       <Tile size={40} bg={look.bg}>
         <Icon name={look.icon} size={20} />
       </Tile>
-      <Col flex style={{ minWidth: 0 }}>
+      <Col flex style={{ minWidth: 0 }} gap={2}>
         <T size={12} lh={16} w={700} color={c.soft}>
           {look.name}
         </T>
@@ -39,6 +39,11 @@ export function SharedCard({ item, onPress, onLongPress }: { item: { kind: Share
           <T size={13} lh={17} w={600} color={c.soft} lines={1}>
             {item.line}
           </T>
+        ) : null}
+        {item.by ? (
+          <Row style={{ marginTop: 2 }}>
+            <Tag title={`Shared by ${item.by}`} bg={look.bg} />
+          </Row>
         ) : null}
       </Col>
       <Icon name="chevron" size={18} stroke={2.5} />

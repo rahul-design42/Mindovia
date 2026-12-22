@@ -48,14 +48,14 @@ export default function ResetPasswordScreen() {
         <T size={28} lh={34} w={800}>
           Choose a new password
         </T>
-        <Field label="New password" secure initial="mindovia-demo" />
+        <Field label="New password" secure initial="mindoviaa-demo" />
         <Col gap={4}>
           <Progress value={80} color={c.green} label="Strong password" height={12} />
           <T size={14} lh={18} w={600}>
             Strong
           </T>
         </Col>
-        <Field label="Type it again" secure initial="mindovia-demo" right={null} />
+        <Field label="Type it again" secure initial="mindoviaa-demo" right={null} />
         <Card lift={4} gap={8}>
           <Row gap={10}>
             <Tile size={24} bg={c.green}>

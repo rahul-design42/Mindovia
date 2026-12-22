@@ -84,5 +84,5 @@ export const maintenanceGate = asyncHandler(async (req, res, next) => {
     const [scheme, token] = (req.headers.authorization || '').split(' ');
     const found = scheme === 'Bearer' && token ? await userFromToken(token) : null;
     if (found?.user.globalRole === 'Platform Admin') return next();
-    res.status(503).json({ success: false, maintenance: true, message: settings.maintenanceMessage || 'Mindovia is being updated. Please come back soon.', errors: [] });
+    res.status(503).json({ success: false, maintenance: true, message: settings.maintenanceMessage || 'Mindoviaa is being updated. Please come back soon.', errors: [] });
 });

@@ -11,10 +11,10 @@ export default function Html({ children }: PropsWithChildren) {
         <meta charSet="utf-8" />
         <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
         <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-        <title>Mindovia</title>
+        <title>Mindoviaa</title>
         <meta name="description" content="Turn any question paper into practice. Exams, revision and progress for students; classes, homework, attendance and fees for institutions." />
         <meta name="theme-color" content="#FFF4D6" />
-        <meta property="og:title" content="Mindovia" />
+        <meta property="og:title" content="Mindoviaa" />
         <meta property="og:description" content="Turn any question paper into practice." />
         <ScrollViewStyleReset />
         <style dangerouslySetInnerHTML={{ __html: CSS + MOTION }} />

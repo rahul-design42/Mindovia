@@ -28,9 +28,11 @@ type ClassRow = {
  * Staff see every class, and those allowed open new ones. A student sees their classes first, then the others:
  * an open one is joined here, one with a code through "I have a class code".
  */
-export function Classes({ space }: { space: Space }) {
+export function Classes({ space, adding: controlledAdding, setAdding: controlledSetAdding }: { space: Space; adding?: boolean; setAdding?: (v: boolean) => void }) {
   const { data, error, reload } = useLoad<ClassRow[]>(`/classes?institutionId=${space._id}`);
-  const [adding, setAdding] = useState(false);
+  const [localAdding, setLocalAdding] = useState(false);
+  const adding = controlledAdding ?? localAdding;
+  const setAdding = controlledSetAdding ?? setLocalAdding;
   const [name, setName] = useState('');
   const [section, setSection] = useState('');
   const { busy, error: problem, run } = useAction();
@@ -69,9 +71,9 @@ export function Classes({ space }: { space: Space }) {
             <Button title={busy ? 'Opening…' : 'Open class'} icon="check" bg={c.green} height={42} flex off={busy || !name.trim()} onPress={create} />
           </Row>
         </Card>
-      ) : (
+      ) : data.length === 0 ? (
         <AddRow title="New class" onPress={() => setAdding(true)} />
-      )}
+      ) : null}
       {student ? <Link title="I have a class code" onPress={() => go('joinCode')} style={{ alignSelf: 'flex-start' }} /> : null}
       <Note bad text={join.error} />
       {data.length === 0 ? <Quiet text={student ? 'You are not in a class yet.' : 'No classes yet.'} /> : null}

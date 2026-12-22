@@ -2,7 +2,7 @@ import { useFocusEffect } from 'expo-router';
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { AppState } from 'react-native';
 
-import api, { errorText } from '@/services/api';
+import api, { errorText, getCached, setCached } from '@/services/api';
 
 import { Icon, type IconName } from './icons';
 import { Body, BottomNav, Button, Card, Header, Row, Screen, T, Tile, TopBar } from './kit';
@@ -12,22 +12,41 @@ import { c } from './theme';
 /* ---------- loading and saving ---------- */
 
 function useLoader<D>(path: string | null) {
-  const [state, setState] = useState<{ path?: string | null; data?: D; error?: string; viewing?: boolean }>({});
+  const cached = path ? getCached(path) : undefined;
+  const [state, setState] = useState<{ path?: string | null; data?: D; error?: string; viewing?: boolean }>(() =>
+    cached ? { path, data: cached.data as D, viewing: cached.viewing } : {},
+  );
   const latest = useRef(0);
   const reload = useCallback(async () => {
     const mine = ++latest.current;
     if (!path) return;
     try {
       const res = await api.get(path);
-      if (mine === latest.current) setState({ path, data: res.data.data, viewing: res.data.viewing === true });
+      const entry = { data: res.data.data, viewing: res.data.viewing === true };
+      setCached(path, entry);
+      if (mine === latest.current) setState({ path, data: entry.data, viewing: entry.viewing });
     } catch (e) {
-      // Keep what is on screen if a refresh fails.
-      if (mine === latest.current) setState((s) => ({ path, data: s.path === path ? s.data : undefined, viewing: s.path === path && s.viewing, error: errorText(e) }));
+      // Keep what is on screen (or cached) if a refresh fails.
+      if (mine === latest.current) {
+        const prev = getCached(path);
+        setState((s) => ({
+          path,
+          data: s.path === path ? s.data : (prev?.data as D | undefined),
+          viewing: s.path === path ? s.viewing : !!prev?.viewing,
+          error: errorText(e),
+        }));
+      }
     }
   }, [path]);
   const now = state.path === path;
+  const fallback = !now && path ? getCached(path) : undefined;
   // viewing: a platform admin looks at somebody else's space. Nothing on the screen can be changed.
-  return { data: now ? state.data : undefined, error: now ? state.error : undefined, viewing: now && !!state.viewing, reload };
+  return {
+    data: now ? state.data : (fallback?.data as D | undefined),
+    error: now ? state.error : undefined,
+    viewing: now ? !!state.viewing : !!fallback?.viewing,
+    reload,
+  };
 }
 /** Loads from our server each time the screen is opened. Pass null to load nothing. */
 export function useLoad<D>(path: string | null) {
@@ -145,7 +164,7 @@ export function Waiting({ error, retry }: { error?: string; retry: () => void })
 export function Soon({ title, icon, text, tab }: { title: string; icon: IconName; text: string; tab?: 'Messages' }) {
   return (
     <Screen>
-      {tab ? <TopBar eyebrow="Mindovia" title={title} /> : <Header title={title} />}
+      {tab ? <TopBar eyebrow="Mindoviaa" title={title} /> : <Header title={title} />}
       <Body top={20}>
         <Empty icon={icon} title="Not ready yet" text={text} />
       </Body>

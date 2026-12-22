@@ -10,6 +10,13 @@
   "durationMinutes": 180,
   "totalMarks": 200,
   "totalQuestions": 4,
+  "instructions": [
+    "Total duration: 180 minutes (3 hours).",
+    "This paper has 4 questions carrying a total of 200 marks.",
+    "Essay: Attempt any 1 of 4 questions.",
+    "All questions require written (descriptive) answers and carry no negative marking.",
+    "Written answers are self-evaluated after submission."
+  ],
   "source": {
     "site": "https://vajiramandravi.com/upsc-previous-year-papers/",
     "file": "UPSC_Essay_Question_Paper_2010_f495f9bf86.pdf",

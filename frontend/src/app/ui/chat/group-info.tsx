@@ -139,7 +139,7 @@ export default function GroupInfoScreen() {
                 {d.other.online ? 'Online' : lastSeen(d.other.lastSeen)}
               </T>
             ) : null}
-            {!group && d.other?._id && !d.canBlock ? <Tag title="Mindovia admin" bg={c.yellow} /> : null}
+            {!group && d.other?._id && !d.canBlock ? <Tag title="Mindoviaa admin" bg={c.yellow} /> : null}
           </Col>
           {group && d.description && !admin ? (
             <T size={15} lh={21} w={500} center>

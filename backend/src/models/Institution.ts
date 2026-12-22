@@ -48,6 +48,10 @@ export interface IInstitution extends Document {
     childChat?: boolean;
     /** How attendance is taken. `low`: below this percentage a student is short. */
     attendance?: { by: 'day' | 'subject'; low: number; leaveCounts: boolean };
+    /** Who may mark shared institution/class events on the calendar (personal events are always allowed). */
+    calendarPosting?: 'admins' | 'staff' | 'everyone';
+    /** Role keys allowed to mark shared calendar events: 'Teacher', 'Student', or custom role _id strings. */
+    calendarPostingRoles?: string[];
     themeColor?: string;
     academicSession?: string;
     teacherPermissions?: {

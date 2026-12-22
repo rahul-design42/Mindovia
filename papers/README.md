@@ -13,6 +13,7 @@ Check them with `node papers/tools/check.js` (all) or `node papers/tools/check.j
 | `id` | `gate-cse-2026-set-1`, the path with dashes |
 | `exam`, `branch`, `year`, `set` | `"GATE"`, `"CSE"`, `2026`, `1` (`null` when there was one paper) |
 | `title`, `language`, `durationMinutes`, `totalMarks`, `totalQuestions` | As printed |
+| `instructions` | `string[]`: rules and regulations shown before starting (duration, marking scheme, negative marking, question types, section choice, exam-specific rules) |
 | `source` | `{ "site", "file", "answerKey" }`. `answerKey` is `"official"`, `"provisional"` (official, but not final yet), `"missing"`, or `"none"` for written papers, which have no key. `keySite` says where the key was found when that is another site |
 | `passages` | `[{ "id": "p1", "text", "image"? }]`: a text shared by several questions (common data, linked questions) |
 | `sections` | `[{ "title", "instruction"?, "attempt"?, "questions": [] }]`, in the printed order. `attempt: 1` means the candidate chooses that many of the questions, all of equal marks |

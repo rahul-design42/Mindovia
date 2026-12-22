@@ -11,14 +11,14 @@ export default function WelcomeScreen() {
 }
 
 function Welcome() {
-  useTitle('Mindovia');
+  useTitle('Mindoviaa');
   return (
     <Screen>
       <Body top={44} gap={18} left={22} right={26}>
         <Row gap={14}>
           <Logo size={76} />
           <T size={40} lh={44} w={800}>
-            Mindovia
+            Mindoviaa
           </T>
         </Row>
         <T size={32} lh={36} w={800}>

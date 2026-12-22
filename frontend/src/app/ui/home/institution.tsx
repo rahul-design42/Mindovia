@@ -36,7 +36,7 @@ export default function InstitutionHomeScreen() {
           <Empty
             icon="info"
             title="Not approved"
-            text={place.reviewNote ? `Reason: ${place.reviewNote}` : 'Mindovia did not approve this institution.'}
+            text={place.reviewNote ? `Reason: ${place.reviewNote}` : 'Mindoviaa did not approve this institution.'}
             action="Send a new one"
             onPress={() => go('createInstitution')}
           />
@@ -48,7 +48,7 @@ export default function InstitutionHomeScreen() {
               place.status === 'Pending Approval'
                 ? 'Your join codes start working once it is approved. We will email you.'
                 : place.status === 'Suspended'
-                  ? `${place.reviewNote ? `Reason: ${place.reviewNote}. ` : ''}Nothing in it can be used until Mindovia restores it.`
+                  ? `${place.reviewNote ? `Reason: ${place.reviewNote}. ` : ''}Nothing in it can be used until Mindoviaa restores it.`
                   : 'New people cannot join it now.'
             }
           />
