@@ -1,0 +1,1139 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ee-2010",
+  "exam": "GATE",
+  "branch": "EE",
+  "year": 2010,
+  "set": null,
+  "title": "GATE 2010 Electrical Engineering",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "EE2010.pdf",
+    "answerKey": "missing"
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "text": "A separately excited DC motor runs at 1500 rpm under no-load with 200 V applied to the armature. The field voltage is maintained at its rated value. The speed of the motor, when it delivers a torque of 5 Nm, is 1400 rpm as shown in the figure. The rotational losses and armature reaction are neglected.",
+      "image": "p1.png"
+    },
+    {
+      "id": "p2",
+      "text": "Given $f(t)$ and $g(t)$ as shown below:",
+      "image": "p2.png"
+    },
+    {
+      "id": "p3",
+      "text": "The following Karnaugh map represents a function $F$.\n\n$$\\begin{array}{|c|c|c|c|c|}\\hline X \\backslash YZ & 00 & 01 & 11 & 10 \\\\ \\hline 0 & 1 & 1 & 1 & 0 \\\\ \\hline 1 & 0 & 0 & 1 & 0 \\\\ \\hline \\end{array}$$"
+    },
+    {
+      "id": "p4",
+      "text": "The L-C circuit shown in the figure has an inductance L = 1 mH and a capacitance C = $10\\ \\mu\\text{F}$.",
+      "image": "p4.png"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Electrical Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of the quantity P, where $P=\\int_0^1 xe^{x}\\,dx$, is equal to",
+          "options": {
+            "A": "$0$",
+            "B": "$1$",
+            "C": "$e$",
+            "D": "$1/e$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Definite Integrals",
+          "note": "The exponent of e is not readable in the official scan; it was completed from another printed copy of the paper."
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Divergence of the three-dimensional radial vector field $\\vec{r}$ is",
+          "options": {
+            "A": "$3$",
+            "B": "$1/r$",
+            "C": "$\\hat{i}+\\hat{j}+\\hat{k}$",
+            "D": "$3(\\hat{i}+\\hat{j}+\\hat{k})$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "The period of the signal $x(t)=8\\sin\\left(0.8\\pi t+\\frac{\\pi}{4}\\right)$ is",
+          "options": {
+            "A": "$0.4\\pi$ s",
+            "B": "$0.8\\pi$ s",
+            "C": "1.25 s",
+            "D": "2.5 s"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Signals and Systems",
+          "topic": "Periodic Signals"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "The system represented by the input-output relationship $y(t)=\\int_{-\\infty}^{5t} x(\\tau)\\,d\\tau$, $t>0$ is",
+          "options": {
+            "A": "Linear and causal",
+            "B": "Linear but not causal",
+            "C": "Causal but not linear",
+            "D": "Neither linear nor causal"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Signals and Systems",
+          "topic": "System Properties",
+          "note": "Unclear scan: the lower limit is a minus sign followed by a flat, wide, blurred sign, read as infinity by its shape."
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "The switch in the circuit has been closed for a long time. It is opened at $t=0$. At $t=0^+$, the current through the $1\\ \\mu\\text{F}$ capacitor is",
+          "image": "q5.png",
+          "options": {
+            "A": "0 A",
+            "B": "1 A",
+            "C": "1.25 A",
+            "D": "5 A"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "Transient Analysis"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "The second harmonic component of the periodic waveform given in the figure has an amplitude of",
+          "image": "q6.png",
+          "options": {
+            "A": "$0$",
+            "B": "$1$",
+            "C": "$2/\\pi$",
+            "D": "$\\sqrt{5}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Signals and Systems",
+          "topic": "Fourier Series"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "As shown in the figure, a $1\\Omega$ resistance is connected across a source that has a load line $v+i=100$. The current through the resistance is",
+          "image": "q7.png",
+          "options": {
+            "A": "25 A",
+            "B": "50 A",
+            "C": "100 A",
+            "D": "200 A"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "Load Line"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "A wattmeter is connected as shown in the figure. The wattmeter reads",
+          "image": "q8.png",
+          "options": {
+            "A": "Zero always",
+            "B": "Total power consumed by $Z_1$ and $Z_2$",
+            "C": "Power consumed by $Z_1$",
+            "D": "Power consumed by $Z_2$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Wattmeter"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "An ammeter has a current range of 0 – 5 A, and its internal resistance is $0.2\\ \\Omega$. In order to change the range to 0 – 25 A, we need to add a resistance of",
+          "options": {
+            "A": "$0.8\\ \\Omega$ in series with the meter.",
+            "B": "$1.0\\ \\Omega$ in series with the meter.",
+            "C": "$0.04\\ \\Omega$ in parallel with the meter.",
+            "D": "$0.05\\ \\Omega$ in parallel with the meter."
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Ammeter Shunt"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "As shown in the figure, a negative feedback system has an amplifier of gain 100 with $\\pm 10\\%$ tolerance in the forward path, and an attenuator of value $9/100$ in the feedback path. The overall system gain is approximately:",
+          "image": "q10.png",
+          "options": {
+            "A": "$10 \\pm 1\\%$",
+            "B": "$10 \\pm 2\\%$",
+            "C": "$10 \\pm 5\\%$",
+            "D": "$10 \\pm 10\\%$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Sensitivity"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "For the system $2/(s+1)$, the approximate time taken for a step response to reach 98% of its final value is",
+          "options": {
+            "A": "1 s",
+            "B": "2 s",
+            "C": "4 s",
+            "D": "8 s"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Time Response"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "If the electrical circuit of figure (b) is an equivalent of the coupled tank system of figure (a), then",
+          "image": "q12.png",
+          "options": {
+            "A": "A, B are resistances and C, D capacitances",
+            "B": "A, C are resistances and B, D capacitances",
+            "C": "A, B are capacitances and C, D resistances",
+            "D": "A, C are capacitances and B, D resistances"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Analogous Systems"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "A single-phase transformer has a turns ratio of 1:2, and is connected to a purely resistive load as shown in the figure. The magnetizing current drawn is 1 A, and the secondary current is 1 A. If core losses and leakage reactances are neglected, the primary current is",
+          "image": "q13.png",
+          "options": {
+            "A": "1.41 A",
+            "B": "2 A",
+            "C": "2.24 A",
+            "D": "3 A"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical Machines",
+          "topic": "Transformers"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Power is transferred from system A to system B by an HVDC link as shown in the figure. If the voltages $V_{AB}$ and $V_{CD}$ are as indicated in the figure, and $I>0$, then",
+          "image": "q14.png",
+          "options": {
+            "A": "$V_{AB}<0$, $V_{CD}<0$, $V_{AB}>V_{CD}$",
+            "B": "$V_{AB}>0$, $V_{CD}>0$, $V_{AB}<V_{CD}$",
+            "C": "$V_{AB}>0$, $V_{CD}>0$, $V_{AB}>V_{CD}$",
+            "D": "$V_{AB}>0$, $V_{CD}<0$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Systems",
+          "topic": "HVDC Transmission",
+          "note": "Unclear scan: in options A and C the subscripts of the first two voltages are broken; read as AB and CD from the strokes that remain."
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "A balanced three-phase voltage is applied to a star-connected induction motor, the phase to neutral voltage being $V$. The stator resistance, rotor resistance referred to the stator, stator leakage reactance, rotor leakage reactance referred to the stator, and the magnetizing reactance are denoted by $r_s$, $r_r'$, $x_s$, $x_r'$ and $X_m$, respectively. The magnitude of the starting current of the motor is given by:",
+          "options": {
+            "A": "$\\frac{V}{\\sqrt{(r_s+r_r')^2+(x_s+x_r')^2}}$",
+            "B": "$\\frac{V}{\\sqrt{r_s^2+(x_s+X_m)^2}}$",
+            "C": "$\\frac{V}{\\sqrt{(r_s+r_r')^2+(X_m+x_r')^2}}$",
+            "D": "$\\frac{V}{\\sqrt{r_s^2+(X_m+x_r')^2}}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical Machines",
+          "topic": "Induction Motors",
+          "note": "Some subscripts and one prime are not readable in the official scan; they were completed from other printed copies of the paper and from the other options."
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a step voltage wave of magnitude 1 pu travelling along a lossless transmission line that terminates in a reactor. The voltage magnitude across the reactor at the instant the travelling wave reaches the reactor is",
+          "image": "q16.png",
+          "options": {
+            "A": "$-1$ pu",
+            "B": "$1$ pu",
+            "C": "$2$ pu",
+            "D": "$3$ pu"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Systems",
+          "topic": "Travelling Waves"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider two buses connected by an impedance of $(0+j5)\\ \\Omega$. The bus 1 voltage is $100\\angle 30^\\circ$ V, and bus 2 voltage is $100\\angle 0^\\circ$ V. The real and reactive power supplied by bus 1, respectively, are",
+          "options": {
+            "A": "$1000$ W, $268$ VAr",
+            "B": "$-1000$ W, $-134$ VAr",
+            "C": "$276.9$ W, $-56.7$ VAr",
+            "D": "$-276.9$ W, $56.7$ VAr"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Systems",
+          "topic": "Power Transfer"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "A three-phase, 33 kV oil circuit breaker is rated 1200 A, 2000 MVA, 3 s. The symmetrical breaking current is",
+          "options": {
+            "A": "1200 A",
+            "B": "3600 A",
+            "C": "35 kA",
+            "D": "104.8 kA"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Systems",
+          "topic": "Circuit Breakers"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a stator winding of an alternator with an internal high-resistance ground fault. The currents under the fault condition are as shown in the figure. The winding is protected using a differential current scheme with current transformers of ratio 400/5 A as shown. The current through the operating coil is",
+          "image": "q19.png",
+          "options": {
+            "A": "0.1875 A",
+            "B": "0.2 A",
+            "C": "0.375 A",
+            "D": "60 kA"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Systems",
+          "topic": "Differential Protection"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "The zero-sequence circuit of the three phase transformer shown in the figure is",
+          "image": "q20.png",
+          "optionImages": {
+            "A": "q20-a.png",
+            "B": "q20-b.png",
+            "C": "q20-c.png",
+            "D": "q20-d.png"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Systems",
+          "topic": "Sequence Networks"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "Given that the op-amp is ideal, the output voltage $V_0$ is",
+          "image": "q21.png",
+          "options": {
+            "A": "4 V",
+            "B": "6 V",
+            "C": "7.5 V",
+            "D": "12.12 V"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "Assuming that the diodes in the given circuit are ideal, the voltage $V_0$ is",
+          "image": "q22.png",
+          "options": {
+            "A": "4 V",
+            "B": "5 V",
+            "C": "7.5 V",
+            "D": "12.12 V"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Diode Circuits"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "The power electronic converter shown in the figure has a single-pole double-throw switch. The pole P of the switch is connected alternately to throws A and B. The converter shown is a",
+          "image": "q23.png",
+          "options": {
+            "A": "step-down chopper (buck converter)",
+            "B": "half-wave rectifier",
+            "C": "step-up chopper (boost converter)",
+            "D": "full-wave rectifier"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Electronics",
+          "topic": "Choppers"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "Figure shows a composite switch consisting of a power transistor (BJT) in series with a diode. Assuming that the transistor switch and the diode are ideal, the I-V characteristic of the composite switch is",
+          "image": "q24.png",
+          "optionImages": {
+            "A": "q24-a.png",
+            "B": "q24-b.png",
+            "C": "q24-c.png",
+            "D": "q24-d.png"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Electronics",
+          "topic": "Power Semiconductor Devices"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "The fully controlled thyristor converter in the figure is fed from a single-phase source. When the firing angle is $0^\\circ$, the dc output voltage of the converter is 300 V. What will be the output voltage for a firing angle of $60^\\circ$, assuming continuous conduction?",
+          "image": "q25.png",
+          "options": {
+            "A": "150 V",
+            "B": "210 V",
+            "C": "300 V",
+            "D": "$100\\pi$ V"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Electronics",
+          "topic": "Controlled Rectifiers"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "At $t=0$, the function $f(t)=\\frac{\\sin t}{t}$ has",
+          "options": {
+            "A": "a minimum",
+            "B": "a discontinuity",
+            "C": "a point of inflection",
+            "D": "a maximum"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "A box contains 4 white balls and 3 red balls. In succession, two balls are randomly selected and removed from the box. Given that the first removed ball is white, the probability that the second removed ball is red is",
+          "options": {
+            "A": "1/3",
+            "B": "3/7",
+            "C": "1/2",
+            "D": "4/7"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "An eigenvector of $P=\\begin{pmatrix} 1 & 1 & 0 \\\\ 0 & 2 & 2 \\\\ 0 & 0 & 3 \\end{pmatrix}$ is",
+          "options": {
+            "A": "$[-1\\ \\ 1\\ \\ 1]^T$",
+            "B": "$[1\\ \\ 2\\ \\ 1]^T$",
+            "C": "$[1\\ \\ {-1}\\ \\ 2]^T$",
+            "D": "$[2\\ \\ 1\\ \\ {-1}]^T$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvectors"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "For the differential equation $\\frac{d^2x}{dt^2}+6\\frac{dx}{dt}+8x=0$ with initial conditions $x(0)=1$ and $\\left.\\frac{dx}{dt}\\right|_{t=0}=0$, the solution is",
+          "options": {
+            "A": "$x(t)=2e^{-6t}-e^{-2t}$",
+            "B": "$x(t)=2e^{-2t}-e^{-4t}$",
+            "C": "$x(t)=-e^{-6t}+2e^{-4t}$",
+            "D": "$x(t)=e^{-2t}+2e^{-4t}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "For the set of equations\n\n$$x_1+2x_2+x_3+4x_4=2$$\n\n$$3x_1+6x_2+3x_3+12x_4=6$$\n\nthe following statement is true:",
+          "options": {
+            "A": "Only the trivial solution $x_1=x_2=x_3=x_4=0$ exists.",
+            "B": "There are no solutions.",
+            "C": "A unique non-trivial solution exists.",
+            "D": "Multiple non-trivial solutions exist."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Linear Equations"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "$x(t)$ is a positive rectangular pulse from $t=-1$ to $t=+1$ with unit height as shown in the figure. The value of $\\int_{-\\infty}^{\\infty} |X(\\omega)|^2\\,d\\omega$ {where $X(\\omega)$ is the Fourier transform of $x(t)$} is",
+          "image": "q31.png",
+          "options": {
+            "A": "$2$",
+            "B": "$2\\pi$",
+            "C": "$4$",
+            "D": "$4\\pi$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "Fourier Transform",
+          "note": "Unclear scan: the limits of the integral are flat, wide, blurred signs (the lower one with a minus sign), read as infinity by their shape."
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "Given the finite length input $x[n]$ and the corresponding finite length output $y[n]$ of an LTI system as shown below, the impulse response $h[n]$ of the system is",
+          "image": "q32.png",
+          "options": {
+            "A": "$h[n]=\\{\\underset{\\uparrow}{1},\\ 0,\\ 0,\\ 1\\}$",
+            "B": "$h[n]=\\{\\underset{\\uparrow}{1},\\ 0,\\ 1\\}$",
+            "C": "$h[n]=\\{\\underset{\\uparrow}{1},\\ 1,\\ 1,\\ 1\\}$",
+            "D": "$h[n]=\\{\\underset{\\uparrow}{1},\\ 1,\\ 1\\}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "LTI Systems"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "If the $12\\ \\Omega$ resistor draws a current of 1 A as shown in the figure, the value of resistance R is",
+          "image": "q33.png",
+          "options": {
+            "A": "$4\\ \\Omega$",
+            "B": "$6\\ \\Omega$",
+            "C": "$8\\ \\Omega$",
+            "D": "$18\\ \\Omega$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electric Circuits",
+          "topic": "Nodal Analysis"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "The two-port network P shown in the figure has ports 1 and 2, denoted by terminals (a, b) and (c, d), respectively. It has an impedance matrix $Z$ with parameters denoted by $z_{ij}$. A $1\\ \\Omega$ resistor is connected in series with the network at port 1 as shown in the figure. The impedance matrix of the modified two-port network (shown as a dashed box) is",
+          "image": "q34.png",
+          "options": {
+            "A": "$\\begin{pmatrix} z_{11}+1 & z_{12}+1 \\\\ z_{21} & z_{22}+1 \\end{pmatrix}$",
+            "B": "$\\begin{pmatrix} z_{11}+1 & z_{12} \\\\ z_{21} & z_{22}+1 \\end{pmatrix}$",
+            "C": "$\\begin{pmatrix} z_{11}+1 & z_{12} \\\\ z_{21} & z_{22} \\end{pmatrix}$",
+            "D": "$\\begin{pmatrix} z_{11}+1 & z_{12} \\\\ z_{21}+1 & z_{22} \\end{pmatrix}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electric Circuits",
+          "topic": "Two-Port Networks"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "The Maxwell's bridge shown in the figure is at balance. The parameters of the inductive coil are",
+          "image": "q35.png",
+          "options": {
+            "A": "$R=R_2R_3/R_4$, $L=C_4R_2R_3$",
+            "B": "$L=R_2R_3/R_4$, $R=C_4R_2R_3$",
+            "C": "$R=R_4/R_2R_3$, $L=1/(C_4R_2R_3)$",
+            "D": "$L=R_4/R_2R_3$, $R=1/(C_4R_2R_3)$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "AC Bridges",
+          "note": "Unclear scan: several subscripts are thin or broken, most of all the 3 of the last R in each option; read as 3 from the strokes that remain."
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "The frequency response of $G(s)=1/[s(s+1)(s+2)]$ plotted in the complex $G(j\\omega)$ plane (for $0<\\omega<\\infty$) is",
+          "optionImages": {
+            "A": "q36-a.png",
+            "B": "q36-b.png",
+            "C": "q36-c.png",
+            "D": "q36-d.png"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Nyquist Plot"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "The system $\\dot{x}=Ax+Bu$ with $A=\\begin{bmatrix} -1 & 2 \\\\ 0 & 2 \\end{bmatrix}$, $B=\\begin{bmatrix} 0 \\\\ 1 \\end{bmatrix}$ is",
+          "options": {
+            "A": "stable and controllable",
+            "B": "stable but uncontrollable",
+            "C": "unstable but controllable",
+            "D": "unstable and uncontrollable"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "State Space Analysis"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "The characteristic equation of a closed-loop system is $s(s+1)(s+3)+k(s+2)=0$, $k>0$. Which of the following statements is true?",
+          "options": {
+            "A": "Its roots are always real",
+            "B": "It cannot have a breakaway point in the range $-1<\\text{Re}[s]<0$",
+            "C": "Two of its roots tend to infinity along the asymptotes $\\text{Re}[s]=-1$",
+            "D": "It may have complex roots in the right half plane."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Root Locus"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "A 50 Hz synchronous generator is initially connected to a long lossless transmission line which is open circuited at the receiving end. With the field voltage held constant, the generator is disconnected from the transmission line. Which of the following may be said about the steady state terminal voltage and field current of the generator?",
+          "image": "q39.png",
+          "options": {
+            "A": "The magnitude of terminal voltage decreases, and the field current does not change.",
+            "B": "The magnitude of terminal voltage increases, and the field current does not change.",
+            "C": "The magnitude of terminal voltage increases, and the field current increases.",
+            "D": "The magnitude of terminal voltage does not change, and the field current decreases."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical Machines",
+          "topic": "Synchronous Generators"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "A separately excited dc machine is coupled to a 50 Hz, three-phase, 4-pole induction machine as shown in the figure. The dc machine is energized first and the machines rotate at 1600 rpm. Subsequently the induction machine is also connected to a 50 Hz, three-phase source, the phase sequence being consistent with the direction of rotation. In steady state,",
+          "image": "q40.png",
+          "options": {
+            "A": "both machines act as generators",
+            "B": "the dc machine acts as a generator, and the induction machine acts as a motor",
+            "C": "the dc machine acts as a motor, and the induction machine acts as a generator",
+            "D": "both machines act as motors"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical Machines",
+          "topic": "Induction Machines"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "A balanced star-connected and purely resistive load is connected at the secondary of a star-delta transformer as shown in the figure. The line-to-line voltage rating of the transformer is 110 V / 220 V. Neglecting the non-idealities of the transformer, the impedance 'Z' of the equivalent star-connected load, referred to the primary side of the transformer, is:",
+          "image": "q41.png",
+          "options": {
+            "A": "$(3+j0)\\ \\Omega$",
+            "B": "$(0.866-j0.5)\\ \\Omega$",
+            "C": "$(0.866+j0.5)\\ \\Omega$",
+            "D": "$(1+j0)\\ \\Omega$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical Machines",
+          "topic": "Three-Phase Transformers"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a three-phase, 50 Hz, 11 kV distribution system. Each of the conductors is suspended by an insulator string having two identical porcelain insulators. The self capacitance of the insulator is 5 times the shunt capacitance between the link and the ground, as shown in the figure. The voltage across the two insulators are",
+          "image": "q42.png",
+          "options": {
+            "A": "e1 = 3.74 kV, e2 = 2.61 kV",
+            "B": "e1 = 3.46 kV, e2 = 2.89 kV",
+            "C": "e1 = 6.0 kV, e2 = 4.23 kV",
+            "D": "e1 = 5.5 kV, e2 = 5.5 kV"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Systems",
+          "topic": "Insulators",
+          "note": "\"The voltage across the two insulators are\" is as printed."
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a three-core, three-phase, 50 Hz, 11 kV cable whose conductors are denoted as R, Y and B in the figure. The inter-phase capacitance (C1) between each pair of conductors is $0.2\\ \\mu\\text{F}$ and the capacitance between each line conductor and the sheath is $0.4\\ \\mu\\text{F}$. The per-phase charging current is",
+          "image": "q43.png",
+          "options": {
+            "A": "2.0 A",
+            "B": "2.4 A",
+            "C": "2.7 A",
+            "D": "3.5 A"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Systems",
+          "topic": "Underground Cables"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "For the power system shown in the figure below, the specifications of the components are the following:\n\nG1: 25 kV, 100 MVA, X=9%\nG2: 25 kV, 100 MVA, X=9%\nT1: 25 kV/220 kV, 90 MVA, X=12%\nT2: 220kV /25 kV, 90 MVA, X=12%\nLine1: 220 kV, X=150 ohms\n\nChoose 25 kV as the base voltage at the generator G1, and 200 MVA as the MVA base. The impedance diagram is",
+          "image": "q44.png",
+          "optionImages": {
+            "A": "q44-a.png",
+            "B": "q44-b.png",
+            "C": "q44-c.png",
+            "D": "q44-d.png"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Systems",
+          "topic": "Per Unit System"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "The transistor circuit shown uses a silicon transistor with $V_{BE}=0.7$ V, $I_C \\approx I_E$ and a dc current gain of 100. The value of $V_0$ is",
+          "image": "q45.png",
+          "options": {
+            "A": "4.65 V",
+            "B": "5 V",
+            "C": "6.3 V",
+            "D": "7.23 V"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Transistor Biasing"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "The TTL circuit shown in the figure is fed with the waveform X (also shown). All gates have equal propagation delay of 10 ns. The output Y of the circuit is",
+          "image": "q46.png",
+          "optionImages": {
+            "A": "q46-a.png",
+            "B": "q46-b.png",
+            "C": "q46-c.png",
+            "D": "q46-d.png"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Logic Gates"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "When a \"CALL Addr\" instruction is executed, the CPU carries out the following sequential operations internally:\n\nNote:\n(R) means content of register R\n((R)) means content of memory location pointed to by R\nPC means Program Counter\nSP means Stack Pointer",
+          "options": {
+            "A": "(SP) incremented\n$(PC) \\leftarrow Addr$\n$((SP)) \\leftarrow (PC)$",
+            "B": "$(PC) \\leftarrow Addr$\n$((SP)) \\leftarrow (PC)$\n(SP) incremented",
+            "C": "$(PC) \\leftarrow Addr$\n(SP) incremented\n$((SP)) \\leftarrow (PC)$",
+            "D": "$((SP)) \\leftarrow (PC)$\n(SP) incremented\n$(PC) \\leftarrow Addr$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "8085 Microprocessor"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "The armature resistance of the motor is.",
+          "options": {
+            "A": "$2\\ \\Omega$",
+            "B": "$3.4\\ \\Omega$",
+            "C": "$4.4\\ \\Omega$",
+            "D": "$7.7\\ \\Omega$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical Machines",
+          "topic": "DC Motors",
+          "passage": "p1",
+          "note": "The full stop after \"is\" is as printed."
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "For the motor to deliver a torque of 2.5 Nm at 1400 rpm, the armature voltage to be applied is",
+          "options": {
+            "A": "125.5 V",
+            "B": "193.3 V",
+            "C": "200 V",
+            "D": "241.7 V"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical Machines",
+          "topic": "DC Motors",
+          "passage": "p1"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "$g(t)$ can be expressed as",
+          "options": {
+            "A": "$g(t)=f(2t-3)$",
+            "B": "$g(t)=f\\left(\\frac{t}{2}-3\\right)$",
+            "C": "$g(t)=f\\left(2t-\\frac{3}{2}\\right)$",
+            "D": "$g(t)=f\\left(\\frac{t}{2}-\\frac{3}{2}\\right)$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "Signal Transformations",
+          "passage": "p2"
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "The Laplace transform of $g(t)$ is",
+          "options": {
+            "A": "$\\frac{1}{s}\\left(e^{3s}-e^{5s}\\right)$",
+            "B": "$\\frac{1}{s}\\left(e^{-5s}-e^{-3s}\\right)$",
+            "C": "$\\frac{e^{-3s}}{s}\\left(1-e^{-2s}\\right)$",
+            "D": "$\\frac{1}{s}\\left(e^{5s}-e^{3s}\\right)$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "Laplace Transform",
+          "passage": "p2",
+          "note": "Letters and signs of the exponents are not readable in the official scan; they were completed from another printed copy of the paper."
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "A minimized form of the function $F$ is",
+          "options": {
+            "A": "$F=\\overline{X}Y+YZ$",
+            "B": "$F=\\overline{X}\\,\\overline{Y}+YZ$",
+            "C": "$F=\\overline{X}\\,\\overline{Y}+Y\\overline{Z}$",
+            "D": "$F=\\overline{X}\\,\\overline{Y}+\\overline{Y}Z$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Karnaugh Map",
+          "passage": "p3"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following circuits is a realization of the above function $F$ ?",
+          "optionImages": {
+            "A": "q53-a.png",
+            "B": "q53-b.png",
+            "C": "q53-c.png",
+            "D": "q53-d.png"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Logic Gates",
+          "passage": "p3"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "The initial current through the inductor is zero, while the initial capacitor voltage is 100 V. The switch is closed at $t=0$. The current $i$ through the circuit is:",
+          "options": {
+            "A": "$5\\cos(5\\times 10^{3}t)$ A",
+            "B": "$5\\sin(10^4t)$ A",
+            "C": "$10\\cos(5\\times 10^{3}t)$ A",
+            "D": "$10\\sin(10^4t)$ A"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Electronics",
+          "topic": "Resonant Commutation",
+          "passage": "p4",
+          "note": "The exponent of 10 in options (A) and (C) is not readable in the official scan; it was completed from other printed copies of the paper."
+        },
+        {
+          "number": 55,
+          "type": "SINGLE_CORRECT",
+          "text": "The L-C circuit of Q54 is used to commutate a thyristor, which is initially carrying a current of 5 A as shown in the figure below. The values and initial conditions of L and C are the same as in Q54. The switch is closed at $t=0$. If the forward drop is negligible, the time taken for the device to turn off is",
+          "image": "q55.png",
+          "options": {
+            "A": "$52\\ \\mu\\text{s}$",
+            "B": "$156\\ \\mu\\text{s}$",
+            "C": "$312\\ \\mu\\text{s}$",
+            "D": "$26\\ \\mu\\text{s}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Resonant Commutation",
+          "passage": "p4"
+        }
+      ]
+    },
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 56,
+          "type": "SINGLE_CORRECT",
+          "text": "25 persons are in a room. 15 of them play hockey, 17 of them play football and 10 of them play both hockey and football. Then the number of persons playing neither hockey nor football is:",
+          "options": {
+            "A": "2",
+            "B": "17",
+            "C": "13",
+            "D": "3"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sets"
+        },
+        {
+          "number": 57,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most appropriate word from the options given below to complete the following sentence:\n\nIf we manage to ______ our natural resources, we would leave a better planet for our children.",
+          "options": {
+            "A": "uphold",
+            "B": "restrain",
+            "C": "cherish",
+            "D": "conserve"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 58,
+          "type": "SINGLE_CORRECT",
+          "text": "The question below consists of a pair of related words followed by four pairs of words. Select the pair that best expresses the relation in the original pair.\n\nUnemployed : Worker",
+          "options": {
+            "A": "fallow : land",
+            "B": "unaware : sleeper",
+            "C": "wit : jester",
+            "D": "renovated : house"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Verbal Analogies"
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following options is the closest in meaning to the word below:\n\nCircuitous",
+          "options": {
+            "A": "cyclic",
+            "B": "indirect",
+            "C": "confusing",
+            "D": "crooked"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 60,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most appropriate word from the options given below to complete the following sentence:\n\nHis rather casual remarks on politics ______ his lack of seriousness about the subject.",
+          "options": {
+            "A": "masked",
+            "B": "belied",
+            "C": "betrayed",
+            "D": "suppressed"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 61,
+          "type": "SINGLE_CORRECT",
+          "text": "Hari (H), Gita (G), Irfan (I) and Saira (S) are siblings (i.e. brothers and sisters). All were born on $1^{\\text{st}}$ January. The age difference between any two successive siblings (that is born one after another) is less than 3 years. Given the following facts:\n\ni. Hari's age + Gita's age > Irfan's age + Saira's age.\nii. The age difference between Gita and Saira is 1 year. However, Gita is not the oldest and Saira is not the youngest.\niii. There are no twins.\n\nIn what order were they born (oldest first)?",
+          "options": {
+            "A": "HSIG",
+            "B": "SGHI",
+            "C": "IGSH",
+            "D": "IHSG"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical Reasoning"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "5 skilled workers can build a wall in 20 days; 8 semi-skilled workers can build a wall in 25 days; 10 unskilled workers can build a wall in 30 days. If a team has 2 skilled, 6 semi-skilled and 5 unskilled workers, how long will it take to build the wall?",
+          "options": {
+            "A": "20 days",
+            "B": "18 days",
+            "C": "16 days",
+            "D": "15 days"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Time and Work"
+        },
+        {
+          "number": 63,
+          "type": "SINGLE_CORRECT",
+          "text": "Modern warfare has changed from large scale clashes of armies to suppression of civilian populations. Chemical agents that do their work silently appear to be suited to such warfare; and regretfully, there exist people in military establishments who think that chemical agents are useful tools for their cause.\n\nWhich of the following statements best sums up the meaning of the above passage:",
+          "options": {
+            "A": "Modern warfare has resulted in civil strife.",
+            "B": "Chemical agents are useful in modern warfare.",
+            "C": "Use of chemical agents in warfare would be undesirable.",
+            "D": "People in military establishments like to use chemical agents in war."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        },
+        {
+          "number": 64,
+          "type": "SINGLE_CORRECT",
+          "text": "Given digits 2, 2, 3, 3, 3, 4, 4, 4, 4 how many distinct 4 digit numbers greater than 3000 can be formed?",
+          "options": {
+            "A": "50",
+            "B": "51",
+            "C": "52",
+            "D": "54"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Permutations and Combinations"
+        },
+        {
+          "number": 65,
+          "type": "SINGLE_CORRECT",
+          "text": "If 137 + 276 = 435 how much is 731 + 672?",
+          "options": {
+            "A": "534",
+            "B": "1403",
+            "C": "1623",
+            "D": "1513"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Number Systems"
+        }
+      ]
+    }
+  ]
+}

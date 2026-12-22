@@ -1,0 +1,935 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ce-2026-set-2",
+  "exam": "GATE",
+  "branch": "CE",
+  "year": 2026,
+  "set": 2,
+  "title": "GATE 2026 Civil Engineering, Set 2",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2026.iitg.ac.in",
+    "file": "2026_QPs_CE_2.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "‘The team ______ more than 300 runs in 20 overs ______ rains. However, some players needed to improve their batting skills.’\n\nChoose the option with the correct sequence of words to fill the blanks.",
+          "options": {
+            "A": "score; despite",
+            "B": "scoring; instead of",
+            "C": "scored; despite",
+            "D": "scoring; in spite of"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "If a positive real $x$ satisfies the following equation\n\n$$\\log_2 x + \\log_{\\sqrt{2}} x = 48,$$\n\nthen the value of $x$ is ______",
+          "options": {
+            "A": "$2^{16}$",
+            "B": "$4^{16}$",
+            "C": "$2^{14}$",
+            "D": "$4^{14}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Logarithms"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "The next figure (indicated by ‘?’) in the sequence is",
+          "image": "ga-q3.png",
+          "optionImages": {
+            "A": "ga-q3-a.png",
+            "B": "ga-q3-b.png",
+            "C": "ga-q3-c.png",
+            "D": "ga-q3-d.png"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Figure Series"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "‘All the mangoes in the basket are good.’\n\nIf the above statement is false, then which one of the following statements is necessarily true?",
+          "options": {
+            "A": "All the mangoes in the basket are not good.",
+            "B": "No mango in the basket is good.",
+            "C": "In the basket, some of the mangoes are good and some are not good.",
+            "D": "There exists at least one mango in the basket that is not good."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Logical Inference"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following statements about four numbers:\n\n(S1) The average of the four numbers is 25\n(S2) Each number is at most 40\n(S3) Each number is at least 20\n\nChoose the option that is necessarily correct.",
+          "options": {
+            "A": "(S1) and (S2) together imply (S3)",
+            "B": "(S2) and (S3) together imply (S1)",
+            "C": "(S1) and (S3) together imply (S2)",
+            "D": "(S1) implies (S3)"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Averages"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "‘People are crowding around ______ pit into which ______ elephant has fallen. I have never seen an elephant looking more bewildered ______ miserable. Here it is in a most undignified position, thrust into a pit and made to look up ______ a vast, curiosity-stricken crowd.’\n\nChoose the option with the correct sequence of words to fill the blanks.",
+          "options": {
+            "A": "an; a; at; and",
+            "B": "a; an; and; at",
+            "C": "and; a; an; at",
+            "D": "at; a; an; and"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "The table lists the unit selling price of five products P, Q, R, S, and T. On a particular day, 250 items were sold with the average selling price of Rs. 60. The following observations were made:\n\n(i) The quantity of S sold was twice that of T.\n(ii) The quantity of R sold was thrice that of T.\n(iii) The quantity of Q sold was four times that of T.\n\n$$\\begin{array}{|l|c|c|c|c|c|}\\hline \\text{Product} & \\text{P} & \\text{Q} & \\text{R} & \\text{S} & \\text{T} \\\\ \\hline \\text{Unit selling} & 100 & 50 & 40 & 60 & 60 \\\\ \\text{price (Rs.)} & & & & & \\\\ \\hline \\end{array}$$\n\nWhat is the quantity of product P sold on that day?",
+          "options": {
+            "A": "40",
+            "B": "50",
+            "C": "60",
+            "D": "70"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Weighted Averages"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a string P of length $l$ that is laid out as a straight-line segment. Another string K is laid out as a semicircular arc with string P as its diameter, as represented in Figure (i). When both the strings are shortened by a length $x$ they can be re-arranged such that the shortened string K forms a full circle with the shortened string P as its diameter, as represented in Figure (ii). The value of $x/l$ is ______",
+          "image": "ga-q8.png",
+          "options": {
+            "A": "$\\pi$",
+            "B": "$\\frac{\\pi - 1}{2\\pi}$",
+            "C": "$\\frac{\\pi}{2(\\pi - 1)}$",
+            "D": "$\\frac{\\pi}{\\pi - 1}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Mensuration"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "The Roman senator Meritorius, his brother, his son, and his daughter have varying oratory skill levels. They are seated in rows and columns as shown in the figure with exactly one person sitting in each box. It is known that\n\n(i) Meritorius’ daughter and his brother are seated in the same column.\n(ii) His son is seated diagonally across the sibling of the worst orator.\n(iii) The best and worst orators are seated in the same row.\n\nWho is the best orator?",
+          "image": "ga-q9.png",
+          "options": {
+            "A": "Meritorius",
+            "B": "Meritorius’ brother",
+            "C": "Meritorius’ son",
+            "D": "Meritorius’ daughter"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Seating Arrangement"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the patterns labelled P, Q, R, and S is used to generate the following figure?",
+          "image": "ga-q10.png",
+          "options": {
+            "A": "P",
+            "B": "Q",
+            "C": "R",
+            "D": "S"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Patterns"
+        }
+      ]
+    },
+    {
+      "title": "Civil Engineering",
+      "questions": [
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "Matrix A has the eigenvalues 1, 2, and 3. The Trace of $\\text{A}^2$ is",
+          "options": {
+            "A": "6",
+            "B": "14",
+            "C": "20",
+            "D": "8"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "A fifth-degree polynomial in $x$ is defined for $x > 0$. All coefficients of the polynomial are positive. The first derivative of the polynomial is obtained numerically at a point by using the first-order forward as well as the first-order backward difference methods. Identical step lengths are used for both the methods.\n\nFollowing statements are made.\n\n(I) Forward difference method underestimates the true derivative.\n(II) Backward difference method overestimates the true derivative.\n\nWhich one of the following options is CORRECT?",
+          "options": {
+            "A": "Both statements (I) and (II) are FALSE.",
+            "B": "Both statements (I) and (II) are TRUE.",
+            "C": "Statement (I) is TRUE and statement (II) is FALSE.",
+            "D": "Statement (I) is FALSE and statement (II) is TRUE."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Differentiation"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "Periodic function $f(x)$ is given below.\n\n$$f(x) = \\left\\{ \\begin{array}{ccc} -1, & \\text{when} & -\\pi < x < 0 \\\\ 1, & \\text{when} & 0 < x < \\pi \\end{array} \\right\\} ; f(x + 2\\pi) = f(x)$$\n\nThe CORRECT option representing the Fourier series expansion of $f(x)$ is:",
+          "options": {
+            "A": "$f(x) = \\frac{4}{\\pi} \\left[ \\sin x + \\frac{\\sin 3x}{3} + \\frac{\\sin 5x}{5} + \\cdots \\right]$",
+            "B": "$f(x) = -\\frac{4}{\\pi} \\left[ \\sin x + \\frac{\\sin 3x}{3} + \\frac{\\sin 5x}{5} + \\cdots \\right]$",
+            "C": "$f(x) = 1 + \\frac{4}{\\pi} \\left[ \\sin x + \\frac{\\sin 3x}{3} + \\frac{\\sin 5x}{5} + \\cdots \\right]$",
+            "D": "$f(x) = 1 - \\frac{4}{\\pi} \\left[ \\sin x + \\frac{\\sin 3x}{3} + \\frac{\\sin 5x}{5} + \\cdots \\right]$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Fourier Series"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "A rectangular singly reinforced concrete beam has a width of 300 mm and an effective depth of 550 mm. The grades of steel and concrete are Fe500 and M25, respectively. The area of steel in tension is 1963 $\\text{mm}^2$. The depth of neutral axis is 302 mm. The ratio of the limiting depth of the neutral axis ($x_{u,max}$) to the effective depth ($d$) of the beam is 0.456.\n\nThe most probable mode of failure of the beam is",
+          "options": {
+            "A": "compression failure",
+            "B": "bond failure",
+            "C": "shear failure",
+            "D": "ductile failure"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Reinforced Concrete Beams"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "As per IS:800-2007, design of a cantilever steel beam section for its moment capacity requires fulfilment of an upper bound, expressed as:\n\n$$M_d \\leq 1.5 Z_e \\frac{f_y}{\\gamma_{m0}}$$\n\nThe reason for such upper bound is to",
+          "options": {
+            "A": "control deflection",
+            "B": "restrain lateral-torsional buckling",
+            "C": "avoid plastic deformation under working load",
+            "D": "avoid yielding at ultimate load"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Design of Steel Beams"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "A plane strain problem (in X-Y plane) must satisfy the condition:",
+          "options": {
+            "A": "$\\sigma_{zz} = 0$",
+            "B": "$\\epsilon_{zz} = \\epsilon_{xz} = \\epsilon_{yz} = 0$",
+            "C": "$\\sigma_{xx} \\neq \\sigma_{xy} \\neq \\sigma_{xz} \\neq 0$",
+            "D": "$\\epsilon_{xx} \\neq \\varepsilon_{yy} \\neq \\epsilon_{xy} \\neq 0$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Plane Strain",
+          "note": "In option D the paper prints a different form of epsilon ($\\varepsilon$) in the middle term."
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following stress conditions represents the state of pure shear stress?",
+          "optionImages": {
+            "A": "q17-a.png",
+            "B": "q17-b.png",
+            "C": "q17-c.png",
+            "D": "q17-d.png"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "State of Stress"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "The horizontal beam shown in the figure has fixed supports at F and L. Internal hinges are provided at locations G and J. The beam supports vertically downward concentrated loads as well as uniformly distributed loads, as shown in the figure.\n\n(Figure not to scale)\n\nThe upward vertical reaction (in kN) at the support L is",
+          "image": "q18.png",
+          "options": {
+            "A": "23",
+            "B": "33",
+            "C": "43",
+            "D": "58"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Beams with Internal Hinges"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "The Culturable Command Area (CCA) for a canal is 10000 hectares. The base period for a crop in the CCA is 140 days. Watering depth for the crop is 40 cm. The outlet discharge (in $\\text{m}^3/\\text{s}$) lies between",
+          "options": {
+            "A": "3 and 4",
+            "B": "13 and 14",
+            "C": "23 and 24",
+            "D": "33 and 34"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Irrigation Discharge"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "Following statements are made with respect to the mass curve of rainfall:\n\n(I) Slope at a point on the curve can be positive.\n(II) Slope at a point on the curve can be zero.\n\nWhich one of the following options is CORRECT?",
+          "options": {
+            "A": "Both statements (I) and (II) are TRUE.",
+            "B": "Both statements (I) and (II) are FALSE.",
+            "C": "Statement (I) is TRUE and statement (II) is FALSE.",
+            "D": "Statement (I) is FALSE and statement (II) is TRUE."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Mass Curve of Rainfall"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "Based on the Casagrande’s plasticity chart, plasticity index (in %) of inorganic clays having a liquid limit of 40 %, ranges between",
+          "options": {
+            "A": "18.0 and 28.8",
+            "B": "14.6 and 28.8",
+            "C": "14.6 and 23.4",
+            "D": "18.0 and 43.8"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Plasticity Chart"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "Information related to foundation design is provided in table below.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Column 1} & \\text{Column 2} \\\\ \\hline \\text{(I) Converse-Labarre} & \\text{(P) Pile capacity from} \\\\ \\text{formula} & \\text{dynamic formula} \\\\ \\hline \\text{(II) Hiley formula} & \\text{(Q) Pile group efficiency} \\\\ \\hline \\text{(III) Newmark’s} & \\text{(R) Bearing capacity} \\\\ \\text{influence chart} & \\text{factor of saturated clay} \\\\ \\hline \\text{(IV) Skempton’s} & \\text{(S) Increase in vertical} \\\\ \\text{equation} & \\text{stress below footing} \\\\ \\hline \\end{array}$$\n\nOption giving the CORRECT match between Column 1 and Column 2 is:",
+          "options": {
+            "A": "(I) – (Q) ; (II) – (P) ; (III) – (S) ; (IV) – (R)",
+            "B": "(I) – (R) ; (II) – (S) ; (III) – (Q) ; (IV) – (P)",
+            "C": "(I) – (P) ; (II) – (Q) ; (III) – (S) ; (IV) – (R)",
+            "D": "(I) – (R) ; (II) – (S) ; (III) – (P) ; (IV) – (Q)"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Foundation Design"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "An incident occurred on one side of a median on a four-lane dual carriageway road section. This incident disrupted the traffic movement in one direction. Traffic police diverted the traffic from disrupted side to the other side through an opening in a median. The desired sight distance on the four-lane dual carriageway was kept as 360 m under normal conditions. The Stopping Sight Distance (SSD, in m), which should be available on the operating road section after the incident, is",
+          "options": {
+            "A": "360",
+            "B": "240",
+            "C": "180",
+            "D": "720"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Sight Distance"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following statements is TRUE?",
+          "options": {
+            "A": "Cant deficiency is related to train moving faster, and Cant excess is related to train moving slower.",
+            "B": "Cant deficiency is related to train moving slower, and Cant excess is related to train moving faster.",
+            "C": "Cant deficiency is related to train moving on the main line, and Cant excess is related to train moving on the branch line.",
+            "D": "Cant deficiency is related to train moving on the branch line, and Cant excess is related to train moving on the main line."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Railway Cant"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "The primary purpose of the Windrose diagram is for the design of",
+          "options": {
+            "A": "length of a runway.",
+            "B": "orientation of a runway.",
+            "C": "width of a runway.",
+            "D": "gradient of a runway."
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Runway Orientation"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following statements is TRUE with respect to levelling survey?",
+          "options": {
+            "A": "A level surface at all points is normal to the direction of the force of gravity.",
+            "B": "Two level surfaces can cross each other.",
+            "C": "Ellipsoid is an irregular surface approximating the physical surface of the Earth.",
+            "D": "Geoid is a regular surface approximating the physical surface of the Earth."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geomatics Engineering",
+          "topic": "Levelling"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "Column I presents common air pollutants, and column II presents treatment technologies commonly employed to control air pollutants.\n\n$$\\begin{array}{|c|l|c|l|}\\hline & \\text{Air pollutant} & & \\text{Treatment} \\\\ & & & \\text{technology} \\\\ \\hline 1 & \\text{Dust} & \\text{P} & \\text{Cyclone} \\\\ & \\text{(size 5-25 }\\mu\\text{m)} & & \\text{separator} \\\\ \\hline 2 & \\text{Carbon} & \\text{Q} & \\text{Wet lime-water} \\\\ & \\text{monoxide (CO)} & & \\text{scrubber} \\\\ \\hline 3 & \\text{Sulfur} & \\text{R} & \\text{Electrostatic} \\\\ & \\text{dioxide (}\\text{SO}_2\\text{)} & & \\text{precipitator} \\\\ \\hline 4 & \\text{Fly ash} & \\text{S} & \\text{Catalytic} \\\\ & \\text{(size < 2.5 }\\mu\\text{m)} & & \\text{converter} \\\\ \\hline \\end{array}$$\n\nThe option that CORRECTLY matches the air pollutant with its treatment technology is:",
+          "options": {
+            "A": "1 – P ; 2 – S ; 3 – Q ; 4 – R",
+            "B": "1 – P ; 2 – R ; 3 – S ; 4 – Q",
+            "C": "1 – R ; 2 – Q ; 3 – P ; 4 – S",
+            "D": "1 – R ; 2 – Q ; 3 – S ; 4 – P"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Air Pollution Control",
+          "note": "In the printed table the headings \"Air pollutant\" and \"Treatment technology\" each span two columns. The question speaks of \"Column I\" and \"column II\", but the table does not carry these names."
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "One-third of the solid matter in a sludge containing 90 % water is composed of fixed mineral solids with specific gravity 2.5, and two-third is composed of volatile solids with specific gravity 1.0.\n\nSpecific gravity of all solids lies between",
+          "options": {
+            "A": "1.2 and 1.3",
+            "B": "1.5 and 1.6",
+            "C": "1.7 and 1.8",
+            "D": "2.0 and 2.1"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Sludge"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "The grown algae are useful in the operation of",
+          "options": {
+            "A": "oxidation pond.",
+            "B": "slow sand filter.",
+            "C": "cyclone separator.",
+            "D": "septic tank."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Oxidation Ponds"
+        },
+        {
+          "number": 30,
+          "type": "MULTIPLE_CORRECT",
+          "text": "A partial differential equation is given below.\n\n$$\\frac{\\partial^2 u}{\\partial x^2} - \\frac{\\partial^2 u}{\\partial y^2} = 0$$\n\nPossible solution(s) is/are:",
+          "options": {
+            "A": "$(x + y)^5$",
+            "B": "$(x - 2y)^3$",
+            "C": "$\\cos(x + y)$",
+            "D": "$\\sin(x - 2y)$"
+          },
+          "answer": "A,C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Partial Differential Equations"
+        },
+        {
+          "number": 31,
+          "type": "NUMERIC",
+          "text": "The eigenvalues of $[A] = \\begin{bmatrix} 2 & -3.5 & 6 \\\\ 3.5 & 5 & 2 \\\\ 8 & 1 & 8.5 \\end{bmatrix}$ are\n\n$\\lambda_1 = -1.547$, $\\lambda_2 = 12.330$, and $\\lambda_3 = 4.711$.\n\nThe absolute value of the determinant of matrix $A$ is ______ (rounded off to two decimal places).",
+          "answer": "89.00,91.00",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "The probability (in %) that a storm having return period of 15 years may occur in the next 10 years is ______ (rounded off to two decimal places).",
+          "answer": "45.00,55.00",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Return Period"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "A fully saturated sandy soil deposit has water content 20 % and specific gravity 2.65.\n\nThe critical hydraulic gradient for seepage through the soil to create the quicksand condition is ______ (rounded off to two decimal places).",
+          "answer": "1.00,1.15",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Critical Hydraulic Gradient"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "A downgrade of 1 in 100 meets an upgrade of 1 in 125 on a road. If the rate of change of grade is 0.10 % per 30 m, the length (in m) of the vertical curve between the two grades is ______ (rounded off to the nearest integer).",
+          "answer": "540",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Vertical Curves"
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "A tourist visiting a city holds a map prepared at a scale of 1:25000. The tourist measures the distance between place A and place B in the city as 12.0 cm on the map. Assuming both the places are connected by a straight road, the distance (in km) the tourist needs to walk from A to B is ______ (rounded off to the nearest integer).",
+          "answer": "3",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Geomatics Engineering",
+          "topic": "Map Scale"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $f(x) = \\begin{vmatrix} x^3 & \\sin x & \\cos x \\\\ 6 & -1 & 0 \\\\ p & p^2 & p^3 \\end{vmatrix}$\n\nwhere $p$ is a constant.\n\nThe value of $\\frac{d^3}{dx^3} f(x)$ at $x$ = 0 is",
+          "options": {
+            "A": "$6\\,p^3$",
+            "B": "$p + p^2$",
+            "C": "$p + p^3$",
+            "D": "independent of $p$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Derivative of a Determinant"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "Vector field $\\vec{V}$ is defined as\n\n$$\\vec{V} = 3x^2 yz\\,\\hat{i} - 5xy\\,\\hat{j} + 6yz^2\\,\\hat{k}$$\n\nThe curl of $\\vec{V}$ at point $(2,-1,1)$ is",
+          "options": {
+            "A": "$6\\hat{i} - 12\\hat{j} - 7\\hat{k}$",
+            "B": "$-12\\hat{i} - 10\\hat{j} - 12\\hat{k}$",
+            "C": "$-34$",
+            "D": "$\\begin{bmatrix} -12 & 12 & -12 \\\\ 5 & -10 & 0 \\\\ 0 & 6 & -12 \\end{bmatrix}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "A simply supported, linearly elastic, homogeneous, prismatic beam of length $L$ and flexural rigidity $EI$ is shown in the figure.\n\nThe expression for the Influence Line Diagram (ILD) of the rotation $\\theta_B(x)$ at the support B is",
+          "image": "q38.png",
+          "options": {
+            "A": "$\\frac{1}{6EI}(x^2 - L^2)$",
+            "B": "$\\frac{1}{6EIL}(x^3 - L^2 x)$",
+            "C": "$\\frac{1}{3EI}(x^2 - Lx)$",
+            "D": "$\\frac{1}{3EIL}(x^3 - L^2 x)$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Influence Lines"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "The plane truss shown in the figure is hinge-supported at E and F. The truss is subjected to vertical downward force at R and horizontal force at G.\n\n(Figure not to scale)\n\nThe force (in kN) along with its nature in member JF is",
+          "image": "q39.png",
+          "options": {
+            "A": "$10\\sqrt{2}$ compression",
+            "B": "$10\\sqrt{2}$ tension",
+            "C": "$25\\sqrt{2}$ compression",
+            "D": "$25\\sqrt{2}$ tension"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Trusses"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following statements with respect to rigid pavements:\n\nStatement-1: Bottom-up cracking (BUC) in rigid pavements is caused at the edge of the slab due to combined effect of single or tandem rear axle load and positive temperature differential.\nStatement-2: Top-down fatigue cracking (TDC) in rigid pavements is caused due to repeated cycles of axle loads and negative temperature differential.\n\nThe CORRECT option is:",
+          "options": {
+            "A": "Both statements are TRUE.",
+            "B": "Statement-1 is TRUE, but Statement-2 is FALSE.",
+            "C": "Statement-1 is FALSE, but Statement-2 is TRUE.",
+            "D": "Both statements are FALSE."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Transportation Engineering",
+          "topic": "Rigid Pavements"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "For the traverse given below, the benchmark is at ground point L. The Reduced Level (RL) of L is 150.000 m. The direction of the traverse is from L to N. The readings on levelling staff using the same levelling instrument kept at Stations S1 and S2 during the traversing are shown in the figure.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Column 1} & \\text{Column 2} \\\\ \\hline & \\text{(P) 3.300 m} \\\\ \\text{(I) Sum of Back Sights} & \\text{(Q) 2.500 m} \\\\ \\text{(II) Sum of Fore Sights} & \\text{(R) 150.300 m} \\\\ \\text{(III) RL of Point N} & \\text{(S) 3.000 m} \\\\ & \\text{(T) 150.500 m} \\\\ \\hline \\end{array}$$\n\nMatching the information given under Column 1 and Column 2, which one of the following options is CORRECT?",
+          "image": "q41.png",
+          "options": {
+            "A": "(I) – (P) ; (II) – (S) ; (III) – (R)",
+            "B": "(I) – (P) ; (II) – (Q) ; (III) – (R)",
+            "C": "(I) – (S) ; (II) – (P) ; (III) – (T)",
+            "D": "(I) – (S) ; (II) – (Q) ; (III) – (T)"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geomatics Engineering",
+          "topic": "Levelling"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "The 2.4 ml of raw sewage is diluted to 240 ml. The Dissolved Oxygen (DO) of the diluted sample at the beginning of Biochemical Oxygen Demand (BOD) test was 8 mg/l and it was 6 mg/l after 5-day incubation at 20 $^\\circ\\text{C}$.\n\nThe $\\text{BOD}_5$ (in mg/l) of the raw sewage is",
+          "options": {
+            "A": "200",
+            "B": "100",
+            "C": "250",
+            "D": "150"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environmental Engineering",
+          "topic": "Biochemical Oxygen Demand"
+        },
+        {
+          "number": 43,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Types of flood routing and methods are given in the table below.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Column 1} & \\text{Column 2} \\\\ \\text{Type of Flood Routing} & \\text{Method} \\\\ \\hline \\text{(P) Hydrologic routing} & \\text{(i) Muskingum method} \\\\ \\text{(Q) Hydraulic routing} & \\text{(ii) Modified Pul’s method} \\\\ \\text{(R) Reservoir routing} & \\text{(iii) Method of Characteristics} \\\\ \\text{(S) Channel routing} & \\\\ \\hline \\end{array}$$\n\nOption(s) giving the CORRECT match(es) between Column 1 and Column 2 is/are:",
+          "options": {
+            "A": "(P) – (i) ; (Q) – (iii) ; (R) – (ii)",
+            "B": "(Q) – (i) ; (R) – (iii) ; (S) – (ii)",
+            "C": "(P) – (i) ; (R) – (ii) ; (S) – (i)",
+            "D": "(P) – (ii) ; (Q) – (iii) ; (R) – (ii)"
+          },
+          "answer": "A,C,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Flood Routing"
+        },
+        {
+          "number": 44,
+          "type": "MULTIPLE_CORRECT",
+          "text": "A shallow footing is subjected to a vertical load. Within the elastic limit of the underlying soil, the TRUE statement(s) is/are:",
+          "options": {
+            "A": "Vertical displacement below a rigid shallow footing is uniform in clay as well as sand.",
+            "B": "Vertical contact pressure below a rigid shallow footing is uniform in clay as well as sand.",
+            "C": "Vertical displacement below a flexible shallow footing is uniform in clay as well as sand.",
+            "D": "Vertical contact pressure below a flexible shallow footing is uniform in clay as well as sand."
+          },
+          "answer": "A,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Contact Pressure and Settlement"
+        },
+        {
+          "number": 45,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Which of the following statements is/are TRUE with respect to the type of stresses to be considered for the design of rigid pavements?",
+          "options": {
+            "A": "Warping stress due to temperature differential between the top and bottom of the pavement slab as a result of daily variation in temperature",
+            "B": "Frictional stress due to the overall increase or decrease in temperature of the pavement slab as a result of seasonal variation in temperature",
+            "C": "Critical stress obtained as the maximum of the wheel load stress, the warping stress, and the frictional stress",
+            "D": "Critical stress obtained as the sum of wheel load stresses at edge, interior, and corner of the pavement slab"
+          },
+          "answer": "A,B",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Rigid Pavements"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "Consider differential equation $\\frac{dy}{dx} + xy = x$ with the condition as $y$ = 0 at $x$ = 0.\n\nThe value of $y$ at $x$ = 1.0 is ______ (rounded off to two decimal places).",
+          "answer": "0.37,0.42",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Ordinary Differential Equations"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "The age (in years) of a population is normally distributed with a mean of 36 and standard deviation of 12. The height (in cm) of the same population is also normally distributed with a mean of 160 and standard deviation of 10.\n\nIf the probability of age greater than 50 years is equal to the probability of height greater than $h$, the value of $h$ (in cm) is ______ (rounded off to two decimal places).",
+          "answer": "170.00,173.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Normal Distribution"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "A 250 mm wide $\\times$ 600 mm deep rectangular concrete beam is prestressed by means of 4 high-tensile tendons, each of 14 mm diameter. The centre of the tendons is 200 mm from the soffit of the beam. The effective stress in each tendon is 700 $\\text{N/mm}^2$.\n\nThe maximum bending moment (in kN-m), that can be applied to the section without causing tension at the soffit of the beam due to prestressing only, is ______ (rounded off to one decimal place).\n\nUse $\\pi$ = 3.14",
+          "answer": "85.50,87.60",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Prestressed Concrete"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "A rigid-jointed portal frame, shown in the figure, consists of beam and columns of equal length $L$. The frame has a fixed support at one end and a roller support at the other end. The frame is subjected to a uniformly distributed load $w$ and a lateral load $P$ as shown in the figure. The plastic moment capacity of the beam and column sections is $M_p$. Consider a combined beam-column mechanism for plastic collapse. By applying the virtual work equation corresponding to the combined plastic collapse mechanism, $M_p$ is expressed as\n\n$$M_p = C_1 PL + C_2 wL^2$$\n\nwhere $C_1$ and $C_2$ are constants.\n\nThe value of ($C_1/C_2$) is ______ (in integer).",
+          "image": "q49.png",
+          "answer": "4",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Plastic Analysis"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "Linearly elastic, homogeneous, uniform bars BCD and FG shown in the figure have fixed supports at B and G, respectively. For both the bars, axial rigidity is 20000 kN. A gap of 2 mm exists between D and F prior to application of any load (i.e. P = 0). Small deformation and infinitesimal strain assumptions are valid for the given bars.\n\n(Figure not to scale)\n\nThe magnitude of the horizontal reaction (in kN) at B after application of the axial force P of 20 kN at C is ______ (rounded off to the nearest integer).",
+          "image": "q50.png",
+          "answer": "16",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Axially Loaded Bars"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "A simply-supported rectangular reinforced concrete beam has a width 250 mm and an overall depth 600 mm. The effective span of the beam is 6.23 m. The beam carries a live load of 5 kN/m and super imposed dead load of 5 kN/m, in addition to its own weight. The unit weight of reinforced concrete is 25 $\\text{kN/m}^3$. Consider the load factor of 1.5 for all stated loads.\n\nThe design bending moment (in kN-m) for the limit state of collapse is ______ (rounded off to two decimal places).",
+          "answer": "98.00,102.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Reinforced Concrete Beams"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "Width (in m) of a rectangular channel required to carry a discharge of 96 $\\text{m}^3/\\text{s}$ at a critical depth of 9.8 m is ______ (rounded off to two decimal places).\n\nUse acceleration due to gravity = 9.8 $\\text{m/s}^2$",
+          "answer": "0.90,1.10",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Critical Flow"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "The cross section of a 0.5 m wide vertical gate holding water and oil is shown in the figure. The unit weights of water and oil are 10 $\\text{kN/m}^3$ and 7.5 $\\text{kN/m}^3$, respectively.\n\n(Figure not to scale)\n\nThe horizontal hydrostatic force (in kN) acting on the vertical gate is ______ (rounded off to two decimal places).",
+          "image": "q53.png",
+          "answer": "4.75,5.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Hydrostatic Forces"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "A centrifugal pump is delivering water from an underground tank to an overhead reservoir against a static head of 35 m through a 2 km long, 250 mm diameter pipe. The head-discharge characteristic of the pump is given by\n\n$$H = 140 - 9000Q^2$$\n\nwhere $H$ is the head (in m) generated by the pump and $Q$ is the discharge (in $\\text{m}^3/\\text{s}$) of the pump.\n\nNeglecting all minor losses, the head (in m) generated by the pump is ______ (rounded off to the nearest integer).\n\nUse: Darcy-Weisbach friction factor $f$ = 0.04\nAcceleration due to gravity = 9.81 $\\text{m/s}^2$\n$\\pi$ = 3.14",
+          "answer": "78,82",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Pumps"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "The flow depth for a discharge of 10 $\\text{m}^3/\\text{s}$ in a wide rectangular channel is 2.0 m. Assume that the flow is uniform.\n\nIf the discharge is doubled, the flow depth (in m) in this channel is ______ (rounded off to two decimal places).",
+          "answer": "3.00,3.20",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Uniform Flow"
+        },
+        {
+          "number": 56,
+          "type": "NUMERIC",
+          "text": "For a clayey soil stratum, the time required for degree of consolidation from 25 % to 50 % is 30 days.\n\nThe total time (in days) required for 90 % degree of consolidation of the same soil stratum is ______ (rounded off to the nearest integer).",
+          "answer": "170,174",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Consolidation"
+        },
+        {
+          "number": 57,
+          "type": "NUMERIC",
+          "text": "The ultimate bearing capacity of a 1 m wide strip footing is 532.80 kPa, when it is embedded at 1 m depth in dry cohesionless soil. The soil has a unit weight of 18 $\\text{kN/m}^3$. The ultimate bearing capacity is 864 kPa when the depth of embedment becomes 2 m.\n\nNeglecting the effect of the depth factor, the bearing capacity factor $N_q$ is ______ (rounded off to one decimal place).",
+          "answer": "18.2,18.6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Bearing Capacity"
+        },
+        {
+          "number": 58,
+          "type": "NUMERIC",
+          "text": "A building is proposed in an area having thick deposit of silty clay. The water table is at the ground surface. The saturated unit weight of soil is 18 $\\text{kN/m}^3$ and unit weight of water is 10 $\\text{kN/m}^3$. The maximum vertical load ($P$) on a column of the proposed building is 2000 kN.\n\nConsider $\\sigma_z \\leq 0.1\\,\\sigma_v'$ for computation of the minimum depth of soil exploration.\n\n$\\sigma_v'$ is the effective vertical overburden stress. $\\sigma_z$ is the increase in the vertical stress at depth $z$ below load $P$ as per the Boussinesq’s stress theory.\n\nBased on above, the minimum depth (in m) of soil exploration required for the foundation design is ______ (rounded off to two decimal places).",
+          "answer": "10.00,11.20",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Soil Exploration"
+        },
+        {
+          "number": 59,
+          "type": "NUMERIC",
+          "text": "A soil sample has following properties:\n\nNatural water content = 30 %\nPlasticity index = 40 %\nLiquidity index = 50 %\n\nThe estimated plastic limit (in %) of the soil is ______ (rounded off to one decimal place).",
+          "answer": "10.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Consistency Limits"
+        },
+        {
+          "number": 60,
+          "type": "NUMERIC",
+          "text": "For a given traffic stream, the speed-density relationship is given as:\n\n$$v = v_o \\ln \\left( \\frac{k_j}{k} \\right)$$\n\nwhere $v$ is the mean speed (in km/h), and $k$ is the density (in veh/km).\n\nConsidering $v_o$ as 45 km/h, and $k_j$ as 200 veh/km, the maximum flow (in veh/h) for the given stream is ______ (rounded off to the nearest integer).",
+          "answer": "3300,3350",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Speed-Density Relationship"
+        },
+        {
+          "number": 61,
+          "type": "NUMERIC",
+          "text": "A vertical curve is formed by a descending gradient of 1 in 40 meeting an ascending gradient of 1 in 50. Consider the following:\n\nStopping Sight Distance (SSD) = 90 m\nHeight of headlight of a vehicle above the road surface = 0.75 m\nHeadlight beam angle with respect to the longitudinal axis of the vehicle = $1.2^\\circ$\n\nBased on the sight distance criteria, the design length (in m) of the vertical curve is ______ (rounded off to the nearest integer).",
+          "answer": "60,67",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Vertical Curves"
+        },
+        {
+          "number": 62,
+          "type": "NUMERIC",
+          "text": "Interior angles measured at the locations of a closed traverse ABCDA are given in table below.\n\n$$\\begin{array}{|c|c|}\\hline \\text{Location} & \\text{Interior angle} \\\\ \\hline \\text{A} & 71^\\circ\\ 1'\\ 40'' \\\\ \\hline \\text{B} & 104^\\circ\\ 54'\\ 23'' \\\\ \\hline \\text{C} & 107^\\circ\\ 54'\\ 10'' \\\\ \\hline \\text{D} & 76^\\circ\\ 20'\\ 42'' \\\\ \\hline \\end{array}$$\n\nThe total error in the measured angles (in degrees) is ______ (rounded off to three decimal places).",
+          "answer": "0.180,0.184",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geomatics Engineering",
+          "topic": "Traverse"
+        },
+        {
+          "number": 63,
+          "type": "NUMERIC",
+          "text": "The analysis of major cations and anions in a water sample collected from a city’s water supply is given below. Ions present in minor concentrations are not given.\n\n$$\\begin{array}{|l|c|c|c|c|}\\hline \\text{Anions} & Cl^- & SO_4^{2-} & HCO_3^- & CO_3^{2-} \\\\ \\hline \\text{Concentration} & 1.5 & 0.5 & 1.0 & 0.01 \\\\ \\text{(mM)} & & & & \\\\ \\hline \\text{Cations} & Na^+ & Ca^{2+} & Mg^{2+} & K^+ \\\\ \\hline \\text{Concentration} & 2 & 0.5 & 0.25 & 0.02 \\\\ \\text{(mM)} & & & & \\\\ \\hline \\end{array}$$\n\n$$\\begin{array}{cl} HCl \\rightleftharpoons H^+ + Cl^- & pK = -3 \\\\ H_2SO_4^{2-} \\rightleftharpoons 2H^+ + SO_4^{2-} & pK = -3 \\\\ H_2CO_3 \\rightleftharpoons H^+ + HCO_3^- & pK = 6.3 \\\\ HCO_3^- \\rightleftharpoons H^+ + CO_3^{2-} & pK = 10.3 \\\\ HOCl \\rightleftharpoons H^+ + OCl^- & pK = 7.5 \\end{array}$$\n\n$HOCl$ (in %) present in the total free chlorine in the water is ______ (rounded off to the nearest integer).",
+          "answer": "13,15",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Chlorination",
+          "note": "The left side of the second reaction is printed as $H_2SO_4^{2-}$ (with a charge); it is a printing mistake for $H_2SO_4$."
+        },
+        {
+          "number": 64,
+          "type": "NUMERIC",
+          "text": "Anaerobic bacteria are being utilized for the destruction of biodegradable organic content of wastewater measured in terms of Chemical Oxygen Demand (COD). The yield coefficient (Y) is 0.06 gram Volatile Suspended Solids (VSS) per gram of COD. Bacterial biomass forms the sludge during the process. The proximate chemical formula of anaerobic bacteria is $\\text{C}_6\\text{H}_7\\text{NO}_2$.\n\nThe COD (in %) converted into bacterial biomass is ______ (rounded off to the nearest integer).",
+          "answer": "8,10",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Anaerobic Treatment"
+        },
+        {
+          "number": 65,
+          "type": "NUMERIC",
+          "text": "In an industry, a cyclone collector with 80 % efficiency is installed for air purification, followed by an electrostatic precipitator with 50 % efficiency. The concentration of particles entering the cyclone collector is 10 $\\text{mg/m}^3$.\n\nThe concentration (in $\\text{mg/m}^3$) of particles exiting the precipitator is ______ (rounded off to two decimal places).",
+          "answer": "0.90,1.10",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Air Pollution Control"
+        }
+      ]
+    }
+  ]
+}

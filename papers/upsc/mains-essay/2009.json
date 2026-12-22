@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "1.0",
+  "id": "upsc-mains-essay-2009",
+  "exam": "UPSC",
+  "branch": "MAINS-ESSAY",
+  "year": 2009,
+  "set": null,
+  "title": "UPSC Civil Services Main Examination 2009, Essay",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 200,
+  "totalQuestions": 5,
+  "source": {
+    "site": "https://vajiramandravi.com/upsc-previous-year-papers/",
+    "file": "UPSC_Essay_Question_Paper_2009_1825be99ec.pdf",
+    "answerKey": "none"
+  },
+  "sections": [
+    {
+      "title": "Essay",
+      "instruction": "Write an essay on any one of the following topics. Examiners will pay special attention to the candidate’s grasp of his material, its relevance to the subject chosen, and to his ability to think constructively and to present his ideas concisely, logically and effectively.",
+      "attempt": 1,
+      "questions": [
+        {
+          "number": 1,
+          "type": "DESCRIPTIVE",
+          "text": "Are our traditional handicrafts doomed to a slow death?",
+          "options": {},
+          "answer": null,
+          "marks": 200,
+          "negativeMarks": 0,
+          "subject": "Essay",
+          "topic": "Traditional handicrafts"
+        },
+        {
+          "number": 2,
+          "type": "DESCRIPTIVE",
+          "text": "Are we a ‘soft’ state?",
+          "options": {},
+          "answer": null,
+          "marks": 200,
+          "negativeMarks": 0,
+          "subject": "Essay",
+          "topic": "Soft state"
+        },
+        {
+          "number": 3,
+          "type": "DESCRIPTIVE",
+          "text": "“The focus of health care is increasingly getting skewed towards the ‘haves’ of our society.”",
+          "options": {},
+          "answer": null,
+          "marks": 200,
+          "negativeMarks": 0,
+          "subject": "Essay",
+          "topic": "Health care and inequality"
+        },
+        {
+          "number": 4,
+          "type": "DESCRIPTIVE",
+          "text": "“Good fences make good neighbours.”",
+          "options": {},
+          "answer": null,
+          "marks": 200,
+          "negativeMarks": 0,
+          "subject": "Essay",
+          "topic": "Relations with neighbours"
+        },
+        {
+          "number": 5,
+          "type": "DESCRIPTIVE",
+          "text": "‘Globalism’ vs. ‘Nationalism’",
+          "options": {},
+          "answer": null,
+          "marks": 200,
+          "negativeMarks": 0,
+          "subject": "Essay",
+          "topic": "Globalism and nationalism"
+        }
+      ]
+    }
+  ]
+}

@@ -4,6 +4,7 @@ import { Icon, type IconName } from '@/ui/icons';
 import { Body, BottomNav, Card, Col, go, Press, Screen, T, Tag, Tile, TopBar } from '@/ui/kit';
 import type { ScreenKey } from '@/ui/routes';
 import { Avatar } from '@/ui/pictures';
+import { AdminSpaces } from '@/ui/space/admin-spaces';
 import { isShut } from '@/ui/space/shared';
 import { c } from '@/ui/theme';
 import { Grid } from '@/ui/wide';
@@ -24,14 +25,15 @@ const addFor = (role: string | undefined, owns: boolean): Add[] => {
   ];
 };
 
-/** Design 12: Learn hub */
+/** Design 12: Learn hub. For a platform admin it is called Space, and lists every space there is instead of their own. */
 export default function LearnScreen() {
   const { user } = useAuth();
-  const { data, error, reload } = useLoad<Membership[]>('/institutions/memberships');
+  const admin = user?.globalRole === 'Platform Admin';
+  const { data, error, reload } = useLoad<Membership[]>(admin ? null : '/institutions/memberships');
   const owns = !!data?.some((m) => m.role === 'Owner' && m.institution.status !== 'Rejected');
   return (
     <Screen size="page">
-      <TopBar eyebrow="Your spaces" title="Learn" />
+      <TopBar eyebrow={admin ? 'All of Mindovia' : 'Your spaces'} title={admin ? 'Space' : 'Learn'} />
       <Body gap={16}>
         <Press onPress={() => go('personal')}>
           <Card bg={c.yellow} pad={16} lift={5} style={{ flexDirection: 'row', alignItems: 'center' }} gap={12}>
@@ -49,6 +51,7 @@ export default function LearnScreen() {
             <Icon name="chevron" size={20} stroke={2.5} />
           </Card>
         </Press>
+        {admin ? <AdminSpaces /> : <>
         <T size={19} lh={24} w={800} heading>
           Your institutions
         </T>
@@ -112,6 +115,7 @@ export default function LearnScreen() {
             </Press>
           ))}
         </Grid>
+        </>}
       </Body>
       <BottomNav active="Learn" />
     </Screen>

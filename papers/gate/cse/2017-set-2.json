@@ -1,0 +1,954 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-cse-2017-set-2",
+  "exam": "GATE",
+  "branch": "CSE",
+  "year": 2017,
+  "set": 2,
+  "title": "GATE 2017 Computer Science and Information Technology, Set 2",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "https://gate2024.iisc.ac.in/download/",
+    "file": "CS2-2017.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "Computer Science and Information Technology",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "The representation of the value of a 16-bit unsigned integer $X$ in hexadecimal number system is BCA9. The representation of the value of $X$ in octal number system is",
+          "options": {
+            "A": "571244",
+            "B": "736251",
+            "C": "571247",
+            "D": "136251"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Logic",
+          "topic": "Number systems"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the following:\n\n$$\\begin{array}{|l|l|}\\hline \\text{(P) static char var;} & \\text{(i) Sequence of memory locations to store addresses} \\\\ \\hline \\text{(Q) m = malloc(10);} & \\text{(ii) A variable located in data section of memory} \\\\ \\quad\\;\\; \\text{m = NULL;} & \\\\ \\hline \\text{(R) char *ptr[10];} & \\text{(iii) Request to allocate a CPU register to store data} \\\\ \\hline \\text{(S) register int var1;} & \\text{(iv) A lost memory which cannot be freed} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P → (ii), Q → (iv), R → (i), S → (iii)",
+            "B": "P → (ii), Q → (i), R → (iv), S → (iii)",
+            "C": "P → (ii), Q → (iv), R → (iii), S → (i)",
+            "D": "P → (iii), Q → (iv), R → (i), S → (ii)"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Programming and Data Structures",
+          "topic": "C storage and pointers"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the algorithms with their time complexities:\n\n$$\\begin{array}{ll} \\text{Algorithm} & \\text{Time complexity} \\\\ \\text{(P) Towers of Hanoi with } n \\text{ disks} & \\text{(i) } \\Theta(n^2) \\\\ \\text{(Q) Binary search given } n \\text{ sorted numbers} & \\text{(ii) } \\Theta(n \\log n) \\\\ \\text{(R) Heap sort given } n \\text{ numbers at the worst case} & \\text{(iii) } \\Theta(2^n) \\\\ \\text{(S) Addition of two } n \\times n \\text{ matrices} & \\text{(iv) } \\Theta(\\log n) \\end{array}$$",
+          "options": {
+            "A": "P → (iii), Q → (iv), R → (i), S → (ii)",
+            "B": "P → (iv), Q → (iii), R → (i), S → (ii)",
+            "C": "P → (iii), Q → (iv), R → (ii), S → (i)",
+            "D": "P → (iv), Q → (iii), R → (ii), S → (i)"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Algorithms",
+          "topic": "Time complexity"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $L_1$, $L_2$ be any two context-free languages and $R$ be any regular language. Then which of the following is/are CORRECT?\n\nI. $L_1 \\cup L_2$ is context-free.\nII. $\\overline{L_1}$ is context-free.\nIII. $L_1 - R$ is context-free.\nIV. $L_1 \\cap L_2$ is context-free.",
+          "options": {
+            "A": "I, II and IV only",
+            "B": "I and III only",
+            "C": "II and IV only",
+            "D": "I only"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Computation",
+          "topic": "Closure properties"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the following according to input (from the left column) to the compiler phase (in the right column) that processes it:\n\n$$\\begin{array}{|l|l|}\\hline \\text{(P) Syntax tree} & \\text{(i) Code generator} \\\\ \\hline \\text{(Q) Character stream} & \\text{(ii) Syntax analyzer} \\\\ \\hline \\text{(R) Intermediate representation} & \\text{(iii) Semantic analyzer} \\\\ \\hline \\text{(S) Token stream} & \\text{(iv) Lexical analyzer} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P → (ii), Q → (iii), R → (iv), S → (i)",
+            "B": "P → (ii), Q → (i), R → (iii), S → (iv)",
+            "C": "P → (iii), Q → (iv), R → (i), S → (ii)",
+            "D": "P → (i), Q → (iv), R → (ii), S → (iii)"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Compiler Design",
+          "topic": "Phases of a compiler"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following statements about parser is/are CORRECT?\n\nI. Canonical LR is more powerful than SLR.\nII. SLR is more powerful than LALR.\nIII. SLR is more powerful than Canonical LR.",
+          "options": {
+            "A": "I only",
+            "B": "II only",
+            "C": "III only",
+            "D": "II and III only"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Compiler Design",
+          "topic": "LR parsers"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following is/are shared by all the threads in a process?\n\nI. Program counter\nII. Stack\nIII. Address space\nIV. Registers",
+          "options": {
+            "A": "I and II only",
+            "B": "III only",
+            "C": "IV only",
+            "D": "III and IV only"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Operating Systems",
+          "topic": "Threads"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "In a file allocation system, which of the following allocation scheme(s) can be used if no external fragmentation is allowed?\n\nI. Contiguous\nII. Linked\nIII. Indexed",
+          "options": {
+            "A": "I and III only",
+            "B": "II only",
+            "C": "III only",
+            "D": "II and III only"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Operating Systems",
+          "topic": "File allocation"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following statements about the routing protocols, Routing Information Protocol (RIP) and Open Shortest Path First (OSPF) in an IPv4 network.\n\nI: RIP uses distance vector routing\nII: RIP packets are sent using UDP\nIII: OSPF packets are sent using TCP\nIV: OSPF operation is based on link-state routing\n\nWhich of the statements above are CORRECT?",
+          "options": {
+            "A": "I and IV only",
+            "B": "I, II and III only",
+            "C": "I, II and IV only",
+            "D": "II, III and IV only"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Computer Networks",
+          "topic": "Routing protocols"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "If $f(x) = R \\sin\\left(\\frac{\\pi x}{2}\\right) + S$, $f'\\left(\\frac{1}{2}\\right) = \\sqrt{2}$ and $\\int_0^1 f(x)dx = \\frac{2R}{\\pi}$, then the constants $R$ and $S$ are, respectively",
+          "options": {
+            "A": "$\\frac{2}{\\pi}$ and $\\frac{16}{\\pi}$",
+            "B": "$\\frac{2}{\\pi}$ and 0",
+            "C": "$\\frac{4}{\\pi}$ and 0",
+            "D": "$\\frac{4}{\\pi}$ and $\\frac{16}{\\pi}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Calculus"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $p$, $q$, $r$ denote the statements “It is raining”, “It is cold”, and “It is pleasant”, respectively. Then the statement “It is not raining and it is pleasant, and it is not pleasant only if it is raining and it is cold” is represented by",
+          "options": {
+            "A": "$(\\neg p \\wedge r) \\wedge (\\neg r \\rightarrow (p \\wedge q))$",
+            "B": "$(\\neg p \\wedge r) \\wedge ((p \\wedge q) \\rightarrow \\neg r)$",
+            "C": "$(\\neg p \\wedge r) \\vee ((p \\wedge q) \\rightarrow \\neg r)$",
+            "D": "$(\\neg p \\wedge r) \\vee (r \\rightarrow (p \\wedge q))$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Discrete Mathematics",
+          "topic": "Propositional logic"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "Given the following binary number in 32-bit (single precision) IEEE-754 format:\n\n$$00111110011011010000000000000000$$\n\nThe decimal value closest to this floating-point number is",
+          "options": {
+            "A": "$1.45 \\times 10^{1}$",
+            "B": "$1.45 \\times 10^{-1}$",
+            "C": "$2.27 \\times 10^{-1}$",
+            "D": "$2.27 \\times 10^{1}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Logic",
+          "topic": "Floating-point representation"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "A circular queue has been implemented using a singly linked list where each node consists of a value and a single pointer pointing to the next node. We maintain exactly two external pointers FRONT and REAR pointing to the front node and the rear node of the queue, respectively. Which of the following statements is/are CORRECT for such a circular queue, so that insertion and deletion operations can be performed in $O(1)$ time?\n\nI. Next pointer of front node points to the rear node.\nII. Next pointer of rear node points to the front node.",
+          "options": {
+            "A": "I only",
+            "B": "II only",
+            "C": "Both I and II",
+            "D": "Neither I nor II"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Programming and Data Structures",
+          "topic": "Circular queue"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following function implemented in C:\n\n```\nvoid printxy(int x, int y) {\n    int *ptr;\n    x = 0;\n    ptr = &x;\n    y = *ptr;\n    *ptr = 1;\n    printf(\"%d,%d\",x,y);\n}\n```\n\nThe output of invoking printxy(1,1) is",
+          "options": {
+            "A": "0,0",
+            "B": "0,1",
+            "C": "1,0",
+            "D": "1,1"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Programming and Data Structures",
+          "topic": "Pointers"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "The Breadth First Search (BFS) algorithm has been implemented using the queue data structure. Which one of the following is a possible order of visiting the nodes in the graph below?",
+          "image": "q15.png",
+          "options": {
+            "A": "MNOPQR",
+            "B": "NQMPOR",
+            "C": "QMNROP",
+            "D": "POQNMR"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Algorithms",
+          "topic": "Breadth first search"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "Identify the language generated by the following grammar, where $S$ is the start variable.\n\n$S \\rightarrow XY$\n$X \\rightarrow aX \\mid a$\n$Y \\rightarrow aYb \\mid \\epsilon$",
+          "options": {
+            "A": "$\\{a^m b^n \\mid m \\geq n,\\ n > 0\\}$",
+            "B": "$\\{a^m b^n \\mid m \\geq n,\\ n \\geq 0\\}$",
+            "C": "$\\{a^m b^n \\mid m > n,\\ n \\geq 0\\}$",
+            "D": "$\\{a^m b^n \\mid m > n,\\ n > 0\\}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Computation",
+          "topic": "Context-free grammars"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "An ER model of a database consists of entity types A and B. These are connected by a relationship R which does not have its own attribute. Under which one of the following conditions, can the relational table for R be merged with that of A?",
+          "options": {
+            "A": "Relationship R is one-to-many and the participation of A in R is total.",
+            "B": "Relationship R is one-to-many and the participation of A in R is partial.",
+            "C": "Relationship R is many-to-one and the participation of A in R is total.",
+            "D": "Relationship R is many-to-one and the participation of A in R is partial."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Databases",
+          "topic": "ER model"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider socket API on a Linux machine that supports connected UDP sockets. A connected UDP socket is a UDP socket on which connect function has already been called. Which of the following statements is/are CORRECT?\n\nI. A connected UDP socket can be used to communicate with multiple peers simultaneously.\nII. A process can successfully call connect function again for an already connected UDP socket.",
+          "options": {
+            "A": "I only",
+            "B": "II only",
+            "C": "Both I and II",
+            "D": "Neither I nor II"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Computer Networks",
+          "topic": "Socket programming"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "Consider the following tables T1 and T2.\n\nT1\n$$\\begin{array}{|c|c|}\\hline \\text{P} & \\text{Q} \\\\ \\hline 2 & 2 \\\\ \\hline 3 & 8 \\\\ \\hline 7 & 3 \\\\ \\hline 5 & 8 \\\\ \\hline 6 & 9 \\\\ \\hline 8 & 5 \\\\ \\hline 9 & 8 \\\\ \\hline \\end{array}$$\n\nT2\n$$\\begin{array}{|c|c|}\\hline \\text{R} & \\text{S} \\\\ \\hline 2 & 2 \\\\ \\hline 8 & 3 \\\\ \\hline 3 & 2 \\\\ \\hline 9 & 7 \\\\ \\hline 5 & 7 \\\\ \\hline 7 & 2 \\\\ \\hline \\end{array}$$\n\nIn table T1, P is the primary key and Q is the foreign key referencing R in table T2 with on-delete cascade and on-update cascade. In table T2, R is the primary key and S is the foreign key referencing P in table T1 with on-delete set NULL and on-update cascade. In order to delete record $\\langle 3,8 \\rangle$ from table T1, the number of additional records that need to be deleted from table T1 is ______.",
+          "answer": "0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Databases",
+          "topic": "Referential integrity"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "The maximum number of IPv4 router addresses that can be listed in the record route (RR) option field of an IPv4 header is ______.",
+          "answer": "9",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Computer Networks",
+          "topic": "IPv4 header"
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "Consider the set $X = \\{a,b,c,d,e\\}$ under the partial ordering\n\n$$R = \\{(a,a),(a,b),(a,c),(a,d),(a,e),(b,b),(b,c),(b,e),(c,c),(c,e),(d,d),(d,e),(e,e)\\}.$$\n\nThe Hasse diagram of the partial order $(X, R)$ is shown below.\n\nThe minimum number of ordered pairs that need to be added to $R$ to make $(X, R)$ a lattice is ______.",
+          "image": "q21.png",
+          "answer": "-0.01,0.01",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Discrete Mathematics",
+          "topic": "Lattices"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "Let $P = \\begin{bmatrix} 1 & 1 & -1 \\\\ 2 & -3 & 4 \\\\ 3 & -2 & 3 \\end{bmatrix}$ and $Q = \\begin{bmatrix} -1 & -2 & -1 \\\\ 6 & 12 & 6 \\\\ 5 & 10 & 5 \\end{bmatrix}$ be two matrices.\n\nThen the rank of $P + Q$ is ______.",
+          "answer": "2",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrix rank"
+        },
+        {
+          "number": 23,
+          "type": "NUMERIC",
+          "text": "$G$ is an undirected graph with $n$ vertices and 25 edges such that each vertex of $G$ has degree at least 3. Then the maximum possible value of $n$ is ______.",
+          "answer": "16",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Discrete Mathematics",
+          "topic": "Graph theory"
+        },
+        {
+          "number": 24,
+          "type": "NUMERIC",
+          "text": "Consider a quadratic equation $x^2 - 13x + 36 = 0$ with coefficients in a base $b$. The solutions of this equation in the same base $b$ are $x = 5$ and $x = 6$. Then $b =$ ______.",
+          "answer": "8",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Digital Logic",
+          "topic": "Number systems"
+        },
+        {
+          "number": 25,
+          "type": "NUMERIC",
+          "text": "The minimum possible number of states of a deterministic finite automaton that accepts the regular language $L = \\{w_1 a w_2 \\mid w_1, w_2 \\in \\{a, b\\}^*, |w_1| = 2, |w_2| \\geq 3\\}$ is ______.",
+          "answer": "8",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Theory of Computation",
+          "topic": "Finite automata"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "P and Q are considering to apply for a job. The probability that P applies for the job is $\\frac{1}{4}$, the probability that P applies for the job given that Q applies for the job is $\\frac{1}{2}$, and the probability that Q applies for the job given that P applies for the job is $\\frac{1}{3}$. Then the probability that P does not apply for the job given that Q does not apply for the job is",
+          "options": {
+            "A": "$\\frac{4}{5}$",
+            "B": "$\\frac{5}{6}$",
+            "C": "$\\frac{7}{8}$",
+            "D": "$\\frac{11}{12}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Engineering Mathematics",
+          "topic": "Conditional probability"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "If $w, x, y, z$ are Boolean variables, then which one of the following is INCORRECT?",
+          "options": {
+            "A": "$wx + w(x + y) + x(x + y) = x + wy$",
+            "B": "$\\overline{w\\bar{x}(y + \\bar{z})} + \\bar{w}x = \\bar{w} + x + \\bar{y}z$",
+            "C": "$(w\\bar{x}(y + x\\bar{z}) + \\bar{w}\\bar{x})y = x\\bar{y}$",
+            "D": "$(w + y)(wxy + wyz) = wxy + wyz$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Digital Logic",
+          "topic": "Boolean algebra"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "Given $f(w,x,y,z) = \\sum_m(0,1,2,3,7,8,10) + \\sum_d(5,6,11,15)$, where $d$ represents the don’t-care condition in Karnaugh maps. Which of the following is a minimum product-of-sums (POS) form of $f(w,x,y,z)$?",
+          "options": {
+            "A": "$f = (\\bar{w} + \\bar{z})(\\bar{x} + z)$",
+            "B": "$f = (\\bar{w} + z)(x + z)$",
+            "C": "$f = (w + z)(\\bar{x} + z)$",
+            "D": "$f = (w + \\bar{z})(\\bar{x} + z)$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Digital Logic",
+          "topic": "Karnaugh maps"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "In a two-level cache system, the access times of $L_1$ and $L_2$ caches are 1 and 8 clock cycles, respectively. The miss penalty from the $L_2$ cache to main memory is 18 clock cycles. The miss rate of $L_1$ cache is twice that of $L_2$. The average memory access time (AMAT) of this cache system is 2 cycles. The miss rates of $L_1$ and $L_2$ respectively are:",
+          "options": {
+            "A": "0.111 and 0.056",
+            "B": "0.056 and 0.111",
+            "C": "0.0892 and 0.1784",
+            "D": "0.1784 and 0.0892"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Cache memory"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the recurrence function\n\n$$T(n) = \\begin{cases} 2T(\\sqrt{n}) + 1, & n > 2 \\\\ 2, & 0 < n \\leq 2 \\end{cases}$$\n\nThen $T(n)$ in terms of $\\Theta$ notation is",
+          "options": {
+            "A": "$\\Theta(\\log \\log n)$",
+            "B": "$\\Theta(\\log n)$",
+            "C": "$\\Theta(\\sqrt{n})$",
+            "D": "$\\Theta(n)$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Algorithms",
+          "topic": "Recurrences"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "For any discrete random variable $X$, with probability mass function $P(X = j) = p_j, p_j \\geq 0, j \\in \\{0, \\ldots, N\\}$, and $\\sum_{j=0}^{N} p_j = 1$, define the polynomial function $g_X(z) = \\sum_{j=0}^{N} p_j z^j$. For a certain discrete random variable $Y$, there exists a scalar $\\beta \\in [0,1]$ such that $g_Y(z) = (1 - \\beta + \\beta z)^N$. The expectation of $Y$ is",
+          "options": {
+            "A": "$N\\beta(1 - \\beta)$",
+            "B": "$N\\beta$",
+            "C": "$N(1 - \\beta)$",
+            "D": "Not expressible in terms of $N$ and $\\beta$ alone"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Engineering Mathematics",
+          "topic": "Random variables"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following expression grammar G :\n\n```\nE -> E - T | T\nT -> T + F | F\nF -> (E) | id\n```\n\nWhich of the following grammars is not left recursive, but is equivalent to G?",
+          "options": {
+            "A": "```\nE -> E - T | T\nT -> T + F | F\nF -> (E) | id\n```",
+            "B": "```\nE -> TE'\nE' -> -TE' | ϵ\nT -> T + F | F\nF -> (E) | id\n```",
+            "C": "```\nE -> TX\nX -> -TX | ϵ\nT -> FY\nY -> +FY | ϵ\nF -> (E) | id\n```",
+            "D": "```\nE -> TX | (TX)\nX -> -TX | +TX | ϵ\nT -> id\n```"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Compiler Design",
+          "topic": "Left recursion"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "A system shares 9 tape drives. The current allocation and maximum requirement of tape drives for three processes are shown below:\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Process} & \\text{Current Allocation} & \\text{Maximum Requirement} \\\\ \\hline \\text{P1} & 3 & 7 \\\\ \\hline \\text{P2} & 1 & 6 \\\\ \\hline \\text{P3} & 3 & 5 \\\\ \\hline \\end{array}$$\n\nWhich of the following best describes current state of the system?",
+          "options": {
+            "A": "Safe, Deadlocked",
+            "B": "Safe, Not Deadlocked",
+            "C": "Not Safe, Deadlocked",
+            "D": "Not Safe, Not Deadlocked"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Operating Systems",
+          "topic": "Deadlock"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a binary code that consists of only four valid codewords as given below:\n\n$$00000, 01011, 10101, 11110$$\n\nLet the minimum Hamming distance of the code be $p$ and the maximum number of erroneous bits that can be corrected by the code be $q$. Then the values of $p$ and $q$ are",
+          "options": {
+            "A": "$p=3$ and $q=1$",
+            "B": "$p=3$ and $q=2$",
+            "C": "$p=4$ and $q=1$",
+            "D": "$p=4$ and $q=2$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Computer Networks",
+          "topic": "Error correction"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider two hosts $X$ and $Y$, connected by a single direct link of rate $10^6$ bits/sec. The distance between the two hosts is 10,000 km and the propagation speed along the link is $2 \\times 10^8$ m/sec. Host $X$ sends a file of 50,000 bytes as one large message to host $Y$ continuously. Let the transmission and propagation delays be $p$ milliseconds and $q$ milliseconds, respectively. Then the values of $p$ and $q$ are",
+          "options": {
+            "A": "$p=50$ and $q=100$",
+            "B": "$p=50$ and $q=400$",
+            "C": "$p=100$ and $q=50$",
+            "D": "$p=400$ and $q=50$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Computer Networks",
+          "topic": "Transmission and propagation delay"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "The pre-order traversal of a binary search tree is given by 12, 8, 6, 2, 7, 9, 10, 16, 15, 19, 17, 20. Then the post-order traversal of this tree is:",
+          "options": {
+            "A": "2, 6, 7, 8, 9, 10, 12, 15, 16, 17, 19, 20",
+            "B": "2, 7, 6, 10, 9, 8, 15, 17, 20, 19, 16, 12",
+            "C": "7, 2, 6, 8, 9, 10, 20, 17, 19, 15, 16, 12",
+            "D": "7, 6, 2, 10, 9, 8, 15, 16, 17, 20, 19, 12"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Programming and Data Structures",
+          "topic": "Binary search trees"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the C program fragment below which is meant to divide x by y using repeated subtractions. The variables x, y, q and r are all unsigned int.\n\n```\nwhile (r >= y) {\n  r = r - y;\n  q = q + 1;\n}\n```\n\nWhich of the following conditions on the variables x, y, q and r before the execution of the fragment will ensure that the loop terminates in a state satisfying the condition x == (y*q + r)?",
+          "options": {
+            "A": "(q == r) && (r == 0)",
+            "B": "(x > 0) && (r == x) && (y > 0)",
+            "C": "(q == 0) && (r == x) && (y > 0)",
+            "D": "(q == 0) && (y > 0)"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Programming and Data Structures",
+          "topic": "Loop invariants"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following C function.\n\n```\nint fun(int n) {\n    int i, j;\n    for(i = 1; i <= n; i++) {\n        for(j = 1; j < n; j += i) {\n            printf(\" %d %d\",i,j);\n        }\n    }\n}\n```\n\nTime complexity of fun in terms of $\\Theta$ notation is",
+          "options": {
+            "A": "$\\Theta(n\\sqrt{n})$",
+            "B": "$\\Theta(n^2)$",
+            "C": "$\\Theta(n \\log n)$",
+            "D": "$\\Theta(n^2 \\log n)$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Algorithms",
+          "topic": "Time complexity"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $\\delta$ denote the transition function and $\\hat{\\delta}$ denote the extended transition function of the $\\epsilon$-NFA whose transition table is given below:\n\n$$\\begin{array}{|c|c|c|c|}\\hline \\delta & \\epsilon & a & b \\\\ \\hline \\rightarrow q_0 & \\{q_2\\} & \\{q_1\\} & \\{q_0\\} \\\\ \\hline q_1 & \\{q_2\\} & \\{q_2\\} & \\{q_3\\} \\\\ \\hline q_2 & \\{q_0\\} & \\emptyset & \\emptyset \\\\ \\hline q_3 & \\emptyset & \\emptyset & \\{q_2\\} \\\\ \\hline \\end{array}$$\n\nThen $\\hat{\\delta}(q_2, aba)$ is",
+          "options": {
+            "A": "$\\emptyset$",
+            "B": "$\\{q_0, q_1, q_3\\}$",
+            "C": "$\\{q_0, q_1, q_2\\}$",
+            "D": "$\\{q_0, q_2, q_3\\}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Theory of Computation",
+          "topic": "Finite automata"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following languages.\n\n$L_1 = \\{a^p \\mid p \\text{ is a prime number}\\}$\n$L_2 = \\{a^n b^m c^{2m} \\mid n \\geq 0, m \\geq 0\\}$\n$L_3 = \\{a^n b^n c^{2n} \\mid n \\geq 0\\}$\n$L_4 = \\{a^n b^n \\mid n \\geq 1\\}$\n\nWhich of the following are CORRECT?\n\nI. $L_1$ is context-free but not regular.\nII. $L_2$ is not context-free.\nIII. $L_3$ is not context-free but recursive.\nIV. $L_4$ is deterministic context-free.",
+          "options": {
+            "A": "I, II and IV only",
+            "B": "II and III only",
+            "C": "I and IV only",
+            "D": "III and IV only"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Theory of Computation",
+          "topic": "Context-free languages"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $L(R)$ be the language represented by regular expression $R$. Let $L(G)$ be the language generated by a context free grammar $G$. Let $L(M)$ be the language accepted by a Turing machine $M$. Which of the following decision problems are undecidable?\n\nI. Given a regular expression $R$ and a string $w$, is $w \\in L(R)$?\nII. Given a context-free grammar $G$, is $L(G) = \\emptyset$?\nIII. Given a context-free grammar $G$, is $L(G) = \\Sigma^*$ for some alphabet $\\Sigma$?\nIV. Given a Turing machine $M$ and a string $w$, is $w \\in L(M)$?",
+          "options": {
+            "A": "I and IV only",
+            "B": "II and III only",
+            "C": "II, III and IV only",
+            "D": "III and IV only"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Theory of Computation",
+          "topic": "Decidability"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "The next state table of a 2-bit saturating up-counter is given below.\n\n$$\\begin{array}{cc|cc} Q_1 & Q_0 & Q_1^+ & Q_0^+ \\\\ \\hline 0 & 0 & 0 & 1 \\\\ 0 & 1 & 1 & 0 \\\\ 1 & 0 & 1 & 1 \\\\ 1 & 1 & 1 & 1 \\end{array}$$\n\nThe counter is built as a synchronous sequential circuit using T flip-flops. The expressions for $T_1$ and $T_0$ are",
+          "options": {
+            "A": "$T_1 = Q_1 Q_0, \\quad T_0 = \\bar{Q}_1 \\bar{Q}_0$",
+            "B": "$T_1 = \\bar{Q}_1 Q_0, \\quad T_0 = \\bar{Q}_1 + \\bar{Q}_0$",
+            "C": "$T_1 = Q_1 + Q_0, \\quad T_0 = \\bar{Q}_1 + \\bar{Q}_0$",
+            "D": "$T_1 = \\bar{Q}_1 Q_0, \\quad T_0 = Q_1 + Q_0$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Digital Logic",
+          "topic": "Counters"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "Consider the following snippet of a C program. Assume that swap(&x, &y) exchanges the contents of x and y.\n\n```\nint main() {\n    int array[] = {3, 5, 1, 4, 6, 2};\n    int done = 0;\n    int i;\n\n    while (done == 0) {\n        done = 1;\n        for (i=0; i<=4; i++) {\n            if (array[i] < array[i+1]) {\n                swap(&array[i], &array[i+1]);\n                done = 0;\n            }\n        }\n        for (i=5; i>=1; i--) {\n            if (array[i] > array[i-1]) {\n                swap(&array[i], &array[i-1]);\n                done = 0;\n            }\n        }\n\n    }\n    printf(\"%d\",array[3]);\n}\n```\n\nThe output of the program is ______.",
+          "answer": "3",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Programming and Data Structures",
+          "topic": "Arrays and loops"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "Two transactions $T_1$ and $T_2$ are given as\n\n$T_1: r_1(X)w_1(X)r_1(Y)w_1(Y)$\n$T_2: r_2(Y)w_2(Y)r_2(Z)w_2(Z)$\n\nwhere $r_i(V)$ denotes a read operation by transaction $T_i$ on a variable $V$ and $w_i(V)$ denotes a write operation by transaction $T_i$ on a variable $V$. The total number of conflict serializable schedules that can be formed by $T_1$ and $T_2$ is ______.",
+          "answer": "54",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Databases",
+          "topic": "Conflict serializability"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "The read access times and the hit ratios for different caches in a memory hierarchy are as given below.\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Cache} & \\text{Read access time} & \\text{Hit ratio} \\\\ & \\text{(in nanoseconds)} & \\\\ \\hline \\text{I-cache} & 2 & 0.8 \\\\ \\hline \\text{D-cache} & 2 & 0.9 \\\\ \\hline \\text{L2-cache} & 8 & 0.9 \\\\ \\hline \\end{array}$$\n\nThe read access time of main memory is 90 nanoseconds. Assume that the caches use the referred-word-first read policy and the write back policy. Assume that all the caches are direct mapped caches. Assume that the dirty bit is always 0 for all the blocks in the caches. In execution of a program, 60% of memory reads are for instruction fetch and 40% are for memory operand fetch. The average read access time in nanoseconds (up to 2 decimal places) is ______.",
+          "answer": "4.72",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Cache memory"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "Consider the following database table named top_scorer.\n\ntop_scorer\n$$\\begin{array}{|c|c|c|}\\hline \\text{player} & \\text{country} & \\text{goals} \\\\ \\hline \\text{Klose} & \\text{Germany} & 16 \\\\ \\hline \\text{Ronaldo} & \\text{Brazil} & 15 \\\\ \\hline \\text{G Müller} & \\text{Germany} & 14 \\\\ \\hline \\text{Fontaine} & \\text{France} & 13 \\\\ \\hline \\text{Pelé} & \\text{Brazil} & 12 \\\\ \\hline \\text{Klinsmann} & \\text{Germany} & 11 \\\\ \\hline \\text{Kocsis} & \\text{Hungary} & 11 \\\\ \\hline \\text{Batistuta} & \\text{Argentina} & 10 \\\\ \\hline \\text{Cubillas} & \\text{Peru} & 10 \\\\ \\hline \\text{Lato} & \\text{Poland} & 10 \\\\ \\hline \\text{Lineker} & \\text{England} & 10 \\\\ \\hline \\text{T Müller} & \\text{Germany} & 10 \\\\ \\hline \\text{Rahn} & \\text{Germany} & 10 \\\\ \\hline \\end{array}$$\n\nConsider the following SQL query:\n\n```\nSELECT ta.player FROM top_scorer AS ta\nWHERE ta.goals >ALL (SELECT tb.goals\n            FROM top_scorer AS tb\n            WHERE tb.country = 'Spain')\nAND ta.goals >ANY (SELECT tc.goals\n            FROM top_scorer AS tc\n            WHERE tc.country = 'Germany')\n```\n\nThe number of tuples returned by the above SQL query is ______.",
+          "answer": "7",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Databases",
+          "topic": "SQL"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "If the ordinary generating function of a sequence $\\{a_n\\}_{n=0}^{\\infty}$ is $\\frac{1+z}{(1-z)^3}$, then $a_3 - a_0$ is equal to ______.",
+          "answer": "15",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Discrete Mathematics",
+          "topic": "Generating functions"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "If a random variable $X$ has a Poisson distribution with mean 5, then the expectation $E[(X + 2)^2]$ equals ______.",
+          "answer": "54",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Poisson distribution"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "In a B+ tree, if the search-key value is 8 bytes long, the block size is 512 bytes and the block pointer size is 2 bytes, then the maximum order of the B+ tree is ______.",
+          "answer": "52",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Databases",
+          "topic": "B+ trees"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "A message is made up entirely of characters from the set $X = \\{P, Q, R, S, T\\}$. The table of probabilities for each of the characters is shown below:\n\n$$\\begin{array}{|c|c|}\\hline \\text{Character} & \\text{Probability} \\\\ \\hline P & 0.22 \\\\ \\hline Q & 0.34 \\\\ \\hline R & 0.17 \\\\ \\hline S & 0.19 \\\\ \\hline T & 0.08 \\\\ \\hline \\text{Total} & 1.00 \\\\ \\hline \\end{array}$$\n\nIf a message of 100 characters over $X$ is encoded using Huffman coding, then the expected length of the encoded message in bits is ______.",
+          "answer": "225",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Algorithms",
+          "topic": "Huffman coding"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "Consider the set of processes with arrival time (in milliseconds), CPU burst time (in milliseconds), and priority (0 is the highest priority) shown below. None of the processes have I/O burst time.\n\n$$\\begin{array}{|c|c|c|c|}\\hline \\text{Process} & \\text{Arrival Time} & \\text{Burst Time} & \\text{Priority} \\\\ \\hline P_1 & 0 & 11 & 2 \\\\ \\hline P_2 & 5 & 28 & 0 \\\\ \\hline P_3 & 12 & 2 & 3 \\\\ \\hline P_4 & 2 & 10 & 1 \\\\ \\hline P_5 & 9 & 16 & 4 \\\\ \\hline \\end{array}$$\n\nThe average waiting time (in milliseconds) of all the processes using preemptive priority scheduling algorithm is ______.",
+          "answer": "29",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Operating Systems",
+          "topic": "CPU scheduling"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "If the characteristic polynomial of a $3 \\times 3$ matrix $M$ over $\\mathbb{R}$ (the set of real numbers) is $\\lambda^3 - 4\\lambda^2 + a\\lambda + 30$, $a \\in \\mathbb{R}$, and one eigenvalue of $M$ is 2, then the largest among the absolute values of the eigenvalues of $M$ is ______.",
+          "answer": "5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "Consider a machine with a byte addressable main memory of $2^{32}$ bytes divided into blocks of size 32 bytes. Assume that a direct mapped cache having 512 cache lines is used with this machine. The size of the tag field in bits is ______.",
+          "answer": "18",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Cache memory"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "Consider the following C Program.\n\n```\n#include<stdio.h>\nint main() {\n    int m = 10;\n    int n, n1;\n    n = ++m;\n    n1 = m++;\n    n--;\n    --n1;\n    n -= n1;\n    printf(\"%d\", n);\n    return 0;\n}\n```\n\nThe output of the program is ______.",
+          "answer": "0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Programming and Data Structures",
+          "topic": "C operators"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "Consider the following C Program.\n\n```\n#include<stdio.h>\n#include<string.h>\nint main() {\n    char* c = \"GATECSIT2017\";\n    char* p = c;\n    printf(\"%d\", (int)strlen(c+2[p]-6[p]-1));\n    return 0;\n}\n```\n\nThe output of the program is ______.",
+          "answer": "2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Programming and Data Structures",
+          "topic": "Strings and pointers"
+        }
+      ]
+    },
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 56,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the option with words that are not synonyms.",
+          "options": {
+            "A": "aversion, dislike",
+            "B": "luminous, radiant",
+            "C": "plunder, loot",
+            "D": "yielding, resistant"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Synonyms"
+        },
+        {
+          "number": 57,
+          "type": "SINGLE_CORRECT",
+          "text": "Saturn is ______ to be seen on a clear night with the naked eye.",
+          "options": {
+            "A": "enough bright",
+            "B": "bright enough",
+            "C": "as enough bright",
+            "D": "bright as enough"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Grammar"
+        },
+        {
+          "number": 58,
+          "type": "SINGLE_CORRECT",
+          "text": "There are five buildings called V, W, X, Y and Z in a row (not necessarily in that order). V is to the West of W. Z is to the East of X and the West of V. W is to the West of Y. Which is the building in the middle?",
+          "options": {
+            "A": "V",
+            "B": "W",
+            "C": "X",
+            "D": "Y"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Arrangement"
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "A test has twenty questions worth 100 marks in total. There are two types of questions. Multiple choice questions are worth 3 marks each and essay questions are worth 11 marks each. How many multiple choice questions does the exam have?",
+          "options": {
+            "A": "12",
+            "B": "15",
+            "C": "18",
+            "D": "19"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Linear equations"
+        },
+        {
+          "number": 60,
+          "type": "SINGLE_CORRECT",
+          "text": "There are 3 red socks, 4 green socks and 3 blue socks. You choose 2 socks. The probability that they are of the same colour is",
+          "options": {
+            "A": "1/5",
+            "B": "7/30",
+            "C": "1/4",
+            "D": "4/15"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        },
+        {
+          "number": 61,
+          "type": "SINGLE_CORRECT",
+          "text": "“We lived in a culture that denied any merit to literary works, considering them important only when they were handmaidens to something seemingly more urgent – namely ideology. This was a country where all gestures, even the most private, were interpreted in political terms.”\n\nThe author’s belief that ideology is not as important as literature is revealed by the word:",
+          "options": {
+            "A": "‘culture’",
+            "B": "‘seemingly’",
+            "C": "‘urgent’",
+            "D": "‘political’"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Reading comprehension"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "There are three boxes. One contains apples, another contains oranges and the last one contains both apples and oranges. All three are known to be incorrectly labelled. If you are permitted to open just one box and then pull out and inspect only one fruit, which box would you open to determine the contents of all three boxes?",
+          "options": {
+            "A": "The box labelled ‘Apples’",
+            "B": "The box labelled ‘Apples and Oranges’",
+            "C": "The box labelled ‘Oranges’",
+            "D": "Cannot be determined"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Logical reasoning"
+        },
+        {
+          "number": 63,
+          "type": "SINGLE_CORRECT",
+          "text": "X is a 30 digit number starting with the digit 4 followed by the digit 7. Then the number $X^3$ will have",
+          "options": {
+            "A": "90 digits",
+            "B": "91 digits",
+            "C": "92 digits",
+            "D": "93 digits"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Number of digits"
+        },
+        {
+          "number": 64,
+          "type": "SINGLE_CORRECT",
+          "text": "The number of roots of $e^x + 0.5x^2 - 2 = 0$ in the range $[-5, 5]$ is",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "2",
+            "D": "3"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Roots of equations"
+        },
+        {
+          "number": 65,
+          "type": "SINGLE_CORRECT",
+          "text": "An air pressure contour line joins locations in a region having the same atmospheric pressure. The following is an air pressure contour plot of a geographical region. Contour lines are shown at 0.05 bar intervals in this plot.\n\nIf the possibility of a thunderstorm is given by how fast air pressure rises or drops over a region, which of the following regions is most likely to have a thunderstorm?",
+          "image": "ga-q65.png",
+          "options": {
+            "A": "P",
+            "B": "Q",
+            "C": "R",
+            "D": "S"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Contour plots"
+        }
+      ]
+    }
+  ]
+}

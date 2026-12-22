@@ -16,7 +16,8 @@ import type { Space } from '@/ui/space/shared';
 /** One part of an institution, opened from a tile on its front page. Params: id, part (Classes, Exams, Library, Homework, Attendance, Fees, Notices, Calendar or People); classId narrows Library and Homework to one class. */
 export default function SpaceSectionScreen() {
   const { id, part, classId } = useLocalSearchParams<{ id?: string; part?: string; classId?: string }>();
-  const { data, error, reload } = useLoad<Space>(id ? `/learning/space/${id}` : null);
+  const { data: found, error, viewing, reload } = useLoad<Space>(id ? `/learning/space/${id}` : null);
+  const data = found && { ...found, viewing };
   return (
     <Screen size="page">
       <Header title={part ?? 'Institution'} subtitle={data?.name} />

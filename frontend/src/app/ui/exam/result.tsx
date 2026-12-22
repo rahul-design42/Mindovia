@@ -21,6 +21,8 @@ type Result = {
   /** Among everyone who took it. Null until it is over and marked. */
   standing: { rank: number; of: number; percentile: number; average: number; highest: number } | null;
   pending: number;
+  /** In a past paper: questions without an official answer. */
+  unkeyed?: number;
   seconds: number;
   bySection: { title: string; right: number; total: number; score: number; max: number }[];
   number: number;
@@ -57,13 +59,19 @@ export default function ResultScreen() {
           <>
             <Card bg={c.yellow} pad={18} lift={5} gap={6}>
               <Tag title={`ATTEMPT ${data.number}${data.best ? ' · YOUR BEST' : ''}`} rotate={-2} spaced style={{ alignSelf: 'flex-start' }} />
-              <T size={48} lh={56} w={800} heading>
-                {mark(data.score)}
-                <T size={20} lh={56} w={800}>{`  of ${mark(data.max)}`}</T>
-              </T>
+              {data.max ? (
+                <T size={48} lh={56} w={800} heading>
+                  {mark(data.score)}
+                  <T size={20} lh={56} w={800}>{`  of ${mark(data.max)}`}</T>
+                </T>
+              ) : (
+                <T size={24} lh={32} w={800} heading>
+                  No official answers, so no score
+                </T>
+              )}
               <T size={15} lh={20} w={600}>
                 {[
-                  data.previous === null
+                  data.previous === null || !data.max
                     ? ''
                     : change === 0
                       ? `Same as attempt ${data.number - 1}`
@@ -74,6 +82,7 @@ export default function ResultScreen() {
                   .join(' · ')}
               </T>
             </Card>
+            {data.max ? (
             <Row gap={12}>
               {(
                 [
@@ -93,6 +102,8 @@ export default function ResultScreen() {
                 </Card>
               ))}
             </Row>
+            ) : null}
+            {data.unkeyed && data.max ? <Note icon="info" text={`${plural(data.unkeyed, 'question')} without an official answer left out.`} /> : null}
             {data.standing ? (
               <Card lift={5} gap={10}>
                 <Row gap={12}>
@@ -138,6 +149,7 @@ export default function ResultScreen() {
             {data.answersOpen ? null : (
               <Note icon="clock" text={data.answersAt ? `The right answers open ${when(data.answersAt)}.` : 'The right answers open when everyone has finished.'} />
             )}
+            {data.max ? (
             <Card lift={5} gap={12}>
               <T size={19} lh={24} w={800} heading>
                 By section
@@ -159,6 +171,7 @@ export default function ResultScreen() {
                 </Col>
               ))}
             </Card>
+            ) : null}
           </>
         )}
       </Body>

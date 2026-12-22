@@ -1,3 +1,4 @@
+import { Share, sharedWords } from '../share/share.service';
 import crypto from 'crypto';
 import mongoose from 'mongoose';
 import PlatformSetting from '../../models/PlatformSetting';
@@ -38,7 +39,8 @@ const wordsOf = (m: any): string => {
         // Cannot be read any more.
     }
     const files = m.files?.length ? `[${m.files.map((f: any) => f.name).join(', ')}]` : '';
-    return [said, files].filter(Boolean).join('\n');
+    const shared = m.shared?.itemId ? `[${sharedWords(m.shared)}]` : '';
+    return [said, files, shared].filter(Boolean).join('\n');
 };
 /** The last messages one person sent another in private, those taken back included. */
 const recentFrom = async (senderId: string, to: string) => {
@@ -154,7 +156,7 @@ export const Platform = {
             if (!allowed) throw new ApiError(404, 'Message not found');
             if (String(message.senderId) === userId) throw new ApiError(400, 'You cannot report your own message');
             reportedUserId = message.senderId;
-            snapshot = wordsOf(message);
+            snapshot = [wordsOf(message), await Share.excerpt(message.shared)].filter(Boolean).join('\n');
         } else if (!(await Institution.exists({ _id: targetId }))) throw new ApiError(404, 'Institution not found');
 
         const again = await Report.findOne({ reporterId: userId, kind, targetId, status: 'open' });

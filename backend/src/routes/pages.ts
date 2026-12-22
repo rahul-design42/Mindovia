@@ -49,7 +49,7 @@ const PRIVACY = `
 <li><b>Your study work:</b> exams you make, your answers and results, practice and revision history, homework you hand in, and notes or files you share.</li>
 <li><b>Attendance:</b> if your institution takes it here, whether you were present, absent, late or on leave on each day or in each subject, and who marked it.</li>
 <li><b>Fees:</b> if your institution uses them here, what it asks you to pay, discounts and their reason, and your payments with their date, way and reference number. Money never passes through Mindovia: you pay the institution itself, and we do not see your bank account, card or UPI PIN.</li>
-<li><b>Your messages:</b> chats and group messages. Their text is stored encrypted on our servers. Files you attach are stored with our file host. When a message is edited, deleted for everyone or removed with a request, a copy is kept for 90 days. It is opened only if someone who received the message reports it or the person who sent it.</li>
+<li><b>Your messages:</b> chats and group messages. Their text is stored encrypted on our servers. Files you attach are stored with our file host. When a message is edited, deleted for everyone or removed with a request, a copy is kept for 90 days. It is opened only if someone who received the message reports it or the person who sent it. When you share an exam, homework, a note or a lecture in a chat, everyone in that chat can keep a copy of it. The copy never includes your answers, marks or results.</li>
 <li><b>Your devices:</b> a record of each device that is signed in, so you can see them and sign them out.</li>
 <li><b>Problems:</b> when the app fails, a short technical report (the error, the screen, the app version and the kind of device) so we can fix it.</li>
 <li><b>Reports:</b> if you report a person, a message or an institution, we keep the report with a copy of the message, or of the last private messages that person sent you.</li>
@@ -60,9 +60,9 @@ const PRIVACY = `
 <ul>
 <li>People in your institutions see your name, username and picture. The people who run an institution you join, or ask to join, also see your email address.</li>
 <li>Your teachers see your exam results, homework and attendance in their classes. In an exam you may see your own rank, not the names or marks of others.</li>
-<li>Your fees are seen only by you and by the people your institution has chosen to look after fees.</li>
+<li>Your fees are seen only by you and by the people your institution has chosen to look after fees, and can be looked at by Mindovia’s platform admins.</li>
 <li>People you chat with see your messages, when you are online and when you were last seen. People outside your institutions can only send you a request, and you can turn that off in Chat settings. For students under 18 this is stricter: see Children, below.</li>
-<li>Mindovia’s platform admins can see account details, and the content of a message only when someone reports it.</li>
+<li>To keep Mindovia safe, its platform admins can see account details and everything inside an institution or a teacher’s own space, private ones included: classes, people, exams and results, homework, attendance, fees, notices and files. They cannot change any of it. They see the content of a message only when someone reports it.</li>
 </ul>
 
 <h2>Companies that process it for us</h2>
@@ -79,7 +79,7 @@ const PRIVACY = `
 <ul>
 <li>Change your name, picture and other details in Profile.</li>
 <li>See and sign out your devices in Profile, under Account and security.</li>
-<li>Block a person, or refuse messages from outside your institutions, in Chat settings.</li>
+<li>Block a person, or refuse messages from outside your institutions, in Chat settings. Mindovia’s platform admins can write to any adult and cannot be blocked; you can report them like anyone else.</li>
 <li>Delete your account: see <a href="/delete-account">Delete your account</a>.</li>
 </ul>
 
@@ -146,7 +146,7 @@ const DELETE = `
 <ul>
 <li>Your account waits <b>7 days</b> (30 days for the owner of an institution). If you sign in again during that time you can restore it.</li>
 <li>After that it is erased for good: your name, username, email address, password and picture, your places in institutions and classes, your private exams, your practice history, your attendance, the homework you handed in with its files, your teaching profile, your notifications and your devices.</li>
-<li>The messages and files you sent are taken out of every chat. Copies kept for reports, described in the privacy policy, go within 90 days.</li>
+<li>The messages and files you sent are taken out of every chat. Copies kept for reports, described in the privacy policy, go within 90 days. Exams, homework and notes that others copied from your chats stay with them.</li>
 <li>Your results in an institution’s exams, and what you made for its classes as a teacher, stay with that institution without your name, shown as from a deleted user.</li>
 <li>Fee payments you made stay in the institution’s books, with their amount, date and receipt number but without your name.</li>
 <li>If you own an institution, deleting your account closes it too. The app asks you to confirm this.</li>

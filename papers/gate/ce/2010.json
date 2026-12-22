@@ -1,0 +1,1114 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ce-2010",
+  "exam": "GATE",
+  "branch": "CE",
+  "year": 2010,
+  "set": null,
+  "title": "GATE 2010 Civil Engineering",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "CE2010.pdf",
+    "answerKey": "missing"
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "text": "Ion concentrations obtained for a groundwater sample (having pH = 8.1) are given below\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Ion} & \\text{Ion concentration (mg/L)} & \\text{Atomic Weight} \\\\ \\hline \\text{Ca}^{2+} & 100 & \\text{Ca = 40} \\\\ \\hline \\text{Mg}^{2+} & 6 & \\text{Mg = 24} \\\\ \\hline \\text{Na}^{+} & 15 & \\text{Na = 23} \\\\ \\hline \\text{HCO}_3^{-} & 250 & \\text{H =1, C = 12, O = 16} \\\\ \\hline \\text{SO}_4^{2-} & 45 & \\text{S = 32, O = 16} \\\\ \\hline \\text{Cl}^{-} & 39 & \\text{Cl = 35.5} \\\\ \\hline \\end{array}$$"
+    },
+    {
+      "id": "p2",
+      "text": "The moisture holding capacity of the soil in a 100 hectare farm is 18 cm/m. The field is to be irrigated when 50 percent of the available moisture in the root zone is depleted. The irrigation water is to be supplied by a pump working for 10 hours a day, and water application efficiency is 75 percent. Details of crops planned for cultivation are as follows\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Crop} & \\text{Root zone depth (m)} & \\text{Peak rate of moisture use (mm/day)} \\\\ \\hline \\text{X} & 1.0 & 5.0 \\\\ \\hline \\text{Y} & 0.8 & 4.0 \\\\ \\hline \\end{array}$$"
+    },
+    {
+      "id": "p3",
+      "text": "A doubly reinforced rectangular concrete beam has a width of 300 mm and an effective depth of 500 mm. The beam is reinforced with 2200 mm$^2$ of steel in tension and 628 mm$^2$ of steel in compression. The effective cover for compression steel is 50 mm. Assume that both tension and compression steel yield. The grades of concrete and steel used are M20 and Fe250, respectively. The stress block parameters (rounded off to first two decimal places) for concrete shall be as per IS 456:2000."
+    },
+    {
+      "id": "p4",
+      "text": "The unconfined compressive strength of a saturated clay sample is 54 kPa."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Civil Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "The $\\lim_{x\\to 0}\\frac{\\sin\\left[\\frac{2}{3}x\\right]}{x}$ is",
+          "options": {
+            "A": "$2/3$",
+            "B": "$1$",
+            "C": "$3/2$",
+            "D": "$\\infty$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Limits",
+          "note": "The bar between the 2 and the 3 inside the square brackets does not show in the scan; only the 2 above the 3 is visible. Typed as a fraction."
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Two coins are simultaneously tossed. The probability of two heads simultaneously appearing is",
+          "options": {
+            "A": "$1/8$",
+            "B": "$1/6$",
+            "C": "$1/4$",
+            "D": "$1/2$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "The order and degree of the differential equation\n\n$$\\frac{d^3y}{dx^3}+4\\sqrt{\\left(\\frac{dy}{dx}\\right)^3+y^2}=0$$\n\nare respectively",
+          "options": {
+            "A": "3 and 2",
+            "B": "2 and 3",
+            "C": "3 and 3",
+            "D": "3 and 1"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations",
+          "note": "The exponent of (dy/dx) is partly broken in the scan; read as 3."
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Two people weighing $W$ each are sitting on a plank of length $L$ floating on water at $L/4$ from either end. Neglecting the weight of the plank, the bending moment at the centre of the plank is",
+          "options": {
+            "A": "$\\frac{WL}{8}$",
+            "B": "$\\frac{WL}{16}$",
+            "C": "$\\frac{WL}{32}$",
+            "D": "zero"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Bending Moment"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "For the truss shown in the figure, the force in the member QR is",
+          "image": "q5.png",
+          "options": {
+            "A": "zero",
+            "B": "$P/\\sqrt{2}$",
+            "C": "$P$",
+            "D": "$\\sqrt{2}P$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Trusses"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "The major and minor principal stresses at a point are 3 MPa and $-3$ MPa respectively. The maximum shear stress at the point is",
+          "options": {
+            "A": "zero",
+            "B": "3 MPa",
+            "C": "6 MPa",
+            "D": "9 MPa"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Stress and Strain"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "The number of independent elastic constants for a linear elastic isotropic and homogeneous material is",
+          "options": {
+            "A": "4",
+            "B": "3",
+            "C": "2",
+            "D": "1"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Elastic Constants"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "The effective length of a column of length L fixed against rotation and translation at one end and free at the other end is",
+          "options": {
+            "A": "0.5 L",
+            "B": "0.7 L",
+            "C": "1.414 L",
+            "D": "2L"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Buckling of Columns"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "As per Indian standard code of practice for prestressed concrete (IS:1343-1980) the minimum grades of concrete to be used for post-tensioned and pre-tensioned structural elements are respectively",
+          "options": {
+            "A": "M20 for both",
+            "B": "M40 and M30",
+            "C": "M15 and M20",
+            "D": "M30 and M40"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Prestressed Concrete"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "A solid circular shaft of diameter $d$ and length $L$ is fixed at one end and free at the other end. A torque $T$ is applied at the free end. The shear modulus of the material is $G$. The angle of twist at the free end is",
+          "options": {
+            "A": "$\\frac{16TL}{\\pi d^4G}$",
+            "B": "$\\frac{32TL}{\\pi d^4G}$",
+            "C": "$\\frac{64TL}{\\pi d^4G}$",
+            "D": "$\\frac{128TL}{\\pi d^4G}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Torsion"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "In a compaction test, $G$, $w$, $S$ and $e$ represent the specific gravity, water content, degree of saturation and void ratio of the soil sample, respectively. If $\\gamma_w$ represents the unit weight of water and $\\gamma_d$ represents the dry unit weight of the soil, the equation for zero air voids line is",
+          "options": {
+            "A": "$\\gamma_d=\\frac{G\\gamma_w}{1+Se}$",
+            "B": "$\\gamma_d=\\frac{G\\gamma_w}{1+Gw}$",
+            "C": "$\\gamma_d=\\frac{Gw}{e+\\gamma_wS}$",
+            "D": "$\\gamma_d=\\frac{Gw}{1+Se}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Compaction"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "A fine grained soil has liquid limit of 60 and plastic limit of 20. As per the plasticity chart, according to IS classification, the soil is represented by the letter symbols",
+          "options": {
+            "A": "CL",
+            "B": "CI",
+            "C": "CH",
+            "D": "CL-ML"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Soil Classification"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "Quick sand condition occurs when",
+          "options": {
+            "A": "the void ratio of the soil becomes 1.0",
+            "B": "the upward seepage pressure in soil becomes zero",
+            "C": "the upward seepage pressure in soil becomes equal to the saturated unit weight of the soil",
+            "D": "the upward seepage pressure in soil becomes equal to the submerged unit weight of the soil"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Quick Sand"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "The $e$-log $p$ curve shown in the figure is representative of",
+          "image": "q14.png",
+          "options": {
+            "A": "Normally consolidated clay",
+            "B": "Over consolidated clay",
+            "C": "Under consolidated clay",
+            "D": "Normally consolidated clayey sand"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Consolidation"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "If $\\sigma_h$, $\\sigma_v$, $\\sigma'_h$ and $\\sigma'_v$ represent the total horizontal stress, total vertical stress, effective horizontal stress and effective vertical stress on a soil element, respectively, the coefficient of earth pressure at rest is given by",
+          "options": {
+            "A": "$\\frac{\\sigma_h}{\\sigma_v}$",
+            "B": "$\\frac{\\sigma'_h}{\\sigma'_v}$",
+            "C": "$\\frac{\\sigma_v}{\\sigma_h}$",
+            "D": "$\\frac{\\sigma'_v}{\\sigma'_h}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Earth Pressure",
+          "note": "The marks above the sigmas of the effective stresses are only dots in the scan; typed as primes."
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "A mild-sloped channel is followed by a steep-sloped channel. The profiles of gradually varied flow in the channel are",
+          "options": {
+            "A": "$M_3$, $S_2$",
+            "B": "$M_3$, $S_3$",
+            "C": "$M_2$, $S_1$",
+            "D": "$M_2$, $S_2$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Open Channel Flow",
+          "note": "The small subscripts are partly broken in the scan; read as typed."
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "The flow in a rectangular channel is subcritical. If width of the channel is reduced at a certain section, the water surface under no-choke condition will",
+          "options": {
+            "A": "drop at a downstream section",
+            "B": "rise at a downstream section",
+            "C": "rise at an upstream section",
+            "D": "not undergo any change"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Open Channel Flow"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "The correct match of Group-I with Group-II is\n\nGroup-I\nP. Evapotranspiration\nQ. Infiltration\nR. Synthetic unit hydrograph\nS. Channel Routing\n\nGroup-II\n1. Penman method\n2. Snyder’s method\n3. Muskingum method\n4. Horton’s method",
+          "options": {
+            "A": "P-1, Q-3, R-4, S-2",
+            "B": "P-1, Q-4, R-2, S-3",
+            "C": "P-3, Q-4, R-1, S-2",
+            "D": "P-4, Q-2, R-1, S-3"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Hydrology"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "Group-I gives a list of devices and Group-II gives the list of uses.\n\nGroup-I\nP. Pitot tube\nQ. Manometer\nR. Venturimeter\nS. Anemometer\n\nGroup-II\n1. measuring pressure in a pipe\n2. measuring velocity of flow in a pipe\n3. measuring air and gas velocity\n4. measuring discharge in a pipe\n\nThe correct match of Group-I with Group-II is",
+          "options": {
+            "A": "P-1, Q-2, R-4, S-3",
+            "B": "P-2, Q-1, R-3, S-4",
+            "C": "P-2, Q-1, R-4, S-3",
+            "D": "P-4, Q-1, R-3, S-2"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Flow Measurement"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "A coastal city produces municipal solid waste (MSW) with high moisture content, high organic materials, low calorific value and low inorganic materials. The most effective and sustainable option for MSW management in that city is",
+          "options": {
+            "A": "Composting",
+            "B": "Dumping in sea",
+            "C": "Incineration",
+            "D": "Landfill"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Solid Waste Management"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "According to the Noise Pollution (Regulation and Control) Rules, 2000, of the Ministry of Environment and Forests, India, the day time and night time noise level limits in ambient air for residential areas expressed in dB(A) Leq are",
+          "options": {
+            "A": "50 and 40",
+            "B": "55 and 45",
+            "C": "65 and 55",
+            "D": "75 and 70"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Noise Pollution"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "An air parcel having 40°C temperature moves from ground level to 500 m elevation in dry air following the “adiabatic lapse rate”. The resulting temperature of air parcel at 500 m elevation will be",
+          "options": {
+            "A": "35°C",
+            "B": "38°C",
+            "C": "41°C",
+            "D": "44°C"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Air Pollution"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "Aggregate impact value indicates the following property of aggregates",
+          "options": {
+            "A": "Durability",
+            "B": "Toughness",
+            "C": "Hardness",
+            "D": "Strength"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Tests on Aggregates"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "As per IRC: 67- 2001, a traffic sign indicating the Speed Limit on a road should be of",
+          "options": {
+            "A": "Circular Shape with White Background and Red Border",
+            "B": "Triangular Shape with White Background and Red Border",
+            "C": "Triangular Shape with Red Background and White Border",
+            "D": "Circular Shape with Red Background and White Border"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Signs"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "The local mean time at a place located in longitude 90° 40' E when the standard time is 6 hours and 30 minutes and the standard meridian is 82° 30' E is",
+          "options": {
+            "A": "5 hours, 2 minutes and 40 seconds",
+            "B": "5 hours, 57 minutes and 20 seconds",
+            "C": "6 hours and 30 minutes",
+            "D": "7 hours, 02 minutes and 40 seconds"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geomatics Engineering",
+          "topic": "Field Astronomy"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "The solution to the ordinary differential equation\n\n$$\\frac{d^2y}{dx^2}+\\frac{dy}{dx}-6y=0$$\n\nis",
+          "options": {
+            "A": "$y=c_1e^{3x}+c_2e^{-2x}$",
+            "B": "$y=c_1e^{3x}+c_2e^{2x}$",
+            "C": "$y=c_1e^{-3x}+c_2e^{2x}$",
+            "D": "$y=c_1e^{-3x}+c_2e^{-2x}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations",
+          "note": "The scan is damaged here. The digit 3 in the first exponent of option (A) and the minus sign in the first exponent of option (C) are taken from a web copy of the paper; the other options are read from the scan."
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "The inverse of the matrix $\\begin{bmatrix}3+2i & i\\\\ -i & 3-2i\\end{bmatrix}$ is",
+          "options": {
+            "A": "$\\frac{1}{12}\\begin{bmatrix}3+2i & -i\\\\ i & 3-2i\\end{bmatrix}$",
+            "B": "$\\frac{1}{12}\\begin{bmatrix}3-2i & -i\\\\ i & 3+2i\\end{bmatrix}$",
+            "C": "$\\frac{1}{14}\\begin{bmatrix}3+2i & -i\\\\ i & 3-2i\\end{bmatrix}$",
+            "D": "$\\frac{1}{14}\\begin{bmatrix}3-2i & -i\\\\ i & 3+2i\\end{bmatrix}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrices"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "The table below gives values of a function F(x) obtained for values of x at intervals of 0.25.\n\n$$\\begin{array}{|c|c|c|c|c|c|}\\hline \\text{x} & 0 & 0.25 & 0.5 & 0.75 & 1.0 \\\\ \\hline \\text{F(x)} & 1 & 0.9412 & 0.8 & 0.64 & 0.50 \\\\ \\hline \\end{array}$$\n\nThe value of the integral of the function between the limits 0 to 1 using Simpson’s rule is",
+          "options": {
+            "A": "0.7854",
+            "B": "2.3562",
+            "C": "3.1416",
+            "D": "7.5000"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Methods"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "The partial differential equation that can be formed from $z=ax+by+ab$ has the form (with $p=\\frac{\\partial z}{\\partial x}$ and $q=\\frac{\\partial z}{\\partial y}$)",
+          "options": {
+            "A": "$z=px+qy$",
+            "B": "$z=px+pq$",
+            "C": "$z=px+qy+pq$",
+            "D": "$z=qy+pq$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Partial Differential Equations"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "A parabolic cable is held between two supports at the same level. The horizontal span between the supports is $L$. The sag at the mid-span is $h$. The equation of the parabola is $y=4h\\frac{x^2}{L^2}$, where $x$ is the horizontal coordinate and $y$ is the vertical coordinate with the origin at the centre of the cable. The expression for the total length of the cable is",
+          "options": {
+            "A": "$\\int_0^{L}\\sqrt{1+64\\frac{h^2x^2}{L^4}}\\,dx$",
+            "B": "$2\\int_0^{L/2}\\sqrt{1+64\\frac{h^3x^2}{L^4}}\\,dx$",
+            "C": "$\\int_0^{L/2}\\sqrt{1+64\\frac{h^2x^2}{L^4}}\\,dx$",
+            "D": "$2\\int_0^{L/2}\\sqrt{1+64\\frac{h^2x^2}{L^4}}\\,dx$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Definite Integrals"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "Given a function\n\n$$f(x,y)=4x^2+6y^2-8x-4y+8$$\n\nThe optimal value of $f(x,y)$",
+          "options": {
+            "A": "is a minimum equal to 10/3",
+            "B": "is a maximum equal to 10/3",
+            "C": "is a minimum equal to 8/3",
+            "D": "is a maximum equal to 8/3"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "A double cover butt riveted joint is used to connect two flat plates of 200 mm width and 14 mm thickness as shown in the figure. There are twelve power driven rivets of 20 mm diameter at a pitch of 50 mm in both directions on either side of the plate. Two cover plates of 10 mm thickness are used. The capacity of the joint in tension considering bearing and shear ONLY, with permissible bearing and shear stresses as 300 MPa and 100 MPa respectively is",
+          "image": "q32.png",
+          "options": {
+            "A": "1083.6 kN",
+            "B": "871.32 kN",
+            "C": "541.8 kN",
+            "D": "433.7 kN"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Riveted Joints"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "Two plates, subjected to direct tension, each of 10 mm thickness and having widths of 100 mm and 175 mm, respectively are to be fillet welded with an overlap of 200 mm. Given that the permissible weld stress is 110 MPa and the permissible stress in steel is 150 MPa, the length of the weld required using the maximum permissible weld size as per IS:800-1984 is",
+          "image": "q33.png",
+          "options": {
+            "A": "245.3 mm",
+            "B": "229.2 mm",
+            "C": "205.5 mm",
+            "D": "194.8 mm"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Welded Connections"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "For the simply supported beam of length L, subjected to a uniformly distributed moment M kN-m per unit length as shown in the figure, the bending moment (in kN-m) at the mid-span of the beam is",
+          "image": "q34.png",
+          "options": {
+            "A": "zero",
+            "B": "M",
+            "C": "ML",
+            "D": "M/L"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Bending Moment"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "A disc of radius r has a hole of radius $r/2$ cut-out as shown. The centroid of the remaining disc (shaded portion) at a radial distance from the centre “O” is",
+          "image": "q35.png",
+          "options": {
+            "A": "$\\frac{r}{2}$",
+            "B": "$\\frac{r}{3}$",
+            "C": "$\\frac{r}{6}$",
+            "D": "$\\frac{r}{8}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Centroid"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "A three hinged parabolic arch having a span of 20 m and a rise of 5 m carries a point load of 10 kN at quarter span from the left end as shown in the figure. The resultant reaction at the left support and its inclination with the horizontal are respectively",
+          "image": "q36.png",
+          "options": {
+            "A": "9.01 kN and 56.31°",
+            "B": "9.01 kN and 33.69°",
+            "C": "7.50 kN and 56.31°",
+            "D": "2.50 kN and 33.69°"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Arches",
+          "note": "In the figure the upper part of the \"5 m\" rise line, just below the crown, is missing in the scan itself."
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "The vertical stress at point $P_1$ due to the point load $Q$ on the ground surface as shown in figure is $\\sigma_z$. According to Boussinesq’s equation, the vertical stress at point $P_2$ shown in figure will be",
+          "image": "q37.png",
+          "options": {
+            "A": "$\\sigma_z/2$",
+            "B": "$\\sigma_z$",
+            "C": "$2\\sigma_z$",
+            "D": "$4\\sigma_z$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Stress Distribution",
+          "note": "The small subscript of sigma is broken in the scan (clearest in option B); read as z."
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "An open ended steel barrel of 1 m height and 1 m diameter is filled with saturated fine sand having coefficient of permeability of $10^{-2}$ m/s. The barrel stands on a saturated bed of gravel. The time required for the water level in the barrel to drop by 0.75 m is",
+          "options": {
+            "A": "58.9 s",
+            "B": "75 s",
+            "C": "100 s",
+            "D": "150 s"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Permeability"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "The ultimate load capacity of a 10 m long concrete pile of square cross section 500 mm × 500 mm driven into a homogeneous clay layer having undrained cohesion value of 40 kPa is 700 kN. If the cross section of the pile is reduced to 250 mm × 250 mm and the length of the pile is increased to 20 m, the ultimate load capacity will be",
+          "options": {
+            "A": "350 kN",
+            "B": "632.5 kN",
+            "C": "722.5 kN",
+            "D": "1400 kN"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Pile Foundations"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "For a rectangular channel section, Group-I lists geometrical elements and Group-II gives proportions for hydraulically efficient section.\n\nGroup-I\nP. Top width\nQ. Perimeter\nR. Hydraulic Radius\nS. Hydraulic Depth\n\nGroup-II\n1. $y_e/2$\n2. $y_e$\n3. $2y_e$\n4. $4y_e$\n\n$y_e$ is the flow depth corresponding to hydraulically efficient section. The correct match of Group-I with Group-II is",
+          "options": {
+            "A": "P-2, Q-4, R-1, S-3",
+            "B": "P-3, Q-1, R-4, S-2",
+            "C": "P-3, Q-4, R-1, S-2",
+            "D": "P-3, Q-4, R-2, S-1"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Water Resources Engineering",
+          "topic": "Open Channel Flow",
+          "note": "The small subscript of y is partly broken in the scan; read as e."
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "The Froude number of flow in a rectangular channel is 0.8. If the depth of flow is 1.5 m, the critical depth is",
+          "options": {
+            "A": "1.80 m",
+            "B": "1.56 m",
+            "C": "1.36 m",
+            "D": "1.29 m"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Water Resources Engineering",
+          "topic": "Open Channel Flow"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "A well of diameter 20 cm fully penetrates a confined aquifer. After a long period of pumping at a rate of 2720 litres per minute, the observations of drawdown taken at 10 m and 100 m distances from the center of the well are found to be 3 m and 0.5 m respectively. The transmissivity of the aquifer is",
+          "options": {
+            "A": "676 m$^2$/day",
+            "B": "576 m$^2$/day",
+            "C": "526 m$^2$/day",
+            "D": "249 m$^2$/day"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Water Resources Engineering",
+          "topic": "Well Hydraulics"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "If the BOD$_3$ of a wastewater sample is 75 mg/L and reaction rate constant k (base e) is 0.345 per day, the amount of BOD remaining in the given sample after 10 days is",
+          "options": {
+            "A": "3.21 mg/L",
+            "B": "3.45 mg/L",
+            "C": "3.69 mg/L",
+            "D": "3.92 mg/L"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environmental Engineering",
+          "topic": "Biochemical Oxygen Demand",
+          "note": "The subscript of BOD is partly broken in the scan; read as 3."
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following statements in the context of geometric design of roads.\n\nI: A simple parabolic curve is an acceptable shape for summit curves\nII: Comfort to passengers is an important consideration in the design of summit curves\n\nThe correct option evaluating the above statements and their relationship is",
+          "options": {
+            "A": "I is true, II is false",
+            "B": "I is true, II is true, and II is the correct reason for I",
+            "C": "I is true, II is true, and II is NOT the correct reason for I",
+            "D": "I is false, II is true"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Transportation Engineering",
+          "topic": "Geometric Design"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "The design speed for a two-lane road is 80 kmph. When a design vehicle with a wheelbase of 6.6 m is negotiating a horizontal curve on that road, the off-tracking is measured as 0.096 m. The required widening of carriageway of the two-lane road on the curve is approximately",
+          "options": {
+            "A": "0.55 m",
+            "B": "0.65 m",
+            "C": "0.75 m",
+            "D": "0.85 m"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Transportation Engineering",
+          "topic": "Geometric Design"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following statements in the context of cement concrete pavements.\n\nI: Warping stresses in cement concrete pavements are caused by the seasonal variation in temperature\nII: Tie bars are generally provided across transverse joints of cement concrete pavements\n\nThe correct option evaluating the above statements is",
+          "options": {
+            "A": "I: True II: False",
+            "B": "I: False II: True",
+            "C": "I: True II: True",
+            "D": "I: False II: False"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Transportation Engineering",
+          "topic": "Pavement Design"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "A bench mark has been established at the soffit of an ornamental arch at the known elevation of 100.0 m above mean sea level. The back sight used to establish height of instrument is an inverted staff reading of 2.105 m. A forward sight reading with normally held staff of 1.105 m is taken on a recently constructed plinth. The elevation of the plinth is",
+          "options": {
+            "A": "103.210 m",
+            "B": "101.000 m",
+            "C": "99.000 m",
+            "D": "96.790 m"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geomatics Engineering",
+          "topic": "Levelling"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "Total hardness (mg/L as CaCO$_3$) present in the above water sample is",
+          "options": {
+            "A": "205",
+            "B": "250",
+            "C": "275",
+            "D": "308"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environmental Engineering",
+          "topic": "Hardness of Water",
+          "passage": "p1",
+          "note": "The table of ions is printed with one column for each ion; it is typed with one row for each ion so that it stays narrow."
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "Carbonate hardness (mg/L as CaCO$_3$) present in the above water sample is",
+          "options": {
+            "A": "205",
+            "B": "250",
+            "C": "275",
+            "D": "289"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environmental Engineering",
+          "topic": "Hardness of Water",
+          "passage": "p1"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "The capacity of irrigation system required to irrigate crop ‘X’ in 36 hectares is",
+          "options": {
+            "A": "83 litres/sec",
+            "B": "67 litres/sec",
+            "C": "57 litres/sec",
+            "D": "53 litres/sec"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Water Resources Engineering",
+          "topic": "Irrigation",
+          "passage": "p2"
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "The area of crop ‘Y’ that can be irrigated when the available capacity of irrigation system is 40 litres/sec is",
+          "options": {
+            "A": "40 hectares",
+            "B": "36 hectares",
+            "C": "30 hectares",
+            "D": "27 hectares"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Water Resources Engineering",
+          "topic": "Irrigation",
+          "passage": "p2"
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "The depth of neutral axis is",
+          "options": {
+            "A": "205.30 mm",
+            "B": "184.56 mm",
+            "C": "160.91 mm",
+            "D": "145.30 mm"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Reinforced Concrete Beams",
+          "passage": "p3"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "The moment of resistance of the section is",
+          "options": {
+            "A": "206.00 kN-m",
+            "B": "209.20 kN-m",
+            "C": "236.80 kN-m",
+            "D": "251.90 kN-m"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Reinforced Concrete Beams",
+          "passage": "p3"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of cohesion for the clay is",
+          "options": {
+            "A": "zero",
+            "B": "13.5 kPa",
+            "C": "27 kPa",
+            "D": "54 kPa"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Shear Strength",
+          "passage": "p4"
+        },
+        {
+          "number": 55,
+          "type": "SINGLE_CORRECT",
+          "text": "If a square footing of size 4 m × 4 m is resting on the surface of a deposit of the above clay, the ultimate bearing capacity of the footing (as per Terzaghi’s equation) is",
+          "options": {
+            "A": "1600 kPa",
+            "B": "316 kPa",
+            "C": "200 kPa",
+            "D": "100 kPa"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Bearing Capacity",
+          "passage": "p4"
+        }
+      ]
+    },
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 56,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following options is the closest in meaning to the word below:\n\nCircuitous",
+          "options": {
+            "A": "cyclic",
+            "B": "indirect",
+            "C": "confusing",
+            "D": "crooked"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 57,
+          "type": "SINGLE_CORRECT",
+          "text": "The question below consists of a pair of related words followed by four pairs of words. Select the pair that best expresses the relation in the original pair.\n\nUnemployed : Worker",
+          "options": {
+            "A": "fallow : land",
+            "B": "unaware : sleeper",
+            "C": "wit : jester",
+            "D": "renovated : house"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Verbal Analogy"
+        },
+        {
+          "number": 58,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most appropriate word from the options given below to complete the following sentence:\n\nIf we manage to ______ our natural resources, we would leave a better planet for our children.",
+          "options": {
+            "A": "uphold",
+            "B": "restrain",
+            "C": "cherish",
+            "D": "conserve"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most appropriate word from the options given below to complete the following sentence:\n\nHis rather casual remarks on politics ______ his lack of seriousness about the subject.",
+          "options": {
+            "A": "masked",
+            "B": "belied",
+            "C": "betrayed",
+            "D": "suppressed"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 60,
+          "type": "SINGLE_CORRECT",
+          "text": "25 persons are in a room. 15 of them play hockey, 17 of them play football and 10 of them play both hockey and football. Then the number of persons playing neither hockey nor football is:",
+          "options": {
+            "A": "2",
+            "B": "17",
+            "C": "13",
+            "D": "3"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sets"
+        },
+        {
+          "number": 61,
+          "type": "SINGLE_CORRECT",
+          "text": "Modern warfare has changed from large scale clashes of armies to suppression of civilian populations. Chemical agents that do their work silently appear to be suited to such warfare; and regretfully, there exist people in military establishments who think that chemical agents are useful tools for their cause.\n\nWhich of the following statements best sums up the meaning of the above passage:",
+          "options": {
+            "A": "Modern warfare has resulted in civil strife.",
+            "B": "Chemical agents are useful in modern warfare.",
+            "C": "Use of chemical agents in warfare would be undesirable.",
+            "D": "People in military establishments like to use chemical agents in war."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "If 137 + 276 = 435 how much is 731 + 672?",
+          "options": {
+            "A": "534",
+            "B": "1403",
+            "C": "1623",
+            "D": "1513"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Number Systems"
+        },
+        {
+          "number": 63,
+          "type": "SINGLE_CORRECT",
+          "text": "5 skilled workers can build a wall in 20 days; 8 semi-skilled workers can build a wall in 25 days; 10 unskilled workers can build a wall in 30 days. If a team has 2 skilled, 6 semi-skilled and 5 unskilled workers, how long will it take to build the wall?",
+          "options": {
+            "A": "20 days",
+            "B": "18 days",
+            "C": "16 days",
+            "D": "15 days"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Time and Work"
+        },
+        {
+          "number": 64,
+          "type": "SINGLE_CORRECT",
+          "text": "Given digits 2, 2, 3, 3, 3, 4, 4, 4, 4 how many distinct 4 digit numbers greater than 3000 can be formed?",
+          "options": {
+            "A": "50",
+            "B": "51",
+            "C": "52",
+            "D": "54"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Permutations"
+        },
+        {
+          "number": 65,
+          "type": "SINGLE_CORRECT",
+          "text": "Hari (H), Gita (G), Irfan (I) and Saira (S) are siblings (i.e. brothers and sisters). All were born on 1$^{\\text{st}}$ January. The age difference between any two successive siblings (that is born one after another) is less than 3 years. Given the following facts:\n\ni. Hari’s age + Gita’s age > Irfan’s age + Saira’s age.\nii. The age difference between Gita and Saira is 1 year. However, Gita is not the oldest and Saira is not the youngest.\niii. There are no twins.\n\nIn what order were they born (oldest first)?",
+          "options": {
+            "A": "HSIG",
+            "B": "SGHI",
+            "C": "IGSH",
+            "D": "IHSG"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical Reasoning"
+        }
+      ]
+    }
+  ]
+}

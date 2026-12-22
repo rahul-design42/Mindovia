@@ -1,13 +1,12 @@
 import { useLocalSearchParams } from 'expo-router';
-import { createElement, useState } from 'react';
-import { Platform, View } from 'react-native';
-import { WebView } from 'react-native-webview';
+import { useState } from 'react';
 
 import api from '@/services/api';
 import { day, Note, useAction, useFresh, useLoad, Waiting } from '@/ui/data';
 import { Confirm } from '@/ui/dialog';
 import { FileRow, openLink, type StoredFile, youtubeId } from '@/ui/files';
-import { back, Body, Button, Card, Header, IconButton, Screen, T } from '@/ui/kit';
+import { back, Body, Button, Card, go, Header, IconButton, Row, Screen, T } from '@/ui/kit';
+import { Player } from '@/ui/player';
 import { c } from '@/ui/theme';
 
 type Material = {
@@ -24,40 +23,10 @@ type Material = {
   canRemove: boolean;
 };
 
-/** A YouTube video inside the screen, 16 by 9. */
-function Player({ video }: { video: string }) {
-  const src = `https://www.youtube.com/embed/${video}?playsinline=1&rel=0`;
-  return (
-    <View style={{ aspectRatio: 16 / 9, borderRadius: 16, borderWidth: 2.5, borderColor: c.ink, overflow: 'hidden', backgroundColor: c.ink }}>
-      {Platform.OS === 'web' ? (
-        createElement('iframe', {
-          src,
-          allowFullScreen: true,
-          allow: 'fullscreen; picture-in-picture',
-          style: { border: 0, width: '100%', height: '100%' },
-        })
-      ) : (
-        <WebView
-          // YouTube refuses to play in a page that does not say where it is shown, so the player sits in a small page of ours.
-          source={{
-            baseUrl: 'https://mindovia.app',
-            html: `<meta name="viewport" content="width=device-width,initial-scale=1"><body style="margin:0;background:#000"><iframe src="${src}" style="border:0;width:100vw;height:100vh" allow="fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></body>`,
-          }}
-          allowsFullscreenVideo
-          allowsInlineMediaPlayback
-          mediaPlaybackRequiresUserAction={false}
-          javaScriptEnabled
-          style={{ flex: 1, backgroundColor: c.ink }}
-        />
-      )}
-    </View>
-  );
-}
-
 /** Design 37: one note or lecture from a class's library. Params: id. */
 export default function LectureScreen() {
   const { id } = useLocalSearchParams<{ id?: string }>();
-  const { data, error, reload } = useLoad<Material>(id ? `/materials/${id}` : null);
+  const { data, error, viewing, reload } = useLoad<Material>(id ? `/materials/${id}` : null);
   useFresh(reload);
   const [removing, setRemoving] = useState(false);
   const { busy, error: problem, run } = useAction();
@@ -72,7 +41,14 @@ export default function LectureScreen() {
       <Header
         title={data?.kind === 'lecture' ? 'Lecture' : 'Note'}
         subtitle={data ? [data.class.name, data.subject].filter(Boolean).join(' · ') : undefined}
-        right={data?.canRemove ? <IconButton icon="trash" label="Remove" onPress={() => setRemoving(true)} /> : undefined}
+        right={
+          data ? (
+            <Row gap={8}>
+              {viewing ? null : <IconButton icon="share" label="Share" onPress={() => go('shareTo', { kind: 'material', id: data._id, title: data.title })} />}
+              {data.canRemove ? <IconButton icon="trash" label="Remove" onPress={() => setRemoving(true)} /> : null}
+            </Row>
+          ) : undefined
+        }
       />
       <Body>
         {!data ? (

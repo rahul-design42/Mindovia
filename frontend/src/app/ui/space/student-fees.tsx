@@ -22,7 +22,7 @@ const WAYS = [
 /** One student's fees, for those who look after them: money taken, discounts. Params: id (institution), user. */
 export default function StudentFeesScreen() {
   const { id, user } = useLocalSearchParams<{ id?: string; user?: string }>();
-  const { data, error, reload } = useLoad<Data>(id && user ? `/fees/space/${id}/students/${user}` : null);
+  const { data, error, viewing, reload } = useLoad<Data>(id && user ? `/fees/space/${id}/students/${user}` : null);
   const [taking, setTaking] = useState(false);
   const [line, setLine] = useState<Line | null>(null);
   return (
@@ -38,7 +38,7 @@ export default function StudentFeesScreen() {
             side={
               <>
                 <Owed data={data} />
-                {taking ? (
+                {viewing ? null : taking ? (
                   <Take
                     institution={id!}
                     data={data}
@@ -68,7 +68,7 @@ export default function StudentFeesScreen() {
                     }}
                   />
                 ) : (
-                  <Lines lines={data.lines} onPress={setLine} />
+                  <Lines lines={data.lines} onPress={viewing ? undefined : setLine} />
                 )}
                 {data.payments.length ? <Heading title="Payments" /> : null}
                 <Payments payments={data.payments} />

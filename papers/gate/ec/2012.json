@@ -1,0 +1,1124 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ec-2012",
+  "exam": "GATE",
+  "branch": "EC",
+  "year": 2012,
+  "set": null,
+  "title": "GATE 2012 Electronics and Communication Engineering",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "EC2012.pdf",
+    "answerKey": "official"
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "text": "With 10 V dc connected at port A in the linear nonreciprocal two-port network shown below, the following were observed:\n\n(i) 1 Ω connected at port B draws a current of 3 A\n(ii) 2.5 Ω connected at port B draws a current of 2 A",
+      "image": "p1.png"
+    },
+    {
+      "id": "p2",
+      "text": "In the three dimensional view of a silicon n-channel MOS transistor shown below, $\\delta=20$ nm. The transistor is of width 1 μm. The depletion width formed at every p-n junction is 10 nm. The relative permittivities of Si and SiO$_2$, respectively, are 11.7 and 3.9, and $\\varepsilon_0=8.9\\times10^{-12}$ F/m.",
+      "image": "p2.png"
+    },
+    {
+      "id": "p3",
+      "text": "An infinitely long uniform solid wire of radius $a$ carries a uniform dc current of density $\\vec{j}$."
+    },
+    {
+      "id": "p4",
+      "text": "The transfer function of a compensator is given as\n\n$$G_c(s)=\\frac{s+a}{s+b}.$$"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Electronics and Communication Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "The current $i_b$ through the base of a silicon npn transistor is $1+0.1\\cos(10000\\pi t)$ mA. At 300 K, the $r_\\pi$ in the small signal model of the transistor is",
+          "image": "q1.png",
+          "options": {
+            "A": "250 Ω",
+            "B": "27.5 Ω",
+            "C": "25 Ω",
+            "D": "22.5 Ω"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog Circuits",
+          "topic": "Small Signal Model"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The power spectral density of a real process $X(t)$ for positive frequencies is shown below. The values of $E[X^2(t)]$ and $\\left|E[X(t)]\\right|$, respectively, are",
+          "image": "q2.png",
+          "options": {
+            "A": "$6000/\\pi,\\ 0$",
+            "B": "$6400/\\pi,\\ 0$",
+            "C": "$6400/\\pi,\\ 20/(\\pi\\sqrt{2})$",
+            "D": "$6000/\\pi,\\ 20/(\\pi\\sqrt{2})$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Communications",
+          "topic": "Random Processes"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "In a baseband communications link, frequencies upto 3500 Hz are used for signaling. Using a raised cosine pulse with 75% excess bandwidth and for no inter-symbol interference, the maximum possible signaling rate in symbols per second is",
+          "options": {
+            "A": "1750",
+            "B": "2625",
+            "C": "4000",
+            "D": "5250"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Communications",
+          "topic": "Baseband Transmission"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "A plane wave propagating in air with $\\vec{E}=(8\\hat{a}_x+6\\hat{a}_y+5\\hat{a}_z)e^{j(\\omega t+3x-4y)}$ V/m is incident on a perfectly conducting slab positioned at $x\\le0$. The $\\vec{E}$ field of the reflected wave is",
+          "options": {
+            "A": "$(-8\\hat{a}_x-6\\hat{a}_y-5\\hat{a}_z)e^{j(\\omega t+3x+4y)}\\ \\text{V/m}$",
+            "B": "$(-8\\hat{a}_x+6\\hat{a}_y-5\\hat{a}_z)e^{j(\\omega t+3x+4y)}\\ \\text{V/m}$",
+            "C": "$(-8\\hat{a}_x-6\\hat{a}_y-5\\hat{a}_z)e^{j(\\omega t-3x-4y)}\\ \\text{V/m}$",
+            "D": "$(-8\\hat{a}_x+6\\hat{a}_y-5\\hat{a}_z)e^{j(\\omega t-3x-4y)}\\ \\text{V/m}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetics",
+          "topic": "Plane Waves",
+          "cancelled": true,
+          "note": "Official key: Marks to All."
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "The electric field of a uniform plane electromagnetic wave in free space, along the positive $x$ direction, is given by $\\vec{E}=10\\left(\\hat{a}_y+j\\hat{a}_z\\right)e^{-j25x}$. The frequency and polarization of the wave, respectively, are",
+          "options": {
+            "A": "1.2 GHz and left circular",
+            "B": "4 Hz and left circular",
+            "C": "1.2 GHz and right circular",
+            "D": "4 Hz and right circular"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetics",
+          "topic": "Wave Polarization"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the given circuit.\n\nIn this circuit, the race around",
+          "image": "q6.png",
+          "options": {
+            "A": "does not occur",
+            "B": "occurs when CLK = 0",
+            "C": "occurs when CLK = 1 and A = B = 1",
+            "D": "occurs when CLK = 1 and A = B = 0"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "Latches and Flip-Flops"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "The output Y of a 2-bit comparator is logic 1 whenever the 2-bit input A is greater than the 2-bit input B. The number of combinations for which the output is logic 1, is",
+          "options": {
+            "A": "4",
+            "B": "6",
+            "C": "8",
+            "D": "10"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "Comparators"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "The $i$-$v$ characteristics of the diode in the circuit given below are\n\n$$i=\\begin{cases}\\frac{v-0.7}{500}\\text{ A},&v\\ge0.7\\text{ V}\\\\0\\text{ A},&v<0.7\\text{ V}\\end{cases}$$\n\nThe current in the circuit is",
+          "image": "q8.png",
+          "options": {
+            "A": "10 mA",
+            "B": "9.3 mA",
+            "C": "6.67 mA",
+            "D": "6.2 mA"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog Circuits",
+          "topic": "Diode Circuits"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "In the following figure, $C_1$ and $C_2$ are ideal capacitors. $C_1$ has been charged to 12 V before the ideal switch S is closed at $t=0$. The current $i(t)$ for all $t$ is",
+          "image": "q9.png",
+          "options": {
+            "A": "zero",
+            "B": "a step function",
+            "C": "an exponentially decaying function",
+            "D": "an impulse function"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Transient Analysis"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "The average power delivered to an impedance $(4-j3)\\ \\Omega$ by a current $5\\cos(100\\pi t+100)$ A is",
+          "options": {
+            "A": "44.2 W",
+            "B": "50 W",
+            "C": "62.5 W",
+            "D": "125 W"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "AC Power"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "The unilateral Laplace transform of $f(t)$ is $\\frac{1}{s^2+s+1}$. The unilateral Laplace transform of $t\\,f(t)$ is",
+          "options": {
+            "A": "$-\\frac{s}{(s^2+s+1)^2}$",
+            "B": "$-\\frac{2s+1}{(s^2+s+1)^2}$",
+            "C": "$\\frac{s}{(s^2+s+1)^2}$",
+            "D": "$\\frac{2s+1}{(s^2+s+1)^2}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "With initial condition $x(1)=0.5$, the solution of the differential equation, $t\\frac{dx}{dt}+x=t$ is",
+          "options": {
+            "A": "$x=t-\\frac{1}{2}$",
+            "B": "$x=t^2-\\frac{1}{2}$",
+            "C": "$x=\\frac{t^2}{2}$",
+            "D": "$x=\\frac{t}{2}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "The diodes and capacitors in the circuit shown are ideal. The voltage $v(t)$ across the diode D1 is",
+          "image": "q13.png",
+          "options": {
+            "A": "$\\cos(\\omega t)-1$",
+            "B": "$\\sin(\\omega t)$",
+            "C": "$1-\\cos(\\omega t)$",
+            "D": "$1-\\sin(\\omega t)$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog Circuits",
+          "topic": "Diode Circuits"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown",
+          "image": "q14.png",
+          "options": {
+            "A": "$Y=\\overline{A}\\,\\overline{B}+\\overline{C}$",
+            "B": "$Y=(A+B)C$",
+            "C": "$Y=(\\overline{A}+\\overline{B})\\overline{C}$",
+            "D": "$Y=AB+C$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "CMOS Logic"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "A source alphabet consists of $N$ symbols with the probability of the first two symbols being the same. A source encoder increases the probability of the first symbol by a small amount $\\varepsilon$ and decreases that of the second by $\\varepsilon$. After encoding, the entropy of the source",
+          "options": {
+            "A": "increases",
+            "B": "remains the same",
+            "C": "increases only if $N=2$",
+            "D": "decreases"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Communications",
+          "topic": "Information Theory"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "A coaxial cable with an inner diameter of 1 mm and outer diameter of 2.4 mm is filled with a dielectric of relative permittivity 10.89. Given $\\mu_0=4\\pi\\times10^{-7}\\ \\text{H/m}$, $\\varepsilon_0=\\frac{10^{-9}}{36\\pi}\\ \\text{F/m}$, the characteristic impedance of the cable is",
+          "options": {
+            "A": "330 Ω",
+            "B": "100 Ω",
+            "C": "143.3 Ω",
+            "D": "43.4 Ω"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetics",
+          "topic": "Transmission Lines",
+          "cancelled": true,
+          "note": "Official key: Marks to All."
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "The radiation pattern of an antenna in spherical co-ordinates is given by\n\n$$F(\\theta)=\\cos^4\\theta;\\ 0\\le\\theta\\le\\pi/2$$\n\nThe directivity of the antenna is",
+          "options": {
+            "A": "10 dB",
+            "B": "12.6 dB",
+            "C": "11.5 dB",
+            "D": "18 dB"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetics",
+          "topic": "Antennas"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "If $x[n]=(1/3)^{|n|}-(1/2)^n u[n]$, then the region of convergence (ROC) of its Z-transform in the Z-plane will be",
+          "options": {
+            "A": "$\\frac{1}{3}<|z|<3$",
+            "B": "$\\frac{1}{3}<|z|<\\frac{1}{2}$",
+            "C": "$\\frac{1}{2}<|z|<3$",
+            "D": "$\\frac{1}{3}<|z|$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Z-Transform"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "In the sum of products function $f(X,Y,Z)=\\sum(2,3,4,5)$, the prime implicants are",
+          "options": {
+            "A": "$\\overline{X}Y,\\ X\\overline{Y}$",
+            "B": "$\\overline{X}Y,\\ X\\overline{Y}\\,\\overline{Z},\\ X\\overline{Y}Z$",
+            "C": "$\\overline{X}Y\\overline{Z},\\ \\overline{X}YZ,\\ X\\overline{Y}$",
+            "D": "$\\overline{X}Y\\overline{Z},\\ \\overline{X}YZ,\\ X\\overline{Y}\\,\\overline{Z},\\ X\\overline{Y}Z$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "Boolean Minimization"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "A system with transfer function\n\n$$G(s)=\\frac{(s^2+9)(s+2)}{(s+1)(s+3)(s+4)}$$\n\nis excited by $\\sin(\\omega t)$. The steady-state output of the system is zero at",
+          "options": {
+            "A": "$\\omega=1$ rad/s",
+            "B": "$\\omega=2$ rad/s",
+            "C": "$\\omega=3$ rad/s",
+            "D": "$\\omega=4$ rad/s"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Frequency Response"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "The impedance looking into nodes 1 and 2 in the given circuit is",
+          "image": "q21.png",
+          "options": {
+            "A": "50 Ω",
+            "B": "100 Ω",
+            "C": "5 kΩ",
+            "D": "10.1 kΩ"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Dependent Sources"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown below, the current through the inductor is",
+          "image": "q22.png",
+          "options": {
+            "A": "$\\frac{2}{1+j}\\text{ A}$",
+            "B": "$\\frac{-1}{1+j}\\text{ A}$",
+            "C": "$\\frac{1}{1+j}\\text{ A}$",
+            "D": "0 A"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "AC Circuits"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "Given $f(z)=\\frac{1}{z+1}-\\frac{2}{z+3}$. If $C$ is a counterclockwise path in the z-plane such that $|z+1|=1$, the value of $\\frac{1}{2\\pi j}\\oint_C f(z)\\,dz$ is",
+          "options": {
+            "A": "$-2$",
+            "B": "$-1$",
+            "C": "$1$",
+            "D": "$2$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Analysis"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "Two independent random variables X and Y are uniformly distributed in the interval $[-1,1]$. The probability that max[X, Y] is less than 1/2 is",
+          "options": {
+            "A": "3/4",
+            "B": "9/16",
+            "C": "1/4",
+            "D": "2/3"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "If $x=\\sqrt{-1}$, then the value of $x^x$ is",
+          "options": {
+            "A": "$e^{-\\pi/2}$",
+            "B": "$e^{\\pi/2}$",
+            "C": "$x$",
+            "D": "$1$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Numbers"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "The source of a silicon ($n_i=10^{10}$ per cm$^3$) n-channel MOS transistor has an area of 1 sq μm and a depth of 1 μm. If the dopant density in the source is $10^{19}$/cm$^3$, the number of holes in the source region with the above volume is approximately",
+          "options": {
+            "A": "$10^7$",
+            "B": "$100$",
+            "C": "$10$",
+            "D": "$0$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electronic Devices",
+          "topic": "Carrier Concentration"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "A BPSK scheme operating over an AWGN channel with noise power spectral density of $N_0/2$, uses equiprobable signals $s_1(t)=\\sqrt{\\frac{2E}{T}}\\sin(\\omega_c t)$ and $s_2(t)=-\\sqrt{\\frac{2E}{T}}\\sin(\\omega_c t)$ over the symbol interval $(0,T)$. If the local oscillator in a coherent receiver is ahead in phase by 45° with respect to the received signal, the probability of error in the resulting system is",
+          "options": {
+            "A": "$Q\\left(\\sqrt{\\frac{2E}{N_0}}\\right)$",
+            "B": "$Q\\left(\\sqrt{\\frac{E}{N_0}}\\right)$",
+            "C": "$Q\\left(\\sqrt{\\frac{E}{2N_0}}\\right)$",
+            "D": "$Q\\left(\\sqrt{\\frac{E}{4N_0}}\\right)$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Communications",
+          "topic": "Digital Modulation"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "A transmission line with a characteristic impedance of 100 Ω is used to match a 50 Ω section to a 200 Ω section. If the matching is to be done both at 429 MHz and 1 GHz, the length of the transmission line can be approximately",
+          "options": {
+            "A": "82.5 cm",
+            "B": "1.05 m",
+            "C": "1.58 m",
+            "D": "1.75 m"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetics",
+          "topic": "Transmission Lines"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "The input $x(t)$ and output $y(t)$ of a system are related as $y(t)=\\int\\limits_{-\\infty}^{t}x(\\tau)\\cos(3\\tau)\\,d\\tau$. The system is",
+          "options": {
+            "A": "time-invariant and stable",
+            "B": "stable and not time-invariant",
+            "C": "time-invariant and not stable",
+            "D": "not time-invariant and not stable"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "System Properties"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "The feedback system shown below oscillates at 2 rad/s when",
+          "image": "q30.png",
+          "options": {
+            "A": "$K=2$ and $a=0.75$",
+            "B": "$K=3$ and $a=0.75$",
+            "C": "$K=4$ and $a=0.5$",
+            "D": "$K=2$ and $a=0.5$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Stability"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "The Fourier transform of a signal $h(t)$ is $H(j\\omega)=(2\\cos\\omega)(\\sin2\\omega)/\\omega$. The value of $h(0)$ is",
+          "options": {
+            "A": "1/4",
+            "B": "1/2",
+            "C": "1",
+            "D": "2"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Fourier Transform"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "The state variable description of an LTI system is given by\n\n$$\\begin{pmatrix}\\dot{x}_1\\\\\\dot{x}_2\\\\\\dot{x}_3\\end{pmatrix}=\\begin{pmatrix}0&a_1&0\\\\0&0&a_2\\\\a_3&0&0\\end{pmatrix}\\begin{pmatrix}x_1\\\\x_2\\\\x_3\\end{pmatrix}+\\begin{pmatrix}0\\\\0\\\\1\\end{pmatrix}u$$\n\n$$y=\\begin{pmatrix}1&0&0\\end{pmatrix}\\begin{pmatrix}x_1\\\\x_2\\\\x_3\\end{pmatrix}$$\n\nwhere $y$ is the output and $u$ is the input. The system is controllable for",
+          "options": {
+            "A": "$a_1\\neq0,\\ a_2=0,\\ a_3\\neq0$",
+            "B": "$a_1=0,\\ a_2\\neq0,\\ a_3\\neq0$",
+            "C": "$a_1=0,\\ a_2\\neq0,\\ a_3=0$",
+            "D": "$a_1\\neq0,\\ a_2\\neq0,\\ a_3=0$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Controllability"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "Assuming both the voltage sources are in phase, the value of R for which maximum power is transferred from circuit A to circuit B is",
+          "image": "q33.png",
+          "options": {
+            "A": "0.8 Ω",
+            "B": "1.4 Ω",
+            "C": "2 Ω",
+            "D": "2.8 Ω"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Maximum Power Transfer"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the differential equation\n\n$\\frac{d^2y(t)}{dt^2}+2\\frac{dy(t)}{dt}+y(t)=\\delta(t)$ with $\\left.y(t)\\right|_{t=0^-}=-2$ and $\\left.\\frac{dy}{dt}\\right|_{t=0^-}=0$.\n\nThe numerical value of $\\left.\\frac{dy}{dt}\\right|_{t=0^+}$ is",
+          "options": {
+            "A": "$-2$",
+            "B": "$-1$",
+            "C": "$0$",
+            "D": "$1$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "The direction of vector $\\mathbf{A}$ is radially outward from the origin, with $|\\mathbf{A}|=k\\,r^n$ where $r^2=x^2+y^2+z^2$ and $k$ is a constant. The value of $n$ for which $\\nabla\\cdot\\mathbf{A}=\\mathbf{0}$ is",
+          "options": {
+            "A": "$-2$",
+            "B": "$2$",
+            "C": "$1$",
+            "D": "$0$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "A fair coin is tossed till a head appears for the first time. The probability that the number of required tosses is odd, is",
+          "options": {
+            "A": "1/3",
+            "B": "1/2",
+            "C": "2/3",
+            "D": "3/4"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "In the CMOS circuit shown, electron and hole mobilities are equal, and M1 and M2 are equally sized. The device M1 is in the linear region if",
+          "image": "q37.png",
+          "options": {
+            "A": "$V_{in}<1.875\\text{ V}$",
+            "B": "$1.875\\text{ V}<V_{in}<3.125\\text{ V}$",
+            "C": "$V_{in}>3.125\\text{ V}$",
+            "D": "$0<V_{in}<5\\text{ V}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog Circuits",
+          "topic": "CMOS Inverter"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "A binary symmetric channel (BSC) has a transition probability of 1/8. If the binary transmit symbol $X$ is such that $P(X=0)=9/10$, then the probability of error for an optimum receiver will be",
+          "options": {
+            "A": "7/80",
+            "B": "63/80",
+            "C": "9/10",
+            "D": "1/10"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Communications",
+          "topic": "Optimum Receiver"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "The signal $m(t)$ as shown is applied both to a phase modulator (with $k_p$ as the phase constant) and a frequency modulator (with $k_f$ as the frequency constant) having the same carrier frequency.\n\nThe ratio $k_p/k_f$ (in rad/Hz) for the same maximum phase deviation is",
+          "image": "q39.png",
+          "options": {
+            "A": "$8\\pi$",
+            "B": "$4\\pi$",
+            "C": "$2\\pi$",
+            "D": "$\\pi$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Communications",
+          "topic": "Angle Modulation"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "The magnetic field along the propagation direction inside a rectangular waveguide with the cross-section shown in the figure is\n\n$H_z=3\\cos(2.094\\times10^2x)\\cos(2.618\\times10^2y)\\cos(6.283\\times10^{10}t-\\beta z)$\n\nThe phase velocity $v_p$ of the wave inside the waveguide satisfies",
+          "image": "q40.png",
+          "options": {
+            "A": "$v_p>c$",
+            "B": "$v_p=c$",
+            "C": "$0<v_p<c$",
+            "D": "$v_p=0$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetics",
+          "topic": "Waveguides",
+          "cancelled": true,
+          "note": "Official key: Marks to All."
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "The circuit shown is a",
+          "image": "q41.png",
+          "options": {
+            "A": "low pass filter with $f_{3dB}=\\frac{1}{(R_1+R_2)C}$ rad/s",
+            "B": "high pass filter with $f_{3dB}=\\frac{1}{R_1C}$ rad/s",
+            "C": "low pass filter with $f_{3dB}=\\frac{1}{R_1C}$ rad/s",
+            "D": "high pass filter with $f_{3dB}=\\frac{1}{(R_1+R_2)C}$ rad/s"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog Circuits",
+          "topic": "Active Filters"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $y[n]$ denote the convolution of $h[n]$ and $g[n]$, where $h[n]=(1/2)^n u[n]$ and $g[n]$ is a causal sequence. If $y[0]=1$ and $y[1]=1/2$, then $g[1]$ equals",
+          "options": {
+            "A": "0",
+            "B": "1/2",
+            "C": "1",
+            "D": "3/2"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Convolution"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "The state transition diagram for the logic circuit shown is",
+          "image": "q43.png",
+          "optionImages": {
+            "A": "q43-a.png",
+            "B": "q43-b.png",
+            "C": "q43-c.png",
+            "D": "q43-d.png"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "State Diagrams"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "The voltage gain $A_v$ of the circuit shown below is",
+          "image": "q44.png",
+          "options": {
+            "A": "$|A_v|\\approx200$",
+            "B": "$|A_v|\\approx100$",
+            "C": "$|A_v|\\approx20$",
+            "D": "$|A_v|\\approx10$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog Circuits",
+          "topic": "BJT Amplifiers"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "If $V_A-V_B=6$ V, then $V_C-V_D$ is",
+          "image": "q45.png",
+          "options": {
+            "A": "$-5$ V",
+            "B": "2 V",
+            "C": "3 V",
+            "D": "6 V"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Network Theorems"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "The maximum value of $f(x)=x^3-9x^2+24x+5$ in the interval [1, 6] is",
+          "options": {
+            "A": "21",
+            "B": "25",
+            "C": "41",
+            "D": "46"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "Given that $\\mathbf{A}=\\begin{bmatrix}-5&-3\\\\2&0\\end{bmatrix}$ and $\\mathbf{I}=\\begin{bmatrix}1&0\\\\0&1\\end{bmatrix}$, the value of $\\mathbf{A}^3$ is",
+          "options": {
+            "A": "$15\\mathbf{A}+12\\mathbf{I}$",
+            "B": "$19\\mathbf{A}+30\\mathbf{I}$",
+            "C": "$17\\mathbf{A}+15\\mathbf{I}$",
+            "D": "$17\\mathbf{A}+21\\mathbf{I}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrices",
+          "note": "The square brackets of both matrices are printed without their top corners."
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "With 10 V dc connected at port A, the current drawn by 7 Ω connected at port B is",
+          "options": {
+            "A": "3/7 A",
+            "B": "5/7 A",
+            "C": "1 A",
+            "D": "9/7 A"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Two-Port Networks",
+          "passage": "p1"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "For the same network, with 6 V dc connected at port A, 1 Ω connected at port B draws 7/3 A. If 8 V dc is connected to port A, the open circuit voltage at port B is",
+          "options": {
+            "A": "6 V",
+            "B": "7 V",
+            "C": "8 V",
+            "D": "9 V"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Two-Port Networks",
+          "passage": "p1"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "The gate-source overlap capacitance is approximately",
+          "options": {
+            "A": "0.7 fF",
+            "B": "0.7 pF",
+            "C": "0.35 fF",
+            "D": "0.24 pF"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electronic Devices",
+          "topic": "MOSFET Capacitances",
+          "passage": "p2"
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "The source-body junction capacitance is approximately",
+          "options": {
+            "A": "2 fF",
+            "B": "7 fF",
+            "C": "2 pF",
+            "D": "7 pF"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electronic Devices",
+          "topic": "MOSFET Capacitances",
+          "passage": "p2"
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "The magnetic field at a distance $r$ from the center of the wire is proportional to",
+          "options": {
+            "A": "$r$ for $r<a$ and $1/r^2$ for $r>a$",
+            "B": "$0$ for $r<a$ and $1/r$ for $r>a$",
+            "C": "$r$ for $r<a$ and $1/r$ for $r>a$",
+            "D": "$0$ for $r<a$ and $1/r^2$ for $r>a$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetics",
+          "topic": "Magnetostatics",
+          "passage": "p3"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "A hole of radius $b$ $(b<a)$ is now drilled along the length of the wire at a distance $d$ from the center of the wire as shown below.\n\nThe magnetic field inside the hole is",
+          "image": "q53.png",
+          "options": {
+            "A": "uniform and depends only on $d$",
+            "B": "uniform and depends only on $b$",
+            "C": "uniform and depends on both $b$ and $d$",
+            "D": "non uniform"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Magnetostatics",
+          "passage": "p3"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "$G_c(s)$ is a lead compensator if",
+          "options": {
+            "A": "$a=1,\\ b=2$",
+            "B": "$a=3,\\ b=2$",
+            "C": "$a=-3,\\ b=-1$",
+            "D": "$a=3,\\ b=1$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Compensators",
+          "passage": "p4"
+        },
+        {
+          "number": 55,
+          "type": "SINGLE_CORRECT",
+          "text": "The phase of the above lead compensator is maximum at",
+          "options": {
+            "A": "$\\sqrt{2}$ rad/s",
+            "B": "$\\sqrt{3}$ rad/s",
+            "C": "$\\sqrt{6}$ rad/s",
+            "D": "$1/\\sqrt{3}$ rad/s"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Compensators",
+          "passage": "p4"
+        }
+      ]
+    },
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 56,
+          "type": "SINGLE_CORRECT",
+          "text": "If $(1.001)^{1259}=3.52$ and $(1.001)^{2062}=7.85$, then $(1.001)^{3321}=$",
+          "options": {
+            "A": "2.23",
+            "B": "4.33",
+            "C": "11.37",
+            "D": "27.64"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Exponents"
+        },
+        {
+          "number": 57,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most appropriate alternative from the options given below to complete the following sentence:\n\nIf the tired soldier wanted to lie down, he ______ the mattress out on the balcony.",
+          "options": {
+            "A": "should take",
+            "B": "shall take",
+            "C": "should have taken",
+            "D": "will have taken"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 58,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most appropriate word from the options given below to complete the following sentence:\n\nGiven the seriousness of the situation that he had to face, his ______ was impressive.",
+          "options": {
+            "A": "beggary",
+            "B": "nomenclature",
+            "C": "jealousy",
+            "D": "nonchalance"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following options is the closest in meaning to the word given below?\n\nLatitude",
+          "options": {
+            "A": "Eligibility",
+            "B": "Freedom",
+            "C": "Coercion",
+            "D": "Meticulousness"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Synonyms"
+        },
+        {
+          "number": 60,
+          "type": "SINGLE_CORRECT",
+          "text": "One of the parts (A, B, C, D) in the sentence given below contains an ERROR. Which one of the following is INCORRECT?\n\nI requested that he should be given the driving test today instead of tomorrow.",
+          "options": {
+            "A": "requested that",
+            "B": "should be given",
+            "C": "the driving test",
+            "D": "instead of tomorrow"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Error Detection"
+        },
+        {
+          "number": 61,
+          "type": "SINGLE_CORRECT",
+          "text": "One of the legacies of the Roman legions was discipline. In the legions, military law prevailed and discipline was brutal. Discipline on the battlefield kept units obedient, intact and fighting, even when the odds and conditions were against them.\n\nWhich one of the following statements best sums up the meaning of the above passage?",
+          "options": {
+            "A": "Thorough regimentation was the main reason for the efficiency of the Roman legions even in adverse circumstances.",
+            "B": "The legions were treated inhumanly as if the men were animals.",
+            "C": "Discipline was the armies’ inheritance from their seniors.",
+            "D": "The harsh discipline to which the legions were subjected to led to the odds and conditions being against them."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "Raju has 14 currency notes in his pocket consisting of only Rs. 20 notes and Rs. 10 notes. The total money value of the notes is Rs. 230. The number of Rs. 10 notes that Raju has is",
+          "options": {
+            "A": "5",
+            "B": "6",
+            "C": "9",
+            "D": "10"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Linear Equations"
+        },
+        {
+          "number": 63,
+          "type": "SINGLE_CORRECT",
+          "text": "There are eight bags of rice looking alike, seven of which have equal weight and one is slightly heavier. The weighing balance is of unlimited capacity. Using this balance, the minimum number of weighings required to identify the heavier bag is",
+          "options": {
+            "A": "2",
+            "B": "3",
+            "C": "4",
+            "D": "8"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical Reasoning"
+        },
+        {
+          "number": 64,
+          "type": "SINGLE_CORRECT",
+          "text": "The data given in the following table summarizes the monthly budget of an average household.\n\n$$\\begin{array}{|l|c|}\\hline \\text{Category}&\\text{Amount (Rs.)}\\\\\\hline \\text{Food}&4000\\\\\\hline \\text{Clothing}&1200\\\\\\hline \\text{Rent}&2000\\\\\\hline \\text{Savings}&1500\\\\\\hline \\text{Other expenses}&1800\\\\\\hline\\end{array}$$\n\nThe approximate percentage of the monthly budget NOT spent on savings is",
+          "options": {
+            "A": "10%",
+            "B": "14%",
+            "C": "81%",
+            "D": "86%"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Data Interpretation"
+        },
+        {
+          "number": 65,
+          "type": "SINGLE_CORRECT",
+          "text": "A and B are friends. They decide to meet between 1 PM and 2 PM on a given day. There is a condition that whoever arrives first will not wait for the other for more than 15 minutes. The probability that they will meet on that day is",
+          "options": {
+            "A": "1/4",
+            "B": "1/16",
+            "C": "7/16",
+            "D": "9/16"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        }
+      ]
+    }
+  ]
+}

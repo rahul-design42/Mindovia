@@ -1,0 +1,894 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ec-2016-set-2",
+  "exam": "GATE",
+  "branch": "EC",
+  "year": 2016,
+  "set": 2,
+  "title": "GATE 2016 Electronics and Communication Engineering, Set 2",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "EC2016.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Based on the given statements, select the appropriate option with respect to grammar and usage.\n\nStatements\n(i) The height of Mr. X is 6 feet.\n(ii) The height of Mr. Y is 5 feet.",
+          "options": {
+            "A": "Mr. X is longer than Mr. Y.",
+            "B": "Mr. X is more elongated than Mr. Y.",
+            "C": "Mr. X is taller than Mr. Y.",
+            "D": "Mr. X is lengthier than Mr. Y."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Word Choice"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The students ______ the teacher on teachers’ day for twenty years of dedicated teaching.",
+          "options": {
+            "A": "facilitated",
+            "B": "felicitated",
+            "C": "fantasized",
+            "D": "facillitated"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "After India’s cricket world cup victory in 1985, Shrotria who was playing both tennis and cricket till then, decided to concentrate only on cricket. And the $\\underline{\\text{rest is history}}$.\n\nWhat does the underlined phrase mean in this context?",
+          "options": {
+            "A": "history will rest in peace",
+            "B": "rest is recorded in history books",
+            "C": "rest is well known",
+            "D": "rest is archaic"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Idioms and Phrases"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Given $(9 \\text{ inches})^{1/2} = (0.25 \\text{ yards})^{1/2}$, which one of the following statements is TRUE?",
+          "options": {
+            "A": "3 inches = 0.5 yards",
+            "B": "9 inches = 1.5 yards",
+            "C": "9 inches = 0.25 yards",
+            "D": "81 inches = 0.0625 yards"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Units and Exponents"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "S, M, E and F are working in shifts in a team to finish a project. M works with twice the efficiency of others but for half as many days as E worked. S and M have 6 hour shifts in a day, whereas E and F have 12 hours shifts. What is the ratio of contribution of M to contribution of E in the project?",
+          "options": {
+            "A": "1:1",
+            "B": "1:2",
+            "C": "1:4",
+            "D": "2:1"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Time and Work"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "The Venn diagram shows the preference of the student population for leisure activities.\n\nFrom the data given, the number of students who like to read books or play sports is ______.",
+          "image": "ga-q6.png",
+          "options": {
+            "A": "44",
+            "B": "51",
+            "C": "79",
+            "D": "108"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Venn Diagrams"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Social science disciplines were in existence in an amorphous form until the colonial period when they were institutionalized. In varying degrees, they were intended to further the colonial interest. In the time of globalization and the economic rise of postcolonial countries like India, conventional ways of knowledge production have become obsolete.\n\nWhich of the following can be logically inferred from the above statements?\n\n(i) Social science disciplines have become obsolete.\n(ii) Social science disciplines had a pre-colonial origin.\n(iii) Social science disciplines always promote colonialism.\n(iv) Social science must maintain disciplinary boundaries.",
+          "options": {
+            "A": "(ii) only",
+            "B": "(i) and (iii) only",
+            "C": "(ii) and (iv) only",
+            "D": "(iii) and (iv) only"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Verbal Inference"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Two and a quarter hours back, when seen in a mirror, the reflection of a wall clock without number markings seemed to show 1:30. What is the actual current time shown by the clock?",
+          "options": {
+            "A": "8:15",
+            "B": "11:15",
+            "C": "12:15",
+            "D": "12:45"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Clocks"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "M and N start from the same location. M travels 10 km East and then 10 km North-East. N travels 5 km South and then 4 km South-East. What is the shortest distance (in km) between M and N at the end of their travel?",
+          "options": {
+            "A": "18.60",
+            "B": "22.50",
+            "C": "20.61",
+            "D": "25.00"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Directions and Distances"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "A wire of length 340 mm is to be cut into two parts. One of the parts is to be made into a square and the other into a rectangle where sides are in the ratio of 1:2. What is the length of the side of the square (in mm) such that the combined area of the square and the rectangle is a MINIMUM?",
+          "options": {
+            "A": "30",
+            "B": "40",
+            "C": "120",
+            "D": "180"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Mensuration"
+        }
+      ]
+    },
+    {
+      "title": "Electronics and Communication Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "NUMERIC",
+          "text": "The value of $x$ for which the matrix $A = \\begin{bmatrix} 3 & 2 & 4 \\\\ 9 & 7 & 13 \\\\ -6 & -4 & -9+x \\end{bmatrix}$ has zero as an eigenvalue is ______",
+          "answer": "0.95,1.05",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 2,
+          "type": "NUMERIC",
+          "text": "Consider the complex valued function $f(z) = 2z^3 + b\\,|z|^3$ where $z$ is a complex variable. The value of $b$ for which the function $f(z)$ is analytic is ______",
+          "answer": "0.0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Functions"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "As $x$ varies from −1 to +3, which one of the following describes the behaviour of the function $f(x) = x^3 - 3x^2 + 1$?",
+          "options": {
+            "A": "$f(x)$ increases monotonically.",
+            "B": "$f(x)$ increases, then decreases and increases again.",
+            "C": "$f(x)$ decreases, then increases and decreases again.",
+            "D": "$f(x)$ increases and then decreases."
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "How many distinct values of $x$ satisfy the equation $\\sin(x) = x/2$, where $x$ is in radians?",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4 or more"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Nonlinear Equations"
+        },
+        {
+          "number": 5,
+          "type": "NUMERIC",
+          "text": "Consider the time-varying vector $\\mathbf{I} = \\hat{\\mathbf{x}}\\,15\\cos(\\omega t) + \\hat{\\mathbf{y}}\\,5\\sin(\\omega t)$ in Cartesian coordinates, where $\\omega > 0$ is a constant. When the vector magnitude $|\\mathbf{I}|$ is at its minimum value, the angle $\\theta$ that $\\mathbf{I}$ makes with the $x$ axis (in degrees, such that $0 \\le \\theta \\le 180$) is ______",
+          "answer": "90",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Analysis"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown below, $V_S$ is a constant voltage source and $I_L$ is a constant current load.\n\nThe value of $I_L$ that maximizes the power absorbed by the constant current load is",
+          "image": "q6.png",
+          "options": {
+            "A": "$\\frac{V_S}{4R}$",
+            "B": "$\\frac{V_S}{2R}$",
+            "C": "$\\frac{V_S}{R}$",
+            "D": "$\\infty$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Maximum Power Transfer"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "The switch has been in position 1 for a long time and abruptly changes to position 2 at $t = 0$.\n\nIf time $t$ is in seconds, the capacitor voltage $V_C$ (in volts) for $t > 0$ is given by",
+          "image": "q7.png",
+          "options": {
+            "A": "$4(1 - \\exp(-t/0.5))$",
+            "B": "$10 - 6\\exp(-t/0.5)$",
+            "C": "$4(1 - \\exp(-t/0.6))$",
+            "D": "$10 - 6\\exp(-t/0.6)$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Transient Analysis"
+        },
+        {
+          "number": 8,
+          "type": "NUMERIC",
+          "text": "The figure shows an RLC circuit with a sinusoidal current source.\n\nAt resonance, the ratio $|\\mathbf{I_L}|/|\\mathbf{I_R}|$, i.e., the ratio of the magnitudes of the inductor current phasor and the resistor current phasor, is ______",
+          "image": "q8.png",
+          "answer": "0.30,0.34",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Resonance"
+        },
+        {
+          "number": 9,
+          "type": "NUMERIC",
+          "text": "The z-parameter matrix for the two-port network shown is\n\n$$\\begin{bmatrix} 2j\\omega & j\\omega \\\\ j\\omega & 3+2j\\omega \\end{bmatrix},$$\n\nwhere the entries are in Ω. Suppose $Z_b(j\\omega) = R_b + j\\omega$.\n\nThen the value of $R_b$ (in Ω) equals ______",
+          "image": "q9.png",
+          "answer": "2.98,3.02",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Two-Port Networks"
+        },
+        {
+          "number": 10,
+          "type": "NUMERIC",
+          "text": "The energy of the signal $x(t) = \\frac{\\sin(4\\pi t)}{4\\pi t}$ is ______",
+          "answer": "0.24,0.26",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Signal Energy"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "The Ebers-Moll model of a BJT is valid",
+          "options": {
+            "A": "only in active mode",
+            "B": "only in active and saturation modes",
+            "C": "only in active and cut-off modes",
+            "D": "in active, saturation and cut-off modes"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electronic Devices",
+          "topic": "Bipolar Junction Transistor"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "A long-channel NMOS transistor is biased in the linear region with $V_{DS} = 50$ mV and is used as a resistance. Which one of the following statements is NOT correct?",
+          "options": {
+            "A": "If the device width $W$ is increased, the resistance decreases.",
+            "B": "If the threshold voltage is reduced, the resistance decreases.",
+            "C": "If the device length $L$ is increased, the resistance increases.",
+            "D": "If $V_{GS}$ is increased, the resistance increases."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electronic Devices",
+          "topic": "MOSFET"
+        },
+        {
+          "number": 13,
+          "type": "NUMERIC",
+          "text": "Assume that the diode in the figure has $V_{on} = 0.7\\ V$, but is otherwise ideal.\n\nThe magnitude of the current $i_2$ (in mA) is equal to ______",
+          "image": "q13.png",
+          "answer": "0.25",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Diode Circuits"
+        },
+        {
+          "number": 14,
+          "type": "NUMERIC",
+          "text": "Resistor $R_1$ in the circuit below has been adjusted so that $I_1 = 1$ mA. The bipolar transistors Q1 and Q2 are perfectly matched and have very high current gain, so their base currents are negligible. The supply voltage $V_{cc}$ is 6 V. The thermal voltage $kT/q$ is 26 mV.\n\nThe value of $R_2$ (in Ω) for which $I_2 = 100$ µA is ______",
+          "image": "q14.png",
+          "answer": "570,610",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Current Mirrors"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following statements is correct about an ac-coupled common-emitter amplifier operating in the mid-band region?",
+          "options": {
+            "A": "The device parasitic capacitances behave like open circuits, whereas coupling and bypass capacitances behave like short circuits.",
+            "B": "The device parasitic capacitances, coupling capacitances and bypass capacitances behave like open circuits.",
+            "C": "The device parasitic capacitances, coupling capacitances and bypass capacitances behave like short circuits.",
+            "D": "The device parasitic capacitances behave like short circuits, whereas coupling and bypass capacitances behave like open circuits."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog Circuits",
+          "topic": "Common-Emitter Amplifier"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "Transistor geometries in a CMOS inverter have been adjusted to meet the requirement for worst case charge and discharge times for driving a load capacitor C. This design is to be converted to that of a NOR circuit in the same technology, so that its worst case charge and discharge times while driving the same capacitor are similar. The channel lengths of all transistors are to be kept unchanged. Which one of the following statements is correct?",
+          "image": "q16.png",
+          "options": {
+            "A": "Widths of PMOS transistors should be doubled, while widths of NMOS transistors should be halved.",
+            "B": "Widths of PMOS transistors should be doubled, while widths of NMOS transistors should not be changed.",
+            "C": "Widths of PMOS transistors should be halved, while widths of NMOS transistors should not be changed.",
+            "D": "Widths of PMOS transistors should be unchanged, while widths of NMOS transistors should be halved."
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "CMOS Logic"
+        },
+        {
+          "number": 17,
+          "type": "NUMERIC",
+          "text": "Assume that all the digital gates in the circuit shown in the figure are ideal, the resistor $R = 10\\ k\\Omega$ and the supply voltage is $5\\ V$. The D flip-flops $D_1$, $D_2$, $D_3$, $D_4$ and $D_5$ are initialized with logic values 0,1,0,1 and 0, respectively. The clock has a 30% duty cycle.\n\nThe average power dissipated (in mW) in the resistor $R$ is ______",
+          "image": "q17.png",
+          "answer": "1.45,1.55",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Digital Circuits",
+          "topic": "Shift Registers"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "A 4:1 multiplexer is to be used for generating the output carry of a full adder. A and B are the bits to be added while $C_{\\text{in}}$ is the input carry and $C_{\\text{out}}$ is the output carry. A and B are to be used as the select bits with A being the more significant select bit.\n\nWhich one of the following statements correctly describes the choice of signals to be connected to the inputs $I_0$, $I_1$, $I_2$ and $I_3$ so that the output is $C_{\\text{out}}$?",
+          "image": "q18.png",
+          "options": {
+            "A": "$I_0 = 0$, $I_1 = C_{\\text{in}}$, $I_2 = C_{\\text{in}}$ and $I_3 = 1$",
+            "B": "$I_0 = 1$, $I_1 = C_{\\text{in}}$, $I_2 = C_{\\text{in}}$ and $I_3 = 1$",
+            "C": "$I_0 = C_{\\text{in}}$, $I_1 = 0$, $I_2 = 1$ and $I_3 = C_{\\text{in}}$",
+            "D": "$I_0 = 0$, $I_1 = C_{\\text{in}}$, $I_2 = 1$ and $I_3 = C_{\\text{in}}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "Multiplexers"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "The response of the system $G(s) = \\frac{s-2}{(s+1)(s+3)}$ to the unit step input $u(t)$ is $y(t)$.\n\nThe value of $\\frac{dy}{dt}$ at $t = 0^+$ is ______",
+          "answer": "0.96,1.04",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Time Response"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "The number and direction of encirclements around the point $-1 + j0$ in the complex plane by the Nyquist plot of $G(s) = \\frac{1-s}{4+2s}$ is",
+          "options": {
+            "A": "zero.",
+            "B": "one, anti-clockwise.",
+            "C": "one, clockwise.",
+            "D": "two, clockwise."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Nyquist Criterion"
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "A discrete memoryless source has an alphabet $\\{a_1, a_2, a_3, a_4\\}$ with corresponding probabilities $\\left\\{\\frac{1}{2}, \\frac{1}{4}, \\frac{1}{8}, \\frac{1}{8}\\right\\}$. The minimum required average codeword length in bits to represent this source for error-free reconstruction is ______",
+          "answer": "1.74,1.76",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Source Coding"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "A speech signal is sampled at 8 kHz and encoded into PCM format using 8 bits/sample. The PCM data is transmitted through a baseband channel via 4-level PAM. The minimum bandwidth (in kHz) required for transmission is ______",
+          "answer": "15.9,16.1",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Pulse Code Modulation"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "A uniform and constant magnetic field $\\mathbf{B} = \\hat{\\mathbf{z}}B$ exists in the $\\hat{\\mathbf{z}}$ direction in vacuum. A particle of mass $m$ with a small charge $q$ is introduced into this region with an initial velocity $\\mathbf{v} = \\hat{\\mathbf{x}}v_x + \\hat{\\mathbf{z}}v_z$. Given that $B$, $m$, $q$, $v_x$ and $v_z$ are all non-zero, which one of the following describes the eventual trajectory of the particle?",
+          "options": {
+            "A": "Helical motion in the $\\hat{\\mathbf{z}}$ direction.",
+            "B": "Circular motion in the $xy$ plane.",
+            "C": "Linear motion in the $\\hat{\\mathbf{z}}$ direction.",
+            "D": "Linear motion in the $\\hat{\\mathbf{x}}$ direction."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetics",
+          "topic": "Motion in Magnetic Field"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "Let the electric field vector of a plane electromagnetic wave propagating in a homogenous medium be expressed as $\\mathbf{E} = \\hat{\\mathbf{x}}E_x e^{-j(\\omega t - \\beta z)}$, where the propagation constant $\\beta$ is a function of the angular frequency $\\omega$. Assume that $\\beta(\\omega)$ and $E_x$ are known and are real. From the information available, which one of the following CANNOT be determined?",
+          "options": {
+            "A": "The type of polarization of the wave.",
+            "B": "The group velocity of the wave.",
+            "C": "The phase velocity of the wave.",
+            "D": "The power flux through the $z = 0$ plane."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetics",
+          "topic": "Plane Waves"
+        },
+        {
+          "number": 25,
+          "type": "NUMERIC",
+          "text": "Light from free space is incident at an angle $\\theta_i$ to the normal of the facet of a step-index large core optical fibre. The core and cladding refractive indices are $n_1 = 1.5$ and $n_2 = 1.4$, respectively.\n\nThe maximum value of $\\theta_i$ (in degrees) for which the incident light will be guided in the core of the fibre is ______",
+          "image": "q25.png",
+          "answer": "32,33",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Optical Fibre"
+        },
+        {
+          "number": 26,
+          "type": "NUMERIC",
+          "text": "The ordinary differential equation\n\n$$\\frac{dx}{dt} = -3x + 2, \\text{ with } x(0) = 1$$\n\nis to be solved using the forward Euler method. The largest time step that can be used to solve the equation without making the numerical solution unstable is ______",
+          "answer": "0.6,0.7",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Methods"
+        },
+        {
+          "number": 27,
+          "type": "NUMERIC",
+          "text": "Suppose C is the closed curve defined as the circle $x^2 + y^2 = 1$ with C oriented anti-clockwise. The value of $\\oint (xy^2\\,dx + x^2y\\,dy)$ over the curve C equals ______",
+          "answer": "-0.03,0.03",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Line Integrals"
+        },
+        {
+          "number": 28,
+          "type": "NUMERIC",
+          "text": "Two random variables $X$ and $Y$ are distributed according to\n\n$$f_{X,Y}(x,y) = \\begin{cases} (x+y), & 0 \\le x \\le 1,\\ 0 \\le y \\le 1 \\\\ 0, & \\text{otherwise.} \\end{cases}$$\n\nThe probability $P(X + Y \\le 1)$ is ______",
+          "answer": "0.32,0.34",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Joint Distributions"
+        },
+        {
+          "number": 29,
+          "type": "NUMERIC",
+          "text": "The matrix $A = \\begin{bmatrix} a & 0 & 3 & 7 \\\\ 2 & 5 & 1 & 3 \\\\ 0 & 0 & 2 & 4 \\\\ 0 & 0 & 0 & b \\end{bmatrix}$ has $\\det(A) = 100$ and $\\text{trace}(A) = 14$.\n\nThe value of $|a - b|$ is ______",
+          "answer": "2.9,3.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Determinants and Trace"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "In the given circuit, each resistor has a value equal to 1 Ω.\n\nWhat is the equivalent resistance across the terminals $a$ and $b$?",
+          "image": "q30.png",
+          "options": {
+            "A": "1/6 Ω",
+            "B": "1/3 Ω",
+            "C": "9/20 Ω",
+            "D": "8/15 Ω"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Equivalent Resistance"
+        },
+        {
+          "number": 31,
+          "type": "NUMERIC",
+          "text": "In the circuit shown in the figure, the magnitude of the current (in amperes) through $R_2$ is ______",
+          "image": "q31.png",
+          "answer": "4.9,5.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Dependent Sources"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "A continuous-time filter with transfer function $H(s) = \\frac{2s+6}{s^2+6s+8}$ is converted to a discrete-time filter with transfer function $G(z) = \\frac{2z^2 - 0.5032\\,z}{z^2 - 0.5032\\,z + k}$ so that the impulse response of the continuous-time filter, sampled at 2 Hz, is identical at the sampling instants to the impulse response of the discrete time filter. The value of $k$ is ______",
+          "answer": "0.04,0.06",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Digital Filters"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "The Discrete Fourier Transform (DFT) of the 4-point sequence\n\n$x[n] = \\{x[0], x[1], x[2], x[3]\\} = \\{3, 2, 3, 4\\}$ is\n\n$X[k] = \\{X[0], X[1], X[2], X[3]\\} = \\{12, 2j, 0, -2j\\}$.\n\nIf $X_1[k]$ is the DFT of the 12-point sequence $x_1[n] = \\{3, 0, 0, 2, 0, 0, 3, 0, 0, 4, 0, 0\\}$, the value of $\\left|\\frac{X_1[8]}{X_1[11]}\\right|$ is ______",
+          "answer": "5.9,6.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Discrete Fourier Transform"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "The switch S in the circuit shown has been closed for a long time. It is opened at time $t = 0$ and remains open after that. Assume that the diode has zero reverse current and zero forward voltage drop.\n\nThe steady state magnitude of the capacitor voltage $V_C$ (in volts) is ______",
+          "image": "q34.png",
+          "answer": "99,101",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Transient Analysis"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "A voltage $V_G$ is applied across a MOS capacitor with metal gate and p-type silicon substrate at T=300 K. The inversion carrier density (in number of carriers per unit area) for $V_G = 0.8$ V is $2 \\times 10^{11}$ cm$^{-2}$. For $V_G = 1.3$ V, the inversion carrier density is $4 \\times 10^{11}$ cm$^{-2}$. What is the value of the inversion carrier density for $V_G = 1.8$ V?",
+          "options": {
+            "A": "$4.5 \\times 10^{11}$ cm$^{-2}$",
+            "B": "$6.0 \\times 10^{11}$ cm$^{-2}$",
+            "C": "$7.2 \\times 10^{11}$ cm$^{-2}$",
+            "D": "$8.4 \\times 10^{11}$ cm$^{-2}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electronic Devices",
+          "topic": "MOS Capacitor"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider avalanche breakdown in a silicon $p^+n$ junction. The $n$-region is uniformly doped with a donor density $N_D$. Assume that breakdown occurs when the magnitude of the electric field at any point in the device becomes equal to the critical field $E_{crit}$. Assume $E_{crit}$ to be independent of $N_D$. If the built-in voltage of the $p^+n$ junction is much smaller than the breakdown voltage, $V_{BR}$, the relationship between $V_{BR}$ and $N_D$ is given by",
+          "options": {
+            "A": "$V_{BR} \\times \\sqrt{N_D}$ = constant",
+            "B": "$N_D \\times \\sqrt{V_{BR}}$ = constant",
+            "C": "$N_D \\times V_{BR}$ = constant",
+            "D": "$N_D / V_{BR}$ = constant"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electronic Devices",
+          "topic": "Avalanche Breakdown"
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "Consider a region of silicon devoid of electrons and holes, with an ionized donor density of $N_d^+ = 10^{17}$ cm$^{-3}$. The electric field at $x = 0$ is 0 V/cm and the electric field at $x = L$ is 50 kV/cm in the positive $x$ direction. Assume that the electric field is zero in the $y$ and $z$ directions at all points.\n\nGiven $q = 1.6 \\times 10^{-19}$ coulomb, $\\epsilon_0 = 8.85 \\times 10^{-14}$ F/cm, $\\epsilon_r = 11.7$ for silicon, the value of $L$ in nm is ______",
+          "image": "q37.png",
+          "answer": "30,34",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "Depletion Region"
+        },
+        {
+          "number": 38,
+          "type": "NUMERIC",
+          "text": "Consider a long-channel NMOS transistor with source and body connected together. Assume that the electron mobility is independent of $V_{GS}$ and $V_{DS}$. Given,\n\n$g_m = 0.5\\ \\mu$A/V for $V_{DS} = 50$ mV and $V_{GS} = 2$ V,\n$g_d = 8\\ \\mu$A/V for $V_{GS} = 2$ V and $V_{DS} = 0$ V,\n\nwhere $g_m = \\frac{\\partial I_D}{\\partial V_{GS}}$ and $g_d = \\frac{\\partial I_D}{\\partial V_{DS}}$\n\nThe threshold voltage (in volts) of the transistor is ______",
+          "answer": "1.18,1.22",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "MOSFET"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "The figure shows a half-wave rectifier with a 475 $\\mu$F filter capacitor. The load draws a constant current $I_O = 1$ A from the rectifier. The figure also shows the input voltage $V_i$, the output voltage $V_C$ and the peak-to-peak voltage ripple $u$ on $V_C$. The input voltage $V_i$ is a triangle-wave with an amplitude of 10 V and a period of 1 ms.\n\nThe value of the ripple $u$ (in volts) is ______",
+          "image": "q39.png",
+          "answer": "1.9,2.2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Rectifiers"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "In the opamp circuit shown, the Zener diodes $Z1$ and $Z2$ clamp the output voltage $V_O$ to +5 V or −5 V. The switch S is initially closed and is opened at time $t = 0$.\n\nThe time $t = t_1$ (in seconds) at which $V_O$ changes state is ______",
+          "image": "q40.png",
+          "answer": "0.7,0.9",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Comparators"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "An opamp has a finite open loop voltage gain of 100. Its input offset voltage $V_{ios}$ (= +5mV) is modeled as shown in the circuit below. The amplifier is ideal in all other respects. $V_{\\text{input}}$ is 25 mV.\n\nThe output voltage (in millivolts) is ______",
+          "image": "q41.png",
+          "answer": "400,425",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "An 8 Kbyte ROM with an active low Chip Select input ($\\overline{\\text{CS}}$) is to be used in an 8085 microprocessor based system. The ROM should occupy the address range 1000H to 2FFFH. The address lines are designated as $A_{15}$ to $A_0$, where $A_{15}$ is the most significant address bit. Which one of the following logic expressions will generate the correct $\\overline{\\text{CS}}$ signal for this ROM?",
+          "options": {
+            "A": "$A_{15} + A_{14} + (A_{13} \\cdot A_{12} + \\overline{A_{13}} \\cdot \\overline{A_{12}})$",
+            "B": "$A_{15} \\cdot A_{14} \\cdot (A_{13} + A_{12})$",
+            "C": "$\\overline{A_{15}} \\cdot \\overline{A_{14}} \\cdot (A_{13} \\cdot \\overline{A_{12}} + \\overline{A_{13}} \\cdot A_{12})$",
+            "D": "$\\overline{A_{15}} + \\overline{A_{14}} + A_{13} \\cdot A_{12}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "Memory Address Decoding"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "In an N bit flash ADC, the analog voltage is fed simultaneously to $2^N - 1$ comparators. The output of the comparators is then encoded to a binary format using digital circuits. Assume that the analog voltage source $V_{\\text{in}}$ (whose output is being converted to digital format) has a source resistance of 75 Ω as shown in the circuit diagram below and the input capacitance of each comparator is 8 pF. The input must settle to an accuracy of 1/2 LSB even for a full scale input change for proper conversion. Assume that the time taken by the thermometer to binary encoder is negligible.\n\nIf the flash ADC has 8 bit resolution, which one of the following alternatives is closest to the maximum sampling rate ?",
+          "image": "q43.png",
+          "options": {
+            "A": "1 megasamples per second",
+            "B": "6 megasamples per second",
+            "C": "64 megasamples per second",
+            "D": "256 megasamples per second"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "Analog to Digital Converters"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "The state transition diagram for a finite state machine with states A, B and C, and binary inputs X, Y and Z, is shown in the figure.\n\nWhich one of the following statements is correct?",
+          "image": "q44.png",
+          "options": {
+            "A": "Transitions from State A are ambiguously defined.",
+            "B": "Transitions from State B are ambiguously defined.",
+            "C": "Transitions from State C are ambiguously defined.",
+            "D": "All of the state transitions are defined unambiguously."
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "Finite State Machines"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "In the feedback system shown below $G(s) = \\frac{1}{(s^2+2s)}$.\n\nThe step response of the closed-loop system should have minimum settling time and have no overshoot.\n\nThe required value of gain $k$ to achieve this is ______",
+          "image": "q45.png",
+          "answer": "0.95,1.05",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Time Response"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "In the feedback system shown below $G(s) = \\frac{1}{(s+1)(s+2)(s+3)}$.\n\nThe positive value of $k$ for which the gain margin of the loop is exactly 0 dB and the phase margin of the loop is exactly zero degree is ______",
+          "image": "q46.png",
+          "answer": "59.5,60.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Gain and Phase Margin"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "The asymptotic Bode phase plot of $G(s) = \\frac{k}{(s+0.1)(s+10)(s+p_1)}$, with $k$ and $p_1$ both positive, is shown below.\n\nThe value of $p_1$ is ______",
+          "image": "q47.png",
+          "answer": "0.95,1.05",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Bode Plot"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "An information source generates a binary sequence $\\{\\alpha_n\\}$. $\\alpha_n$ can take one of the two possible values −1 and +1 with equal probability and are statistically independent and identically distributed. This sequence is precoded to obtain another sequence $\\{\\beta_n\\}$, as $\\beta_n = \\alpha_n + k\\,\\alpha_{n-3}$. The sequence $\\{\\beta_n\\}$ is used to modulate a pulse $g(t)$ to generate the baseband signal\n\n$X(t) = \\sum_{n=-\\infty}^{\\infty} \\beta_n g(t - nT)$, where $g(t) = \\begin{cases} 1, & 0 \\le t \\le T \\\\ 0, & \\text{otherwise.} \\end{cases}$\n\nIf there is a null at $f = \\frac{1}{3T}$ in the power spectral density of $X(t)$, then $k$ is ______",
+          "answer": "-1.01,-0.99",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Power Spectral Density"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "An ideal band-pass channel 500 Hz - 2000 Hz is deployed for communication. A modem is designed to transmit bits at the rate of 4800 bits/s using 16-QAM. The roll-off factor of a pulse with a raised cosine spectrum that utilizes the entire frequency band is ______",
+          "answer": "0.24,0.26",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Pulse Shaping"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "Consider a random process $X(t) = 3V(t) - 8$, where $V(t)$ is a zero mean stationary random process with autocorrelation $R_v(\\tau) = 4e^{-5|\\tau|}$. The power in $X(t)$ is ______",
+          "answer": "99,101",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Random Processes"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "A binary communication system makes use of the symbols “zero” and “one”. There are channel errors. Consider the following events:\n\n$x_0$ : a \"zero\" is transmitted\n$x_1$ : a \"one\" is transmitted\n$y_0$ : a \"zero\" is received\n$y_1$ : a \"one\" is received\n\nThe following probabilities are given: $P(x_0) = \\frac{1}{2}$, $P(y_0|x_0) = \\frac{3}{4}$, and $P(y_0|x_1) = \\frac{1}{2}$. The information in bits that you obtain when you learn which symbol has been received (while you know that a “zero” has been transmitted) is ______",
+          "answer": "0.80,0.82",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Information Theory"
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "The parallel-plate capacitor shown in the figure has movable plates. The capacitor is charged so that the energy stored in it is $E$ when the plate separation is $d$. The capacitor is then isolated electrically and the plates are moved such that the plate separation becomes $2d$.\n\nAt this new plate separation, what is the energy stored in the capacitor, neglecting fringing effects?",
+          "image": "q52.png",
+          "options": {
+            "A": "$2E$",
+            "B": "$\\sqrt{2}E$",
+            "C": "$E$",
+            "D": "$E/2$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetics",
+          "topic": "Capacitance and Energy"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "A lossless microstrip transmission line consists of a trace of width $w$. It is drawn over a practically infinite ground plane and is separated by a dielectric slab of thickness $t$ and relative permittivity $\\varepsilon_r > 1$. The inductance per unit length and the characteristic impedance of this line are $L$ and $Z_0$, respectively.\n\nWhich one of the following inequalities is always satisfied?",
+          "image": "q53.png",
+          "options": {
+            "A": "$Z_0 > \\sqrt{\\frac{Lt}{\\varepsilon_0\\varepsilon_r w}}$",
+            "B": "$Z_0 < \\sqrt{\\frac{Lt}{\\varepsilon_0\\varepsilon_r w}}$",
+            "C": "$Z_0 > \\sqrt{\\frac{Lw}{\\varepsilon_0\\varepsilon_r t}}$",
+            "D": "$Z_0 < \\sqrt{\\frac{Lw}{\\varepsilon_0\\varepsilon_r t}}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetics",
+          "topic": "Transmission Lines"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "A microwave circuit consisting of lossless transmission lines $T_1$ and $T_2$ is shown in the figure. The plot shows the magnitude of the input reflection coefficient $\\Gamma$ as a function of frequency $f$. The phase velocity of the signal in the transmission lines is $2 \\times 10^8$ m/s.\n\nThe length $L$ (in meters) of $T_2$ is ______",
+          "image": "q54.png",
+          "answer": "0.09,0.11",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Transmission Lines"
+        },
+        {
+          "number": 55,
+          "type": "SINGLE_CORRECT",
+          "text": "A positive charge $q$ is placed at $x = 0$ between two infinite metal plates placed at $x = -d$ and at $x = +d$ respectively. The metal plates lie in the $yz$ plane.\n\nThe charge is at rest at $t = 0$, when a voltage $+V$ is applied to the plate at $-d$ and voltage $-V$ is applied to the plate at $x = +d$. Assume that the quantity of the charge $q$ is small enough that it does not perturb the field set up by the metal plates. The time that the charge $q$ takes to reach the right plate is proportional to",
+          "image": "q55.png",
+          "options": {
+            "A": "$d / V$",
+            "B": "$\\sqrt{d} / V$",
+            "C": "$d / \\sqrt{V}$",
+            "D": "$\\sqrt{d/V}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetics",
+          "topic": "Electrostatics"
+        }
+      ]
+    }
+  ]
+}

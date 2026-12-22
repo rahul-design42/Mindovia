@@ -127,7 +127,7 @@ test('practice: the pool, a session and checked answers', async () => {
 
   // Checking an answer gives the solution and counts it.
   const right = await check(e.fed1, ['B'], ann.token);
-  assert.deepEqual(right.data, { state: 'right', correct: ['B'], explanation: 'Because.' });
+  assert.deepEqual(right.data, { state: 'right', correct: ['B'], also: [], explanation: 'Because.' });
   assert.equal((await check(e.fed2, ['A'], ann.token)).data.state, 'wrong');
   assert.equal((await check(e.parl, [], ann.token)).data.state, 'skipped');
   assert.equal((await check(e.plain, ['B', 'A'], ann.token)).data.state, 'right', 'several right answers, in any order');

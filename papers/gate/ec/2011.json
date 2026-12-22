@@ -1,0 +1,1120 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ec-2011",
+  "exam": "GATE",
+  "branch": "EC",
+  "year": 2011,
+  "set": null,
+  "title": "GATE 2011 Electronics and Communication Engineering",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "EC2011.pdf",
+    "answerKey": "missing"
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "text": "The channel resistance of an N-channel JFET shown in the figure below is 600 Ω when the full channel thickness ($t_{ch}$) of 10 μm is available for conduction. The built-in voltage of the gate P$^+$ N junction ($V_{bi}$) is $-1$ V. When the gate to source voltage ($V_{GS}$) is 0 V, the channel is depleted by 1 μm on each side due to the built-in voltage and hence the thickness available for conduction is only 8 μm.",
+      "image": "p1.png"
+    },
+    {
+      "id": "p2",
+      "text": "The input-output transfer function of a plant $H(s)=\\frac{100}{s(s+10)^2}$. The plant is placed in a unity negative feedback configuration as shown in the figure below.",
+      "image": "p2.png"
+    },
+    {
+      "id": "p3",
+      "text": "A four-phase and an eight-phase signal constellation are shown in the figure below.",
+      "image": "p3.png"
+    },
+    {
+      "id": "p4",
+      "text": "In the circuit shown below, assume that the voltage drop across a forward biased diode is 0.7 V. The thermal voltage $V_t=kT/q=25$mV. The small signal input $v_i=V_p\\cos(\\omega t)$ where $V_p=100$ mV.",
+      "image": "p4.png"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Electronics and Communication Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "The modes in a rectangular waveguide are denoted by TE$_{mn}$/TM$_{mn}$ where m and n are the eigen numbers along the larger and smaller dimensions of the waveguide respectively. Which one of the following statements is TRUE?",
+          "options": {
+            "A": "The TM$_{10}$ mode of the waveguide does not exist",
+            "B": "The TE$_{10}$ mode of the waveguide does not exist",
+            "C": "The TM$_{10}$ and the TE$_{10}$ modes both exist and have the same cut-off frequencies",
+            "D": "The TM$_{10}$ and the TM$_{01}$ modes both exist and have the same cut-off frequencies"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetics",
+          "topic": "Waveguides"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The Column-1 lists the attributes and the Column-2 lists the modulation systems. Match the attribute to the modulation system that best meets it.\n\nColumn-1\nP. Power efficient transmission of signals\nQ. Most bandwidth efficient transmission of voice signals\nR. Simplest receiver structure\nS. Bandwidth efficient transmission of signals with significant dc component\n\nColumn-2\nI. Conventional AM\nII. FM\nIII. VSB\nIV. SSB-SC",
+          "options": {
+            "A": "P-IV, Q-II, R-I, S-III",
+            "B": "P-II, Q-IV, R-I, S-III",
+            "C": "P-III, Q-II, R-I, S-IV",
+            "D": "P-II, Q-IV, R-III, S-I"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Communications",
+          "topic": "Analog Modulation"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "The differential equation $100\\frac{d^2y}{dt^2}-20\\frac{dy}{dt}+y=x(t)$ describes a system with an input $x(t)$ and an output $y(t)$. The system, which is initially relaxed, is excited by a unit step input. The output $y(t)$ can be represented by the waveform",
+          "optionImages": {
+            "A": "q3-a.png",
+            "B": "q3-b.png",
+            "C": "q3-c.png",
+            "D": "q3-d.png"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "System Response"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "For the transfer function $G(j\\omega)=5+j\\omega$, the corresponding Nyquist plot for positive frequency has the form",
+          "optionImages": {
+            "A": "q4-a.png",
+            "B": "q4-b.png",
+            "C": "q4-c.png",
+            "D": "q4-d.png"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Nyquist Plot"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "The trigonometric Fourier series of an even function does not have the",
+          "options": {
+            "A": "dc term",
+            "B": "cosine terms",
+            "C": "sine terms",
+            "D": "odd harmonic terms"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Fourier Series"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "When the output Y in the circuit below is “1”, it implies that data has",
+          "image": "q6.png",
+          "options": {
+            "A": "changed from “0” to “1”",
+            "B": "changed from “1” to “0”",
+            "C": "changed in either direction",
+            "D": "not changed"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "Flip-Flops"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "The logic function implemented by the circuit below is (ground implies a logic “0”)",
+          "image": "q7.png",
+          "options": {
+            "A": "F = AND(P,Q)",
+            "B": "F = OR(P,Q)",
+            "C": "F = XNOR(P,Q)",
+            "D": "F = XOR(P,Q)"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "Multiplexers"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "The circuit below implements a filter between the input current $i_i$ and the output voltage $v_o$. Assume that the opamp is ideal. The filter implemented is a",
+          "image": "q8.png",
+          "options": {
+            "A": "low pass filter",
+            "B": "band pass filter",
+            "C": "band stop filter",
+            "D": "high pass filter"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog Circuits",
+          "topic": "Active Filters"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "A silicon PN junction is forward biased with a constant current at room temperature. When the temperature is increased by 10°C, the forward bias voltage across the PN junction",
+          "options": {
+            "A": "increases by 60 mV",
+            "B": "decreases by 60 mV",
+            "C": "increases by 25 mV",
+            "D": "decreases by 25 mV"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electronic Devices",
+          "topic": "PN Junction"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown below, the Norton equivalent current in amperes with respect to the terminals P and Q is",
+          "image": "q10.png",
+          "options": {
+            "A": "$6.4-j4.8$",
+            "B": "$6.56-j7.87$",
+            "C": "$10+j0$",
+            "D": "$16+j0$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Norton Equivalent"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown below, the value of $R_L$ such that the power transferred to $R_L$ is maximum is",
+          "image": "q11.png",
+          "options": {
+            "A": "5 Ω",
+            "B": "10 Ω",
+            "C": "15 Ω",
+            "D": "20 Ω"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Maximum Power Transfer"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of the integral $\\oint_c\\frac{-3z+4}{(z^2+4z+5)}\\,dz$ where $c$ is the circle $|z|=1$ is given by",
+          "options": {
+            "A": "0",
+            "B": "1/10",
+            "C": "4/5",
+            "D": "1"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Analysis"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "A transmission line of characteristic impedance 50 Ω is terminated by a 50 Ω load. When excited by a sinusoidal voltage source at 10 GHz, the phase difference between two points spaced 2 mm apart on the line is found to be $\\pi/4$ radians. The phase velocity of the wave along the line is",
+          "options": {
+            "A": "$0.8\\times10^8\\ \\text{m/s}$",
+            "B": "$1.2\\times10^8\\ \\text{m/s}$",
+            "C": "$1.6\\times10^8\\ \\text{m/s}$",
+            "D": "$3\\times10^8\\ \\text{m/s}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetics",
+          "topic": "Transmission Lines"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following statements regarding the complex Poynting vector $\\vec{P}$ for the power radiated by a point source in an infinite homogeneous and lossless medium. $\\text{Re}(\\vec{P})$ denotes the real part of $\\vec{P}$, $S$ denotes a spherical surface whose centre is at the point source, and $\\hat{n}$ denotes the unit surface normal on $S$. Which of the following statements is TRUE?",
+          "options": {
+            "A": "$\\text{Re}(\\vec{P})$ remains constant at any radial distance from the source",
+            "B": "$\\text{Re}(\\vec{P})$ increases with increasing radial distance from the source",
+            "C": "$\\oiint\\limits_S\\text{Re}\\left(\\vec{P}\\right).\\,\\hat{n}\\,dS$ remains constant at any radial distance from the source",
+            "D": "$\\oiint\\limits_S\\text{Re}\\left(\\vec{P}\\right).\\,\\hat{n}\\,dS$ decreases with increasing radial distance from the source"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetics",
+          "topic": "Poynting Vector"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "An analog signal is band-limited to 4 kHz, sampled at the Nyquist rate and the samples are quantized into 4 levels. The quantized levels are assumed to be independent and equally probable. If we transmit two quantized samples per second, the information rate is",
+          "options": {
+            "A": "1 bit/sec",
+            "B": "2 bits/sec",
+            "C": "3 bits/sec",
+            "D": "4 bits/sec"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Communications",
+          "topic": "Information Theory"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "The root locus plot for a system is given below. The open loop transfer function corresponding to this plot is given by",
+          "image": "q16.png",
+          "options": {
+            "A": "$G(s)H(s)=k\\frac{s(s+1)}{(s+2)(s+3)}$",
+            "B": "$G(s)H(s)=k\\frac{(s+1)}{s(s+2)(s+3)^2}$",
+            "C": "$G(s)H(s)=k\\frac{1}{s(s-1)(s+2)(s+3)}$",
+            "D": "$G(s)H(s)=k\\frac{(s+1)}{s(s+2)(s+3)}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Root Locus"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "A system is defined by its impulse response $h(n)=2^n u(n-2)$. The system is",
+          "options": {
+            "A": "stable and causal",
+            "B": "causal but not stable",
+            "C": "stable but not causal",
+            "D": "unstable and noncausal"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "LTI Systems"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "If the unit step response of a network is $(1-e^{-\\alpha t})$, then its unit impulse response is",
+          "options": {
+            "A": "$\\alpha e^{-\\alpha t}$",
+            "B": "$\\alpha^{-1}e^{-\\alpha t}$",
+            "C": "$(1-\\alpha^{-1})e^{-\\alpha t}$",
+            "D": "$(1-\\alpha)e^{-\\alpha t}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Impulse Response"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "The output Y in the circuit below is always “1” when",
+          "image": "q19.png",
+          "options": {
+            "A": "two or more of the inputs P, Q, R are “0”",
+            "B": "two or more of the inputs P, Q, R are “1”",
+            "C": "any odd number of the inputs P, Q, R is “0”",
+            "D": "any odd number of the inputs P, Q, R is “1”"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "Combinational Circuits"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown below, capacitors $C_1$ and $C_2$ are very large and are shorts at the input frequency. $v_i$ is a small signal input. The gain magnitude $\\left|v_o/v_i\\right|$ at 10 Mrad/s is",
+          "image": "q20.png",
+          "options": {
+            "A": "maximum",
+            "B": "minimum",
+            "C": "unity",
+            "D": "zero"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog Circuits",
+          "topic": "BJT Amplifiers"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "Drift current in semiconductors depends upon",
+          "options": {
+            "A": "only the electric field",
+            "B": "only the carrier concentration gradient",
+            "C": "both the electric field and the carrier concentration",
+            "D": "both the electric field and the carrier concentration gradient"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electronic Devices",
+          "topic": "Carrier Transport"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "A Zener diode, when used in voltage stabilization circuits, is biased in",
+          "options": {
+            "A": "reverse bias region below the breakdown voltage",
+            "B": "reverse breakdown region",
+            "C": "forward bias region",
+            "D": "forward bias constant current mode"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electronic Devices",
+          "topic": "Zener Diode"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "The circuit shown below is driven by a sinusoidal input $v_i=V_p\\cos(t/RC)$. The steady state output $v_o$ is",
+          "image": "q23.png",
+          "options": {
+            "A": "$(V_p/3)\\cos(t/RC)$",
+            "B": "$(V_p/3)\\sin(t/RC)$",
+            "C": "$(V_p/2)\\cos(t/RC)$",
+            "D": "$(V_p/2)\\sin(t/RC)$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Sinusoidal Steady State"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a closed surface $S$ surrounding a volume V. If $\\vec{r}$ is the position vector of a point inside $S$, with $\\hat{n}$ the unit normal on $S$, the value of the integral $\\oiint\\limits_S 5\\vec{r}\\,.\\,\\hat{n}\\,dS$ is",
+          "options": {
+            "A": "3V",
+            "B": "5V",
+            "C": "10V",
+            "D": "15V"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "The solution of the differential equation $\\frac{dy}{dx}=ky$, $y(0)=c$ is",
+          "options": {
+            "A": "$x=ce^{-ky}$",
+            "B": "$x=ke^{cy}$",
+            "C": "$y=ce^{kx}$",
+            "D": "$y=ce^{-kx}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "The electric and magnetic fields for a TEM wave of frequency 14 GHz in a homogeneous medium of relative permittivity $\\varepsilon_r$ and relative permeability $\\mu_r=1$ are given by\n\n$$\\vec{E}=E_p e^{j(\\omega t-280\\pi y)}\\hat{u}_z\\ \\text{V/m}$$\n\n$$\\vec{H}=3e^{j(\\omega t-280\\pi y)}\\hat{u}_x\\ \\text{A/m}$$\n\nAssuming the speed of light in free space to be $3\\times10^8$ m/s, the intrinsic impedance of free space to be $120\\pi$, the relative permittivity $\\varepsilon_r$ of the medium and the electric field amplitude $E_p$ are",
+          "options": {
+            "A": "$\\varepsilon_r=3,\\ E_p=120\\pi$",
+            "B": "$\\varepsilon_r=3,\\ E_p=360\\pi$",
+            "C": "$\\varepsilon_r=9,\\ E_p=360\\pi$",
+            "D": "$\\varepsilon_r=9,\\ E_p=120\\pi$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetics",
+          "topic": "Plane Waves"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "A message signal $m(t)=\\cos 2000\\pi t+4\\cos 4000\\pi t$ modulates the carrier $c(t)=\\cos 2\\pi f_c t$ where $f_c=1$ MHz to produce an AM signal. For demodulating the generated AM signal using an envelope detector, the time constant RC of the detector circuit should satisfy",
+          "options": {
+            "A": "$0.5\\text{ ms}<\\text{RC}<1\\text{ ms}$",
+            "B": "$1\\ \\mu\\text{s}\\ll\\text{RC}<0.5\\text{ ms}$",
+            "C": "$\\text{RC}\\ll 1\\ \\mu\\text{s}$",
+            "D": "$\\text{RC}\\gg 0.5\\text{ ms}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Communications",
+          "topic": "Envelope Detector"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "The block diagram of a system with one input $u$ and two outputs $y_1$ and $y_2$ is given below.\n\nA state space model of the above system in terms of the state vector $\\underline{x}$ and the output vector $\\underline{y}=[y_1\\ \\ y_2]^T$ is",
+          "image": "q28.png",
+          "options": {
+            "A": "$\\dot{\\underline{x}}=[2]\\underline{x}+[1]u;\\quad \\underline{y}=[1\\ \\ 2]\\underline{x}$",
+            "B": "$\\dot{\\underline{x}}=[-2]\\underline{x}+[1]u;\\quad \\underline{y}=\\begin{bmatrix}1\\\\2\\end{bmatrix}\\underline{x}$",
+            "C": "$\\dot{\\underline{x}}=\\begin{bmatrix}-2&0\\\\0&-2\\end{bmatrix}\\underline{x}+\\begin{bmatrix}1\\\\1\\end{bmatrix}u;\\quad \\underline{y}=[1\\ \\ 2]\\underline{x}$",
+            "D": "$\\dot{\\underline{x}}=\\begin{bmatrix}2&0\\\\0&2\\end{bmatrix}\\underline{x}+\\begin{bmatrix}1\\\\1\\end{bmatrix}u;\\quad \\underline{y}=\\begin{bmatrix}1\\\\2\\end{bmatrix}\\underline{x}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "State Space Analysis"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "Two systems $H_1(z)$ and $H_2(z)$ are connected in cascade as shown below. The overall output y(n) is the same as the input x(n) with a one unit delay. The transfer function of the second system $H_2(z)$ is",
+          "image": "q29.png",
+          "options": {
+            "A": "$\\frac{(1-0.6z^{-1})}{z^{-1}(1-0.4z^{-1})}$",
+            "B": "$\\frac{z^{-1}(1-0.6z^{-1})}{(1-0.4z^{-1})}$",
+            "C": "$\\frac{z^{-1}(1-0.4z^{-1})}{(1-0.6z^{-1})}$",
+            "D": "$\\frac{(1-0.4z^{-1})}{z^{-1}(1-0.6z^{-1})}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Z-Transform"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "An 8085 assembly language program is given below. Assume that the carry flag is initially unset. The content of the accumulator after the execution of the program is\n```\nMVI A, 07H\nRLC\nMOV B,A\nRLC\nRLC\nADD B\nRRC\n```",
+          "options": {
+            "A": "8CH",
+            "B": "64H",
+            "C": "23H",
+            "D": "15H"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "8085 Microprocessor"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "The first six points of the 8-point DFT of a real valued sequence are $5$, $1-j3$, $0$, $3-j4$, $0$ and $3+j4$. The last two points of the DFT are respectively",
+          "options": {
+            "A": "$0,\\ 1-j3$",
+            "B": "$0,\\ 1+j3$",
+            "C": "$1+j3,\\ 5$",
+            "D": "$1-j3,\\ 5$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Discrete Fourier Transform"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "For the BJT $Q_1$ in the circuit shown below, $\\beta=\\infty$, $V_{BEon}=0.7$V, $V_{CEsat}=0.7$V. The switch is initially closed. At time $t=0$, the switch is opened. The time $t$ at which $Q_1$ leaves the active region is",
+          "image": "q32.png",
+          "options": {
+            "A": "10 ms",
+            "B": "25 ms",
+            "C": "50 ms",
+            "D": "100 ms"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog Circuits",
+          "topic": "BJT Circuits"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown below, the network N is described by the following $Y$ matrix: $Y=\\begin{bmatrix}0.1\\,\\text{S}&-0.01\\,\\text{S}\\\\0.01\\,\\text{S}&0.1\\,\\text{S}\\end{bmatrix}$. The voltage gain $\\frac{V_2}{V_1}$ is",
+          "image": "q33.png",
+          "options": {
+            "A": "$1/90$",
+            "B": "$-1/90$",
+            "C": "$-1/99$",
+            "D": "$-1/11$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Two-Port Networks"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown below, the initial charge on the capacitor is 2.5 mC, with the voltage polarity as indicated. The switch is closed at time $t=0$. The current $i(t)$ at a time $t$ after the switch is closed is",
+          "image": "q34.png",
+          "options": {
+            "A": "$i(t)=15\\exp(-2\\times10^3t)\\text{ A}$",
+            "B": "$i(t)=5\\exp(-2\\times10^3t)\\text{ A}$",
+            "C": "$i(t)=10\\exp(-2\\times10^3t)\\text{ A}$",
+            "D": "$i(t)=-5\\exp(-2\\times10^3t)\\text{ A}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Transient Analysis"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "The system of equations\n\n$x+y+z=6$\n$x+4y+6z=20$\n$x+4y+\\lambda z=\\mu$\n\nhas NO solution for values of $\\lambda$ and $\\mu$ given by",
+          "options": {
+            "A": "$\\lambda=6,\\ \\mu=20$",
+            "B": "$\\lambda=6,\\ \\mu\\neq20$",
+            "C": "$\\lambda\\neq6,\\ \\mu=20$",
+            "D": "$\\lambda\\neq6,\\ \\mu\\neq20$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Linear Algebra"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "A fair dice is tossed two times. The probability that the second toss results in a value that is higher than the first toss is",
+          "options": {
+            "A": "2/36",
+            "B": "2/6",
+            "C": "5/12",
+            "D": "1/2"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "A current sheet $\\vec{J}=10\\hat{u}_y$ A/m lies on the dielectric interface $x=0$ between two dielectric media with $\\varepsilon_{r1}=5$, $\\mu_{r1}=1$ in Region-1 $(x<0)$ and $\\varepsilon_{r2}=2$, $\\mu_{r2}=2$ in Region-2 $(x>0)$. If the magnetic field in Region-1 at $x=0^-$ is $\\vec{H}_1=3\\hat{u}_x+30\\hat{u}_y$ A/m, the magnetic field in Region-2 at $x=0^+$ is",
+          "image": "q37.png",
+          "options": {
+            "A": "$\\vec{H}_2=1.5\\hat{u}_x+30\\hat{u}_y-10\\hat{u}_z\\ \\text{A/m}$",
+            "B": "$\\vec{H}_2=3\\hat{u}_x+30\\hat{u}_y-10\\hat{u}_z\\ \\text{A/m}$",
+            "C": "$\\vec{H}_2=1.5\\hat{u}_x+40\\hat{u}_y\\ \\text{A/m}$",
+            "D": "$\\vec{H}_2=3\\hat{u}_x+30\\hat{u}_y+10\\hat{u}_z\\ \\text{A/m}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetics",
+          "topic": "Boundary Conditions"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "A transmission line of characteristic impedance 50 Ω is terminated in a load impedance $Z_L$. The VSWR of the line is measured as 5 and the first of the voltage maxima in the line is observed at a distance of $\\lambda/4$ from the load. The value of $Z_L$ is",
+          "options": {
+            "A": "10 Ω",
+            "B": "250 Ω",
+            "C": "$(19.23+j46.15)\\ \\Omega$",
+            "D": "$(19.23-j46.15)\\ \\Omega$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetics",
+          "topic": "Transmission Lines"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "X(t) is a stationary random process with autocorrelation function $R_X(\\tau)=\\exp(-\\pi\\tau^2)$. This process is passed through the system shown below. The power spectral density of the output process Y(t) is",
+          "image": "q39.png",
+          "options": {
+            "A": "$(4\\pi^2f^2+1)\\exp(-\\pi f^2)$",
+            "B": "$(4\\pi^2f^2-1)\\exp(-\\pi f^2)$",
+            "C": "$(4\\pi^2f^2+1)\\exp(-\\pi f)$",
+            "D": "$(4\\pi^2f^2-1)\\exp(-\\pi f)$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Communications",
+          "topic": "Random Processes"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "The output of a 3-stage Johnson (twisted-ring) counter is fed to a digital-to-analog (D/A) converter as shown in the figure below. Assume all states of the counter to be unset initially. The waveform which represents the D/A converter output $V_o$ is",
+          "image": "q40.png",
+          "optionImages": {
+            "A": "q40-a.png",
+            "B": "q40-b.png",
+            "C": "q40-c.png",
+            "D": "q40-d.png"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "Counters and D/A Converters"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "Two D flip-flops are connected as a synchronous counter that goes through the following $Q_B\\,Q_A$ sequence $00\\to11\\to01\\to10\\to00\\to\\cdots$\n\nThe connections to the inputs $D_A$ and $D_B$ are",
+          "options": {
+            "A": "$D_A=Q_B,\\ D_B=Q_A$",
+            "B": "$D_A=\\overline{Q}_A,\\ D_B=\\overline{Q}_B$",
+            "C": "$D_A=(Q_A\\overline{Q}_B+\\overline{Q}_AQ_B),\\ D_B=Q_A$",
+            "D": "$D_A=(Q_AQ_B+\\overline{Q}_A\\overline{Q}_B),\\ D_B=\\overline{Q}_B$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "Synchronous Counters"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown below, for the MOS transistors, $\\mu_nC_{ox}=100\\ \\mu\\text{A/V}^2$ and the threshold voltage $V_T=1$ V. The voltage $V_x$ at the source of the upper transistor is",
+          "image": "q42.png",
+          "options": {
+            "A": "1 V",
+            "B": "2 V",
+            "C": "3 V",
+            "D": "3.67 V"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog Circuits",
+          "topic": "MOSFET Circuits"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "An input $x(t)=\\exp(-2t)u(t)+\\delta(t-6)$ is applied to an LTI system with impulse response $h(t)=u(t)$. The output is",
+          "options": {
+            "A": "$[1-\\exp(-2t)]\\,u(t)+u(t+6)$",
+            "B": "$[1-\\exp(-2t)]\\,u(t)+u(t-6)$",
+            "C": "$0.5[1-\\exp(-2t)]\\,u(t)+u(t+6)$",
+            "D": "$0.5[1-\\exp(-2t)]\\,u(t)+u(t-6)$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "LTI Systems"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "For a BJT, the common-base current gain $\\alpha=0.98$ and the collector base junction reverse bias saturation current $I_{CO}=0.6\\ \\mu$A. This BJT is connected in the common emitter mode and operated in the active region with a base drive current $I_B=20\\ \\mu$A. The collector current $I_C$ for this mode of operation is",
+          "options": {
+            "A": "0.98 mA",
+            "B": "0.99 mA",
+            "C": "1.0 mA",
+            "D": "1.01 mA"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electronic Devices",
+          "topic": "Bipolar Junction Transistor"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "If $F(s)=L[f(t)]=\\frac{2(s+1)}{s^2+4s+7}$ then the initial and final values of $f(t)$ are respectively",
+          "options": {
+            "A": "0, 2",
+            "B": "2, 0",
+            "C": "0, 2/7",
+            "D": "2/7, 0"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown below, the current I is equal to",
+          "image": "q46.png",
+          "options": {
+            "A": "$1.4\\angle0^\\circ\\text{ A}$",
+            "B": "$2.0\\angle0^\\circ\\text{ A}$",
+            "C": "$2.8\\angle0^\\circ\\text{ A}$",
+            "D": "$3.2\\angle0^\\circ\\text{ A}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "AC Circuits"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "A numerical solution of the equation $f(x)=x+\\sqrt{x}-3=0$ can be obtained using Newton-Raphson method. If the starting value is $x=2$ for the iteration, the value of $x$ that is to be used in the next step is",
+          "options": {
+            "A": "0.306",
+            "B": "0.739",
+            "C": "1.694",
+            "D": "2.306"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Methods"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "The channel resistance when $V_{GS}=0$ V is",
+          "options": {
+            "A": "480 Ω",
+            "B": "600 Ω",
+            "C": "750 Ω",
+            "D": "1000 Ω"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electronic Devices",
+          "topic": "JFET",
+          "passage": "p1"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "The channel resistance when $V_{GS}=-3$ V is",
+          "options": {
+            "A": "360 Ω",
+            "B": "917 Ω",
+            "C": "1000 Ω",
+            "D": "3000 Ω"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electronic Devices",
+          "topic": "JFET",
+          "passage": "p1"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "The signal flow graph that DOES NOT model the plant transfer function $H(s)$ is",
+          "optionImages": {
+            "A": "q50-a.png",
+            "B": "q50-b.png",
+            "C": "q50-c.png",
+            "D": "q50-d.png"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Signal Flow Graphs",
+          "passage": "p2"
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "The gain margin of the system under closed loop unity negative feedback is",
+          "options": {
+            "A": "0 dB",
+            "B": "20 dB",
+            "C": "26 dB",
+            "D": "46 dB"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Gain Margin",
+          "passage": "p2"
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "For the constraint that the minimum distance between pairs of signal points be $d$ for both constellations, the radii $r_1$ and $r_2$ of the circles are",
+          "options": {
+            "A": "$r_1=0.707d,\\ r_2=2.782d$",
+            "B": "$r_1=0.707d,\\ r_2=1.932d$",
+            "C": "$r_1=0.707d,\\ r_2=1.545d$",
+            "D": "$r_1=0.707d,\\ r_2=1.307d$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Communications",
+          "topic": "Digital Modulation",
+          "passage": "p3"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "Assuming high SNR and that all signals are equally probable, the additional average transmitted signal energy required by the 8-PSK signal to achieve the same error probability as the 4-PSK signal is",
+          "options": {
+            "A": "11.90 dB",
+            "B": "8.73 dB",
+            "C": "6.79 dB",
+            "D": "5.33 dB"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Digital Modulation",
+          "passage": "p3"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "The bias current $I_{DC}$ through the diodes is",
+          "options": {
+            "A": "1 mA",
+            "B": "1.28 mA",
+            "C": "1.5 mA",
+            "D": "2 mA"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog Circuits",
+          "topic": "Diode Circuits",
+          "passage": "p4"
+        },
+        {
+          "number": 55,
+          "type": "SINGLE_CORRECT",
+          "text": "The ac output voltage $v_{ac}$ is",
+          "options": {
+            "A": "$0.25\\cos(\\omega t)\\text{ mV}$",
+            "B": "$1\\cos(\\omega t)\\text{ mV}$",
+            "C": "$2\\cos(\\omega t)\\text{ mV}$",
+            "D": "$22\\cos(\\omega t)\\text{ mV}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Diode Circuits",
+          "passage": "p4"
+        }
+      ]
+    },
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 56,
+          "type": "SINGLE_CORRECT",
+          "text": "The question below consists of a pair of related words followed by four pairs of words. Select the pair that best expresses the relation in the original pair:\n\nGladiator : Arena",
+          "options": {
+            "A": "dancer : stage",
+            "B": "commuter : train",
+            "C": "teacher : classroom",
+            "D": "lawyer : courtroom"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Analogies"
+        },
+        {
+          "number": 57,
+          "type": "SINGLE_CORRECT",
+          "text": "There are two candidates P and Q in an election. During the campaign, 40% of the voters promised to vote for P, and rest for Q. However, on the day of election 15% of the voters went back on their promise to vote for P and instead voted for Q. 25% of the voters went back on their promise to vote for Q and instead voted for P. Suppose, P lost by 2 votes, then what was the total number of voters?",
+          "options": {
+            "A": "100",
+            "B": "110",
+            "C": "90",
+            "D": "95"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Percentages"
+        },
+        {
+          "number": 58,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most appropriate word from the options given below to complete the following sentence:\n\nIt was her view that the country’s problems had been ______ by foreign technocrats, so that to invite them to come back would be counter-productive.",
+          "options": {
+            "A": "identified",
+            "B": "ascertained",
+            "C": "exacerbated",
+            "D": "analysed"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the word from the options given below that is most nearly opposite in meaning to the given word:\n\nFrequency",
+          "options": {
+            "A": "periodicity",
+            "B": "rarity",
+            "C": "gradualness",
+            "D": "persistency"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Antonyms"
+        },
+        {
+          "number": 60,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most appropriate word from the options given below to complete the following sentence:\n\nUnder ethical guidelines recently adopted by the Indian Medical Association, human genes are to be manipulated only to correct diseases for which ______ treatments are unsatisfactory.",
+          "options": {
+            "A": "similar",
+            "B": "most",
+            "C": "uncommon",
+            "D": "available"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 61,
+          "type": "SINGLE_CORRECT",
+          "text": "The horse has played a little known but very important role in the field of medicine. Horses were injected with toxins of diseases until their blood built up immunities. Then a serum was made from their blood. Serums to fight with diphtheria and tetanus were developed this way.\n\nIt can be inferred from the passage, that horses were",
+          "options": {
+            "A": "given immunity to diseases",
+            "B": "generally quite immune to diseases",
+            "C": "given medicines to fight toxins",
+            "D": "given diphtheria and tetanus serums"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "The fuel consumed by a motorcycle during a journey while traveling at various speeds is indicated in the graph below.\n\nThe distances covered during four laps of the journey are listed in the table below\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Lap}&\\begin{array}{c}\\text{Distance}\\\\\\text{(kilometres)}\\end{array}&\\begin{array}{c}\\text{Average speed}\\\\\\text{(kilometres per hour)}\\end{array}\\\\\\hline \\text{P}&15&15\\\\\\hline \\text{Q}&75&45\\\\\\hline \\text{R}&40&75\\\\\\hline \\text{S}&10&10\\\\\\hline\\end{array}$$\n\nFrom the given data, we can conclude that the fuel consumed per kilometre was least during the lap",
+          "image": "ga-q62.png",
+          "options": {
+            "A": "P",
+            "B": "Q",
+            "C": "R",
+            "D": "S"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Data Interpretation"
+        },
+        {
+          "number": 63,
+          "type": "SINGLE_CORRECT",
+          "text": "Three friends, R, S and T shared toffee from a bowl. R took $1/3^{\\text{rd}}$ of the toffees, but returned four to the bowl. S took $1/4^{\\text{th}}$ of what was left but returned three toffees to the bowl. T took half of the remainder but returned two back into the bowl. If the bowl had 17 toffees left, how many toffees were originally there in the bowl?",
+          "options": {
+            "A": "38",
+            "B": "31",
+            "C": "48",
+            "D": "41"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Fractions"
+        },
+        {
+          "number": 64,
+          "type": "SINGLE_CORRECT",
+          "text": "Given that $f(y)=|y|/y$, and q is any non-zero real number, the value of $|f(q)-f(-q)|$ is",
+          "options": {
+            "A": "$0$",
+            "B": "$-1$",
+            "C": "$1$",
+            "D": "$2$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Functions"
+        },
+        {
+          "number": 65,
+          "type": "SINGLE_CORRECT",
+          "text": "The sum of n terms of the series 4+44+444+.... is",
+          "options": {
+            "A": "$(4/81)\\,[10^{n+1}-9n-1]$",
+            "B": "$(4/81)\\,[10^{n-1}-9n-1]$",
+            "C": "$(4/81)\\,[10^{n+1}-9n-10]$",
+            "D": "$(4/81)\\,[10^n-9n-10]$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Series"
+        }
+      ]
+    }
+  ]
+}

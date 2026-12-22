@@ -1,0 +1,937 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ce-2018-set-1",
+  "exam": "GATE",
+  "branch": "CE",
+  "year": 2018,
+  "set": 1,
+  "title": "GATE 2018 Civil Engineering, Set 1",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "CE1-2018.pdf",
+    "answerKey": "official"
+  },
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "“The driver applied the ______ as soon as she approached the hotel where she wanted to take a ______.”\n\nThe words that best fill the blanks in the above sentence are",
+          "options": {
+            "A": "brake, break",
+            "B": "break, break",
+            "C": "brake, brake",
+            "D": "break, brake"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Fill in the Blanks"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "“It is no surprise that every society has had codes of behaviour; however, the nature of these codes is often ______.”\n\nThe word that best fills the blank in the above sentence is",
+          "options": {
+            "A": "unpredictable",
+            "B": "simple",
+            "C": "expected",
+            "D": "strict"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Fill in the Blanks"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Hema’s age is 5 years more than twice Hari’s age. Suresh’s age is 13 years less than 10 times Hari’s age. If Suresh is 3 times as old as Hema, how old is Hema?",
+          "options": {
+            "A": "14",
+            "B": "17",
+            "C": "18",
+            "D": "19"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Ages"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Tower A is 90 m tall and tower B is 140 m tall. They are 100 m apart. A horizontal skywalk connects the floors at 70 m in both the towers. If a taut rope connects the top of tower A to the bottom of tower B, at what distance (in meters) from tower A will the rope intersect the skywalk?",
+          "options": {
+            "A": "22.22",
+            "B": "50",
+            "C": "57.87",
+            "D": "77.78"
+          },
+          "answer": null,
+          "cancelled": true,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Heights and Distances",
+          "note": "Official key: Marks to All."
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "The temperature $T$ in a room varies as a function of the outside temperature $T_0$ and the number of persons in the room $p$, according to the relation $T = \\text{K}(\\Theta p + T_0)$, where $\\Theta$ and $\\text{K}$ are constants. What would be the value of $\\Theta$ given the following data?\n\n$$\\begin{array}{|c|c|c|}\\hline T_0 & p & T \\\\ \\hline 25 & 2 & 32.4 \\\\ \\hline 30 & 5 & 42.0 \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "0.8",
+            "B": "1.0",
+            "C": "2.0",
+            "D": "10.0"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Linear Equations"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "A fruit seller sold a basket of fruits at 12.5% loss. Had he sold it for Rs. 108 more, he would have made a 10% gain. What is the loss in Rupees incurred by the fruit seller?",
+          "options": {
+            "A": "48",
+            "B": "52",
+            "C": "60",
+            "D": "108"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Profit and Loss"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "The price of a wire made of a superalloy material is proportional to the square of its length. The price of 10 m length of the wire is Rs. 1600. What would be the total price (in Rs.) of two wires of lengths 4 m and 6m?",
+          "options": {
+            "A": "768",
+            "B": "832",
+            "C": "1440",
+            "D": "1600"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Proportion"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following function(s) is an accurate description of the graph for the range(s) indicated?\n\n(i) $y = 2x + 4$ for $-3 \\le x \\le -1$\n(ii) $y = |x - 1|$ for $-1 \\le x \\le 2$\n(iii) $y = \\left||x| - 1\\right|$ for $-1 \\le x \\le 2$\n(iv) $y = 1$ for $2 \\le x \\le 3$",
+          "image": "ga-q8.png",
+          "options": {
+            "A": "(i), (ii) and (iii) only.",
+            "B": "(i), (ii) and (iv) only.",
+            "C": "(i) and (iv) only.",
+            "D": "(ii) and (iv) only."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Graphs of Functions"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a sequence of numbers $a_1, a_2, a_3, \\cdots, a_n$ where $a_n = \\frac{1}{n} - \\frac{1}{n+2}$, for each integer $n > 0$. What is the sum of the first 50 terms?",
+          "options": {
+            "A": "$\\left(1 + \\frac{1}{2}\\right) - \\frac{1}{50}$",
+            "B": "$\\left(1 + \\frac{1}{2}\\right) + \\frac{1}{50}$",
+            "C": "$\\left(1 + \\frac{1}{2}\\right) - \\left(\\frac{1}{51} + \\frac{1}{52}\\right)$",
+            "D": "$1 - \\left(\\frac{1}{51} + \\frac{1}{52}\\right)$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Sequences and Series"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Each of the letters arranged as below represents a unique integer from 1 to 9. The letters are positioned in the figure such that (A × B × C), (B × G × E) and (D × E × F) are equal. Which integer among the following choices cannot be represented by the letters A, B, C, D, E, F or G?",
+          "image": "ga-q10.png",
+          "options": {
+            "A": "4",
+            "B": "5",
+            "C": "6",
+            "D": "9"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Number Puzzles"
+        }
+      ]
+    },
+    {
+      "title": "Civil Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following matrices is singular?",
+          "options": {
+            "A": "$\\begin{bmatrix} 2 & 5 \\\\ 1 & 3 \\end{bmatrix}$",
+            "B": "$\\begin{bmatrix} 3 & 2 \\\\ 2 & 3 \\end{bmatrix}$",
+            "C": "$\\begin{bmatrix} 2 & 4 \\\\ 3 & 6 \\end{bmatrix}$",
+            "D": "$\\begin{bmatrix} 4 & 3 \\\\ 6 & 2 \\end{bmatrix}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrices",
+          "note": "The upper edges of the matrix brackets are cut off in the print; typed as square brackets."
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "For the given orthogonal matrix Q,\n\n$$Q = \\begin{bmatrix} 3/7 & 2/7 & 6/7 \\\\ -6/7 & 3/7 & 2/7 \\\\ 2/7 & 6/7 & -3/7 \\end{bmatrix}$$\n\nThe inverse is",
+          "options": {
+            "A": "$\\begin{bmatrix} 3/7 & 2/7 & 6/7 \\\\ -6/7 & 3/7 & 2/7 \\\\ 2/7 & 6/7 & -3/7 \\end{bmatrix}$",
+            "B": "$\\begin{bmatrix} -3/7 & -2/7 & -6/7 \\\\ 6/7 & -3/7 & -2/7 \\\\ -2/7 & -6/7 & 3/7 \\end{bmatrix}$",
+            "C": "$\\begin{bmatrix} 3/7 & -6/7 & 2/7 \\\\ 2/7 & 3/7 & 6/7 \\\\ 6/7 & 2/7 & -3/7 \\end{bmatrix}$",
+            "D": "$\\begin{bmatrix} -3/7 & 6/7 & -2/7 \\\\ -2/7 & -3/7 & -6/7 \\\\ -6/7 & -2/7 & 3/7 \\end{bmatrix}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrices"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "At the point $x = 0$, the function $f(x) = x^3$ has",
+          "options": {
+            "A": "local maximum",
+            "B": "local minimum",
+            "C": "both local maximum and minimum",
+            "D": "neither local maximum nor local minimum"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "A column of height $h$ with a rectangular cross-section of size $a \\times 2a$ has a buckling load of $P$. If the cross-section is changed to $0.5a \\times 3a$ and its height changed to $1.5h$, the buckling load of the redesigned column will be",
+          "options": {
+            "A": "$P/12$",
+            "B": "$P/4$",
+            "C": "$P/2$",
+            "D": "$3P/4$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Buckling of Columns"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "A steel column of ISHB 350 @72.4 kg/m is subjected to a factored axial compressive load of 2000 kN. The load is transferred to a concrete pedestal of grade M20 through a square base plate. Consider bearing strength of concrete as $0.45f_{ck}$, where $f_{ck}$ is the characteristic strength of concrete. Using limit state method and neglecting the self weight of base plate and steel column, the length of a side of the base plate to be provided is",
+          "options": {
+            "A": "39 cm",
+            "B": "42 cm",
+            "C": "45 cm",
+            "D": "48 cm"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Column Bases"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "The Le Chatelier apparatus is used to determine",
+          "options": {
+            "A": "compressive strength of cement",
+            "B": "fineness of cement",
+            "C": "setting time of cement",
+            "D": "soundness of cement"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Construction Materials and Management",
+          "topic": "Cement"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "The deformation in concrete due to sustained loading is",
+          "options": {
+            "A": "creep",
+            "B": "hydration",
+            "C": "segregation",
+            "D": "shrinkage"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Construction Materials and Management",
+          "topic": "Concrete"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "A solid circular beam with radius of 0.25 m and length of 2 m is subjected to a twisting moment of 20 kNm about the $z$-axis at the free end, which is the only load acting as shown in the figure. The shear stress component $\\tau_{xy}$ at Point ‘M’ in the cross-section of the beam at a distance of 1 m from the fixed end is",
+          "image": "q8.png",
+          "options": {
+            "A": "0.0 MPa",
+            "B": "0.51 MPa",
+            "C": "0.815 MPa",
+            "D": "2.0 MPa"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Torsion"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Two rectangular under-reinforced concrete beam sections X and Y are similar in all aspects except that the longitudinal compression reinforcement in section Y is 10% more. Which one of the following is the correct statement?",
+          "options": {
+            "A": "Section X has less flexural strength and is less ductile than section Y",
+            "B": "Section X has less flexural strength but is more ductile than section Y",
+            "C": "Sections X and Y have equal flexural strength but different ductility",
+            "D": "Sections X and Y have equal flexural strength and ductility"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Reinforced Concrete Beams"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "The percent reduction in the bearing capacity of a strip footing resting on sand under flooding condition (water level at the base of the footing) when compared to the situation where the water level is at a depth much greater than the width of footing, is approximately",
+          "options": {
+            "A": "0",
+            "B": "25",
+            "C": "50",
+            "D": "100"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Bearing Capacity"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "The width of a square footing and the diameter of a circular footing are equal. If both the footings are placed on the surface of sandy soil, the ratio of the ultimate bearing capacity of circular footing to that of square footing will be",
+          "options": {
+            "A": "4/3",
+            "B": "1",
+            "C": "3/4",
+            "D": "2/3"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Bearing Capacity"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "Bernoulli’s equation is applicable for",
+          "options": {
+            "A": "viscous and compressible fluid flow",
+            "B": "inviscid and compressible fluid flow",
+            "C": "inviscid and incompressible fluid flow",
+            "D": "viscous and incompressible fluid flow"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Bernoulli’s Equation"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "There are 20,000 vehicles operating in a city with an average annual travel of 12,000 km per vehicle. The NOx emission rate is 2.0 g/km per vehicle. The total annual release of NOx will be",
+          "options": {
+            "A": "4,80,000 kg",
+            "B": "4,800 kg",
+            "C": "480 kg",
+            "D": "48 kg"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Air Pollution"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "A bitumen sample has been graded as VG30 as per IS : 73-2013. The ‘30’ in the grade means that",
+          "options": {
+            "A": "penetration of bitumen at $25^\\circ\\text{C}$ is between 20 and 40",
+            "B": "viscosity of bitumen at $60^\\circ\\text{C}$ is between 2400 and 3600 Poise",
+            "C": "ductility of bitumen at $27^\\circ\\text{C}$ is more than 30 cm",
+            "D": "elastic recovery of bitumen at $15^\\circ\\text{C}$ is more than 30%"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Bitumen"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "The speed-density relationship for a road section is shown in the figure.\n\nThe shape of the flow-density relationship is",
+          "image": "q15.png",
+          "options": {
+            "A": "piecewise linear",
+            "B": "parabolic",
+            "C": "initially linear then parabolic",
+            "D": "initially parabolic then linear"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Flow"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "A well-designed signalized intersection is one in which the",
+          "options": {
+            "A": "crossing conflicts are increased",
+            "B": "total delay is minimized",
+            "C": "cycle time is equal to the sum of red and green times in all phases",
+            "D": "cycle time is equal to the sum of red and yellow times in all phases"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Signals"
+        },
+        {
+          "number": 17,
+          "type": "NUMERIC",
+          "text": "A flow field is given by $u = y^2$, $v = -xy$, $w = 0$. Value of the z-component of the angular velocity (in radians per unit time, up to two decimal places) at the point $(0, -1, 1)$ is ______",
+          "answer": "1.50",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Fluid Kinematics"
+        },
+        {
+          "number": 18,
+          "type": "NUMERIC",
+          "text": "The frequency distribution of the compressive strength of 20 concrete cube specimens is given in the table.\n\n$$\\begin{array}{|c|c|}\\hline f\\text{ (MPa)} & \\begin{array}{c}\\text{Number of specimens with}\\\\ \\text{compressive strength equal to }f\\end{array} \\\\ \\hline 23 & 4 \\\\ 28 & 2 \\\\ 22.5 & 5 \\\\ 31 & 5 \\\\ 29 & 4 \\\\ \\hline \\end{array}$$\n\nIf $\\mu$ is the mean strength of the specimens and $\\sigma$ is the standard deviation, the number of specimens (out of 20) with compressive strength less than $\\mu - 3\\sigma$ is ______",
+          "answer": "0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Construction Materials and Management",
+          "topic": "Statistics of Concrete Strength"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "In a fillet weld, the direct shear stress and bending tensile stress are 50 MPa and 150 MPa, respectively. As per IS 800: 2007, the equivalent stress (in MPa, up to two decimal places) will be ______",
+          "answer": "173.10,173.30",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Welded Connections"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "In a shrinkage limit test, the volume and mass of a dry soil pat are found to be 50 $\\text{cm}^3$ and 88 g, respectively. The specific gravity of the soil solids is 2.71 and the density of water is 1 g/cc. The shrinkage limit (in %, up to two decimal places) is ______",
+          "answer": "19.50,20.50",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Consistency Limits"
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "A core cutter of 130 mm height has inner and outer diameters of 100 mm and 106 mm, respectively. The area ratio of the core cutter (in %, up to two decimal places) is ______",
+          "answer": "12.30,12.40",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Soil Sampling"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "A 1:50 model of a spillway is to be tested in the laboratory. The discharge in the prototype spillway is 1000 $\\text{m}^3\\text{/s}$. The corresponding discharge (in $\\text{m}^3\\text{/s}$, up to two decimal places) to be maintained in the model, neglecting variation in acceleration due to gravity, is ______",
+          "answer": "0.05,0.06",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Model Analysis"
+        },
+        {
+          "number": 23,
+          "type": "NUMERIC",
+          "text": "A 10 m wide rectangular channel carries a discharge of 20 $\\text{m}^3\\text{/s}$ under critical condition. Using $g = 9.81\\ \\text{m/s}^2$, the specific energy (in m, up to two decimal places) is ______",
+          "answer": "1.10,1.20",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Open Channel Flow"
+        },
+        {
+          "number": 24,
+          "type": "NUMERIC",
+          "text": "For routing of flood in a given channel using the Muskingum method, two of the routing coefficients are estimated as $C_0 = -0.25$ and $C_1 = 0.55$. The value of the third coefficient $C_2$ would be ______",
+          "answer": "0.70",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Flood Routing"
+        },
+        {
+          "number": 25,
+          "type": "NUMERIC",
+          "text": "A city generates $40 \\times 10^6$ kg of municipal solid waste (MSW) per year, out of which only 10% is recovered/recycled and the rest goes to landfill. The landfill has a single lift of 3 m height and is compacted to a density of 550 $\\text{kg/m}^3$. If 80% of the landfill is assumed to be MSW, the landfill area (in $\\text{m}^2$, up to one decimal place) required would be ______",
+          "answer": "27271,27274",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Solid Waste Management"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of the integral $\\int_0^{\\pi} x \\cos^2 x\\, dx$ is",
+          "options": {
+            "A": "$\\pi^2/8$",
+            "B": "$\\pi^2/4$",
+            "C": "$\\pi^2/2$",
+            "D": "$\\pi^2$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Definite Integrals"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "A cantilever beam of length 2 m with a square section of side length 0.1 m is loaded vertically at the free end. The vertical displacement at the free end is 5 mm. The beam is made of steel with Young’s modulus of $2.0 \\times 10^{11}\\ \\text{N/m}^2$. The maximum bending stress at the fixed end of the cantilever is",
+          "options": {
+            "A": "20.0 MPa",
+            "B": "37.5 MPa",
+            "C": "60.0 MPa",
+            "D": "75.0 MPa"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Bending Stress"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "A cylinder of radius 250 mm and weight, W = 10 kN is rolled up an obstacle of height 50 mm by applying a horizontal force P at its centre as shown in the figure.\n\nAll interfaces are assumed frictionless. The minimum value of P is",
+          "image": "q28.png",
+          "options": {
+            "A": "4.5 kN",
+            "B": "5.0 kN",
+            "C": "6.0 kN",
+            "D": "7.5 kN"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Equilibrium of Forces"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "A plate in equilibrium is subjected to uniform stresses along its edges with magnitude $\\sigma_{xx} = 30$ MPa and $\\sigma_{yy} = 50$ MPa as shown in the figure.\n\nThe Young’s modulus of the material is $2 \\times 10^{11}\\ \\text{N/m}^2$ and the Poisson’s ratio is 0.3. If $\\sigma_{zz}$ is negligibly small and assumed to be zero, then the strain $\\varepsilon_{zz}$ is",
+          "image": "q29.png",
+          "options": {
+            "A": "$-120 \\times 10^{-6}$",
+            "B": "$-60 \\times 10^{-6}$",
+            "C": "0.0",
+            "D": "$120 \\times 10^{-6}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Stress and Strain"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "The figure shows a simply supported beam PQ of uniform flexural rigidity $EI$ carrying two moments $M$ and $2M$.\n\nThe slope at P will be",
+          "image": "q30.png",
+          "options": {
+            "A": "0",
+            "B": "$ML/(9EI)$",
+            "C": "$ML/(6EI)$",
+            "D": "$ML/(3EI)$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Slope and Deflection"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "A 0.5 m × 0.5 m square concrete pile is to be driven in a homogeneous clayey soil having undrained shear strength, $c_u$ = 50 kPa and unit weight, $\\gamma = 18.0\\ \\text{kN/m}^3$. The design capacity of the pile is 500 kN. The adhesion factor $\\alpha$ is given as 0.75. The length of the pile required for the above design load with a factor of safety of 2.0 is",
+          "options": {
+            "A": "5.2 m",
+            "B": "5.8 m",
+            "C": "11.8 m",
+            "D": "12.5 m"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Pile Foundations"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "A closed tank contains 0.5 m thick layer of mercury (specific gravity = 13.6) at the bottom. A 2.0 m thick layer of water lies above the mercury layer. A 3.0 m thick layer of oil (specific gravity = 0.6) lies above the water layer. The space above the oil layer contains air under pressure. The gauge pressure at the bottom of the tank is 196.2 $\\text{kN/m}^2$. The density of water is 1000 $\\text{kg/m}^3$ and the acceleration due to gravity is 9.81 $\\text{m/s}^2$. The value of pressure in the air space is",
+          "options": {
+            "A": "92.214 $\\text{kN/m}^2$",
+            "B": "95.644 $\\text{kN/m}^2$",
+            "C": "98.922 $\\text{kN/m}^2$",
+            "D": "99.321 $\\text{kN/m}^2$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Water Resources Engineering",
+          "topic": "Fluid Pressure"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "A rapid sand filter comprising a number of filter beds is required to produce 99 MLD of potable water. Consider water loss during backwashing as 5%, rate of filtration as 6.0 m/h and length to width ratio of filter bed as 1.35. The width of each filter bed is to be kept equal to 5.2 m. One additional filter bed is to be provided to take care of break-down, repair and maintenance. The total number of filter beds required will be",
+          "options": {
+            "A": "19",
+            "B": "20",
+            "C": "21",
+            "D": "22"
+          },
+          "answer": "C",
+          "alsoAccepted": [
+            "D"
+          ],
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environmental Engineering",
+          "topic": "Filtration",
+          "note": "Official key: C (or) D."
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "A priority intersection has a single-lane one-way traffic road crossing an undivided two-lane two-way traffic road. The traffic stream speed on the single-lane road is 20 kmph and the speed on the two-lane road is 50 kmph. The perception-reaction time is 2.5 s, coefficient of longitudinal friction is 0.38 and acceleration due to gravity is 9.81 $\\text{m/s}^2$. A clear sight triangle has to be ensured at this intersection. The minimum lengths of the sides of the sight triangle along the two-lane road and the single-lane road, respectively will be",
+          "options": {
+            "A": "50 m and 20 m",
+            "B": "61 m and 18 m",
+            "C": "111 m and 15 m",
+            "D": "122 m and 36 m"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Transportation Engineering",
+          "topic": "Sight Distance"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "The following details refer to a closed traverse:\n\n$$\\begin{array}{c} \\text{Consecutive coordinate} \\\\ \\begin{array}{|c|c|c|c|c|}\\hline \\text{Line} & \\text{Northing} & \\text{Southing} & \\text{Easting} & \\text{Westing} \\\\ & \\text{(m)} & \\text{(m)} & \\text{(m)} & \\text{(m)} \\\\ \\hline \\text{PQ} & \\text{-{}-{}-{}-} & 437 & 173 & \\text{-{}-{}-{}-} \\\\ \\hline \\text{QR} & 101 & \\text{-{}-{}-{}-} & 558 & \\text{-{}-{}-{}-} \\\\ \\hline \\text{RS} & 419 & \\text{-{}-{}-{}-} & \\text{-{}-{}-{}-} & 96 \\\\ \\hline \\text{SP} & \\text{-{}-{}-{}-} & 83 & \\text{-{}-{}-{}-} & 634 \\\\ \\hline \\end{array} \\end{array}$$\n\nThe length and direction (whole circle bearing) of closure, respectively are",
+          "options": {
+            "A": "1 m and $90^\\circ$",
+            "B": "2 m and $90^\\circ$",
+            "C": "1 m and $270^\\circ$",
+            "D": "2 m and $270^\\circ$"
+          },
+          "answer": "A",
+          "alsoAccepted": [
+            "C"
+          ],
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geomatics Engineering",
+          "topic": "Traversing",
+          "note": "In the print “Consecutive coordinate” is a heading inside the table, over its four number columns; the app cannot draw a joined cell, so it is typed above the table. Official key: A (or) C."
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "A square area (on the surface of the earth) with side 100 m and uniform height, appears as 1 $\\text{cm}^2$ on a vertical aerial photograph. The topographic map shows that a contour of 650 m passes through the area. If focal length of the camera lens is 150 mm, the height from which the aerial photograph was taken, is",
+          "options": {
+            "A": "800 m",
+            "B": "1500 m",
+            "C": "2150 m",
+            "D": "3150 m"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geomatics Engineering",
+          "topic": "Photogrammetry"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "The solution at $x = 1, t = 1$ of the partial differential equation $\\frac{\\partial^2 u}{\\partial x^2} = 25\\frac{\\partial^2 u}{\\partial t^2}$ subject to initial conditions of $u(0) = 3x$ and $\\frac{\\partial u}{\\partial t}(0) = 3$ is ______",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "4",
+            "D": "6"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Partial Differential Equations"
+        },
+        {
+          "number": 38,
+          "type": "NUMERIC",
+          "text": "The solution (up to three decimal places) at $x = 1$ of the differential equation $\\frac{d^2y}{dx^2} + 2\\frac{dy}{dx} + y = 0$ subject to boundary conditions $y(0) = 1$ and $\\frac{dy}{dx}(0) = -1$ is ______",
+          "answer": "0.36,0.37",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "Variation of water depth ($y$) in a gradually varied open channel flow is given by the first order differential equation\n\n$$\\frac{dy}{dx} = \\frac{1 - e^{-\\frac{10}{3}\\ln(y)}}{250 - 45e^{-3\\ln(y)}}$$\n\nGiven initial condition: $y(x = 0) = 0.8\\ m$. The depth (in m, up to three decimal places) of flow at a downstream section at $x$ = 1 m from one calculation step of Single Step Euler Method is ______",
+          "answer": "0.78,0.80",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Methods"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "An RCC short column (with lateral ties) of rectangular cross section of 250 mm × 300 mm is reinforced with four numbers of 16 mm diameter longitudinal bars. The grades of steel and concrete are Fe415 and M20, respectively. Neglect eccentricity effect. Considering limit state of collapse in compression (IS 456 : 2000), the axial load carrying capacity of the column (in kN, up to one decimal place), is ______",
+          "answer": "815,830",
+          "alsoAccepted": [
+            "905,920"
+          ],
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Reinforced Concrete Columns",
+          "note": "Official key: 815 to 830 (or) 905 to 920."
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "An RCC beam of rectangular cross section has factored shear of 200 kN at its critical section. Its width $b$ is 250 mm and effective depth $d$ is 350 mm. Assume design shear strength $\\tau_c$ of concrete as 0.62 $\\text{N/mm}^2$ and maximum allowable shear stress $\\tau_{c,max}$ in concrete as 2.8 $\\text{N/mm}^2$. If two legged 10 mm diameter vertical stirrups of Fe250 grade steel are used, then the required spacing (in cm, up to one decimal place) as per limit state method will be ______",
+          "answer": "7.0,9.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Shear in Concrete Beams"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "The dimensions of a symmetrical welded I-section are shown in the figure.\n\nThe plastic section modulus about the weaker axis (in $\\text{cm}^3$, up to one decimal place) is ______",
+          "image": "q42.png",
+          "answer": "88.0,92.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Plastic Section Modulus"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "Consider the deformable pin-jointed truss with loading, geometry and section properties as shown in the figure.\n\nGiven that $E = 2 \\times 10^{11}\\ \\text{N/m}^2$, $A = 10\\ \\text{mm}^2$, $L$ = 1 m and $P$ = 1 kN. The horizontal displacement of Joint C (in mm, up to one decimal place) is ______",
+          "image": "q43.png",
+          "answer": "2.60,2.80",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Trusses"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "At a construction site, a contractor plans to make an excavation as shown in the figure.\n\nThe water level in the adjacent river is at an elevation of +20.0 m. Unit weight of water is 10 $\\text{kN/m}^3$. The factor of safety (up to two decimal places) against sand boiling for the proposed excavation is ______",
+          "image": "q44.png",
+          "answer": "1.00,1.03",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Seepage"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "A conventional drained triaxial compression test was conducted on a normally consolidated clay sample under an effective confining pressure of 200 kPa. The deviator stress at failure was found to be 400 kPa. An identical specimen of the same clay sample is isotropically consolidated to a confining pressure of 200 kPa and subjected to standard undrained triaxial compression test. If the deviator stress at failure is 150 kPa, the pore pressure developed (in kPa, up to one decimal place) is ______",
+          "answer": "124,126",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Shear Strength"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "The void ratio of a soil is 0.55 at an effective normal stress of 140 kPa. The compression index of the soil is 0.25. In order to reduce the void ratio to 0.4, an increase in the magnitude of effective normal stress (in kPa, up to one decimal place) should be ______",
+          "answer": "416.0,420.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Consolidation"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "A rigid smooth retaining wall of height 7 m with vertical backface retains saturated clay as backfill. The saturated unit weight and undrained cohesion of the backfill are 17.2 $\\text{kN/m}^3$ and 20 kPa, respectively. The difference in the active lateral forces on the wall (in kN per meter length of wall, up to two decimal places), before and after the occurrence of tension cracks is ______",
+          "answer": "45,49",
+          "alsoAccepted": [
+            "-49,-45"
+          ],
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Earth Pressure",
+          "note": "Official key: 45 to 49 (or) -49 to -45."
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "Rainfall depth over a watershed is monitored through six number of well distributed rain gauges. Gauged data are given below\n\n$$\\begin{array}{|l|c|c|c|c|c|c|}\\hline \\text{Rain Gauge Number} & 1 & 2 & 3 & 4 & 5 & 6 \\\\ \\hline \\text{Rainfall Depth (mm)} & 470 & 465 & 435 & 525 & 480 & 510 \\\\ \\hline \\begin{array}{l}\\text{Area of Thiessen}\\\\ \\text{Polygon }(\\times 10^4\\ \\text{m}^2)\\end{array} & 95 & 100 & 98 & 80 & 85 & 92 \\\\ \\hline \\end{array}$$\n\nThe Thiessen mean value (in mm, up to one decimal place) of the rainfall is ______",
+          "answer": "478.5,479.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Rainfall"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "The infiltration rate $f$ in a basin under ponding condition is given by $f = 30 + 10e^{-2t}$, where, $f$ is in mm/h and $t$ is time in hour. Total depth of infiltration (in mm, up to one decimal place) during the last 20 minutes of a storm of 30 minutes duration is ______",
+          "answer": "11.0,12.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Infiltration"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "In a laboratory, a flow experiment is performed over a hydraulic structure. The measured values of discharge and velocity are 0.05 $\\text{m}^3\\text{/s}$ and 0.25 m/s, respectively. If the full scale structure (30 times bigger) is subjected to a discharge of 270 $\\text{m}^3\\text{/s}$, then the time scale (model to full scale) value (up to two decimal places) is ______",
+          "answer": "0.15,0.25",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Model Analysis"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "A water sample analysis data is given below.\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Ion} & \\begin{array}{c}\\text{Concentration,}\\\\ \\text{mg/L}\\end{array} & \\text{Atomic Weight} \\\\ \\hline \\text{Ca}^{2+} & 60 & 40 \\\\ \\hline \\text{Mg}^{2+} & 30 & 24.31 \\\\ \\hline \\text{HCO}_3^- & 400 & 61 \\\\ \\hline \\end{array}$$\n\nThe carbonate hardness (expressed as mg/L of $\\text{CaCO}_3$, up to one decimal place) for the water sample is ______",
+          "answer": "272.0,274.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Hardness of Water"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "The ultimate BOD ($L_0$) of a wastewater sample is estimated as 87% of COD. The COD of this wastewater is 300 mg/L. Considering first order BOD reaction rate constant k (use natural log) = 0.23 per day and temperature coefficient $\\theta$ = 1.047, the BOD value (in mg/L, up to one decimal place) after three days of incubation at $27^\\circ\\text{C}$ for this wastewater will be ______",
+          "answer": "154.0,161.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Biochemical Oxygen Demand"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "A waste activated sludge (WAS) is to be blended with green waste (GW). The carbon (C) and nitrogen (N) contents, per kg of WAS and GW, on dry basis are given in the table.\n\n$$\\begin{array}{|l|c|c|}\\hline \\text{Parameter} & \\text{WAS} & \\text{GW} \\\\ \\hline \\text{Carbon (g)} & 54 & 360 \\\\ \\hline \\text{Nitrogen (g)} & 10 & 6 \\\\ \\hline \\end{array}$$\n\nThe ratio of WAS to GW required (up to two decimal places) to achieve a blended C:N ratio of 20:1 on dry basis is ______",
+          "answer": "1.60,1.70",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Solid Waste Management"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "Given the following data: design life $n$ = 15 years, lane distribution factor $D$ = 0.75, annual rate of growth of commercial vehicles $r$ = 6%, vehicle damage factor $F$ = 4 and initial traffic in the year of completion of construction = 3000 Commercial Vehicles Per Day (CVPD). As per IRC:37-2012, the design traffic in terms of cumulative number of standard axles (in million standard axles, up to two decimal places) is ______",
+          "answer": "75.00,78.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Pavement Design"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "An aircraft approaches the threshold of a runway strip at a speed of 200 km/h. The pilot decelerates the aircraft at a rate of 1.697 $\\text{m/s}^2$ and takes 18 s to exit the runway strip. If the deceleration after exiting the runway is 1 $\\text{m/s}^2$, then the distance (in m, up to one decimal place) of the gate position from the location of exit on the runway is ______",
+          "answer": "311.0,319.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Airport Engineering"
+        }
+      ]
+    }
+  ]
+}

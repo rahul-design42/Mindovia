@@ -22,9 +22,13 @@ export type PaperQuestion = {
   negativeMarks: number;
   /** Several right answers: choosing some of them gives part of the marks. */
   partial: boolean;
+  /** The number printed in a past paper: "7", "2 (a)". Null in other exams, which count from 1 in every section. */
+  label: string | null;
+  /** How many words a written answer should have. */
+  wordLimit: number | null;
 };
 /** `correct`: the right options, or for a number the number itself, or both ends of a range. */
-export type FullQuestion = PaperQuestion & { correct: string[]; explanation: string; modelAnswer: string; subject: string; topic: string; doubts: string[]; cancelled: boolean; corrected: boolean };
+export type FullQuestion = PaperQuestion & { correct: string[]; also: string[][]; explanation: string; modelAnswer: string; subject: string; topic: string; doubts: string[]; cancelled: boolean; dropped: boolean; corrected: boolean };
 export type SectionName = { _id: string; title: string };
 
 export type ExamForEditing = {
@@ -85,6 +89,11 @@ export const answerText = (q: { type: QuestionType; options?: { key: string }[] 
     : (q.options ?? [])
         .flatMap((o, i) => (keys.includes(o.key) ? [`(${letterAt(i)})`] : []))
         .join(' ');
+/** The right answer in words, with any other one that is accepted: "(b) or (d)". */
+export const rightText = (q: { type: QuestionType; options?: { key: string }[] }, correct: string[], also: string[][] = []) =>
+  [correct, ...also].map((a) => answerText(q, a)).join(' or ');
+/** The number of a question: as printed, or its place in the section. */
+export const numberOf = (q: PaperQuestion, inSection: PaperQuestion[]) => q.label ?? String(inSection.indexOf(q) + 1);
 /** "4 marks · −1 if wrong · choose all that apply". */
 export const marksLine = (q: PaperQuestion) =>
   [
@@ -92,6 +101,7 @@ export const marksLine = (q: PaperQuestion) =>
     q.negativeMarks ? `−${mark(q.negativeMarks)} if wrong` : '',
     q.type === 'MULTIPLE_CORRECT' ? 'choose all that apply' : q.type === 'NUMERIC' ? 'the answer is a number' : '',
     q.partial ? 'part marks' : '',
+    q.wordLimit ? `up to ${q.wordLimit} words` : '',
   ]
     .filter(Boolean)
     .join(' · ');

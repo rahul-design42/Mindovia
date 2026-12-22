@@ -26,7 +26,7 @@ export default function AttendanceReportScreen() {
   const [month, setMonth] = useState(dayKey(new Date()).slice(0, 7));
   const [all, setAll] = useState(false);
   const [low, setLow] = useState(false);
-  const { data, error, reload } = useLoad<Report>(id ? `/attendance/class/${id}/report?month=${all ? '' : month}` : null);
+  const { data, error, viewing, reload } = useLoad<Report>(id ? `/attendance/class/${id}/report?month=${all ? '' : month}` : null);
   const { busy, error: problem, run } = useAction();
   const turn = (by: number) => {
     const d = dateOf(`${month}-01`);
@@ -44,7 +44,7 @@ export default function AttendanceReportScreen() {
       <Header
         title="Attendance report"
         subtitle={data?.class.name}
-        right={data?.taken ? <IconButton icon="download" label="Download the report" onPress={busy ? undefined : save} /> : undefined}
+        right={data?.taken && !viewing ? <IconButton icon="download" label="Download the report" onPress={busy ? undefined : save} /> : undefined}
       />
       <Body>
         <Tabs items={['Month', 'All']} onChange={(i) => setAll(i === 1)} />

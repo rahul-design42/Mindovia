@@ -1,0 +1,216 @@
+{
+  "schemaVersion": "1.0",
+  "id": "upsc-mains-english-2020",
+  "exam": "UPSC",
+  "branch": "MAINS-ENGLISH",
+  "year": 2020,
+  "set": null,
+  "title": "UPSC Civil Services Main Examination 2020, English (Compulsory)",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 300,
+  "totalQuestions": 15,
+  "source": {
+    "site": "https://www.upsc.gov.in/archived-exam-documents/question-papers/",
+    "file": "english-compulsory-4-1.pdf",
+    "answerKey": "none"
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "text": "Read the passage given below carefully and write your answers to the questions that follow in clear, correct and concise language:\n\nWhen Tolstoy led a party composed of his family and visitors to harvest a field for a widow, he was doing two things. In part, he was saying that everyone ought to do his share of what he called “bread labour”, and earn his keep by the sweat of his brow. At the same time, he was affirming that each of us should help our less fortunate neighbours. Mahatma Gandhi agreed whole-heartedly with both these principles, but he linked them more closely than Tolstoy with what he saw as the decadence of industrial life that takes people away from the home and village crafts, which are varied and rewarding, to the soul-destroying monotony of machines. Even before either of these great men had given their philosophy to the world, an American author named Thoreau, had built himself a hut in the woods to prove that he could support himself by the simplest manual work; and in Britain, Ruskin had led his students out from Oxford to build a raised footpath across the water meadows to a village to demonstrate the dignity of labour. The path remains to this day, almost one hundred and fifty years later, lined with tall poplars, as a memorial to a fine ideal.\n\nOne could trace the history of such ideas still further back, to the writings of Jean-Jacques Rousseau, who preached the dignity and equality of man and the educational value of Nature and manual work, from the Swiss city of Geneva in the eighteenth century. It was however, a Swiss called Pierre Ceresole, a contemporary of Gandhiji, who took these basic principles and used them to promote international reconciliation.\n\nPierre was no ordinary Swiss, for it is rare for ordinary people to have the courage to dream dreams and attempt to put them into practice. Pierre’s father’s family originated in Italy, his mother’s family came from France, he had a German grandmother and had relations in England. He used to point out the stupidity of frontiers.\n\nPierre described how, at the age of seventeen, he was walking in the woods and experienced “something which seemed to me like a solemn dedication to truth ... in which the first necessity was to recognise one’s own faults. In a blinding fashion there came to me the Vision of Truth amid Nature’s mysteries and solitude.” He had the habit of keeping a pencil and a notebook with him for entering his stray thoughts, and from these notebooks, of which there are more than a hundred, it is seen that he fretted over the many failures of the Western way of life and yet was generous about the people he met. Despite being an engineer, Pierre, in order to work his way, took a job on a poultry farm and later in an oil-field. While he was in Honolulu, Hawaii, he earned his living by teaching French, but this resulted in his being paid more than he needed for his keep; he gave all his savings away to charity.\n\nFrom Hawaii he moved on to Japan, experiencing there an entirely new way of life which helped him to see more clearly the virtues and follies of European culture. Returning home at the outbreak of the war, in 1914, he gave all the money inherited from his father to the State, saying, “I believe that the teachings of Christ are superior to good business sense.” Later he wrote, “Two thousand years ago there came a radiant light, full of peace and loving kindness — and we immediately crucified it.”\n\nPierre had been impressed with the sacrifice and heroism in war and wanted something equally positive mobilised in the cause of peace. He organised the first international work-camp at a war-devastated village in France. The idea was that people of different nationalities, including those whose countries had recently been enemies of one another, should be joined side by side in honest work to rebuild not only the concrete things but also the feelings of brotherhood that are shattered by war. The number of volunteers and the number of camps began to grow rapidly, and what had been the Swiss Service Civil became the Service Civil International (SCI). Pierre died in 1945 after World War II.\n\nPierre Ceresole had the satisfaction of doing what he believed to be right. Each year a growing number of volunteers go to work-camps and there is scarcely a country that has not heard of them. Anyone can become a work-camper, and for many this is the place to start — planting young trees and crossing the frontiers."
+    }
+  ],
+  "sections": [
+    {
+      "title": "English (Compulsory)",
+      "instruction": "All questions are to be attempted. Answers must be written in ENGLISH only. Word limit in questions, wherever specified, should be adhered to and if answered in much longer or shorter than the prescribed length, marks will be deducted.",
+      "questions": [
+        {
+          "number": 1,
+          "type": "DESCRIPTIVE",
+          "text": "Write an essay in about 600 words on any one of the following topics:\n(a) Indian Judicial System Needs Overhauling.\n(b) Not Rural or Urban, India Needs Rurban Growth.\n(c) Relevance of Hindi as the National Language.\n(d) COVID-19 Pandemic and the Indian Economy.",
+          "options": {},
+          "answer": null,
+          "marks": 100,
+          "negativeMarks": 0,
+          "wordLimit": 600,
+          "subject": "Essay",
+          "topic": "Essay on one of four topics"
+        },
+        {
+          "number": 2,
+          "part": "a",
+          "type": "DESCRIPTIVE",
+          "text": "What were the principles of Tolstoy with which Mahatma Gandhi agreed?",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "Tolstoy and Gandhi",
+          "passage": "p1"
+        },
+        {
+          "number": 2,
+          "part": "b",
+          "type": "DESCRIPTIVE",
+          "text": "How are Thoreau and Ruskin linked to Gandhi and Tolstoy in the passage?",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "Thoreau and Ruskin",
+          "passage": "p1"
+        },
+        {
+          "number": 2,
+          "part": "c",
+          "type": "DESCRIPTIVE",
+          "text": "What was Pierre’s philosophy of life?",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "Pierre’s philosophy",
+          "passage": "p1"
+        },
+        {
+          "number": 2,
+          "part": "d",
+          "type": "DESCRIPTIVE",
+          "text": "What is SCI and how did it come into existence?",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "Service Civil International",
+          "passage": "p1"
+        },
+        {
+          "number": 2,
+          "part": "e",
+          "type": "DESCRIPTIVE",
+          "text": "How is Pierre’s work different from the work of those mentioned in the passage?",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "Pierre’s work",
+          "passage": "p1"
+        },
+        {
+          "number": 3,
+          "type": "DESCRIPTIVE",
+          "text": "Make a précis of the following passage in about one-third of its length. Do not give a title to it. The précis should be written in your own language:\n\nAshoka set an extraordinary example by making himself available at all times for consultation, whether he was relaxing, say, in the palace gardens, or even while being massaged. By hearing and settling disputes he kept in touch with the details of administration. The disputes over water rights and grazing rights, and the problem of money-lending were all familiar to him. To complete the picture of how the emperor and his people lived, it is essential to consider the castes which were already forming in India’s first great empire. In Ashoka’s empire there was first the priestly caste who lived as monks or holy men and performed the rites at the temples. They regarded themselves as superior to all others and their influence was so great that it was sometimes a threat to the power of the emperor himself. Next in importance came the three largest castes, the herdsmen, cultivators and craftsmen; while the soldiers, officials and councillors, who were less important, were relatively few. Finally there were slaves and others outside the caste system altogether.\n\nThus the life of the emperor and his people can be made out from the legends and scraps of writing which have been preserved. It was the extraordinary empire that Ashoka crafted with new ideas which grew from his study of Buddha and his followers.\n\nGautam, the Buddha, had lived nearly three hundred years earlier. Little is known with certainty about him as he grew up, but innumerable legends have formed around his life. Some of these are common to many religious leaders in Asia, such as a capacity for walking on water or multiplying food. Buddhism taught Ashoka the importance of the right way to live. According to a legend, talking to a victorious king, Buddha asked:\n\n“What would you do if you were told that a landslide was about to destroy you and your city?”\n\nThe king replied: “I would live righteously. There would be nothing else to do.”\n\nGautam further asked: “Old age and death are rolling down upon you. What are you going to do?”\n\nThe king smiled and answered: “Live righteously.”\n\nGautam Buddha taught that the aim of life was to escape from the petty hopes, fears and hatreds which make people little-minded, and to become serene and happy by rising above them. Nothing was written down about him or his sayings until shortly before Ashoka’s time, but then the tales began to accumulate as they were recounted in Buddhist monasteries where the monks gathered and lived. Gradually the Buddhist religion separated itself from Hinduism and spread to other countries — and Ashoka to an extent was responsible for this.\n\nHe was alert to new religious ideas and he must have met and talked to Buddhist followers. However, his conversion was not sudden, like St. Paul’s on the road of Damascus, nor did he have an experience such as Gautam had when the right way to live became suddenly clear as he sat meditating one day under a Banyan tree. The great event in Ashoka’s reign was the Kalinga War. The Kalinga War was to Ashoka what the Banyan tree was to Gautam Buddha.\n\nMost men, when victorious, become so drunk with power that they will listen to good advice neither from statesmen nor prophets, but Ashoka was appalled at the contradiction between the cruelty he saw and the lessons of Buddhism he had learned. Ashoka’s greatness can be measured by what he caused to be written on rocks after the victory. He got the inscriptions engraved so that any sons or great-grandsons that he might have would not think of gaining conquests but would live in peace and contentment. Ashoka denounced fame and glory and announced that to him the only glory was following Dhamma.\n\nTowards the end of his reign, he kept contact with a large number of Asian countries, but instead of sending only the usual sort of envoys, he sent missionaries to explain Dhamma in the countries they visited. His influence as a wise ruler was therefore spread far more widely than if he had marched with his victorious armies. Later, Buddhism spread to Burma, Thailand and China, where a standard of humility for great rulers and a belief in serenity, goodness and a reverence for life, were accepted and have still not died out. It is doubtful whether there can ever be peace between countries unless this first lesson is learned: the power of rulers must be guided by kindness and wisdom. Although Emperor Ashoka appeared to be a failure, since his subjects gave up Buddhism and within fifty years his empire fell to pieces; he was a man whose influence, like that of Jesus’ or Socrates’, was extended by his death.\n\n(792 words)",
+          "options": {},
+          "answer": null,
+          "marks": 75,
+          "negativeMarks": 0,
+          "subject": "Precis",
+          "topic": "Ashoka and Buddhism"
+        },
+        {
+          "number": 4,
+          "part": "a",
+          "type": "DESCRIPTIVE",
+          "text": "Rewrite the following sentences after making necessary corrections. Do not make unnecessary changes in the original sentence:\n(i) Have you brought some mangoes?\n(ii) The Ganga is the sacred river.\n(iii) I and Chetan did all the work.\n(iv) He said it himself.\n(v) Blessed is he that has found a job.\n(vi) He is much ill to do any work.\n(vii) One of the boy was absent for a week.\n(viii) Gopal came home lately.\n(ix) She was sitting besides him.\n(x) Our hoard is small and our hearts are large.",
+          "options": {},
+          "answer": null,
+          "marks": 10,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Correction of sentences"
+        },
+        {
+          "number": 4,
+          "part": "b",
+          "type": "DESCRIPTIVE",
+          "text": "Supply the missing words:\n(i) I am going away ______ the end of January.\n(ii) Our flat is ______ the second floor of the building.\n(iii) What time did they get ______ the hotel?\n(iv) I’ve no idea who Tom Alter was. I’ve never heard ______ him.\n(v) The problem is getting serious; we’ve to do something ______ it.",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Prepositions"
+        },
+        {
+          "number": 4,
+          "part": "c",
+          "type": "DESCRIPTIVE",
+          "text": "Use the correct forms of the verbs given in brackets:\n(i) If you ______ a wallet in the street what would you do with it? (find)\n(ii) We are late. The film ______ by the time we get to the cinema. (start)\n(iii) What was wrong with you? Why ______ to the hospital? (go)\n(iv) I am thinking ______ a house. (buy)\n(v) She took a bottle from the bag she ______ all the way from home. (carry)",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Verb forms"
+        },
+        {
+          "number": 4,
+          "part": "d",
+          "type": "DESCRIPTIVE",
+          "text": "Write the antonyms of the following:\n(i) Boring\n(ii) Accept\n(iii) Exit\n(iv) Misanthropic\n(v) Descent",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Antonyms"
+        },
+        {
+          "number": 5,
+          "part": "a",
+          "type": "DESCRIPTIVE",
+          "text": "Rewrite the following sentences as directed without changing the meaning:\n(i) He said to him, “Is your name not Ahmad?” (Change into indirect speech)\n(ii) Why did your brother write such a letter? (Change into passive voice)\n(iii) No sooner did he enter the house than he took off his coat. (Use “as soon as”)\n(iv) Sohan doesn’t smoke and he doesn’t drink. (Use “neither ... nor”)\n(v) We must eat or we cannot live. (Change into a simple sentence)\n(vi) Your sister helped you to do the assignment, ______? (Add a question tag)\n(vii) The doctor will see you today only if it is an emergency. (Use “unless”)\n(viii) You can borrow the book if you return it soon. (Use “provided that”)\n(ix) I can’t explain the situation. It is too complicated. (Use “too ... to”)\n(x) He owed his success to his father. (Change into a complex sentence)",
+          "options": {},
+          "answer": null,
+          "marks": 10,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Transformation of sentences"
+        },
+        {
+          "number": 5,
+          "part": "b",
+          "type": "DESCRIPTIVE",
+          "text": "Use the following words to make sentences that bring out their meaning clearly. Do not change the form of the words. (No marks will be given for vague and ambiguous sentences.):\n(i) Altruist\n(ii) Senility\n(iii) Glib\n(iv) Ostensible\n(v) Tortuous",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Use of words in sentences"
+        },
+        {
+          "number": 5,
+          "part": "c",
+          "type": "DESCRIPTIVE",
+          "text": "Choose the appropriate word(s) to fill in the blanks:\n(i) There are millions of stars in ______. (space/the space)\n(ii) Keats’ poetry is full of ______ imagery. (sensual/sensuous)\n(iii) Leave aside the interest, she won’t pay even the ______ amount. (principle/principal)\n(iv) Research demands an ______ study of the subject. (intense/intensive)\n(v) This is not an ______ list at all but shows the kind of range that is available. (exhaustive/exhausting)",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Choice of words"
+        },
+        {
+          "number": 5,
+          "part": "d",
+          "type": "DESCRIPTIVE",
+          "text": "Use the following idioms/phrases in sentences of your own to bring out their meaning clearly. Do not change the form of the words:\n(i) Cold comfort\n(ii) End in smoke\n(iii) Feather one’s nest\n(iv) Incumbent upon\n(v) Laugh in one’s sleeve",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Idioms and phrases"
+        }
+      ]
+    }
+  ]
+}

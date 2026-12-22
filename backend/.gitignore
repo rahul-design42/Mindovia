@@ -1,2 +1,4 @@
 /.localdb/
 /backups/
+# The key of the Firebase project. Whoever has it can change everything in it.
+firebase-key*.json

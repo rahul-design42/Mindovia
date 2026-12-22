@@ -1,6 +1,6 @@
 import { useLocalSearchParams } from 'expo-router';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { AppState, BackHandler, Platform, ScrollView, View } from 'react-native';
+import { AppState, BackHandler, Platform, ScrollView, useWindowDimensions, View } from 'react-native';
 
 import api, { errorText } from '@/services/api';
 import { dropOldUnsent, unsentOf } from '@/services/keep';
@@ -8,7 +8,7 @@ import { useFresh, useLoad, Waiting } from '@/ui/data';
 import { Confirm } from '@/ui/dialog';
 import { type Answer, AnswerQueue, verdict } from '@/ui/answers';
 import { examLock } from '@/ui/examlock';
-import { letterAt, marksLine, type Passage, type PaperQuestion, plural, type SectionName, swap } from '@/ui/exams';
+import { letterAt, marksLine, numberOf, type Passage, type PaperQuestion, plural, type SectionName, swap } from '@/ui/exams';
 import { Icon } from '@/ui/icons';
 import { Body, Button, Card, Field, Footer, IconButton, Option, Press, Row, Screen, T, Tabs, Tile } from '@/ui/kit';
 import { NumberField, OptionText, PassageCard, passageOf, picturesOf, Preload, QuestionText } from '@/ui/question';
@@ -25,7 +25,7 @@ type Paper = {
   watched: boolean;
   left: number;
   leaveLimit: number;
-  sections: SectionName[];
+  sections: (SectionName & { attempt?: number | null })[];
   questions: PaperQuestion[];
   passages: Passage[];
   answers: ({ questionId: string; rev?: number } & Answer)[];
@@ -341,6 +341,9 @@ function Taking({ paper, queue, answers: before, skew, onEnded }: Ready & { onEn
 
   const total = paper.questions.length;
   const wide = useWide();
+  // On a small phone, or with large letters, the words on the buttons need the room of the icons.
+  const { width, fontScale } = useWindowDimensions();
+  const tight = width / fontScale < 350;
   useKeys((key) => {
     if (ending || (palette && !wide)) return false;
     const to = key === 'ArrowRight' ? at + 1 : key === 'ArrowLeft' ? at - 1 : -1;
@@ -488,8 +491,8 @@ function Taking({ paper, queue, answers: before, skew, onEnded }: Ready & { onEn
             {[paper.title, paper.sections.length > 1 ? section?.title : ''].filter(Boolean).join(' · ')}
           </T>
           <T size={22} lh={28} w={800} heading>
-            {`Question ${inSection.indexOf(q) + 1} `}
-            <T size={22} lh={28} w={800} color={c.soft}>{`of ${inSection.length}`}</T>
+            {`Question ${numberOf(q, inSection)} `}
+            {q.label ? null : <T size={22} lh={28} w={800} color={c.soft}>{`of ${inSection.length}`}</T>}
           </T>
         </View>
         {wide ? null : timer}
@@ -500,7 +503,7 @@ function Taking({ paper, queue, answers: before, skew, onEnded }: Ready & { onEn
         <Card pad={16} lift={5} gap={8}>
           <QuestionText key={q._id} q={q} />
           <T size={13} lh={17} w={700} color={c.soft}>
-            {marksLine(q)}
+            {[marksLine(q), section?.attempt ? `answer any ${section.attempt} of ${inSection.length}` : ''].filter(Boolean).join(' · ')}
           </T>
         </Card>
         {q.type === 'DESCRIPTIVE' ? (
@@ -547,7 +550,7 @@ function Taking({ paper, queue, answers: before, skew, onEnded }: Ready & { onEn
         ) : null}
       </Body>
       <Footer gap={10}>
-        {wide ? null : <Button title={`${at + 1}/${total}`} icon="grid" label="All questions" onPress={() => setPalette(true)} />}
+        {wide ? null : <Button title={`${at + 1}/${total}`} icon={tight ? undefined : 'grid'} label="All questions" onPress={() => setPalette(true)} />}
         <IconButton
           icon="flag"
           label={mine.flagged ? 'Remove mark' : 'Mark to come back to'}
@@ -562,9 +565,9 @@ function Taking({ paper, queue, answers: before, skew, onEnded }: Ready & { onEn
           style={{ borderRadius: 14, opacity: at > 0 ? 1 : 0.4 }}
         />
         {at < total - 1 ? (
-          <Button title="Next" dark arrow flex onPress={() => goTo(at + 1)} />
+          <Button title="Next" dark arrow={!tight} flex onPress={() => goTo(at + 1)} />
         ) : (
-          <Button title="Finish" dark iconRight="check" flex onPress={() => (wide ? setSure(true) : setPalette(true))} />
+          <Button title="Finish" dark iconRight={tight ? undefined : 'check'} flex onPress={() => (wide ? setSure(true) : setPalette(true))} />
         )}
       </Footer>
     </>
@@ -673,7 +676,7 @@ function Squares({ paper, answers, seen, at, onPick }: { paper: Paper; answers: 
           return (
             <Press
               key={q._id}
-              label={`Question ${i - first + 1}`}
+              label={`Question ${q.label ?? i - first + 1}`}
               onPress={() => onPick(i)}
               style={[
                 {
@@ -694,8 +697,8 @@ function Squares({ paper, answers, seen, at, onPick }: { paper: Paper; answers: 
                 here && shadow(3),
               ]}
             >
-              <T size={17} lh={22} w={800} color={filled && !here ? c.white : c.ink}>
-                {i - first + 1}
+              <T size={(q.label?.length ?? 0) > 3 ? 14 : 17} lh={22} w={800} color={filled && !here ? c.white : c.ink}>
+                {q.label?.replace(' ', '') ?? i - first + 1}
               </T>
               {a?.flagged ? (
                 <View

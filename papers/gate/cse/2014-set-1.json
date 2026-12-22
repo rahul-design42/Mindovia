@@ -1,0 +1,927 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-cse-2014-set-1",
+  "exam": "GATE",
+  "branch": "CSE",
+  "year": 2014,
+  "set": 1,
+  "title": "GATE 2014 Computer Science and Information Technology, Set 1",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "https://gate2024.iisc.ac.in/download/",
+    "file": "CS2014.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following options is the closest in meaning to the phrase underlined in the sentence below?\n\nIt is fascinating to see life forms $\\underline{\\text{cope with}}$ varied environmental conditions.",
+          "options": {
+            "A": "adopt to",
+            "B": "adapt to",
+            "C": "adept in",
+            "D": "accept with"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Phrase meaning"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most appropriate word from the options given below to complete the following sentence.\n\nHe could not understand the judges awarding her the first prize, because he thought that her performance was quite ______.",
+          "options": {
+            "A": "superb",
+            "B": "medium",
+            "C": "mediocre",
+            "D": "exhilarating"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence completion"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "In a press meet on the recent scam, the minister said, \"The buck stops here\". What did the minister convey by the statement?",
+          "options": {
+            "A": "He wants all the money",
+            "B": "He will return the money",
+            "C": "He will assume final responsibility",
+            "D": "He will resist all enquiries"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Idioms"
+        },
+        {
+          "number": 4,
+          "type": "NUMERIC",
+          "text": "If $(z + 1/z)^2 = 98$, compute $(z^2 + 1/z^2)$.",
+          "answer": "96",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "General Aptitude",
+          "topic": "Algebra"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "The roots of $ax^2 + bx + c = 0$ are real and positive. $a$, $b$ and $c$ are real. Then $ax^2 + b|x| + c = 0$ has",
+          "options": {
+            "A": "no roots",
+            "B": "2 real roots",
+            "C": "3 real roots",
+            "D": "4 real roots"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Quadratic equations"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "The Palghat Gap (or Palakkad Gap), a region about 30 km wide in the southern part of the Western Ghats in India, is lower than the hilly terrain to its north and south. The exact reasons for the formation of this gap are not clear. It results in the neighbouring regions of Tamil Nadu getting more rainfall from the South West monsoon and the neighbouring regions of Kerala having higher summer temperatures.\n\nWhat can be inferred from this passage?",
+          "options": {
+            "A": "The Palghat gap is caused by high rainfall and high temperatures in southern Tamil Nadu and Kerala",
+            "B": "The regions in Tamil Nadu and Kerala that are near the Palghat Gap are low-lying",
+            "C": "The low terrain of the Palghat Gap has a significant impact on weather patterns in neighbouring parts of Tamil Nadu and Kerala",
+            "D": "Higher summer temperatures result in higher rainfall near the Palghat Gap area"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading comprehension"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Geneticists say that they are very close to confirming the genetic roots of psychiatric illnesses such as depression and schizophrenia, and consequently, that doctors will be able to eradicate these diseases through early identification and gene therapy.\n\nOn which of the following assumptions does the statement above rely?",
+          "options": {
+            "A": "Strategies are now available for eliminating psychiatric illnesses",
+            "B": "Certain psychiatric illnesses have a genetic basis",
+            "C": "All human diseases can be traced back to genes and how they are expressed",
+            "D": "In the future, genetics will become the only relevant field for identifying psychiatric illnesses"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical reasoning"
+        },
+        {
+          "number": 8,
+          "type": "NUMERIC",
+          "text": "Round-trip tickets to a tourist destination are eligible for a discount of 10% on the total fare. In addition, groups of 4 or more get a discount of 5% on the total fare. If the one way single person fare is Rs 100, a group of 5 tourists purchasing round-trip tickets will be charged Rs ______.",
+          "answer": "850",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "General Aptitude",
+          "topic": "Percentages"
+        },
+        {
+          "number": 9,
+          "type": "NUMERIC",
+          "text": "In a survey, 300 respondents were asked whether they own a vehicle or not. If yes, they were further asked to mention whether they own a car or scooter or both. Their responses are tabulated below. What percent of respondents do not own a scooter?\n$$\\begin{array}{|l|l|c|c|}\\hline & & \\text{Men} & \\text{Women} \\\\ \\hline \\text{Own vehicle} & \\text{Car} & 40 & 34 \\\\ \\hline \\text{Own vehicle} & \\text{Scooter} & 30 & 20 \\\\ \\hline \\text{Own vehicle} & \\text{Both} & 60 & 46 \\\\ \\hline \\text{Do not own vehicle} & & 20 & 50 \\\\ \\hline \\end{array}$$",
+          "answer": "48",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "General Aptitude",
+          "topic": "Data interpretation",
+          "note": "In the printed table \"Own vehicle\" is one cell beside Car, Scooter and Both; here it is repeated in each row."
+        },
+        {
+          "number": 10,
+          "type": "NUMERIC",
+          "text": "When a point inside of a tetrahedron (a solid with four triangular surfaces) is connected by straight lines to its corners, how many (new) internal planes are created with these lines? ______",
+          "answer": "6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "General Aptitude",
+          "topic": "Spatial reasoning"
+        }
+      ]
+    },
+    {
+      "title": "Computer Science and Information Technology",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the statement\n\n“Not all that glitters is gold”\n\nPredicate $\\mathit{glitters}(x)$ is true if $x$ glitters and predicate $\\mathit{gold}(x)$ is true if $x$ is gold. Which one of the following logical formulae represents the above statement?",
+          "options": {
+            "A": "$\\forall x:\\ \\mathit{glitters}(x) \\Rightarrow \\neg \\mathit{gold}(x)$",
+            "B": "$\\forall x:\\ \\mathit{gold}(x) \\Rightarrow \\mathit{glitters}(x)$",
+            "C": "$\\exists x:\\ \\mathit{gold}(x) \\wedge \\neg \\mathit{glitters}(x)$",
+            "D": "$\\exists x:\\ \\mathit{glitters}(x) \\wedge \\neg \\mathit{gold}(x)$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Discrete Mathematics",
+          "topic": "First Order Logic"
+        },
+        {
+          "number": 2,
+          "type": "NUMERIC",
+          "text": "Suppose you break a stick of unit length at a point chosen uniformly at random. Then the expected length of the shorter stick is ______ .",
+          "answer": "0.24,0.27",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Random variables"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $G=(V,E)$ be a directed graph where $V$ is the set of vertices and $E$ the set of edges. Then which one of the following graphs has the same strongly connected components as $G$ ?",
+          "options": {
+            "A": "$G_1 = (V, E_1)$ where $E_1 = \\{(u,v) \\mid (u,v) \\notin E\\}$",
+            "B": "$G_2 = (V, E_2)$ where $E_2 = \\{(u,v) \\mid (v,u) \\in E\\}$",
+            "C": "$G_3 = (V, E_3)$ where $E_3 = \\{(u,v) \\mid \\text{there is a path of length} \\le 2 \\text{ from } u \\text{ to } v \\text{ in } E\\}$",
+            "D": "$G_4 = (V_4, E)$ where $V_4$ is the set of vertices in $G$ which are not isolated"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Algorithms",
+          "topic": "Strongly connected components"
+        },
+        {
+          "number": 4,
+          "type": "NUMERIC",
+          "text": "Consider the following system of equations:\n\n$3x + 2y = 1$\n$4x + 7z = 1$\n$x + y + z = 3$\n$x - 2y + 7z = 0$\n\nThe number of solutions for this system is ______",
+          "answer": "1",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Linear algebra"
+        },
+        {
+          "number": 5,
+          "type": "NUMERIC",
+          "text": "The value of the dot product of the eigenvectors corresponding to any pair of different eigenvalues of a 4-by-4 symmetric positive definite matrix is ______.",
+          "answer": "0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Let the function\n$$f(\\theta) = \\begin{vmatrix} \\sin\\theta & \\cos\\theta & \\tan\\theta \\\\ \\sin(\\pi/6) & \\cos(\\pi/6) & \\tan(\\pi/6) \\\\ \\sin(\\pi/3) & \\cos(\\pi/3) & \\tan(\\pi/3) \\end{vmatrix}$$\nwhere $\\theta \\in \\left[\\frac{\\pi}{6}, \\frac{\\pi}{3}\\right]$ and $f'(\\theta)$ denote the derivative of $f$ with respect to $\\theta$. Which of the following statements is/are TRUE?\n\n(I) There exists $\\theta \\in (\\frac{\\pi}{6}, \\frac{\\pi}{3})$ such that $f'(\\theta) = 0$.\n(II) There exists $\\theta \\in (\\frac{\\pi}{6}, \\frac{\\pi}{3})$ such that $f'(\\theta) \\ne 0$.",
+          "options": {
+            "A": "I only",
+            "B": "II only",
+            "C": "Both I and II",
+            "D": "Neither I nor II"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Continuity and Differentiability"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following Boolean expression for $F$:\n$$F(P,Q,R,S) = PQ + \\bar{P}QR + \\bar{P}Q\\bar{R}S$$\nThe minimal sum-of-products form of $F$ is",
+          "options": {
+            "A": "$PQ + QR + QS$",
+            "B": "$P + Q + R + S$",
+            "C": "$\\bar{P} + \\bar{Q} + \\bar{R} + \\bar{S}$",
+            "D": "$\\bar{P}R + \\bar{P}\\bar{R}S + P$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Logic",
+          "topic": "Minimization of Boolean functions"
+        },
+        {
+          "number": 8,
+          "type": "NUMERIC",
+          "text": "The base (or radix) of the number system such that the following equation holds is ______.\n$$\\frac{312}{20} = 13.1$$",
+          "answer": "5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Digital Logic",
+          "topic": "Number representation"
+        },
+        {
+          "number": 9,
+          "type": "NUMERIC",
+          "text": "A machine has a 32-bit architecture, with 1-word long instructions. It has 64 registers, each of which is 32 bits long. It needs to support 45 instructions, which have an immediate operand in addition to two register operands. Assuming that the immediate operand is an unsigned integer, the maximum value of the immediate operand is ______.",
+          "answer": "16383",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Machine Instructions"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following program in C language:\n```\n#include <stdio.h>\n\nmain()\n{\n int i;\n int *pi = &i;\n\n scanf(\"%d\",pi);\n printf(\"%d\\n\", i+5);\n}\n```\nWhich one of the following statements is TRUE?",
+          "options": {
+            "A": "Compilation fails.",
+            "B": "Execution results in a run-time error.",
+            "C": "On execution, the value printed is 5 more than the address of variable i.",
+            "D": "On execution, the value printed is 5 more than the integer value entered."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Programming and Data Structures",
+          "topic": "Pointers"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $G$ be a graph with $n$ vertices and $m$ edges. What is the tightest upper bound on the running time of Depth First Search on $G$, when $G$ is represented as an adjacency matrix?",
+          "options": {
+            "A": "$\\Theta(n)$",
+            "B": "$\\Theta(n + m)$",
+            "C": "$\\Theta(n^2)$",
+            "D": "$\\Theta(m^2)$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Algorithms",
+          "topic": "Depth-first search"
+        },
+        {
+          "number": 12,
+          "type": "NUMERIC",
+          "text": "Consider a rooted $n$ node binary tree represented using pointers. The best upper bound on the time required to determine the number of subtrees having exactly 4 nodes is $O(n^a \\log^b n)$. Then the value of $a + 10b$ is ______.",
+          "answer": "1",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Programming and Data Structures",
+          "topic": "Binary trees"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the directed graph given below.\n\nWhich one of the following is TRUE?",
+          "image": "q13.png",
+          "options": {
+            "A": "The graph does not have any topological ordering.",
+            "B": "Both PQRS and SRQP are topological orderings.",
+            "C": "Both PSRQ and SPRQ are topological orderings.",
+            "D": "PSRQ is the only topological ordering."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Algorithms",
+          "topic": "Topological Sorting"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $P$ be a quicksort program to sort numbers in ascending order using the first element as the pivot. Let $t_1$ and $t_2$ be the number of comparisons made by $P$ for the inputs [1 2 3 4 5] and [4 1 5 3 2] respectively. Which one of the following holds?",
+          "options": {
+            "A": "$t_1 = 5$",
+            "B": "$t_1 < t_2$",
+            "C": "$t_1 > t_2$",
+            "D": "$t_1 = t_2$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Algorithms",
+          "topic": "Sorting"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following is TRUE?",
+          "options": {
+            "A": "The language $L = \\{a^n b^n \\mid n \\ge 0\\}$ is regular.",
+            "B": "The language $L = \\{a^n \\mid n \\text{ is prime}\\}$ is regular.",
+            "C": "The language $L = \\{w \\mid w \\text{ has } 3k + 1\\ b\\text{'s for some } k \\in \\mathbb{N} \\text{ with } \\Sigma = \\{a, b\\}\\}$ is regular.",
+            "D": "The language $L = \\{ww \\mid w \\in \\Sigma^* \\text{ with } \\Sigma = \\{0,1\\}\\}$ is regular."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Computation",
+          "topic": "Regular languages"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the finite automaton in the following figure.\n\nWhat is the set of reachable states for the input string 0011?",
+          "image": "q16.png",
+          "options": {
+            "A": "$\\{q_0, q_1, q_2\\}$",
+            "B": "$\\{q_0, q_1\\}$",
+            "C": "$\\{q_0, q_1, q_2, q_3\\}$",
+            "D": "$\\{q_3\\}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Computation",
+          "topic": "Finite automata"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following is FALSE?",
+          "options": {
+            "A": "A basic block is a sequence of instructions where control enters the sequence at the beginning and exits at the end.",
+            "B": "Available expression analysis can be used for common subexpression elimination.",
+            "C": "Live variable analysis can be used for dead code elimination.",
+            "D": "$x = 4 * 5 \\Rightarrow x = 20$ is an example of common subexpression elimination."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Compiler Design",
+          "topic": "Code optimization"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the following:\n$$\\begin{array}{ll} \\text{1) Waterfall model} & \\text{a) Specifications can be developed incrementally} \\\\ \\text{2) Evolutionary model} & \\text{b) Requirements compromises are inevitable} \\\\ \\text{3) Component-based software engineering} & \\text{c) Explicit recognition of risk} \\\\ \\text{4) Spiral development} & \\text{d) Inflexible partitioning of the project into stages} \\end{array}$$",
+          "options": {
+            "A": "1-a, 2-b, 3-c, 4-d",
+            "B": "1-d, 2-a, 3-b, 4-c",
+            "C": "1-d, 2-b, 3-a, 4-c",
+            "D": "1-c, 2-a, 3-b, 4-d"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Software Engineering and Web Technologies",
+          "topic": "Software process models"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "Suppose a disk has 201 cylinders, numbered from 0 to 200. At some time the disk arm is at cylinder 100, and there is a queue of disk access requests for cylinders 30, 85, 90, 100, 105, 110, 135 and 145. If Shortest-Seek Time First (SSTF) is being used for scheduling the disk access, the request for cylinder 90 is serviced after servicing ______ number of requests.",
+          "answer": "3",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Operating Systems",
+          "topic": "Disk scheduling"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following is FALSE?",
+          "options": {
+            "A": "User level threads are not scheduled by the kernel.",
+            "B": "When a user level thread is blocked, all other threads of its process are blocked.",
+            "C": "Context switching between user level threads is faster than context switching between kernel level threads.",
+            "D": "Kernel level threads cannot share the code segment."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Operating Systems",
+          "topic": "Threads"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the relation scheme $R = (E, F, G, H, I, J, K, L, M, N)$ and the set of functional dependencies $\\{\\{E, F\\} \\rightarrow \\{G\\}, \\{F\\} \\rightarrow \\{I, J\\}, \\{E, H\\} \\rightarrow \\{K, L\\}, \\{K\\} \\rightarrow \\{M\\}, \\{L\\} \\rightarrow \\{N\\}\\}$ on $R$. What is the key for $R$?",
+          "options": {
+            "A": "$\\{E, F\\}$",
+            "B": "$\\{E, F, H\\}$",
+            "C": "$\\{E, F, H, K, L\\}$",
+            "D": "$\\{E\\}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Databases",
+          "topic": "Keys"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "Given the following statements:\n\nS1: A foreign key declaration can always be replaced by an equivalent check assertion in SQL.\n\nS2: Given the table R(a,b,c) where a and b together form the primary key, the following is a valid table definition.\n```\nCREATE TABLE S (\n    a INTEGER,\n    d INTEGER,\n    e INTEGER,\n    PRIMARY KEY (d),\n    FOREIGN KEY (a) references R)\n```\nWhich one of the following statements is CORRECT?",
+          "options": {
+            "A": "S1 is TRUE and S2 is FALSE.",
+            "B": "Both S1 and S2 are TRUE.",
+            "C": "S1 is FALSE and S2 is TRUE.",
+            "D": "Both S1 and S2 are FALSE."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Databases",
+          "topic": "SQL"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following three statements about link state and distance vector routing protocols, for a large network with 500 network nodes and 4000 links.\n\n[S1] The computational overhead in link state protocols is higher than in distance vector protocols.\n[S2] A distance vector protocol (with split horizon) avoids persistent routing loops, but not a link state protocol.\n[S3] After a topology change, a link state protocol will converge faster than a distance vector protocol.\n\nWhich one of the following is correct about S1, S2, and S3 ?",
+          "options": {
+            "A": "S1, S2, and S3 are all true.",
+            "B": "S1, S2, and S3 are all false.",
+            "C": "S1 and S2 are true, but S3 is false.",
+            "D": "S1 and S3 are true, but S2 is false."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Computer Networks",
+          "topic": "Routing protocols"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following are used to generate a message digest by the network security protocols?\n\n(P) RSA\n(Q) SHA-1\n(R) DES\n(S) MD5",
+          "options": {
+            "A": "P and R only",
+            "B": "Q and R only",
+            "C": "Q and S only",
+            "D": "R and S only"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Computer Networks",
+          "topic": "Network security"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "Identify the correct order in which the following actions take place in an interaction between a web browser and a web server.\n\n1. The web browser requests a webpage using HTTP.\n2. The web browser establishes a TCP connection with the web server.\n3. The web server sends the requested webpage using HTTP.\n4. The web browser resolves the domain name using DNS.",
+          "options": {
+            "A": "4,2,1,3",
+            "B": "1,2,3,4",
+            "C": "4,1,2,3",
+            "D": "2,4,1,3"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Computer Networks",
+          "topic": "HTTP"
+        },
+        {
+          "number": 26,
+          "type": "NUMERIC",
+          "text": "Consider a token ring network with a length of 2 km having 10 stations including a monitoring station. The propagation speed of the signal is $2 \\times 10^8$ m/s and the token transmission time is ignored. If each station is allowed to hold the token for 2 µsec, the minimum time for which the monitoring station should wait (in µsec) before assuming that the token is lost is ______.",
+          "answer": "28,30",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Networks",
+          "topic": "Token Ring"
+        },
+        {
+          "number": 27,
+          "type": "NUMERIC",
+          "text": "Let the size of congestion window of a TCP connection be 32 KB when a timeout occurs. The round trip time of the connection is 100 msec and the maximum segment size used is 2 KB. The time taken (in msec) by the TCP connection to get back to 32 KB congestion window is ______.",
+          "answer": "1100,1300",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Networks",
+          "topic": "TCP congestion control"
+        },
+        {
+          "number": 28,
+          "type": "NUMERIC",
+          "text": "Consider a selective repeat sliding window protocol that uses a frame size of 1 KB to send data on a 1.5 Mbps link with a one-way latency of 50 msec. To achieve a link utilization of 60%, the minimum number of bits required to represent the sequence number field is ______.",
+          "answer": "5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Networks",
+          "topic": "Sliding window protocol"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following four schedules due to three transactions (indicated by the subscript) using read and write on a data item x, denoted by r(x) and w(x) respectively. Which one of them is conflict serializable?",
+          "options": {
+            "A": "$r_1(x); r_2(x); w_1(x); r_3(x); w_2(x)$",
+            "B": "$r_2(x); r_1(x); w_2(x); r_3(x); w_1(x)$",
+            "C": "$r_3(x); r_2(x); r_1(x); w_2(x); w_1(x)$",
+            "D": "$r_2(x); w_2(x); r_3(x); r_1(x); w_1(x)$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Databases",
+          "topic": "Serializability"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "Given the following two statements:\n\nS1: Every table with two single-valued attributes is in 1NF, 2NF, 3NF and BCNF.\nS2: $AB \\rightarrow C$, $D \\rightarrow E$, $E \\rightarrow C$ is a minimal cover for the set of functional dependencies $AB \\rightarrow C$, $D \\rightarrow E$, $AB \\rightarrow E$, $E \\rightarrow C$.\n\nWhich one of the following is CORRECT?",
+          "options": {
+            "A": "S1 is TRUE and S2 is FALSE.",
+            "B": "Both S1 and S2 are TRUE.",
+            "C": "S1 is FALSE and S2 is TRUE.",
+            "D": "Both S1 and S2 are FALSE."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Databases",
+          "topic": "Normalization"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "An operating system uses the Banker’s algorithm for deadlock avoidance when managing the allocation of three resource types X, Y, and Z to three processes P0, P1, and P2. The table given below presents the current system state. Here, the Allocation matrix shows the current number of resources of each type allocated to each process and the Max matrix shows the maximum number of resources of each type required by each process during its execution.\n$$\\begin{array}{c|ccc|ccc|} & & \\text{Allocation} & & & \\text{Max} & \\\\ \\hline & \\text{X} & \\text{Y} & \\text{Z} & \\text{X} & \\text{Y} & \\text{Z} \\\\ \\hline \\text{P0} & 0 & 0 & 1 & 8 & 4 & 3 \\\\ \\text{P1} & 3 & 2 & 0 & 6 & 2 & 0 \\\\ \\text{P2} & 2 & 1 & 1 & 3 & 3 & 3 \\end{array}$$\nThere are 3 units of type X, 2 units of type Y and 2 units of type Z still available. The system is currently in a safe state. Consider the following independent requests for additional resources in the current state:\n\nREQ1: P0 requests 0 units of X, 0 units of Y and 2 units of Z\nREQ2: P1 requests 2 units of X, 0 units of Y and 0 units of Z\n\nWhich one of the following is TRUE?",
+          "options": {
+            "A": "Only REQ1 can be permitted.",
+            "B": "Only REQ2 can be permitted.",
+            "C": "Both REQ1 and REQ2 can be permitted.",
+            "D": "Neither REQ1 nor REQ2 can be permitted."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Operating Systems",
+          "topic": "Deadlocks"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "Consider the following set of processes that need to be scheduled on a single CPU. All the times are given in milliseconds.\n$$\\begin{array}{|l|l|l|}\\hline \\text{Process Name} & \\text{Arrival Time} & \\text{Execution Time} \\\\ \\hline \\text{A} & 0 & 6 \\\\ \\hline \\text{B} & 3 & 2 \\\\ \\hline \\text{C} & 5 & 4 \\\\ \\hline \\text{D} & 7 & 6 \\\\ \\hline \\text{E} & 10 & 3 \\\\ \\hline \\end{array}$$\nUsing the shortest remaining time first scheduling algorithm, the average process turnaround time (in msec) is ______.",
+          "answer": "7.2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Operating Systems",
+          "topic": "CPU scheduling"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "Assume that there are 3 page frames which are initially empty. If the page reference string is 1, 2, 3, 4, 2, 1, 5, 3, 2, 4, 6, the number of page faults using the optimal replacement policy is ______.",
+          "answer": "7",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Operating Systems",
+          "topic": "Page Replacement"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "A canonical set of items is given below\n$$S \\longrightarrow L\\,.> R$$\n$$Q \\longrightarrow R\\,.$$\nOn input symbol $<$ the set has",
+          "options": {
+            "A": "a shift-reduce conflict and a reduce-reduce conflict.",
+            "B": "a shift-reduce conflict but not a reduce-reduce conflict.",
+            "C": "a reduce-reduce conflict but not a shift-reduce conflict.",
+            "D": "neither a shift-reduce nor a reduce-reduce conflict."
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Compiler Design",
+          "topic": "Parsing",
+          "note": "Printed so: the item has the symbol \">\", the question asks about the input symbol \"<\"."
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $L$ be a language and $\\bar{L}$ be its complement. Which one of the following is NOT a viable possibility?",
+          "options": {
+            "A": "Neither $L$ nor $\\bar{L}$ is recursively enumerable (r.e.).",
+            "B": "One of $L$ and $\\bar{L}$ is r.e. but not recursive; the other is not r.e.",
+            "C": "Both $L$ and $\\bar{L}$ are r.e. but not recursive.",
+            "D": "Both $L$ and $\\bar{L}$ are recursive."
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Computation",
+          "topic": "Decidability"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the regular expressions given below represent the following DFA?\n\nI) 0*1(1+00*1)*\nII) 0*1*1+11*0*1\nIII) (0+1)*1",
+          "image": "q36.png",
+          "options": {
+            "A": "I and II only",
+            "B": "I and III only",
+            "C": "II and III only",
+            "D": "I, II, and III"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Computation",
+          "topic": "Regular Expressions"
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "There are 5 bags labeled 1 to 5. All the coins in a given bag have the same weight. Some bags have coins of weight 10 gm, others have coins of weight 11 gm. I pick 1, 2, 4, 8, 16 coins respectively from bags 1 to 5. Their total weight comes out to 323 gm. Then the product of the labels of the bags having 11 gm coins is ______.",
+          "answer": "12",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Discrete Mathematics",
+          "topic": "Combinatorics"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "Suppose a polynomial time algorithm is discovered that correctly computes the largest clique in a given graph. In this scenario, which one of the following represents the correct Venn diagram of the complexity classes P, NP and NP Complete (NPC)?",
+          "optionImages": {
+            "A": "q38-a.png",
+            "B": "q38-b.png",
+            "C": "q38-c.png",
+            "D": "q38-d.png"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Algorithms",
+          "topic": "P and NP"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "The minimum number of comparisons required to find the minimum and the maximum of 100 numbers is ______.",
+          "answer": "147.1,148.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Algorithms",
+          "topic": "Divide and Conquer"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a hash table with 9 slots. The hash function is $h(k) = k \\bmod 9$. The collisions are resolved by chaining. The following 9 keys are inserted in the order: 5, 28, 19, 15, 20, 33, 12, 17, 10. The maximum, minimum, and average chain lengths in the hash table, respectively, are",
+          "options": {
+            "A": "3, 0, and 1",
+            "B": "3, 3, and 3",
+            "C": "4, 0, and 1",
+            "D": "3, 0, and 2"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Programming and Data Structures",
+          "topic": "Hashing"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following C function in which size is the number of elements in the array E:\n```\nint MyX(int *E, unsigned int size)\n{\n  int Y = 0;\n  int Z;\n  int i, j, k;\n\n  for(i = 0; i < size; i++)\n      Y = Y + E[i];\n\n  for(i = 0; i < size; i++)\n      for(j = i; j < size; j++)\n      {\n         Z = 0;\n         for(k = i; k <= j; k++)\n             Z = Z + E[k];\n         if (Z > Y)\n             Y = Z;\n       }\n  return Y;\n}\n```\nThe value returned by the function MyX is the",
+          "options": {
+            "A": "maximum possible sum of elements in any sub-array of array E.",
+            "B": "maximum element in any sub-array of array E.",
+            "C": "sum of the maximum elements in all possible sub-arrays of array E.",
+            "D": "the sum of all the elements in the array E."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Programming and Data Structures",
+          "topic": "Arrays"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following pseudo code. What is the total number of multiplications to be performed?\n```\nD = 2\nfor i = 1 to n do\n    for j = i to n do\n        for k =  j + 1 to n do\n            D = D * 3\n```",
+          "options": {
+            "A": "Half of the product of the 3 consecutive integers.",
+            "B": "One-third of the product of the 3 consecutive integers.",
+            "C": "One-sixth of the product of the 3 consecutive integers.",
+            "D": "None of the above."
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Algorithms",
+          "topic": "Time Complexity"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "Consider a 6-stage instruction pipeline, where all stages are perfectly balanced. Assume that there is no cycle-time overhead of pipelining. When an application is executing on this 6-stage pipeline, the speedup achieved with respect to non-pipelined execution if 25% of the instructions incur 2 pipeline stall cycles is ______.",
+          "answer": "4",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Pipelining"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "An access sequence of cache block addresses is of length $N$ and contains $n$ unique block addresses. The number of unique block addresses between two consecutive accesses to the same block address is bounded above by $k$. What is the miss ratio if the access sequence is passed through a cache of associativity $A \\ge k$ exercising least-recently-used replacement policy?",
+          "options": {
+            "A": "$n/N$",
+            "B": "$1/N$",
+            "C": "$1/A$",
+            "D": "$k/n$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Cache memory"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the 4-to-1 multiplexer with two select lines $S_1$ and $S_0$ given below.\n\nThe minimal sum-of-products form of the Boolean expression for the output $F$ of the multiplexer is",
+          "image": "q45.png",
+          "options": {
+            "A": "$\\bar{P}Q + Q\\bar{R} + P\\bar{Q}R$",
+            "B": "$\\bar{P}Q + \\bar{P}Q\\bar{R} + PQ\\bar{R} + P\\bar{Q}R$",
+            "C": "$\\bar{P}QR + \\bar{P}Q\\bar{R} + Q\\bar{R} + P\\bar{Q}R$",
+            "D": "$PQ\\bar{R}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Logic",
+          "topic": "Multiplexers"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "The function $f(x) = x \\sin x$ satisfies the following equation: $f''(x) + f(x) + t \\cos x = 0$. The value of $t$ is ______.",
+          "answer": "-2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Differentiation"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "A function $f(x)$ is continuous in the interval $[0,2]$. It is known that $f(0) = f(2) = -1$ and $f(1) = 1$. Which one of the following statements must be true?",
+          "options": {
+            "A": "There exists a $y$ in the interval $(0,1)$ such that $f(y) = f(y + 1)$",
+            "B": "For every $y$ in the interval $(0,1)$, $f(y) = f(2 - y)$",
+            "C": "The maximum value of the function in the interval $(0,2)$ is $1$",
+            "D": "There exists a $y$ in the interval $(0,1)$ such that $f(y) = -f(2 - y)$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Continuity"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "Four fair six-sided dice are rolled. The probability that the sum of the results being 22 is $X/1296$. The value of $X$ is ______.",
+          "answer": "10",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "A pennant is a sequence of numbers, each number being 1 or 2. An n-pennant is a sequence of numbers with sum equal to n. For example, (1,1,2) is a 4-pennant. The set of all possible 1-pennants is {(1)}, the set of all possible 2-pennants is {(2), (1,1)} and the set of all 3-pennants is {(2,1), (1,1,1), (1,2)}. Note that the pennant (1,2) is not the same as the pennant (2,1). The number of 10-pennants is ______.",
+          "answer": "88.9,89.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Discrete Mathematics",
+          "topic": "Combinatorics"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "Let $S$ denote the set of all functions $f: \\{0,1\\}^4 \\rightarrow \\{0,1\\}$. Denote by $N$ the number of functions from $S$ to the set $\\{0,1\\}$. The value of $\\log_2 \\log_2 N$ is ______.",
+          "answer": "16",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Discrete Mathematics",
+          "topic": "Functions"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "Consider an undirected graph $G$ where self-loops are not allowed. The vertex set of $G$ is $\\{(i,j): 1 \\le i \\le 12, 1 \\le j \\le 12\\}$. There is an edge between $(a,b)$ and $(c,d)$ if $|a - c| \\le 1$ and $|b - d| \\le 1$. The number of edges in this graph is ______.",
+          "answer": "506",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Discrete Mathematics",
+          "topic": "Graph theory"
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "An ordered $n$-tuple $(d_1, d_2, \\ldots, d_n)$ with $d_1 \\ge d_2 \\ge \\cdots \\ge d_n$ is called graphic if there exists a simple undirected graph with $n$ vertices having degrees $d_1, d_2, \\ldots, d_n$ respectively. Which of the following 6-tuples is NOT graphic?",
+          "options": {
+            "A": "(1, 1, 1, 1, 1, 1)",
+            "B": "(2, 2, 2, 2, 2, 2)",
+            "C": "(3, 3, 3, 1, 0, 0)",
+            "D": "(3, 2, 1, 1, 1, 0)"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Discrete Mathematics",
+          "topic": "Graph theory"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following propositional logic formulas is TRUE when exactly two of $p$, $q$, and $r$ are TRUE?",
+          "options": {
+            "A": "$((p \\leftrightarrow q) \\wedge r) \\vee (p \\wedge q \\wedge \\sim r)$",
+            "B": "$(\\sim (p \\leftrightarrow q) \\wedge r) \\vee (p \\wedge q \\wedge \\sim r)$",
+            "C": "$((p \\rightarrow q) \\wedge r) \\vee (p \\wedge q \\wedge \\sim r)$",
+            "D": "$(\\sim (p \\leftrightarrow q) \\wedge r) \\wedge (p \\wedge q \\wedge \\sim r)$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Discrete Mathematics",
+          "topic": "Propositional Logic"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "Given the following schema:\n```\nemployees(emp-id, first-name, last-name, hire-date,\n          dept-id, salary)\ndepartments(dept-id, dept-name, manager-id, location-id)\n```\nYou want to display the last names and hire dates of all latest hires in their respective departments in the location ID 1700. You issue the following query:\n```\nSQL>SELECT last-name, hire-date\n    FROM employees\n    WHERE (dept-id, hire-date) IN\n    (SELECT dept-id, MAX(hire-date)\n    FROM employees JOIN departments USING(dept-id)\n    WHERE location-id = 1700\n    GROUP BY dept-id);\n```\nWhat is the outcome?",
+          "options": {
+            "A": "It executes but does not give the correct result.",
+            "B": "It executes and gives the correct result.",
+            "C": "It generates an error because of pairwise comparison.",
+            "D": "It generates an error because the GROUP BY clause cannot be used with table joins in a sub-query."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Databases",
+          "topic": "SQL"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "Consider two processors $P_1$ and $P_2$ executing the same instruction set. Assume that under identical conditions, for the same input, a program running on $P_2$ takes 25% less time but incurs 20% more CPI (clock cycles per instruction) as compared to the program running on $P_1$. If the clock frequency of $P_1$ is 1GHz, then the clock frequency of $P_2$ (in GHz) is ______.",
+          "answer": "1.6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Organization and Architecture",
+          "topic": "CPU performance"
+        }
+      ]
+    }
+  ]
+}

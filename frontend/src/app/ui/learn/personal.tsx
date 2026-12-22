@@ -9,6 +9,8 @@ const LINKS: { key: ScreenKey; icon: IconName; title: string; note: string; bg: 
   { key: 'practice', icon: 'target', title: 'Practice', note: 'Pick a topic and go', bg: c.green },
   { key: 'revision', icon: 'bookmark', title: 'Revision', note: 'Questions you got wrong', bg: c.coral },
   { key: 'progress', icon: 'chart', title: 'Progress', note: 'Accuracy and weak topics', bg: c.purple },
+  { key: 'library', icon: 'book', title: 'Past papers', note: 'GATE and UPSC, year by year', bg: c.yellow },
+  { key: 'saved', icon: 'download', title: 'Saved', note: 'Homework, notes and lectures from chats', bg: c.blue },
 ];
 
 /** Design 13: Personal learning */

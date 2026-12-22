@@ -44,7 +44,7 @@ export const Insight = {
       pending: ranking.filter((r) => r.pending).length, passages: await passagesOf(questions),
       questions: questions.map((q: any) => {
         const answers = byQuestion.get(String(q._id)) ?? [];
-        const count: Record<State, number> = { right: 0, wrong: 0, partial: 0, skipped: 0, pending: 0, marked: 0, cancelled: 0 };
+        const count: Record<State, number> = { right: 0, wrong: 0, partial: 0, skipped: 0, pending: 0, marked: 0, cancelled: 0, unkeyed: 0 };
         const chosen: Record<string, number> = Object.fromEntries(optionKeys(q).map((k) => [k, 0]));
         let marks = 0;
         for (const r of answers) {

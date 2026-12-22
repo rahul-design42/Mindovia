@@ -1,0 +1,988 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-da-2024",
+  "exam": "GATE",
+  "branch": "DA",
+  "year": 2024,
+  "set": null,
+  "title": "GATE 2024 Data Science and Artificial Intelligence",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "https://gate2026.iitg.ac.in/download.html",
+    "file": "DA24S1.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "If ‘→’ denotes increasing order of intensity, then the meaning of the words\n[sick → infirm → moribund] is analogous to [silly → ______ → daft].\n\nWhich one of the given options is appropriate to fill the blank?",
+          "options": {
+            "A": "frown",
+            "B": "fawn",
+            "C": "vein",
+            "D": "vain"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Analogies"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The 15 parts of the given figure are to be painted such that no two adjacent parts with shared boundaries (excluding corners) have the same color. The minimum number of colors required is",
+          "image": "ga-q2.png",
+          "options": {
+            "A": "4",
+            "B": "3",
+            "C": "5",
+            "D": "6"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Graph colouring"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "How many 4-digit positive integers divisible by 3 can be formed using only the digits $\\{1, 3, 4, 6, 7\\}$, such that no digit appears more than once in a number?",
+          "options": {
+            "A": "24",
+            "B": "48",
+            "C": "72",
+            "D": "12"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Permutations"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "The sum of the following infinite series is\n$$2 + \\frac{1}{2} + \\frac{1}{3} + \\frac{1}{4} + \\frac{1}{8} + \\frac{1}{9} + \\frac{1}{16} + \\frac{1}{27} + \\cdots$$",
+          "options": {
+            "A": "11/3",
+            "B": "7/2",
+            "C": "13/4",
+            "D": "9/2"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Infinite series"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "In an election, the share of valid votes received by the four candidates A, B, C, and D is represented by the pie chart shown. The total number of votes cast in the election were 1,15,000, out of which 5,000 were invalid.\n\nBased on the data provided, the total number of valid votes received by the candidates B and C is",
+          "image": "ga-q5.png",
+          "options": {
+            "A": "45,000",
+            "B": "49,500",
+            "C": "51,750",
+            "D": "54,000"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Pie chart"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Thousands of years ago, some people began dairy farming. This coincided with a number of mutations in a particular gene that resulted in these people developing the ability to digest dairy milk.\n\nBased on the given passage, which of the following can be inferred?",
+          "options": {
+            "A": "All human beings can digest dairy milk.",
+            "B": "No human being can digest dairy milk.",
+            "C": "Digestion of dairy milk is essential for human beings.",
+            "D": "In human beings, digestion of dairy milk resulted from a mutated gene."
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Inference"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "The probability of a boy or a girl being born is 1/2. For a family having only three children, what is the probability of having two girls and one boy?",
+          "options": {
+            "A": "3/8",
+            "B": "1/8",
+            "C": "1/4",
+            "D": "1/2"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Person 1 and Person 2 invest in three mutual funds A, B, and C. The amounts they invest in each of these mutual funds are given in the table.\n$$\\begin{array}{|c|c|c|c|}\\hline  & \\text{Mutual fund A} & \\text{Mutual fund B} & \\text{Mutual fund C} \\\\ \\hline \\text{Person 1} & \\text{Rs. 10,000} & \\text{Rs. 20,000} & \\text{Rs. 20,000} \\\\ \\hline \\text{Person 2} & \\text{Rs. 20,000} & \\text{Rs. 15,000} & \\text{Rs. 15,000} \\\\ \\hline \\end{array}$$\nAt the end of one year, the total amount that Person 1 gets is ₹500 more than Person 2. The annual rate of return for the mutual funds B and C is 15% each. What is the annual rate of return for the mutual fund A?",
+          "options": {
+            "A": "7.5%",
+            "B": "10%",
+            "C": "15%",
+            "D": "20%"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Rate of return",
+          "note": "The rupee signs in the table are written \"Rs.\", because the maths font has no rupee sign."
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Three different views of a dice are shown in the figure below.\n\nThe piece of paper that can be folded to make this dice is",
+          "image": "ga-q9.png",
+          "optionImages": {
+            "A": "ga-q9-a.png",
+            "B": "ga-q9-b.png",
+            "C": "ga-q9-c.png",
+            "D": "ga-q9-d.png"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Dice"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Visualize two identical right circular cones such that one is inverted over the other and they share a common circular base. If a cutting plane passes through the vertices of the assembled cones, what shape does the outer boundary of the resulting cross-section make?",
+          "options": {
+            "A": "A rhombus",
+            "B": "A triangle",
+            "C": "An ellipse",
+            "D": "A hexagon"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Solid geometry"
+        }
+      ]
+    },
+    {
+      "title": "Data Science and Artificial Intelligence",
+      "questions": [
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following statements:\n\n(i) The mean and variance of a Poisson random variable are equal.\n(ii) For a standard normal random variable, the mean is zero and the variance is one.\n\nWhich ONE of the following options is correct?",
+          "options": {
+            "A": "Both (i) and (ii) are true",
+            "B": "(i) is true and (ii) is false",
+            "C": "(ii) is true and (i) is false",
+            "D": "Both (i) and (ii) are false"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Probability and Statistics",
+          "topic": "Mean and variance of distributions"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "Three fair coins are tossed independently. $T$ is the event that two or more tosses result in heads. $S$ is the event that two or more tosses result in tails.\n\nWhat is the probability of the event $T \\cap S$ ?",
+          "options": {
+            "A": "0",
+            "B": "0.5",
+            "C": "0.25",
+            "D": "1"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Probability and Statistics",
+          "topic": "Events"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the matrix $M = \\begin{bmatrix} 2 & -1 \\\\ 3 & 1 \\end{bmatrix}$.\n\nWhich ONE of the following statements is TRUE?",
+          "options": {
+            "A": "The eigenvalues of $M$ are non-negative and real.",
+            "B": "The eigenvalues of $M$ are complex conjugate pairs.",
+            "C": "One eigenvalue of $M$ is positive and real, and another eigenvalue of $M$ is zero.",
+            "D": "One eigenvalue of $M$ is non-negative and real, and another eigenvalue of $M$ is negative and real."
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Linear Algebra",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider performing depth-first search (DFS) on an undirected and unweighted graph $G$ starting at vertex $s$. For any vertex $u$ in $G$, $d[u]$ is the length of the shortest path from $s$ to $u$. Let $(u, v)$ be an edge in $G$ such that $d[u] < d[v]$. If the edge $(u, v)$ is explored first in the direction from $u$ to $v$ during the above DFS, then $(u, v)$ becomes a ______ edge.",
+          "options": {
+            "A": "tree",
+            "B": "cross",
+            "C": "back",
+            "D": "gray"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Programming, Data Structures and Algorithms",
+          "topic": "Depth-first search"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "For any twice differentiable function $f: \\mathbb{R} \\to \\mathbb{R}$, if at some $x^* \\in \\mathbb{R}$, $f'(x^*) = 0$ and $f''(x^*) > 0$, then the function $f$ necessarily has a ______ at $x = x^*$.\n\nNote: $\\mathbb{R}$ denotes the set of real numbers.",
+          "options": {
+            "A": "local minimum",
+            "B": "global minimum",
+            "C": "local maximum",
+            "D": "global maximum"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Calculus and Optimization",
+          "topic": "Maxima and minima"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the items in Column 1 with the items in Column 2 in the following table:\n$$\\begin{array}{|l|l|}\\hline \\text{Column 1} & \\text{Column 2} \\\\ \\hline \\text{(p) First In First Out} & \\text{(i) Stacks} \\\\ \\hline \\text{(q) Lookup Operation} & \\text{(ii) Queues} \\\\ \\hline \\text{(r) Last In First Out} & \\text{(iii) Hash Tables} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "(p) − (ii), (q) − (iii), (r) − (i)",
+            "B": "(p) − (ii), (q) − (i), (r) − (iii)",
+            "C": "(p) − (i), (q) − (ii), (r) − (iii)",
+            "D": "(p) − (i), (q) − (iii), (r) − (ii)"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Programming, Data Structures and Algorithms",
+          "topic": "Stacks, queues and hash tables"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the dataset with six datapoints: $\\{(x_1, y_1), (x_2, y_2), \\ldots, (x_6, y_6)\\}$, where $x_1 = \\begin{bmatrix} 1 \\\\ 0 \\end{bmatrix}$, $x_2 = \\begin{bmatrix} 0 \\\\ 1 \\end{bmatrix}$, $x_3 = \\begin{bmatrix} 0 \\\\ -1 \\end{bmatrix}$, $x_4 = \\begin{bmatrix} -1 \\\\ 0 \\end{bmatrix}$, $x_5 = \\begin{bmatrix} 2 \\\\ 2 \\end{bmatrix}$, $x_6 = \\begin{bmatrix} -2 \\\\ -2 \\end{bmatrix}$ and the labels are given by $y_1 = y_2 = y_5 = 1$, and $y_3 = y_4 = y_6 = -1$. A hard margin linear support vector machine is trained on the above dataset.\n\nWhich ONE of the following sets is a possible set of support vectors?",
+          "options": {
+            "A": "$\\{x_1, x_2, x_5\\}$",
+            "B": "$\\{x_3, x_4, x_5\\}$",
+            "C": "$\\{x_4, x_5\\}$",
+            "D": "$\\{x_1, x_2, x_3, x_4\\}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Machine Learning",
+          "topic": "Support vector machines"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the items in Column 1 with the items in Column 2 in the following table:\n$$\\begin{array}{|l|l|}\\hline \\text{Column 1} & \\text{Column 2} \\\\ \\hline \\text{(p) Principal Component Analysis} & \\text{(i) Discriminative Model} \\\\ \\hline \\text{(q) Naïve Bayes Classification} & \\text{(ii) Dimensionality Reduction} \\\\ \\hline \\text{(r) Logistic Regression} & \\text{(iii) Generative Model} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "(p) − (iii), (q) − (i), (r) − (ii)",
+            "B": "(p) − (ii), (q) − (i), (r) − (iii)",
+            "C": "(p) − (ii), (q) − (iii), (r) − (i)",
+            "D": "(p) − (iii), (q) − (ii), (r) − (i)"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Machine Learning",
+          "topic": "Types of models"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "Euclidean distance based $k$-means clustering algorithm was run on a dataset of 100 points with $k = 3$. If the points $\\begin{bmatrix} 1 \\\\ 1 \\end{bmatrix}$ and $\\begin{bmatrix} -1 \\\\ 1 \\end{bmatrix}$ are both part of cluster 3, then which ONE of the following points is necessarily also part of cluster 3?",
+          "options": {
+            "A": "$\\begin{bmatrix} 0 \\\\ 0 \\end{bmatrix}$",
+            "B": "$\\begin{bmatrix} 0 \\\\ 2 \\end{bmatrix}$",
+            "C": "$\\begin{bmatrix} 2 \\\\ 0 \\end{bmatrix}$",
+            "D": "$\\begin{bmatrix} 0 \\\\ 1 \\end{bmatrix}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Machine Learning",
+          "topic": "k-means clustering"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "Given a dataset with $K$ binary-valued attributes (where $K > 2$) for a two-class classification task, the number of parameters to be estimated for learning a naïve Bayes classifier is",
+          "options": {
+            "A": "$2^K + 1$",
+            "B": "$2K + 1$",
+            "C": "$2^{K+1} + 1$",
+            "D": "$K^2 + 1$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Machine Learning",
+          "topic": "Naïve Bayes classifier"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider performing uniform hashing on an open address hash table with load factor $\\alpha = \\frac{n}{m} < 1$, where $n$ elements are stored in the table with $m$ slots. The expected number of probes in an unsuccessful search is at most $\\frac{1}{1 - \\alpha}$.\n\nInserting an element in this hash table requires at most ______ probes, on average.",
+          "options": {
+            "A": "$\\ln\\left(\\frac{1}{1 - \\alpha}\\right)$",
+            "B": "$\\frac{1}{1 - \\alpha}$",
+            "C": "$1 + \\frac{\\alpha}{2}$",
+            "D": "$\\frac{1}{1 + \\alpha}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Programming, Data Structures and Algorithms",
+          "topic": "Hashing"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "For any binary classification dataset, let $S_B \\in \\mathbb{R}^{d \\times d}$ and $S_W \\in \\mathbb{R}^{d \\times d}$ be the between-class and within-class scatter (covariance) matrices, respectively. The Fisher linear discriminant is defined by $u^* \\in \\mathbb{R}^d$, that maximizes\n$$J(u) = \\frac{u^T S_B u}{u^T S_W u}$$\nIf $\\lambda = J(u^*)$, $S_W$ is non-singular and $S_B \\neq 0$, then $(u^*, \\lambda)$ must satisfy which ONE of the following equations?\n\nNote: $\\mathbb{R}$ denotes the set of real numbers.",
+          "options": {
+            "A": "$S_W^{-1} S_B u^* = \\lambda u^*$",
+            "B": "$S_W u^* = \\lambda S_B u^*$",
+            "C": "$S_B S_W u^* = \\lambda u^*$",
+            "D": "${u^*}^T u^* = \\lambda^2$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Machine Learning",
+          "topic": "Fisher linear discriminant"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $h_1$ and $h_2$ be two admissible heuristics used in $A^*$ search.\n\nWhich ONE of the following expressions is always an admissible heuristic?",
+          "options": {
+            "A": "$h_1 + h_2$",
+            "B": "$h_1 \\times h_2$",
+            "C": "$h_1 / h_2, (h_2 \\neq 0)$",
+            "D": "$|h_1 - h_2|$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Artificial Intelligence",
+          "topic": "Admissible heuristics"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider five random variables $U, V, W, X,$ and $Y$ whose joint distribution satisfies:\n$$P(U, V, W, X, Y) = P(U)P(V)P(W|U, V)P(X|W)P(Y|W)$$\nWhich ONE of the following statements is FALSE?",
+          "options": {
+            "A": "$Y$ is conditionally independent of $V$ given $W$",
+            "B": "$X$ is conditionally independent of $U$ given $W$",
+            "C": "$U$ and $V$ are conditionally independent given $W$",
+            "D": "$Y$ and $X$ are conditionally independent given $W$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Artificial Intelligence",
+          "topic": "Conditional independence"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following statement:\n\nIn adversarial search, $\\alpha$–$\\beta$ pruning can be applied to game trees of any depth where $\\alpha$ is the $\\underline{\\text{ (m) }}$ value choice we have formed so far at any choice point along the path for the MAX player and $\\beta$ is the $\\underline{\\text{ (n) }}$ value choice we have formed so far at any choice point along the path for the MIN player.\n\nWhich ONE of the following choices of (m) and (n) makes the above statement valid?",
+          "options": {
+            "A": "(m) = highest, (n) = highest",
+            "B": "(m) = lowest, (n) = highest",
+            "C": "(m) = highest, (n) = lowest",
+            "D": "(m) = lowest, (n) = lowest"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Artificial Intelligence",
+          "topic": "Alpha-beta pruning"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a database that includes the following relations:\n\nDefender(name, rating, side, goals)\nForward(name, rating, assists, goals)\nTeam(name, club, price)\n\nWhich ONE of the following relational algebra expressions checks that every name occurring in Team appears in either Defender or Forward, where $\\phi$ denotes the empty set?",
+          "options": {
+            "A": "$\\Pi_{name}(\\text{Team}) \\setminus (\\Pi_{name}(\\text{Defender}) \\cap \\Pi_{name}(\\text{Forward})) = \\phi$",
+            "B": "$(\\Pi_{name}(\\text{Defender}) \\cap \\Pi_{name}(\\text{Forward})) \\setminus \\Pi_{name}(\\text{Team}) = \\phi$",
+            "C": "$\\Pi_{name}(\\text{Team}) \\setminus (\\Pi_{name}(\\text{Defender}) \\cup \\Pi_{name}(\\text{Forward})) = \\phi$",
+            "D": "$(\\Pi_{name}(\\text{Defender}) \\cup \\Pi_{name}(\\text{Forward})) \\setminus \\Pi_{name}(\\text{Team}) = \\phi$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Database Management and Warehousing",
+          "topic": "Relational algebra"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "Let the minimum, maximum, mean and standard deviation values for the attribute income of data scientists be ₹46000, ₹170000, ₹96000, and ₹21000, respectively. The z-score normalized income value of ₹106000 is closest to which ONE of the following options?",
+          "options": {
+            "A": "0.217",
+            "B": "0.476",
+            "C": "0.623",
+            "D": "2.304"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Database Management and Warehousing",
+          "topic": "Data normalization"
+        },
+        {
+          "number": 28,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider the following tree traversals on a full binary tree:\n\n(i) Preorder\n(ii) Inorder\n(iii) Postorder\n\nWhich of the following traversal options is/are sufficient to uniquely reconstruct the full binary tree?",
+          "options": {
+            "A": "(i) and (ii)",
+            "B": "(ii) and (iii)",
+            "C": "(i) and (iii)",
+            "D": "(ii) only"
+          },
+          "answer": "A,B,C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Programming, Data Structures and Algorithms",
+          "topic": "Tree traversals"
+        },
+        {
+          "number": 29,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Let $x$ and $y$ be two propositions. Which of the following statements is a tautology /are tautologies?",
+          "options": {
+            "A": "$(\\neg x \\wedge y) \\Longrightarrow (y \\Longrightarrow x)$",
+            "B": "$(x \\wedge \\neg y) \\Longrightarrow (\\neg x \\Longrightarrow y)$",
+            "C": "$(\\neg x \\wedge y) \\Longrightarrow (\\neg x \\Longrightarrow y)$",
+            "D": "$(x \\wedge \\neg y) \\Longrightarrow (y \\Longrightarrow x)$"
+          },
+          "answer": "B,C,D",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Artificial Intelligence",
+          "topic": "Propositional logic"
+        },
+        {
+          "number": 30,
+          "type": "NUMERIC",
+          "text": "Consider sorting the following array of integers in ascending order using an in-place Quicksort algorithm that uses the last element as the pivot.\n$$\\begin{array}{|c|c|c|c|c|}\\hline 60 & 70 & 80 & 90 & 100 \\\\ \\hline \\end{array}$$\nThe minimum number of swaps performed during this Quicksort is ______.",
+          "answer": "0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Programming, Data Structures and Algorithms",
+          "topic": "Quicksort"
+        },
+        {
+          "number": 31,
+          "type": "NUMERIC",
+          "text": "Consider the following two tables named Raider and Team in a relational database maintained by a Kabaddi league. The attribute ID in table Team references the primary key of the Raider table, ID.\n\nRaider\n$$\\begin{array}{|l|l|l|l|}\\hline \\text{ID} & \\text{Name} & \\text{Raids} & \\text{RaidPoints} \\\\ \\hline 1 & \\text{Arjun} & 200 & 250 \\\\ \\hline 2 & \\text{Ankush} & 190 & 219 \\\\ \\hline 3 & \\text{Sunil} & 150 & 200 \\\\ \\hline 4 & \\text{Reza} & 150 & 190 \\\\ \\hline 5 & \\text{Pratham} & 175 & 220 \\\\ \\hline 6 & \\text{Gopal} & 193 & 215 \\\\ \\hline \\end{array}$$\nTeam\n$$\\begin{array}{|l|l|l|}\\hline \\text{City} & \\text{ID} & \\text{BidPoints} \\\\ \\hline \\text{Jaipur} & 2 & 200 \\\\ \\hline \\text{Patna} & 3 & 195 \\\\ \\hline \\text{Hyderabad} & 5 & 175 \\\\ \\hline \\text{Jaipur} & 1 & 250 \\\\ \\hline \\text{Patna} & 4 & 200 \\\\ \\hline \\text{Jaipur} & 6 & 200 \\\\ \\hline \\end{array}$$\nThe SQL query described below is executed on this database:\n```\nSELECT *\nFROM Raider, Team\nWHERE Raider.ID=Team.ID AND City=\"Jaipur\" AND\nRaidPoints > 200;\n```\nThe number of rows returned by this query is ______.",
+          "answer": "3",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Database Management and Warehousing",
+          "topic": "SQL"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "The fundamental operations in a double-ended queue D are:\n\ninsertFirst(e) – Insert a new element e at the beginning of D.\ninsertLast(e) – Insert a new element e at the end of D.\nremoveFirst() – Remove and return the first element of D.\nremoveLast() – Remove and return the last element of D.\n\nIn an empty double-ended queue, the following operations are performed:\n```\ninsertFirst(10)\ninsertLast(32)\na ← removeFirst()\ninsertLast(28)\ninsertLast(17)\na ← removeFirst()\na ← removeLast()\n```\nThe value of a is ______.",
+          "answer": "17",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Programming, Data Structures and Algorithms",
+          "topic": "Double-ended queue"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "Let $f: \\mathbb{R} \\to \\mathbb{R}$ be the function $f(x) = \\frac{1}{1 + e^{-x}}$.\n\nThe value of the derivative of $f$ at $x$ where $f(x) = 0.4$ is ______ (rounded off to two decimal places).\n\nNote: $\\mathbb{R}$ denotes the set of real numbers.",
+          "answer": "0.24",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Calculus and Optimization",
+          "topic": "Derivatives"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "The sample average of 50 data points is 40. The updated sample average after including a new data point taking the value of 142 is ______.",
+          "answer": "42",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Probability and Statistics",
+          "topic": "Sample mean"
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "Consider the $3 \\times 3$ matrix $M = \\begin{bmatrix} 1 & 2 & 3 \\\\ 3 & 1 & 3 \\\\ 4 & 3 & 6 \\end{bmatrix}$.\n\nThe determinant of $(M^2 + 12M)$ is ______.",
+          "answer": "0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Linear Algebra",
+          "topic": "Determinants"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "A fair six-sided die (with faces numbered 1, 2, 3, 4, 5, 6) is repeatedly thrown independently.\n\nWhat is the expected number of times the die is thrown until two consecutive throws of even numbers are seen?",
+          "options": {
+            "A": "2",
+            "B": "4",
+            "C": "6",
+            "D": "8"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Probability and Statistics",
+          "topic": "Expectation"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $f: \\mathbb{R} \\to \\mathbb{R}$ be a function. Note: $\\mathbb{R}$ denotes the set of real numbers.\n$$f(x) = \\begin{cases} -x, & \\text{if } x < -2 \\\\ ax^2 + bx + c, & \\text{if } x \\in [-2, 2] \\\\ x, & \\text{if } x > 2 \\end{cases}$$\nWhich ONE of the following choices gives the values of $a, b, c$ that make the function $f$ continuous and differentiable?",
+          "options": {
+            "A": "$a = \\frac{1}{4}, b = 0, c = 1$",
+            "B": "$a = \\frac{1}{2}, b = 0, c = 0$",
+            "C": "$a = 0, b = 0, c = 0$",
+            "D": "$a = 1, b = 1, c = -4$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Calculus and Optimization",
+          "topic": "Continuity and differentiability"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following Python code:\n```\ndef count(child_dict, i):\n    if i not in child_dict.keys():\n        return 1\n    ans = 1\n    for j in child_dict[i]:\n        ans += count(child_dict, j)\n    return ans\n\nchild_dict = dict()\nchild_dict[0] = [1,2]\nchild_dict[1] = [3,4,5]\nchild_dict[2] = [6,7,8]\nprint(count(child_dict,0))\n```\nWhich ONE of the following is the output of this code?",
+          "options": {
+            "A": "6",
+            "B": "1",
+            "C": "8",
+            "D": "9"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Programming, Data Structures and Algorithms",
+          "topic": "Recursion"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the function computeS(X) whose pseudocode is given below:\n```\ncomputeS(X)\nS[1] ← 1\nfor i ← 2 to length(X)\n    S[i] ← 1\n    if X[i - 1] ≤ X[i]\n        S[i] ← S[i] + S[i - 1]\n    end if\nend for\nreturn S\n```\nWhich ONE of the following values is returned by the function computeS(X) for $X$ = [6, 3, 5, 4, 10]?",
+          "options": {
+            "A": "[1, 1, 2, 3, 4]",
+            "B": "[1, 1, 2, 3, 3]",
+            "C": "[1, 1, 2, 1, 2]",
+            "D": "[1, 1, 2, 1, 5]"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Programming, Data Structures and Algorithms",
+          "topic": "Arrays"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $F(n)$ denote the maximum number of comparisons made while searching for an entry in a sorted array of size $n$ using binary search.\n\nWhich ONE of the following options is TRUE?",
+          "options": {
+            "A": "$F(n) = F(\\lfloor n/2 \\rfloor) + 1$",
+            "B": "$F(n) = F(\\lfloor n/2 \\rfloor) + F(\\lceil n/2 \\rceil)$",
+            "C": "$F(n) = F(\\lfloor n/2 \\rfloor)$",
+            "D": "$F(n) = F(n - 1) + 1$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Programming, Data Structures and Algorithms",
+          "topic": "Binary search"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following Python function:\n```\ndef fun(D, s1, s2):\n    if s1 < s2:\n        D[s1], D[s2] = D[s2], D[s1]\n        fun(D, s1+1, s2-1)\n```\nWhat does this Python function fun() do? Select the ONE appropriate option below.",
+          "options": {
+            "A": "It finds the smallest element in D from index s1 to s2, both inclusive.",
+            "B": "It performs a merge sort in-place on this list D between indices s1 and s2, both inclusive.",
+            "C": "It reverses the list D between indices s1 and s2, both inclusive.",
+            "D": "It swaps the elements in D at indices s1 and s2, and leaves the remaining elements unchanged."
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Programming, Data Structures and Algorithms",
+          "topic": "Recursion"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the table below, where the $(i, j)^{th}$ element of the table is the distance between points $x_i$ and $x_j$. Single linkage clustering is performed on data points, $x_1, x_2, x_3, x_4, x_5$.\n$$\\begin{array}{|c|c|c|c|c|c|}\\hline  & x_1 & x_2 & x_3 & x_4 & x_5 \\\\ \\hline x_1 & 0 & 1 & 4 & 3 & 6 \\\\ \\hline x_2 & 1 & 0 & 3 & 5 & 3 \\\\ \\hline x_3 & 4 & 3 & 0 & 2 & 5 \\\\ \\hline x_4 & 3 & 5 & 2 & 0 & 1 \\\\ \\hline x_5 & 6 & 3 & 5 & 1 & 0 \\\\ \\hline \\end{array}$$\nWhich ONE of the following is the correct representation of the clusters produced?",
+          "optionImages": {
+            "A": "q42-a.png",
+            "B": "q42-b.png",
+            "C": "q42-c.png",
+            "D": "q42-d.png"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Machine Learning",
+          "topic": "Hierarchical clustering"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the two neural networks (NNs) shown in Figures 1 and 2, with $ReLU$ activation ($ReLU(z) = \\max\\{0, z\\}, \\forall z \\in \\mathbb{R}$). $\\mathbb{R}$ denotes the set of real numbers. The connections and their corresponding weights are shown in the Figures. The biases at every neuron are set to 0. For what values of $p, q, r$ in Figure 2 are the two NNs equivalent, when $x_1, x_2, x_3$ are positive?",
+          "image": "q43.png",
+          "options": {
+            "A": "$p = 36, q = 24, r = 24$",
+            "B": "$p = 24, q = 24, r = 36$",
+            "C": "$p = 18, q = 36, r = 24$",
+            "D": "$p = 36, q = 36, r = 36$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Machine Learning",
+          "topic": "Neural networks"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a state space where the start state is number 1. The successor function for the state numbered $n$ returns two states numbered $n+1$ and $n+2$. Assume that the states in the unexpanded state list are expanded in the ascending order of numbers and the previously expanded states are not added to the unexpanded state list.\n\nWhich ONE of the following statements about breadth-first search (BFS) and depth-first search (DFS) is true, when reaching the goal state number 6?",
+          "options": {
+            "A": "BFS expands more states than DFS.",
+            "B": "DFS expands more states than BFS.",
+            "C": "Both BFS and DFS expand equal number of states.",
+            "D": "Both BFS and DFS do not reach the goal state number 6."
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Artificial Intelligence",
+          "topic": "Uninformed search"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following sorting algorithms:\n\n(i) Bubble sort\n(ii) Insertion sort\n(iii) Selection sort\n\nWhich ONE among the following choices of sorting algorithms sorts the numbers in the array [4, 3, 2, 1, 5] in increasing order after exactly two passes over the array?",
+          "options": {
+            "A": "(i) only",
+            "B": "(iii) only",
+            "C": "(i) and (iii) only",
+            "D": "(ii) and (iii) only"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Programming, Data Structures and Algorithms",
+          "topic": "Sorting"
+        },
+        {
+          "number": 46,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Given the relational schema $R = (U, V, W, X, Y, Z)$ and the set of functional dependencies:\n$$\\{U \\to V, U \\to W, WX \\to Y, WX \\to Z, V \\to X\\}$$\nWhich of the following functional dependencies can be derived from the above set?",
+          "options": {
+            "A": "$VW \\to YZ$",
+            "B": "$WX \\to YZ$",
+            "C": "$VW \\to U$",
+            "D": "$VW \\to Y$"
+          },
+          "answer": "A,B,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Database Management and Warehousing",
+          "topic": "Functional dependencies"
+        },
+        {
+          "number": 47,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Select all choices that are subspaces of $\\mathbb{R}^3$.\n\nNote: $\\mathbb{R}$ denotes the set of real numbers.",
+          "options": {
+            "A": "$\\left\\{x = \\begin{bmatrix} x_1 \\\\ x_2 \\\\ x_3 \\end{bmatrix} \\in \\mathbb{R}^3 : x = \\alpha \\begin{bmatrix} 1 \\\\ 1 \\\\ 0 \\end{bmatrix} + \\beta \\begin{bmatrix} 1 \\\\ 0 \\\\ 0 \\end{bmatrix}, \\alpha, \\beta \\in \\mathbb{R}\\right\\}$",
+            "B": "$\\left\\{x = \\begin{bmatrix} x_1 \\\\ x_2 \\\\ x_3 \\end{bmatrix} \\in \\mathbb{R}^3 : x = \\alpha^2 \\begin{bmatrix} 1 \\\\ 2 \\\\ 0 \\end{bmatrix} + \\beta^2 \\begin{bmatrix} 1 \\\\ 0 \\\\ 1 \\end{bmatrix}, \\alpha, \\beta \\in \\mathbb{R}\\right\\}$",
+            "C": "$\\left\\{x = \\begin{bmatrix} x_1 \\\\ x_2 \\\\ x_3 \\end{bmatrix} \\in \\mathbb{R}^3 : 5x_1 + 2x_3 = 0, 4x_1 - 2x_2 + 3x_3 = 0\\right\\}$",
+            "D": "$\\left\\{x = \\begin{bmatrix} x_1 \\\\ x_2 \\\\ x_3 \\end{bmatrix} \\in \\mathbb{R}^3 : 5x_1 + 2x_3 + 4 = 0\\right\\}$"
+          },
+          "answer": "A,C",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Linear Algebra",
+          "topic": "Subspaces"
+        },
+        {
+          "number": 48,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Which of the following statements is/are TRUE?\n\nNote: $\\mathbb{R}$ denotes the set of real numbers.",
+          "options": {
+            "A": "There exist $M \\in \\mathbb{R}^{3 \\times 3}$, $p \\in \\mathbb{R}^3$, and $q \\in \\mathbb{R}^3$ such that $Mx = p$ has a unique solution and $Mx = q$ has infinite solutions.",
+            "B": "There exist $M \\in \\mathbb{R}^{3 \\times 3}$, $p \\in \\mathbb{R}^3$, and $q \\in \\mathbb{R}^3$ such that $Mx = p$ has no solutions and $Mx = q$ has infinite solutions.",
+            "C": "There exist $M \\in \\mathbb{R}^{2 \\times 3}$, $p \\in \\mathbb{R}^2$, and $q \\in \\mathbb{R}^2$ such that $Mx = p$ has a unique solution and $Mx = q$ has infinite solutions.",
+            "D": "There exist $M \\in \\mathbb{R}^{3 \\times 2}$, $p \\in \\mathbb{R}^3$, and $q \\in \\mathbb{R}^3$ such that $Mx = p$ has a unique solution and $Mx = q$ has no solutions."
+          },
+          "answer": "B,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Linear Algebra",
+          "topic": "Systems of linear equations"
+        },
+        {
+          "number": 49,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Let $\\mathbb{R}$ be the set of real numbers, $U$ be a subspace of $\\mathbb{R}^3$ and $M \\in \\mathbb{R}^{3 \\times 3}$ be the matrix corresponding to the projection on to the subspace $U$.\n\nWhich of the following statements is/are TRUE?",
+          "options": {
+            "A": "If $U$ is a 1-dimensional subspace of $\\mathbb{R}^3$, then the null space of $M$ is a 1-dimensional subspace.",
+            "B": "If $U$ is a 2-dimensional subspace of $\\mathbb{R}^3$, then the null space of $M$ is a 1-dimensional subspace.",
+            "C": "$M^2 = M$",
+            "D": "$M^3 = M$"
+          },
+          "answer": "B,C,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Linear Algebra",
+          "topic": "Projection matrices"
+        },
+        {
+          "number": 50,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider the function $f: \\mathbb{R} \\to \\mathbb{R}$ where $\\mathbb{R}$ is the set of all real numbers.\n$$f(x) = \\frac{x^4}{4} - \\frac{2x^3}{3} - \\frac{3x^2}{2} + 1$$\nWhich of the following statements is/are TRUE?",
+          "options": {
+            "A": "$x = 0$ is a local maximum of $f$",
+            "B": "$x = 3$ is a local minimum of $f$",
+            "C": "$x = -1$ is a local maximum of $f$",
+            "D": "$x = 0$ is a local minimum of $f$"
+          },
+          "answer": "A,B",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Calculus and Optimization",
+          "topic": "Maxima and minima"
+        },
+        {
+          "number": 51,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider the directed acyclic graph (DAG) below:\n\nWhich of the following is/are valid vertex orderings that can be obtained from a topological sort of the DAG?",
+          "image": "q51.png",
+          "options": {
+            "A": "P Q R S T U V",
+            "B": "P R Q V S U T",
+            "C": "P Q R S V U T",
+            "D": "P R Q S V T U"
+          },
+          "answer": "B,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Programming, Data Structures and Algorithms",
+          "topic": "Topological sort"
+        },
+        {
+          "number": 52,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Let $H, I, L,$ and $N$ represent height, number of internal nodes, number of leaf nodes, and the total number of nodes respectively in a rooted binary tree.\n\nWhich of the following statements is/are always TRUE?",
+          "options": {
+            "A": "$L \\le I + 1$",
+            "B": "$H + 1 \\le N \\le 2^{H+1} - 1$",
+            "C": "$H \\le I \\le 2^H - 1$",
+            "D": "$H \\le L \\le 2^{H-1}$"
+          },
+          "answer": "A,B,C",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Programming, Data Structures and Algorithms",
+          "topic": "Binary trees"
+        },
+        {
+          "number": 53,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider the following figures representing datasets consisting of two-dimensional features with two classes denoted by circles and squares.\n\nWhich of the following is/are TRUE?",
+          "image": "q53.png",
+          "options": {
+            "A": "(i) is linearly separable.",
+            "B": "(ii) is linearly separable.",
+            "C": "(iii) is linearly separable.",
+            "D": "(iv) is linearly separable."
+          },
+          "answer": "A,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Machine Learning",
+          "topic": "Linear separability"
+        },
+        {
+          "number": 54,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Let game(ball, rugby) be true if the ball is used in rugby and false otherwise.\n\nLet shape(ball, round) be true if the ball is round and false otherwise.\n\nConsider the following logical sentences:\n\ns1: $\\forall$ball $\\neg$ game(ball, rugby) $\\Longrightarrow$ shape(ball, round)\ns2: $\\forall$ball $\\neg$ shape(ball, round) $\\Longrightarrow$ game(ball, rugby)\ns3: $\\forall$ball game(ball, rugby) $\\Longrightarrow$ $\\neg$ shape(ball, round)\ns4: $\\forall$ball shape(ball, round) $\\Longrightarrow$ $\\neg$ game(ball, rugby)\n\nWhich of the following choices is/are logical representations of the assertion,\n\n“All balls are round except balls used in rugby”?",
+          "options": {
+            "A": "$s1 \\wedge s3$",
+            "B": "$s1 \\wedge s2$",
+            "C": "$s2 \\wedge s3$",
+            "D": "$s3 \\wedge s4$"
+          },
+          "answer": "A,C",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Artificial Intelligence",
+          "topic": "Predicate logic"
+        },
+        {
+          "number": 55,
+          "type": "MULTIPLE_CORRECT",
+          "text": "An OTT company is maintaining a large disk-based relational database of different movies with the following schema:\n\nMovie($\\underline{\\text{ID}}$, CustomerRating)\nGenre($\\underline{\\text{ID}}$, Name)\nMovie_Genre($\\underline{\\text{MovieID}}$, $\\underline{\\text{GenreID}}$)\n\nConsider the following SQL query on the relation database above:\n```\nSELECT *\nFROM Movie, Genre, Movie_Genre\nWHERE\n    Movie.CustomerRating > 3.4 AND\n    Genre.Name = \"Comedy\" AND\n    Movie_Genre.MovieID = Movie.ID AND\n    Movie_Genre.GenreID = Genre.ID;\n```\nThis SQL query can be sped up using which of the following indexing options?",
+          "options": {
+            "A": "$B^+$ tree on all the attributes.",
+            "B": "Hash index on Genre.Name and $B^+$ tree on the remaining attributes.",
+            "C": "Hash index on Movie.CustomerRating and $B^+$ tree on the remaining attributes.",
+            "D": "Hash index on all the attributes."
+          },
+          "answer": "A,B",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Database Management and Warehousing",
+          "topic": "Indexing",
+          "note": "Printed so: \"relation database\" (for \"relational database\")."
+        },
+        {
+          "number": 56,
+          "type": "NUMERIC",
+          "text": "Let $X$ be a random variable uniformly distributed in the interval [1, 3] and $Y$ be a random variable uniformly distributed in the interval [2, 4]. If $X$ and $Y$ are independent of each other, the probability $P(X \\ge Y)$ is ______ (rounded off to three decimal places).",
+          "answer": "0.125",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Probability and Statistics",
+          "topic": "Uniform distribution"
+        },
+        {
+          "number": 57,
+          "type": "NUMERIC",
+          "text": "Let $X$ be a random variable exponentially distributed with parameter $\\lambda > 0$. The probability density function of $X$ is given by:\n$$f_X(x) = \\begin{cases} \\lambda e^{-\\lambda x}, & x \\ge 0 \\\\ 0, & otherwise \\end{cases}$$\nIf $5E(X) = Var(X)$, where $E(X)$ and $Var(X)$ indicate the expectation and variance of $X$, respectively, the value of $\\lambda$ is ______ (rounded off to one decimal place).",
+          "answer": "0.2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Probability and Statistics",
+          "topic": "Exponential distribution"
+        },
+        {
+          "number": 58,
+          "type": "NUMERIC",
+          "text": "Consider two events $T$ and $S$. Let $\\overline{T}$ denote the complement of the event $T$. The probability associated with different events are given as follows:\n$$P(\\overline{T}) = 0.6, \\quad P(S|T) = 0.3, \\quad P(S|\\overline{T}) = 0.6$$\nThen, $P(T|S)$ is ______ (rounded off to two decimal places).",
+          "answer": "0.25",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Probability and Statistics",
+          "topic": "Bayes' theorem",
+          "note": "Printed so: \"The probability associated with different events are given\"."
+        },
+        {
+          "number": 59,
+          "type": "NUMERIC",
+          "text": "Consider a joint probability density function of two random variables $X$ and $Y$\n$$f_{X,Y}(x, y) = \\begin{cases} 2xy, & 0 < x < 2, \\quad 0 < y < x \\\\ 0, & \\text{otherwise} \\end{cases}$$\nThen, $E[Y|X = 1.5]$ is ______.",
+          "answer": null,
+          "cancelled": true,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Probability and Statistics",
+          "topic": "Conditional expectation",
+          "note": "The official key gives marks to all (MTA)."
+        },
+        {
+          "number": 60,
+          "type": "NUMERIC",
+          "text": "Evaluate the following limit:\n$$\\lim_{x \\to 0} \\frac{\\ln((x^2 + 1) \\cos x)}{x^2} =$$\n______.",
+          "answer": "0.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Calculus and Optimization",
+          "topic": "Limits"
+        },
+        {
+          "number": 61,
+          "type": "NUMERIC",
+          "text": "Let $u = \\begin{bmatrix} 1 \\\\ 2 \\\\ 3 \\\\ 4 \\\\ 5 \\end{bmatrix}$, and let $\\sigma_1, \\sigma_2, \\sigma_3, \\sigma_4, \\sigma_5$ be the singular values of the matrix $M = uu^T$ (where $u^T$ is the transpose of $u$). The value of $\\sum_{i=1}^{5} \\sigma_i$ is ______.",
+          "answer": "55",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Linear Algebra",
+          "topic": "Singular values"
+        },
+        {
+          "number": 62,
+          "type": "NUMERIC",
+          "text": "Details of ten international cricket games between two teams “Green” and “Blue” are given in Table C. This table consists of matches played on different pitches, across formats along with their winners. The attribute Pitch can take one of two values: spin-friendly (represented as $S$) or pace-friendly (represented as $F$). The attribute Format can take one of two values: one-day match (represented as $O$) or test match (represented as $T$).\n\nA cricket organization would like to use the information given in Table C to develop a decision-tree model to predict outcomes of future games between these two teams.\n\nTo develop such a model, the computed InformationGain(C, Pitch) with respect to the Target is ______ (rounded off to two decimal places).\n\nTable C\n$$\\begin{array}{|c|c|c|c|}\\hline \\text{Match Number} & \\text{Pitch} & \\text{Format} & \\text{Winner (Target)} \\\\ \\hline 1 & S & T & \\text{Green} \\\\ \\hline 2 & S & T & \\text{Blue} \\\\ \\hline 3 & F & O & \\text{Blue} \\\\ \\hline 4 & S & O & \\text{Blue} \\\\ \\hline 5 & F & T & \\text{Green} \\\\ \\hline 6 & F & O & \\text{Blue} \\\\ \\hline 7 & S & O & \\text{Green} \\\\ \\hline 8 & F & T & \\text{Blue} \\\\ \\hline 9 & F & O & \\text{Blue} \\\\ \\hline 10 & S & O & \\text{Green} \\\\ \\hline \\end{array}$$",
+          "answer": "0.12,0.13",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Machine Learning",
+          "topic": "Decision trees"
+        },
+        {
+          "number": 63,
+          "type": "NUMERIC",
+          "text": "Given the two-dimensional dataset consisting of 5 data points from two classes (circles and squares) and assume that the Euclidean distance is used to measure the distance between two points. The minimum odd value of $k$ in $k$-nearest neighbor algorithm for which the diamond ($\\diamond$) shaped data point is assigned the label square is ______.",
+          "image": "q63.png",
+          "answer": "5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Machine Learning",
+          "topic": "k-nearest neighbours"
+        },
+        {
+          "number": 64,
+          "type": "NUMERIC",
+          "text": "Given the following Bayesian Network consisting of four Bernoulli random variables and the associated conditional probability tables:\n$$\\begin{array}{|c|c|}\\hline  & P(\\cdot) \\\\ \\hline U = 0 & 0.5 \\\\ \\hline U = 1 & 0.5 \\\\ \\hline \\end{array}$$\n$$\\begin{array}{|c|c|c|}\\hline  & P(V = 0| \\cdot) & P(V = 1| \\cdot) \\\\ \\hline U = 0 & 0.5 & 0.5 \\\\ \\hline U = 1 & 0.5 & 0.5 \\\\ \\hline \\end{array}$$\n$$\\begin{array}{|c|c|c|}\\hline  & P(W = 0| \\cdot) & P(W = 1| \\cdot) \\\\ \\hline U = 0 & 1 & 0 \\\\ \\hline U = 1 & 0 & 1 \\\\ \\hline \\end{array}$$\n$$\\begin{array}{|c|c|c|c|}\\hline  & & P(Z = 0| \\cdot) & P(Z = 1| \\cdot) \\\\ \\hline V = 0 & W = 0 & 0.5 & 0.5 \\\\ \\hline V = 0 & W = 1 & 1 & 0 \\\\ \\hline V = 1 & W = 0 & 1 & 0 \\\\ \\hline V = 1 & W = 1 & 0.5 & 0.5 \\\\ \\hline \\end{array}$$\nThe value of $P(U = 1, V = 1, W = 1, Z = 1) =$ ______ (rounded off to three decimal places).",
+          "image": "q64.png",
+          "answer": "0.125",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Artificial Intelligence",
+          "topic": "Bayesian networks"
+        },
+        {
+          "number": 65,
+          "type": "NUMERIC",
+          "text": "Two fair coins are tossed independently. $X$ is a random variable that takes a value of 1 if both tosses are heads and 0 otherwise. $Y$ is a random variable that takes a value of 1 if at least one of the tosses is heads and 0 otherwise.\n\nThe value of the covariance of $X$ and $Y$ is ______ (rounded off to three decimal places).",
+          "answer": "0.062,0.063",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Probability and Statistics",
+          "topic": "Covariance"
+        }
+      ]
+    }
+  ]
+}

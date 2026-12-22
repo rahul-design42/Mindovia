@@ -1,0 +1,926 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-me-2016-set-1",
+  "exam": "GATE",
+  "branch": "ME",
+  "year": 2016,
+  "set": 1,
+  "title": "GATE 2016 Mechanical Engineering, Set 1",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "ME2016.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following is CORRECT with respect to grammar and usage?\n\nMount Everest is ______.",
+          "options": {
+            "A": "the highest peak in the world",
+            "B": "highest peak in the world",
+            "C": "one of highest peak in the world",
+            "D": "one of the highest peak in the world"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Grammar"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The policeman asked the victim of a theft, “What did you ______?”",
+          "options": {
+            "A": "loose",
+            "B": "lose",
+            "C": "loss",
+            "D": "louse"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Despite the new medicine’s ______ in treating diabetes, it is not ______ widely.",
+          "options": {
+            "A": "effectiveness --- prescribed",
+            "B": "availability --- used",
+            "C": "prescription --- available",
+            "D": "acceptance --- proscribed"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "In a huge pile of apples and oranges, both ripe and unripe mixed together, 15% are unripe fruits. Of the unripe fruits, 45% are apples. Of the ripe ones, 66% are oranges. If the pile contains a total of 5692000 fruits, how many of them are apples?",
+          "options": {
+            "A": "2029198",
+            "B": "2467482",
+            "C": "2789080",
+            "D": "3577422"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Percentages"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Michael lives 10 km away from where I live. Ahmed lives 5 km away and Susan lives 7 km away from where I live. Arun is farther away than Ahmed but closer than Susan from where I live. From the information provided here, what is one possible distance (in km) at which I live from Arun’s place?",
+          "options": {
+            "A": "3.00",
+            "B": "4.99",
+            "C": "6.02",
+            "D": "7.01"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Logical Reasoning"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "A person moving through a tuberculosis prone zone has a 50% probability of becoming infected. However, only 30% of infected people develop the disease. What percentage of people moving through a tuberculosis prone zone remains infected but does not show symptoms of disease?",
+          "options": {
+            "A": "15",
+            "B": "33",
+            "C": "35",
+            "D": "37"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Percentages"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "In a world filled with uncertainty, he was glad to have many good friends. He had always assisted them in times of need and was confident that they would reciprocate. However, the events of the last week proved him wrong.\n\nWhich of the following inference(s) is/are logically valid and can be inferred from the above passage?\n\n(i) His friends were always asking him to help them.\n(ii) He felt that when in need of help, his friends would let him down.\n(iii) He was sure that his friends would help him when in need.\n(iv) His friends did not help him last week.",
+          "options": {
+            "A": "(i) and (ii)",
+            "B": "(iii) and (iv)",
+            "C": "(iii) only",
+            "D": "(iv) only"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Leela is older than her cousin Pavithra. Pavithra’s brother Shiva is older than Leela. When Pavithra and Shiva are visiting Leela, all three like to play chess. Pavithra wins more often than Leela does.\n\nWhich one of the following statements must be TRUE based on the above?",
+          "options": {
+            "A": "When Shiva plays chess with Leela and Pavithra, he often loses.",
+            "B": "Leela is the oldest of the three.",
+            "C": "Shiva is a better chess player than Pavithra.",
+            "D": "Pavithra is the youngest of the three."
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical Reasoning"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "If $q^{-a} = \\frac{1}{r}$ and $r^{-b} = \\frac{1}{s}$ and $s^{-c} = \\frac{1}{q}$, the value of $abc$ is ______.",
+          "options": {
+            "A": "$(rqs)^{-1}$",
+            "B": "0",
+            "C": "1",
+            "D": "$r+q+s$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Exponents"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "P, Q, R and S are working on a project. Q can finish the task in 25 days, working alone for 12 hours a day. R can finish the task in 50 days, working alone for 12 hours per day. Q worked 12 hours a day but took sick leave in the beginning for two days. R worked 18 hours a day on all days. What is the ratio of work done by Q and R after 7 days from the start of the project?",
+          "options": {
+            "A": "10:11",
+            "B": "11:10",
+            "C": "20:21",
+            "D": "21:20"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Time and Work"
+        }
+      ]
+    },
+    {
+      "title": "Mechanical Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "The solution to the system of equations\n\n$$\\begin{bmatrix} 2 & 5 \\\\ -4 & 3 \\end{bmatrix} \\begin{Bmatrix} x \\\\ y \\end{Bmatrix} = \\begin{Bmatrix} 2 \\\\ -30 \\end{Bmatrix}$$\n\nis",
+          "options": {
+            "A": "$6, 2$",
+            "B": "$-6, 2$",
+            "C": "$-6, -2$",
+            "D": "$6, -2$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Systems of Linear Equations"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "If $f(t)$ is a function defined for all $t \\geq 0$, its Laplace transform $F(s)$ is defined as",
+          "options": {
+            "A": "$\\int_0^\\infty e^{st} f(t) \\mathrm{d}t$",
+            "B": "$\\int_0^\\infty e^{-st} f(t) \\mathrm{d}t$",
+            "C": "$\\int_0^\\infty e^{ist} f(t) \\mathrm{d}t$",
+            "D": "$\\int_0^\\infty e^{-ist} f(t) \\mathrm{d}t$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "$f(z) = u(x, y) + i\\, v(x, y)$ is an analytic function of complex variable $z = x + i\\, y$ where $i = \\sqrt{-1}$. If $u(x, y) = 2\\, xy$, then $v(x, y)$ may be expressed as",
+          "options": {
+            "A": "$-x^2 + y^2 + \\text{constant}$",
+            "B": "$x^2 - y^2 + \\text{constant}$",
+            "C": "$x^2 + y^2 + \\text{constant}$",
+            "D": "$-(x^2 + y^2) + \\text{constant}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Analytic Functions"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a Poisson distribution for the tossing of a biased coin. The mean for this distribution is $\\mu$. The standard deviation for this distribution is given by",
+          "options": {
+            "A": "$\\sqrt{\\mu}$",
+            "B": "$\\mu^2$",
+            "C": "$\\mu$",
+            "D": "$1/\\mu$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability Distributions"
+        },
+        {
+          "number": 5,
+          "type": "NUMERIC",
+          "text": "Solve the equation $x = 10 \\cos(x)$ using the Newton-Raphson method. The initial guess is $x = \\pi/4$. The value of the predicted root after the first iteration, up to second decimal, is ______",
+          "answer": "1.53,1.59",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Newton-Raphson Method"
+        },
+        {
+          "number": 6,
+          "type": "NUMERIC",
+          "text": "A rigid ball of weight 100 N is suspended with the help of a string. The ball is pulled by a horizontal force $F$ such that the string makes an angle of $30^\\circ$ with the vertical. The magnitude of force $F$ (in N) is ______",
+          "image": "q6.png",
+          "answer": "55,60",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Equilibrium"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "A point mass $M$ is released from rest and slides down a spherical bowl (of radius $R$) from a height $H$ as shown in the figure below. The surface of the bowl is smooth (no friction). The velocity of the mass at the bottom of the bowl is",
+          "image": "q7.png",
+          "options": {
+            "A": "$\\sqrt{gH}$",
+            "B": "$\\sqrt{2gR}$",
+            "C": "$\\sqrt{2gH}$",
+            "D": "0"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mechanics",
+          "topic": "Work and Energy"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "The cross sections of two hollow bars made of the same material are concentric circles as shown in the figure. It is given that $r_3 > r_1$ and $r_4 > r_2$, and that the areas of the cross-sections are the same. $J_1$ and $J_2$ are the torsional rigidities of the bars on the left and right, respectively. The ratio $J_2/J_1$ is",
+          "image": "q8.png",
+          "options": {
+            "A": "$> 1$",
+            "B": "$< 0.5$",
+            "C": "$= 1$",
+            "D": "between 0.5 and 1"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Mechanics of Materials",
+          "topic": "Torsion"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "A cantilever beam having square cross-section of side $a$ is subjected to an end load. If $a$ is increased by 19%, the tip deflection decreases approximately by",
+          "options": {
+            "A": "19%",
+            "B": "29%",
+            "C": "41%",
+            "D": "50%"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Mechanics of Materials",
+          "topic": "Deflection of Beams"
+        },
+        {
+          "number": 10,
+          "type": "NUMERIC",
+          "text": "A car is moving on a curved horizontal road of radius 100 m with a speed of 20 m/s. The rotating masses of the engine have an angular speed of 100 rad/s in clockwise direction when viewed from the front of the car. The combined moment of inertia of the rotating masses is 10 $\\text{kg-m}^2$. The magnitude of the gyroscopic moment (in N-m) is ______",
+          "answer": "199,201",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Gyroscope"
+        },
+        {
+          "number": 11,
+          "type": "NUMERIC",
+          "text": "A single degree of freedom spring mass system with viscous damping has a spring constant of 10 kN/m. The system is excited by a sinusoidal force of amplitude 100 N. If the damping factor (ratio) is 0.25, the amplitude of steady state oscillation at resonance is ______ mm.",
+          "answer": "19.9,20.1",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Forced Vibration"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "The spring constant of a helical compression spring DOES NOT depend on",
+          "options": {
+            "A": "coil diameter",
+            "B": "material strength",
+            "C": "number of active turns",
+            "D": "wire diameter"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Machine Design",
+          "topic": "Springs"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "The instantaneous stream-wise velocity of a turbulent flow is given as follows:\n\n$$u(x, y, z, t) = \\overline{u}(x, y, z) + u'(x, y, z, t)$$\n\nThe time-average of the fluctuating velocity $u'(x, y, z, t)$ is",
+          "options": {
+            "A": "$u'/2$",
+            "B": "$-\\overline{u}/2$",
+            "C": "zero",
+            "D": "$\\overline{u}/2$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Turbulent Flow"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "For a floating body, buoyant force acts at the",
+          "options": {
+            "A": "centroid of the floating body",
+            "B": "center of gravity of the body",
+            "C": "centroid of the fluid vertically below the body",
+            "D": "centroid of the displaced fluid"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Buoyancy"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "A plastic sleeve of outer radius $r_0 = 1$ mm covers a wire (radius $r = 0.5$ mm) carrying electric current. Thermal conductivity of the plastic is 0.15 W/m-K. The heat transfer coefficient on the outer surface of the sleeve exposed to air is 25 $\\text{W/m}^2\\text{-K}$. Due to the addition of the plastic cover, the heat transfer from the wire to the ambient will",
+          "options": {
+            "A": "increase",
+            "B": "remain the same",
+            "C": "decrease",
+            "D": "be zero"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Heat Transfer",
+          "topic": "Critical Radius of Insulation"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following statements are TRUE with respect to heat and work?\n\n(i) They are boundary phenomena\n(ii) They are exact differentials\n(iii) They are path functions",
+          "options": {
+            "A": "both (i) and (ii)",
+            "B": "both (i) and (iii)",
+            "C": "both (ii) and (iii)",
+            "D": "only (iii)"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Heat and Work"
+        },
+        {
+          "number": 17,
+          "type": "NUMERIC",
+          "text": "Propane ($\\text{C}_3\\text{H}_8$) is burned in an oxygen atmosphere with 10% deficit oxygen with respect to the stoichiometric requirement. Assuming no hydrocarbons in the products, the volume percentage of CO in the products is ______",
+          "answer": "13.7,14.9",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Combustion"
+        },
+        {
+          "number": 18,
+          "type": "NUMERIC",
+          "text": "Consider two hydraulic turbines having identical specific speed and effective head at the inlet. If the speed ratio ($N_1/N_2$) of the two turbines is 2, then the respective power ratio ($P_1/P_2$) is ______",
+          "answer": "0.24,0.26",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Hydraulic Machines"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "The INCORRECT statement about regeneration in vapor power cycle is that",
+          "options": {
+            "A": "it increases the irreversibility by adding the liquid with higher energy content to the steam generator",
+            "B": "heat is exchanged between the expanding fluid in the turbine and the compressed fluid before heat addition",
+            "C": "the principle is similar to the principle of Stirling gas cycle",
+            "D": "it is practically implemented by providing feed water heaters"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Vapour Power Cycles"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "The “Jominy test” is used to find",
+          "options": {
+            "A": "Young’s modulus",
+            "B": "hardenability",
+            "C": "yield strength",
+            "D": "thermal conductivity"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Material Testing"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "Under optimal conditions of the process the temperatures experienced by a copper work piece in fusion welding, brazing and soldering are such that",
+          "options": {
+            "A": "$\\text{T}_{\\text{welding}} > \\text{T}_{\\text{soldering}} > \\text{T}_{\\text{brazing}}$",
+            "B": "$\\text{T}_{\\text{soldering}} > \\text{T}_{\\text{welding}} > \\text{T}_{\\text{brazing}}$",
+            "C": "$\\text{T}_{\\text{brazing}} > \\text{T}_{\\text{welding}} > \\text{T}_{\\text{soldering}}$",
+            "D": "$\\text{T}_{\\text{welding}} > \\text{T}_{\\text{brazing}} > \\text{T}_{\\text{soldering}}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Welding"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "The part of a gating system which regulates the rate of pouring of molten metal is",
+          "options": {
+            "A": "pouring basin",
+            "B": "runner",
+            "C": "choke",
+            "D": "ingate"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "The non-traditional machining process that essentially requires vacuum is",
+          "options": {
+            "A": "electron beam machining",
+            "B": "electro chemical machining",
+            "C": "electro chemical discharge machining",
+            "D": "electro discharge machining"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Unconventional Machining"
+        },
+        {
+          "number": 24,
+          "type": "NUMERIC",
+          "text": "In an orthogonal cutting process the tool used has rake angle of zero degree. The measured cutting force and thrust force are 500 N and 250 N, respectively. The coefficient of friction between the tool and the chip is ______",
+          "answer": "0.49,0.51",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metal Cutting"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the following:\n\n$$\\begin{array}{|l|l|}\\hline \\text{P. Feeler gauge} & \\text{I. Radius of an object} \\\\ \\hline \\text{Q. Fillet gauge} & \\text{II. Diameter within limits by comparison} \\\\ \\hline \\text{R. Snap gauge} & \\text{III. Clearance or gap between components} \\\\ \\hline \\text{S. Cylindrical plug gauge} & \\text{IV. Inside diameter of straight hole} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P–III, Q–I, R–II, S–IV",
+            "B": "P–III, Q–II, R–I, S–IV",
+            "C": "P–IV, Q–II, R–I, S–III",
+            "D": "P–IV, Q–I, R–II, S–III"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metrology"
+        },
+        {
+          "number": 26,
+          "type": "NUMERIC",
+          "text": "Consider the function $f(x) = 2x^3 - 3x^2$ in the domain $[-1, 2]$. The global minimum of $f(x)$ is ______",
+          "answer": "-5.1,-4.9",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 27,
+          "type": "NUMERIC",
+          "text": "If $y = f(x)$ satisfies the boundary value problem $y'' + 9y = 0$, $y(0) = 0$, $y(\\pi/2) = \\sqrt{2}$, then $y(\\pi/4)$ is ______",
+          "answer": "-1.05,-0.95",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of the integral\n\n$$\\int_{-\\infty}^{\\infty} \\frac{\\sin x}{x^2 + 2x + 2} \\mathrm{d}x$$\n\nevaluated using contour integration and the residue theorem is",
+          "options": {
+            "A": "$-\\pi \\sin(1)/e$",
+            "B": "$-\\pi \\cos(1)/e$",
+            "C": "$\\sin(1)/e$",
+            "D": "$\\cos(1)/e$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Integration"
+        },
+        {
+          "number": 29,
+          "type": "NUMERIC",
+          "text": "Gauss-Seidel method is used to solve the following equations (as per the given order):\n\n$x_1 + 2x_2 + 3x_3 = 5$\n$2x_1 + 3x_2 + x_3 = 1$\n$3x_1 + 2x_2 + x_3 = 3$\n\nAssuming initial guess as $x_1 = x_2 = x_3 = 0$, the value of $x_3$ after the first iteration is ______",
+          "answer": "-6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Gauss-Seidel Method"
+        },
+        {
+          "number": 30,
+          "type": "NUMERIC",
+          "text": "A block of mass $m$ rests on an inclined plane and is attached by a string to the wall as shown in the figure. The coefficient of static friction between the plane and the block is 0.25. The string can withstand a maximum force of 20 N. The maximum value of the mass ($m$) for which the string will not break and the block will be in static equilibrium is ______ kg.\n\nTake $\\cos\\theta = 0.8$ and $\\sin\\theta = 0.6$.\n\nAcceleration due to gravity $\\text{g} = 10$ $\\text{m/s}^2$",
+          "image": "q30.png",
+          "answer": "4.95,5.05",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Friction"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "A two-member truss $PQR$ is supporting a load $W$. The axial forces in members $PQ$ and $QR$ are respectively",
+          "image": "q31.png",
+          "options": {
+            "A": "$2W$ tensile and $\\sqrt{3}W$ compressive",
+            "B": "$\\sqrt{3}W$ tensile and $2W$ compressive",
+            "C": "$\\sqrt{3}W$ compressive and $2W$ tensile",
+            "D": "$2W$ compressive and $\\sqrt{3}W$ tensile"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mechanics",
+          "topic": "Trusses"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "A horizontal bar with a constant cross-section is subjected to loading as shown in the figure. The Young’s moduli for the sections AB and BC are $3E$ and $E$, respectively.\n\nFor the deflection at C to be zero, the ratio $P/F$ is ______",
+          "image": "q32.png",
+          "answer": "3.9,4.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Axial Deformation"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "The figure shows cross-section of a beam subjected to bending. The area moment of inertia (in $\\text{mm}^4$) of this cross-section about its base is ______",
+          "image": "q33.png",
+          "answer": "1873,1879",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Area Moment of Inertia"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "A simply-supported beam of length $3L$ is subjected to the loading shown in the figure.\n\nIt is given that $P = 1$ N, $L = 1$ m and Young’s modulus $E = 200$ GPa. The cross-section is a square with dimension 10 mm × 10 mm. The bending stress (in Pa) at the point A located at the top surface of the beam at a distance of $1.5L$ from the left end is ______\n\n(Indicate compressive stress by a negative sign and tensile stress by a positive sign.)",
+          "image": "q34.png",
+          "answer": "-1,1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Bending Stress"
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "A slider crank mechanism with crank radius 200 mm and connecting rod length 800 mm is shown. The crank is rotating at 600 rpm in the counterclockwise direction. In the configuration shown, the crank makes an angle of $90^\\circ$ with the sliding direction of the slider, and a force of 5 kN is acting on the slider. Neglecting the inertia forces, the turning moment on the crank (in kN-m) is ______",
+          "image": "q35.png",
+          "answer": "0.9,1.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Slider-Crank Mechanism"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "In the gear train shown, gear 3 is carried on arm 5. Gear 3 meshes with gear 2 and gear 4. The number of teeth on gear 2, 3, and 4 are 60, 20, and 100, respectively. If gear 2 is fixed and gear 4 rotates with an angular velocity of 100 rpm in the counterclockwise direction, the angular speed of arm 5 (in rpm) is",
+          "image": "q36.png",
+          "options": {
+            "A": "166.7 counterclockwise",
+            "B": "166.7 clockwise",
+            "C": "62.5 counterclockwise",
+            "D": "62.5 clockwise"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Gear Trains"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "A solid disc with radius $a$ is connected to a spring at a point $d$ above the center of the disc. The other end of the spring is fixed to the vertical wall. The disc is free to roll without slipping on the ground. The mass of the disc is $M$ and the spring constant is $K$. The polar moment of inertia for the disc about its centre is $J = Ma^2/2$.\n\nThe natural frequency of this system in rad/s is given by",
+          "image": "q37.png",
+          "options": {
+            "A": "$\\sqrt{\\frac{2K(a+d)^2}{3Ma^2}}$",
+            "B": "$\\sqrt{\\frac{2K}{3M}}$",
+            "C": "$\\sqrt{\\frac{2K(a+d)^2}{Ma^2}}$",
+            "D": "$\\sqrt{\\frac{K(a+d)^2}{Ma^2}}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Free Vibration"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "The principal stresses at a point inside a solid object are $\\sigma_1 = 100$ MPa, $\\sigma_2 = 100$ MPa and $\\sigma_3 = 0$ MPa. The yield strength of the material is 200 MPa. The factor of safety calculated using Tresca (maximum shear stress) theory is $n_{\\text{T}}$ and the factor of safety calculated using von Mises (maximum distortional energy) theory is $n_{\\text{V}}$. Which one of the following relations is TRUE?",
+          "options": {
+            "A": "$n_{\\text{T}} = (\\sqrt{3}/2)n_{\\text{V}}$",
+            "B": "$n_{\\text{T}} = (\\sqrt{3})n_{\\text{V}}$",
+            "C": "$n_{\\text{T}} = n_{\\text{V}}$",
+            "D": "$n_{\\text{V}} = (\\sqrt{3})n_{\\text{T}}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Machine Design",
+          "topic": "Theories of Failure"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "An inverted U-tube manometer is used to measure the pressure difference between two pipes A and B, as shown in the figure. Pipe A is carrying oil (specific gravity = 0.8) and pipe B is carrying water. The densities of air and water are 1.16 $\\text{kg/m}^3$ and 1000 $\\text{kg/m}^3$, respectively. The pressure difference between pipes A and B is ______ kPa.\n\nAcceleration due to gravity $\\text{g} = 10$ $\\text{m/s}^2$.",
+          "image": "q39.png",
+          "answer": "-2.21,-2.19",
+          "alsoAccepted": [
+            "2.19,2.21"
+          ],
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Manometry",
+          "note": "The official key accepts \"-2.21 : -2.19 ; 2.19 : 2.21\"."
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "Oil (kinematic viscosity, $\\nu_{oil} = 1.0 \\times 10^{-5}$ $\\text{m}^2\\text{/s}$) flows through a pipe of 0.5 m diameter with a velocity of 10 m/s. Water (kinematic viscosity, $\\nu_w = 0.89 \\times 10^{-6}$ $\\text{m}^2\\text{/s}$) is flowing through a model pipe of diameter 20 mm. For satisfying the dynamic similarity, the velocity of water (in m/s) is ______",
+          "answer": "22.0,22.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Dimensional Analysis and Similarity"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "A steady laminar boundary layer is formed over a flat plate as shown in the figure. The free stream velocity of the fluid is $U_o$. The velocity profile at the inlet $a$-$b$ is uniform, while that at a downstream location $c$-$d$ is given by $u = U_o \\left[ 2 \\left( \\frac{y}{\\delta} \\right) - \\left( \\frac{y}{\\delta} \\right)^2 \\right]$.\n\nThe ratio of the mass flow rate, $\\dot{m}_{bd}$, leaving through the horizontal section $b$-$d$ to that entering through the vertical section $a$-$b$ is ______",
+          "image": "q41.png",
+          "answer": "0.32,0.34",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Boundary Layer"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "A steel ball of 10 mm diameter at 1000 K is required to be cooled to 350 K by immersing it in a water environment at 300 K. The convective heat transfer coefficient is 1000 $\\text{W/m}^2\\text{-K}$. Thermal conductivity of steel is 40 W/m-K. The time constant for the cooling process $\\tau$ is 16 s. The time required (in s) to reach the final temperature is ______",
+          "answer": "42.0,42.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Transient Conduction"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "An infinitely long furnace of 0.5 m × 0. 4 m cross-section is shown in the figure below. Consider all surfaces of the furnace to be black. The top and bottom walls are maintained at temperature $T_1 = T_3 = 927\\,^\\circ\\text{C}$ while the side walls are at temperature $T_2 = T_4 = 527\\,^\\circ\\text{C}$. The view factor, $F_{1\\text{-}2}$ is 0.26. The net radiation heat loss or gain on side 1 is ______ W/m.\n\nStefan-Boltzmann constant = $5.67 \\times 10^{-8}$ $\\text{W/m}^2\\text{-K}^4$",
+          "image": "q43.png",
+          "answer": "24528,24532",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Radiation",
+          "note": "\"0. 4 m\" is printed with a space after the decimal point."
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "A fluid (Prandtl number, $Pr = 1$) at 500 K flows over a flat plate of 1.5 m length, maintained at 300 K. The velocity of the fluid is 10 m/s. Assuming kinematic viscosity, $\\nu = 30 \\times 10^{-6}$ $\\text{m}^2\\text{/s}$, the thermal boundary layer thickness (in mm) at 0.5 m from the leading edge is ______",
+          "answer": "5.90,6.25",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Thermal Boundary Layer"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "For water at 25 °C, $\\mathrm{d}p_s/\\mathrm{d}T_s = 0.189$ kPa/K ($p_s$ is the saturation pressure in kPa and $T_s$ is the saturation temperature in K) and the specific volume of dry saturated vapour is 43.38 $\\text{m}^3\\text{/kg}$. Assume that the specific volume of liquid is negligible in comparison with that of vapour. Using the Clausius-Clapeyron equation, an estimate of the enthalpy of evaporation of water at 25 °C (in kJ/kg) is ______",
+          "answer": "2400,2500",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Clausius-Clapeyron Equation"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "An ideal gas undergoes a reversible process in which the pressure varies linearly with volume. The conditions at the start (subscript 1) and at the end (subscript 2) of the process with usual notation are: $p_1 = 100$ kPa, $V_1 = 0.2$ $\\text{m}^3$ and $p_2 = 200$ kPa, $V_2 = 0.1$ $\\text{m}^3$ and the gas constant, $R = 0.275$ kJ/kg-K. The magnitude of the work required for the process (in kJ) is ______",
+          "answer": "14.75,15.25",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Heat and Work"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "In a steam power plant operating on an ideal Rankine cycle, superheated steam enters the turbine at 3 MPa and 350 °C. The condenser pressure is 75 kPa. The thermal efficiency of the cycle is ______ percent.\n\nGiven data:\nFor saturated liquid, at $P = 75$ kPa, $h_f = 384.39$ kJ/kg, $v_f = 0.001037$ $\\text{m}^3\\text{/kg}$, $s_f = 1.213$ kJ/kg-K\nAt 75 kPa, $h_{fg} = 2278.6$ kJ/kg, $s_{fg} = 6.2434$ kJ/kg-K\nAt $P = 3$ MPa and $T = 350\\,^\\circ\\text{C}$ (superheated steam), $h = 3115.3$ kJ/kg, $s = 6.7428$ kJ/kg-K",
+          "answer": "25.8,26.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Vapour Power Cycles"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "A hypothetical engineering stress-strain curve shown in the figure has three straight lines PQ, QR, RS with coordinates P(0,0), Q(0.2,100), R(0.6,140) and S(0.8,130). 'Q' is the yield point, 'R' is the UTS point and 'S' the fracture point.\n\nThe toughness of the material (in $\\text{MJ/m}^3$) is ______",
+          "image": "q48.png",
+          "answer": "0.849,0.851",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Stress-Strain Curve"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "Heat is removed from a molten metal of mass 2 kg at a constant rate of 10 kW till it is completely solidified. The cooling curve is shown in the figure.\n\nAssuming uniform temperature throughout the volume of the metal during solidification, the latent heat of fusion of the metal (in kJ/kg) is ______",
+          "image": "q49.png",
+          "answer": "49.9,50.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "The tool life equation for HSS tool is $VT^{0.14} f^{0.7} d^{0.4} = \\text{Constant}$. The tool life ($T$) of 30 min is obtained using the following cutting conditions:\n\n$V = 45$ m/min, $f = 0.35$ mm, $d = 2.0$ mm\n\nIf speed ($V$), feed ($f$) and depth of cut ($d$) are increased individually by 25%, the tool life (in min) is",
+          "options": {
+            "A": "0.15",
+            "B": "1.06",
+            "C": "22. 50",
+            "D": "30.0"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Tool Life",
+          "note": "Option C is printed \"22. 50\", with a space after the decimal point."
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "A cylindrical job with diameter of 200 mm and height of 100 mm is to be cast using modulus method of riser design. Assume that the bottom surface of cylindrical riser does not contribute as cooling surface. If the diameter of the riser is equal to its height, then the height of the riser (in mm) is",
+          "options": {
+            "A": "150",
+            "B": "200",
+            "C": "100",
+            "D": "125"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "A 300 mm thick slab is being cold rolled using roll of 600 mm diameter. If the coefficient of friction is 0.08, the maximum possible reduction (in mm) is ______",
+          "answer": "1.90,1.94",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Rolling"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "The figure below represents a triangle $PQR$ with initial coordinates of the vertices as $P(1,3)$, $Q(4,5)$ and $R(5,3.5)$. The triangle is rotated in the $X$-$Y$ plane about the vertex $P$ by angle $\\theta$ in clockwise direction. If $\\sin\\theta = 0.6$ and $\\cos\\theta = 0.8$, the new coordinates of the vertex $Q$ are",
+          "image": "q53.png",
+          "options": {
+            "A": "(4.6, 2.8)",
+            "B": "(3.2, 4.6)",
+            "C": "(7.9, 5.5)",
+            "D": "(5.5, 7.9)"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Geometric Transformation"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "The annual demand for an item is 10,000 units. The unit cost is Rs. 100 and inventory carrying charges are 14.4% of the unit cost per annum. The cost of one procurement is Rs. 2000. The time between two consecutive orders to meet the above demand is ______ month(s).",
+          "answer": "1.9,2.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "Inventory Control"
+        },
+        {
+          "number": 55,
+          "type": "SINGLE_CORRECT",
+          "text": "Maximize $Z = 15X_1 + 20X_2$\n\nsubject to\n\n$12X_1 + 4X_2 \\geq 36$\n$12X_1 - 6X_2 \\leq 24$\n$X_1, X_2 \\geq 0$\n\nThe above linear programming problem has",
+          "options": {
+            "A": "infeasible solution",
+            "B": "unbounded solution",
+            "C": "alternative optimum solutions",
+            "D": "degenerate solution"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Industrial Engineering",
+          "topic": "Linear Programming"
+        }
+      ]
+    }
+  ]
+}

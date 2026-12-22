@@ -7,6 +7,7 @@ import { Icon } from './icons';
 import { CheckMark } from './inputs';
 import { Col, Field, Row, T } from './kit';
 import { Avatar } from './pictures';
+import type { SharedKind } from './share';
 import { c } from './theme';
 
 /* What the messaging screens share: the shapes the server sends, how times are written, ticks, and rows of people. */
@@ -44,6 +45,8 @@ export type ChatDetail = {
   mutedUntil: string | null;
   request: 'in' | 'out' | null;
   blockedByMe: boolean;
+  /** False for a platform admin. */
+  canBlock: boolean;
   /** why: admins, blocked, request, waiting, apart or unavailable. */
   send: { ok: boolean; why: string };
   seq: number;
@@ -59,6 +62,8 @@ export type Message = {
   kind: 'text' | 'system';
   text: string;
   files: StoredFile[];
+  /** Something of the app sent with it, to be copied. */
+  shared?: { kind: SharedKind; title: string; line: string } | null;
   deleted: boolean;
   edited: boolean;
   replyTo: { _id: string; senderId: string; senderName: string; text: string } | null;

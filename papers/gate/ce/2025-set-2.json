@@ -1,0 +1,953 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ce-2025-set-2",
+  "exam": "GATE",
+  "branch": "CE",
+  "year": 2025,
+  "set": 2,
+  "title": "GATE 2025 Civil Engineering, Set 2",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2026.iitg.ac.in",
+    "file": "2025_CE22025.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Even though I had planned to go skiing with my friends, I had to ______ at the last moment because of an injury.\n\nSelect the most appropriate option to complete the above sentence.",
+          "options": {
+            "A": "back up",
+            "B": "back of",
+            "C": "back on",
+            "D": "back out"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Phrasal Verbs"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The President, along with the Council of Ministers, ______ to visit India next week.\n\nSelect the most appropriate option to complete the above sentence.",
+          "options": {
+            "A": "wish",
+            "B": "wishes",
+            "C": "will wish",
+            "D": "is wishing"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Subject-Verb Agreement"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "An electricity utility company charges ₹ 7 per kWh (kilo watt-hour). If a 40-watt desk light is left on for 10 hours each night for 180 days, what would be the cost of energy consumption? If the desk light is on for 2 more hours each night for the 180 days, what would be the percentage-increase in the cost of energy consumption?",
+          "options": {
+            "A": "₹ 604.8; 10%",
+            "B": "₹ 504; 20%",
+            "C": "₹ 604.8; 12%",
+            "D": "₹ 720; 15%"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Percentages"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "In the context of the given figure, which one of the following options correctly represents the entries in the blocks labelled (i), (ii), (iii), and (iv), respectively?",
+          "image": "ga-q4.png",
+          "options": {
+            "A": "Q, M, 12, and 8",
+            "B": "K, L, 10 and 14",
+            "C": "I, J, 10, and 8",
+            "D": "L, K, 12 and 8"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Coding and Series"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "A bag contains Violet (V), Yellow (Y), Red (R), and Green (G) balls. On counting them, the following results are obtained:\n\n(i) The sum of Yellow balls and twice the number of Violet balls is 50.\n(ii) The sum of Violet and Green balls is 50.\n(iii) The sum of Yellow and Red balls is 50.\n(iv) The sum of Violet and twice the number of Red balls is 50.\n\nWhich one of the following Pie charts correctly represents the balls in the bag?",
+          "optionImages": {
+            "A": "ga-q5-a.png",
+            "B": "ga-q5-b.png",
+            "C": "ga-q5-c.png",
+            "D": "ga-q5-d.png"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Pie Charts"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "“His life was divided between the books, his friends, and long walks. A solitary man, he worked at all hours without much method, and probably courted his fatal illness in this way. To his own name there is not much to show; but such was his liberality that he was continually helping others, and fruits of his erudition are widely scattered, and have gone to increase many a comparative stranger’s reputation.”\n\n(From E.V. Lucas’s “A Funeral”)\n\nBased only on the information provided in the above passage, which one of the following statements is true?",
+          "options": {
+            "A": "The solitary man described in the passage is dead.",
+            "B": "Strangers helped create a grand reputation for the solitary man described in the passage.",
+            "C": "The solitary man described in the passage found joy in scattering fruits.",
+            "D": "The solitary man worked in a court where he fell ill."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "For the clock shown in the figure, if\n\n$\\text{O}^*$ = O Q S Z P R T, and\n\n$\\text{X}^*$ = X Z P W Y O Q,\n\nthen which one among the given options is most appropriate for $\\text{P}^*$?",
+          "image": "ga-q7.png",
+          "options": {
+            "A": "P U W R T V X",
+            "B": "P R T O Q S U",
+            "C": "P T V Q S U W",
+            "D": "P S U P R T V"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Pattern Recognition"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a five-digit number $PQRST$ that has distinct digits $P$, $Q$, $R$, $S$, and $T$, and satisfies the following conditions:\n\n$$P < Q$$\n\n$$S > P > T$$\n\n$$R < T$$\n\nIf integers 1 through 5 are used to construct such a number, the value of $P$ is:",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical Reasoning"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "A business person buys potatoes of two different varieties P and Q, mixes them in a certain ratio and sells them at ₹ 192 per kg.\n\nThe cost of the variety P is ₹ 800 for 5 kg.\n\nThe cost of the variety Q is ₹ 800 for 4 kg.\n\nIf the person gets 8% profit, what is the P:Q ratio (by weight)?",
+          "options": {
+            "A": "5:4",
+            "B": "3:4",
+            "C": "3:2",
+            "D": "1:1"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Mixtures"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Three villages P, Q, and R are located in such a way that the distance PQ = 13 km, QR = 14 km, and RP = 15 km, as shown in the figure. A straight road joins Q and R. It is proposed to connect P to this road QR by constructing another road. What is the minimum possible length (in km) of this connecting road?\n\nNote: The figure shown is representative.",
+          "image": "ga-q10.png",
+          "options": {
+            "A": "10.5",
+            "B": "11.0",
+            "C": "12.0",
+            "D": "12.5"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Geometry"
+        }
+      ]
+    },
+    {
+      "title": "Civil Engineering",
+      "questions": [
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "For the matrix $[A]$ given below, the transpose is ______.\n\n$$[A] = \\begin{bmatrix} 2 & 3 & 4 \\\\ 1 & 4 & 5 \\\\ 4 & 3 & 2 \\end{bmatrix}$$",
+          "options": {
+            "A": "$\\begin{bmatrix} 2 & 1 & 4 \\\\ 3 & 4 & 3 \\\\ 4 & 5 & 2 \\end{bmatrix}$",
+            "B": "$\\begin{bmatrix} 4 & 3 & 2 \\\\ 5 & 4 & 1 \\\\ 2 & 3 & 4 \\end{bmatrix}$",
+            "C": "$\\begin{bmatrix} 4 & 2 & 3 \\\\ 5 & 1 & 4 \\\\ 2 & 4 & 3 \\end{bmatrix}$",
+            "D": "$\\begin{bmatrix} 2 & 3 & 4 \\\\ 1 & 4 & 5 \\\\ 4 & 3 & 2 \\end{bmatrix}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrices"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "Integration of $\\ln(x)$ with $x$ i.e.,\n\n$\\int \\ln(x)\\,dx =$ ______.",
+          "options": {
+            "A": "$x.\\ln(x) - x + \\text{Constant}$",
+            "B": "$x - \\ln(x) + \\text{Constant}$",
+            "C": "$x.\\ln(x) + x + \\text{Constant}$",
+            "D": "$\\ln(x) - x + \\text{Constant}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Integration"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following statements (P) and (Q):\n\n(P): Fly ash and ground granulated blast furnace slag can be used as mineral admixtures in concrete.\n\n(Q): As per IS 456:2000, the minimum moist curing period becomes higher when a mineral admixture is added to concrete.\n\nIdentify the CORRECT option from choices given below.",
+          "options": {
+            "A": "Both (P) and (Q) are TRUE.",
+            "B": "(P) is TRUE and (Q) is FALSE.",
+            "C": "(P) is FALSE and (Q) is TRUE.",
+            "D": "Both (P) and (Q) are FALSE."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Construction Materials and Management",
+          "topic": "Mineral Admixtures"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the pin-jointed truss shown in the figure. Influence line is drawn for the axial force in the member G-I, when a unit load travels on the bottom chord of the truss. Identify the CORRECT influence line from the following options:\n\nNote: Positive value corresponds to tension and negative value corresponds to compression in the member.",
+          "image": "q14.png",
+          "optionImages": {
+            "A": "q14-a.png",
+            "B": "q14-b.png",
+            "C": "q14-c.png",
+            "D": "q14-d.png"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Influence Lines"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "The most suitable test for measuring the permeability of clayey soils in the laboratory is ______.",
+          "options": {
+            "A": "Constant head test",
+            "B": "Pumping out test",
+            "C": "Hydrometer test",
+            "D": "Falling head test"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Permeability"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "A hydraulic jump occurs in an open channel when the slope of the channel changes from ______.",
+          "options": {
+            "A": "MILD slope to STEEP slope",
+            "B": "STEEP slope to MILD slope",
+            "C": "MILD slope to ZERO slope",
+            "D": "STEEP slope to a STEEPER slope"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Hydraulic Jump"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "The bacteria mainly responsible for crown corrosion in a sewer is ______.",
+          "options": {
+            "A": "Methanogenic bacteria",
+            "B": "Denitrifying bacteria",
+            "C": "Sulphur reducing bacteria",
+            "D": "Pseudomonas bacteria"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Sewer Corrosion"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "The recommended minimum traffic growth rate and design period considered for structural design of flexible pavements for national highways in India as per IRC 37:2018 is ______ percentage and ______ years, respectively.",
+          "options": {
+            "A": "5, 20",
+            "B": "5, 30",
+            "C": "7, 20",
+            "D": "7, 30"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Pavement Design"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "After applying the correction for elevation and temperature, the runway length is 700 m. The corrected runway length (in m) for an effective gradient of 1% is ______ (round off to the nearest integer).",
+          "options": {
+            "A": "840",
+            "B": "700",
+            "C": "720",
+            "D": "740"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Runway Length"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "The point where the road alignment changes from a tangent to a curve is known as ______.",
+          "options": {
+            "A": "Point of deflection",
+            "B": "Point of intersection",
+            "C": "Point of curve",
+            "D": "Point of tangency"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Horizontal Curves"
+        },
+        {
+          "number": 21,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider a velocity vector, $\\vec{V}$ in $(x, y, z)$ coordinates given below. Pick one or more CORRECT statements(s) from the choices given below.\n\n$$\\vec{V} = u\\vec{x} + v\\vec{y}$$",
+          "options": {
+            "A": "z-component of Curl of velocity; $\\nabla \\times \\vec{V} = \\left(\\frac{\\partial v}{\\partial x} - \\frac{\\partial u}{\\partial y}\\right)\\vec{z}$",
+            "B": "z-component of Curl of velocity; $\\nabla \\times \\vec{V} = \\left(\\frac{\\partial u}{\\partial x} - \\frac{\\partial v}{\\partial y}\\right)\\vec{z}$",
+            "C": "Divergence of velocity; $\\nabla . \\vec{V} = \\left(\\frac{\\partial u}{\\partial x} + \\frac{\\partial v}{\\partial y}\\right)$",
+            "D": "Divergence of velocity; $\\nabla . \\vec{V} = \\left(\\frac{\\partial u}{\\partial y} + \\frac{\\partial v}{\\partial x}\\right)$"
+          },
+          "answer": "A,C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus",
+          "note": "Printed “statements(s)” in the question."
+        },
+        {
+          "number": 22,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Given that A and B are not null sets, which of the following statements regarding probability is/are CORRECT?",
+          "options": {
+            "A": "$\\text{P}(\\text{A} \\cap \\text{B}) = \\text{P}(\\text{A})\\,\\text{P}(\\text{B})$, if A and B are mutually exclusive.",
+            "B": "Conditional probability, $\\text{P}(\\text{A}|\\text{B}) = 1$ if $\\text{B} \\subset \\text{A}$.",
+            "C": "$\\text{P}(\\text{A} \\cup \\text{B}) = \\text{P}(\\text{A}) + \\text{P}(\\text{B})$, if A and B are mutually exclusive.",
+            "D": "$\\text{P}(\\text{A} \\cap \\text{B}) = 0$, if A and B are independent."
+          },
+          "answer": "B,C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 23,
+          "type": "MULTIPLE_CORRECT",
+          "text": "In the context of construction materials, which of the following statements is/are CORRECT?",
+          "options": {
+            "A": "If the characteristic strength is defined as that value below which not more than 50% results are expected to fall, the target mean strength in mix design will be taken same as the characteristic strength irrespective of the degree of quality control expected at the site.",
+            "B": "Ten percent fines value is a non-dimensional quantity.",
+            "C": "The stress-strain curve of concrete for 1-day duration of loading is associated with a smaller secant modulus of elasticity compared to the stress-strain curve of the same concrete for 10-minutes duration of loading.",
+            "D": "The increase of carbon in steel usually leads to an increase in its 0.2% proof stress."
+          },
+          "answer": "A,C,D",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Construction Materials and Management",
+          "topic": "Construction Materials"
+        },
+        {
+          "number": 24,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Which of the following statements is/are INCORRECT?",
+          "options": {
+            "A": "As the depth of the ground water table from the ground surface increases, the effective stress in the soil decreases.",
+            "B": "Bulking of the moist sand is due to the capillary action in the sand.",
+            "C": "The effective stress in a liquified soil is almost zero.",
+            "D": "The earth pressure at any point in the soil, under all conditions, is always smaller than the vertical effective stress at that point."
+          },
+          "answer": "A,D",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Effective Stress"
+        },
+        {
+          "number": 25,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Pick one or more CORRECT statement(s) from the choices given below, in the context of upstream and downstream cut-offs provided below the concrete apron of weirs / barrages constructed across alluvial rivers.",
+          "options": {
+            "A": "Cut-offs are provided to increase the rate of flow over the weir / barrage.",
+            "B": "Cut-offs are provided to increase the seepage length and prevent failure due to piping.",
+            "C": "The bottom level of cut-offs mainly depends on the scour depth.",
+            "D": "Cut-offs are provided to ensure occurrence of hydraulic jump within the stilling basin."
+          },
+          "answer": "B,C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Weirs and Barrages"
+        },
+        {
+          "number": 26,
+          "type": "MULTIPLE_CORRECT",
+          "text": "In the context of the effect of drainage density on the run-off generation and the hydrograph at the catchment outlet, all other factors remaining the same, pick one or more CORRECT statement(s) from the choices given below.",
+          "options": {
+            "A": "Lower drainage density results in higher peak in flood hydrograph compared to that when the drainage density is higher.",
+            "B": "Lower drainage density results in lower peak in flood hydrograph compared to that when the drainage density is higher.",
+            "C": "Lower drainage density results in a flood hydrograph with a longer time base compared to that when the drainage density is higher.",
+            "D": "Lower drainage density results in a flood hydrograph with a shorter time base compared to that when the drainage density is higher."
+          },
+          "answer": "B,C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Drainage Density"
+        },
+        {
+          "number": 27,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Identify the treatment technology/technologies NOT recommended for highly biodegradable organic solid wastes.",
+          "options": {
+            "A": "Biohydrogenation",
+            "B": "Anaerobic digestion",
+            "C": "Composting",
+            "D": "Open dumping"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Solid Waste Management"
+        },
+        {
+          "number": 28,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Which of the following statements is/are INCORRECT?",
+          "options": {
+            "A": "Bitumen having lower softening point is preferred in warm climate regions.",
+            "B": "The viscosity of bitumen influences the mixing and compaction of bituminous mix.",
+            "C": "The air voids in the range of 3% to 5% are required to arrive at the optimum bitumen content.",
+            "D": "The purity of bitumen can be determined using Solubility Test."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Bitumen"
+        },
+        {
+          "number": 29,
+          "type": "NUMERIC",
+          "text": "The “order” of the following ordinary differential equation is ______.\n\n$$\\frac{d^3 y}{dx^3} + \\left(\\frac{d^2 y}{dx^2}\\right)^6 + \\left(\\frac{dy}{dx}\\right)^4 + y = 0$$",
+          "answer": "3",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Ordinary Differential Equations"
+        },
+        {
+          "number": 30,
+          "type": "NUMERIC",
+          "text": "The design shear strength of a reinforced concrete rectangular beam with a width of 250 mm and an effective depth of 500 mm, is 0.3 MPa. The torsional moment capacity of the section (in kN.m) under pure torsion, as per IS 456:2000, is ______ (round off to one decimal place).",
+          "answer": "5.7,6.0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Torsion in Concrete Beams"
+        },
+        {
+          "number": 31,
+          "type": "NUMERIC",
+          "text": "From a flow-net diagram drawn under a concrete dam, following information are obtained: (i) The head difference between upstream and downstream side of the dam is 9 m. (ii) The total number of equipotential drops between upstream and downstream side of the dam is 10. (iii) The length of the field nearest to the toe of the dam in the downstream side is 1 m.\n\nIf the soil below the dam is having a saturated unit weight of 21 $\\text{kN/m}^3$ and unit weight of water is 9.81 $\\text{kN/m}^3$, then the factor of safety against the quick condition will be ______ (round off to two decimal places).",
+          "answer": "1.24,1.30",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Flow Nets"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "A 6 m thick clay stratum has drainage at both its top and bottom surface due to the presence of sand strata. The time to complete 50% consolidation is 2 years. The coefficient of volume change ($m_v$) is $1.51 \\times 10^{-3}$ $\\text{m}^2/\\text{kN}$ and unit weight of water is 9.81 $\\text{kN/m}^3$.\n\nThe coefficient of permeability (in m/year) is ______ (round off to three decimal places).",
+          "answer": "0.010,0.015",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Consolidation"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "Consider steady flow of water in the series pipe system shown below, with specified discharge. The diameters of Pipes A and B are 2 m and 1 m, respectively. The lengths of pipes A and B are 100 m and 200 m, respectively. Assume the Darcy-Weisbach friction coefficient, $f$ as 0.01 for both the pipes.\n\nThe ratio of head loss in Pipe-B to the head loss in Pipe-A is ______ (round off to the nearest integer).",
+          "image": "q33.png",
+          "answer": "64",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Pipe Flow"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "Free residual chlorine concentration in water was measured to be 2 mg/l (as $\\text{Cl}_2$). The pH of water is 8.5. By using the chemical equation given below, the HOCl concentration (in μmoles/l) in water is ______ (round off to one decimal place).\n\n$$\\text{HOCl} \\rightleftharpoons \\text{H}^+ + \\text{OCl}^-, \\quad \\text{pK} = 7.50$$\n\nAtomic weight: Cl(35.5)",
+          "answer": "2.50,2.60",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Disinfection"
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "A surveyor measured the distance between two points on the plan drawn to a scale of 1 cm = 40 m and the result was 468 m. Later, it was discovered that the scale used was 1 cm = 20 m.\n\nThe true distance between the points (in m) is ______ (round off to the nearest integer).",
+          "answer": "936",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Geomatics Engineering",
+          "topic": "Scale Correction"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "Pick the CORRECT solution for the following differential equation\n\n$$\\frac{dy}{dx} = e^{x-y}$$",
+          "options": {
+            "A": "$y = \\ln(e^x + \\text{Constant})$",
+            "B": "$\\ln(y) = x + \\text{Constant}$",
+            "C": "$\\ln(y) = \\ln(e^x) + \\text{Constant}$",
+            "D": "$y = x + \\text{Constant}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Ordinary Differential Equations"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "A circular tube of thickness 10 mm and diameter 250 mm is welded to a flat plate using 5 mm fillet weld along the circumference. Assume Fe410 steel and shop welding.\n\nAs per IS 800:2007, the torque that can be resisted by the weld (in kN.m) is ______ (round off to one decimal place).",
+          "options": {
+            "A": "65.1",
+            "B": "78.1",
+            "C": "156.2",
+            "D": "130.2"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Welded Connections"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "The figure shows a propped cantilever with uniform flexural rigidity $EI$ (in $\\text{N.m}^2$) and subjected to a moment $M$ (in N.m). Consider forces and displacements in the upward direction as positive.\n\nFind the upward reaction at the propped support B (in N) when this support settles by $(-\\Delta)$, given in metres.",
+          "image": "q38.png",
+          "options": {
+            "A": "$\\frac{3M}{2L} - \\frac{6EI\\Delta}{L^3}$",
+            "B": "$\\frac{8M}{3L} - \\frac{2EI\\Delta}{L^3}$",
+            "C": "$\\frac{3M}{2L} - \\frac{3EI\\Delta}{L^3}$",
+            "D": "$\\frac{M}{L} - \\frac{8EI\\Delta}{L^3}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Propped Cantilever"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "Let the state of stress at a point in a body be the difference of two plane states of stress shown in the figure. Consider all the possible planes perpendicular to the x-y plane and passing through that point. The magnitude of the maximum compressive stress on any such plane is $k\\sigma_0$, where $k$ is equal to ______ (round off to one decimal place).",
+          "image": "q39.png",
+          "options": {
+            "A": "3.0",
+            "B": "2.1",
+            "C": "1.7",
+            "D": "1.5"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Stress Transformation"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a reinforced concrete beam section of 350 mm width and 600 mm depth. The beam is reinforced with the tension steel of 800 $\\text{mm}^2$ area at an effective cover of 40 mm. Consider M20 concrete and Fe415 steel. Let the stress block considered for concrete in IS 456:2000 be replaced by an equivalent rectangular stress block, with no change in (a) the area of the stress block, (b) the design strength of concrete (at the strain of 0.0035), and (c) the location of neutral axis at flexural collapse. The ultimate moment of resistance of the beam (in kN.m) is ______ (round off to the nearest integer).",
+          "options": {
+            "A": "170",
+            "B": "148",
+            "C": "125",
+            "D": "102"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Reinforced Concrete Beams"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "For a partially saturated soil deposit at a construction site, water content ($w$) is 15%, degree of saturation ($S$) is 67%, void ratio ($e$) is 0.6 and specific gravity of solids in the soil ($G_s$) is 2.67. Consider unit weight of water as 9.81 $\\text{kN/m}^3$.\n\nTo fully saturate 5 $\\text{m}^3$ of this soil, the required weight of water (in kN) will be ______ (round off to the nearest integer).",
+          "options": {
+            "A": "5",
+            "B": "6",
+            "C": "7",
+            "D": "8"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Phase Relationships"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider flow in a long and very wide rectangular open channel. Width of the channel can be considered as infinity compared to the depth of flow. Uniform flow depth is 1.0 m. The bed slope of the channel is 0.0001. The Manning roughness coefficient value is 0.02. Acceleration due to gravity, $g$ can be taken as 9.81 $\\text{m/s}^2$.\n\nThe critical depth (in m) corresponding to the flow rate resulting from the above conditions is ______ (round off to one decimal place).",
+          "options": {
+            "A": "0.4",
+            "B": "0.3",
+            "C": "0.6",
+            "D": "0.1"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Water Resources Engineering",
+          "topic": "Critical Depth"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the following in Column I with Column II.\n\n$$\\begin{array}{|l|l|}\\hline \\textbf{Column I} & \\textbf{Column II} \\\\ \\hline \\text{(1) Vehicle Damage Factor} & \\text{A. Stability of subgrade soil} \\\\ \\hline \\text{(2) Passenger Car Unit} & \\text{B. Capacity of a roadway} \\\\ \\hline \\text{(3) Perception Reaction Time} & \\text{C. Design rigid pavement} \\\\ \\hline \\text{(4) California Bearing Ratio} & \\text{D. Design flexible pavement} \\\\ \\hline & \\text{E. Stopping sight distance} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "(1)-(D); (2)-(B); (3)-(E); (4)-(A)",
+            "B": "(1)-(C); (2)-(B); (3)-(D); (4)-(A)",
+            "C": "(1)-(D); (2)-(E); (3)-(B); (4)-(A)",
+            "D": "(1)-(D); (2)-(B); (3)-(A); (4)-(E)"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Transportation Engineering",
+          "topic": "Highway Engineering Terms"
+        },
+        {
+          "number": 44,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider the function given below and pick one or more CORRECT statement(s) from the following choices.\n\n$$f(x) = x^3 - \\frac{15}{2}x^2 + 18x + 20$$",
+          "options": {
+            "A": "$f(x)$ has a local minimum at x = 3.",
+            "B": "$f(x)$ has a local maximum at x = 3.",
+            "C": "$f(x)$ has a local minimum at x = 2.",
+            "D": "$f(x)$ has a local maximum at x = 2."
+          },
+          "answer": "A,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 45,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Pick the CORRECT eigen value(s) of the matrix $[A]$ from the following choices.\n\n$$[A] = \\begin{bmatrix} 6 & 8 \\\\ 4 & 2 \\end{bmatrix}$$",
+          "options": {
+            "A": "10",
+            "B": "4",
+            "C": "-2",
+            "D": "-10"
+          },
+          "answer": "A,C",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 46,
+          "type": "MULTIPLE_CORRECT",
+          "text": "In the pin-jointed truss shown in the figure, the members that carry zero force are identified. Which of the following options is/are zero-force members?",
+          "image": "q46.png",
+          "options": {
+            "A": "BC",
+            "B": "EG",
+            "C": "FI",
+            "D": "JK"
+          },
+          "answer": "A,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Trusses"
+        },
+        {
+          "number": 47,
+          "type": "MULTIPLE_CORRECT",
+          "text": "In the context of shear strength of soil, which of the following statements is/are CORRECT?",
+          "options": {
+            "A": "The unconfined compression test is a special case of the unconsolidated-undrained (UU) triaxial tests.",
+            "B": "The shear strength parameters obtained from the consolidated-drained (CD) triaxial tests should be used to analyse rapid construction in clay.",
+            "C": "Vane shear test is commonly used for determining in situ undrained strength of saturated clay soils.",
+            "D": "In an unconsolidated-undrained (UU) triaxial tests, the angle of internal friction ($\\phi$) is equal to zero."
+          },
+          "answer": "A,C,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Shear Strength"
+        },
+        {
+          "number": 48,
+          "type": "MULTIPLE_CORRECT",
+          "text": "The drag force, $F_D$ on a sphere due to a fluid flowing past the sphere is a function of viscosity, $\\mu$, the mass density, $\\rho$, the velocity of flow, $V$, and the diameter of the sphere, $D$.\n\nPick the relevant (one or more) non-dimensional parameter(s) pertaining to the above process from the following list.",
+          "options": {
+            "A": "$\\frac{F_D}{\\rho V^2 D^2}$",
+            "B": "$\\frac{\\rho F_D}{V^2 D^2}$",
+            "C": "$\\frac{\\rho V D}{\\mu}$",
+            "D": "$\\frac{\\mu \\rho}{V D}$"
+          },
+          "answer": "A,C",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Dimensional Analysis"
+        },
+        {
+          "number": 49,
+          "type": "MULTIPLE_CORRECT",
+          "text": "A compound has a general formula $\\text{C}_\\text{a}\\text{H}_\\text{b}\\text{O}_\\text{c}\\text{N}_\\text{d}$ and molecular weight 187. A 935 mg/l solution of the compound is prepared in distilled deionized water. The Total Organic Carbon (TOC) is measured as 360 mg/l (as C). The Chemical Oxygen Demand (COD) and the Total Kjeldahl Nitrogen (TKN) are determined as 600 mg/l (as $\\text{O}_2$) and 140 mg/l (as N), respectively (as per the chemical equation given below). Which of the following options is/are CORRECT?\n\n$$\\text{C}_\\text{a}\\text{H}_\\text{b}\\text{O}_\\text{c}\\text{N}_\\text{d} + \\frac{(4\\text{a} + \\text{b} - 2\\text{c} - 3\\text{d})}{4}\\text{O}_2 \\rightarrow \\text{a}\\text{CO}_2 + \\frac{\\text{b} - 3\\text{d}}{2}\\text{H}_2\\text{O} + \\text{d}\\text{NH}_3$$\n\nAtomic weight: C(12), H(1), O(16), N(14)",
+          "options": {
+            "A": "a = 6",
+            "B": "b = 7",
+            "C": "c = 5",
+            "D": "d = 3"
+          },
+          "answer": "A,B,C",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Oxygen Demand"
+        },
+        {
+          "number": 50,
+          "type": "MULTIPLE_CORRECT",
+          "text": "The free flow speed of a highway is 100 km/h and its capacity is 4000 vehicle/h. Assume speed density relation is linear.\n\nFor a traffic volume of 2000 vehicle/h, choose all the possible speeds (in km/h) from the options given below (round off to two decimal places).",
+          "options": {
+            "A": "85.36",
+            "B": "65.20",
+            "C": "14.64",
+            "D": "7.22"
+          },
+          "answer": "A,C",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Flow Theory"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "Consider a discrete random variable $X$ whose probabilities are given below. The standard deviation of the random variable is ______ (round off to one decimal place).\n\n$$\\begin{array}{|l|l|l|l|l|}\\hline x_i & 1 & 2 & 4 & 8 \\\\ \\hline P(X = x_i) & 0.3 & 0.1 & 0.3 & 0.3 \\\\ \\hline \\end{array}$$",
+          "answer": "2.7,2.9",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Random Variables"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "A steel beam supported by three parallel pin-jointed steel rods is shown in the figure. The moment of inertia of the beam is $8 \\times 10^7$ $\\text{mm}^4$. Take modulus of elasticity of steel as 210 GPa. The beam is subjected to uniformly distributed load of 6.25 kN/m, including its self-weight.\n\nThe axial force (in kN) in the centre rod CD is ______ (round off to one decimal place).",
+          "image": "q52.png",
+          "answer": "16.3,16.6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Indeterminate Beams"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "The figure shows a network diagram for a construction project. The activities A, B, C, D, E, and F are represented by arrows and their durations are in the figure.\n\nThe total float available for the activity E in day(s) is equal to ______ (round off to the nearest integer).",
+          "image": "q53.png",
+          "answer": "1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Construction Materials and Management",
+          "topic": "Network Analysis"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "A reinforced concrete beam has a support section with width of 300 mm and effective depth of 500 mm. The support section is reinforced with 3 bars of 20 mm diameter at the tension side. Two-legged vertical stirrups of 10 mm diameter and Fe415 steel at a spacing of 100 mm are provided as shear reinforcement. Assume that there is no possibility of diagonal compression failure at the section.\n\nAs per IS 456:2000, the maximum shear resisted by the vertical stirrups (in kN), as per limit state design, is ______ (round off to one decimal place).",
+          "answer": "283.0,284.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Shear Reinforcement"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "The bank of a canal has the profile shown in the figure. The material is a homogeneous clay with a bulk unit weight of 20 $\\text{kN/m}^3$, undrained cohesion of 30 kPa and it is fully saturated ($\\phi_u = 0$). For the trial slip circle shown, the area ABCDEA is 150 $\\text{m}^2$ and the centroid is at P. A tension crack (DE) of 2.5 m deep was also observed. Assume unit weight of water is 9.81 $\\text{kN/m}^3$ and consider 1 m run of the bank for the analysis.\n\nConsidering the canal is empty and tension crack is completely filled with water, the factor of safety against slope failure of the bank is ______ (round off to two decimal places).",
+          "image": "q55.png",
+          "answer": "1.00,1.10",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Slope Stability"
+        },
+        {
+          "number": 56,
+          "type": "NUMERIC",
+          "text": "A designer used plate load test to obtain the value of the bearing capacity factor $N_\\gamma$. A circular plate of 1 m diameter was placed on the surface of a dry sand layer extending very deep beneath the ground. The unit weight of the sand is 16.66 $\\text{kN/m}^3$. The plate is loaded to failure at a pressure of 1500 kPa.\n\nConsidering Terzaghi’s bearing capacity theory, the bearing capacity factor $N_\\gamma$ is ______ (round off to the nearest integer).",
+          "answer": "300",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Plate Load Test"
+        },
+        {
+          "number": 57,
+          "type": "NUMERIC",
+          "text": "A 4 × 4 group pile, with each pile 20 m long and 500 mm in diameter, is installed in a square pattern in a clayey soil, as shown in the figure. The average unconfined compressive strength of the soil is 100 $\\text{kN/m}^2$, and the adhesion factor is 0.8. Neglect the bearing at the tip of the piles. For a group efficiency factor of 1.0, the centre to centre spacing ($s$) of the piles (in m) would be ______ (round off to two decimal places).",
+          "image": "q57.png",
+          "answer": "1.50,1.52",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Pile Groups"
+        },
+        {
+          "number": 58,
+          "type": "NUMERIC",
+          "text": "A 60 cm diameter well completely penetrates a confined aquifer of permeability $5 \\times 10^{-4}$ m/s. The length of the strainer (spanning the entire thickness of the aquifer) is 10 m. The drawdown at the well under steady state pumping is 1.0 m. Assume that the radius of influence for this pumping is 300 m.\n\nThe discharge from the well (in litres per minute) is ______ (round off to the nearest integer).",
+          "answer": "271,273",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Well Hydraulics"
+        },
+        {
+          "number": 59,
+          "type": "NUMERIC",
+          "text": "The peak of flood hydrograph due to a 3-hour duration storm in a catchment is 180 $\\text{m}^3/\\text{s}$. The total rainfall depth is 6.6 cm. It can be assumed that the average infiltration loss is 0.2 cm/h. There are no other losses. The base flow is constant at a value of 30 $\\text{m}^3/\\text{s}$.\n\nThe peak value of the 3-hour unit hydrograph for this catchment (in $\\text{m}^3/\\text{s}$) is ______ (round off to the nearest integer).",
+          "answer": "25",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Unit Hydrograph"
+        },
+        {
+          "number": 60,
+          "type": "NUMERIC",
+          "text": "The shaft of a 6 m wide gate in the figure will fail at a moment of 3924 kN.m about the hinge P. The maximum value of water depth $h$ (in m) that the gate can hold is ______ (round off to the nearest integer).\n\nNote:\n\nDensity of water = 1000 $\\text{kg/m}^3$\n\nAcceleration due to gravity = 9.81 $\\text{m/s}^2$",
+          "image": "q60.png",
+          "answer": "7,9",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Hydrostatic Forces"
+        },
+        {
+          "number": 61,
+          "type": "NUMERIC",
+          "text": "The analyses results of a water sample are given below. The non-carbonate hardness of the water (in mg/L) as $\\text{CaCO}_3$ is ______ (in integer).\n\n$\\text{Ca}^{2+}$ = 150 mg/L as $\\text{CaCO}_3$\n$\\text{Mg}^{2+}$ = 40 mg/L as $\\text{CaCO}_3$\n$\\text{Fe}^{2+}$ = 10 mg/L as $\\text{CaCO}_3$\n$\\text{Na}^{+}$ = 50 mg/L as $\\text{CaCO}_3$\n$\\text{K}^{+}$ = 10 mg/L as $\\text{CaCO}_3$\n$\\text{CO}_3^{2-}$ = 120 mg/L as $\\text{CaCO}_3$\n$\\text{HCO}_3^{-}$ = 30 mg/L as $\\text{CaCO}_3$\n$\\text{Cl}^{-}$ = 50 mg/L as $\\text{CaCO}_3$; Other anions were not analysed.",
+          "answer": "50",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Hardness"
+        },
+        {
+          "number": 62,
+          "type": "NUMERIC",
+          "text": "A community generates 1 million litres/day (MLD) of wastewater. This wastewater is treated using activated sludge process (ASP). The working volume of the aeration tank of the ASP is 250 $\\text{m}^3$, and the biomass concentration in the tank is 3000 mg/L. Analyses results showed that a biomass concentration of 10 mg/L is present in the treated effluent from the secondary sedimentation tank of the ASP. Sludge wastage from the system is at a rate of 5000 L/day with a biomass concentration of 10000 mg/L. The system is in steady state condition.\n\nThe biological sludge residence time (BSRT) of the system (in days) is ______ (round off to one decimal place).",
+          "answer": "12.3,12.7",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Activated Sludge Process"
+        },
+        {
+          "number": 63,
+          "type": "NUMERIC",
+          "text": "A settling chamber is used for the removal of discrete particulate matter from air with following conditions. Horizontal velocity of air = 0.2 m/s; Temperature of air stream = 77°C; Specific gravity of particle to be removed = 2.65;\nChamber length = 12 m; Chamber height = 2 m;\nViscosity of air at 77°C = $2.1 \\times 10^{-5}$ kg/m.s;\nAcceleration due to gravity (g) = 9.81 $\\text{m/s}^2$; Density of air at 77°C = 1.0 $\\text{kg/m}^3$;\nAssume the density of water as 1000 $\\text{kg/m}^3$ and Laminar condition exists in the chamber.\n\nThe minimum size of particle that will be removed with 100% efficiency in the settling chamber (in μm) is ______ (round off to one decimal place).",
+          "answer": "21.0,45.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Air Pollution Control"
+        },
+        {
+          "number": 64,
+          "type": "NUMERIC",
+          "text": "On a two-lane highway, a horizontal curve of radius 300 m is provided. The design speed is 80 km/h.\n\nIf the longest wheelbase of vehicle expected on this highway is 7 m, then the extra widening required (in m) is ______ (round off to two decimal places).",
+          "answer": "0.63,0.66",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Extra Widening"
+        },
+        {
+          "number": 65,
+          "type": "NUMERIC",
+          "text": "If the Fore Bearing of the lines AB and BC are 60° and 122°, respectively, then the interior angle ∠ABC (in degrees) is ______ (round off to the nearest integer).",
+          "answer": "118",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geomatics Engineering",
+          "topic": "Bearings"
+        }
+      ]
+    }
+  ]
+}

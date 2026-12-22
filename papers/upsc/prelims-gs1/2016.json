@@ -1,0 +1,1631 @@
+{
+  "schemaVersion": "1.0",
+  "id": "upsc-prelims-gs1-2016",
+  "exam": "UPSC",
+  "branch": "PRELIMS-GS1",
+  "year": 2016,
+  "set": null,
+  "title": "UPSC Civil Services Preliminary Examination 2016, General Studies Paper I",
+  "language": "English",
+  "durationMinutes": 120,
+  "totalMarks": 200,
+  "totalQuestions": 100,
+  "source": {
+    "site": "https://www.upsc.gov.in/archived-exam-documents/question-papers/",
+    "file": "general-studies-paper-i-19.pdf",
+    "answerKey": "official",
+    "keySite": "https://lotusarise.com/upsc/upsc-prelims-answer-key/"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Studies Paper I",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following statements is/are correct?\n\n1. A Bill pending in the Lok Sabha lapses on its prorogation.\n2. A Bill pending in the Rajya Sabha, which has not been passed by the Lok Sabha, shall not lapse on dissolution of the Lok Sabha.\n\nSelect the correct answer using the code given below.",
+          "options": {
+            "A": "1 only",
+            "B": "2 only",
+            "C": "Both 1 and 2",
+            "D": "Neither 1 nor 2"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Polity and Governance",
+          "topic": "Lapse of Bills"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following is/are the indicator/indicators used by IFPRI to compute the Global Hunger Index Report?\n\n1. Undernourishment\n2. Child stunting\n3. Child mortality\n\nSelect the correct answer using the code given below.",
+          "options": {
+            "A": "1 only",
+            "B": "2 and 3 only",
+            "C": "1, 2 and 3",
+            "D": "1 and 3 only"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Economy",
+          "topic": "Global Hunger Index"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "There has been a persistent deficit budget year after year. Which action/actions of the following can be taken by the Government to reduce the deficit?\n\n1. Reducing revenue expenditure\n2. Introducing new welfare schemes\n3. Rationalizing subsidies\n4. Reducing import duty\n\nSelect the correct answer using the code given below.",
+          "options": {
+            "A": "1 only",
+            "B": "2 and 3 only",
+            "C": "1 and 3 only",
+            "D": "1, 2, 3 and 4"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Economy",
+          "topic": "Budget Deficit"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "The establishment of ‘Payment Banks’ is being allowed in India to promote financial inclusion. Which of the following statements is/are correct in this context?\n\n1. Mobile telephone companies and supermarket chains that are owned and controlled by residents are eligible to be promoters of Payment Banks.\n2. Payment Banks can issue both credit cards and debit cards.\n3. Payment Banks cannot undertake lending activities.\n\nSelect the correct answer using the code given below.",
+          "options": {
+            "A": "1 and 2 only",
+            "B": "1 and 3 only",
+            "C": "2 only",
+            "D": "1, 2 and 3"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Economy",
+          "topic": "Payment Banks"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "With reference to ‘LiFi’, recently in the news, which of the following statements is/are correct?\n\n1. It uses light as the medium for high-speed data transmission.\n2. It is a wireless technology and is several times faster than ‘WiFi’.\n\nSelect the correct answer using the code given below.",
+          "options": {
+            "A": "1 only",
+            "B": "2 only",
+            "C": "Both 1 and 2",
+            "D": "Neither 1 nor 2"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Science and Technology",
+          "topic": "LiFi"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "The term ‘Intended Nationally Determined Contributions’ is sometimes seen in the news in the context of",
+          "options": {
+            "A": "pledges made by the European countries to rehabilitate refugees from the war-affected Middle East",
+            "B": "plan of action outlined by the countries of the world to combat climate change",
+            "C": "capital contributed by the member countries in the establishment of Asian Infrastructure Investment Bank",
+            "D": "plan of action outlined by the countries of the world regarding Sustainable Development Goals"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environment and Ecology",
+          "topic": "Climate Change Agreements"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following is a purpose of ‘UDAY’, a scheme of the Government?",
+          "options": {
+            "A": "Providing technical and financial assistance to start-up entrepreneurs in the field of renewable sources of energy",
+            "B": "Providing electricity to every household in the country by 2018",
+            "C": "Replacing the coal-based power plants with natural gas, nuclear, solar, wind and tidal power plants over a period of time",
+            "D": "Providing for financial turnaround and revival of power distribution companies"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Economy",
+          "topic": "UDAY Scheme"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "With reference to ‘IFC Masala Bonds’, sometimes seen in the news, which of the statements given below is/are correct?\n\n1. The International Finance Corporation, which offers these bonds, is an arm of the World Bank.\n2. They are the rupee-denominated bonds and are a source of debt financing for the public and private sector.\n\nSelect the correct answer using the code given below.",
+          "options": {
+            "A": "1 only",
+            "B": "2 only",
+            "C": "Both 1 and 2",
+            "D": "Neither 1 nor 2"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Economy",
+          "topic": "Masala Bonds"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Regarding the taxation system of Krishna Deva, the ruler of Vijayanagar, consider the following statements:\n\n1. The tax rate on land was fixed depending on the quality of the land.\n2. Private owners of workshops paid an industries tax.\n\nWhich of the statements given above is/are correct?",
+          "options": {
+            "A": "1 only",
+            "B": "2 only",
+            "C": "Both 1 and 2",
+            "D": "Neither 1 nor 2"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "History and Culture",
+          "topic": "Vijayanagara Empire"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following books of ancient India has the love story of the son of the founder of Sunga dynasty?",
+          "options": {
+            "A": "Swapnavasavadatta",
+            "B": "Malavikagnimitra",
+            "C": "Meghadoota",
+            "D": "Ratnavali"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "History and Culture",
+          "topic": "Sanskrit Literature"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "In the context of which of the following do you sometimes find the terms ‘amber box, blue box and green box’ in the news?",
+          "options": {
+            "A": "WTO affairs",
+            "B": "SAARC affairs",
+            "C": "UNFCCC affairs",
+            "D": "India-EU negotiations on FTA"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "International Relations",
+          "topic": "WTO Subsidies"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following is/are included in the capital budget of the Government of India?\n\n1. Expenditure on acquisition of assets like roads, buildings, machinery, etc.\n2. Loans received from foreign governments\n3. Loans and advances granted to the States and Union Territories\n\nSelect the correct answer using the code given below.",
+          "options": {
+            "A": "1 only",
+            "B": "2 and 3 only",
+            "C": "1 and 3 only",
+            "D": "1, 2 and 3"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Economy",
+          "topic": "Capital Budget"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "What is/are the importance/importances of the ‘United Nations Convention to Combat Desertification’?\n\n1. It aims to promote effective action through innovative national programmes and supportive international partnerships.\n2. It has a special/particular focus on South Asia and North Africa regions, and its Secretariat facilitates the allocation of major portion of financial resources to these regions.\n3. It is committed to bottom-up approach, encouraging the participation of local people in combating the desertification.\n\nSelect the correct answer using the code given below.",
+          "options": {
+            "A": "1 only",
+            "B": "2 and 3 only",
+            "C": "1 and 3 only",
+            "D": "1, 2 and 3"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environment and Ecology",
+          "topic": "UN Convention to Combat Desertification"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Recently, which one of the following currencies has been proposed to be added to the basket of IMF’s SDR?",
+          "options": {
+            "A": "Rouble",
+            "B": "Rand",
+            "C": "Indian Rupee",
+            "D": "Renminbi"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Economy",
+          "topic": "IMF and SDR"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "With reference to the International Monetary and Financial Committee (IMFC), consider the following statements:\n\n1. IMFC discusses matters of concern affecting the global economy, and advises the International Monetary Fund (IMF) on the direction of its work.\n2. The World Bank participates as observer in IMFC’s meetings.\n\nWhich of the statements given above is/are correct?",
+          "options": {
+            "A": "1 only",
+            "B": "2 only",
+            "C": "Both 1 and 2",
+            "D": "Neither 1 nor 2"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Economy",
+          "topic": "International Monetary and Financial Committee"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "‘Rashtriya Garima Abhiyaan’ is a national campaign to",
+          "options": {
+            "A": "rehabilitate the homeless and destitute persons and provide them with suitable sources of livelihood",
+            "B": "release the sex workers from their practice and provide them with alternative sources of livelihood",
+            "C": "eradicate the practice of manual scavenging and rehabilitate the manual scavengers",
+            "D": "release the bonded labourers from their bondage and rehabilitate them"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Polity and Governance",
+          "topic": "Welfare Schemes"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "With reference to the cultural history of medieval India, consider the following statements:\n\n1. Siddhas (Sittars) of Tamil region were monotheistic and condemned idolatry.\n2. Lingayats of Kannada region questioned the theory of rebirth and rejected the caste hierarchy.\n\nWhich of the statements given above is/are correct?",
+          "options": {
+            "A": "1 only",
+            "B": "2 only",
+            "C": "Both 1 and 2",
+            "D": "Neither 1 nor 2"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "History and Culture",
+          "topic": "Bhakti Movement"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following best describes the term ‘import cover’, sometimes seen in the news?",
+          "options": {
+            "A": "It is the ratio of value of imports to the Gross Domestic Product of a country",
+            "B": "It is the total value of imports of a country in a year",
+            "C": "It is the ratio between the value of exports and that of imports between two countries",
+            "D": "It is the number of months of imports that could be paid for by a country’s international reserves"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Economy",
+          "topic": "Import Cover"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following pairs:\n\nCommunity sometimes mentioned in the news : In the affairs of\n1. Kurd : Bangladesh\n2. Madhesi : Nepal\n3. Rohingya : Myanmar\n\nWhich of the pairs given above is/are correctly matched?",
+          "options": {
+            "A": "1 and 2",
+            "B": "2 only",
+            "C": "2 and 3",
+            "D": "3 only"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "International Relations",
+          "topic": "Communities in the News",
+          "note": "Printed as two columns with headings; typed here as one line per pair."
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "With reference to ‘Organization for the Prohibition of Chemical Weapons (OPCW)’, consider the following statements:\n\n1. It is an organization of European Union in working relation with NATO and WHO.\n2. It monitors chemical industry to prevent new weapons from emerging.\n3. It provides assistance and protection to States (Parties) against chemical weapons threats.\n\nWhich of the statements given above is/are correct?",
+          "options": {
+            "A": "1 only",
+            "B": "2 and 3 only",
+            "C": "1 and 3 only",
+            "D": "1, 2 and 3"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "International Relations",
+          "topic": "Organization for the Prohibition of Chemical Weapons"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "With reference to ‘Pradhan Mantri Fasal Bima Yojana’, consider the following statements:\n\n1. Under this scheme, farmers will have to pay a uniform premium of two percent for any crop they cultivate in any season of the year.\n2. This scheme covers post-harvest losses arising out of cyclones and unseasonal rains.\n\nWhich of the statements given above is/are correct?",
+          "options": {
+            "A": "1 only",
+            "B": "2 only",
+            "C": "Both 1 and 2",
+            "D": "Neither 1 nor 2"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Economy",
+          "topic": "Crop Insurance"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "In which of the following regions of India are you most likely to come across the ‘Great Indian Hornbill’ in its natural habitat?",
+          "options": {
+            "A": "Sand deserts of northwest India",
+            "B": "Higher Himalayas of Jammu and Kashmir",
+            "C": "Salt marshes of western Gujarat",
+            "D": "Western Ghats"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environment and Ecology",
+          "topic": "Wildlife Habitats"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following are the key features of ‘National Ganga River Basin Authority (NGRBA)’?\n\n1. River basin is the unit of planning and management.\n2. It spearheads the river conservation efforts at the national level.\n3. One of the Chief Ministers of the States through which the Ganga flows becomes the Chairman of NGRBA on rotation basis.\n\nSelect the correct answer using the code given below.",
+          "options": {
+            "A": "1 and 2 only",
+            "B": "2 and 3 only",
+            "C": "1 and 3 only",
+            "D": "1, 2 and 3"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environment and Ecology",
+          "topic": "National Ganga River Basin Authority"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "Why does the Government of India promote the use of ‘Neem-coated Urea’ in agriculture?",
+          "options": {
+            "A": "Release of Neem oil in the soil increases nitrogen fixation by the soil microorganisms",
+            "B": "Neem coating slows down the rate of dissolution of urea in the soil",
+            "C": "Nitrous oxide, which is a greenhouse gas, is not at all released into atmosphere by crop fields",
+            "D": "It is a combination of a weedicide and a fertilizer for particular crops"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Science and Technology",
+          "topic": "Neem-coated Urea"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following statements:\n\n1. The Chief Secretary in a State is appointed by the Governor of that State.\n2. The Chief Secretary in a State has a fixed tenure.\n\nWhich of the statements given above is/are correct?",
+          "options": {
+            "A": "1 only",
+            "B": "2 only",
+            "C": "Both 1 and 2",
+            "D": "Neither 1 nor 2"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Polity and Governance",
+          "topic": "Chief Secretary"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "With reference to ‘Stand Up India Scheme’, which of the following statements is/are correct?\n\n1. Its purpose is to promote entrepreneurship among SC/ST and women entrepreneurs.\n2. It provides for refinance through SIDBI.\n\nSelect the correct answer using the code given below.",
+          "options": {
+            "A": "1 only",
+            "B": "2 only",
+            "C": "Both 1 and 2",
+            "D": "Neither 1 nor 2"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Economy",
+          "topic": "Stand Up India Scheme"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "The FAO accords the status of ‘Globally Important Agricultural Heritage System (GIAHS)’ to traditional agricultural systems. What is the overall goal of this initiative?\n\n1. To provide modern technology, training in modern farming methods and financial support to local communities of identified GIAHS so as to greatly enhance their agricultural productivity\n2. To identify and safeguard eco-friendly traditional farm practices and their associated landscapes, agricultural biodiversity and knowledge systems of the local communities\n3. To provide Geographical Indication status to all the varieties of agricultural produce in such identified GIAHS\n\nSelect the correct answer using the code given below.",
+          "options": {
+            "A": "1 and 3 only",
+            "B": "2 only",
+            "C": "2 and 3 only",
+            "D": "1, 2 and 3"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environment and Ecology",
+          "topic": "Agricultural Heritage Systems"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following is/are tributary/tributaries of Brahmaputra?\n\n1. Dibang\n2. Kameng\n3. Lohit\n\nSelect the correct answer using the code given below.",
+          "options": {
+            "A": "1 only",
+            "B": "2 and 3 only",
+            "C": "1 and 3 only",
+            "D": "1, 2 and 3"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geography",
+          "topic": "Brahmaputra River System"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "The term ‘Core Banking Solutions’ is sometimes seen in the news. Which of the following statements best describes/describe this term?\n\n1. It is a networking of a bank’s branches which enables customers to operate their accounts from any branch of the bank on its network regardless of where they open their accounts.\n2. It is an effort to increase RBI’s control over commercial banks through computerization.\n3. It is a detailed procedure by which a bank with huge non-performing assets is taken over by another bank.\n\nSelect the correct answer using the code given below.",
+          "options": {
+            "A": "1 only",
+            "B": "2 and 3 only",
+            "C": "1 and 3 only",
+            "D": "1, 2 and 3"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Economy",
+          "topic": "Core Banking Solutions"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following pairs:\n\nTerms sometimes seen in the news : Their origin\n1. Annex–I Countries : Cartagena Protocol\n2. Certified Emissions Reductions : Nagoya Protocol\n3. Clean Development Mechanism : Kyoto Protocol\n\nWhich of the pairs given above is/are correctly matched?",
+          "options": {
+            "A": "1 and 2 only",
+            "B": "2 and 3 only",
+            "C": "3 only",
+            "D": "1, 2 and 3"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environment and Ecology",
+          "topic": "Climate Change Agreements",
+          "note": "Printed as two columns with headings; typed here as one line per pair."
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "In the context of the developments in Bioinformatics, the term ‘transcriptome’, sometimes seen in the news, refers to",
+          "options": {
+            "A": "a range of enzymes used in genome editing",
+            "B": "the full range of mRNA molecules expressed by an organism",
+            "C": "the description of the mechanism of gene expression",
+            "D": "a mechanism of genetic mutations taking place in cells"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Science and Technology",
+          "topic": "Transcriptome"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "‘Mission Indradhanush’ launched by the Government of India pertains to",
+          "options": {
+            "A": "immunization of children and pregnant women",
+            "B": "construction of smart cities across the country",
+            "C": "India’s own search for the Earth-like planets in outer space",
+            "D": "New Educational Policy"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Polity and Governance",
+          "topic": "Health Schemes"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following best describes/describe the aim of ‘Green India Mission’ of the Government of India?\n\n1. Incorporating environmental benefits and costs into the Union and State Budgets thereby implementing the ‘green accounting’\n2. Launching the second green revolution to enhance agricultural output so as to ensure food security to one and all in the future\n3. Restoring and enhancing forest cover and responding to climate change by a combination of adaptation and mitigation measures\n\nSelect the correct answer using the code given below.",
+          "options": {
+            "A": "1 only",
+            "B": "2 and 3 only",
+            "C": "3 only",
+            "D": "1, 2 and 3"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environment and Ecology",
+          "topic": "Green India Mission"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "With reference to pre-packaged items in India, it is mandatory to the manufacturer to put which of the following information on the main label, as per the Food Safety and Standards (Packaging and Labelling) Regulations, 2011?\n\n1. List of ingredients including additives\n2. Nutrition information\n3. Recommendations, if any, made by the medical profession about the possibility of any allergic reactions\n4. Vegetarian/non-vegetarian\n\nSelect the correct answer using the code given below.",
+          "options": {
+            "A": "1, 2 and 3",
+            "B": "2, 3 and 4",
+            "C": "1, 2 and 4",
+            "D": "1 and 4 only"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Polity and Governance",
+          "topic": "Food Safety Regulations"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "‘Project Loon’, sometimes seen in the news, is related to",
+          "options": {
+            "A": "waste management technology",
+            "B": "wireless communication technology",
+            "C": "solar power production technology",
+            "D": "water conservation technology"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Science and Technology",
+          "topic": "Project Loon"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "‘Net metering’ is sometimes seen in the news in the context of promoting the",
+          "options": {
+            "A": "production and use of solar energy by the households/consumers",
+            "B": "use of piped natural gas in the kitchens of households",
+            "C": "installation of CNG kits in motorcars",
+            "D": "installation of water meters in urban households"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Science and Technology",
+          "topic": "Net Metering",
+          "note": "In option C “motor-cars” is split at the line end, so the print does not show whether it is written with a hyphen."
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "India’s ranking in the ‘Ease of Doing Business Index’ is sometimes seen in the news. Which of the following has declared that ranking?",
+          "options": {
+            "A": "Organization for Economic Cooperation and Development (OECD)",
+            "B": "World Economic Forum",
+            "C": "World Bank",
+            "D": "World Trade Organization (WTO)"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Economy",
+          "topic": "Ease of Doing Business"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "Banjaras during the medieval period of Indian history were generally",
+          "options": {
+            "A": "agriculturists",
+            "B": "warriors",
+            "C": "weavers",
+            "D": "traders"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "History and Culture",
+          "topic": "Medieval Economy"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "Who of the following had first deciphered the edicts of Emperor Ashoka?",
+          "options": {
+            "A": "Georg Bühler",
+            "B": "James Prinsep",
+            "C": "Max Müller",
+            "D": "William Jones"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "History and Culture",
+          "topic": "Ashokan Edicts"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "With reference to the ‘Gram Nyayalaya Act’, which of the following statements is/are correct?\n\n1. As per the Act, Gram Nyayalayas can hear only civil cases and not criminal cases.\n2. The Act allows local social activists as mediators/reconciliators.\n\nSelect the correct answer using the code given below.",
+          "options": {
+            "A": "1 only",
+            "B": "2 only",
+            "C": "Both 1 and 2",
+            "D": "Neither 1 nor 2"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Polity and Governance",
+          "topic": "Gram Nyayalayas"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "With reference to the ‘Trans-Pacific Partnership’, consider the following statements:\n\n1. It is an agreement among all the Pacific Rim countries except China and Russia.\n2. It is a strategic alliance for the purpose of maritime security only.\n\nWhich of the statements given above is/are correct?",
+          "options": {
+            "A": "1 only",
+            "B": "2 only",
+            "C": "Both 1 and 2",
+            "D": "Neither 1 nor 2"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "International Relations",
+          "topic": "Trans-Pacific Partnership"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following statements:\n\nThe India-Africa Summit\n\n1. held in 2015 was the third such Summit\n2. was actually initiated by Jawaharlal Nehru in 1951\n\nWhich of the statements given above is/are correct?",
+          "options": {
+            "A": "1 only",
+            "B": "2 only",
+            "C": "Both 1 and 2",
+            "D": "Neither 1 nor 2"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "International Relations",
+          "topic": "India-Africa Summit"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "What is/are the purpose/purposes of the ‘Marginal Cost of Funds based Lending Rate (MCLR)’ announced by RBI?\n\n1. These guidelines help improve the transparency in the methodology followed by banks for determining the interest rates on advances.\n2. These guidelines help ensure availability of bank credit at interest rates which are fair to the borrowers as well as the banks.\n\nSelect the correct answer using the code given below.",
+          "options": {
+            "A": "1 only",
+            "B": "2 only",
+            "C": "Both 1 and 2",
+            "D": "Neither 1 nor 2"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Economy",
+          "topic": "Marginal Cost of Funds based Lending Rate"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "What is/are unique about ‘Kharai camel’, a breed found in India?\n\n1. It is capable of swimming up to three kilometres in seawater.\n2. It survives by grazing on mangroves.\n3. It lives in the wild and cannot be domesticated.\n\nSelect the correct answer using the code given below.",
+          "options": {
+            "A": "1 and 2 only",
+            "B": "3 only",
+            "C": "1 and 3 only",
+            "D": "1, 2 and 3"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environment and Ecology",
+          "topic": "Animal Breeds"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "Recently, our scientists have discovered a new and distinct species of banana plant which attains a height of about 11 metres and has orange-coloured fruit pulp. In which part of India has it been discovered?",
+          "options": {
+            "A": "Andaman Islands",
+            "B": "Anaimalai Forests",
+            "C": "Maikala Hills",
+            "D": "Tropical rain forests of northeast"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environment and Ecology",
+          "topic": "Plant Species"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following is the best description of ‘INS Astradharini’, that was in the news recently?",
+          "options": {
+            "A": "Amphibious warfare ship",
+            "B": "Nuclear-powered submarine",
+            "C": "Torpedo launch and recovery vessel",
+            "D": "Nuclear-powered aircraft carrier"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Science and Technology",
+          "topic": "Defence Technology"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "What is ‘Greased Lightning–10 (GL–10)’, recently in the news?",
+          "options": {
+            "A": "Electric plane tested by NASA",
+            "B": "Solar-powered two-seater aircraft designed by Japan",
+            "C": "Space observatory launched by China",
+            "D": "Reusable rocket designed by ISRO"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Science and Technology",
+          "topic": "Aerospace Technology"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "With reference to ‘Initiative for Nutritional Security through Intensive Millets Promotion’, which of the following statements is/are correct?\n\n1. This initiative aims to demonstrate the improved production and post-harvest technologies, and to demonstrate value addition techniques, in an integrated manner, with cluster approach.\n2. Poor, small, marginal and tribal farmers have larger stake in this scheme.\n3. An important objective of the scheme is to encourage farmers of commercial crops to shift to millet cultivation by offering them free kits of critical inputs of nutrients and microirrigation equipment.\n\nSelect the correct answer using the code given below.",
+          "options": {
+            "A": "1 only",
+            "B": "2 and 3 only",
+            "C": "1 and 2 only",
+            "D": "1, 2 and 3"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Economy",
+          "topic": "Millets Promotion"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "The ‘Swadeshi’ and ‘Boycott’ were adopted as methods of struggle for the first time during the",
+          "options": {
+            "A": "agitation against the Partition of Bengal",
+            "B": "Home Rule Movement",
+            "C": "Non-Cooperation Movement",
+            "D": "visit of the Simon Commission to India"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "History and Culture",
+          "topic": "Swadeshi Movement"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "With reference to the religious history of India, consider the following statements:\n\n1. The concept of Bodhisattva is central to Hinayana sect of Buddhism.\n2. Bodhisattva is a compassionate one on his way to enlightenment.\n3. Bodhisattva delays achieving his own salvation to help all sentient beings on their path to it.\n\nWhich of the statements given above is/are correct?",
+          "options": {
+            "A": "1 only",
+            "B": "2 and 3 only",
+            "C": "2 only",
+            "D": "1, 2 and 3"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "History and Culture",
+          "topic": "Buddhism"
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "‘Doctors Without Borders (Medecins Sans Frontieres)’, often in the news, is",
+          "options": {
+            "A": "a division of World Health Organization",
+            "B": "a non-governmental international organization",
+            "C": "an inter-governmental agency sponsored by European Union",
+            "D": "a specialized agency of the United Nations"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "International Relations",
+          "topic": "International Organizations"
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "With reference to an initiative called ‘The Economics of Ecosystems and Biodiversity (TEEB)’, which of the following statements is/are correct?\n\n1. It is an initiative hosted by UNEP, IMF and World Economic Forum.\n2. It is a global initiative that focuses on drawing attention to the economic benefits of biodiversity.\n3. It presents an approach that can help decision-makers recognize, demonstrate and capture the value of ecosystems and biodiversity.\n\nSelect the correct answer using the code given below.",
+          "options": {
+            "A": "1 and 2 only",
+            "B": "3 only",
+            "C": "2 and 3 only",
+            "D": "1, 2 and 3"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environment and Ecology",
+          "topic": "Economics of Ecosystems and Biodiversity"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "With reference to ‘Red Sanders’, sometimes seen in the news, consider the following statements:\n\n1. It is a tree species found in a part of South India.\n2. It is one of the most important trees in the tropical rain forest areas of South India.\n\nWhich of the statements given above is/are correct?",
+          "options": {
+            "A": "1 only",
+            "B": "2 only",
+            "C": "Both 1 and 2",
+            "D": "Neither 1 nor 2"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environment and Ecology",
+          "topic": "Plant Species"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following statements is/are correct?\n\nProper design and effective implementation of UN-REDD+ Programme can significantly contribute to\n\n1. protection of biodiversity\n2. resilience of forest ecosystems\n3. poverty reduction\n\nSelect the correct answer using the code given below.",
+          "options": {
+            "A": "1 and 2 only",
+            "B": "3 only",
+            "C": "2 and 3 only",
+            "D": "1, 2 and 3"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environment and Ecology",
+          "topic": "UN-REDD+ Programme"
+        },
+        {
+          "number": 55,
+          "type": "SINGLE_CORRECT",
+          "text": "What is ‘Greenhouse Gas Protocol’?",
+          "options": {
+            "A": "It is an international accounting tool for government and business leaders to understand, quantify and manage greenhouse gas emissions",
+            "B": "It is an initiative of the United Nations to offer financial incentives to developing countries to reduce greenhouse gas emissions and to adopt eco-friendly technologies",
+            "C": "It is an inter-governmental agreement ratified by all the member countries of the United Nations to reduce greenhouse gas emissions to specified levels by the year 2022",
+            "D": "It is one of the multilateral REDD+ initiatives hosted by the World Bank"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environment and Ecology",
+          "topic": "Greenhouse Gas Protocol"
+        },
+        {
+          "number": 56,
+          "type": "SINGLE_CORRECT",
+          "text": "With reference to ‘Financial Stability and Development Council’, consider the following statements:\n\n1. It is an organ of NITI Aayog.\n2. It is headed by the Union Finance Minister.\n3. It monitors macroprudential supervision of the economy.\n\nWhich of the statements given above is/are correct?",
+          "options": {
+            "A": "1 and 2 only",
+            "B": "3 only",
+            "C": "2 and 3 only",
+            "D": "1, 2 and 3"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Economy",
+          "topic": "Financial Stability and Development Council"
+        },
+        {
+          "number": 57,
+          "type": "SINGLE_CORRECT",
+          "text": "With reference to ‘Agenda 21’, sometimes seen in the news, consider the following statements:\n\n1. It is a global action plan for sustainable development.\n2. It originated in the World Summit on Sustainable Development held in Johannesburg in 2002.\n\nWhich of the statements given above is/are correct?",
+          "options": {
+            "A": "1 only",
+            "B": "2 only",
+            "C": "Both 1 and 2",
+            "D": "Neither 1 nor 2"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environment and Ecology",
+          "topic": "Sustainable Development"
+        },
+        {
+          "number": 58,
+          "type": "SINGLE_CORRECT",
+          "text": "Satya Shodhak Samaj organized",
+          "options": {
+            "A": "a movement for upliftment of tribals in Bihar",
+            "B": "a temple-entry movement in Gujarat",
+            "C": "an anti-caste movement in Maharashtra",
+            "D": "a peasant movement in Punjab"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "History and Culture",
+          "topic": "Social Reform Movements"
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following statements is/are correct?\n\nViruses can infect\n\n1. bacteria\n2. fungi\n3. plants\n\nSelect the correct answer using the code given below.",
+          "options": {
+            "A": "1 and 2 only",
+            "B": "3 only",
+            "C": "1 and 3 only",
+            "D": "1, 2 and 3"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Science and Technology",
+          "topic": "Viruses"
+        },
+        {
+          "number": 60,
+          "type": "SINGLE_CORRECT",
+          "text": "The term ‘Base Erosion and Profit Shifting’ is sometimes seen in the news in the context of",
+          "options": {
+            "A": "mining operation by multinational companies in resource-rich but backward areas",
+            "B": "curbing of the tax evasion by multinational companies",
+            "C": "exploitation of genetic resources of a country by multinational companies",
+            "D": "lack of consideration of environmental costs in the planning and implementation of developmental projects"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Economy",
+          "topic": "Base Erosion and Profit Shifting"
+        },
+        {
+          "number": 61,
+          "type": "SINGLE_CORRECT",
+          "text": "Recently, India’s first ‘National Investment and Manufacturing Zone’ was proposed to be set up in",
+          "options": {
+            "A": "Andhra Pradesh",
+            "B": "Gujarat",
+            "C": "Maharashtra",
+            "D": "Uttar Pradesh"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Economy",
+          "topic": "Industrial Policy"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "What is/are the purpose/purposes of ‘District Mineral Foundations’ in India?\n\n1. Promoting mineral exploration activities in mineral-rich districts\n2. Protecting the interests of the persons affected by mining operations\n3. Authorizing State Governments to issue licences for mineral exploration\n\nSelect the correct answer using the code given below.",
+          "options": {
+            "A": "1 and 2 only",
+            "B": "2 only",
+            "C": "1 and 3 only",
+            "D": "1, 2 and 3"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Polity and Governance",
+          "topic": "District Mineral Foundations"
+        },
+        {
+          "number": 63,
+          "type": "SINGLE_CORRECT",
+          "text": "‘SWAYAM’, an initiative of the Government of India, aims at",
+          "options": {
+            "A": "promoting the Self Help Groups in rural areas",
+            "B": "providing financial and technical assistance to young start-up entrepreneurs",
+            "C": "promoting the education and health of adolescent girls",
+            "D": "providing affordable and quality education to the citizens for free"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Polity and Governance",
+          "topic": "Education Schemes"
+        },
+        {
+          "number": 64,
+          "type": "SINGLE_CORRECT",
+          "text": "The Montague-Chelmsford Proposals were related to",
+          "options": {
+            "A": "social reforms",
+            "B": "educational reforms",
+            "C": "reforms in police administration",
+            "D": "constitutional reforms"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "History and Culture",
+          "topic": "Constitutional Development under the British"
+        },
+        {
+          "number": 65,
+          "type": "SINGLE_CORRECT",
+          "text": "What is/are common to the two historical places known as Ajanta and Mahabalipuram?\n\n1. Both were built in the same period.\n2. Both belong to the same religious denomination.\n3. Both have rock-cut monuments.\n\nSelect the correct answer using the code given below.",
+          "options": {
+            "A": "1 and 2 only",
+            "B": "3 only",
+            "C": "1 and 3 only",
+            "D": "None of the statements given above is correct"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "History and Culture",
+          "topic": "Rock-cut Architecture"
+        },
+        {
+          "number": 66,
+          "type": "SINGLE_CORRECT",
+          "text": "With reference to ‘Bitcoins’, sometimes seen in the news, which of the following statements is/are correct?\n\n1. Bitcoins are tracked by the Central Banks of the countries.\n2. Anyone with a Bitcoin address can send and receive Bitcoins from anyone else with a Bitcoin address.\n3. Online payments can be sent without either side knowing the identity of the other.\n\nSelect the correct answer using the code given below.",
+          "options": {
+            "A": "1 and 2 only",
+            "B": "2 and 3 only",
+            "C": "3 only",
+            "D": "1, 2 and 3"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Science and Technology",
+          "topic": "Bitcoins"
+        },
+        {
+          "number": 67,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following statements:\n\n1. New Development Bank has been set up by APEC.\n2. The headquarters of New Development Bank is in Shanghai.\n\nWhich of the statements given above is/are correct?",
+          "options": {
+            "A": "1 only",
+            "B": "2 only",
+            "C": "Both 1 and 2",
+            "D": "Neither 1 nor 2"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "International Relations",
+          "topic": "New Development Bank"
+        },
+        {
+          "number": 68,
+          "type": "SINGLE_CORRECT",
+          "text": "‘Gadgil Committee Report’ and ‘Kasturirangan Committee Report’, sometimes seen in the news, are related to",
+          "options": {
+            "A": "constitutional reforms",
+            "B": "Ganga Action Plan",
+            "C": "linking of rivers",
+            "D": "protection of Western Ghats"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environment and Ecology",
+          "topic": "Western Ghats"
+        },
+        {
+          "number": 69,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following:\n\n1. Calcutta Unitarian Committee\n2. Tabernacle of New Dispensation\n3. Indian Reform Association\n\nKeshab Chandra Sen is associated with the establishment of which of the above?",
+          "options": {
+            "A": "1 and 3 only",
+            "B": "2 and 3 only",
+            "C": "3 only",
+            "D": "1, 2 and 3"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "History and Culture",
+          "topic": "Social Reform Movements"
+        },
+        {
+          "number": 70,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following is not a member of ‘Gulf Cooperation Council’?",
+          "options": {
+            "A": "Iran",
+            "B": "Saudi Arabia",
+            "C": "Oman",
+            "D": "Kuwait"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "International Relations",
+          "topic": "Gulf Cooperation Council"
+        },
+        {
+          "number": 71,
+          "type": "SINGLE_CORRECT",
+          "text": "What is/are the purpose/purposes of Government’s ‘Sovereign Gold Bond Scheme’ and ‘Gold Monetization Scheme’?\n\n1. To bring the idle gold lying with Indian households into the economy\n2. To promote FDI in the gold and jewellery sector\n3. To reduce India’s dependence on gold imports\n\nSelect the correct answer using the code given below.",
+          "options": {
+            "A": "1 only",
+            "B": "2 and 3 only",
+            "C": "1 and 3 only",
+            "D": "1, 2 and 3"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Economy",
+          "topic": "Gold Schemes"
+        },
+        {
+          "number": 72,
+          "type": "SINGLE_CORRECT",
+          "text": "‘Belt and Road Initiative’ is sometimes mentioned in the news in the context of the affairs of",
+          "options": {
+            "A": "African Union",
+            "B": "Brazil",
+            "C": "European Union",
+            "D": "China"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "International Relations",
+          "topic": "Belt and Road Initiative"
+        },
+        {
+          "number": 73,
+          "type": "SINGLE_CORRECT",
+          "text": "Pradhan Mantri MUDRA Yojana is aimed at",
+          "options": {
+            "A": "bringing the small entrepreneurs into formal financial system",
+            "B": "providing loans to poor farmers for cultivating particular crops",
+            "C": "providing pensions to old and destitute persons",
+            "D": "funding the voluntary organizations involved in the promotion of skill development and employment generation"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Economy",
+          "topic": "MUDRA Yojana"
+        },
+        {
+          "number": 74,
+          "type": "SINGLE_CORRECT",
+          "text": "In which of the following regions of India are shale gas resources found?\n\n1. Cambay Basin\n2. Cauvery Basin\n3. Krishna-Godavari Basin\n\nSelect the correct answer using the code given below.",
+          "options": {
+            "A": "1 and 2 only",
+            "B": "3 only",
+            "C": "2 and 3 only",
+            "D": "1, 2 and 3"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geography",
+          "topic": "Shale Gas Resources"
+        },
+        {
+          "number": 75,
+          "type": "SINGLE_CORRECT",
+          "text": "‘Global Financial Stability Report’ is prepared by the",
+          "options": {
+            "A": "European Central Bank",
+            "B": "International Monetary Fund",
+            "C": "International Bank for Reconstruction and Development",
+            "D": "Organization for Economic Cooperation and Development"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Economy",
+          "topic": "International Financial Reports"
+        },
+        {
+          "number": 76,
+          "type": "SINGLE_CORRECT",
+          "text": "Regarding ‘Atal Pension Yojana’, which of the following statements is/are correct?\n\n1. It is a minimum guaranteed pension scheme mainly targeted at unorganized sector workers.\n2. Only one member of a family can join the scheme.\n3. Same amount of pension is guaranteed for the spouse for life after subscriber’s death.\n\nSelect the correct answer using the code given below.",
+          "options": {
+            "A": "1 only",
+            "B": "2 and 3 only",
+            "C": "1 and 3 only",
+            "D": "1, 2 and 3"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Economy",
+          "topic": "Atal Pension Yojana"
+        },
+        {
+          "number": 77,
+          "type": "SINGLE_CORRECT",
+          "text": "The term ‘Regional Comprehensive Economic Partnership’ often appears in the news in the context of the affairs of a group of countries known as",
+          "options": {
+            "A": "G20",
+            "B": "ASEAN",
+            "C": "SCO",
+            "D": "SAARC"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "International Relations",
+          "topic": "Regional Comprehensive Economic Partnership"
+        },
+        {
+          "number": 78,
+          "type": "SINGLE_CORRECT",
+          "text": "On which of the following can you find the Bureau of Energy Efficiency Star Label?\n\n1. Ceiling fans\n2. Electric geysers\n3. Tubular fluorescent lamps\n\nSelect the correct answer using the code given below.",
+          "options": {
+            "A": "1 and 2 only",
+            "B": "3 only",
+            "C": "2 and 3 only",
+            "D": "1, 2 and 3"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environment and Ecology",
+          "topic": "Energy Efficiency"
+        },
+        {
+          "number": 79,
+          "type": "SINGLE_CORRECT",
+          "text": "India is an important member of the ‘International Thermonuclear Experimental Reactor’. If this experiment succeeds, what is the immediate advantage for India?",
+          "options": {
+            "A": "It can use thorium in place of uranium for power generation",
+            "B": "It can attain a global role in satellite navigation",
+            "C": "It can drastically improve the efficiency of its fission reactors in power generation",
+            "D": "It can build fusion reactors for power generation"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Science and Technology",
+          "topic": "Nuclear Fusion"
+        },
+        {
+          "number": 80,
+          "type": "SINGLE_CORRECT",
+          "text": "In the context of the history of India, consider the following pairs:\n\nTerm : Description\n1. Eripatti : Land, revenue from which was set apart for the maintenance of the village tank\n2. Taniyurs : Villages donated to a single Brahmin or a group of Brahmins\n3. Ghatikas : Colleges generally attached to the temples\n\nWhich of the pairs given above is/are correctly matched?",
+          "options": {
+            "A": "1 and 2",
+            "B": "3 only",
+            "C": "2 and 3",
+            "D": "1 and 3"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "History and Culture",
+          "topic": "Chola Administration",
+          "note": "Printed as two columns with headings; typed here as one line per pair."
+        },
+        {
+          "number": 81,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following statements:\n\n1. The International Solar Alliance was launched at the United Nations Climate Change Conference in 2015.\n2. The Alliance includes all the member countries of the United Nations.\n\nWhich of the statements given above is/are correct?",
+          "options": {
+            "A": "1 only",
+            "B": "2 only",
+            "C": "Both 1 and 2",
+            "D": "Neither 1 nor 2"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environment and Ecology",
+          "topic": "International Solar Alliance"
+        },
+        {
+          "number": 82,
+          "type": "SINGLE_CORRECT",
+          "text": "‘European Stability Mechanism’, sometimes seen in the news, is an",
+          "options": {
+            "A": "agency created by EU to deal with the impact of millions of refugees arriving from Middle East",
+            "B": "agency of EU that provides financial assistance to eurozone countries",
+            "C": "agency of EU to deal with all the bilateral and multilateral agreements on trade",
+            "D": "agency of EU to deal with the conflicts arising among the member countries"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "International Relations",
+          "topic": "European Union"
+        },
+        {
+          "number": 83,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following is/are the advantage/advantages of practising drip irrigation?\n\n1. Reduction in weed\n2. Reduction in soil salinity\n3. Reduction in soil erosion\n\nSelect the correct answer using the code given below.",
+          "options": {
+            "A": "1 and 2 only",
+            "B": "3 only",
+            "C": "1 and 3 only",
+            "D": "None of the above is an advantage of practising drip irrigation"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geography",
+          "topic": "Irrigation"
+        },
+        {
+          "number": 84,
+          "type": "SINGLE_CORRECT",
+          "text": "Regarding ‘DigiLocker’, sometimes seen in the news, which of the following statements is/are correct?\n\n1. It is a digital locker system offered by the Government under Digital India Programme.\n2. It allows you to access your e-documents irrespective of your physical location.\n\nSelect the correct answer using the code given below.",
+          "options": {
+            "A": "1 only",
+            "B": "2 only",
+            "C": "Both 1 and 2",
+            "D": "Neither 1 nor 2"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Polity and Governance",
+          "topic": "Digital India"
+        },
+        {
+          "number": 85,
+          "type": "SINGLE_CORRECT",
+          "text": "Recently, linking of which of the following rivers was undertaken?",
+          "options": {
+            "A": "Cauvery and Tungabhadra",
+            "B": "Godavari and Krishna",
+            "C": "Mahanadi and Sone",
+            "D": "Narmada and Tapti"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geography",
+          "topic": "Interlinking of Rivers"
+        },
+        {
+          "number": 86,
+          "type": "SINGLE_CORRECT",
+          "text": "In the cities of our country, which among the following atmospheric gases are normally considered in calculating the value of Air Quality Index?\n\n1. Carbon dioxide\n2. Carbon monoxide\n3. Nitrogen dioxide\n4. Sulfur dioxide\n5. Methane\n\nSelect the correct answer using the code given below.",
+          "options": {
+            "A": "1, 2 and 3 only",
+            "B": "2, 3 and 4 only",
+            "C": "1, 4 and 5 only",
+            "D": "1, 2, 3, 4 and 5"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environment and Ecology",
+          "topic": "Air Quality Index"
+        },
+        {
+          "number": 87,
+          "type": "SINGLE_CORRECT",
+          "text": "With reference to ‘Astrosat’, the astronomical observatory launched by India, which of the following statements is/are correct?\n\n1. Other than USA and Russia, India is the only country to have launched a similar observatory into space.\n2. Astrosat is a 2000 kg satellite placed in an orbit at 1650 km above the surface of the Earth.\n\nSelect the correct answer using the code given below.",
+          "options": {
+            "A": "1 only",
+            "B": "2 only",
+            "C": "Both 1 and 2",
+            "D": "Neither 1 nor 2"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Science and Technology",
+          "topic": "Space Technology"
+        },
+        {
+          "number": 88,
+          "type": "SINGLE_CORRECT",
+          "text": "With reference to the economic history of medieval India, the term ‘Araghatta’ refers to",
+          "options": {
+            "A": "bonded labour",
+            "B": "land grants made to military officers",
+            "C": "waterwheel used in the irrigation of land",
+            "D": "wasteland converted to cultivated land"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "History and Culture",
+          "topic": "Medieval Economy"
+        },
+        {
+          "number": 89,
+          "type": "SINGLE_CORRECT",
+          "text": "With reference to the cultural history of India, the memorizing of chronicles, dynastic histories and epic tales was the profession of who of the following?",
+          "options": {
+            "A": "Shramana",
+            "B": "Parivraajaka",
+            "C": "Agrahaarika",
+            "D": "Maagadha"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "History and Culture",
+          "topic": "Ancient Indian Society"
+        },
+        {
+          "number": 90,
+          "type": "SINGLE_CORRECT",
+          "text": "Recently, for the first time in our country, which of the following States has declared a particular butterfly as ‘State Butterfly’?",
+          "options": {
+            "A": "Arunachal Pradesh",
+            "B": "Himachal Pradesh",
+            "C": "Karnataka",
+            "D": "Maharashtra"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environment and Ecology",
+          "topic": "State Symbols"
+        },
+        {
+          "number": 91,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following statements:\n\nThe Mangalyaan launched by ISRO\n\n1. is also called the Mars Orbiter Mission\n2. made India the second country to have a spacecraft orbit the Mars after USA\n3. made India the only country to be successful in making its spacecraft orbit the Mars in its very first attempt\n\nWhich of the statements given above is/are correct?",
+          "options": {
+            "A": "1 only",
+            "B": "2 and 3 only",
+            "C": "1 and 3 only",
+            "D": "1, 2 and 3"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Science and Technology",
+          "topic": "Space Technology"
+        },
+        {
+          "number": 92,
+          "type": "SINGLE_CORRECT",
+          "text": "What was the main reason for the split in the Indian National Congress at Surat in 1907?",
+          "options": {
+            "A": "Introduction of communalism into Indian politics by Lord Minto",
+            "B": "Extremists’ lack of faith in the capacity of the moderates to negotiate with the British Government",
+            "C": "Foundation of Muslim League",
+            "D": "Aurobindo Ghosh’s inability to be elected as the President of the Indian National Congress"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "History and Culture",
+          "topic": "Indian National Congress"
+        },
+        {
+          "number": 93,
+          "type": "SINGLE_CORRECT",
+          "text": "The plan of Sir Stafford Cripps envisaged that after the Second World War",
+          "options": {
+            "A": "India should be granted complete independence",
+            "B": "India should be partitioned into two before granting independence",
+            "C": "India should be made a republic with the condition that she will join the Commonwealth",
+            "D": "India should be given Dominion status"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "History and Culture",
+          "topic": "Cripps Mission"
+        },
+        {
+          "number": 94,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following pairs:\n\n$$\\begin{array}{|l|l|l|}\\hline \\text{} & \\text{Famous place} & \\text{Region} \\\\ \\hline \\text{1.} & \\text{Bodhgaya} & \\text{Baghelkhand} \\\\ \\hline \\text{2.} & \\text{Khajuraho} & \\text{Bundelkhand} \\\\ \\hline \\text{3.} & \\text{Shirdi} & \\text{Vidarbha} \\\\ \\hline \\text{4.} & \\text{Nasik (Nashik)} & \\text{Malwa} \\\\ \\hline \\text{5.} & \\text{Tirupati} & \\text{Rayalaseema} \\\\ \\hline \\end{array}$$\n\nWhich of the pairs given above are correctly matched?",
+          "options": {
+            "A": "1, 2 and 4",
+            "B": "2, 3, 4 and 5",
+            "C": "2 and 5 only",
+            "D": "1, 3, 4 and 5"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geography",
+          "topic": "Places and Regions"
+        },
+        {
+          "number": 95,
+          "type": "SINGLE_CORRECT",
+          "text": "The Parliament of India acquires the power to legislate on any item in the State List in the national interest if a resolution to that effect is passed by the",
+          "options": {
+            "A": "Lok Sabha by a simple majority of its total membership",
+            "B": "Lok Sabha by a majority of not less than two-thirds of its total membership",
+            "C": "Rajya Sabha by a simple majority of its total membership",
+            "D": "Rajya Sabha by a majority of not less than two-thirds of its members present and voting"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Polity and Governance",
+          "topic": "Parliament and State List"
+        },
+        {
+          "number": 96,
+          "type": "SINGLE_CORRECT",
+          "text": "Recently, which of the following States has explored the possibility of constructing an artificial inland port to be connected to sea by a long navigational channel?",
+          "options": {
+            "A": "Andhra Pradesh",
+            "B": "Chhattisgarh",
+            "C": "Karnataka",
+            "D": "Rajasthan"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geography",
+          "topic": "Ports"
+        },
+        {
+          "number": 97,
+          "type": "SINGLE_CORRECT",
+          "text": "With reference to the Agreement at the UNFCCC Meeting in Paris in 2015, which of the following statements is/are correct?\n\n1. The Agreement was signed by all the member countries of the UN and it will go into effect in 2017.\n2. The Agreement aims to limit the greenhouse gas emissions so that the rise in average global temperature by the end of this century does not exceed 2 °C or even 1.5 °C above pre-industrial levels.\n3. Developed countries acknowledged their historical responsibility in global warming and committed to donate \\$ 1000 billion a year from 2020 to help developing countries to cope with climate change.\n\nSelect the correct answer using the code given below.",
+          "options": {
+            "A": "1 and 3 only",
+            "B": "2 only",
+            "C": "2 and 3 only",
+            "D": "1, 2 and 3"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environment and Ecology",
+          "topic": "Climate Change Agreements"
+        },
+        {
+          "number": 98,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following statements:\n\n1. The Sustainable Development Goals were first proposed in 1972 by a global think tank called the ‘Club of Rome’.\n2. The Sustainable Development Goals have to be achieved by 2030.\n\nWhich of the statements given above is/are correct?",
+          "options": {
+            "A": "1 only",
+            "B": "2 only",
+            "C": "Both 1 and 2",
+            "D": "Neither 1 nor 2"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environment and Ecology",
+          "topic": "Sustainable Development"
+        },
+        {
+          "number": 99,
+          "type": "SINGLE_CORRECT",
+          "text": "A recent movie titled The Man Who Knew Infinity is based on the biography of",
+          "options": {
+            "A": "S. Ramanujan",
+            "B": "S. Chandrasekhar",
+            "C": "S. N. Bose",
+            "D": "C. V. Raman"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Current Affairs",
+          "topic": "Films"
+        },
+        {
+          "number": 100,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following statements:\n\n1. The minimum age prescribed for any person to be a member of Panchayat is 25 years.\n2. A Panchayat reconstituted after premature dissolution continues only for the remainder period.\n\nWhich of the statements given above is/are correct?",
+          "options": {
+            "A": "1 only",
+            "B": "2 only",
+            "C": "Both 1 and 2",
+            "D": "Neither 1 nor 2"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Polity and Governance",
+          "topic": "Panchayati Raj"
+        }
+      ]
+    }
+  ]
+}

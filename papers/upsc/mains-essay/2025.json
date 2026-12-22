@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "1.0",
+  "id": "upsc-mains-essay-2025",
+  "exam": "UPSC",
+  "branch": "MAINS-ESSAY",
+  "year": 2025,
+  "set": null,
+  "title": "UPSC Civil Services Main Examination 2025, Essay",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 250,
+  "totalQuestions": 8,
+  "source": {
+    "site": "https://www.upsc.gov.in/exam-documents/question-papers/",
+    "file": "essay-9.pdf",
+    "answerKey": "none"
+  },
+  "sections": [
+    {
+      "title": "Section A",
+      "instruction": "Write two essays, choosing one topic from each of the following Sections A and B, in about 1000–1200 words each.",
+      "attempt": 1,
+      "questions": [
+        {
+          "number": 1,
+          "type": "DESCRIPTIVE",
+          "text": "Truth knows no color.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Truth"
+        },
+        {
+          "number": 2,
+          "type": "DESCRIPTIVE",
+          "text": "The supreme art of war is to subdue the enemy without fighting.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "War and strategy"
+        },
+        {
+          "number": 3,
+          "type": "DESCRIPTIVE",
+          "text": "Thought finds a world and creates one also.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Thought"
+        },
+        {
+          "number": 4,
+          "type": "DESCRIPTIVE",
+          "text": "Best lessons are learnt through bitter experiences.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Experience and learning"
+        }
+      ]
+    },
+    {
+      "title": "Section B",
+      "instruction": "Write two essays, choosing one topic from each of the following Sections A and B, in about 1000–1200 words each.",
+      "attempt": 1,
+      "questions": [
+        {
+          "number": 5,
+          "type": "DESCRIPTIVE",
+          "text": "Muddy water is best cleared by leaving it alone.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Patience"
+        },
+        {
+          "number": 6,
+          "type": "DESCRIPTIVE",
+          "text": "The years teach much which the days never know.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Time and wisdom"
+        },
+        {
+          "number": 7,
+          "type": "DESCRIPTIVE",
+          "text": "It is best to see life as a journey, not as a destination.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Life"
+        },
+        {
+          "number": 8,
+          "type": "DESCRIPTIVE",
+          "text": "Contentment is natural wealth; luxury is artificial poverty.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Contentment"
+        }
+      ]
+    }
+  ]
+}

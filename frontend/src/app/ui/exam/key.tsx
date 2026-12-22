@@ -14,12 +14,12 @@ import { c } from '@/ui/theme';
 /** The right answer of a question in a published exam, for putting a mistake right. Params: id (exam), q (question). */
 export default function AnswerKeyScreen() {
   const { id, q } = useLocalSearchParams<{ id?: string; q?: string }>();
-  const { data, error, reload } = useLoad<ExamForEditing>(id ? `/exams/${id}/edit` : null);
+  const { data, error, viewing, reload } = useLoad<ExamForEditing>(id ? `/exams/${id}/edit` : null);
   const question = data?.questions.find((x) => x._id === q);
   return (
     <Screen>
       {data && question ? (
-        <Key key={question._id} exam={data} q={question} />
+        <Key key={question._id} exam={data} q={question} viewing={viewing} />
       ) : (
         <>
           <Header title="Right answer" />
@@ -32,7 +32,7 @@ export default function AnswerKeyScreen() {
   );
 }
 
-function Key({ exam, q }: { exam: ExamForEditing; q: FullQuestion }) {
+function Key({ exam, q, viewing }: { exam: ExamForEditing; q: FullQuestion; viewing: boolean }) {
   const [correct, setCorrect] = useState(q.correct);
   const [cancelled, setCancelled] = useState(q.cancelled);
   const [sure, setSure] = useState(false);
@@ -64,8 +64,8 @@ function Key({ exam, q }: { exam: ExamForEditing; q: FullQuestion }) {
         </Card>
         {written ? null : number ? (
           <Row gap={12} style={{ alignItems: 'flex-end', opacity: cancelled ? 0.5 : 1 }}>
-            <NumberField label="Right answer" value={correct[0] ?? ''} onChange={(v) => setCorrect([v, correct[1] ?? ''])} off={cancelled} />
-            <NumberField label="Up to, if a range" value={correct[1] ?? ''} onChange={(v) => setCorrect([correct[0] ?? '', v])} off={cancelled} />
+            <NumberField label="Right answer" value={correct[0] ?? ''} onChange={(v) => setCorrect([v, correct[1] ?? ''])} off={cancelled || viewing} />
+            <NumberField label="Up to, if a range" value={correct[1] ?? ''} onChange={(v) => setCorrect([correct[0] ?? '', v])} off={cancelled || viewing} />
           </Row>
         ) : (
           <View style={{ gap: 10, opacity: cancelled ? 0.5 : 1 }}>
@@ -78,7 +78,7 @@ function Key({ exam, q }: { exam: ExamForEditing; q: FullQuestion }) {
                   square={many}
                   tone={on ? 'right' : 'plain'}
                   icon={on ? 'check' : undefined}
-                  onPress={cancelled ? undefined : () => pick(o.key)}
+                  onPress={cancelled || viewing ? undefined : () => pick(o.key)}
                 >
                   <OptionText o={o} />
                 </Option>
@@ -86,12 +86,12 @@ function Key({ exam, q }: { exam: ExamForEditing; q: FullQuestion }) {
             })}
           </View>
         )}
-        <CheckLine title="Cancel it: full marks for everyone" on={cancelled} onChange={setCancelled} />
+        {viewing ? (cancelled ? <Note text="Cancelled: full marks for everyone" /> : null) : <CheckLine title="Cancel it: full marks for everyone" on={cancelled} onChange={setCancelled} />}
         <Note bad text={error} />
       </Body>
-      <Footer>
+      {viewing ? null : <Footer>
         <Button title="Save" dark iconRight="check" flex off={busy || !changed || (!written && !given.length)} onPress={() => setSure(true)} />
-      </Footer>
+      </Footer>}
       <Confirm
         open={sure}
         title={cancelled ? 'Cancel this question?' : written ? 'Count this question again?' : `Make ${answerText(q, given)} the right answer?`}

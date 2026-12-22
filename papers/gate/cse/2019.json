@@ -1,0 +1,939 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-cse-2019",
+  "exam": "GATE",
+  "branch": "CSE",
+  "year": 2019,
+  "set": null,
+  "title": "GATE 2019 Computer Science and Information Technology",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "https://gate2024.iisc.ac.in/download/",
+    "file": "CS2019.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "The expenditure on the project ______ as follows: equipment Rs.20 lakhs, salaries Rs.12 lakhs, and contingency Rs.3 lakhs.",
+          "options": {
+            "A": "break down",
+            "B": "break",
+            "C": "breaks down",
+            "D": "breaks"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Phrasal verbs"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The search engine’s business model ______ around the fulcrum of trust.",
+          "options": {
+            "A": "revolves",
+            "B": "plays",
+            "C": "sinks",
+            "D": "bursts"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Two cars start at the same time from the same location and go in the same direction. The speed of the first car is 50 km/h and the speed of the second car is 60 km/h. The number of hours it takes for the distance between the two cars to be 20 km is ______.",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "6"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Speed and distance"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Ten friends planned to share equally the cost of buying a gift for their teacher. When two of them decided not to contribute, each of the other friends had to pay Rs 150 more. The cost of the gift was Rs. ______.",
+          "options": {
+            "A": "666",
+            "B": "3000",
+            "C": "6000",
+            "D": "12000"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Arithmetic"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "A court is to a judge as ______ is to a teacher.",
+          "options": {
+            "A": "a student",
+            "B": "a punishment",
+            "C": "a syllabus",
+            "D": "a school"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Analogies"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "The police arrested four criminals – P, Q, R and S. The criminals knew each other. They made the following statements:\nP says “Q committed the crime.”\nQ says “S committed the crime.”\nR says “I did not do it.”\nS says “What Q said about me is false.”\n\nAssume only one of the arrested four committed the crime and only one of the statements made above is true. Who committed the crime?",
+          "options": {
+            "A": "P",
+            "B": "R",
+            "C": "S",
+            "D": "Q"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical reasoning"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "In the given diagram, teachers are represented in the triangle, researchers in the circle and administrators in the rectangle. Out of the total number of the people, the percentage of administrators shall be in the range of ______.",
+          "image": "ga-q7.png",
+          "options": {
+            "A": "0 to 15",
+            "B": "16 to 30",
+            "C": "31 to 45",
+            "D": "46 to 60"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Venn diagrams"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "“A recent High Court judgement has sought to dispel the idea of begging as a disease — which leads to its stigmatization and criminalization — and to regard it as a symptom. The underlying disease is the failure of the state to protect citizens who fall through the social security net.”\n\nWhich one of the following statements can be inferred from the given passage?",
+          "options": {
+            "A": "Beggars are lazy people who beg because they are unwilling to work",
+            "B": "Beggars are created because of the lack of social welfare schemes",
+            "C": "Begging is an offence that has to be dealt with firmly",
+            "D": "Begging has to be banned because it adversely affects the welfare of the state"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Inference"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "In a college, there are three student clubs. Sixty students are only in the Drama club, 80 students are only in the Dance club, 30 students are only in the Maths club, 40 students are in both Drama and Dance clubs, 12 students are in both Dance and Maths clubs, 7 students are in both Drama and Maths clubs, and 2 students are in all the clubs. If 75% of the students in the college are not in any of these clubs, then the total number of students in the college is ______.",
+          "options": {
+            "A": "1000",
+            "B": "975",
+            "C": "900",
+            "D": "225"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Sets"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Three of the five students allocated to a hostel put in special requests to the warden. Given the floor plan of the vacant rooms, select the allocation plan that will accommodate all their requests.\n\nRequest by X: Due to pollen allergy, I want to avoid a wing next to the garden.\nRequest by Y: I want to live as far from the washrooms as possible, since I am very sensitive to smell.\nRequest by Z: I believe in Vaastu and so want to stay in the South-west wing.\n\nThe shaded rooms are already occupied. WR is washroom.",
+          "optionImages": {
+            "A": "ga-q10-a.png",
+            "B": "ga-q10-b.png",
+            "C": "ga-q10-c.png",
+            "D": "ga-q10-d.png"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Spatial reasoning"
+        }
+      ]
+    },
+    {
+      "title": "Computer Science and Information Technology",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "A certain processor uses a fully associative cache of size 16 kB. The cache block size is 16 bytes. Assume that the main memory is byte addressable and uses a 32-bit address. How many bits are required for the Tag and the Index fields respectively in the addresses generated by the processor?",
+          "options": {
+            "A": "24 bits and 0 bits",
+            "B": "28 bits and 4 bits",
+            "C": "24 bits and 4 bits",
+            "D": "28 bits and 0 bits"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Cache memory"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The chip select logic for a certain DRAM chip in a memory system design is shown below. Assume that the memory system has 16 address lines denoted by $A_{15}$ to $A_0$. What is the range of addresses (in hexadecimal) of the memory system that can get enabled by the chip select (CS) signal?",
+          "image": "q2.png",
+          "options": {
+            "A": "C800 to CFFF",
+            "B": "CA00 to CAFF",
+            "C": "C800 to C8FF",
+            "D": "DA00 to DFFF"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Memory addressing"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following kinds of derivation is used by LR parsers?",
+          "options": {
+            "A": "Leftmost",
+            "B": "Leftmost in reverse",
+            "C": "Rightmost",
+            "D": "Rightmost in reverse"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Compiler Design",
+          "topic": "LR parsing"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "In 16-bit 2’s complement representation, the decimal number $-28$ is:",
+          "options": {
+            "A": "1111 1111 0001 1100",
+            "B": "0000 0000 1110 0100",
+            "C": "1111 1111 1110 0100",
+            "D": "1000 0000 1110 0100"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Logic",
+          "topic": "Number representation"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $U = \\{1,2,\\ldots,n\\}$. Let $A = \\{(x,X) | x \\in X, X \\subseteq U\\}$. Consider the following two statements on $|A|$.\n\nI. $|A| = n2^{n-1}$\nII. $|A| = \\sum_{k=1}^{n} k\\binom{n}{k}$\n\nWhich of the above statements is/are TRUE?",
+          "options": {
+            "A": "Only I",
+            "B": "Only II",
+            "C": "Both I and II",
+            "D": "Neither I nor II"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Discrete Mathematics",
+          "topic": "Counting"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following is NOT a valid identity?",
+          "options": {
+            "A": "$(x \\oplus y) \\oplus z = x \\oplus (y \\oplus z)$",
+            "B": "$(x + y) \\oplus z = x \\oplus (y + z)$",
+            "C": "$x \\oplus y = x + y$, if $xy = 0$",
+            "D": "$x \\oplus y = (xy + x'y')'$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Logic",
+          "topic": "Boolean algebra"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "If $L$ is a regular language over $\\Sigma = \\{a,b\\}$, which one of the following languages is NOT regular ?",
+          "options": {
+            "A": "$L \\cdot L^R = \\{xy \\mid x \\in L, y^R \\in L\\}$",
+            "B": "$\\{ww^R \\mid w \\in L\\}$",
+            "C": "$\\text{Prefix }(L) = \\{x \\in \\Sigma^* | \\exists y \\in \\Sigma^* \\text{ such that } xy \\in L\\}$",
+            "D": "$\\text{Suffix }(L) = \\{y \\in \\Sigma^* | \\exists x \\in \\Sigma^* \\text{ such that } xy \\in L\\}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Computation",
+          "topic": "Regular languages"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider Z = X – Y, where X, Y and Z are all in sign-magnitude form. X and Y are each represented in $n$ bits. To avoid overflow, the representation of Z would require a minimum of:",
+          "options": {
+            "A": "$n$ bits",
+            "B": "$n - 1$ bits",
+            "C": "$n + 1$ bits",
+            "D": "$n + 2$ bits"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Logic",
+          "topic": "Number representation"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $X$ be a square matrix. Consider the following two statements on $X$.\n\nI. $X$ is invertible.\nII. Determinant of $X$ is non-zero.\n\nWhich one of the following is TRUE?",
+          "options": {
+            "A": "I implies II; II does not imply I.",
+            "B": "II implies I; I does not imply II.",
+            "C": "I does not imply II; II does not imply I.",
+            "D": "I and II are equivalent statements."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrices"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $G$ be an arbitrary group. Consider the following relations on $G$:\n\n$R_1: \\forall a,b \\in G,\\ a\\,R_1 b$ if and only if $\\exists g \\in G$ such that $a = g^{-1}bg$\n$R_2: \\forall a,b \\in G,\\ a\\,R_2 b$ if and only if $a = b^{-1}$\n\nWhich of the above is/are equivalence relation/relations?",
+          "options": {
+            "A": "$R_1$ and $R_2$",
+            "B": "$R_1$ only",
+            "C": "$R_2$ only",
+            "D": "Neither $R_1$ nor $R_2$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Discrete Mathematics",
+          "topic": "Groups and relations"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following two statements about database transaction schedules:\n\nI. Strict two-phase locking protocol generates conflict serializable schedules that are also recoverable.\nII. Timestamp-ordering concurrency control protocol with Thomas’ Write Rule can generate view serializable schedules that are not conflict serializable.\n\nWhich of the above statements is/are TRUE?",
+          "options": {
+            "A": "I only",
+            "B": "II only",
+            "C": "Both I and II",
+            "D": "Neither I nor II"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Databases",
+          "topic": "Concurrency control"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $G$ be an undirected complete graph on $n$ vertices, where $n > 2$. Then, the number of different Hamiltonian cycles in $G$ is equal to",
+          "options": {
+            "A": "$n!$",
+            "B": "$(n-1)!$",
+            "C": "$1$",
+            "D": "$\\frac{(n-1)!}{2}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Discrete Mathematics",
+          "topic": "Graph theory",
+          "note": "The official key accepts two answers: \"C OR D\". The first one is stored.",
+          "alsoAccepted": [
+            "D"
+          ]
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "Compute $\\lim_{x \\to 3} \\frac{x^4-81}{2x^2-5x-3}$",
+          "options": {
+            "A": "$1$",
+            "B": "$53/12$",
+            "C": "$108/7$",
+            "D": "Limit does not exist"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Limits"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following statements is NOT correct about the B+ tree data structure used for creating an index of a relational database table?",
+          "options": {
+            "A": "B+ Tree is a height-balanced tree",
+            "B": "Non-leaf nodes have pointers to data records",
+            "C": "Key values in each node are kept in sorted order",
+            "D": "Each leaf node has a pointer to the next leaf node"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Databases",
+          "topic": "B+ trees"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "For $\\Sigma = \\{a,b\\}$, let us consider the regular language $L = \\{x | x = a^{2+3k} \\text{ or } x = b^{10+12k}, k \\ge 0\\}$. Which one of the following can be a pumping length (the constant guaranteed by the pumping lemma) for $L$ ?",
+          "options": {
+            "A": "3",
+            "B": "5",
+            "C": "9",
+            "D": "24"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Computation",
+          "topic": "Pumping lemma"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following protocol pairs can be used to send and retrieve e-mails (in that order)?",
+          "options": {
+            "A": "IMAP, POP3",
+            "B": "SMTP, POP3",
+            "C": "SMTP, MIME",
+            "D": "IMAP, SMTP"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Computer Networks",
+          "topic": "Application layer protocols"
+        },
+        {
+          "number": 17,
+          "type": "NUMERIC",
+          "text": "The following C program is executed on a Unix/Linux system:\n```\n#include <unistd.h>\nint main()\n{\n    int i;\n    for (i=0; i<10; i++)\n        if (i%2 == 0) fork();\n    return 0;\n}\n```\nThe total number of child processes created is ______.",
+          "answer": "31",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Operating Systems",
+          "topic": "Process creation"
+        },
+        {
+          "number": 18,
+          "type": "NUMERIC",
+          "text": "Consider the following C program:\n```\n#include <stdio.h>\nint jumble(int x, int y){\n    x=2*x+y;\n    return x;\n}\nint main(){\n    int x=2, y=5;\n    y=jumble(y,x);\n    x=jumble(y,x);\n    printf(\"%d \\n\", x);\n    return 0;\n}\n```\nThe value printed by the program is ______.",
+          "answer": "26",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Programming and Data Structures",
+          "topic": "Functions"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "Consider the grammar given below:\n\n$S \\to Aa$\n$A \\to BD$\n$B \\to b \\mid \\epsilon$\n$D \\to d \\mid \\epsilon$\n\nLet a, b, d, and \\$ be indexed as follows:\n\n$$\\begin{array}{|c|c|c|c|}\\hline \\text{a} & \\text{b} & \\text{d} & \\$ \\\\ \\hline 3 & 2 & 1 & 0 \\\\ \\hline \\end{array}$$\n\nCompute the FOLLOW set of the non-terminal B and write the index values for the symbols in the FOLLOW set in the descending order. (For example, if the FOLLOW set is {a, b, d, \\$}, then the answer should be 3210)\n\nAnswer: ______.",
+          "answer": "31",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Compiler Design",
+          "topic": "FIRST and FOLLOW sets"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "An array of 25 distinct elements is to be sorted using quicksort. Assume that the pivot element is chosen uniformly at random. The probability that the pivot element gets placed in the worst possible location in the first round of partitioning (rounded off to 2 decimal places) is ______.",
+          "answer": "0.08",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Algorithms",
+          "topic": "Quicksort"
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "The value of $3^{51} \\text{ mod } 5$ is ______.",
+          "answer": "2",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Discrete Mathematics",
+          "topic": "Modular arithmetic"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "Two numbers are chosen independently and uniformly at random from the set $\\{1, 2, \\ldots, 13\\}$. The probability (rounded off to 3 decimal places) that their 4-bit (unsigned) binary representations have the same most significant bit is ______.",
+          "answer": "0.502,0.504",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 23,
+          "type": "NUMERIC",
+          "text": "Consider three concurrent processes P1, P2 and P3 as shown below, which access a shared variable D that has been initialized to 100.\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{P1} & \\text{P2} & \\text{P3} \\\\ \\hline : & : & : \\\\ : & : & : \\\\ \\text{D = D + 20} & \\text{D = D – 50} & \\text{D = D + 10} \\\\ : & : & : \\\\ : & : & : \\\\ \\hline \\end{array}$$\n\nThe processes are executed on a uniprocessor system running a time-shared operating system. If the minimum and maximum possible values of D after the three processes have completed execution are X and Y respectively, then the value of Y – X is ______.",
+          "answer": "80",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Operating Systems",
+          "topic": "Process synchronization"
+        },
+        {
+          "number": 24,
+          "type": "NUMERIC",
+          "text": "Consider the following C program:\n```\n#include <stdio.h>\nint main(){\n    int arr[]={1,2,3,4,5,6,7,8,9,0,1,2,5}, *ip=arr+4;\n    printf(\"%d\\n\", ip[1]);\n    return 0;\n}\n```\nThe number that will be displayed on execution of the program is ______.",
+          "answer": "6",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Programming and Data Structures",
+          "topic": "Arrays and pointers"
+        },
+        {
+          "number": 25,
+          "type": "NUMERIC",
+          "text": "Consider a sequence of 14 elements: $A = [-5, -10, 6, 3, -1, -2, 13, 4, -9, -1, 4, 12, -3, 0]$. The subsequence sum $S(i,j) = \\sum_{k=i}^{j} A[k]$. Determine the maximum of $S(i,j)$, where $0 \\le i \\le j < 14$. (Divide and conquer approach may be used.)\n\nAnswer: ______.",
+          "answer": "29",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Algorithms",
+          "topic": "Divide and conquer"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following C function.\n```\nvoid convert(int n){\n    if(n<0)\n        printf(\"%d\",n);\n    else {\n        convert(n/2);\n        printf(\"%d\",n%2);\n    }\n}\n```\nWhich one of the following will happen when the function convert is called with any positive integer n as argument?",
+          "options": {
+            "A": "It will print the binary representation of n and terminate",
+            "B": "It will print the binary representation of n in the reverse order and terminate",
+            "C": "It will print the binary representation of n but will not terminate",
+            "D": "It will not print anything and will not terminate"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Programming and Data Structures",
+          "topic": "Recursion"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following C program:\n```\n#include <stdio.h>\nint r(){\n    static int num=7;\n    return num--;\n}\n\nint main(){\n    for (r();r();r())\n        printf(\"%d\",r());\n    return 0;\n}\n```\nWhich one of the following values will be displayed on execution of the programs?",
+          "options": {
+            "A": "41",
+            "B": "52",
+            "C": "63",
+            "D": "630"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Programming and Data Structures",
+          "topic": "Static variables"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider three machines M, N, and P with IP addresses 100.10.5.2, 100.10.5.5, and 100.10.5.6 respectively. The subnet mask is set to 255.255.255.252 for all the three machines. Which one of the following is true?",
+          "options": {
+            "A": "M, N, and P all belong to the same subnet",
+            "B": "Only M and N belong to the same subnet",
+            "C": "Only N and P belong to the same subnet",
+            "D": "M, N, and P belong to three different subnets"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Computer Networks",
+          "topic": "Subnetting"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "Suppose that in an IP-over-Ethernet network, a machine X wishes to find the MAC address of another machine Y in its subnet. Which one of the following techniques can be used for this?",
+          "options": {
+            "A": "X sends an ARP request packet to the local gateway’s IP address which then finds the MAC address of Y and sends to X",
+            "B": "X sends an ARP request packet to the local gateway’s MAC address which then finds the MAC address of Y and sends to X",
+            "C": "X sends an ARP request packet with broadcast MAC address in its local subnet",
+            "D": "X sends an ARP request packet with broadcast IP address in its local subnet"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Computer Networks",
+          "topic": "ARP"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider three 4-variable functions $f_1$, $f_2$, and $f_3$, which are expressed in sum-of-minterms as\n\n$f_1 = \\Sigma(0, 2, 5, 8, 14)$, $f_2 = \\Sigma(2, 3, 6, 8, 14, 15)$, $f_3 = \\Sigma(2, 7, 11, 14)$\n\nFor the following circuit with one AND gate and one XOR gate, the output function f can be expressed as:",
+          "image": "q30.png",
+          "options": {
+            "A": "$\\Sigma(7, 8, 11)$",
+            "B": "$\\Sigma(2, 7, 8, 11, 14)$",
+            "C": "$\\Sigma(2, 14)$",
+            "D": "$\\Sigma(0, 2, 3, 5, 6, 7, 8, 11, 14, 15)$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Logic",
+          "topic": "Combinational circuits"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following languages over $\\Sigma = \\{a,b\\}$ is NOT context-free?",
+          "options": {
+            "A": "$\\{ww^R | w \\in \\{a,b\\}^*\\}$",
+            "B": "$\\{wa^nb^nw^R | w \\in \\{a,b\\}^*, n \\ge 0\\}$",
+            "C": "$\\{wa^nw^Rb^n | w \\in \\{a,b\\}^*, n \\ge 0\\}$",
+            "D": "$\\{a^nb^i | i \\in \\{n,3n,5n\\}, n \\ge 0\\}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Computation",
+          "topic": "Context-free languages"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "Let the set of functional dependencies $F = \\{QR \\to S, R \\to P, S \\to Q\\}$ hold on a relation schema X = (PQRS). X is not in BCNF. Suppose X is decomposed into two schemas Y and Z, where Y = (PR) and Z = (QRS).\n\nConsider the two statements given below.\n\nI. Both Y and Z are in BCNF\nII. Decomposition of X into Y and Z is dependency preserving and lossless\n\nWhich of the above statements is/are correct?",
+          "options": {
+            "A": "Both I and II",
+            "B": "I only",
+            "C": "II only",
+            "D": "Neither I nor II"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Databases",
+          "topic": "Normalization"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "Assume that in a certain computer, the virtual addresses are 64 bits long and the physical addresses are 48 bits long. The memory is word addressible. The page size is 8 kB and the word size is 4 bytes. The Translation Look-aside Buffer (TLB) in the address translation path has 128 valid entries. At most how many distinct virtual addresses can be translated without any TLB miss?",
+          "options": {
+            "A": "$16 \\times 2^{10}$",
+            "B": "$256 \\times 2^{10}$",
+            "C": "$4 \\times 2^{20}$",
+            "D": "$8 \\times 2^{20}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Operating Systems",
+          "topic": "Virtual memory",
+          "note": "Printed \"addressible\" (addressable)."
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following sets:\n\nS1. Set of all recursively enumerable languages over the alphabet $\\{0,1\\}$\nS2. Set of all syntactically valid C programs\nS3. Set of all languages over the alphabet $\\{0,1\\}$\nS4. Set of all non-regular languages over the alphabet $\\{0,1\\}$\n\nWhich of the above sets are uncountable?",
+          "options": {
+            "A": "S1 and S2",
+            "B": "S3 and S4",
+            "C": "S2 and S3",
+            "D": "S1 and S4"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Computation",
+          "topic": "Countability"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the first order predicate formula $\\varphi$:\n\n$\\forall x\\,[(\\forall z\\ z|x \\Rightarrow ((z = x) \\lor (z = 1))) \\Rightarrow \\exists w\\ (w > x) \\land (\\forall z\\ z|w \\Rightarrow ((w = z) \\lor (z = 1)))]$\n\nHere ‘$a|b$’ denotes that ‘$a$ divides $b$’, where $a$ and $b$ are integers. Consider the following sets:\n\nS1. $\\{1,2,3,\\ldots,100\\}$\nS2. Set of all positive integers\nS3. Set of all integers\n\nWhich of the above sets satisfy $\\varphi$?",
+          "options": {
+            "A": "S1 and S2",
+            "B": "S1 and S3",
+            "C": "S2 and S3",
+            "D": "S1, S2 and S3"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Discrete Mathematics",
+          "topic": "First order logic"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following grammar and the semantic actions to support the inherited type declaration attributes. Let $X_1$, $X_2$, $X_3$, $X_4$, $X_5$, and $X_6$ be the placeholders for the non-terminals D, T, L or $L_1$ in the following table:\n\n$$\\begin{array}{|l|l|}\\hline \\text{Production rule} & \\text{Semantic action} \\\\ \\hline \\text{D} \\to \\text{T L} & X_1\\text{.type} = X_2\\text{.type} \\\\ \\hline \\text{T} \\to \\text{int} & \\text{T.type} = \\text{int} \\\\ \\hline \\text{T} \\to \\text{float} & \\text{T.type} = \\text{float} \\\\ \\hline \\text{L} \\to \\text{L}_1\\text{ , id} & X_3\\text{.type} = X_4\\text{.type} \\\\ & \\text{addType(id.entry, }X_5\\text{.type)} \\\\ \\hline \\text{L} \\to \\text{id} & \\text{addType(id.entry, }X_6\\text{.type)} \\\\ \\hline \\end{array}$$\n\nWhich one of the following are the appropriate choices for $X_1$, $X_2$, $X_3$ and $X_4$?",
+          "options": {
+            "A": "$X_1 = L, X_2 = T, X_3 = L_1, X_4 = L$",
+            "B": "$X_1 = T, X_2 = L, X_3 = L_1, X_4 = T$",
+            "C": "$X_1 = L, X_2 = L, X_3 = L_1, X_4 = T$",
+            "D": "$X_1 = T, X_2 = L, X_3 = T, X_4 = L_1$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Compiler Design",
+          "topic": "Syntax directed translation"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "There are $n$ unsorted arrays: $A_1, A_2, \\ldots, A_n$. Assume that $n$ is odd. Each of $A_1, A_2, \\ldots, A_n$ contains $n$ distinct elements. There are no common elements between any two arrays. The worst-case time complexity of computing the median of the medians of $A_1, A_2, \\ldots, A_n$ is",
+          "options": {
+            "A": "$O(n)$",
+            "B": "$O(n \\log n)$",
+            "C": "$O(n^2)$",
+            "D": "$\\Omega(n^2 \\log n)$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Algorithms",
+          "topic": "Selection algorithms"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $G$ be any connected, weighted, undirected graph.\n\nI. $G$ has a unique minimum spanning tree, if no two edges of $G$ have the same weight.\nII. $G$ has a unique minimum spanning tree, if, for every cut of $G$, there is a unique minimum-weight edge crossing the cut.\n\nWhich of the above two statements is/are TRUE?",
+          "options": {
+            "A": "I only",
+            "B": "II only",
+            "C": "Both I and II",
+            "D": "Neither I nor II"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Algorithms",
+          "topic": "Minimum spanning trees"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following snapshot of a system running $n$ concurrent processes. Process $i$ is holding $X_i$ instances of a resource R, $1 \\le i \\le n$. Assume that all instances of R are currently in use. Further, for all $i$, process $i$ can place a request for at most $Y_i$ additional instances of R while holding the $X_i$ instances it already has. Of the $n$ processes, there are exactly two processes $p$ and $q$ such that $Y_p = Y_q = 0$. Which one of the following conditions guarantees that no other process apart from $p$ and $q$ can complete execution?",
+          "options": {
+            "A": "$X_p + X_q < \\text{Min }\\{Y_k \\mid 1 \\le k \\le n, k \\ne p, k \\ne q\\}$",
+            "B": "$X_p + X_q < \\text{Max }\\{Y_k \\mid 1 \\le k \\le n, k \\ne p, k \\ne q\\}$",
+            "C": "$\\text{Min }(X_p, X_q) \\ge \\text{Min }\\{Y_k \\mid 1 \\le k \\le n, k \\ne p, k \\ne q\\}$",
+            "D": "$\\text{Min }(X_p, X_q) \\le \\text{Max }\\{Y_k \\mid 1 \\le k \\le n, k \\ne p, k \\ne q\\}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Operating Systems",
+          "topic": "Deadlock"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following statements:\n\nI. The smallest element in a max-heap is always at a leaf node\nII. The second largest element in a max-heap is always a child of the root node\nIII. A max-heap can be constructed from a binary search tree in $\\Theta(n)$ time\nIV. A binary search tree can be constructed from a max-heap in $\\Theta(n)$ time\n\nWhich of the above statements are TRUE?",
+          "options": {
+            "A": "I, II and III",
+            "B": "I, II and IV",
+            "C": "I, III and IV",
+            "D": "II, III and IV"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Programming and Data Structures",
+          "topic": "Heaps"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "Consider the following four processes with arrival times (in milliseconds) and their length of CPU bursts (in milliseconds) as shown below:\n\n$$\\begin{array}{|l|c|c|c|c|}\\hline \\text{Process} & \\text{P1} & \\text{P2} & \\text{P3} & \\text{P4} \\\\ \\hline \\text{Arrival time} & 0 & 1 & 3 & 4 \\\\ \\hline \\text{CPU burst time} & 3 & 1 & 3 & \\text{Z} \\\\ \\hline \\end{array}$$\n\nThese processes are run on a single processor using preemptive Shortest Remaining Time First scheduling algorithm. If the average waiting time of the processes is 1 millisecond, then the value of Z is ______.",
+          "answer": "2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Operating Systems",
+          "topic": "CPU scheduling"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "The index node (inode) of a Unix-like file system has 12 direct, one single-indirect and one double-indirect pointers. The disk block size is 4 kB, and the disk block address is 32-bits long. The maximum possible file size is (rounded off to 1 decimal place) ______ GB.",
+          "answer": "3.7,3.8",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Operating Systems",
+          "topic": "File systems",
+          "note": "The official key accepts two ranges: \"3.7 to 3.8 OR 4.0 to 4.1\". The first one is stored.",
+          "alsoAccepted": [
+            "4.0,4.1"
+          ]
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "Consider the augmented grammar given below:\n\n$S' \\to S$\n$S \\to \\langle L \\rangle \\mid \\text{id}$\n$L \\to L,S \\mid S$\n\nLet $I_0 = \\text{CLOSURE }(\\{[S' \\to \\bullet S]\\})$. The number of items in the set GOTO ($I_0$, $\\langle$ ) is: ______.",
+          "answer": "5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Compiler Design",
+          "topic": "LR parsing"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "Consider the following matrix:\n\n$$R = \\begin{bmatrix} 1 & 2 & 4 & 8 \\\\ 1 & 3 & 9 & 27 \\\\ 1 & 4 & 16 & 64 \\\\ 1 & 5 & 25 & 125 \\end{bmatrix}$$\n\nThe absolute value of the product of Eigen values of $R$ is ______.",
+          "answer": "12",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "A certain processor deploys a single-level cache. The cache block size is 8 words and the word size is 4 bytes. The memory system uses a 60-MHz clock. To service a cache miss, the memory controller first takes 1 cycle to accept the starting address of the block, it then takes 3 cycles to fetch all the eight words of the block, and finally transmits the words of the requested block at the rate of 1 word per cycle. The maximum bandwidth for the memory system when the program running on the processor issues a series of read operations is ______ $\\times 10^6$ bytes/sec.",
+          "answer": "160",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Memory bandwidth"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "Let $T$ be a full binary tree with 8 leaves. (A full binary tree has every level full.) Suppose two leaves $a$ and $b$ of $T$ are chosen uniformly and independently at random. The expected value of the distance between $a$ and $b$ in $T$ (i.e., the number of edges in the unique path between $a$ and $b$) is (rounded off to 2 decimal places) ______.",
+          "answer": "4.25",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Programming and Data Structures",
+          "topic": "Binary trees"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "Suppose $Y$ is distributed uniformly in the open interval $(1,6)$. The probability that the polynomial $3x^2 + 6xY + 3Y + 6$ has only real roots is (rounded off to 1 decimal place) ______.",
+          "answer": "0.8",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "Let $\\Sigma$ be the set of all bijections from $\\{1,\\ldots,5\\}$ to $\\{1,\\ldots,5\\}$, where $id$ denotes the identity function, i.e. $id(j) = j, \\forall j$. Let $\\circ$ denote composition on functions. For a string $x = x_1 x_2 \\cdots x_n \\in \\Sigma^n, n \\ge 0$, let $\\pi(x) = x_1 \\circ x_2 \\circ \\cdots \\circ x_n$.\n\nConsider the language $L = \\{x \\in \\Sigma^* | \\pi(x) = id\\}$. The minimum number of states in any DFA accepting $L$ is ______.",
+          "answer": "120",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Computation",
+          "topic": "Finite automata"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "Consider that 15 machines need to be connected in a LAN using 8-port Ethernet switches. Assume that these switches do not have any separate uplink ports. The minimum number of switches needed is ______.",
+          "answer": "3",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Networks",
+          "topic": "LAN switches"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "What is the minimum number of 2-input NOR gates required to implement a 4-variable function expressed in sum-of-minterms form as $f = \\Sigma(0, 2, 5, 7, 8, 10, 13, 15)$? Assume that all the inputs and their complements are available. Answer: ______.",
+          "answer": "3",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Digital Logic",
+          "topic": "Logic minimization"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "A relational database contains two tables Student and Performance as shown below:\n\nStudent\n\n$$\\begin{array}{|c|c|}\\hline \\text{Roll\\_no.} & \\text{Student\\_name} \\\\ \\hline 1 & \\text{Amit} \\\\ \\hline 2 & \\text{Priya} \\\\ \\hline 3 & \\text{Vinit} \\\\ \\hline 4 & \\text{Rohan} \\\\ \\hline 5 & \\text{Smita} \\\\ \\hline \\end{array}$$\n\nPerformance\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Roll\\_no.} & \\text{Subject\\_code} & \\text{Marks} \\\\ \\hline 1 & \\text{A} & 86 \\\\ \\hline 1 & \\text{B} & 95 \\\\ \\hline 1 & \\text{C} & 90 \\\\ \\hline 2 & \\text{A} & 89 \\\\ \\hline 2 & \\text{C} & 92 \\\\ \\hline 3 & \\text{C} & 80 \\\\ \\hline \\end{array}$$\n\nThe primary key of the Student table is Roll_no. For the Performance table, the columns Roll_no. and Subject_code together form the primary key. Consider the SQL query given below:\n```\nSELECT S.Student_name, sum(P.Marks)\nFROM Student S, Performance P\nWHERE P.Marks > 84\nGROUP BY S.Student_name;\n```\nThe number of rows returned by the above SQL query is ______.",
+          "answer": "5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Databases",
+          "topic": "SQL"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "Consider the following C program:\n```\n#include <stdio.h>\nint main(){\n    float sum = 0.0, j = 1.0, i = 2.0;\n    while (i/j > 0.0625){\n        j = j + j;\n        sum = sum + i/j;\n        printf(\"%f\\n\", sum);\n    }\n    return 0;\n}\n```\nThe number of times the variable sum will be printed, when the above program is executed, is ______.",
+          "answer": "5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Programming and Data Structures",
+          "topic": "Loops"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "Consider the following C program:\n```\n#include <stdio.h>\nint main()\n{\n    int a[] = {2, 4, 6, 8, 10};\n    int i, sum = 0, *b = a + 4;\n    for (i = 0; i < 5; i++)\n        sum = sum + (*b - i) - *(b - i);\n    printf (\"%d\\n\", sum);\n    return 0;\n}\n```\nThe output of the above C program is ______.",
+          "answer": "10",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Programming and Data Structures",
+          "topic": "Arrays and pointers"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "In an RSA cryptosystem, the value of the public modulus parameter $n$ is 3007. If it is also known that $\\varphi(n) = 2880$, where $\\varphi()$ denotes Euler’s Totient Function, then the prime factor of $n$ which is greater than 50 is ______.",
+          "answer": "97",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Networks",
+          "topic": "Cryptography"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "Consider the following relations P(X,Y,Z), Q(X,Y,T) and R(Y,V).\n\nP\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{X} & \\text{Y} & \\text{Z} \\\\ \\hline \\text{X1} & \\text{Y1} & \\text{Z1} \\\\ \\hline \\text{X1} & \\text{Y1} & \\text{Z2} \\\\ \\hline \\text{X2} & \\text{Y2} & \\text{Z2} \\\\ \\hline \\text{X2} & \\text{Y4} & \\text{Z4} \\\\ \\hline \\end{array}$$\n\nQ\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{X} & \\text{Y} & \\text{T} \\\\ \\hline \\text{X2} & \\text{Y1} & 2 \\\\ \\hline \\text{X1} & \\text{Y2} & 5 \\\\ \\hline \\text{X1} & \\text{Y1} & 6 \\\\ \\hline \\text{X3} & \\text{Y3} & 1 \\\\ \\hline \\end{array}$$\n\nR\n\n$$\\begin{array}{|c|c|}\\hline \\text{Y} & \\text{V} \\\\ \\hline \\text{Y1} & \\text{V1} \\\\ \\hline \\text{Y3} & \\text{V2} \\\\ \\hline \\text{Y2} & \\text{V3} \\\\ \\hline \\text{Y2} & \\text{V2} \\\\ \\hline \\end{array}$$\n\nHow many tuples will be returned by the following relational algebra query?\n\n$$\\Pi_{X}(\\sigma_{(P.Y=R.Y \\land R.V=\\text{V2})}(P \\times R)) - \\Pi_{X}(\\sigma_{(Q.Y=R.Y \\land Q.T>2)}(Q \\times R))$$\n\nAnswer: ______.",
+          "answer": "1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Databases",
+          "topic": "Relational algebra"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,958 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-me-2024",
+  "exam": "GATE",
+  "branch": "ME",
+  "year": 2024,
+  "set": null,
+  "title": "GATE 2024 Mechanical Engineering",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2026.iitg.ac.in",
+    "file": "2024_ME24S2.pdf",
+    "answerKey": "official"
+  },
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "If ‘→’ denotes increasing order of intensity, then the meaning of the words\n\n[smile → giggle → laugh] is analogous to [disapprove → ______ → chide].\n\nWhich one of the given options is appropriate to fill the blank?",
+          "options": {
+            "A": "reprove",
+            "B": "praise",
+            "C": "reprise",
+            "D": "grieve"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Verbal Analogy"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Find the odd one out in the set: {19, 37, 21, 17, 23, 29, 31, 11}",
+          "options": {
+            "A": "21",
+            "B": "29",
+            "C": "37",
+            "D": "23"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Odd One Out"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "In the following series, identify the number that needs to be changed to form the Fibonacci series.\n\n1, 1, 2, 3, 6, 8, 13, 21,…",
+          "options": {
+            "A": "8",
+            "B": "21",
+            "C": "6",
+            "D": "13"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Number Series"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "The real variables $x, y, z$, and the real constants $p, q, r$ satisfy\n\n$$\\frac{x}{pq - r^2} = \\frac{y}{qr - p^2} = \\frac{z}{rp - q^2}$$\n\nGiven that the denominators are non-zero, the value of $px + qy + rz$ is",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "$pqr$",
+            "D": "$p^2 + q^2 + r^2$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Algebra"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Take two long dice (rectangular parallelepiped), each having four rectangular faces labelled as 2, 3, 5, and 7. If thrown, the long dice cannot land on the square faces and has 1/4 probability of landing on any of the four rectangular faces. The label on the top face of the dice is the score of the throw.\n\nIf thrown together, what is the probability of getting the sum of the two long dice scores greater than 11?",
+          "options": {
+            "A": "3/8",
+            "B": "1/8",
+            "C": "1/16",
+            "D": "3/16"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "In the given text, the blanks are numbered (i)−(iv). Select the best match for all the blanks.\n\nProf. P ___(i)___ merely a man who narrated funny stories. ___(ii)___ in his blackest moments he was capable of self-deprecating humor.\n\nProf. Q ___(iii)___ a man who hardly narrated funny stories. ___(iv)___ in his blackest moments was he able to find humor.",
+          "options": {
+            "A": "(i) was (ii) Only (iii) wasn’t (iv) Even",
+            "B": "(i) wasn’t (ii) Even (iii) was (iv) Only",
+            "C": "(i) was (ii) Even (iii) wasn’t (iv) Only",
+            "D": "(i) wasn’t (ii) Only (iii) was (iv) Even"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "How many combinations of non-null sets A, B, C are possible from the subsets of {2, 3, 5} satisfying the conditions: (i) A is a subset of B, and (ii) B is a subset of C?",
+          "options": {
+            "A": "28",
+            "B": "27",
+            "C": "18",
+            "D": "19"
+          },
+          "answer": null,
+          "cancelled": true,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Sets",
+          "note": "Marks to all in the official key."
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "The bar chart gives the batting averages of VK and RS for 11 calendar years from 2012 to 2022. Considering that 2015 and 2019 are world cup years, which one of the following options is true?",
+          "image": "ga-q8.png",
+          "options": {
+            "A": "RS has a higher yearly batting average than that of VK in every world cup year.",
+            "B": "VK has a higher yearly batting average than that of RS in every world cup year.",
+            "C": "VK’s yearly batting average is consistently higher than that of RS between the two world cup years.",
+            "D": "RS’s yearly batting average is consistently higher than that of VK in the last three years."
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Data Interpretation"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "A planar rectangular paper has two V-shaped pieces attached as shown below.\n\nThis piece of paper is folded to make the following closed three-dimensional object.\n\nThe number of folds required to form the above object is",
+          "image": "ga-q9.png",
+          "options": {
+            "A": "9",
+            "B": "7",
+            "C": "11",
+            "D": "8"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Paper Folding",
+          "note": "The two printed figures are joined in one picture: the paper above, the folded object below. In the paper they stand after the first and after the second sentence."
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Four equilateral triangles are used to form a regular closed three-dimensional object by joining along the edges. The angle between any two faces is",
+          "options": {
+            "A": "30°",
+            "B": "60°",
+            "C": "45°",
+            "D": "90°"
+          },
+          "answer": null,
+          "cancelled": true,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Solid Geometry",
+          "note": "Marks to all in the official key."
+        }
+      ]
+    },
+    {
+      "title": "Mechanical Engineering",
+      "questions": [
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "In order to numerically solve the ordinary differential equation $\\frac{dy}{dt} = -y$ for $t > 0$, with an initial condition $y(0) = 1$, the following scheme is employed\n\n$$\\frac{y_{n+1} - y_n}{\\Delta t} = -\\frac{1}{2}(y_{n+1} + y_n).$$\n\nHere, $\\Delta t$ is the time step and $y_n = y(n\\Delta t)$ for $n = 0, 1, 2, \\ldots$. This numerical scheme will yield a solution with non-physical oscillations for $\\Delta t > h$. The value of $h$ is",
+          "options": {
+            "A": "$\\frac{1}{2}$",
+            "B": "1",
+            "C": "$\\frac{3}{2}$",
+            "D": "2"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Methods"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of the surface integral\n\n$$\\oiint_S z\\, dx\\, dy$$\n\nwhere $S$ is the external surface of the sphere $x^2 + y^2 + z^2 = R^2$ is",
+          "options": {
+            "A": "0",
+            "B": "$4\\pi R^3$",
+            "C": "$\\frac{4\\pi}{3}R^3$",
+            "D": "$\\pi R^3$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $f(z)$ be an analytic function, where $z = x + iy$. If the real part of $f(z)$ is $\\cosh x \\cos y$, and the imaginary part of $f(z)$ is zero for $y = 0$, then $f(z)$ is",
+          "options": {
+            "A": "$\\cosh x \\exp(-iy)$",
+            "B": "$\\cosh z \\exp z$",
+            "C": "$\\cosh z \\cos y$",
+            "D": "$\\cosh z$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Analysis"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the system of linear equations\n\n$$x + 2y + z = 5$$\n\n$$2x + ay + 4z = 12$$\n\n$$2x + 4y + 6z = b$$\n\nThe values of $a$ and $b$ such that there exists a non-trivial null space and the system admits infinite solutions are",
+          "options": {
+            "A": "$a = 8, b = 14$",
+            "B": "$a = 4, b = 12$",
+            "C": "$a = 8, b = 12$",
+            "D": "$a = 4, b = 14$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Linear Algebra"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $f(.)$ be a twice differentiable function from $\\mathbb{R}^2 \\to \\mathbb{R}$. If $\\boldsymbol{p}, \\boldsymbol{x_0} \\in \\mathbb{R}^2$ where $\\|\\boldsymbol{p}\\|$ is sufficiently small (here $\\|.\\|$ is the Euclidean norm or distance function), then $f(\\boldsymbol{x_0} + \\boldsymbol{p}) = f(\\boldsymbol{x_0}) + \\nabla f(\\mathbf{x_0})^\\text{T}\\boldsymbol{p} + \\frac{1}{2}\\boldsymbol{p}^T\\nabla^2 f(\\boldsymbol{\\psi})\\boldsymbol{p}$ where $\\boldsymbol{\\psi} \\in \\mathbb{R}^2$ is a point on the line segment joining $\\boldsymbol{x_0}$ and $\\boldsymbol{x_0} + \\boldsymbol{p}$. If $\\boldsymbol{x_0}$ is a strict local minimum of $f(\\boldsymbol{x})$, then which one of the following statements is TRUE?",
+          "options": {
+            "A": "$\\nabla f(\\mathbf{x_0})^\\text{T}\\boldsymbol{p} > 0$ and $\\boldsymbol{p}^T\\nabla^2 f(\\boldsymbol{\\psi})\\boldsymbol{p} = 0$",
+            "B": "$\\nabla f(\\mathbf{x_0})^\\text{T}\\boldsymbol{p} = 0$ and $\\boldsymbol{p}^T\\nabla^2 f(\\boldsymbol{\\psi})\\boldsymbol{p} > 0$",
+            "C": "$\\nabla f(\\mathbf{x_0})^\\text{T}\\boldsymbol{p} = 0$ and $\\boldsymbol{p}^T\\nabla^2 f(\\boldsymbol{\\psi})\\boldsymbol{p} = 0$",
+            "D": "$\\nabla f(\\mathbf{x_0})^\\text{T}\\boldsymbol{p} = 0$ and $\\boldsymbol{p}^T\\nabla^2 f(\\boldsymbol{\\psi})\\boldsymbol{p} < 0$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "The velocity field of a two-dimensional, incompressible flow is given by\n\n$$\\vec{V} = 2 \\sinh x\\, \\hat{\\imath} + v(x, y)\\, \\hat{\\jmath}$$\n\nwhere $\\hat{\\imath}$ and $\\hat{\\jmath}$ denote the unit vectors in $x$ and $y$ directions, respectively. If $v(x, 0) = \\cosh x$, then $v(0, -1)$ is",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Continuity Equation"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "A plane, solid slab of thickness $L$, shown in the figure, has thermal conductivity $k$ that varies with the spatial coordinate $x$ as $k = A + Bx$, where $A$ and $B$ are positive constants ($A > 0, B > 0$). The slab walls are maintained at fixed temperatures of $T(x = 0) = 0$ and $T(x = L) = T_0 > 0$. The slab has no internal heat sources. Considering one-dimensional heat transfer, which one of the following plots qualitatively depicts the steady-state temperature distribution within the slab?",
+          "image": "q17.png",
+          "optionImages": {
+            "A": "q17-a.png",
+            "B": "q17-b.png",
+            "C": "q17-c.png",
+            "D": "q17-d.png"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Heat Transfer",
+          "topic": "Conduction"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider incompressible laminar flow over a flat plate with freestream velocity of $u_\\infty$. The Nusselt number corresponding to this flow velocity is $Nu_1$. If the freestream velocity is doubled, the Nusselt number changes to $Nu_2$. Choose the correct option for $Nu_2/Nu_1$.",
+          "options": {
+            "A": "$\\sqrt{2}$",
+            "B": "2",
+            "C": "1.26",
+            "D": "1"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Heat Transfer",
+          "topic": "External Convection"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a hydrodynamically fully developed laminar flow through a circular pipe with the flow along the axis (i.e., $z$ direction). In the following statements, $T$ is the temperature of the fluid, $T_w$ is the wall temperature and $T_m$ is the bulk mean temperature of the fluid. Which one of the following statements is TRUE?",
+          "options": {
+            "A": "For a thermally fully developed flow, $\\frac{\\partial T}{\\partial z} = 0$, always.",
+            "B": "For constant wall temperature of the duct, $\\frac{dT_m}{dz}$ = constant.",
+            "C": "Nusselt number varies linearly along the $z$ direction for a thermally fully developed flow.",
+            "D": "For constant wall temperature ($T_w > T_m$) of the duct, $\\frac{dT_m}{dz}$ increases exponentially with distance along $z$ direction."
+          },
+          "answer": null,
+          "cancelled": true,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Heat Transfer",
+          "topic": "Internal Convection",
+          "note": "Marks to all in the official key."
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "A furnace can supply heat steadily at 1200 K at a rate of 24000 kJ/min. The maximum amount of power (in kW) that can be produced by using the heat supplied by this furnace in an environment at 300 K is",
+          "options": {
+            "A": "300",
+            "B": "150",
+            "C": "18000",
+            "D": "0"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Second Law of Thermodynamics"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following statements regarding a Rankine cycle is FALSE?",
+          "options": {
+            "A": "Superheating the steam in the boiler increases the cycle efficiency.",
+            "B": "The pressure at the turbine outlet depends on the condenser temperature.",
+            "C": "Cycle efficiency increases as condenser pressure decreases.",
+            "D": "Cycle efficiency increases as boiler pressure decreases."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Rankine Cycle"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "For a ball bearing, the fatigue life in millions of revolutions is given by $L = \\left(\\frac{C}{P}\\right)^n$, where $P$ is the constant applied load and $C$ is the basic dynamic load rating. Which one of the following statements is TRUE?",
+          "options": {
+            "A": "$n = 3$, assuming that the inner racing is fixed and outer racing is revolving",
+            "B": "$n = 1/3$, assuming that the inner racing is fixed and outer racing is revolving",
+            "C": "$n = 3$, assuming that the outer racing is fixed and inner racing is revolving",
+            "D": "$n = 1/3$, assuming that the outer racing is fixed and inner racing is revolving"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Machine Design",
+          "topic": "Rolling Contact Bearings"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "The change in kinetic energy $\\Delta E$ of an engine is 300 J, and minimum and maximum shaft speeds are $\\omega_{min} = 220$ rad/s and $\\omega_{max} = 280$ rad/s, respectively. Assume that the torque-time function is purely harmonic. To achieve a coefficient of fluctuation of 0.05, the moment of inertia (in $\\text{kg.m}^2$) of the flywheel to be mounted on the engine shaft is",
+          "options": {
+            "A": "0.113",
+            "B": "0.096",
+            "C": "0.071",
+            "D": "0.053"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Flywheel"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "A ram in the form of a rectangular body of size $l = 9$ m and $b = 2$ m is suspended by two parallel ropes of lengths 7 m. Assume the center-of-mass of the body is at its geometric center and $g = 9.81$ $\\text{m/s}^2$. For striking the object P with a horizontal velocity of 5 m/s, what is the angle $\\theta$ with the vertical from which the ram should be released from rest?",
+          "image": "q24.png",
+          "options": {
+            "A": "67.1°",
+            "B": "40.2°",
+            "C": "35.1°",
+            "D": "79.5°"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mechanics",
+          "topic": "Work and Energy"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "A linear spring-mass-dashpot system with a mass of 2 kg is set in motion with viscous damping. If the natural frequency is 15 Hz, and the amplitudes of two successive cycles measured are 7.75 mm and 7.20 mm, the coefficient of viscous damping (in N.s/m) is",
+          "options": {
+            "A": "4.41",
+            "B": "7.51",
+            "C": "2.52",
+            "D": "6.11"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Damped Vibrations"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following failure theories is the most conservative design approach against fatigue failure?",
+          "options": {
+            "A": "Soderberg line",
+            "B": "Modified Goodman line",
+            "C": "Gerber line",
+            "D": "Yield line"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Machine Design",
+          "topic": "Fatigue"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "A rigid massless tetrahedron is placed such that vertex O is at the origin and the other three vertices A, B, and C lie on the coordinate axes as shown in the figure. The body is acted on by three point loads, of which one is acting at A along $x$-axis and another at point B along $y$-axis. For the body to be in equilibrium, the third point load acting at point O must be",
+          "image": "q27.png",
+          "options": {
+            "A": "along $z$-axis",
+            "B": "in $x - y$ plane but not along $x$ or $y$ axis",
+            "C": "in $y - z$ plane but not along $y$ or $z$ axis",
+            "D": "in $z - x$ plane but not along $z$ or $x$ axis"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mechanics",
+          "topic": "Equilibrium of Rigid Bodies"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "The phases present in pearlite are",
+          "options": {
+            "A": "austenite and ferrite",
+            "B": "cementite and austenite",
+            "C": "ferrite and cementite",
+            "D": "martensite and ferrite"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Phase Diagrams"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "The “Earing” phenomenon in metal forming is associated with",
+          "options": {
+            "A": "deep drawing",
+            "B": "rolling",
+            "C": "extrusion",
+            "D": "forging"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Sheet Metal Forming"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "The grinding wheel used to provide the best surface finish is",
+          "options": {
+            "A": "A36L5V",
+            "B": "A54L5V",
+            "C": "A60L5V",
+            "D": "A80L5V"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Grinding"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "The allowance provided to a pattern for easy withdrawal from a sand mold is",
+          "options": {
+            "A": "finishing allowance",
+            "B": "shrinkage allowance",
+            "C": "distortion allowance",
+            "D": "shake allowance"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "The most suitable electrode material used for joining low alloy steels using Gas Metal Arc Welding (GMAW) process is",
+          "options": {
+            "A": "copper",
+            "B": "cadmium",
+            "C": "low alloy steel",
+            "D": "tungsten"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Joining Processes"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "The preparatory functions in Computer Numerical Controlled (CNC) machine programing are denoted by the alphabet",
+          "options": {
+            "A": "G",
+            "B": "M",
+            "C": "P",
+            "D": "O"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "CNC Machines",
+          "note": "\"programing\" as printed."
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "A set of jobs $U, V, W, X, Y, Z$ arrive at time $t = 0$ to a production line consisting of two workstations in series. Each job must be processed by both workstations in sequence (i.e., the first followed by the second). The process times (in minutes) for each job on each workstation in the production line are given below.\n\n$$\\begin{array}{|l|c|c|c|c|c|c|}\\hline \\text{Job} & U & V & W & X & Y & Z \\\\ \\hline \\text{Workstation 1} & 5 & 7 & 3 & 4 & 6 & 8 \\\\ \\hline \\text{Workstation 2} & 4 & 6 & 6 & 8 & 5 & 7 \\\\ \\hline \\end{array}$$\n\nThe sequence in which the jobs must be processed by the production line if the total makespan of production is to be minimized is",
+          "options": {
+            "A": "W-X-Z-V-Y-U",
+            "B": "W-X-V-Z-Y-U",
+            "C": "W-U-Z-V-Y-X",
+            "D": "U-Y-V-Z-X-W"
+          },
+          "answer": null,
+          "cancelled": true,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Industrial Engineering",
+          "topic": "Sequencing",
+          "note": "Marks to all in the official key."
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "A queueing system has one single server workstation that admits an infinitely long queue. The rate of arrival of jobs to the queueing system follows the Poisson distribution with a mean of 5 jobs/hour. The service time of the server is exponentially distributed with a mean of 6 minutes. In steady state operation of the queueing system, the probability that the server is not busy at any point in time is",
+          "options": {
+            "A": "0.20",
+            "B": "0.17",
+            "C": "0.50",
+            "D": "0.83"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Industrial Engineering",
+          "topic": "Queueing Theory"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "The matrix $\\begin{bmatrix} 1 & a \\\\ 8 & 3 \\end{bmatrix}$ (where $a > 0$) has a negative eigenvalue if $a$ is greater than",
+          "options": {
+            "A": "$\\frac{3}{8}$",
+            "B": "$\\frac{1}{8}$",
+            "C": "$\\frac{1}{4}$",
+            "D": "$\\frac{1}{5}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "In the pipe network shown in the figure, all pipes have the same cross-section and can be assumed to have the same friction factor. The pipes connecting points $W$, $N$, and $S$ with point $J$ have an equal length $L$. The pipe connecting points $J$ and $E$ has a length $10L$. The pressures at the ends $N$, $E$, and $S$ are equal. The flow rate in the pipe connecting $W$ and $J$ is $Q$. Assume that the fluid flow is steady, incompressible, and the pressure losses at the pipe entrance and junction are negligible. Consider the following statements:\n\nI: The flow rate in pipe connecting $J$ and $E$ is $Q/21$.\nII: The pressure difference between $J$ and $N$ is equal to the pressure difference between $J$ and $E$.\n\nWhich one of the following options is CORRECT?",
+          "image": "q37.png",
+          "options": {
+            "A": "I is True and II is False",
+            "B": "I is False and II is True",
+            "C": "Both I and II are True",
+            "D": "Both I and II are False"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Fluid Mechanics",
+          "topic": "Pipe Flow"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "A company orders gears in conditions identical to those considered in the economic order quantity (EOQ) model in inventory control. The annual demand is 8000 gears, the cost per order is 300 rupees, and the holding cost is 12 rupees per month per gear. The company uses an order size that is 25% more than the optimal order quantity determined by the EOQ model. The percentage change in the total cost of ordering and holding inventory from that associated with the optimal order quantity is",
+          "options": {
+            "A": "2.5",
+            "B": "5",
+            "C": "0",
+            "D": "12.5"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Industrial Engineering",
+          "topic": "Economic Order Quantity"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "At the current basic feasible solution (bfs) $\\boldsymbol{v_0}$ ($\\boldsymbol{v_0} \\in \\mathbb{R}^5$), the simplex method yields the following form of a linear programming problem in standard form.\n\n$$\\begin{array}{ll} \\text{minimize} & z = -x_1 - 2x_2 \\\\ \\text{s.t.} & x_3 = 2 + 2x_1 - x_2 \\\\ & x_4 = 7 + x_1 - 2x_2 \\\\ & x_5 = 3 - x_1 \\\\ & x_1, x_2, x_3, x_4, x_5 \\ge 0 \\end{array}$$\n\nHere the objective function is written as a function of the non-basic variables. If the simplex method moves to the adjacent bfs $\\boldsymbol{v_1}$ ($\\boldsymbol{v_1} \\in \\mathbb{R}^5$) that best improves the objective function, which of the following represents the objective function at $\\boldsymbol{v_1}$, assuming that the objective function is written in the same manner as above?",
+          "options": {
+            "A": "$z = -4 - 5x_1 + 2x_3$",
+            "B": "$z = -3 + x_5 - 2x_2$",
+            "C": "$z = -4 - 5x_1 + 2x_4$",
+            "D": "$z = -6 - 5x_1 + 2x_3$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Industrial Engineering",
+          "topic": "Simplex Method"
+        },
+        {
+          "number": 40,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Steady, compressible flow of air takes place through an adiabatic converging-diverging nozzle, as shown in the figure. For a particular value of pressure difference across the nozzle, a stationary normal shock wave forms in the diverging section of the nozzle. If $E$ and $F$ denote the flow conditions just upstream and downstream of the normal shock, respectively, which of the following statement(s) is/are TRUE?",
+          "image": "q40.png",
+          "options": {
+            "A": "Static pressure at $E$ is lower than the static pressure at $F$",
+            "B": "Density at $E$ is lower than the density at $F$",
+            "C": "Mach number at $E$ is lower than the Mach number at $F$",
+            "D": "Specific entropy at $E$ is lower than the specific entropy at $F$"
+          },
+          "answer": "A,B,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Compressible Flow"
+        },
+        {
+          "number": 41,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Which of the following beam(s) is/are statically indeterminate?",
+          "optionImages": {
+            "A": "q41-a.png",
+            "B": "q41-b.png",
+            "C": "q41-c.png",
+            "D": "q41-d.png"
+          },
+          "answer": "C,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Statically Indeterminate Beams"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "If the value of the double integral\n\n$$\\int_{x=3}^{4} \\int_{y=1}^{2} \\frac{dy\\,dx}{(x + y)^2}$$\n\nis $\\log_\\text{e}(a/24)$, then $a$ is ______ (answer in integer).",
+          "answer": "25",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Multiple Integrals"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "If $x(t)$ satisfies the differential equation\n\n$$t\\frac{dx}{dt} + (t - x) = 0$$\n\nsubject to the condition $x(1) = 0$, then the value of $x(2)$ is ______ (rounded off to 2 decimal places).",
+          "answer": "-1.40,-1.38",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "Let $X$ be a continuous random variable defined on $[0,1]$ such that its probability density function $f(x) = 1$ for $0 \\le x \\le 1$ and 0 otherwise. Let $Y = \\log_\\text{e}(X + 1)$. Then the expected value of $Y$ is ______. (rounded off to 2 decimal places)",
+          "answer": "0.38,0.39",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Random Variables"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "Consider an air-standard Brayton cycle with adiabatic compressor and turbine, and a regenerator, as shown in the figure. Air enters the compressor at 100 kPa and 300 K and exits the compressor at 600 kPa and 550 K. The air exits the combustion chamber at 1250 K and exits the adiabatic turbine at 100 kPa and 800 K. The exhaust air from the turbine is used to preheat the air in the regenerator. The exhaust air exits the regenerator (state 6) at 600 K. There is no pressure drop across the regenerator and the combustion chamber. Also, there is no heat loss from the regenerator to the surroundings. The ratio of specific heats at constant pressure and volume is $c_p/c_v = 1.4$. The thermal efficiency of the cycle is ______ % (answer in integer).",
+          "image": "q45.png",
+          "answer": "40",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Brayton Cycle"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "A piston-cylinder arrangement shown in the figure has a stop located 2 m above the base. The cylinder initially contains air at 140 kPa and 350 °C and the piston is resting in equilibrium at a position which is 1 m above the stops. The system is now cooled to the ambient temperature of 25 °C. Consider air to be an ideal gas with a value of gas constant $R$ = 0.287 kJ/(kg.K).\n\nThe absolute value of specific work done during the process is ______ kJ/kg (rounded off to 1 decimal place)",
+          "image": "q46.png",
+          "answer": "58.0,61.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Work and Heat"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "A heat pump (H.P.) is driven by the work output of a heat engine (H.E.) as shown in the figure. The heat engine extracts 150 kJ of heat from the source at 1000 K. The heat pump absorbs heat from the ambient at 280 K and delivers heat to the room which is maintained at 300 K. Considering the combined system to be ideal, the total amount of heat delivered to the room together by the heat engine and heat pump is ______ kJ (answer in integer).",
+          "image": "q47.png",
+          "answer": "1620",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Heat Engines and Heat Pumps"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "Consider a slab of 20 mm thickness. There is a uniform heat generation of $\\dot{q} = 100 \\text{ MW/m}^3$ inside the slab. The left and right faces of the slab are maintained at 150 °C and 110 °C, respectively. The plate has a constant thermal conductivity of 200 W/(m.K). Considering a 1-D steady state heat conduction, the location of the maximum temperature from the left face will be at ______ mm (answer in integer).",
+          "image": "q48.png",
+          "answer": "6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Conduction with Heat Generation"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "A condenser is used as a heat exchanger in a large steam power plant in which steam is condensed to liquid water. The condenser is a shell and tube heat exchanger which consists of 1 shell and 20,000 tubes. Water flows through each of the tubes at a rate of 1 kg/s with an inlet temperature of 30 °C. The steam in the condenser shell condenses at the rate of 430 kg/s at a temperature of 50 °C. If the heat of vaporization is 2.326 MJ/kg and specific heat of water is 4 kJ/(kg.K), the effectiveness of the heat exchanger is ______ (rounded off to 3 decimal places).",
+          "answer": "0.590,0.633",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Heat Exchangers"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "Consider a hemispherical furnace of diameter $D = 6$ m with a flat base. The dome of the furnace has an emissivity of 0.7 and the flat base is a blackbody. The base and the dome are maintained at uniform temperature of 300 K and 1200 K, respectively. Under steady state conditions, the rate of radiation heat transfer from the dome to the base is ______ kW (rounded off to the nearest integer).\n\nUse Stefan-Boltzmann constant = $5.67 \\times 10^{-8}$ $\\text{W/(m}^2\\text{ K}^4)$",
+          "image": "q50.png",
+          "answer": "2720,2740",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Radiation"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "A liquid fills a horizontal capillary tube whose one end is dipped in a large pool of the liquid. Experiments show that the distance $L$ travelled by the liquid meniscus inside the capillary in time $t$ is given by\n\n$$L = k\\gamma^a R^b \\mu^c \\sqrt{t},$$\n\nwhere $\\gamma$ is the surface tension, $R$ is the inner radius of the capillary, and $\\mu$ is the dynamic viscosity of the liquid. If $k$ is a dimensionless constant, then the exponent $a$ is ______ (rounded off to 1 decimal place).",
+          "answer": "0.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Dimensional Analysis"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "The Levai type-A train illustrated in the figure has gears with module $m$ = 8 mm/tooth. Gears 2 and 3 have 19 and 24 teeth respectively. Gear 2 is fixed and internal gear 4 rotates at 20 rev/min counter-clockwise. The magnitude of angular velocity of the arm is ______ rev/min. (rounded off to 2 decimal places)",
+          "image": "q52.png",
+          "answer": "15.00,16.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Gear Trains"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "A horizontal beam of length 1200 mm is pinned at the left end and is resting on a roller at the other end as shown in the figure. A linearly varying distributed load is applied on the beam. The magnitude of maximum bending moment acting on the beam is ______ N.m. (round off to 1 decimal place)",
+          "image": "q53.png",
+          "answer": "9.0,9.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Bending Moment Diagrams"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "At the instant when OP is vertical and AP is horizontal, the link OD is rotating counter clockwise at a constant rate $\\omega = 7$ rad/s. Pin P on link OD slides in the slot BC of link ABC which is hinged at A, and causes a clockwise rotation of the link ABC. The magnitude of angular velocity of link ABC for this instant is ______ rad/s (rounded off to 2 decimal places).",
+          "image": "q54.png",
+          "answer": "11.30,12.70",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Velocity Analysis"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "A vibratory system consists of mass $m$, a vertical spring of stiffness $2k$ and a horizontal spring of stiffness $k$. The end A of the horizontal spring is given a horizontal motion $x_A = a \\sin \\omega t$. The other end of the spring is connected to an inextensible rope that passes over two massless pulleys as shown. Assume $m = 10$ kg, $k = 1.5$ kN/m, and neglect friction. The magnitude of critical driving frequency for which the oscillations of mass $m$ tend to become excessively large is ______ rad/s (answer in integer).",
+          "image": "q55.png",
+          "answer": "29,31",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Forced Vibrations"
+        },
+        {
+          "number": 56,
+          "type": "NUMERIC",
+          "text": "A solid massless cylindrical member of 50 mm diameter is rigidly attached at one end, and is subjected to an axial force $P = 100$ kN and a torque $T = 600$ N.m at the other end as shown. Assume that the axis of the cylinder is normal to the support. Considering distortion energy theory with allowable yield stress as 300 MPa, the factor of safety in the design is ______ (rounded off to 1 decimal place).",
+          "image": "q56.png",
+          "answer": "4.3,4.7",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Theories of Failure"
+        },
+        {
+          "number": 57,
+          "type": "NUMERIC",
+          "text": "The figure shows a thin cylindrical pressure vessel constructed by welding plates together along a line that makes an angle $\\alpha = 60°$ with the horizontal. The closed vessel has a wall thickness of 10 mm and diameter of 2 m. When subjected to an internal pressure of 200 kPa, the magnitude of the normal stress acting on the weld is ______ MPa (rounded off to 1 decimal place).",
+          "image": "q57.png",
+          "answer": "12.3,12.7",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Thin Cylinders"
+        },
+        {
+          "number": 58,
+          "type": "NUMERIC",
+          "text": "A three-hinge arch ABC in the form of a semi-circle is shown in the figure. The arch is in static equilibrium under vertical loads of $P = 100$ kN and $Q = 50$ kN. Neglect friction at all the hinges. The magnitude of the horizontal reaction at B is ______ kN (rounded off to 1 decimal place).",
+          "image": "q58.png",
+          "answer": "37.0,38.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Three-Hinged Arch"
+        },
+        {
+          "number": 59,
+          "type": "NUMERIC",
+          "text": "A band brake shown in the figure has a coefficient of friction of 0.3. The band can take a maximum force of 1.5 kN. The maximum braking force ($F$) that can be safely applied is ______ N (rounded off to the nearest integer).",
+          "image": "q59.png",
+          "answer": "115,119",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Brakes"
+        },
+        {
+          "number": 60,
+          "type": "NUMERIC",
+          "text": "A cutting tool provides a tool life of 60 minutes while machining with the cutting speed of 60 m/min. When the same tool is used for machining the same material, it provides a tool life of 10 minutes for a cutting speed of 100 m/min. If the cutting speed is changed to 80 m/min for the same tool and work material combination, the tool life computed using Taylor’s tool life model is ______ minutes (rounded off to 2 decimal places).",
+          "answer": "21.00,22.50",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Tool Life"
+        },
+        {
+          "number": 61,
+          "type": "NUMERIC",
+          "text": "Aluminium is casted in a cube-shaped mold having dimensions as 20 mm × 20 mm × 20 mm. Another mold of the same mold material is used to cast a sphere of aluminium having a diameter of 20 mm. The pouring temperature for both cases is the same. The ratio of the solidification times of the cube-shaped mold to the spherical mold is ______ (answer in integer).",
+          "answer": "1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting"
+        },
+        {
+          "number": 62,
+          "type": "NUMERIC",
+          "text": "A blanking operation is performed on C20 steel sheet to obtain a circular disc having a diameter of 20 mm and a thickness of 2 mm. An allowance of 0.04 is provided. The punch size used for the operation is ______ mm (rounded off to 2 decimal places).",
+          "answer": "19.84,19.92",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Sheet Metal Forming"
+        },
+        {
+          "number": 63,
+          "type": "NUMERIC",
+          "text": "In an arc welding process, the voltage and current are 30 V and 200 A, respectively. The cross-sectional area of the joint is 20 $\\text{mm}^2$ and the welding speed is 5 mm/s. The heat required to melt the material is 20 J/s. The percentage of heat lost to the surrounding during the welding process is ______ (rounded off to 2 decimal places).",
+          "answer": null,
+          "cancelled": true,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Joining Processes",
+          "note": "Marks to all in the official key."
+        },
+        {
+          "number": 64,
+          "type": "NUMERIC",
+          "text": "A flat surface of a C60 steel having dimensions of 100 mm (length) × 200 mm (width) is produced by a HSS slab mill cutter. The 8-toothed cutter has 100 mm diameter and 200 mm width. The feed per tooth is 0.1 mm, cutting velocity is 20 m/min and depth of cut is 2 mm. The machining time required to remove the entire stock is ______ minutes (rounded off to 2 decimal places).",
+          "answer": "2.20,2.65",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Machining Time"
+        },
+        {
+          "number": 65,
+          "type": "NUMERIC",
+          "text": "In a supplier-retailer supply chain, the demand of each retailer, the capacity of each supplier, and the unit cost in rupees of material supply from each supplier to each retailer are tabulated below. The supply chain manager wishes to minimize the total cost of transportation across the supply chain.\n\n$$\\begin{array}{|l|c|c|c|c|c|}\\hline & \\text{Retailer I} & \\text{Retailer II} & \\text{Retailer III} & \\text{Retailer IV} & \\text{Capacity} \\\\ \\hline \\text{Supplier A} & 11 & 16 & 19 & 13 & 300 \\\\ \\hline \\text{Supplier B} & 5 & 10 & 7 & 8 & 300 \\\\ \\hline \\text{Supplier C} & 12 & 14 & 17 & 11 & 300 \\\\ \\hline \\text{Supplier D} & 8 & 15 & 11 & 9 & 300 \\\\ \\hline \\text{Demand} & 300 & 300 & 300 & 300 & \\\\ \\hline \\end{array}$$\n\nThe optimal cost of satisfying the total demand from all retailers is ______ rupees (answer in integer).",
+          "answer": "12300",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "Transportation Problem"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,953 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ee-2017-set-2",
+  "exam": "GATE",
+  "branch": "EE",
+  "year": 2017,
+  "set": 2,
+  "title": "GATE 2017 Electrical Engineering, Set 2",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "EE2-2017.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "Electrical Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "An urn contains 5 red balls and 5 black balls. In the first draw, one ball is picked at random and discarded without noticing its colour. The probability to get a red ball in the second draw is",
+          "options": {
+            "A": "$\\frac{1}{2}$",
+            "B": "$\\frac{4}{9}$",
+            "C": "$\\frac{5}{9}$",
+            "D": "$\\frac{6}{9}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a solid sphere of radius 5 cm made of a perfect electric conductor. If one million electrons are added to this sphere, these electrons will be distributed",
+          "options": {
+            "A": "uniformly over the entire volume of the sphere",
+            "B": "uniformly over the outer surface of the sphere",
+            "C": "concentrated around the centre of the sphere",
+            "D": "along a straight line passing through the centre of the sphere"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetic Fields",
+          "topic": "Electrostatics"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "The figures show diagramatic representations of vector fields $\\vec{X}$, $\\vec{Y}$, and $\\vec{Z}$, respectively. Which one of the following choices is true?",
+          "image": "q3.png",
+          "options": {
+            "A": "$\\nabla . \\vec{X} = 0$, $\\nabla \\times \\vec{Y} \\ne 0$, $\\nabla \\times \\vec{Z} = 0$",
+            "B": "$\\nabla . \\vec{X} \\ne 0$, $\\nabla \\times \\vec{Y} = 0$, $\\nabla \\times \\vec{Z} \\ne 0$",
+            "C": "$\\nabla . \\vec{X} \\ne 0$, $\\nabla \\times \\vec{Y} \\ne 0$, $\\nabla \\times \\vec{Z} \\ne 0$",
+            "D": "$\\nabla . \\vec{X} = 0$, $\\nabla \\times \\vec{Y} = 0$, $\\nabla \\times \\vec{Z} = 0$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetic Fields",
+          "topic": "Divergence and Curl",
+          "note": "\"diagramatic\" is spelled so on the page."
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "The pole-zero plots of three discrete-time systems P, Q and R on the $z$-plane are shown below.\n\nWhich one of the following is TRUE about the frequency selectivity of these systems?",
+          "image": "q4.png",
+          "options": {
+            "A": "All three are high-pass filters.",
+            "B": "All three are band-pass filters.",
+            "C": "All three are low-pass filters.",
+            "D": "P is a low-pass filter, Q is a band-pass filter and R is a high-pass filter."
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Signals and Systems",
+          "topic": "Pole-Zero Plots"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "If a synchronous motor is running at a leading power factor, its excitation induced voltage ($\\text{E}_\\text{f}$) is",
+          "options": {
+            "A": "equal to terminal voltage $\\text{V}_\\text{t}$",
+            "B": "higher than the terminal voltage $\\text{V}_\\text{t}$",
+            "C": "less than terminal voltage $\\text{V}_\\text{t}$",
+            "D": "dependent upon supply voltage $\\text{V}_\\text{t}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical Machines",
+          "topic": "Synchronous Motor"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "When a unit ramp input is applied to the unity feedback system having closed loop transfer function $\\frac{C(s)}{R(s)} = \\frac{Ks + b}{s^2 + as + b}$, $(a > 0, b > 0, K > 0)$, the steady state error will be",
+          "options": {
+            "A": "0",
+            "B": "$\\frac{a}{b}$",
+            "C": "$\\frac{a + K}{b}$",
+            "D": "$\\frac{a - K}{b}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Steady-State Error"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "The transfer function $C(s)$ of a compensator is given below.\n\n$$C(s) = \\frac{\\left(1 + \\frac{s}{0.1}\\right)\\left(1 + \\frac{s}{100}\\right)}{(1 + s)\\left(1 + \\frac{s}{10}\\right)}$$\n\nThe frequency range in which the phase (lead) introduced by the compensator reaches the maximum is",
+          "options": {
+            "A": "$0.1 < \\omega < 1$",
+            "B": "$1 < \\omega < 10$",
+            "C": "$10 < \\omega < 100$",
+            "D": "$\\omega > 100$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Compensators"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Two resistors with nominal resistance values $R_1$ and $R_2$ have additive uncertainties $\\Delta R_1$ and $\\Delta R_2$, respectively. When these resistances are connected in parallel, the standard deviation of the error in the equivalent resistance $R$ is",
+          "options": {
+            "A": "$\\pm\\sqrt{\\left\\{ \\frac{\\partial R}{\\partial R_1} \\Delta R_1 \\right\\}^2 + \\left\\{ \\frac{\\partial R}{\\partial R_2} \\Delta R_2 \\right\\}^2}$",
+            "B": "$\\pm\\sqrt{\\left\\{ \\frac{\\partial R}{\\partial R_2} \\Delta R_1 \\right\\}^2 + \\left\\{ \\frac{\\partial R}{\\partial R_1} \\Delta R_2 \\right\\}^2}$",
+            "C": "$\\pm\\sqrt{\\left\\{ \\frac{\\partial R}{\\partial R_1} \\right\\}^2 \\Delta R_2 + \\left\\{ \\frac{\\partial R}{\\partial R_2} \\right\\}^2 \\Delta R_1}$",
+            "D": "$\\pm\\sqrt{\\left\\{ \\frac{\\partial R}{\\partial R_1} \\right\\}^2 \\Delta R_1 + \\left\\{ \\frac{\\partial R}{\\partial R_2} \\right\\}^2 \\Delta R_2}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Measurement Errors"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "A stationary closed Lissajous pattern on an oscilloscope has 3 horizontal tangencies and 2 vertical tangencies for a horizontal input with frequency 3 kHz. The frequency of the vertical input is",
+          "options": {
+            "A": "1.5 kHz",
+            "B": "2 kHz",
+            "C": "3 kHz",
+            "D": "4.5 kHz"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Cathode Ray Oscilloscope"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "For a 3-input logic circuit shown below, the output $Z$ can be expressed as",
+          "image": "q10.png",
+          "options": {
+            "A": "$Q + \\bar{R}$",
+            "B": "$P\\bar{Q} + R$",
+            "C": "$\\bar{Q} + R$",
+            "D": "$P + \\bar{Q} + R$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Logic Gates"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "A phase-controlled, single-phase, full-bridge converter is supplying a highly inductive DC load. The converter is fed from a 230 V, 50 Hz, AC source. The fundamental frequency in Hz of the voltage ripple on the DC side is",
+          "options": {
+            "A": "25",
+            "B": "50",
+            "C": "100",
+            "D": "300"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Electronics",
+          "topic": "Phase-Controlled Converters"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown, the diodes are ideal, the inductance is small, and $I_0 \\ne 0$. Which one of the following statements is true?",
+          "image": "q12.png",
+          "options": {
+            "A": "$\\text{D}_1$ conducts for greater than 180° and $\\text{D}_2$ conducts for greater than 180°.",
+            "B": "$\\text{D}_2$ conducts for more than 180° and $\\text{D}_1$ conducts for 180°.",
+            "C": "$\\text{D}_1$ conducts for 180° and $\\text{D}_2$ conducts for 180°.",
+            "D": "$\\text{D}_1$ conducts for more than 180° and $\\text{D}_2$ conducts for 180°."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Electronics",
+          "topic": "Diode Rectifiers"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "A three-phase voltage source inverter with ideal devices operating in 180° conduction mode is feeding a balanced star-connected resistive load. The DC voltage input is $V_{dc}$. The peak of the fundamental component of the phase voltage is",
+          "options": {
+            "A": "$\\frac{V_{dc}}{\\pi}$",
+            "B": "$\\frac{2V_{dc}}{\\pi}$",
+            "C": "$\\frac{3V_{dc}}{\\pi}$",
+            "D": "$\\frac{4V_{dc}}{\\pi}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Electronics",
+          "topic": "Three-Phase Inverters"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "A 3-phase, 4-pole, 400 V, 50 Hz squirrel-cage induction motor is operating at a slip of 0.02. The speed of the rotor flux in mechanical rad/sec, sensed by a stationary observer, is closest to",
+          "options": {
+            "A": "1500",
+            "B": "1470",
+            "C": "157",
+            "D": "154"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical Machines",
+          "topic": "Three-Phase Induction Motor"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "The figure shows the per-phase representation of a phase-shifting transformer connected between buses 1 and 2, where $\\alpha$ is a complex number with non-zero real and imaginary parts.\n\nFor the given circuit, $Y_{bus}$ and $Z_{bus}$ are bus admittance matrix and bus impedance matrix, respectively, each of size $2 \\times 2$. Which one of the following statements is true?",
+          "image": "q15.png",
+          "options": {
+            "A": "Both $Y_{bus}$ and $Z_{bus}$ are symmetric",
+            "B": "$Y_{bus}$ is symmetric and $Z_{bus}$ is unsymmetric",
+            "C": "$Y_{bus}$ is unsymmetric and $Z_{bus}$ is symmetric",
+            "D": "Both $Y_{bus}$ and $Z_{bus}$ are unsymmetric"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Systems",
+          "topic": "Bus Admittance Matrix"
+        },
+        {
+          "number": 16,
+          "type": "NUMERIC",
+          "text": "The figure below shows the circuit diagram of a controlled rectifier supplied from a 230 V, 50 Hz, 1-phase voltage source and a 10:1 ideal transformer. Assume that all devices are ideal. The firing angles of the thyristors $\\text{T}_1$ and $\\text{T}_2$ are 90° and 270°, respectively.\n\nThe RMS value of the current through diode $\\text{D}_3$ in amperes is ______",
+          "image": "q16.png",
+          "answer": "0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Controlled Rectifiers"
+        },
+        {
+          "number": 17,
+          "type": "NUMERIC",
+          "text": "Assume that in a traffic junction, the cycle of the traffic signal lights is 2 minutes of green (vehicle does not stop) and 3 minutes of red (vehicle stops). Consider that the arrival time of vehicles at the junction is uniformly distributed over 5 minute cycle. The expected waiting time (in minutes) for the vehicle at the junction is ______",
+          "answer": "0.9",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Expected Value"
+        },
+        {
+          "number": 18,
+          "type": "NUMERIC",
+          "text": "Consider a function $f(x,y,z)$ given by\n\n$$f(x, y, z) = (x^2 + y^2 - 2z^2)(y^2 + z^2)$$\n\nThe partial derivative of this function with respect to $x$ at the point, $x = 2$, $y = 1$ and $z = 3$ is ______.",
+          "answer": "40",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Partial Derivatives"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "Let $x$ and $y$ be integers satisfying the following equations\n\n$$2x^2 + y^2 = 34$$\n\n$$x + 2y = 11$$\n\nThe value of $(x + y)$ is ______.",
+          "answer": "7",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Algebraic Equations"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "Let $y^2 - 2y + 1 = x$ and $\\sqrt{x} + y = 5$. The value of $x + \\sqrt{y}$ equals ______. (Give the answer up to three decimal places)",
+          "answer": "5.7,5.8",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Algebraic Equations"
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "For the given 2-port network, the value of transfer impedance $z_{21}$ in ohms is ______",
+          "image": "q21.png",
+          "answer": "3",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Two-Port Networks"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "The initial charge in the 1 F capacitor present in the circuit shown is zero. The energy in joules transferred from the DC source until steady state condition is reached equals ______. (Give the answer up to one decimal place.)",
+          "image": "q22.png",
+          "answer": "99,101",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Energy in Circuits"
+        },
+        {
+          "number": 23,
+          "type": "NUMERIC",
+          "text": "The mean square value of the given periodic waveform $f(t)$ is ______",
+          "image": "q23.png",
+          "answer": "6",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Signals and Systems",
+          "topic": "Mean Square Value"
+        },
+        {
+          "number": 24,
+          "type": "NUMERIC",
+          "text": "The nominal-π circuit of a transmission line is shown in the figure.\n\nImpedance $Z = 100\\angle 80^\\circ\\ \\Omega$ and reactance $X = 3300\\ \\Omega$. The magnitude of the characteristic impedance of the transmission line, in Ω, is ______. (Give the answer up to one decimal place.)",
+          "image": "q24.png",
+          "answer": "404,409",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Transmission Line Models"
+        },
+        {
+          "number": 25,
+          "type": "NUMERIC",
+          "text": "In a load flow problem solved by Newton-Raphson method with polar coordinates, the size of the Jacobian is $100 \\times 100$. If there are 20 PV buses in addition to PQ buses and a slack bus, the total number of buses in the system is ______.",
+          "answer": "61",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Load Flow"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $g(x) = \\begin{cases} -x, & x \\le 1 \\\\ x + 1, & x \\ge 1 \\end{cases}$ and $f(x) = \\begin{cases} 1 - x, & x \\le 0 \\\\ x^2, & x > 0 \\end{cases}$.\n\nConsider the composition of $f$ and $g$, i.e., $(f \\circ g)(x) = f(g(x))$. The number of discontinuities in $(f \\circ g)(x)$ present in the interval $(-\\infty, 0)$ is:",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "2",
+            "D": "4"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Engineering Mathematics",
+          "topic": "Continuity",
+          "note": "The page prints both x ≤ 1 and x ≥ 1 in the definition of g(x), so x = 1 is in both cases; typed as printed."
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of the contour integral in the complex-plane\n\n$$\\oint \\frac{z^3 - 2z + 3}{z - 2}\\,dz$$\n\nalong the contour $|z| = 3$, taken counter-clockwise is",
+          "options": {
+            "A": "$-18\\pi i$",
+            "B": "0",
+            "C": "$14\\pi i$",
+            "D": "$48\\pi i$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Engineering Mathematics",
+          "topic": "Contour Integration"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "The eigenvalues of the matrix given below are\n\n$$\\begin{bmatrix} 0 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ 0 & -3 & -4 \\end{bmatrix}$$",
+          "options": {
+            "A": "$(0, -1, -3)$",
+            "B": "$(0, -2, -3)$",
+            "C": "$(0, 2, 3)$",
+            "D": "$(0, 1, 3)$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "For the balanced Y-Y connected 3-phase circuit shown in the figure below, the line-line voltage is 208 V rms and the total power absorbed by the load is 432 W at a power factor of 0.6 leading.\n\nThe approximate value of the impedance $Z$ is",
+          "image": "q29.png",
+          "options": {
+            "A": "$33\\angle -53.1^\\circ\\ \\Omega$",
+            "B": "$60\\angle 53.1^\\circ\\ \\Omega$",
+            "C": "$60\\angle -53.1^\\circ\\ \\Omega$",
+            "D": "$180\\angle -53.1^\\circ\\ \\Omega$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Electric Circuits",
+          "topic": "Three-Phase Circuits"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown below, the value of capacitor C required for maximum power to be transferred to the load is",
+          "image": "q30.png",
+          "options": {
+            "A": "1 nF",
+            "B": "1 μF",
+            "C": "1 mF",
+            "D": "10 mF"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Electric Circuits",
+          "topic": "Maximum Power Transfer"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "The output $y(t)$ of the following system is to be sampled, so as to reconstruct it from its samples uniquely. The required minimum sampling rate is",
+          "image": "q31.png",
+          "options": {
+            "A": "1000 samples/s",
+            "B": "1500 samples/s",
+            "C": "2000 samples/s",
+            "D": "3000 samples/s"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Signals and Systems",
+          "topic": "Sampling Theorem"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "A cascade system having the impulse responses $h_1(n) = \\{\\underset{\\uparrow}{1}, -1\\}$ and $h_2(n) = \\{\\underset{\\uparrow}{1}, 1\\}$ is shown in the figure below, where symbol $\\uparrow$ denotes the time origin.\n\nThe input sequence $x(n)$ for which the cascade system produces an output sequence $y(n) = \\{\\underset{\\uparrow}{1}, 2, 1, -1, -2, -1\\}$ is",
+          "image": "q32.png",
+          "options": {
+            "A": "$x(n) = \\{\\underset{\\uparrow}{1}, 2, 1, 1\\}$",
+            "B": "$x(n) = \\{\\underset{\\uparrow}{1}, 1, 2, 2\\}$",
+            "C": "$x(n) = \\{\\underset{\\uparrow}{1}, 1, 1, 1\\}$",
+            "D": "$x(n) = \\{\\underset{\\uparrow}{1}, 2, 2, 1\\}$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Signals and Systems",
+          "topic": "Convolution"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "A 220 V, 10 kW, 900 rpm separately excited DC motor has an armature resistance $\\text{R}_\\text{a}$ = 0.02 Ω. When the motor operates at rated speed and with rated terminal voltage, the electromagnetic torque developed by the motor is 70 Nm. Neglecting the rotational losses of the machine, the current drawn by the motor from the 220 V supply is",
+          "options": {
+            "A": "34.2 A",
+            "B": "30 A",
+            "C": "22 A",
+            "D": "4.84 A"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Electrical Machines",
+          "topic": "DC Motors"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "The root locus of the feedback control system having the characteristic equation $s^2 + 6Ks + 2s + 5 = 0$ where $K > 0$, enters into the real axis at",
+          "options": {
+            "A": "$s = -1$",
+            "B": "$s = -\\sqrt{5}$",
+            "C": "$s = -5$",
+            "D": "$s = \\sqrt{5}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Control Systems",
+          "topic": "Root Locus"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "The range of $K$ for which all the roots of the equation $s^3 + 3s^2 + 2s + K = 0$ are in the left half of the complex s-plane is",
+          "options": {
+            "A": "$0 < K < 6$",
+            "B": "$0 < K < 16$",
+            "C": "$6 < K < 36$",
+            "D": "$6 < K < 16$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Control Systems",
+          "topic": "Routh-Hurwitz Criterion"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following systems has maximum peak overshoot due to a unit step input?",
+          "options": {
+            "A": "$\\frac{100}{s^2 + 10s + 100}$",
+            "B": "$\\frac{100}{s^2 + 15s + 100}$",
+            "C": "$\\frac{100}{s^2 + 5s + 100}$",
+            "D": "$\\frac{100}{s^2 + 20s + 100}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Control Systems",
+          "topic": "Time Response"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "For the circuit shown in the figure below, it is given that $\\text{V}_{\\text{CE}} = \\frac{\\text{V}_{\\text{CC}}}{2}$. The transistor has $\\beta = 29$ and $\\text{V}_{\\text{BE}} = 0.7$ V when the B-E junction is forward biased.\n\nFor this circuit, the value of $\\frac{\\text{R}_\\text{B}}{\\text{R}}$ is",
+          "image": "q37.png",
+          "options": {
+            "A": "43",
+            "B": "92",
+            "C": "121",
+            "D": "129"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Analog and Digital Electronics",
+          "topic": "BJT Biasing"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "For the circuit shown below, assume that the OPAMP is ideal.\n\nWhich one of the following is TRUE?",
+          "image": "q38.png",
+          "options": {
+            "A": "$v_\\text{O} = v_S$",
+            "B": "$v_\\text{O} = 1.5\\,v_S$",
+            "C": "$v_\\text{O} = 2.5\\,v_S$",
+            "D": "$v_\\text{O} = 5\\,v_S$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "The figure below shows a half-bridge voltage source inverter supplying an RL-load with R = 40 Ω and L = $\\left(\\frac{0.3}{\\pi}\\right)$ H. The desired fundamental frequency of the load voltage is 50 Hz. The switch control signals of the converter are generated using sinusoidal pulse width modulation with modulation index, $M = 0.6$. At 50 Hz, the RL-load draws an active power of 1.44 kW. The value of DC source voltage $\\text{V}_{\\text{DC}}$ in volts is",
+          "image": "q39.png",
+          "options": {
+            "A": "$300\\sqrt{2}$",
+            "B": "500",
+            "C": "$500\\sqrt{2}$",
+            "D": "$1000\\sqrt{2}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Power Electronics",
+          "topic": "Inverters"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "A person decides to toss a fair coin repeatedly until he gets a head. He will make at most 3 tosses. Let the random variable $Y$ denote the number of heads. The value of $\\text{var}\\{Y\\}$, where $\\text{var}\\{\\cdot\\}$ denotes the variance, equals",
+          "options": {
+            "A": "$\\frac{7}{8}$",
+            "B": "$\\frac{49}{64}$",
+            "C": "$\\frac{7}{64}$",
+            "D": "$\\frac{105}{64}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Engineering Mathematics",
+          "topic": "Variance"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "For the network given in figure below, the Thevenin’s voltage $V_{ab}$ is",
+          "image": "q41.png",
+          "options": {
+            "A": "$-1.5$ V",
+            "B": "$-0.5$ V",
+            "C": "0.5 V",
+            "D": "1.5 V"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Electric Circuits",
+          "topic": "Thevenin’s Theorem"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "A 120 V DC shunt motor takes 2 A at no load. It takes 7 A on full load while running at 1200 rpm. The armature resistance is 0.8 Ω, and the shunt field resistance is 240 Ω. The no load speed, in rpm, is ______.",
+          "answer": "1235,1250",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "DC Motors"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "A star-connected, 12.5kW, 208 V (line), 3-phase, 60 Hz squirrel cage induction motor has following equivalent circuit parameters per phase referred to the stator: $\\text{R}_1$=0.3Ω, $\\text{R}_2$=0.3Ω, $\\text{X}_1$=0.41Ω, $\\text{X}_2$=0.41Ω. Neglect shunt branch in the equivalent circuit. The starting current (in Ampere) for this motor when connected to an 80 V (line), 20 Hz, 3-phase AC source is ______.",
+          "answer": "69,71",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Three-Phase Induction Motor"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "A 25 kVA, 400 V, Δ-connected, 3-phase, cylindrical rotor synchronous generator requires a field current of 5 A to maintain the rated armature current under short-circuit condition. For the same field current, the open-circuit voltage is 360 V. Neglecting the armature resistance and magnetic saturation, its voltage regulation (in % with respect to terminal voltage), when the generator delivers the rated load at 0.8 pf leading, at rated terminal voltage is ______.",
+          "answer": "-15,-14",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Voltage Regulation"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "If the primary line voltage rating is 3.3 kV (Y side) of a 25 kVA, Y-Δ transformer (the per phase turns ratio is 5:1), then the line current rating of the secondary side (in Ampere) is ______.",
+          "answer": "37,39",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Three-Phase Transformers"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "Consider the system described by the following state space representation\n\n$$\\begin{bmatrix} \\dot{x}_1(t) \\\\ \\dot{x}_2(t) \\end{bmatrix} = \\begin{bmatrix} 0 & 1 \\\\ 0 & -2 \\end{bmatrix} \\begin{bmatrix} x_1(t) \\\\ x_2(t) \\end{bmatrix} + \\begin{bmatrix} 0 \\\\ 1 \\end{bmatrix} u(t)$$\n\n$$y(t) = \\begin{bmatrix} 1 & 0 \\end{bmatrix} \\begin{bmatrix} x_1(t) \\\\ x_2(t) \\end{bmatrix}$$\n\nIf $u(t)$ is a unit step input and $\\begin{bmatrix} x_1(0) \\\\ x_2(0) \\end{bmatrix} = \\begin{bmatrix} 1 \\\\ 0 \\end{bmatrix}$, the value of output $y(t)$ at $t = 1$ sec (rounded off to three decimal places) is ______",
+          "answer": "1.280,1.287",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "State-Space Analysis"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "A 10 ½ digit timer counter possesses a base clock of frequency 100 MHz. When measuring a particular input, the reading obtained is the same in: (i) Frequency mode of operation with a gating time of one second and (ii) Period mode of operation (in the x 10 ns scale). The frequency of the unknown input (reading obtained) in Hz is ______.",
+          "answer": "10000",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Digital Counters"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "In the circuit shown in the figure, the diode used is ideal. The input power factor is ______. (Give the answer up to two decimal places.)",
+          "image": "q48.png",
+          "answer": "0.70,0.71",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Diode Rectifiers"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "For the synchronous sequential circuit shown below, the output Z is zero for the initial conditions $\\text{Q}_\\text{A}\\text{Q}_\\text{B}\\text{Q}_\\text{C} = \\text{Q}'_\\text{A}\\text{Q}'_\\text{B}\\text{Q}'_\\text{C} = 100$.\n\nThe minimum number of clock cycles after which the output Z would again become zero is ______",
+          "image": "q49.png",
+          "answer": "6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Sequential Circuits"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "In the circuit shown all elements are ideal and the switch S is operated at 10 kHz and 60% duty ratio. The capacitor is large enough so that the ripple across it is negligible and at steady state acquires a voltage as shown. The peak current in amperes drawn from the 50 V DC source is ______. (Give the answer up to one decimal place.)",
+          "image": "q50.png",
+          "answer": "39,41",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Buck-Boost Converter"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "Consider an overhead transmission line with 3-phase, 50 Hz balanced system with conductors located at the vertices of an equilateral triangle of length $\\text{D}_{\\text{ab}} = \\text{D}_{\\text{bc}} = \\text{D}_{\\text{ca}}$ = 1m as shown in figure below. The resistances of the conductors are neglected. The geometric mean radius (GMR) of each conductor is 0.01 m. Neglecting the effect of ground, the magnitude of positive sequence reactance in $\\Omega/km$ (rounded off to three decimal places) is ______",
+          "image": "q51.png",
+          "answer": "0.271,0.301",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Line Parameters"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "A 3-phase, 50 Hz generator supplies power of 3MW at 17.32 kV to a balanced 3-phase inductive load through an overhead line. The per phase line resistance and reactance are 0.25Ω and 3.925Ω respectively. If the voltage at the generator terminal is 17.87 kV, the power factor of the load is ______.",
+          "answer": "0.75,0.85",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Transmission Line Performance"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "Two generating units rated 300 MW and 400 MW have governor speed regulation of 6% and 4% respectively from no load to full load. Both the generating units are operating in parallel to share a load of 600 MW. Assuming free governor action, the load shared by the larger unit is ______ MW.",
+          "answer": "395,405",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Load Sharing"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "A 3-phase, 2-pole, 50 Hz, synchronous generator has a rating of 250 MVA, 0.8 pf lagging. The kinetic energy of the machine at synchronous speed is 1000 MJ. The machine is running steadily at synchronous speed and delivering 60 MW power at a power angle of 10 electrical degrees. If the load is suddenly removed, assuming the acceleration is constant for 10 cycles, the value of the power angle after 5 cycles is ______ electrical degrees.",
+          "answer": "12.5,12.9",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Swing Equation"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "A thin soap bubble of radius $R = 1$ cm, and thickness $a = 3.3\\ \\mu\\text{m}$ $(a \\ll R)$, is at a potential of 1 V with respect to a reference point at infinity. The bubble bursts and becomes a single spherical drop of soap (assuming all the soap is contained in the drop) of radius $r$. The volume of the soap in the thin bubble is $4\\pi R^2 a$ and that of the drop is $\\frac{4}{3}\\pi r^3$. The potential in volts, of the resulting single spherical drop with respect to the same reference point at infinity is ______. (Give the answer up to two decimal places.)",
+          "image": "q55.png",
+          "answer": "9.50,10.50",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetic Fields",
+          "topic": "Electric Potential"
+        }
+      ]
+    },
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 56,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the option with words that are not synonyms.",
+          "options": {
+            "A": "aversion, dislike",
+            "B": "luminous, radiant",
+            "C": "plunder, loot",
+            "D": "yielding, resistant"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Synonyms"
+        },
+        {
+          "number": 57,
+          "type": "SINGLE_CORRECT",
+          "text": "Saturn is ______ to be seen on a clear night with the naked eye.",
+          "options": {
+            "A": "enough bright",
+            "B": "bright enough",
+            "C": "as enough bright",
+            "D": "bright as enough"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 58,
+          "type": "SINGLE_CORRECT",
+          "text": "There are five buildings called V, W, X, Y and Z in a row (not necessarily in that order). V is to the West of W. Z is to the East of X and the West of V. W is to the West of Y. Which is the building in the middle?",
+          "options": {
+            "A": "V",
+            "B": "W",
+            "C": "X",
+            "D": "Y"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Arrangement"
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "A test has twenty questions worth 100 marks in total. There are two types of questions. Multiple choice questions are worth 3 marks each and essay questions are worth 11 marks each. How many multiple choice questions does the exam have?",
+          "options": {
+            "A": "12",
+            "B": "15",
+            "C": "18",
+            "D": "19"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Linear Equations"
+        },
+        {
+          "number": 60,
+          "type": "SINGLE_CORRECT",
+          "text": "There are 3 red socks, 4 green socks and 3 blue socks. You choose 2 socks. The probability that they are of the same colour is",
+          "options": {
+            "A": "1/5",
+            "B": "7/30",
+            "C": "1/4",
+            "D": "4/15"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        },
+        {
+          "number": 61,
+          "type": "SINGLE_CORRECT",
+          "text": "“We lived in a culture that denied any merit to literary works, considering them important only when they were handmaidens to something seemingly more urgent – namely ideology. This was a country where all gestures, even the most private, were interpreted in political terms.”\n\nThe author’s belief that ideology is not as important as literature is revealed by the word:",
+          "options": {
+            "A": "‘culture’",
+            "B": "‘seemingly’",
+            "C": "‘urgent’",
+            "D": "‘political’"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Critical Reasoning"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "There are three boxes. One contains apples, another contains oranges and the last one contains both apples and oranges. All three are known to be incorrectly labelled. If you are permitted to open just one box and then pull out and inspect only one fruit, which box would you open to determine the contents of all three boxes?",
+          "options": {
+            "A": "The box labelled ‘Apples’",
+            "B": "The box labelled ‘Apples and Oranges’",
+            "C": "The box labelled ‘Oranges’",
+            "D": "Cannot be determined"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Logical Reasoning"
+        },
+        {
+          "number": 63,
+          "type": "SINGLE_CORRECT",
+          "text": "X is a 30 digit number starting with the digit 4 followed by the digit 7. Then the number $\\text{X}^3$ will have",
+          "options": {
+            "A": "90 digits",
+            "B": "91 digits",
+            "C": "92 digits",
+            "D": "93 digits"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Number of Digits"
+        },
+        {
+          "number": 64,
+          "type": "SINGLE_CORRECT",
+          "text": "The number of roots of $e^x + 0.5x^2 - 2 = 0$ in the range $[-5, 5]$ is",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "2",
+            "D": "3"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Roots of Equations"
+        },
+        {
+          "number": 65,
+          "type": "SINGLE_CORRECT",
+          "text": "An air pressure contour line joins locations in a region having the same atmospheric pressure. The following is an air pressure contour plot of a geographical region. Contour lines are shown at 0.05 bar intervals in this plot.\n\nIf the possibility of a thunderstorm is given by how fast air pressure rises or drops over a region, which of the following regions is most likely to have a thunderstorm?",
+          "image": "ga-q65.png",
+          "options": {
+            "A": "P",
+            "B": "Q",
+            "C": "R",
+            "D": "S"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Contour Plots"
+        }
+      ]
+    }
+  ]
+}

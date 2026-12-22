@@ -39,4 +39,6 @@ const MaterialSchema: Schema = new Schema({
   createdBy: { type: Schema.Types.ObjectId, ref: 'User', required: true }
 }, { timestamps: true });
 
+MaterialSchema.index({ 'file.url': 1 }, { sparse: true });
+
 export default mongoose.models.Material || mongoose.model<IMaterial>('Material', MaterialSchema);

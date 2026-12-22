@@ -1,0 +1,936 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ee-2016-set-1",
+  "exam": "GATE",
+  "branch": "EE",
+  "year": 2016,
+  "set": 1,
+  "title": "GATE 2016 Electrical Engineering, Set 1",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "EE2016.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "The man who is now Municipal Commissioner worked as ______.",
+          "options": {
+            "A": "the security guard at a university",
+            "B": "a security guard at the university",
+            "C": "a security guard at university",
+            "D": "the security guard at the university"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Grammar"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Nobody knows how the Indian cricket team is going to $\\underline{\\text{cope with}}$ the difficult and seamer-friendly wickets in Australia.\n\nChoose the option which is closest in meaning to the underlined phrase in the above sentence.",
+          "options": {
+            "A": "put up with",
+            "B": "put in with",
+            "C": "put down to",
+            "D": "put up against"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Phrase Meaning"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Find the odd one in the following group of words.\n\nmock, deride, praise, jeer",
+          "options": {
+            "A": "mock",
+            "B": "deride",
+            "C": "praise",
+            "D": "jeer"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Odd One Out"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Pick the odd one from the following options.",
+          "options": {
+            "A": "CADBE",
+            "B": "JHKIL",
+            "C": "XVYWZ",
+            "D": "ONPMQ"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Odd One Out"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "In a quadratic function, the value of the product of the roots $(\\alpha, \\beta)$ is 4. Find the value of\n\n$$\\frac{\\alpha^n + \\beta^n}{\\alpha^{-n} + \\beta^{-n}}$$",
+          "options": {
+            "A": "$n^4$",
+            "B": "$4^n$",
+            "C": "$2^{2n-1}$",
+            "D": "$4^{n-1}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Quadratic Equations"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Among 150 faculty members in an institute, 55 are connected with each other through Facebook® and 85 are connected through WhatsApp®. 30 faculty members do not have Facebook® or WhatsApp® accounts. The number of faculty members connected only through Facebook® accounts is ______.",
+          "options": {
+            "A": "35",
+            "B": "45",
+            "C": "65",
+            "D": "90"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Sets"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Computers were invented for performing only high-end useful computations. However, it is no understatement that they have taken over our world today. The internet, for example, is ubiquitous. Many believe that the internet itself is an unintended consequence of the original invention. With the advent of mobile computing on our phones, a whole new dimension is now enabled. One is left wondering if all these developments are good or, more importantly, required.\n\nWhich of the statement(s) below is/are logically valid and can be inferred from the above paragraph?\n\n(i) The author believes that computers are not good for us.\n(ii) Mobile computers and the internet are both intended inventions",
+          "options": {
+            "A": "(i) only",
+            "B": "(ii) only",
+            "C": "both (i) and (ii)",
+            "D": "neither (i) nor (ii)"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical Inference"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "All hill-stations have a lake. Ooty has two lakes.\n\nWhich of the statement(s) below is/are logically valid and can be inferred from the above sentences?\n\n(i) Ooty is not a hill-station.\n(ii) No hill-station can have more than one lake.",
+          "options": {
+            "A": "(i) only",
+            "B": "(ii) only",
+            "C": "both (i) and (ii)",
+            "D": "neither (i) nor (ii)"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical Inference"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "In a 2 × 4 rectangle grid shown below, each cell is a rectangle. How many rectangles can be observed in the grid?",
+          "image": "ga-q9.png",
+          "options": {
+            "A": "21",
+            "B": "27",
+            "C": "30",
+            "D": "36"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Counting Figures"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the correct expression for $f(x)$ given in the graph.",
+          "image": "ga-q10.png",
+          "options": {
+            "A": "$f(x) = 1 - |x - 1|$",
+            "B": "$f(x) = 1 + |x - 1|$",
+            "C": "$f(x) = 2 - |x - 1|$",
+            "D": "$f(x) = 2 + |x - 1|$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Graphs of Functions"
+        }
+      ]
+    },
+    {
+      "title": "Electrical Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "NUMERIC",
+          "text": "The maximum value attained by the function $f(x) = x(x-1)(x-2)$ in the interval [1, 2] is ______.",
+          "answer": "0.0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 2,
+          "type": "NUMERIC",
+          "text": "Consider a $3 \\times 3$ matrix with every element being equal to 1. Its only non-zero eigenvalue is ______.",
+          "answer": "3.0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "The Laplace Transform of $f(t) = e^{2t} \\sin(5t)\\, u(t)$ is",
+          "options": {
+            "A": "$\\frac{5}{s^2 - 4s + 29}$",
+            "B": "$\\frac{5}{s^2 + 5}$",
+            "C": "$\\frac{s - 2}{s^2 - 4s + 29}$",
+            "D": "$\\frac{5}{s + 5}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "A function $y(t)$, such that $y(0) = 1$ and $y(1) = 3e^{-1}$, is a solution of the differential equation $\\frac{d^2y}{dt^2} + 2\\frac{dy}{dt} + y = 0$. Then $y(2)$ is",
+          "options": {
+            "A": "$5e^{-1}$",
+            "B": "$5e^{-2}$",
+            "C": "$7e^{-1}$",
+            "D": "$7e^{-2}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of the integral\n\n$$\\oint_C \\frac{2z + 5}{\\left(z - \\frac{1}{2}\\right)(z^2 - 4z + 5)} dz$$\n\nover the contour $|z| = 1$, taken in the anti-clockwise direction, would be",
+          "options": {
+            "A": "$\\frac{24\\pi i}{13}$",
+            "B": "$\\frac{48\\pi i}{13}$",
+            "C": "$\\frac{24}{13}$",
+            "D": "$\\frac{12}{13}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Integration"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "The transfer function of a system is $\\frac{Y(s)}{R(s)} = \\frac{s}{s+2}$. The steady state output $y(t)$ is $A \\cos(2t + \\varphi)$ for the input $\\cos(2t)$. The values of $A$ and $\\varphi$, respectively are",
+          "options": {
+            "A": "$\\frac{1}{\\sqrt{2}}, -45^\\circ$",
+            "B": "$\\frac{1}{\\sqrt{2}}, +45^\\circ$",
+            "C": "$\\sqrt{2}, -45^\\circ$",
+            "D": "$\\sqrt{2}, +45^\\circ$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Frequency Response"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "The phase cross-over frequency of the transfer function $G(s) = \\frac{100}{(s+1)^3}$ in rad/s is",
+          "options": {
+            "A": "$\\sqrt{3}$",
+            "B": "$\\frac{1}{\\sqrt{3}}$",
+            "C": "3",
+            "D": "$3\\sqrt{3}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Phase Crossover Frequency"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a continuous-time system with input $x(t)$ and output $y(t)$ given by\n\n$$y(t) = x(t) \\cos(t)$$\n\nThis system is",
+          "options": {
+            "A": "linear and time-invariant",
+            "B": "non-linear and time-invariant",
+            "C": "linear and time-varying",
+            "D": "non-linear and time-varying"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Signals and Systems",
+          "topic": "System Properties"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of $\\int_{-\\infty}^{+\\infty} e^{-t}\\, \\delta(2t - 2)\\, \\mathrm{d}t$, where $\\delta(t)$ is the Dirac delta function, is",
+          "options": {
+            "A": "$\\frac{1}{2e}$",
+            "B": "$\\frac{2}{e}$",
+            "C": "$\\frac{1}{e^2}$",
+            "D": "$\\frac{1}{2e^2}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Signals and Systems",
+          "topic": "Impulse Function"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "A temperature in the range of $-40^\\circ$ C to $55^\\circ$ C is to be measured with a resolution of $0.1^\\circ$ C. The minimum number of ADC bits required to get a matching dynamic range of the temperature sensor is",
+          "options": {
+            "A": "8",
+            "B": "10",
+            "C": "12",
+            "D": "14"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "ADC Resolution"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following circuit which uses a 2-to-1 multiplexer as shown in the figure below. The Boolean expression for output F in terms of A and B is",
+          "image": "q11.png",
+          "options": {
+            "A": "$A \\oplus B$",
+            "B": "$\\overline{A + B}$",
+            "C": "$A + B$",
+            "D": "$\\overline{A \\oplus B}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Multiplexers"
+        },
+        {
+          "number": 12,
+          "type": "NUMERIC",
+          "text": "A transistor circuit is given below. The Zener diode breakdown voltage is 5.3 V as shown. Take base to emitter voltage drop to be 0.6 V. The value of the current gain $\\beta$ is ______.",
+          "image": "q12.png",
+          "answer": "18.0,20.0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Transistor Biasing"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "In cylindrical coordinate system, the potential produced by a uniform ring charge is given by $\\varphi = f(r, z)$, where $f$ is a continuous function of $r$ and $z$. Let $\\vec{E}$ be the resulting electric field. Then the magnitude of $\\nabla \\times \\vec{E}$",
+          "options": {
+            "A": "increases with $r$.",
+            "B": "is 0.",
+            "C": "is 3.",
+            "D": "decreases with $z$."
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetic Fields",
+          "topic": "Electrostatic Field"
+        },
+        {
+          "number": 14,
+          "type": "NUMERIC",
+          "text": "A soft-iron toroid is concentric with a long straight conductor carrying a direct current $I$. If the relative permeability $\\mu_r$ of soft-iron is 100, the ratio of the magnetic flux densities at two adjacent points located just inside and just outside the toroid, is ______.",
+          "answer": "99.0,101.0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electromagnetic Fields",
+          "topic": "Magnetic Flux Density"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "$R_A$ and $R_B$ are the input resistances of circuits as shown below. The circuits extend infinitely in the direction shown. Which one of the following statements is TRUE?",
+          "image": "q15.png",
+          "options": {
+            "A": "$R_A = R_B$",
+            "B": "$R_A = R_B = 0$",
+            "C": "$R_A < R_B$",
+            "D": "$R_B = R_A/(1 + R_A)$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "Infinite Ladder Networks"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "In a constant V/f induction motor drive, the slip at the maximum torque",
+          "options": {
+            "A": "is directly proportional to the synchronous speed.",
+            "B": "remains constant with respect to the synchronous speed.",
+            "C": "has an inverse relation with the synchronous speed.",
+            "D": "has no relation with the synchronous speed."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical Machines",
+          "topic": "Induction Motor Drives"
+        },
+        {
+          "number": 17,
+          "type": "NUMERIC",
+          "text": "In the portion of a circuit shown, if the heat generated in 5 Ω resistance is 10 calories per second, then heat generated by the 4 Ω resistance, in calories per second, is ______.",
+          "image": "q17.png",
+          "answer": "1.9,2.1",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Power in Resistors"
+        },
+        {
+          "number": 18,
+          "type": "NUMERIC",
+          "text": "In the given circuit, the current supplied by the battery, in ampere, is ______.",
+          "image": "q18.png",
+          "answer": "0.5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Dependent Sources"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "In a 100 bus power system, there are 10 generators. In a particular iteration of Newton Raphson load flow technique (in polar coordinates), two of the PV buses are converted to PQ type. In this iteration,",
+          "options": {
+            "A": "the number of unknown voltage angles increases by two and the number of unknown voltage magnitudes increases by two.",
+            "B": "the number of unknown voltage angles remains unchanged and the number of unknown voltage magnitudes increases by two.",
+            "C": "the number of unknown voltage angles increases by two and the number of unknown voltage magnitudes decreases by two.",
+            "D": "the number of unknown voltage angles remains unchanged and the number of unknown voltage magnitudes decreases by two."
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Systems",
+          "topic": "Load Flow"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "The magnitude of three-phase fault currents at buses A and B of a power system are 10 pu and 8 pu, respectively. Neglect all resistances in the system and consider the pre-fault system to be unloaded. The pre-fault voltage at all buses in the system is 1.0 pu. The voltage magnitude at bus B during a three-phase fault at bus A is 0.8 pu. The voltage magnitude at bus A during a three-phase fault at bus B, in pu, is ______.",
+          "answer": "0.83,0.85",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Fault Analysis"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a system consisting of a synchronous generator working at a lagging power factor, a synchronous motor working at an overexcited condition and a directly grid-connected induction generator. Consider capacitive VAr to be a source and inductive VAr to be a sink of reactive power. Which one of the following statements is TRUE?",
+          "options": {
+            "A": "Synchronous motor and synchronous generator are sources and induction generator is a sink of reactive power.",
+            "B": "Synchronous motor and induction generator are sources and synchronous generator is a sink of reactive power.",
+            "C": "Synchronous motor is a source and induction generator and synchronous generator are sinks of reactive power.",
+            "D": "All are sources of reactive power."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical Machines",
+          "topic": "Reactive Power"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "A buck converter, as shown in Figure (a) below, is working in steady state. The output voltage and the inductor current can be assumed to be ripple free. Figure (b) shows the inductor voltage $v_L$ during a complete switching interval. Assuming all devices are ideal, the duty cycle of the buck converter is ______.",
+          "image": "q22.png",
+          "answer": "0.39,0.41",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Buck Converter"
+        },
+        {
+          "number": 23,
+          "type": "NUMERIC",
+          "text": "A steady dc current of 100 A is flowing through a power module (S, D) as shown in Figure (a). The V-I characteristics of the IGBT (S) and the diode (D) are shown in Figures (b) and (c), respectively. The conduction power loss in the power module (S, D), in watts, is ______.",
+          "image": "q23.png",
+          "answer": "169.0,171.0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Conduction Loss"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "A 4-pole, lap-connected, separately excited dc motor is drawing a steady current of 40 A while running at 600 rpm. A good approximation for the waveshape of the current in an armature conductor of the motor is given by",
+          "optionImages": {
+            "A": "q24-a.png",
+            "B": "q24-b.png",
+            "C": "q24-c.png",
+            "D": "q24-d.png"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical Machines",
+          "topic": "DC Motors"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "If an ideal transformer has an inductive load element at port 2 as shown in the figure below, the equivalent inductance at port 1 is",
+          "image": "q25.png",
+          "options": {
+            "A": "$nL$",
+            "B": "$n^2L$",
+            "C": "$\\frac{n}{L}$",
+            "D": "$\\frac{n^2}{L}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "Ideal Transformer"
+        },
+        {
+          "number": 26,
+          "type": "NUMERIC",
+          "text": "Candidates were asked to come to an interview with 3 pens each. Black, blue, green and red were the permitted pen colours that the candidate could bring. The probability that a candidate comes with all 3 pens having the same colour is ______.",
+          "answer": "0.2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 27,
+          "type": "NUMERIC",
+          "text": "Let $S = \\sum_{n=0}^{\\infty} n\\alpha^n$ where $|\\alpha| < 1$. The value of $\\alpha$ in the range $0 < \\alpha < 1$, such that $S = 2\\alpha$ is ______.",
+          "answer": "0.28,0.31",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Infinite Series"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "Let the eigenvalues of a 2 x 2 matrix $A$ be 1, $-2$ with eigenvectors $x_1$ and $x_2$ respectively. Then the eigenvalues and eigenvectors of the matrix $A^2 - 3A + 4I$ would, respectively, be",
+          "options": {
+            "A": "2, 14; $x_1, x_2$",
+            "B": "2, 14; $x_1 + x_2, x_1 - x_2$",
+            "C": "2, 0; $x_1, x_2$",
+            "D": "2, 0; $x_1 + x_2, x_1 - x_2$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues and Eigenvectors"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $A$ be a $4 \\times 3$ real matrix with rank 2. Which one of the following statement is TRUE?",
+          "options": {
+            "A": "Rank of $A^TA$ is less than 2.",
+            "B": "Rank of $A^TA$ is equal to 2.",
+            "C": "Rank of $A^TA$ is greater than 2.",
+            "D": "Rank of $A^TA$ can be any number between 1 and 3."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Rank of a Matrix"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following asymptotic Bode magnitude plot ($\\omega$ is in rad/s).\n\nWhich one of the following transfer functions is best represented by the above Bode magnitude plot?",
+          "image": "q30.png",
+          "options": {
+            "A": "$\\frac{2s}{(1 + 0.5s)(1 + 0.25s)^2}$",
+            "B": "$\\frac{4(1 + 0.5s)}{s(1 + 0.25s)}$",
+            "C": "$\\frac{2s}{(1 + 2s)(1 + 4s)}$",
+            "D": "$\\frac{4s}{(1 + 2s)(1 + 4s)^2}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Bode Plot"
+        },
+        {
+          "number": 31,
+          "type": "NUMERIC",
+          "text": "Consider the following state-space representation of a linear time-invariant system.\n\n$$\\dot{x}(t) = \\begin{bmatrix} 1 & 0 \\\\ 0 & 2 \\end{bmatrix} x(t),\\quad y(t) = c^{\\mathrm{T}} x(t),$$\n\n$$c = \\begin{bmatrix} 1 \\\\ 1 \\end{bmatrix} \\text{ and } x(0) = \\begin{bmatrix} 1 \\\\ 1 \\end{bmatrix}$$\n\nThe value of $y(t)$ for $t = \\log_e 2$ is ______.",
+          "answer": "5.9,6.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "State-Space Analysis"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "Loop transfer function of a feedback system is $G(s)H(s) = \\frac{s+3}{s^2(s-3)}$. Take the Nyquist contour in the clockwise direction. Then, the Nyquist plot of $G(s)H(s)$ encircles $-1 + j0$",
+          "options": {
+            "A": "once in clockwise direction",
+            "B": "twice in clockwise direction",
+            "C": "once in anticlockwise direction",
+            "D": "twice in anticlockwise direction"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Nyquist Criterion"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "Given the following polynomial equation\n\n$$s^3 + 5.5s^2 + 8.5s + 3 = 0,$$\n\nthe number of roots of the polynomial, which have real parts strictly less than $-1$, is ______.",
+          "answer": "2.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Roots of Polynomials"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "Suppose $x_1(t)$ and $x_2(t)$ have the Fourier transforms as shown below.\n\nWhich one of the following statements is TRUE?",
+          "image": "q34.png",
+          "options": {
+            "A": "$x_1(t)$ and $x_2(t)$ are complex and $x_1(t)x_2(t)$ is also complex with nonzero imaginary part",
+            "B": "$x_1(t)$ and $x_2(t)$ are real and $x_1(t)x_2(t)$ is also real",
+            "C": "$x_1(t)$ and $x_2(t)$ are complex but $x_1(t)x_2(t)$ is real",
+            "D": "$x_1(t)$ and $x_2(t)$ are imaginary but $x_1(t)x_2(t)$ is real"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "Fourier Transform"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "The output of a continuous-time, linear time-invariant system is denoted by $T\\{x(t)\\}$ where $x(t)$ is the input signal. A signal $z(t)$ is called eigen-signal of the system $T$, when $T\\{z(t)\\} = \\gamma z(t)$, where $\\gamma$ is a complex number, in general, and is called an eigenvalue of $T$. Suppose the impulse response of the system $T$ is real and even. Which of the following statements is TRUE?",
+          "options": {
+            "A": "$\\cos(t)$ is an eigen-signal but $\\sin(t)$ is not",
+            "B": "$\\cos(t)$ and $\\sin(t)$ are both eigen-signals but with different eigenvalues",
+            "C": "$\\sin(t)$ is an eigen-signal but $\\cos(t)$ is not",
+            "D": "$\\cos(t)$ and $\\sin(t)$ are both eigen-signals with identical eigenvalues"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "LTI Systems"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "The current state $Q_A\\,Q_B$ of a two JK flip-flop system is 00. Assume that the clock rise-time is much smaller than the delay of the JK flip-flop. The next state of the system is",
+          "image": "q36.png",
+          "options": {
+            "A": "00",
+            "B": "01",
+            "C": "11",
+            "D": "10"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Flip-Flops"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "A 2-bit flash Analog to Digital Converter (ADC) is given below. The input is $0 \\le V_{IN} \\le 3$ Volts. The expression for the LSB of the output $B_0$ as a Boolean function of $X_2$, $X_1$, and $X_0$ is",
+          "image": "q37.png",
+          "options": {
+            "A": "$X_0[\\overline{X_2 \\oplus X_1}]$",
+            "B": "$\\bar{X}_0[\\overline{X_2 \\oplus X_1}]$",
+            "C": "$X_0[X_2 \\oplus X_1]$",
+            "D": "$\\bar{X}_0[X_2 \\oplus X_1]$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Flash ADC"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "Two electric charges $q$ and $-2q$ are placed at (0,0) and (6,0) on the $x$-$y$ plane. The equation of the zero equipotential curve in the $x$-$y$ plane is",
+          "options": {
+            "A": "$x = -2$",
+            "B": "$y = 2$",
+            "C": "$x^2 + y^2 = 2$",
+            "D": "$(x + 2)^2 + y^2 = 16$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetic Fields",
+          "topic": "Electric Potential"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "In the circuit shown, switch $S_2$ has been closed for a long time. At time $t = 0$ switch $S_1$ is closed. At $t = 0^+$, the rate of change of current through the inductor, in amperes per second, is ______.",
+          "image": "q39.png",
+          "answer": "1.9,2.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Transient Analysis"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "A three-phase cable is supplying 800 kW and 600 kVAr to an inductive load. It is intended to supply an additional resistive load of 100 kW through the same cable without increasing the heat dissipation in the cable, by providing a three-phase bank of capacitors connected in star across the load. Given the line voltage is 3.3 kV, 50 Hz, the capacitance per phase of the bank, expressed in microfarads, is ______.",
+          "answer": "47.0,49.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Reactive Power Compensation"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "A 30 MVA, 3-phase, 50 Hz, 13.8 kV, star-connected synchronous generator has positive, negative and zero sequence reactances, 15%, 15% and 5% respectively. A reactance ($X_n$) is connected between the neutral of the generator and ground. A double line to ground fault takes place involving phases ‘b’ and ‘c’, with a fault impedance of j0.1 p.u. The value of $X_n$ (in p.u.) that will limit the positive sequence generator current to 4270 A is ______.",
+          "answer": "1.05,1.15",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Fault Analysis"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "If the star side of the star-delta transformer shown in the figure is excited by a negative sequence voltage, then",
+          "image": "q42.png",
+          "options": {
+            "A": "$V_{AB}$ leads $V_{ab}$ by $60^\\circ$",
+            "B": "$V_{AB}$ lags $V_{ab}$ by $60^\\circ$",
+            "C": "$V_{AB}$ leads $V_{ab}$ by $30^\\circ$",
+            "D": "$V_{AB}$ lags $V_{ab}$ by $30^\\circ$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical Machines",
+          "topic": "Three-Phase Transformers"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "A single-phase thyristor-bridge rectifier is fed from a 230 V, 50 Hz, single-phase AC mains. If it is delivering a constant DC current of 10 A, at firing angle of $30^\\circ$, then value of the power factor at AC mains is",
+          "options": {
+            "A": "0.87",
+            "B": "0.9",
+            "C": "0.78",
+            "D": "0.45"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Electronics",
+          "topic": "Controlled Rectifiers"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "The switches T1 and T2 in Figure (a) are switched in a complementary fashion with sinusoidal pulse width modulation technique. The modulating voltage $v_m(t) = 0.8 \\sin(200\\pi t)$ V and the triangular carrier voltage ($v_c$) are as shown in Figure (b). The carrier frequency is 5 kHz. The peak value of the 100 Hz component of the load current ($i_L$), in ampere, is ______.",
+          "image": "q44.png",
+          "answer": "9.9,10.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "PWM Inverter"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "The voltage ($v_s$) across and the current ($i_s$) through a semiconductor switch during a turn-ON transition are shown in figure. The energy dissipated during the turn-ON transition, in mJ, is ______.",
+          "image": "q45.png",
+          "answer": "74.0,76.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Switching Loss"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "A single-phase 400 V, 50 Hz transformer has an iron loss of 5000 W at the rated condition. When operated at 200 V, 25 Hz, the iron loss is 2000 W. When operated at 416 V, 52 Hz, the value of the hysteresis loss divided by the eddy current loss is ______.",
+          "answer": "1.4,1.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Transformer Losses"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "A DC shunt generator delivers 45 A at a terminal voltage of 220 V. The armature and the shunt field resistances are 0.01 Ω and 44 Ω respectively. The stray losses are 375 W. The percentage efficiency of the DC generator is ______.",
+          "answer": "86.0,88.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "DC Generators"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "A three-phase, 50 Hz salient-pole synchronous motor has a per-phase direct-axis reactance ($X_d$) of 0.8 pu and a per-phase quadrature-axis reactance ($X_q$) of 0.6 pu. Resistance of the machine is negligible. It is drawing full-load current at 0.8 pf (leading). When the terminal voltage is 1 pu, per-phase induced voltage, in pu, is ______.",
+          "answer": "1.58,1.62",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Synchronous Motors"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "A single-phase, 22 kVA, 2200 V/ 220 V, 50 Hz, distribution transformer is to be connected as an auto-transformer to get an output voltage of 2420 V. Its maximum kVA rating as an auto-transformer is",
+          "options": {
+            "A": "22",
+            "B": "24.2",
+            "C": "242",
+            "D": "2420"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical Machines",
+          "topic": "Auto-Transformers"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "A single-phase full-bridge voltage source inverter (VSI) is fed from a 300 V battery. A pulse of $120^\\circ$ duration is used to trigger the appropriate devices in each half-cycle. The rms value of the fundamental component of the output voltage, in volts, is",
+          "options": {
+            "A": "234",
+            "B": "245",
+            "C": "300",
+            "D": "331"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Electronics",
+          "topic": "Voltage Source Inverter"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "A single-phase transmission line has two conductors each of 10 mm radius. These are fixed at a center-to-center distance of 1 m in a horizontal plane. This is now converted to a three-phase transmission line by introducing a third conductor of the same radius. This conductor is fixed at an equal distance D from the two single-phase conductors. The three-phase line is fully transposed. The positive sequence inductance per phase of the three-phase system is to be 5% more than that of the inductance per conductor of the single-phase system. The distance D, in meters, is ______.",
+          "answer": "1.41,1.47",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Line Inductance"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "In the circuit shown below, the supply voltage is $10 \\sin(1000t)$ volts. The peak value of the steady state current through the 1 Ω resistor, in amperes, is ______.",
+          "image": "q52.png",
+          "answer": "1.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Resonance"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "A dc voltage with ripple is given by $v(t) = [100 + 10 \\sin(\\omega t) - 5 \\sin(3\\omega t)]$ volts. Measurements of this voltage $v(t)$, made by moving-coil and moving-iron voltmeters, show readings of $V_1$ and $V_2$ respectively. The value of $V_2 - V_1$, in volts, is ______.",
+          "answer": "0.30,0.33",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Moving-Coil and Moving-Iron Instruments"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "The circuit below is excited by a sinusoidal source. The value of R, in Ω, for which the admittance of the circuit becomes a pure conductance at all frequencies is ______.",
+          "image": "q54.png",
+          "answer": "14.0,14.2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Resonance"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "In the circuit shown below, the node voltage $V_A$ is ______ V.",
+          "image": "q55.png",
+          "answer": "11.25,11.50",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Nodal Analysis"
+        }
+      ]
+    }
+  ]
+}

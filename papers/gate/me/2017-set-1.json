@@ -1,0 +1,916 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-me-2017-set-1",
+  "exam": "GATE",
+  "branch": "ME",
+  "year": 2017,
+  "set": 1,
+  "title": "GATE 2017 Mechanical Engineering, Set 1",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "ME1-2017.pdf",
+    "answerKey": "official"
+  },
+  "sections": [
+    {
+      "title": "Mechanical Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "The product of eigenvalues of the matrix P is\n\n$$\\text{P} = \\begin{bmatrix} 2 & 0 & 1 \\\\ 4 & -3 & 3 \\\\ 0 & 2 & -1 \\end{bmatrix}$$",
+          "options": {
+            "A": "$-6$",
+            "B": "2",
+            "C": "6",
+            "D": "$-2$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of $\\lim_{x \\to 0} \\frac{x^3 - \\sin(x)}{x}$ is",
+          "options": {
+            "A": "0",
+            "B": "3",
+            "C": "1",
+            "D": "$-1$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Limits"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following partial differential equation for $u(x, y)$ with the constant $c > 1$:\n\n$$\\frac{\\partial u}{\\partial y} + c \\frac{\\partial u}{\\partial x} = 0$$\n\nSolution of this equation is",
+          "options": {
+            "A": "$u(x, y) = f(x + cy)$",
+            "B": "$u(x, y) = f(x - cy)$",
+            "C": "$u(x, y) = f(cx + y)$",
+            "D": "$u(x, y) = f(cx - y)$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Partial Differential Equations"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "The differential equation $\\frac{d^2y}{dx^2} + 16y = 0$ for $y(x)$ with the two boundary conditions $\\left. \\frac{dy}{dx} \\right|_{x=0} = 1$ and $\\left. \\frac{dy}{dx} \\right|_{x=\\frac{\\pi}{2}} = -1$ has",
+          "options": {
+            "A": "no solution",
+            "B": "exactly two solutions",
+            "C": "exactly one solution",
+            "D": "infinitely many solutions"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 5,
+          "type": "NUMERIC",
+          "text": "A six-face fair dice is rolled a large number of times. The mean value of the outcomes is ______",
+          "answer": "3.5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "For steady flow of a viscous incompressible fluid through a circular pipe of constant diameter, the average velocity in the fully developed region is constant. Which one of the following statements about the average velocity in the developing region is TRUE?",
+          "options": {
+            "A": "It increases until the flow is fully developed.",
+            "B": "It is constant and is equal to the average velocity in the fully developed region.",
+            "C": "It decreases until the flow is fully developed.",
+            "D": "It is constant but is always lower than the average velocity in the fully developed region."
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Pipe Flow"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the two-dimensional velocity field given by $\\vec{V} = (5 + a_1x + b_1y)\\hat{i} + (4 + a_2x + b_2y)\\hat{j}$, where $a_1, b_1, a_2$ and $b_2$ are constants. Which one of the following conditions needs to be satisfied for the flow to be incompressible?",
+          "options": {
+            "A": "$a_1 + b_1 = 0$",
+            "B": "$a_1 + b_2 = 0$",
+            "C": "$a_2 + b_2 = 0$",
+            "D": "$a_2 + b_1 = 0$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Fluid Kinematics"
+        },
+        {
+          "number": 8,
+          "type": "NUMERIC",
+          "text": "Water (density = 1000 $\\text{kg/m}^3$) at ambient temperature flows through a horizontal pipe of uniform cross section at the rate of 1 kg/s. If the pressure drop across the pipe is 100 kPa, the minimum power required to pump the water across the pipe, in watts, is ______",
+          "answer": "100",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Pipe Flow"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following is NOT a rotating machine?",
+          "options": {
+            "A": "Centrifugal pump",
+            "B": "Gear pump",
+            "C": "Jet pump",
+            "D": "Vane pump"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Hydraulic Machines"
+        },
+        {
+          "number": 10,
+          "type": "NUMERIC",
+          "text": "Saturated steam at 100°C condenses on the outside of a tube. Cold fluid enters the tube at 20 °C and exits at 50 °C. The value of the Log Mean Temperature Difference (LMTD) is ______°C.",
+          "answer": "63.5,64",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Heat Exchangers"
+        },
+        {
+          "number": 11,
+          "type": "NUMERIC",
+          "text": "The molar specific heat at constant volume of an ideal gas is equal to 2.5 times the universal gas constant (8.314 J/mol·K). When the temperature increases by 100 K, the change in molar specific enthalpy is ______ J/mol.",
+          "answer": "2908,2911",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Ideal Gases"
+        },
+        {
+          "number": 12,
+          "type": "NUMERIC",
+          "text": "A heat pump absorbs 10 kW of heat from outside environment at 250 K while absorbing 15 kW of work. It delivers the heat to a room that must be kept warm at 300 K. The Coefficient of Performance (COP) of the heat pump is ______",
+          "answer": "1.60,1.70",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Heat Pumps"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "The Poisson’s ratio for a perfectly incompressible linear elastic material is",
+          "options": {
+            "A": "1",
+            "B": "0.5",
+            "C": "0",
+            "D": "infinity"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Mechanics of Materials",
+          "topic": "Elastic Constants"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "A particle of unit mass is moving on a plane. Its trajectory, in polar coordinates, is given by $r(t) = t^2, \\theta(t) = t$, where $t$ is time. The kinetic energy of the particle at time $t = 2$ is",
+          "options": {
+            "A": "4",
+            "B": "12",
+            "C": "16",
+            "D": "24"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mechanics",
+          "topic": "Kinetic Energy"
+        },
+        {
+          "number": 15,
+          "type": "NUMERIC",
+          "text": "A motor driving a solid circular steel shaft transmits 40 kW of power at 500 rpm. If the diameter of the shaft is 40 mm, the maximum shear stress in the shaft is ______ MPa.",
+          "answer": "60,61",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Torsion"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a beam with circular cross-section of diameter $d$. The ratio of the second moment of area about the neutral axis to the section modulus of the area is",
+          "options": {
+            "A": "$\\frac{d}{2}$",
+            "B": "$\\frac{\\pi d}{2}$",
+            "C": "$d$",
+            "D": "$\\pi d$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Mechanics of Materials",
+          "topic": "Section Modulus"
+        },
+        {
+          "number": 17,
+          "type": "NUMERIC",
+          "text": "The following figure shows the velocity-time plot for a particle traveling along a straight line. The distance covered by the particle from $t = 0$ to $t = 5$ s is ______ m.",
+          "image": "q17.png",
+          "answer": "10",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Kinematics of Particles"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "The damping ratio for a viscously damped spring mass system, governed by the relationship $m\\frac{\\text{d}^2x}{\\text{d}t^2} + c\\frac{\\text{d}x}{\\text{d}t} + kx = F(t)$, is given by",
+          "options": {
+            "A": "$\\sqrt{\\frac{c}{mk}}$",
+            "B": "$\\frac{c}{2\\sqrt{km}}$",
+            "C": "$\\frac{c}{\\sqrt{km}}$",
+            "D": "$\\sqrt{\\frac{c}{2mk}}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Damped Vibration"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the schematic of a riveted lap joint subjected to tensile load $F$, as shown below. Let $d$ be the diameter of the rivets, and $S_f$ be the maximum permissible tensile stress in the plates. What should be the minimum value for the thickness of the plates to guard against tensile failure of the plates? Assume the plates to be identical.",
+          "image": "q19.png",
+          "options": {
+            "A": "$\\frac{F}{S_f(W-2d)}$",
+            "B": "$\\frac{F}{S_fW}$",
+            "C": "$\\frac{F}{S_f(W-d)}$",
+            "D": "$\\frac{2F}{S_fW}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Machine Design",
+          "topic": "Riveted Joints"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "Cylindrical pins of diameter $15^{\\pm 0.020}$ mm are being produced on a machine. Statistical quality control tests show a mean of 14.995 mm and standard deviation of 0.004 mm. The process capability index $Cp$ is",
+          "options": {
+            "A": "0.833",
+            "B": "1.667",
+            "C": "3.333",
+            "D": "3.750"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Industrial Engineering",
+          "topic": "Quality Control"
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "In a metal forming operation when the material has just started yielding, the principal stresses are $\\sigma_1 = +180\\ \\text{MPa}$, $\\sigma_2 = -100\\ \\text{MPa}$, $\\sigma_3 = 0$. Following von Mises’ criterion, the yield stress is ______ MPa.",
+          "answer": "245,246",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Theories of Failure"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the processes with their characteristics.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Process} & \\text{Characteristics} \\\\ \\hline \\text{P: Electrical Discharge} & \\text{1. No residual stress} \\\\ \\text{Machining} & \\\\ \\hline \\text{Q: Ultrasonic machining} & \\text{2. Machining of electrically} \\\\ & \\text{conductive materials} \\\\ \\hline \\text{R: Chemical machining} & \\text{3. Machining of glass} \\\\ \\hline \\text{S: Ion Beam Machining} & \\text{4. Nano-machining} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P-2, Q-3, R-1, S-4",
+            "B": "P-3, Q-2, R-1, S-4",
+            "C": "P-3, Q-2, R-4, S-1",
+            "D": "P-2, Q-4, R-3, S-1"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Unconventional Machining"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "In an arc welding process, welding speed is doubled. Assuming all other process parameters to be constant, the cross sectional area of the weld bead will",
+          "options": {
+            "A": "increase by 25 %",
+            "B": "increase by 50 %",
+            "C": "reduce by 25 %",
+            "D": "reduce by 50 %"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Welding"
+        },
+        {
+          "number": 24,
+          "type": "NUMERIC",
+          "text": "Metric thread of 0.8 mm pitch is to be cut on a lathe. Pitch of the lead screw is 1.5 mm. If the spindle rotates at 1500 rpm, the speed of rotation of the lead screw (rpm) will be ______",
+          "answer": "800",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Thread Cutting"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "In the engineering stress-strain curve for mild steel, the Ultimate Tensile Strength (UTS) refers to",
+          "options": {
+            "A": "Yield stress",
+            "B": "Proportional limit",
+            "C": "Maximum stress",
+            "D": "Fracture stress"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Stress-Strain Curve"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the matrix\n\n$$\\text{P} = \\begin{bmatrix} \\frac{1}{\\sqrt{2}} & 0 & \\frac{1}{\\sqrt{2}} \\\\ 0 & 1 & 0 \\\\ \\frac{-1}{\\sqrt{2}} & 0 & \\frac{1}{\\sqrt{2}} \\end{bmatrix}.$$\n\nWhich one of the following statements about P is INCORRECT?",
+          "options": {
+            "A": "Determinant of P is equal to 1.",
+            "B": "P is orthogonal.",
+            "C": "Inverse of P is equal to its transpose.",
+            "D": "All eigenvalues of P are real numbers."
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrices"
+        },
+        {
+          "number": 27,
+          "type": "NUMERIC",
+          "text": "For the vector $\\vec{V} = 2yz\\,\\hat{i} + 3xz\\,\\hat{j} + 4xy\\,\\hat{k}$, the value of $\\nabla . \\left( \\nabla \\times \\vec{V} \\right)$ is ______",
+          "answer": "0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "A parametric curve defined by $x = \\cos\\left(\\frac{\\pi u}{2}\\right), y = \\sin\\left(\\frac{\\pi u}{2}\\right)$ in the range $0 \\le u \\le 1$ is rotated about the X- axis by 360 degrees. Area of the surface generated is",
+          "options": {
+            "A": "$\\frac{\\pi}{2}$",
+            "B": "$\\pi$",
+            "C": "$2\\pi$",
+            "D": "$4\\pi$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Engineering Mathematics",
+          "topic": "Surface of Revolution"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "P (0, 3), Q (0.5, 4), and R (1, 5) are three points on the curve defined by $f(x)$. Numerical integration is carried out using both Trapezoidal rule and Simpson’s rule within limits $x = 0$ and $x = 1$ for the curve. The difference between the two results will be",
+          "options": {
+            "A": "0",
+            "B": "0.25",
+            "C": "0.5",
+            "D": "1"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Integration"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "The velocity profile inside the boundary layer for flow over a flat plate is given as $\\frac{u}{U_\\infty} = \\sin\\left(\\frac{\\pi}{2}\\frac{y}{\\delta}\\right)$, where $U_\\infty$ is the free stream velocity and $\\delta$ is the local boundary layer thickness. If $\\delta^*$ is the local displacement thickness, the value of $\\frac{\\delta^*}{\\delta}$ is",
+          "options": {
+            "A": "$\\frac{2}{\\pi}$",
+            "B": "$1 - \\frac{2}{\\pi}$",
+            "C": "$1 + \\frac{2}{\\pi}$",
+            "D": "0"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Fluid Mechanics",
+          "topic": "Boundary Layer"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider steady flow of an incompressible fluid through two long and straight pipes of diameters $d_1$ and $d_2$ arranged in series. Both pipes are of equal length and the flow is turbulent in both pipes. The friction factor for turbulent flow though pipes is of the form, $f = K(\\text{Re})^{-n}$, where $K$ and $n$ are known positive constants and Re is the Reynolds number. Neglecting minor losses, the ratio of the frictional pressure drop in pipe 1 to that in pipe 2, $\\left(\\frac{\\Delta P_1}{\\Delta P_2}\\right)$, is given by",
+          "options": {
+            "A": "$\\left(\\frac{d_2}{d_1}\\right)^{(5-n)}$",
+            "B": "$\\left(\\frac{d_2}{d_1}\\right)^{5}$",
+            "C": "$\\left(\\frac{d_2}{d_1}\\right)^{(3-n)}$",
+            "D": "$\\left(\\frac{d_2}{d_1}\\right)^{(5+n)}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Fluid Mechanics",
+          "topic": "Pipe Flow",
+          "note": "\"though pipes\" is printed so in the paper (through)."
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "For a steady flow, the velocity field is $\\vec{V} = (-x^2 + 3y)\\hat{i} + (2xy)\\hat{j}$. The magnitude of the acceleration of a particle at $(1, -1)$ is",
+          "options": {
+            "A": "2",
+            "B": "1",
+            "C": "$2\\sqrt{5}$",
+            "D": "0"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Fluid Mechanics",
+          "topic": "Fluid Kinematics"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "One kg of an ideal gas (gas constant, $R = 400\\ \\text{J/kg.K}$ ; specific heat at constant volume, $c_v = 1000\\ \\text{J/kg.K}$) at 1 bar, and 300 K is contained in a sealed rigid cylinder. During an adiabatic process, 100 kJ of work is done on the system by a stirrer. The increase in entropy of the system is ______ J/K.",
+          "answer": "285,289",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Entropy"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "The pressure ratio across a gas turbine (for air, specific heat at constant pressure, $c_p = 1040\\ \\text{J/kg.K}$ and ratio of specific heats, $\\gamma = 1.4$) is 10. If the inlet temperature to the turbine is 1200 K and the isentropic efficiency is 0.9, the gas temperature at turbine exit is ______ K.",
+          "answer": "675,684",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Gas Turbines"
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "Moist air is treated as an ideal gas mixture of water vapor and dry air (molecular weight of air = 28.84 and molecular weight of water = 18). At a location, the total pressure is 100 kPa, the temperature is 30 °C and the relative humidity is 55%. Given that the saturation pressure of water at 30 °C is 4246 Pa, the mass of water vapor per kg of dry air is ______ grams.",
+          "answer": "14.7,15.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Psychrometrics"
+        },
+        {
+          "number": 36,
+          "type": "NUMERIC",
+          "text": "Air contains 79% $\\text{N}_2$ and 21% $\\text{O}_2$ on a molar basis. Methane ($\\text{CH}_4$) is burned with 50% excess air than required stoichiometrically. Assuming complete combustion of methane, the molar percentage of $\\text{N}_2$ in the products is ______",
+          "answer": "72,75",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Combustion"
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "Two black surfaces, AB and BC, of lengths 5 m and 6 m, respectively, are oriented as shown. Both surfaces extend infinitely into the third dimension. Given that view factor $F_{12} = 0.5$, $T_1 = 800\\text{K}$, $T_2 = 600\\text{K}$, $T_{\\text{surrounding}} = 300\\text{K}$ and Stefan Boltzmann constant, $\\sigma = 5.67 \\times 10^{-8}\\text{W/(m}^2\\text{K}^4\\text{)}$, the heat transfer rate from Surface 2 to the surrounding environment is ______ kW.",
+          "image": "q37.png",
+          "answer": null,
+          "cancelled": true,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Radiation",
+          "note": "The official key says \"Mark to all\"."
+        },
+        {
+          "number": 38,
+          "type": "NUMERIC",
+          "text": "Heat is generated uniformly in a long solid cylindrical rod (diameter = 10 mm) at the rate of $4 \\times 10^7\\ \\text{W/m}^3$. The thermal conductivity of the rod material is 25 W/m.K. Under steady state conditions, the temperature difference between the centre and the surface of the rod is ______°C.",
+          "answer": "10",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Conduction with Heat Generation"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "An initially stress-free massless elastic beam of length $L$ and circular cross-section with diameter $d$ ($d \\ll L$) is held fixed between two walls as shown. The beam material has Young’s modulus $E$ and coefficient of thermal expansion $\\alpha$.\n\nIf the beam is slowly and uniformly heated, the temperature rise required to cause the beam to buckle is proportional to",
+          "image": "q39.png",
+          "options": {
+            "A": "$d$",
+            "B": "$d^2$",
+            "C": "$d^3$",
+            "D": "$d^4$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Mechanics of Materials",
+          "topic": "Thermal Stress and Buckling"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "A point mass of 100 kg is dropped onto a massless elastic bar (cross-sectional area = 100 $\\text{mm}^2$, length = 1 m, Young’s modulus = 100 GPa) from a height $H$ of 10 mm as shown (Figure is not to scale). If g = 10 $\\text{m/s}^2$, the maximum compression of the elastic bar is ______ mm.",
+          "image": "q40.png",
+          "answer": "1.50,1.52",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Impact Loading"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "Two disks A and B with identical mass ($m$) and radius ($R$) are initially at rest. They roll down from the top of identical inclined planes without slipping. Disk A has all of its mass concentrated at the rim, while Disk B has its mass uniformly distributed. At the bottom of the plane, the ratio of velocity of the center of disk A to the velocity of the center of disk B is",
+          "options": {
+            "A": "$\\sqrt{\\frac{3}{4}}$",
+            "B": "$\\sqrt{\\frac{3}{2}}$",
+            "C": "1",
+            "D": "$\\sqrt{2}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Engineering Mechanics",
+          "topic": "Rolling Motion"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "A rectangular region in a solid is in a state of plane strain. The $(x, y)$ coordinates of the corners of the undeformed rectangle are given by P(0,0), Q(4,0), R(4,3), S(0,3). The rectangle is subjected to uniform strains, $\\varepsilon_{xx} = 0.001$, $\\varepsilon_{yy} = 0.002$, $\\gamma_{xy} = 0.003$. The deformed length of the elongated diagonal, $\\underline{\\text{upto three decimal places}}$, is ______ units.",
+          "answer": "5.013,5.015",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Plane Strain"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "A machine element has an ultimate strength ($\\sigma_u$) of 600 $\\text{N/mm}^2$, and endurance limit ($\\sigma_{en}$) of 250 $\\text{N/mm}^2$. The fatigue curve for the element on a log-log plot is shown below. If the element is to be designed for a finite life of 10000 cycles, the maximum amplitude of a completely reversed operating stress is ______ $\\text{N/mm}^2$.",
+          "image": "q43.png",
+          "answer": "370,390",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Fatigue"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "A horizontal bar, fixed at one end $(x = 0)$, has a length of 1 m, and cross-sectional area of 100 $\\text{mm}^2$. Its elastic modulus varies along its length as given by $E(x) = 100\\ e^{-x}$ GPa, where $x$ is the length coordinate (in m) along the axis of the bar. An axial tensile load of 10 kN is applied at the free end $(x = 1)$. The axial displacement of the free end is ______ mm.",
+          "answer": "1.70,1.72",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Axial Deformation"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "In an epicyclic gear train, shown in the figure, the outer ring gear is fixed, while the sun gear rotates counterclockwise at 100 rpm. Let the number of teeth on the sun, planet and outer gears to be 50, 25, and 100, respectively. The ratio of magnitudes of angular velocity of the planet gear to the angular velocity of the carrier arm is ______.",
+          "image": "q45.png",
+          "answer": "3",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Gear Trains"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "A thin uniform rigid bar of length $L$ and mass $M$ is hinged at point O, located at a distance of $\\frac{L}{3}$ from one of its ends. The bar is further supported using springs, each of stiffness $k$, located at the two ends. A particle of mass $m = \\frac{M}{4}$ is fixed at one end of the bar, as shown in the figure. For small rotations of the bar about O, the natural frequency of the system is",
+          "image": "q46.png",
+          "options": {
+            "A": "$\\sqrt{\\frac{5k}{M}}$",
+            "B": "$\\sqrt{\\frac{5k}{2M}}$",
+            "C": "$\\sqrt{\\frac{3k}{2M}}$",
+            "D": "$\\sqrt{\\frac{3k}{M}}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Free Vibration"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "For an inline slider-crank mechanism, the lengths of the crank and connecting rod are 3 m and 4 m, respectively. At the instant when the connecting rod is perpendicular to the crank, if the velocity of the slider is 1 m/s, the magnitude of angular velocity (upto 3 decimal points accuracy) of the crank is ______ radian/s.",
+          "answer": "0.26,0.29",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Slider-Crank Mechanism"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "A 10 mm deep cylindrical cup with diameter of 15 mm is drawn from a circular blank. Neglecting the variation in the sheet thickness, the diameter (upto 2 decimal points accuracy) of the blank is ______ mm.",
+          "answer": "28.71,28.73",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Sheet Metal Forming"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "Circular arc on a part profile is being machined on a vertical CNC milling machine. CNC part program using metric units with absolute dimensions is listed below:\n\n```\n--------------------------------\nN60 G01 X 30 Y 55 Z -5 F50\nN70 G02 X 50 Y 35  R 20\nN80 G01 Z 5\n---------------------------------\n```\n\nThe coordinates of the centre of the circular arc are:",
+          "options": {
+            "A": "(30, 55)",
+            "B": "(50, 55)",
+            "C": "(50, 35)",
+            "D": "(30, 35)"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Materials and Manufacturing",
+          "topic": "CNC Machining"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "Assume that the surface roughness profile is triangular as shown schematically in the figure. If the peak to valley height is 20 μm, the central line average surface roughness $R_a$ (in μm) is",
+          "image": "q50.png",
+          "options": {
+            "A": "5",
+            "B": "6.67",
+            "C": "10",
+            "D": "20"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Materials and Manufacturing",
+          "topic": "Surface Roughness"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "Two models, P and Q, of a product earn profits of Rs. 100 and Rs. 80 per piece, respectively. Production times for P and Q are 5 hours and 3 hours, respectively, while the total production time available is 150 hours. For a total batch size of 40, to maximize profit, the number of units of P to be produced is ______",
+          "answer": "15",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "Linear Programming"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "Following data refers to the jobs (P, Q, R, S) which have arrived at a machine for scheduling. The shortest possible average flow time is ______ days.\n\n$$\\begin{array}{|c|c|}\\hline \\text{Job} & \\text{Processing Time (days)} \\\\ \\hline \\text{P} & 15 \\\\ \\hline \\text{Q} & 9 \\\\ \\hline \\text{R} & 22 \\\\ \\hline \\text{S} & 12 \\\\ \\hline \\end{array}$$",
+          "answer": "31",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "Scheduling"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "A block of length 200 mm is machined by a slab milling cutter 34 mm in diameter. The depth of cut and table feed are set at 2 mm and 18 mm/minute, respectively. Considering the approach and the over travel of the cutter to be same, the minimum estimated machining time per pass is ______ minutes.",
+          "answer": "11.95,12.05",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Milling"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "A sprue in a sand mould has a top diameter of 20 mm and height of 200 mm. The velocity of the molten metal at the entry of the sprue is 0.5 m/s. Assume acceleration due to gravity as 9.8 $\\text{m/s}^2$ and neglect all losses. If the mould is well ventilated, the velocity (upto 3 decimal points accuracy) of the molten metal at the bottom of the sprue is ______ m/s.",
+          "answer": "2.04,2.07",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "Two cutting tools with tool life equations given below are being compared:\n\nTool 1: $VT^{0.1} = 150$\nTool 2: $VT^{0.3} = 300$\n\nwhere $V$ is cutting speed in m/minute and $T$ is tool life in minutes. The breakeven cutting speed beyond which Tool 2 will have a higher tool life is ______ m/minute.",
+          "answer": "105,107",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Tool Life"
+        }
+      ]
+    },
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 56,
+          "type": "SINGLE_CORRECT",
+          "text": "He was one of my best ______ and I felt his loss ______.",
+          "options": {
+            "A": "friend, keenly",
+            "B": "friends, keen",
+            "C": "friend, keener",
+            "D": "friends, keenly"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 57,
+          "type": "SINGLE_CORRECT",
+          "text": "As the two speakers became increasingly agitated, the debate became ______.",
+          "options": {
+            "A": "lukewarm",
+            "B": "poetic",
+            "C": "forgiving",
+            "D": "heated"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 58,
+          "type": "SINGLE_CORRECT",
+          "text": "A right-angled cone (with base radius 5 cm and height 12 cm), as shown in the figure below, is rolled on the ground keeping the point P fixed until the point Q (at the base of the cone, as shown) touches the ground again.\n\nBy what angle (in radians) about P does the cone travel?",
+          "image": "ga-q58.png",
+          "options": {
+            "A": "$\\frac{5\\pi}{12}$",
+            "B": "$\\frac{5\\pi}{24}$",
+            "C": "$\\frac{24\\pi}{5}$",
+            "D": "$\\frac{10\\pi}{13}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Geometry"
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "In a company with 100 employees, 45 earn Rs. 20,000 per month, 25 earn Rs. 30,000, 20 earn Rs. 40,000, 8 earn Rs. 60,000, and 2 earn Rs. 150,000. The median of the salaries is",
+          "options": {
+            "A": "Rs. 20,000",
+            "B": "Rs. 30,000",
+            "C": "Rs. 32,300",
+            "D": "Rs. 40,000"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Statistics"
+        },
+        {
+          "number": 60,
+          "type": "SINGLE_CORRECT",
+          "text": "P, Q, and R talk about S’s car collection. P states that S has at least 3 cars. Q believes that S has less than 3 cars. R indicates that to his knowledge, S has at least one car. Only one of P, Q and R is right. The number of cars owned by S is",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "3",
+            "D": "Cannot be determined"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Logical Reasoning"
+        },
+        {
+          "number": 61,
+          "type": "SINGLE_CORRECT",
+          "text": "“Here, throughout the early 1820s, Stuart continued to fight his losing battle to allow his sepoys to wear their caste-marks and their own choice of facial hair on parade, being again reprimanded by the commander-in-chief. His retort that ‘A stronger instance than this of European prejudice with relation to this country has never come under my observations’ had no effect on his superiors.”\n\nAccording to this paragraph, which of the statements below is most accurate?",
+          "options": {
+            "A": "Stuart’s commander-in-chief was moved by this demonstration of his prejudice.",
+            "B": "The Europeans were accommodating of the sepoys’ desire to wear their caste-marks.",
+            "C": "Stuart’s ‘losing battle’ refers to his inability to succeed in enabling sepoys to wear caste-marks.",
+            "D": "The commander-in-chief was exempt from the European prejudice that dictated how the sepoys were to dress."
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "What is the sum of the missing digits in the subtraction problem below?\n\n$$\\begin{array}{cccccc} & 5 & \\_ & \\_ & \\_ & \\_ \\\\ - & 4 & 8 & \\_ & 8 & 9 \\\\ \\hline & & 1 & 1 & 1 & 1 \\end{array}$$",
+          "options": {
+            "A": "8",
+            "B": "10",
+            "C": "11",
+            "D": "Cannot be determined"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Number Puzzles"
+        },
+        {
+          "number": 63,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $\\text{S}_1$ be the plane figure consisting of the points $(x, y)$ given by the inequalities $|x - 1| \\le 2$ and $|y + 2| \\le 3$. Let $\\text{S}_2$ be the plane figure given by the inequalities $x - y \\ge -2$, $y \\ge 1$, and $x \\le 3$. Let S be the union of $\\text{S}_1$ and $\\text{S}_2$. The area of S is",
+          "options": {
+            "A": "26",
+            "B": "28",
+            "C": "32",
+            "D": "34"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Coordinate Geometry"
+        },
+        {
+          "number": 64,
+          "type": "SINGLE_CORRECT",
+          "text": "Two very famous sportsmen Mark and Steve happened to be brothers, and played for country K. Mark teased James, an opponent from country E, “There is no way you are good enough to play for your country.” James replied, “Maybe not, but at least I am the best player in my own family.”\n\nWhich one of the following can be inferred from this conversation?",
+          "options": {
+            "A": "Mark was known to play better than James",
+            "B": "Steve was known to play better than Mark",
+            "C": "James and Steve were good friends",
+            "D": "James played better than Steve"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Logical Reasoning"
+        },
+        {
+          "number": 65,
+          "type": "SINGLE_CORRECT",
+          "text": "The growth of bacteria (lactobacillus) in milk leads to curd formation. A minimum bacterial population density of 0.8 (in suitable units) is needed to form curd. In the graph below, the population density of lactobacillus in 1 litre of milk is plotted as a function of time, at two different temperatures, 25 °C and 37 °C.\n\nConsider the following statements based on the data shown above:\n\ni. The growth in bacterial population stops earlier at 37 °C as compared to 25 °C\nii. The time taken for curd formation at 25 °C is twice the time taken at 37 °C\n\nWhich one of the following options is correct?",
+          "image": "ga-q65.png",
+          "options": {
+            "A": "Only i",
+            "B": "Only ii",
+            "C": "Both i and ii",
+            "D": "Neither i nor ii"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Data Interpretation"
+        }
+      ]
+    }
+  ]
+}

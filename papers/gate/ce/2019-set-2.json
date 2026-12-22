@@ -1,0 +1,939 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ce-2019-set-2",
+  "exam": "GATE",
+  "branch": "CE",
+  "year": 2019,
+  "set": 2,
+  "title": "GATE 2019 Civil Engineering, Set 2",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2026.iitg.ac.in",
+    "file": "CE2-2019.pdf",
+    "answerKey": "official"
+  },
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Daytime temperatures in Delhi can ______ $40^\\circ\\text{C}$.",
+          "options": {
+            "A": "get",
+            "B": "stand",
+            "C": "reach",
+            "D": "peak"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Word Usage"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The growth rate of ABC Motors in 2017 was the same ______ XYZ Motors in 2016.",
+          "options": {
+            "A": "as off",
+            "B": "as those of",
+            "C": "as that off",
+            "D": "as that of"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Comparisons"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Suresh wanted to lay a new carpet in his new mansion with an area of 70 × 55 sq. mts. However an area of 550 sq. mts. had to be left out for flower pots. If the cost of carpet is Rs. 50 per sq. mts., how much money (in Rs.) will be spent by Suresh for the carpet now?",
+          "options": {
+            "A": "Rs. 1,65,000",
+            "B": "Rs. 1,92,500",
+            "C": "Rs. 2,75,000",
+            "D": "Rs. 1,27,500"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Area and Cost"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "A retaining wall with measurements 30m × 12m × 6m was constructed with bricks of dimensions 8cm × 6cm × 6cm. If 60% of the wall consists of bricks, the number of bricks used for the construction is ______ lakhs.",
+          "options": {
+            "A": "30",
+            "B": "40",
+            "C": "45",
+            "D": "75"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Volume"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Hima Das was ______ only Indian athlete to win ______ gold for India.",
+          "options": {
+            "A": "the, many",
+            "B": "the, a",
+            "C": "an, a",
+            "D": "an, the"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Articles"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Mohan, the manager, wants his four workers to work in pairs. No pair should work for more than 5 hours. Ram and John have worked together for 5 hours. Krishna and Amir have worked as a team for 2 hours. Krishna does not want to work with Ram. Whom should Mohan allot to work with John, if he wants all the workers to continue working?",
+          "options": {
+            "A": "Amir",
+            "B": "Krishna",
+            "C": "Ram",
+            "D": "None of the three"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical Reasoning"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Population of state X increased by $x$% and the population of state Y increased by $y$% from 2001 to 2011. Assume that $x$ is greater than $y$. Let P be the ratio of the population of state X to state Y in a given year. The percentage increase in P from 2001 to 2011 is ______.",
+          "options": {
+            "A": "$\\frac{x}{y}$",
+            "B": "$x - y$",
+            "C": "$\\frac{100(x-y)}{100+x}$",
+            "D": "$\\frac{100(x-y)}{100+y}$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Percentage"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "The Newspaper reports that over 500 hectares of tribal land spread across 28 tribal settlements in Mohinitampuram forest division have already been “alienated”. A top forest official said, “First the tribals are duped out of their land holdings. Second, the families thus rendered landless are often forced to encroach further into the forests”.\n\nOn the basis of the information available in the paragraph, ______ is/are responsible for duping the tribals.",
+          "options": {
+            "A": "forest officials",
+            "B": "landless families",
+            "C": "The Newspaper",
+            "D": "it cannot be inferred who"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Passage Inference"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "An oil tank can be filled by pipe X in 5 hours and pipe Y in 4 hours, each pump working on its own. When the oil tank is full and the drainage hole is open, the oil is drained in 20 hours. If initially the tank was empty and someone started the two pumps together but left the drainage hole open, how many hours will it take for the tank to be filled? (Assume that the rate of drainage is independent of the Head)",
+          "options": {
+            "A": "1.50",
+            "B": "2.00",
+            "C": "2.50",
+            "D": "4.00"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Pipes and Cisterns"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "“Popular Hindi fiction, despite – or perhaps because of – its wide reach, often does not appear in our cinema. As ideals that viewers are meant to look up to rather than identify with, Hindi film protagonists usually read books of aspirational value: textbooks, English books, or high value literature.”\n\nWhich one of the following CANNOT be inferred from the paragraph above?",
+          "options": {
+            "A": "Though popular Hindi fiction has wide reach, it often does not appear in the movies",
+            "B": "Protagonists in Hindi movies, being ideals for viewers, read only books of aspirational value",
+            "C": "Textbooks, English books or high literature have aspirational value, but not popular Hindi fiction",
+            "D": "People do not look up to writers of textbooks, English books or high value literature"
+          },
+          "answer": "B",
+          "alsoAccepted": [
+            "D"
+          ],
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Passage Inference",
+          "note": "Official key: B OR D."
+        }
+      ]
+    },
+    {
+      "title": "Civil Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Euclidean norm (length) of the vector $[4 \\quad -2 \\quad -6]^T$ is",
+          "options": {
+            "A": "$\\sqrt{12}$",
+            "B": "$\\sqrt{24}$",
+            "C": "$\\sqrt{48}$",
+            "D": "$\\sqrt{56}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Norm"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The Laplace transform of $\\sinh(at)$ is",
+          "options": {
+            "A": "$\\frac{a}{s^2 - a^2}$",
+            "B": "$\\frac{a}{s^2 + a^2}$",
+            "C": "$\\frac{s}{s^2 - a^2}$",
+            "D": "$\\frac{s}{s^2 + a^2}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "The following inequality is true for all $x$ close to 0.\n\n$$2 - \\frac{x^2}{3} < \\frac{x \\sin x}{1 - \\cos x} < 2$$\n\nWhat is the value of $\\lim_{x \\to 0}\\frac{x \\sin x}{1 - \\cos x}$?",
+          "options": {
+            "A": "0",
+            "B": "1/2",
+            "C": "1",
+            "D": "2"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Limits"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "What is curl of the vector field $2x^2y\\mathbf{i} + 5z^2\\mathbf{j} - 4yz\\mathbf{k}$?",
+          "options": {
+            "A": "$6z\\mathbf{i} + 4x\\mathbf{j} - 2x^2\\mathbf{k}$",
+            "B": "$6z\\mathbf{i} - 8xy\\mathbf{j} + 2x^2y\\mathbf{k}$",
+            "C": "$-14z\\mathbf{i} + 6y\\mathbf{j} + 2x^2\\mathbf{k}$",
+            "D": "$-14z\\mathbf{i} - 2x^2\\mathbf{k}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "A closed thin-walled tube has thickness, $t$, mean enclosed area within the boundary of the centerline of tube’s thickness, $A_m$, and shear stress, $\\tau$. Torsional moment of resistance, $T$, of the section would be",
+          "options": {
+            "A": "$0.5\\tau A_m t$",
+            "B": "$\\tau A_m t$",
+            "C": "$2\\tau A_m t$",
+            "D": "$4\\tau A_m t$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Torsion"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "A steel column is restrained against both translation and rotation at one end and is restrained only against rotation but free to translate at the other end. Theoretical and design (IS:800- 2007) values, respectively, of effective length factor of the column are",
+          "options": {
+            "A": "1.0 and 1.0",
+            "B": "1.2 and 1.0",
+            "C": "1.2 and 1.2",
+            "D": "1.0 and 1.2"
+          },
+          "answer": "C",
+          "alsoAccepted": [
+            "D"
+          ],
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Effective Length of Columns",
+          "note": "Official key: C OR D."
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "If the fineness modulus of a sample of fine aggregates is 4.3, the mean size of the particles in the sample is between",
+          "options": {
+            "A": "150 $\\mu\\text{m}$ and 300 $\\mu\\text{m}$",
+            "B": "300 $\\mu\\text{m}$ and 600 $\\mu\\text{m}$",
+            "C": "1.18 mm and 2.36 mm",
+            "D": "2.36 mm and 4.75 mm"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Construction Materials and Management",
+          "topic": "Aggregates"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "For a channel section subjected to a downward vertical shear force at its centroid, which one of the following represents the correct distribution of shear stress in flange and web?",
+          "optionImages": {
+            "A": "q8-a.png",
+            "B": "q8-b.png",
+            "C": "q8-c.png",
+            "D": "q8-d.png"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Shear Stress Distribution"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following options contains ONLY primary air pollutants?",
+          "options": {
+            "A": "Hydrocarbons and nitrogen oxides",
+            "B": "Hydrocarbons and ozone",
+            "C": "Ozone and peroxyacetyl nitrate",
+            "D": "Nitrogen oxides and peroxyacetyl nitrate"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Air Pollutants"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Analysis of a water sample revealed that the sample contains the following species.\n\n$\\text{CO}_3^{2-}$, $\\text{Na}^+$, $\\text{H}^+$, $\\text{PO}_4^{3-}$, $\\text{Al}^{3+}$, $\\text{H}_2\\text{CO}_3$, $\\text{Cl}^-$, $\\text{Ca}^{2+}$, $\\text{Mg}^{2+}$, $\\text{HCO}_3^-$, $\\text{Fe}^{2+}$, $\\text{OH}^-$\n\nConcentrations of which of the species will be required to compute alkalinity?",
+          "options": {
+            "A": "$\\text{CO}_3^{2-}$, $\\text{H}^+$, $\\text{HCO}_3^-$, $\\text{OH}^-$",
+            "B": "$\\text{CO}_3^{2-}$, $\\text{H}^+$, $\\text{H}_2\\text{CO}_3$, $\\text{HCO}_3^-$",
+            "C": "$\\text{CO}_3^{2-}$, $\\text{H}_2\\text{CO}_3$, $\\text{HCO}_3^-$, $\\text{OH}^-$",
+            "D": "$\\text{H}^+$, $\\text{H}_2\\text{CO}_3$, $\\text{HCO}_3^-$, $\\text{OH}^-$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Alkalinity"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "Structural failures considered in the mechanistic method of bituminous pavement design are",
+          "options": {
+            "A": "Fatigue and Rutting",
+            "B": "Fatigue and Shear",
+            "C": "Rutting and Shear",
+            "D": "Shear and Slippage"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Flexible Pavement Design"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "A solid sphere of radius, $r$, and made of material with density, $\\rho_s$, is moving through the atmosphere (constant pressure, $p$) with a velocity, $v$. The net force ONLY due to atmospheric pressure ($F_p$) acting on the sphere at any time, $t$, is",
+          "options": {
+            "A": "$\\pi r^2 p$",
+            "B": "$4\\pi r^2 p$",
+            "C": "$\\frac{4}{3}\\pi r^3 \\rho_s \\frac{dv}{dt}$",
+            "D": "zero"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Fluid Pressure"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "The velocity field in a flow system is given by $v = 2\\mathbf{i} + (x + y)\\mathbf{j} + (xyz)\\mathbf{k}$. The acceleration of the fluid at $(1, 1, 2)$ is",
+          "options": {
+            "A": "$2\\mathbf{i} + 10\\mathbf{k}$",
+            "B": "$4\\mathbf{i} + 12\\mathbf{k}$",
+            "C": "$\\mathbf{j} +\\mathbf{k}$",
+            "D": "$4\\mathbf{j} + 10\\mathbf{k}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Fluid Kinematics"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "An inflow hydrograph is routed through a reservoir to produce an outflow hydrograph. The peak flow of the inflow hydrograph is $P_I$ and the time of occurrence of the peak is $t_I$. The peak flow of the outflow hydrograph is $P_O$ and the time of occurrence of the peak is $t_O$. Which one of the following statements is correct?",
+          "options": {
+            "A": "$P_I < P_O$ and $t_I < t_O$",
+            "B": "$P_I < P_O$ and $t_I > t_O$",
+            "C": "$P_I > P_O$ and $t_I < t_O$",
+            "D": "$P_I > P_O$ and $t_I > t_O$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Reservoir Routing"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "An earthen dam of height $H$ is made of cohesive soil whose cohesion and unit weight are $c$ and $\\gamma$, respectively. If the factor of safety against cohesion is $F_c$, the Taylor’s stability number ($S_n$) is",
+          "options": {
+            "A": "$\\frac{\\gamma H}{cF_c}$",
+            "B": "$\\frac{cF_c}{\\gamma H}$",
+            "C": "$\\frac{c}{F_c \\gamma H}$",
+            "D": "$\\frac{F_c \\gamma H}{c}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Slope Stability"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "The notation “SC” as per Indian Standard Soil Classification System refers to",
+          "options": {
+            "A": "Sandy clay",
+            "B": "Silty clay",
+            "C": "Clayey silt",
+            "D": "Clayey sand"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Soil Classification"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "An anisotropic soil deposit has coefficient of permeability in vertical and horizontal directions as $k_z$ and $k_x$, respectively. For constructing a flow net, the horizontal dimension of the problem’s geometry is transformed by a multiplying factor of",
+          "options": {
+            "A": "$\\sqrt{\\frac{k_z}{k_x}}$",
+            "B": "$\\sqrt{\\frac{k_x}{k_z}}$",
+            "C": "$\\frac{k_x}{k_z}$",
+            "D": "$\\frac{k_z}{k_x}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Flow Nets"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of the function $f(x)$ is given at $n$ distinct values of $x$ and its value is to be interpolated at the point $x^*$, using all the $n$ points. The estimate is obtained first by the Lagrange polynomial, denoted by $I_L$, and then by the Newton polynomial, denoted by $I_N$. Which one of the following statements is correct?",
+          "options": {
+            "A": "$I_L$ is always greater than $I_N$",
+            "B": "$I_L$ and $I_N$ are always equal",
+            "C": "$I_L$ is always less than $I_N$",
+            "D": "No definite relation exists between $I_L$ and $I_N$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Interpolation"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "The speed-density relationship in a mid-block section of a highway follows the Greenshield’s model. If the free flow speed is $v_f$ and the jam density is $k_j$, the maximum flow observed on this section is",
+          "options": {
+            "A": "$v_f k_j$",
+            "B": "$\\frac{v_f k_j}{2}$",
+            "C": "$\\frac{v_f k_j}{4}$",
+            "D": "$\\frac{v_f k_j}{8}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Flow Models"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "The degree of static indeterminacy of the plane frame as shown in the figure is ______",
+          "image": "q20.png",
+          "answer": "15",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Static Indeterminacy"
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "The characteristic compressive strength of concrete required in a project is 25 MPa and the standard deviation in the observed compressive strength expected at site is 4 MPa. The average compressive strength of cubes tested at different water-cement ($w/c$) ratios using the same material as is used for the project is given in the table.\n\n$$\\begin{array}{|l|c|c|c|c|}\\hline w/c\\ (\\%) & 45 & 50 & 55 & 60 \\\\ \\hline \\begin{array}{l}\\text{Average compressive}\\\\ \\text{strength of cubes (MPa)}\\end{array} & 35 & 25 & 20 & 15 \\\\ \\hline \\end{array}$$\n\nThe water-cement ratio (in percent, round off to the lower integer) to be used in the mix is ______",
+          "answer": "46",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Construction Materials and Management",
+          "topic": "Concrete Mix Design"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "The data from a closed traverse survey PQRS (run in the clockwise direction) are given in the table\n\n$$\\begin{array}{|c|c|}\\hline \\text{Line} & \\begin{array}{c}\\text{Included angle}\\\\ \\text{(in degrees)}\\end{array} \\\\ \\hline \\text{PQ} & 88 \\\\ \\hline \\text{QR} & 92 \\\\ \\hline \\text{RS} & 94 \\\\ \\hline \\text{SP} & 89 \\\\ \\hline \\end{array}$$\n\nThe closing error for the traverse PQRS (in degrees) is ______",
+          "answer": "3",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Geomatics Engineering",
+          "topic": "Traverse Surveying"
+        },
+        {
+          "number": 23,
+          "type": "NUMERIC",
+          "text": "A vehicle is moving on a road of grade +4% at a speed of 20 m/s. Consider the coefficient of rolling friction as 0.46 and acceleration due to gravity as 10 $\\text{m/s}^2$. On applying brakes to reach a speed of 10 m/s, the required braking distance (in m, round off to nearest integer) along the horizontal, is ______",
+          "answer": "30",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Braking Distance"
+        },
+        {
+          "number": 24,
+          "type": "NUMERIC",
+          "text": "The command area of a canal grows only one crop, i.e., wheat. The base period of wheat is 120 days and its total water requirement, $\\Delta$, is 40 cm. If the canal discharge is 2 $\\text{m}^3\\text{/s}$, the area, in hectares, rounded off to the nearest integer, which could be irrigated (neglecting all losses) is ______",
+          "answer": "5180,5190",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Duty and Delta"
+        },
+        {
+          "number": 25,
+          "type": "NUMERIC",
+          "text": "Construction of a new building founded on a clayey soil was completed in January 2010. In January 2014, the average consolidation settlement of the foundation in clay was recorded as 10 mm. The ultimate consolidation settlement was estimated in design as 40 mm. Considering double drainage to occur at the clayey soil site, the expected consolidation settlement in January 2019 (in mm, round off to the nearest integer) will be ______",
+          "answer": "15",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Consolidation"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "The probability density function of a continuous random variable distributed uniformly between $x$ and $y$ (for $y > x$) is",
+          "options": {
+            "A": "$\\frac{1}{x - y}$",
+            "B": "$\\frac{1}{y - x}$",
+            "C": "$x - y$",
+            "D": "$y - x$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Uniform Distribution"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the hemi-spherical tank of radius 13 m as shown in the figure (not drawn to scale). What is the volume of water (in $\\text{m}^3$) when the depth of water at the centre of the tank is 6 m?",
+          "image": "q27.png",
+          "options": {
+            "A": "$78\\pi$",
+            "B": "$156\\pi$",
+            "C": "$396\\pi$",
+            "D": "$468\\pi$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Volumes of Solids"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "An ordinary differential equation is given below.\n\n$$\\left(\\frac{dy}{dx}\\right)(x \\ln x) = y$$\n\nThe solution for the above equation is\n(Note: $K$ denotes a constant in the options)",
+          "options": {
+            "A": "$y = Kx \\ln x$",
+            "B": "$y = Kxe^x$",
+            "C": "$y = Kxe^{-x}$",
+            "D": "$y = K \\ln x$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "For a plane stress problem, the state of stress at a point P is represented by the stress element as shown in figure.\n\nBy how much angle ($\\theta$) in degrees the stress element should be rotated in order to get the planes of maximum shear stress?",
+          "image": "q29.png",
+          "options": {
+            "A": "13.3",
+            "B": "26.6",
+            "C": "31.7",
+            "D": "48.3"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Plane Stress"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "The critical bending compressive stress in the extreme fibre of a structural steel section is 1000 MPa. It is given that the yield strength of the steel is 250 MPa, width of flange is 250 mm and thickness of flange is 15 mm. As per the provisions of IS:800-2007, the non-dimensional slenderness ratio of the steel cross-section is",
+          "options": {
+            "A": "0.25",
+            "B": "0.50",
+            "C": "0.75",
+            "D": "2.00"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Design of Steel Beams"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "In the context of provisions relating to durability of concrete, consider the following assertions:\n\nAssertion (1): As per IS 456-2000, air entrainment to the extent of 3% to 6% is required for concrete exposed to marine environment.\n\nAssertion (2): The equivalent alkali content (in terms of $\\text{Na}_2\\text{O}$ equivalent) for a cement containing 1% and 0.6% of $\\text{Na}_2\\text{O}$ and $\\text{K}_2\\text{O}$, respectively, is approximately 1.4% (rounded to 1 decimal place).\n\nWhich one of the following statements is CORRECT?",
+          "options": {
+            "A": "Assertion (1) is FALSE and Assertion (2) is TRUE",
+            "B": "Assertion (1) is TRUE and Assertion (2) is FALSE",
+            "C": "Both Assertion (1) and Assertion (2) are FALSE",
+            "D": "Both Assertion (1) and Assertion (2) are TRUE"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Construction Materials and Management",
+          "topic": "Durability of Concrete"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "Chlorine is used as the disinfectant in a municipal water treatment plant. It achieves 50 percent of disinfection efficiency measured in terms of killing the indicator microorganisms (E-Coli) in 3 minutes. The minimum time required to achieve 99 percent disinfection efficiency would be",
+          "options": {
+            "A": "9.93 minutes",
+            "B": "11.93 minutes",
+            "C": "19.93 minutes",
+            "D": "21.93 minutes"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environmental Engineering",
+          "topic": "Disinfection"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "A camera with a focal length of 20 cm fitted in an aircraft is used for taking vertical aerial photographs of a terrain. The average elevation of the terrain is 1200 m above mean sea level (MSL). What is the height above MSL at which an aircraft must fly in order to get the aerial photographs at a scale of 1:8000?",
+          "options": {
+            "A": "2600 m",
+            "B": "2800 m",
+            "C": "3000 m",
+            "D": "3200 m"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geomatics Engineering",
+          "topic": "Photogrammetry"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "A flexible pavement has the following class of loads during a particular hour of the day.\n\ni. 80 buses with 2-axles (each axle load of 40 kN);\nii. 160 trucks with 2-axles (front and rear axle loads of 40 kN and 80 kN, respectively)\n\nThe equivalent standard axle load repetitions for this vehicle combination as per IRC:37-2012 would be",
+          "options": {
+            "A": "180",
+            "B": "240",
+            "C": "250",
+            "D": "320"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Transportation Engineering",
+          "topic": "Equivalent Standard Axle Load"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "The inverse of the matrix $\\begin{bmatrix} 2 & 3 & 4 \\\\ 4 & 3 & 1 \\\\ 1 & 2 & 4 \\end{bmatrix}$ is",
+          "options": {
+            "A": "$\\begin{bmatrix} 10 & -4 & -9 \\\\ -15 & 4 & 14 \\\\ 5 & -1 & -6 \\end{bmatrix}$",
+            "B": "$\\begin{bmatrix} -10 & 4 & 9 \\\\ 15 & -4 & -14 \\\\ -5 & 1 & 6 \\end{bmatrix}$",
+            "C": "$\\begin{bmatrix} -2 & \\frac{4}{5} & \\frac{9}{5} \\\\ 3 & -\\frac{4}{5} & -\\frac{14}{5} \\\\ -1 & \\frac{1}{5} & \\frac{6}{5} \\end{bmatrix}$",
+            "D": "$\\begin{bmatrix} 2 & -\\frac{4}{5} & -\\frac{9}{5} \\\\ -3 & \\frac{4}{5} & \\frac{14}{5} \\\\ 1 & -\\frac{1}{5} & -\\frac{6}{5} \\end{bmatrix}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrix Inverse"
+        },
+        {
+          "number": 36,
+          "type": "NUMERIC",
+          "text": "A long uniformly distributed load of 10 kN/m and a concentrated load of 60 kN are moving together on the beam ABCD shown in the figure (not drawn to scale). The relative positions of the two loads are not fixed. The maximum shear force (in kN, round off to the nearest integer) caused at the internal hinge B due to the two loads is ______",
+          "image": "q36.png",
+          "answer": "70",
+          "alsoAccepted": [
+            "-70"
+          ],
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Influence Lines",
+          "note": "Official key: 70 to 70 OR -70 to -70."
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "A plane frame shown in the figure (not to scale) has linear elastic springs at node H. The spring constants are $k_x = k_y = 5 \\times 10^5$ kN/m and $k_\\theta = 3 \\times 10^5$ kNm/rad.\n\nFor the externally applied moment of 30 kNm at node F, the rotation (in degrees, round off to 3 decimals) observed in the rotational spring at node H is ______",
+          "image": "q37.png",
+          "answer": "0.005,0.007",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Analysis of Frames"
+        },
+        {
+          "number": 38,
+          "type": "NUMERIC",
+          "text": "A rolled I-section beam is supported on a 75 mm wide bearing plate as shown in the figure. Thicknesses of flange and web of the I-section are 20 mm and 8 mm, respectively. Root radius of the I-section is 10 mm. Assume: material yield stress, $f_y = 250$ MPa and partial safety factor for material, $\\gamma_{mo} = 1.10$.\n\nAs per IS: 800-2007, the web bearing strength (in kN, round off to 2 decimal places) of the beam is ______",
+          "image": "q38.png",
+          "answer": "272.60,272.80",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Web Bearing Strength"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "When a specimen of M25 concrete is loaded to a stress level of 12.5 MPa, a strain of $500 \\times 10^{-6}$ is recorded. If this load is allowed to stand for a long time, the strain increases to $1000 \\times 10^{-6}$. In accordance with the provisions of IS:456-2000, considering the long-term effects, the effective modulus of elasticity of the concrete (in MPa) is ______",
+          "answer": "12500",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Creep of Concrete"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "A water treatment plant treats 6000 $\\text{m}^3$ of water per day. As a part of the treatment process, discrete particles are required to be settled in a clarifier. A column test indicates that an overflow rate of 1.5 m per hour would produce the desired removal of particles through settling in the clarifier having a depth of 3.0 m. The volume of the required clarifier, (in $\\text{m}^3$, round off to 1 decimal place) would be ______",
+          "answer": "495.0,505.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Sedimentation"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "Raw municipal solid waste (MSW) collected from a city contains 70% decomposable material that can be converted to methane. The water content of the decomposable material is 35%. An elemental analysis of the decomposable material yields the following mass percent.\n\nC : H : O : N : other = 44 : 6 : 43 : 0.8 : 6.2\n\nThe methane production of the decomposable material is governed by the following stoichiometric relation\n\n$$\\text{C}_a\\text{H}_b\\text{O}_c\\text{N}_d + n\\text{H}_2\\text{O} \\rightarrow m\\text{CH}_4 + s\\text{CO}_2 + d\\text{NH}_3$$\n\nGiven atomic weights: C = 12, H = 1, O = 16, N = 14. The mass of methane produced (in grams, round off to 1 decimal place) per kg of raw MSW will be ______",
+          "answer": "135.0,140.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Municipal Solid Waste"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "Consider the reactor shown in the figure. The flow rate through the reactor is $Q$ $\\text{m}^3\\text{/h}$. The concentrations (in mg/L) of a compound in the influent and effluent are $C_0$ and $C$, respectively. The compound is degraded in the reactor following the first order reaction. The mixing condition of the reactor can be varied such that the reactor becomes either a completely mixed flow reactor (CMFR) or a plug-flow reactor (PFR). The length of the reactor can be adjusted in these two mixing conditions to $L_{\\text{CMFR}}$ and $L_{\\text{PFR}}$ while keeping the cross-section of the reactor constant. Assuming steady state and for $C/C_0 = 0.8$, the value of $L_{\\text{CMFR}}/L_{\\text{PFR}}$ (round off to 2 decimal places) is ______",
+          "image": "q42.png",
+          "answer": "1.10,1.15",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Reactors"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "A series of perpendicular offsets taken from a curved boundary wall to a straight survey line at an interval of 6 m are 1.22, 1.67, 2.04, 2.34, 2.14, 1.87, and 1.15 m. The area (in $\\text{m}^2$, round off to 2 decimal places) bounded by the survey line, curved boundary wall, the first and the last offsets, determined using Simpson’s rule, is ______",
+          "answer": "67.00,70.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geomatics Engineering",
+          "topic": "Area Computation"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "The uniform arrival and uniform service rates observed on an approach road to a signalized intersection are 20 and 50 vehicles/minute, respectively. For this signal, the red time is 30 s, the effective green time is 30 s, and the cycle length is 60 s. Assuming that initially there are no vehicles in the queue, the average delay per vehicle using the approach road during a cycle length (in s, round off to 2 decimal places) is ______",
+          "answer": "12.00,13.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Signal Delay"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "A broad gauge railway line passes through a horizontal curved section (radius = 875 m) of length 200 m. The allowable speed on this portion is 100 km/h. For calculating the cant, consider the gauge as centre-to-centre distance between the rail heads, equal to 1750 mm. The maximum permissible cant (in mm, round off to 1 decimal place) with respect to the centre-to-centre distance between the rail heads is ______",
+          "answer": "157.2,157.6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Railway Cant"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "The speed-density relationship of a highway is given as\n\n$$u = 100 - 0.5\\,k$$\n\nwhere, $u$ = speed in km per hour, $k$ = density in vehicles per km. The maximum flow (in vehicles per hour, round off to the nearest integer) is ______",
+          "answer": "5000",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Flow Models"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "A confined aquifer of 15 m constant thickness is sandwiched between two aquicludes as shown in the figure (not drawn to scale).\n\nThe heads indicated by two piezometers P and Q are 55.2 m and 34.1 m, respectively. The aquifer has a hydraulic conductivity of 80 m/day and its effective porosity is 0.25. If the distance between the piezometers is 2500 m, the time taken by the water to travel through the aquifer from piezometer location P to Q (in days, round off to 1 decimal place) is ______",
+          "image": "q47.png",
+          "answer": "924.0,926.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Groundwater Flow"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "At the foot of a spillway, water flows at a depth of 23 cm with a velocity of 8.1 m/s, as shown in the figure.\n\nThe flow enters as an M-3 profile in the long wide rectangular channel with bed slope = $\\frac{1}{1800}$ and Manning’s $n = 0.015$. A hydraulic jump is formed at a certain distance from the foot of the spillway. Assume the acceleration due to gravity, $g = 9.81\\ \\text{m/s}^2$. Just before the hydraulic jump, the depth of flow $y_1$ (in m, round off to 2 decimal places) is ______",
+          "image": "q48.png",
+          "answer": "0.41,0.43",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Hydraulic Jump"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "Two identical pipes (i.e., having the same length, same diameter, and same roughness) are used to withdraw water from a reservoir. In the first case, they are attached in series and discharge freely into the atmosphere. In the second case, they are attached in parallel and also discharge freely into the atmosphere. Neglecting all minor losses, and assuming that the friction factor is same in both the cases, the ratio of the discharge in the parallel arrangement to that in the series arrangement (round off to 2 decimal places) is ______",
+          "answer": "2.80,2.90",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Pipes in Series and Parallel"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "The ordinates, $u$, of a 2-hour unit hydrograph (i.e., for 1 cm of effective rain), for a catchment are shown in the table.\n\n$$\\begin{array}{|c|c|c|c|c|c|c|c|c|c|c|c|c|c|}\\hline t\\ \\text{(hour)} & 0 & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12 \\\\ \\hline u\\ (\\text{m}^3\\text{/s}) & 0 & 2 & 8 & 18 & 32 & 45 & 30 & 19 & 12 & 7 & 3 & 1 & 0 \\\\ \\hline \\end{array}$$\n\nA 6-hour storm occurs over the catchment such that the effective rainfall intensity is 1 cm/hour for the first two hours, zero for the next two hours, and 0.5 cm/hour for the last two hours. If the base flow is constant at 5 $\\text{m}^3\\text{/s}$, the peak flow due to this storm (in $\\text{m}^3\\text{/s}$, round off to 1 decimal place) will be ______",
+          "answer": "96.5,97.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Unit Hydrograph"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "The dimensions of a soil sampler are given in the table.\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Parameter} & \\begin{array}{c}\\text{Cutting}\\\\ \\text{edge}\\end{array} & \\begin{array}{c}\\text{Sampling}\\\\ \\text{tube}\\end{array} \\\\ \\hline \\text{Inside diameter (mm)} & 80 & 86 \\\\ \\hline \\text{Outside diameter (mm)} & 100 & 90 \\\\ \\hline \\end{array}$$\n\nFor this sampler, the outside clearance ratio (in percent, round off to 2 decimal places) is ______",
+          "answer": "11.10,11.12",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Soil Sampling"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "A 2 m × 4 m rectangular footing has to carry a uniformly distributed load of 120 kPa. As per the 2:1 dispersion method of stress distribution, the increment in vertical stress (in kPa) at a depth of 2 m below the footing is ______",
+          "answer": "40",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Stress Distribution"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "Constant head permeability tests were performed on two soil specimens, S1 and S2. The ratio of height of the two specimens ($\\text{L}_{\\text{S1}}:\\text{L}_{\\text{S2}}$) is 1.5, the ratio of the diameter of specimens ($\\text{D}_{\\text{S1}}:\\text{D}_{\\text{S2}}$) is 0.5, and the ratio of the constant head ($\\text{h}_{\\text{S1}}:\\text{h}_{\\text{S2}}$) applied on the specimens is 2.0. If the discharge from both the specimens is equal, the ratio of the permeability of the soil specimens ($\\text{k}_{\\text{S1}}:\\text{k}_{\\text{S2}}$) is ______",
+          "answer": "2.95,3.05",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Permeability"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "A timber pile of length 8 m and diameter 0.2 m is driven with a 20 kN drop hammer, falling freely from a height of 1.5 m. The total penetration of the pile in the last 5 blows is 40 mm. Use the Engineering News Record expression. Assume a factor of safety of 6 and empirical factor (allowing reduction in the theoretical set, due to energy losses) of 2.5 cm. The safe load carrying capacity of the pile (in kN, round off to 2 decimal places) is ______",
+          "answer": "151.00,152.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Pile Foundations"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "A square footing of 2 m sides rests on the surface of a homogeneous soil bed having the properties: cohesion $c = 24$ kPa, angle of internal friction $\\phi = 25^\\circ$, and unit weight $\\gamma = 18\\ \\text{kN/m}^3$. Terzaghi’s bearing capacity factors for $\\phi = 25^\\circ$ are $N_c = 25.1$, $N_q = 12.7$, $N_\\gamma = 9.7$, $N_c' = 14.8$, $N_q' = 5.6$, and $N_\\gamma' = 3.2$. The ultimate bearing capacity of the foundation (in kPa, round off to 2 decimal places) is ______",
+          "answer": "920.00,925.00",
+          "alsoAccepted": [
+            "350.00,356.00"
+          ],
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Bearing Capacity",
+          "note": "Official key: 920.00 to 925.00 OR 350.00 to 356.00."
+        }
+      ]
+    }
+  ]
+}

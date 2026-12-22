@@ -1,0 +1,1116 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ee-2011",
+  "exam": "GATE",
+  "branch": "EE",
+  "year": 2011,
+  "set": null,
+  "title": "GATE 2011 Electrical Engineering",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "EE2011.pdf",
+    "answerKey": "missing"
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "text": "The input voltage given to a converter is\n\n$$v_i=100\\sqrt{2}\\sin(100\\pi t)\\text{ V}$$\n\nThe current drawn by the converter is\n\n$$i_i=\\left(10\\sqrt{2}\\sin(100\\pi t-\\pi/3)+5\\sqrt{2}\\sin(300\\pi t+\\pi/4)+2\\sqrt{2}\\sin(500\\pi t-\\pi/6)\\right)\\text{ A}$$"
+    },
+    {
+      "id": "p2",
+      "text": "An RLC circuit with relevant data is given below.\n\n$\\underline{V}_S=1\\angle{0}$ V\n$\\underline{I}_S=\\sqrt{2}\\angle{\\pi/4}$ A\n$\\underline{I}_{RL}=\\sqrt{2}\\angle{-\\pi/4}$ A",
+      "image": "p2.png"
+    },
+    {
+      "id": "p3",
+      "text": "Two generator units G1 and G2 are connected by 15 kV line with a bus at the mid-point as shown below.\n\nG1 = 250 MVA, 15 kV, positive sequence reactance X = 25 % on its own base\nG2 = 100 MVA, 15 kV, positive sequence reactance X = 10 % on its own base\n$L_1$ and $L_2$ = 10 km, positive sequence reactance X = 0.225 $\\Omega$/km",
+      "image": "p3.png"
+    },
+    {
+      "id": "p4",
+      "text": "A solar energy installation utilizes a three-phase bridge converter to feed energy into power system through a transformer of 400 V/ 400 V, as shown below.\n\nThe energy is collected in a bank of 400 V battery and is connected to converter through a large filter choke of resistance 10 $\\Omega$.",
+      "image": "p4.png"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Electrical Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Roots of the algebraic equation $x^3+x^2+x+1=0$ are",
+          "options": {
+            "A": "$(+1, +j, -j)$",
+            "B": "$(+1, -1, +1)$",
+            "C": "$(0, 0, 0)$",
+            "D": "$(-1, +j, -j)$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Algebraic Equations"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "With $K$ as a constant, the possible solution for the first order differential equation $\\frac{dy}{dx}=e^{-3x}$ is",
+          "options": {
+            "A": "$-\\frac{1}{3}e^{-3x}+K$",
+            "B": "$-\\frac{1}{3}e^{3x}+K$",
+            "C": "$-3e^{-3x}+K$",
+            "D": "$-3e^{-x}+K$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "The r.m.s value of the current $i(t)$ in the circuit shown below is",
+          "image": "q3.png",
+          "options": {
+            "A": "$\\frac{1}{2}$ A",
+            "B": "$\\frac{1}{\\sqrt{2}}$ A",
+            "C": "1 A",
+            "D": "$\\sqrt{2}$ A"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "AC Circuits"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "The Fourier series expansion $f(t)=a_0+\\sum_{n=1}^{\\infty}a_n\\cos n\\omega t+b_n\\sin n\\omega t$ of the periodic signal shown below will contain the following nonzero terms",
+          "image": "q4.png",
+          "options": {
+            "A": "$a_0$ and $b_n$, $n = 1, 3, 5, \\ldots \\infty$",
+            "B": "$a_0$ and $a_n$, $n = 1, 2, 3, \\ldots \\infty$",
+            "C": "$a_0$, $a_n$ and $b_n$, $n = 1, 2, 3, \\ldots \\infty$",
+            "D": "$a_0$ and $a_n$, $n = 1, 3, 5, \\ldots \\infty$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Signals and Systems",
+          "topic": "Fourier Series"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "A 4-point starter is used to start and control the speed of a",
+          "options": {
+            "A": "dc shunt motor with armature resistance control",
+            "B": "dc shunt motor with field weakening control",
+            "C": "dc series motor",
+            "D": "dc compound motor"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical Machines",
+          "topic": "DC Motor Starters"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "A three-phase, salient pole synchronous motor is connected to an infinite bus. It is operated at no load at normal excitation. The field excitation of the motor is first reduced to zero and then increased in the reverse direction gradually. Then the armature current",
+          "options": {
+            "A": "increases continuously",
+            "B": "first increases and then decreases steeply",
+            "C": "first decreases and then increases steeply",
+            "D": "remains constant"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical Machines",
+          "topic": "Synchronous Motors"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "A nuclear power station of 500 MW capacity is located at 300 km away from a load center. Select the most suitable power evacuation transmission configuration among the following options",
+          "optionImages": {
+            "A": "q7-a.png",
+            "B": "q7-b.png",
+            "C": "q7-c.png",
+            "D": "q7-d.png"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Systems",
+          "topic": "Transmission Configuration"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "The frequency response of a linear system $G(j\\omega)$ is provided in the tabular form below\n\n$$\\begin{array}{|c|c|c|c|c|c|c|}\\hline |G(j\\omega)| & 1.3 & 1.2 & 1.0 & 0.8 & 0.5 & 0.3 \\\\ \\hline \\angle G(j\\omega) & -130^\\circ & -140^\\circ & -150^\\circ & -160^\\circ & -180^\\circ & -200^\\circ \\\\ \\hline \\end{array}$$\n\nThe gain margin and phase margin of the system are",
+          "options": {
+            "A": "6 dB and $30^\\circ$",
+            "B": "6 dB and $-30^\\circ$",
+            "C": "$-6$ dB and $30^\\circ$",
+            "D": "$-6$ dB and $-30^\\circ$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Gain and Phase Margin"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "The steady state error of a unity feedback linear system for a unit step input is 0.1. The steady state error of the same system, for a pulse input $r(t)$ having a magnitude of 10 and a duration of one second, as shown in the figure is",
+          "image": "q9.png",
+          "options": {
+            "A": "0",
+            "B": "0.1",
+            "C": "1",
+            "D": "10"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Steady State Error"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following statements:\n\n(i) The compensating coil of a low power factor wattmeter compensates the effect of the impedance of the current coil.\n(ii) The compensating coil of a low power factor wattmeter compensates the effect of the impedance of the voltage coil circuit.",
+          "options": {
+            "A": "(i) is true but (ii) is false",
+            "B": "(i) is false but (ii) is true",
+            "C": "both (i) and (ii) are true",
+            "D": "both (i) and (ii) are false"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Wattmeters"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "A low-pass filter with a cut-off frequency of 30 Hz is cascaded with a high-pass filter with a cut-off frequency of 20 Hz. The resultant system of filters will function as",
+          "options": {
+            "A": "an all-pass filter",
+            "B": "an all-stop filter",
+            "C": "a band stop (band-reject) filter",
+            "D": "a band-pass filter"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Filters"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "For the circuit shown below, the CORRECT transfer characteristic is",
+          "image": "q12.png",
+          "optionImages": {
+            "A": "q12-a.png",
+            "B": "q12-b.png",
+            "C": "q12-c.png",
+            "D": "q12-d.png"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "A three-phase current source inverter used for the speed control of an induction motor is to be realized using MOSFET switches as shown below. Switches $S_1$ to $S_6$ are identical switches.\n\nThe proper configuration for realizing switches $S_1$ to $S_6$ is",
+          "image": "q13.png",
+          "optionImages": {
+            "A": "q13-a.png",
+            "B": "q13-b.png",
+            "C": "q13-c.png",
+            "D": "q13-d.png"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Electronics",
+          "topic": "Current Source Inverters"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "A point $z$ has been plotted in the complex plane, as shown in figure below.\n\nThe plot of the complex number $y=\\frac{1}{z}$ is",
+          "image": "q14.png",
+          "optionImages": {
+            "A": "q14-a.png",
+            "B": "q14-b.png",
+            "C": "q14-c.png",
+            "D": "q14-d.png"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Numbers"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "The voltage applied to a circuit is $100\\sqrt{2}\\cos(100\\pi t)$ volts and the circuit draws a current of $10\\sqrt{2}\\sin(100\\pi t+\\pi/4)$ amperes. Taking the voltage as the reference phasor, the phasor representation of the current in amperes is",
+          "options": {
+            "A": "$10\\sqrt{2}\\angle{-\\pi/4}$",
+            "B": "$10\\angle{-\\pi/4}$",
+            "C": "$10\\angle{+\\pi/4}$",
+            "D": "$10\\sqrt{2}\\angle{+\\pi/4}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "Phasors"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit given below, the value of R required for the transfer of maximum power to the load having a resistance of 3 $\\Omega$ is",
+          "image": "q16.png",
+          "options": {
+            "A": "zero",
+            "B": "3 $\\Omega$",
+            "C": "6 $\\Omega$",
+            "D": "infinity"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "Maximum Power Transfer"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "Given two continuous time signals $x(t)=e^{-t}$ and $y(t)=e^{-2t}$ which exist for $t > 0$, the convolution $z(t)=x(t)*y(t)$ is",
+          "options": {
+            "A": "$e^{-t}-e^{-2t}$",
+            "B": "$e^{-3t}$",
+            "C": "$e^{+t}$",
+            "D": "$e^{-t}+e^{-2t}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Signals and Systems",
+          "topic": "Convolution"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "A single-phase air core transformer, fed from a rated sinusoidal supply, is operating at no load. The steady state magnetizing current drawn by the transformer from the supply will have the waveform",
+          "optionImages": {
+            "A": "q18-a.png",
+            "B": "q18-b.png",
+            "C": "q18-c.png",
+            "D": "q18-d.png"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical Machines",
+          "topic": "Transformers"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "A negative sequence relay is commonly used to protect",
+          "options": {
+            "A": "an alternator",
+            "B": "a transformer",
+            "C": "a transmission line",
+            "D": "a bus bar"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Systems",
+          "topic": "Protection"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "For enhancing the power transmission in a long EHV transmission line, the most preferred method is to connect a",
+          "options": {
+            "A": "series inductive compensator in the line",
+            "B": "shunt inductive compensator at the receiving end",
+            "C": "series capacitive compensator in the line",
+            "D": "shunt capacitive compensator at the sending end"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Systems",
+          "topic": "Line Compensation"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "An open loop system represented by the transfer function $G(s)=\\frac{(s-1)}{(s+2)(s+3)}$ is",
+          "options": {
+            "A": "stable and of the minimum phase type",
+            "B": "stable and of the non-minimum phase type",
+            "C": "unstable and of the minimum phase type",
+            "D": "unstable and of the non-minimum phase type"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Stability"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "The bridge circuit shown in the figure below is used for the measurement of an unknown element $Z_X$. The bridge circuit is best suited when $Z_X$ is a",
+          "image": "q22.png",
+          "options": {
+            "A": "low resistance",
+            "B": "high resistance",
+            "C": "low Q inductor",
+            "D": "lossy capacitor"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "AC Bridges"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "A dual trace oscilloscope is set to operate in the ALTernate mode. The control input of the multiplexer used in the y-circuit is fed with a signal having a frequency equal to",
+          "options": {
+            "A": "the highest frequency that the multiplexer can operate properly",
+            "B": "twice the frequency of the time base (sweep) oscillator",
+            "C": "the frequency of the time base (sweep) oscillator",
+            "D": "half the frequency of the time base (sweep) oscillator"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Oscilloscopes"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "The output Y of the logic circuit given below is",
+          "image": "q24.png",
+          "options": {
+            "A": "1",
+            "B": "0",
+            "C": "X",
+            "D": "$\\overline{\\text{X}}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Logic Gates"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "Circuit turn-off time of an SCR is defined as the time",
+          "options": {
+            "A": "taken by the SCR to turn off",
+            "B": "required for the SCR current to become zero",
+            "C": "for which the SCR is reverse biased by the commutation circuit",
+            "D": "for which the SCR is reverse biased to reduce its current below the holding current"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Electronics",
+          "topic": "Thyristors"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "Solution of the variables $x_1$ and $x_2$ for the following equations is to be obtained by employing the Newton-Raphson iterative method.\n\nequation (i) $10x_2\\sin x_1-0.8=0$\nequation (ii) $10x_2^2-10x_2\\cos x_1-0.6=0$\n\nAssuming the initial values $x_1=0.0$ and $x_2=1.0$, the Jacobian matrix is",
+          "options": {
+            "A": "$\\begin{bmatrix}10 & -0.8 \\\\ 0 & -0.6\\end{bmatrix}$",
+            "B": "$\\begin{bmatrix}10 & 0 \\\\ 0 & 10\\end{bmatrix}$",
+            "C": "$\\begin{bmatrix}0 & -0.8 \\\\ 10 & -0.6\\end{bmatrix}$",
+            "D": "$\\begin{bmatrix}10 & 0 \\\\ 10 & -10\\end{bmatrix}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Systems",
+          "topic": "Newton-Raphson Method"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "The function $f(x)=2x-x^2+3$ has",
+          "options": {
+            "A": "a maxima at $x=1$ and a minima at $x=5$",
+            "B": "a maxima at $x=1$ and a minima at $x=-5$",
+            "C": "only a maxima at $x=1$",
+            "D": "only a minima at $x=1$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "A lossy capacitor $C_X$, rated for operation at 5 kV, 50 Hz is represented by an equivalent circuit with an ideal capacitor $C_P$ in parallel with a resistor $R_P$. The value of $C_P$ is found to be 0.102 $\\mu$F and the value of $R_P$ = 1.25 M$\\Omega$. Then the power loss and $\\tan\\delta$ of the lossy capacitor operating at the rated voltage, respectively, are",
+          "options": {
+            "A": "10 W and 0.0002",
+            "B": "10 W and 0.0025",
+            "C": "20 W and 0.025",
+            "D": "20 W and 0.04"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Dielectric Loss"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "Let the Laplace transform of a function $f(t)$ which exists for $t > 0$ be $F_1(s)$ and the Laplace transform of its delayed version $f(t-\\tau)$ be $F_2(s)$. Let $F_1^*(s)$ be the complex conjugate of $F_1(s)$ with the Laplace variable set as $s=\\sigma+j\\omega$. If $G(s)=\\frac{F_2(s).F_1^*(s)}{|F_1(s)|^2}$, then the inverse Laplace transform of $G(s)$ is",
+          "options": {
+            "A": "an ideal impulse $\\delta(t)$",
+            "B": "an ideal delayed impulse $\\delta(t-\\tau)$",
+            "C": "an ideal step function $u(t)$",
+            "D": "an ideal delayed step function $u(t-\\tau)$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "A zero mean random signal is uniformly distributed between limits $-a$ and $+a$ and its mean square value is equal to its variance. Then the r.m.s value of the signal is",
+          "options": {
+            "A": "$\\frac{a}{\\sqrt{3}}$",
+            "B": "$\\frac{a}{\\sqrt{2}}$",
+            "C": "$a\\sqrt{2}$",
+            "D": "$a\\sqrt{3}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Random Variables"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "A 220 V, DC shunt motor is operating at a speed of 1440 rpm. The armature resistance is 1.0 $\\Omega$ and armature current is 10 A. If the excitation of the machine is reduced by 10 %, the extra resistance to be put in the armature circuit to maintain the same speed and torque will be",
+          "options": {
+            "A": "1.79 $\\Omega$",
+            "B": "2.1 $\\Omega$",
+            "C": "3.1 $\\Omega$",
+            "D": "18.9 $\\Omega$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical Machines",
+          "topic": "DC Motors"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "A load center of 120 MW derives power from two power stations connected by 220 kV transmission lines of 25 km and 75 km as shown in the figure below. The three generators G1, G2 and G3 are of 100 MW capacity each and have identical fuel cost characteristics. The minimum loss generation schedule for supplying the 120 MW load is",
+          "image": "q32.png",
+          "options": {
+            "A": "P1 = 80 MW + losses\nP2 = 20 MW\nP3 = 20 MW",
+            "B": "P1 = 60 MW\nP2 = 30 MW + losses\nP3 = 30 MW",
+            "C": "P1 = 40 MW\nP2 = 40 MW\nP3 = 40 MW + losses",
+            "D": "P1 = 30 MW + losses\nP2 = 45 MW\nP3 = 45 MW"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Systems",
+          "topic": "Economic Load Dispatch"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "The open loop transfer function $G(s)$ of a unity feedback control system is given as,\n\n$$G(s)=\\frac{k\\left(s+\\frac{2}{3}\\right)}{s^2(s+2)}.$$\n\nFrom the root locus, it can be inferred that when $k$ tends to positive infinity,",
+          "options": {
+            "A": "three roots with nearly equal real parts exist on the left half of the $s$-plane",
+            "B": "one real root is found on the right half of the $s$-plane",
+            "C": "the root loci cross the $j\\omega$ axis for a finite value of $k$; $k \\neq 0$",
+            "D": "three real roots are found on the right half of the $s$-plane"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Root Locus"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "A portion of the main program to call a subroutine SUB in an 8085 environment is given below.\n\n```\n        :\n        :\n        LXI   D, DISP\nLP:     CALL  SUB\n        :\n        :\n```\n\nIt is desired that control be returned to LP + DISP + 3 when the RET instruction is executed in the subroutine. The set of instructions that precede the RET instruction in the subroutine are",
+          "options": {
+            "A": "```\nPOP   D\nDAD   H\nPUSH  D\n```",
+            "B": "```\nPOP   H\nDAD   D\nINX   H\nINX   H\nINX   H\nPUSH  H\n```",
+            "C": "```\nPOP   H\nDAD   D\nPUSH  H\n```",
+            "D": "```\nXTHL\nINX   D\nINX   D\nINX   D\nXTHL\n```"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Microprocessors"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "The transistor used in the circuit shown below has a $\\beta$ of 30 and $I_{CBO}$ is negligible.\n\nIf the forward voltage drop of diode is 0.7 V, then the current through collector will be",
+          "image": "q35.png",
+          "options": {
+            "A": "168 mA",
+            "B": "108 mA",
+            "C": "20.54 mA",
+            "D": "5.36 mA"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Transistor Biasing"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "A voltage commutated chopper circuit, operated at 500Hz, is shown below.\n\nIf the maximum value of load current is 10 A, then the maximum current through the main (M) and auxiliary (A) thyristors will be",
+          "image": "q36.png",
+          "options": {
+            "A": "$i_{\\text{M max}}=12$ A and $i_{\\text{A max}}=10$ A",
+            "B": "$i_{\\text{M max}}=12$ A and $i_{\\text{A max}}=2$ A",
+            "C": "$i_{\\text{M max}}=10$ A and $i_{\\text{A max}}=12$ A",
+            "D": "$i_{\\text{M max}}=10$ A and $i_{\\text{A max}}=8$ A"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Electronics",
+          "topic": "Choppers"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "The matrix $[A]=\\begin{bmatrix}2 & 1 \\\\ 4 & -1\\end{bmatrix}$ is decomposed into a product of a lower triangular matrix $[L]$ and an upper triangular matrix $[U]$. The properly decomposed $[L]$ and $[U]$ matrices respectively are",
+          "options": {
+            "A": "$\\begin{bmatrix}1 & 0 \\\\ 4 & -1\\end{bmatrix}$ and $\\begin{bmatrix}1 & 1 \\\\ 0 & -2\\end{bmatrix}$",
+            "B": "$\\begin{bmatrix}2 & 0 \\\\ 4 & -1\\end{bmatrix}$ and $\\begin{bmatrix}1 & 1 \\\\ 0 & 1\\end{bmatrix}$",
+            "C": "$\\begin{bmatrix}1 & 0 \\\\ 4 & 1\\end{bmatrix}$ and $\\begin{bmatrix}2 & 1 \\\\ 0 & -1\\end{bmatrix}$",
+            "D": "$\\begin{bmatrix}2 & 0 \\\\ 4 & -3\\end{bmatrix}$ and $\\begin{bmatrix}1 & 0.5 \\\\ 0 & 1\\end{bmatrix}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "LU Decomposition"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "The two vectors $[1, 1, 1]$ and $[1, a, a^2]$, where $a=\\left(-\\frac{1}{2}+j\\frac{\\sqrt{3}}{2}\\right)$, are",
+          "options": {
+            "A": "orthonormal",
+            "B": "orthogonal",
+            "C": "parallel",
+            "D": "collinear"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Vectors"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "A three-phase 440V, 6 pole, 50Hz, squirrel cage induction motor is running at a slip of 5%. The speed of stator magnetic field with respect to rotor magnetic field and speed of rotor with respect to stator magnetic field are",
+          "options": {
+            "A": "zero, $-5$ rpm",
+            "B": "zero, 955 rpm",
+            "C": "1000 rpm, $-5$ rpm",
+            "D": "1000 rpm, 955 rpm"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical Machines",
+          "topic": "Induction Motors"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "A capacitor is made with a polymeric dielectric having an $\\varepsilon_r$ of 2.26 and a dielectric breakdown strength of 50 kV/cm. The permittivity of free space is 8.85 pF/m. If the rectangular plates of the capacitor have a width of 20 cm and a length of 40 cm, then the maximum electric charge in the capacitor is",
+          "options": {
+            "A": "2 $\\mu$C",
+            "B": "4 $\\mu$C",
+            "C": "8 $\\mu$C",
+            "D": "10 $\\mu$C"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetic Fields",
+          "topic": "Capacitance and Dielectrics"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "The response $h(t)$ of a linear time invariant system to an impulse $\\delta(t)$, under initially relaxed condition is $h(t)=e^{-t}+e^{-2t}$. The response of this system for a unit step input $u(t)$ is",
+          "options": {
+            "A": "$u(t)+e^{-t}+e^{-2t}$",
+            "B": "$\\left(e^{-t}+e^{-2t}\\right)u(t)$",
+            "C": "$\\left(1.5-e^{-t}-0.5e^{-2t}\\right)u(t)$",
+            "D": "$e^{-t}\\delta(t)+e^{-2t}u(t)$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "LTI Systems"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "The direct axis and quadrature axis reactances of a salient pole alternator are 1.2 p.u and 1.0 p.u respectively. The armature resistance is negligible. If this alternator is delivering rated kVA at upf and at rated voltage then its power angle is",
+          "options": {
+            "A": "$30^\\circ$",
+            "B": "$45^\\circ$",
+            "C": "$60^\\circ$",
+            "D": "$90^\\circ$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical Machines",
+          "topic": "Synchronous Generators"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "A $4\\frac{1}{2}$ digit DMM has the error specification as: 0.2 % of reading + 10 counts. If a dc voltage of 100 V is read on its 200 V full scale, the maximum error that can be expected in the reading is",
+          "options": {
+            "A": "$\\pm$ 0.1 %",
+            "B": "$\\pm$ 0.2 %",
+            "C": "$\\pm$ 0.3 %",
+            "D": "$\\pm$ 0.4 %"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Digital Meters"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "A three-bus network is shown in the figure below indicating the p.u. impedances of each element.\n\nThe Bus admittance matrix, Y-bus, of the network is",
+          "image": "q44.png",
+          "options": {
+            "A": "$j\\begin{bmatrix}0.3 & -0.2 & 0 \\\\ -0.2 & 0.12 & 0.08 \\\\ 0 & 0.08 & 0.02\\end{bmatrix}$",
+            "B": "$j\\begin{bmatrix}-15 & 5 & 0 \\\\ 5 & 7.5 & -12.5 \\\\ 0 & -12.5 & 2.5\\end{bmatrix}$",
+            "C": "$j\\begin{bmatrix}0.1 & 0.2 & 0 \\\\ 0.2 & 0.12 & -0.08 \\\\ 0 & -0.08 & 0.10\\end{bmatrix}$",
+            "D": "$j\\begin{bmatrix}-10 & 5 & 0 \\\\ 5 & 7.5 & 12.5 \\\\ 0 & 12.5 & -10\\end{bmatrix}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Systems",
+          "topic": "Bus Admittance Matrix"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "A two-loop position control system is shown below.\n\nThe gain $k$ of the Tacho-generator influences mainly the",
+          "image": "q45.png",
+          "options": {
+            "A": "peak overshoot",
+            "B": "natural frequency of oscillation",
+            "C": "phase shift of the closed loop transfer function at very low frequencies ($\\omega \\rightarrow 0$)",
+            "D": "phase shift of the closed loop transfer function at very high frequencies ($\\omega \\rightarrow \\infty$)"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Tachogenerator Feedback"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "A two-bit counter circuit is shown below.\n\nIf the state $Q_AQ_B$ of the counter at the clock time $t_n$ is “10” then the state $Q_AQ_B$ of the counter at $t_n+3$ (after three clock cycles) will be",
+          "image": "q46.png",
+          "options": {
+            "A": "00",
+            "B": "01",
+            "C": "10",
+            "D": "11"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Counters"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "A clipper circuit is shown below.\n\nAssuming forward voltage drops of the diodes to be 0.7 V, the input-output transfer characteristics of the circuit is",
+          "image": "q47.png",
+          "optionImages": {
+            "A": "q47-a.png",
+            "B": "q47-b.png",
+            "C": "q47-c.png",
+            "D": "q47-d.png"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Clippers"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "The input power factor of the converter is",
+          "options": {
+            "A": "0.31",
+            "B": "0.44",
+            "C": "0.5",
+            "D": "0.71"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Electronics",
+          "topic": "Power Factor",
+          "passage": "p1"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "The active power drawn by the converter is",
+          "options": {
+            "A": "181 W",
+            "B": "500 W",
+            "C": "707 W",
+            "D": "887 W"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Electronics",
+          "topic": "Active Power",
+          "passage": "p1"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "The power dissipated in the resistor R is",
+          "options": {
+            "A": "0.5 W",
+            "B": "1 W",
+            "C": "$\\sqrt{2}$ W",
+            "D": "2 W"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electric Circuits",
+          "topic": "AC Power",
+          "passage": "p2"
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "The current $\\underline{I}_C$ in the figure above is",
+          "options": {
+            "A": "$-j2$ A",
+            "B": "$-j\\frac{1}{\\sqrt{2}}$ A",
+            "C": "$+j\\frac{1}{\\sqrt{2}}$ A",
+            "D": "$+j2$ A"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electric Circuits",
+          "topic": "Phasors",
+          "passage": "p2"
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "For the above system, the positive sequence diagram with the p.u values on the 100 MVA common base is",
+          "optionImages": {
+            "A": "q52-a.png",
+            "B": "q52-b.png",
+            "C": "q52-c.png",
+            "D": "q52-d.png"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Systems",
+          "topic": "Per Unit System",
+          "passage": "p3"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "In the above system, the three-phase fault MVA at the bus 3 is",
+          "options": {
+            "A": "82.55 MVA",
+            "B": "85.11 MVA",
+            "C": "170.91 MVA",
+            "D": "181.82 MVA"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Fault Analysis",
+          "passage": "p3"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "The maximum current through the battery will be",
+          "options": {
+            "A": "14 A",
+            "B": "40 A",
+            "C": "80 A",
+            "D": "94 A"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Electronics",
+          "topic": "Phase Controlled Converters",
+          "passage": "p4"
+        },
+        {
+          "number": 55,
+          "type": "SINGLE_CORRECT",
+          "text": "The kVA rating of the input transformer is",
+          "options": {
+            "A": "53.2 kVA",
+            "B": "46.0 kVA",
+            "C": "22.6 kVA",
+            "D": "19.6 kVA"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Transformer Rating",
+          "passage": "p4"
+        }
+      ]
+    },
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 56,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most appropriate word from the options given below to complete the following sentence:\n\nUnder ethical guidelines recently adopted by the Indian Medical Association, human genes are to be manipulated only to correct diseases for which ______ treatments are unsatisfactory.",
+          "options": {
+            "A": "similar",
+            "B": "most",
+            "C": "uncommon",
+            "D": "available"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 57,
+          "type": "SINGLE_CORRECT",
+          "text": "The question below consists of a pair of related words followed by four pairs of words. Select the pair that best expresses the relation in the original pair:\n\nGladiator : Arena",
+          "options": {
+            "A": "dancer : stage",
+            "B": "commuter : train",
+            "C": "teacher : classroom",
+            "D": "lawyer : courtroom"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Analogy"
+        },
+        {
+          "number": 58,
+          "type": "SINGLE_CORRECT",
+          "text": "There are two candidates P and Q in an election. During the campaign, 40% of the voters promised to vote for P, and rest for Q. However, on the day of election 15% of the voters went back on their promise to vote for P and instead voted for Q. 25% of the voters went back on their promise to vote for Q and instead voted for P. Suppose, P lost by 2 votes, then what was the total number of voters?",
+          "options": {
+            "A": "100",
+            "B": "110",
+            "C": "90",
+            "D": "95"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Percentages"
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most appropriate word from the options given below to complete the following sentence:\n\nIt was her view that the country’s problems had been ______ by foreign technocrats, so that to invite them to come back would be counter-productive.",
+          "options": {
+            "A": "identified",
+            "B": "ascertained",
+            "C": "exacerbated",
+            "D": "analysed"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 60,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the word from the options given below that is most nearly opposite in meaning to the given word:\n\nFrequency",
+          "options": {
+            "A": "periodicity",
+            "B": "rarity",
+            "C": "gradualness",
+            "D": "persistency"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Antonyms"
+        },
+        {
+          "number": 61,
+          "type": "SINGLE_CORRECT",
+          "text": "The sum of n terms of the series 4+44+444+.... is",
+          "options": {
+            "A": "$(4/81)\\,[10^{n+1}-9n-1]$",
+            "B": "$(4/81)\\,[10^{n-1}-9n-1]$",
+            "C": "$(4/81)\\,[10^{n+1}-9n-10]$",
+            "D": "$(4/81)\\,[10^{n}-9n-10]$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Series"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "The horse has played a little known but very important role in the field of medicine. Horses were injected with toxins of diseases until their blood built up immunities. Then a serum was made from their blood. Serums to fight with diphtheria and tetanus were developed this way.\n\nIt can be inferred from the passage, that horses were",
+          "options": {
+            "A": "given immunity to diseases",
+            "B": "generally quite immune to diseases",
+            "C": "given medicines to fight toxins",
+            "D": "given diphtheria and tetanus serums"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        },
+        {
+          "number": 63,
+          "type": "SINGLE_CORRECT",
+          "text": "The fuel consumed by a motorcycle during a journey while traveling at various speeds is indicated in the graph below.\n\nThe distances covered during four laps of the journey are listed in the table below\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Lap} & \\begin{array}{c}\\text{Distance}\\\\\\text{(kilometres)}\\end{array} & \\begin{array}{c}\\text{Average speed}\\\\\\text{(kilometres per hour)}\\end{array} \\\\ \\hline \\text{P} & 15 & 15 \\\\ \\hline \\text{Q} & 75 & 45 \\\\ \\hline \\text{R} & 40 & 75 \\\\ \\hline \\text{S} & 10 & 10 \\\\ \\hline \\end{array}$$\n\nFrom the given data, we can conclude that the fuel consumed per kilometre was least during the lap",
+          "image": "ga-q63.png",
+          "options": {
+            "A": "P",
+            "B": "Q",
+            "C": "R",
+            "D": "S"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Data Interpretation"
+        },
+        {
+          "number": 64,
+          "type": "SINGLE_CORRECT",
+          "text": "Three friends, R, S and T shared toffee from a bowl. R took $1/3^{\\text{rd}}$ of the toffees, but returned four to the bowl. S took $1/4^{\\text{th}}$ of what was left but returned three toffees to the bowl. T took half of the remainder but returned two back into the bowl. If the bowl had 17 toffees left, how many toffees were originally there in the bowl?",
+          "options": {
+            "A": "38",
+            "B": "31",
+            "C": "48",
+            "D": "41"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Fractions"
+        },
+        {
+          "number": 65,
+          "type": "SINGLE_CORRECT",
+          "text": "Given that $f(y)=|y|/y$, and $q$ is any non-zero real number, the value of $|f(q)-f(-q)|$ is",
+          "options": {
+            "A": "0",
+            "B": "$-1$",
+            "C": "1",
+            "D": "2"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Functions"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1445 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ce-2008",
+  "exam": "GATE",
+  "branch": "CE",
+  "year": 2008,
+  "set": null,
+  "title": "GATE 2008 Civil Engineering",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 150,
+  "totalQuestions": 85,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "CE2008.pdf",
+    "answerKey": "missing"
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "text": "A rectangular channel 6.0 m wide carries a discharge of 16.0 m$^3$/s under uniform flow condition with normal depth of 1.60 m. Manning's n is 0.015."
+    },
+    {
+      "id": "p2",
+      "text": "A reinforced concrete beam of rectangular cross section of breadth 230 mm and effective depth 400 mm is subjected to a maximum factored shear force of 120 kN. The grades of concrete, main steel and stirrup steel are M20, Fe415 and Fe250 respectively. For the area of main steel provided, the design shear strength $\\tau_c$ as per IS:456-2000 is 0.48 N/mm$^2$. The beam is designed for collapse limit state."
+    },
+    {
+      "id": "p3",
+      "text": "Beam GHI is supported by three pontoons as shown in the figure below. The horizontal cross-sectional area of each pontoon is 8 m$^2$, the flexural rigidity of the beam is 10000 kN-m$^2$ and the unit weight of water is 10 kN/m$^3$.",
+      "image": "p3.png"
+    },
+    {
+      "id": "p4",
+      "text": "The ground conditions at a site are shown in the figure below.",
+      "image": "p4.png"
+    },
+    {
+      "id": "p5",
+      "text": "A column is supported on a footing as shown in the figure below. The water table is at a depth of 10 m below the base of the footing.",
+      "image": "p5.png"
+    },
+    {
+      "id": "p6",
+      "text": "An automobile with projected area 2.6 m$^2$ is running on a road with a speed of 120 km per hour. The mass density and the kinematic viscosity of air are 1.2 kg/m$^3$ and $1.5 \\times 10^{-5}$ m$^2$/s, respectively. The drag coefficient is 0.30."
+    },
+    {
+      "id": "p7",
+      "text": "A horizontal circular curve with a centre line radius of 200 m is provided on a 2-lane, 2-way SH section. The width of the 2-lane road is 7.0 m. Design speed for this section is 80 km per hour. The brake reaction time is 2.4 s, and the coefficients of friction in longitudinal and lateral directions are 0.355 and 0.15, respectively."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Civil Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "The product of matrices $(PQ)^{-1}P$ is",
+          "options": {
+            "A": "$P^{-1}$",
+            "B": "$Q^{-1}$",
+            "C": "$P^{-1}Q^{-1}P$",
+            "D": "$PQP^{-1}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrices"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The general solution of $\\frac{d^2y}{dx^2} + y = 0$ is",
+          "options": {
+            "A": "$y = P\\cos x + Q\\sin x$",
+            "B": "$y = P\\cos x$",
+            "C": "$y = P\\sin x$",
+            "D": "$y = P\\sin^2 x$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "A mild steel specimen is under uni-axial tensile stress. Young's modulus and yield stress for mild steel are $2 \\times 10^5$ MPa and 250 MPa respectively. The maximum amount of strain energy per unit volume that can be stored in this specimen without permanent set is",
+          "options": {
+            "A": "156 Nmm/mm$^3$",
+            "B": "15.6 Nmm/mm$^3$",
+            "C": "1.56 Nmm/mm$^3$",
+            "D": "0.156 Nmm/mm$^3$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Structural Engineering",
+          "topic": "Strain Energy"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "A reinforced concrete structure has to be constructed along a sea coast. The minimum grade of concrete to be used as per IS: 456-2000 is",
+          "options": {
+            "A": "M 15",
+            "B": "M 20",
+            "C": "M 25",
+            "D": "M 30"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Structural Engineering",
+          "topic": "Reinforced Concrete"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "In the design of a reinforced concrete beam the requirement for bond is not getting satisfied. The economical option to satisfy the requirement for bond is by",
+          "options": {
+            "A": "bundling of bars",
+            "B": "providing smaller diameter bars more in number",
+            "C": "providing larger diameter bars less in number",
+            "D": "providing same diameter bars more in number"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Structural Engineering",
+          "topic": "Reinforced Concrete Beams"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "The shape of the cross-section, which has the largest shape factor, is",
+          "options": {
+            "A": "rectangular",
+            "B": "I- section",
+            "C": "diamond",
+            "D": "solid circular"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Structural Engineering",
+          "topic": "Plastic Analysis"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Group symbols assigned to silty sand and clayey sand are respectively",
+          "options": {
+            "A": "SS and CS",
+            "B": "SM and CS",
+            "C": "SM and SC",
+            "D": "MS and CS"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Geotechnical Engineering",
+          "topic": "Soil Classification"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "When a retaining wall moves away from the backfill, the pressure exerted on the wall is termed as",
+          "options": {
+            "A": "passive earth pressure",
+            "B": "swelling pressure",
+            "C": "pore pressure",
+            "D": "active earth pressure"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Geotechnical Engineering",
+          "topic": "Earth Pressure"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Compaction by vibratory roller is the best method of compaction in case of",
+          "options": {
+            "A": "moist silty sand",
+            "B": "well graded dry sand",
+            "C": "clay of medium compressibility",
+            "D": "silt of high compressibility"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Geotechnical Engineering",
+          "topic": "Compaction"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "A person standing on the bank of a canal drops a stone on the water surface. He notices that the disturbance on the water surface in not traveling upstream. This is because the flow in the canal is",
+          "options": {
+            "A": "sub-critical",
+            "B": "super-critical",
+            "C": "steady",
+            "D": "uniform"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Water Resources Engineering",
+          "topic": "Open Channel Flow",
+          "note": "\"in not traveling\" is printed so (is not traveling)."
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "A flood wave with a known inflow hydrograph is routed through a large reservoir. The outflow hydrograph will have",
+          "options": {
+            "A": "attenuated peak with reduced time-base",
+            "B": "attenuated peak with increased time-base",
+            "C": "increased peak with increased time-base",
+            "D": "increased peak with reduced time-base"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Water Resources Engineering",
+          "topic": "Flood Routing"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "A stable channel is to be designed for a discharge of Q m$^3$/s with silt factor $f$ as per Lacey's method. The mean flow velocity (m/s) in the channel is obtained by",
+          "options": {
+            "A": "$(Qf^2/140)^{1/6}$",
+            "B": "$(Qf/140)^{1/3}$",
+            "C": "$(Q^2f^2/140)^{1/6}$",
+            "D": "$0.48(Q/f)^{1/3}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Water Resources Engineering",
+          "topic": "Alluvial Canals"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "The base width of an elementary profile of a gravity dam of height H is b. The specific gravity of the material of the dam is G and uplift pressure coefficient is K. The correct relationship for no tension at the heel is given by",
+          "options": {
+            "A": "$\\frac{b}{H} = \\frac{1}{\\sqrt{G-K}}$",
+            "B": "$\\frac{b}{H} = \\sqrt{G-K}$",
+            "C": "$\\frac{b}{H} = \\frac{1}{G-K}$",
+            "D": "$\\frac{b}{H} = \\frac{1}{K\\sqrt{G-K}}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Water Resources Engineering",
+          "topic": "Gravity Dams"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Two primary air pollutants are",
+          "options": {
+            "A": "sulphur oxide and ozone",
+            "B": "nitrogen oxide and peroxyacetylnitrate",
+            "C": "sulphur oxide and hydrocarbon",
+            "D": "ozone and peroxyacetylnitrate"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Environmental Engineering",
+          "topic": "Air Pollution"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "Two biodegradable components of municipal solid waste are",
+          "options": {
+            "A": "plastics and wood",
+            "B": "cardboard and glass",
+            "C": "leather and tin cans",
+            "D": "food wastes and garden trimmings"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Environmental Engineering",
+          "topic": "Municipal Solid Waste"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "The specific gravity of paving bitumen as per IS:73-1992 lies between",
+          "options": {
+            "A": "1.10 and 1.06",
+            "B": "1.06 and 1.02",
+            "C": "1.02 and 0.97",
+            "D": "0.97 and 0.92"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Transportation Engineering",
+          "topic": "Bitumen"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "A combined value of flakiness and elongation index is to be determined for a sample of aggregates. The sequence in which the two tests are conducted is",
+          "options": {
+            "A": "elongation index test followed by flakiness index test on the whole sample",
+            "B": "flakiness index test followed by elongation index test on the whole sample",
+            "C": "flakiness index test followed by elongation index test on non-flaky aggregates",
+            "D": "elongation index test followed by flakiness index test on non-elongated aggregates"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Transportation Engineering",
+          "topic": "Aggregate Tests"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "The capacities of \"One-way 1.5 m wide sidewalk (persons per hour)\" and \"One-way 2-lane urban road (PCU per hour, with no frontage access, no standing vehicles and very little cross traffic)\" are respectively",
+          "options": {
+            "A": "1200 and 2400",
+            "B": "1800 and 2000",
+            "C": "1200 and 1500",
+            "D": "2000 and 1200"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Capacity"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "The shape of the STOP sign according to IRC:67-2001 is",
+          "options": {
+            "A": "circular",
+            "B": "triangular",
+            "C": "octagonal",
+            "D": "rectangular"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Signs"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "The type of surveying in which the curvature of the earth is taken into account is called",
+          "options": {
+            "A": "Geodetic surveying",
+            "B": "Plane surveying",
+            "C": "Preliminary surveying",
+            "D": "Topographical surveying"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Geomatics Engineering",
+          "topic": "Principles of Surveying"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "The equation $k_x\\frac{\\partial^2 h}{\\partial x^2} + k_z\\frac{\\partial^2 h}{\\partial z^2} = 0$ can be transformed to $\\frac{\\partial^2 h}{\\partial x_t^2} + \\frac{\\partial^2 h}{\\partial z^2} = 0$ by substituting",
+          "options": {
+            "A": "$x_t = x\\frac{k_z}{k_x}$",
+            "B": "$x_t = x\\frac{k_x}{k_z}$",
+            "C": "$x_t = x\\sqrt{\\frac{k_x}{k_z}}$",
+            "D": "$x_t = x\\sqrt{\\frac{k_z}{k_x}}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Geotechnical Engineering",
+          "topic": "Seepage"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of $\\int_0^3 \\int_0^x (6 - x - y)\\,dx\\,dy$ is",
+          "options": {
+            "A": "13.5",
+            "B": "27.0",
+            "C": "40.5",
+            "D": "54.0"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Multiple Integrals"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "Three values of $x$ and $y$ are to be fitted in a straight line in the form $y = a + bx$ by the method of least squares. Given: $\\Sigma x = 6$, $\\Sigma y = 21$, $\\Sigma x^2 = 14$ and $\\Sigma xy = 46$, the values of $a$ and $b$ are respectively",
+          "options": {
+            "A": "2 and 3",
+            "B": "1 and 2",
+            "C": "2 and 1",
+            "D": "3 and 2"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Curve Fitting"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "Solution of $\\frac{dy}{dx} = -\\frac{x}{y}$ at $x$ = 1 and $y = \\sqrt{3}$ is",
+          "options": {
+            "A": "$x - y^2 = -2$",
+            "B": "$x + y^2 = 4$",
+            "C": "$x^2 - y^2 = -2$",
+            "D": "$x^2 + y^2 = 4$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "If probability density function of a random variable X is\n\n$f(x) = x^2$ for $-1 \\le x \\le 1$, and\n$= 0$ for any other value of $x$\n\nthen, the percentage probability $P\\left(-\\frac{1}{3} \\le x \\le \\frac{1}{3}\\right)$ is",
+          "options": {
+            "A": "0.247",
+            "B": "2.47",
+            "C": "24.7",
+            "D": "247"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "The Eigen values of the matrix $[P] = \\begin{bmatrix}4 & 5\\\\2 & -5\\end{bmatrix}$ are",
+          "options": {
+            "A": "–7 and 8",
+            "B": "– 6 and 5",
+            "C": "3 and 4",
+            "D": "1 and 2"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigen Values"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "A person on a trip has a choice between private car and public transport. The probability of using a private car is 0.45. While using the public transport, further choices available are bus and metro, out of which the probability of commuting by a bus is 0.55. In such a situation, the probability (rounded up to two decimals) of using a car, bus and metro, respectively would be",
+          "options": {
+            "A": "0.45, 0.30 and 0.25",
+            "B": "0.45, 0.25 and 0.30",
+            "C": "0.45, 0.55 and 0.00",
+            "D": "0.45, 0.35 and 0.20"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "The following simultaneous equations\n\n$$\\begin{array}{l}x + y + z = 3 \\\\ x + 2y + 3z = 4 \\\\ x + 4y + kz = 6\\end{array}$$\n\nwill NOT have a unique solution for $k$ equal to",
+          "options": {
+            "A": "0",
+            "B": "5",
+            "C": "6",
+            "D": "7"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "System of Linear Equations"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "The inner (dot) product of two vectors $\\vec{P}$ and $\\vec{Q}$ is zero. The angle (degrees) between the two vectors is",
+          "options": {
+            "A": "0",
+            "B": "30",
+            "C": "90",
+            "D": "120"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Algebra"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "Cross-section of a column consisting of two steel strips, each of thickness t and width b is shown in the figure below. The critical loads of the column with perfect bond and without bond between the strips are P and P$_o$ respectively. The ratio P/P$_o$ is",
+          "image": "q30.png",
+          "options": {
+            "A": "2",
+            "B": "4",
+            "C": "6",
+            "D": "8"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Structural Engineering",
+          "topic": "Buckling of Columns"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "A rigid bar GH of length L is supported by a hinge and a spring of stiffness K as shown in the figure below. The buckling load, P$_{Cr}$, for the bar will be",
+          "image": "q31.png",
+          "options": {
+            "A": "0.5 KL",
+            "B": "0.8 KL",
+            "C": "1.0 KL",
+            "D": "1.2 KL"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Structural Engineering",
+          "topic": "Buckling of Columns"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "The degree of static indeterminacy of the rigid frame having two internal hinges as shown in the figure below, is",
+          "image": "q32.png",
+          "options": {
+            "A": "8",
+            "B": "7",
+            "C": "6",
+            "D": "5"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Structural Engineering",
+          "topic": "Static Indeterminacy"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "The members EJ and IJ of a steel truss shown in the figure below are subjected to a temperature rise of 30 °C. The coefficient of thermal expansion of steel is 0.000012 per °C per unit length. The displacement (mm) of joint E relative to joint H along the direction HE of the truss, is",
+          "image": "q33.png",
+          "options": {
+            "A": "0.255",
+            "B": "0.589",
+            "C": "0.764",
+            "D": "1.026"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Structural Engineering",
+          "topic": "Trusses"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "The maximum shear stress in a solid shaft of circular cross-section having diameter d subjected to a torque T is $\\tau$. If the torque is increased by four times and the diameter of the shaft is increased by two times, the maximum shear stress in the shaft will be",
+          "options": {
+            "A": "$2\\tau$",
+            "B": "$\\tau$",
+            "C": "$\\tau/2$",
+            "D": "$\\tau/4$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Structural Engineering",
+          "topic": "Torsion"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "The span(s) to be loaded uniformly for maximum positive (upward) reaction at support P, as shown in the figure below, is(are)",
+          "image": "q35.png",
+          "options": {
+            "A": "PQ only",
+            "B": "PQ and QR",
+            "C": "QR and RS",
+            "D": "PQ and RS"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Structural Engineering",
+          "topic": "Influence Lines"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "A vertical rod PQ of length L is fixed at its top end P and has a flange fixed to the bottom end Q. A weight W is dropped vertically from a height h (< L) on to the flange. The axial stress in the rod can be reduced by",
+          "options": {
+            "A": "increasing the length of the rod",
+            "B": "decreasing the length of the rod",
+            "C": "decreasing the area of cross-section of the rod",
+            "D": "increasing the modulus of elasticity of the material"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Structural Engineering",
+          "topic": "Impact Loading"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "Un-factored maximum bending moments at a section of a reinforced concrete beam resulting from a frame analysis are 50, 80, 120 and 180 kNm under dead, live, wind and earthquake loads respectively. The design moment (kNm) as per IS:456-2000 for the limit state of collapse (flexure) is",
+          "options": {
+            "A": "195",
+            "B": "250",
+            "C": "345",
+            "D": "372"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Structural Engineering",
+          "topic": "Reinforced Concrete Beams"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "A reinforced concrete column contains longitudinal steel equal to 1 percent of net cross-sectional area of the column. Assume modular ratio as 10. The loads carried (using the elastic theory) by the longitudinal steel and the net area of concrete, are P$_s$ and P$_c$ respectively. The ratio P$_s$/P$_c$ expressed as percent is",
+          "options": {
+            "A": "0.1",
+            "B": "1",
+            "C": "1.1",
+            "D": "10"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Structural Engineering",
+          "topic": "Reinforced Concrete Columns"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "A pre-tensioned concrete member of section 200 mm × 250 mm contains tendons of area 500 mm$^2$ at centre of gravity of the section. The prestress in the tendons is 1000 N/mm$^2$. Assuming modular ratio as 10, the stress (N/mm$^2$) in concrete is",
+          "options": {
+            "A": "11",
+            "B": "9",
+            "C": "7",
+            "D": "5"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Structural Engineering",
+          "topic": "Prestressed Concrete"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "Rivets and bolts subjected to both shear stress ($\\tau_{vf,\\,cal}$) and axial tensile stress ($\\sigma_{tf,\\,cal}$) shall be so proportioned that the stresses do not exceed the respective allowable stresses $\\tau_{vf}$ and $\\sigma_{tf}$ and the value of $\\left(\\frac{\\tau_{vf,\\,cal}}{\\tau_{vf}} + \\frac{\\sigma_{tf,\\,cal}}{\\sigma_{tf}}\\right)$ does not exceed",
+          "options": {
+            "A": "1.0",
+            "B": "1.2",
+            "C": "1.4",
+            "D": "1.8"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Structural Engineering",
+          "topic": "Bolted Connections"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "A continuous beam is loaded as shown in the figure below. Assuming a plastic moment capacity equal to M$_P$, the minimum load at which the beam would collapse is",
+          "image": "q41.png",
+          "options": {
+            "A": "$\\frac{4M_p}{L}$",
+            "B": "$\\frac{6M_p}{L}$",
+            "C": "$\\frac{8M_p}{L}$",
+            "D": "$\\frac{10M_p}{L}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Structural Engineering",
+          "topic": "Plastic Analysis"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "The maximum tensile stress at the section X-X shown in the figure below is",
+          "image": "q42.png",
+          "options": {
+            "A": "$\\frac{8P}{bd}$",
+            "B": "$\\frac{6P}{bd}$",
+            "C": "$\\frac{4P}{bd}$",
+            "D": "$\\frac{2P}{bd}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Structural Engineering",
+          "topic": "Combined Stresses"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "The stepped cantilever is subjected to moments, M as shown in the figure below. The vertical deflection at the free end (neglecting the self weight) is",
+          "image": "q43.png",
+          "options": {
+            "A": "$\\frac{ML^2}{8EI}$",
+            "B": "$\\frac{ML^2}{4EI}$",
+            "C": "$\\frac{ML^2}{2EI}$",
+            "D": "Zero"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Structural Engineering",
+          "topic": "Deflection of Beams"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "The liquid limit (LL), plastic limit (PL) and shrinkage limit (SL) of a cohesive soil satisfy the relation",
+          "options": {
+            "A": "LL > PL < SL",
+            "B": "LL > PL > SL",
+            "C": "LL < PL < SL",
+            "D": "LL < PL > SL"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Geotechnical Engineering",
+          "topic": "Consistency Limits"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "A footing 2 m × 1 m exerts a uniform pressure of 150 kN/m$^2$ on the soil. Assuming a load dispersion of 2 vertical to 1 horizontal, the average vertical stress (kN/m$^2$) at 1.0 m below the footing is",
+          "options": {
+            "A": "50",
+            "B": "75",
+            "C": "80",
+            "D": "100"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Geotechnical Engineering",
+          "topic": "Stress Distribution in Soil"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "A direct shear test was conducted on a cohesionless soil (c = 0) specimen under a normal stress of 200 kN/m$^2$. The specimen failed at a shear stress of 100 kN/m$^2$. The angle of internal friction of the soil (degrees) is",
+          "options": {
+            "A": "26.6",
+            "B": "29.5",
+            "C": "30.0",
+            "D": "32.6"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Geotechnical Engineering",
+          "topic": "Shear Strength"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "A pile of 0.50 m diameter and of length 10 m is embedded in a deposit of clay. The undrained strength parameters of the clay are cohesion = 60 kN/m$^2$ and the angle of internal friction = 0. The skin friction capacity (kN) of the pile for an adhesion factor of 0.6, is",
+          "options": {
+            "A": "671",
+            "B": "565",
+            "C": "283",
+            "D": "106"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Geotechnical Engineering",
+          "topic": "Pile Foundations"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "A saturated clay stratum draining both at the top and bottom undergoes 50 percent consolidation in 16 years under an applied load. If an additional drainage layer were present at the middle of the clay stratum, 50 percent consolidation would occur in",
+          "options": {
+            "A": "2 years",
+            "B": "4 years",
+            "C": "8 years",
+            "D": "16 years"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Geotechnical Engineering",
+          "topic": "Consolidation"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "A test plate 30 cm × 30 cm resting on a sand deposit settles by 10 mm under a certain loading intensity. A footing 150 cm × 200 cm resting on the same sand deposit and loaded to the same load intensity settles by",
+          "options": {
+            "A": "2.0 mm",
+            "B": "27.8 mm",
+            "C": "30.2 mm",
+            "D": "50.0 mm"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Geotechnical Engineering",
+          "topic": "Plate Load Test"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "A volume of $3.0 \\times 10^6$ m$^3$ of groundwater was pumped out from an unconfined aquifer uniformly from an area of 5 km$^2$. The pumping lowered the water table from initial level of 102 m to 99 m. The specific yield of the aquifer is",
+          "options": {
+            "A": "0.20",
+            "B": "0.30",
+            "C": "0.40",
+            "D": "0.50"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Water Resources Engineering",
+          "topic": "Groundwater"
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "A weir on a permeable foundation with downstream sheet pile is shown in the figure below. The exit gradient as per Khosla's method is",
+          "image": "q51.png",
+          "options": {
+            "A": "1 in 6.0",
+            "B": "1 in 5.0",
+            "C": "1 in 3.4",
+            "D": "1 in 2.5"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Water Resources Engineering",
+          "topic": "Seepage under Weirs"
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "Water emerges from an ogee spillway with velocity = 13.72 m/s and depth = 0.3 m at its toe. The tail water depth required to form a hydraulic jump at the toe is",
+          "options": {
+            "A": "6.48 m",
+            "B": "5.24 m",
+            "C": "3.24 m",
+            "D": "2.24 m"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Water Resources Engineering",
+          "topic": "Hydraulic Jump"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "The flow of water (mass density = 1000 kg/m$^3$ and kinematic viscosity = $10^{-6}$ m$^2$/s) in a commercial pipe, having equivalent roughness k$_s$ as 0.12 mm, yields an average shear stress at the pipe boundary = 600 N/m$^2$. The value of $k_s/\\delta'$ ($\\delta'$ being the thickness of laminar sub-layer) for this pipe is",
+          "options": {
+            "A": "0.25",
+            "B": "0.50",
+            "C": "6.0",
+            "D": "8.0"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Water Resources Engineering",
+          "topic": "Flow in Pipes"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "A river reach of 2.0 km long with maximum flood discharge of 10000 m$^3$/s is to be physically modeled in the laboratory where maximum available discharge is 0.20 m$^3$/s. For a geometrically similar model based on equality of Froude number, the length of the river reach (m) in the model is",
+          "options": {
+            "A": "26.4",
+            "B": "25.0",
+            "C": "20.5",
+            "D": "18.0"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Water Resources Engineering",
+          "topic": "Model Analysis"
+        },
+        {
+          "number": 55,
+          "type": "SINGLE_CORRECT",
+          "text": "An outlet irrigates an area of 20 ha. The discharge (l/s) required at this outlet to meet the evapo-transpiration requirement of 20 mm occurring uniformly in 20 days neglecting other field losses is",
+          "options": {
+            "A": "2.52",
+            "B": "2.31",
+            "C": "2.01",
+            "D": "1.52"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Water Resources Engineering",
+          "topic": "Irrigation"
+        },
+        {
+          "number": 56,
+          "type": "SINGLE_CORRECT",
+          "text": "A wastewater sample contains $10^{-5.6}$ mmol/l of OH$^-$ ions at 25 °C. The pH of this sample is",
+          "options": {
+            "A": "8.6",
+            "B": "8.4",
+            "C": "5.6",
+            "D": "5.4"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Environmental Engineering",
+          "topic": "Water Quality"
+        },
+        {
+          "number": 57,
+          "type": "SINGLE_CORRECT",
+          "text": "Group I lists estimation methods of some of the water and wastewater quality parameters. Group II lists the indicators used in the estimation methods. Match the estimation method (Group I) with the corresponding indicator (Group II).\n\n$$\\begin{array}{|l|l|}\\hline \\text{Group I} & \\text{Group II} \\\\ \\hline \\text{P Azide modified} & \\text{1 Eriochrome} \\\\ \\text{Winkler method for} & \\text{Black T} \\\\ \\text{dissolved oxygen} & \\\\ \\hline \\text{Q Dichromate method} & \\text{2 Ferrion} \\\\ \\text{for chemical oxygen} & \\\\ \\text{demand} & \\\\ \\hline \\text{R EDTA titrimetric} & \\text{3 Potassium} \\\\ \\text{method for hardness} & \\text{chromate} \\\\ \\hline \\text{S Mohr or} & \\text{4 Starch} \\\\ \\text{Argentometric method} & \\\\ \\text{for chlorides} & \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P–3, Q–2, R–1, S–4",
+            "B": "P–4, Q–2, R–1, S–3",
+            "C": "P–4, Q–1, R–2, S–3",
+            "D": "P–4, Q–2, R–3, S–1"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Environmental Engineering",
+          "topic": "Water Quality",
+          "note": "Group II, item 2: \"Ferrion\" is printed so (Ferroin)."
+        },
+        {
+          "number": 58,
+          "type": "SINGLE_CORRECT",
+          "text": "Determine the correctness or otherwise of the following Assertion [a] and the Reason [r]\n\nAssertion: The crown of the outgoing larger diameter sewer is always matched with the crown of incoming smaller diameter sewer.\n\nReason: It eliminates backing up of sewage in the incoming smaller diameter sewer.",
+          "options": {
+            "A": "Both [a] and [r] are true and [r] is the correct reason for [a]",
+            "B": "Both [a] and [r] are true but [r] is not the correct reason for [a]",
+            "C": "Both [a] and [r] are false",
+            "D": "[a] is true but [r] is false"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Environmental Engineering",
+          "topic": "Sewerage"
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "The 5-day BOD of a wastewater sample is obtained as 190 mg/l (with k = 0.01 h$^{-1}$). The ultimate oxygen demand (mg/l) of the sample will be",
+          "options": {
+            "A": "3800",
+            "B": "475",
+            "C": "271",
+            "D": "190"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Environmental Engineering",
+          "topic": "Biochemical Oxygen Demand"
+        },
+        {
+          "number": 60,
+          "type": "SINGLE_CORRECT",
+          "text": "A water treatment plant is required to process 28800 m$^3$/d of raw water (density = 1000 kg/m$^3$, kinematic viscosity = $10^{-6}$ m$^2$/s). The rapid mixing tank imparts a velocity gradient of 900 s$^{-1}$ to blend 35 mg/l of alum with the flow for a detention time of 2 minutes. The power input (W) required for rapid mixing is",
+          "options": {
+            "A": "32.4",
+            "B": "36",
+            "C": "324",
+            "D": "32400"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Environmental Engineering",
+          "topic": "Water Treatment"
+        },
+        {
+          "number": 61,
+          "type": "SINGLE_CORRECT",
+          "text": "Match Group I (Terminology) with Group II (Definition/Brief Description) for wastewater treatment systems\n\n$$\\begin{array}{|l|l|}\\hline \\text{Group I} & \\text{Group II} \\\\ \\hline \\text{P Primary} & \\text{1 Contaminant removal} \\\\ \\text{treatment} & \\text{by physical forces} \\\\ \\hline \\text{Q Secondary} & \\text{2 Involving biological} \\\\ \\text{treatment} & \\text{and/or chemical reaction} \\\\ \\hline \\text{R Unit} & \\text{3 Conversion of soluble} \\\\ \\text{operation} & \\text{organic matter to} \\\\ & \\text{biomass} \\\\ \\hline \\text{S Unit} & \\text{4 Removal of solid} \\\\ \\text{process} & \\text{materials from} \\\\ & \\text{incoming wastewater} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P–4, Q–3, R–1, S–2",
+            "B": "P–4, Q–3, R–2, S–1",
+            "C": "P–3, Q–4, R–2, S–1",
+            "D": "P–1, Q–2, R–3, S–4"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Environmental Engineering",
+          "topic": "Wastewater Treatment"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "A roundabout is provided with an average entry width of 8.4 m, width of weaving section as 14 m, and length of the weaving section between channelizing islands as 35 m. The crossing traffic and total traffic on the weaving section are 1000 and 2000 PCU per hour respectively. The nearest rounded capacity of the roundabout (in PCU per hour) is",
+          "options": {
+            "A": "3300",
+            "B": "3700",
+            "C": "4500",
+            "D": "5200"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Rotaries"
+        },
+        {
+          "number": 63,
+          "type": "SINGLE_CORRECT",
+          "text": "Design parameters for a signalized intersection are shown in the figure below. The green time calculated for major and minor roads are 34 and 18 s, respectively.\n\nThe critical lane volume on the major road changes to 440 vehicles per hour per lane and the critical lane volume on the minor road remains unchanged. The green time will",
+          "image": "q63.png",
+          "options": {
+            "A": "increase for the major road and remain same for the minor road",
+            "B": "increase for the major road and decrease for the minor road",
+            "C": "decrease for both the roads",
+            "D": "remain unchanged for both the roads"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Signals"
+        },
+        {
+          "number": 64,
+          "type": "SINGLE_CORRECT",
+          "text": "It is proposed to widen and strengthen an existing 2-lane NH section as a divided highway. The existing traffic in one direction is 2500 commercial vehicles (CV) per day. The construction will take 1 year. The design CBR of soil subgrade is found to be 5 percent. Given: traffic growth rate for CV = 8 percent, vehicle damage factor = 3.5 (standard axles per CV), design life = 10 years and traffic distribution factor = 0.75. The cumulative standard axles (msa) computed are",
+          "options": {
+            "A": "35",
+            "B": "37",
+            "C": "65",
+            "D": "70"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Transportation Engineering",
+          "topic": "Flexible Pavements"
+        },
+        {
+          "number": 65,
+          "type": "SINGLE_CORRECT",
+          "text": "A linear relationship is observed between speed and density on a certain section of a highway. The free flow speed is observed to be 80 km per hour and the jam density is estimated as 100 vehicles per km length. Based on the above relationship, the maximum flow expected on this section and the speed at the maximum flow will respectively be",
+          "options": {
+            "A": "8000 vehicles per hour and 80 km per hour",
+            "B": "8000 vehicles per hour and 25 km per hour",
+            "C": "2000 vehicles per hour and 80 km per hour",
+            "D": "2000 vehicles per hour and 40 km per hour"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Flow"
+        },
+        {
+          "number": 66,
+          "type": "SINGLE_CORRECT",
+          "text": "The plan of a survey plotted to a scale of 10 m to 1 cm is reduced in such a way that a line originally 10 cm long now measures 9 cm. The area of the reduced plan is measured as 81 cm$^2$. The actual area (m$^2$) of the survey is",
+          "options": {
+            "A": "10000",
+            "B": "6561",
+            "C": "1000",
+            "D": "656"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Geomatics Engineering",
+          "topic": "Map Scales"
+        },
+        {
+          "number": 67,
+          "type": "SINGLE_CORRECT",
+          "text": "The lengths and bearings of a closed traverse PQRSP are given below.\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Line} & \\text{Length (m)} & \\text{Bearing (WCB)} \\\\ \\hline \\text{PQ} & 200 & 0^\\circ \\\\ \\hline \\text{QR} & 1000 & 45^\\circ \\\\ \\hline \\text{RS} & 907 & 180^\\circ \\\\ \\hline \\text{SP} & \\text{?} & \\text{?} \\\\ \\hline \\end{array}$$\n\nThe missing length and bearing, respectively of the line SP are",
+          "options": {
+            "A": "207 m and 270°",
+            "B": "707 m and 270°",
+            "C": "707 m and 180°",
+            "D": "907 m and 270°"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Geomatics Engineering",
+          "topic": "Traversing"
+        },
+        {
+          "number": 68,
+          "type": "SINGLE_CORRECT",
+          "text": "The focal length of the object glass of a tacheometer is 200 mm, the distance between the vertical axis of the tacheometer and the optical centre of the object glass is 100 mm and the spacing between the upper and lower line of the diaphragm axis is 4 mm. With the line of collimation perfectly horizontal, the staff intercepts are 1 m (top), 2 m (middle), and 3 m (bottom). The horizontal distance (m) between the staff and the instrument station is",
+          "options": {
+            "A": "100.3",
+            "B": "103.0",
+            "C": "150.0",
+            "D": "153.0"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Geomatics Engineering",
+          "topic": "Tacheometry"
+        },
+        {
+          "number": 69,
+          "type": "SINGLE_CORRECT",
+          "text": "A road is provided with a horizontal circular curve having deflection angle of 55° and centre line radius of 250 m. A transition curve is to be provided at each end of the circular curve of such a length that the rate of gain of radial acceleration is 0.3 m/s$^3$ at a speed of 50 km per hour. Length of the transition curve required at each of the ends is",
+          "options": {
+            "A": "2.57 m",
+            "B": "33.33 m",
+            "C": "35.73 m",
+            "D": "1666.67 m"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Transportation Engineering",
+          "topic": "Geometric Design"
+        },
+        {
+          "number": 70,
+          "type": "SINGLE_CORRECT",
+          "text": "A light house of 120 m height is just visible above the horizon from a ship. The correct distance (m) between the ship and the light house considering combined correction for curvature and refraction, is",
+          "options": {
+            "A": "39.098",
+            "B": "42.226",
+            "C": "39098",
+            "D": "42226"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Geomatics Engineering",
+          "topic": "Levelling"
+        },
+        {
+          "number": 71,
+          "type": "SINGLE_CORRECT",
+          "text": "The longitudinal slope of the channel is",
+          "options": {
+            "A": "0.000585",
+            "B": "0.000485",
+            "C": "0.000385",
+            "D": "0.000285"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Water Resources Engineering",
+          "topic": "Uniform Flow",
+          "passage": "p1"
+        },
+        {
+          "number": 72,
+          "type": "SINGLE_CORRECT",
+          "text": "A hump is to be provided on the channel bed. The maximum height of the hump without affecting the upstream flow condition is",
+          "options": {
+            "A": "0.50 m",
+            "B": "0.40 m",
+            "C": "0.30 m",
+            "D": "0.20 m"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Water Resources Engineering",
+          "topic": "Specific Energy",
+          "passage": "p1"
+        },
+        {
+          "number": 73,
+          "type": "SINGLE_CORRECT",
+          "text": "The channel width is to be contracted. The minimum width to which the channel can be contracted without affecting the upstream flow condition is",
+          "options": {
+            "A": "3.0 m",
+            "B": "3.8 m",
+            "C": "4.1 m",
+            "D": "4.5 m"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Water Resources Engineering",
+          "topic": "Specific Energy",
+          "passage": "p1"
+        },
+        {
+          "number": 74,
+          "type": "SINGLE_CORRECT",
+          "text": "The spacing (mm) of 2-legged 8 mm stirrups to be provided is",
+          "options": {
+            "A": "40",
+            "B": "115",
+            "C": "250",
+            "D": "400"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Structural Engineering",
+          "topic": "Shear in Reinforced Concrete",
+          "passage": "p2"
+        },
+        {
+          "number": 75,
+          "type": "SINGLE_CORRECT",
+          "text": "In addition, the beam is subjected to a torque whose factored value is 10.90 kNm. The stirrups have to be provided to carry a shear (kN) equal to",
+          "options": {
+            "A": "50.42",
+            "B": "130.56",
+            "C": "151.67",
+            "D": "200.23"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Structural Engineering",
+          "topic": "Shear in Reinforced Concrete",
+          "passage": "p2"
+        },
+        {
+          "number": 76,
+          "type": "SINGLE_CORRECT",
+          "text": "When the middle pontoon is removed, the deflection at H will be",
+          "options": {
+            "A": "0.2 m",
+            "B": "0.4 m",
+            "C": "0.6 m",
+            "D": "0.8 m"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Structural Engineering",
+          "topic": "Deflection of Beams",
+          "passage": "p3"
+        },
+        {
+          "number": 77,
+          "type": "SINGLE_CORRECT",
+          "text": "When the middle pontoon is brought back to its position as shown in the figure above, the reaction at H will be",
+          "options": {
+            "A": "8.6 kN",
+            "B": "15.7 kN",
+            "C": "19.2 kN",
+            "D": "24.2 kN"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Indeterminate Beams",
+          "passage": "p3"
+        },
+        {
+          "number": 78,
+          "type": "SINGLE_CORRECT",
+          "text": "The saturated unit weight of the sand (kN/m$^3$) is",
+          "options": {
+            "A": "15",
+            "B": "18",
+            "C": "21",
+            "D": "24"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Geotechnical Engineering",
+          "topic": "Phase Relations",
+          "passage": "p4"
+        },
+        {
+          "number": 79,
+          "type": "SINGLE_CORRECT",
+          "text": "The total stress, pore water pressure and effective stress (kN/m$^2$) at the point P are, respectively",
+          "options": {
+            "A": "75, 50 and 25",
+            "B": "90, 50 and 40",
+            "C": "105, 50 and 55",
+            "D": "120, 50 and 70"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Effective Stress",
+          "passage": "p4"
+        },
+        {
+          "number": 80,
+          "type": "SINGLE_CORRECT",
+          "text": "The net ultimate bearing capacity (kN/m$^2$) of the footing based on Terzaghi's bearing capacity equation is",
+          "options": {
+            "A": "216",
+            "B": "432",
+            "C": "630",
+            "D": "846"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Geotechnical Engineering",
+          "topic": "Bearing Capacity",
+          "passage": "p5"
+        },
+        {
+          "number": 81,
+          "type": "SINGLE_CORRECT",
+          "text": "The safe load (kN) that the footing can carry with a factor of safety 3 is",
+          "options": {
+            "A": "282",
+            "B": "648",
+            "C": "945",
+            "D": "1269"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Bearing Capacity",
+          "passage": "p5"
+        },
+        {
+          "number": 82,
+          "type": "SINGLE_CORRECT",
+          "text": "The drag force on the automobile is",
+          "options": {
+            "A": "620 N",
+            "B": "600 N",
+            "C": "580 N",
+            "D": "520 N"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Water Resources Engineering",
+          "topic": "Drag Force",
+          "passage": "p6"
+        },
+        {
+          "number": 83,
+          "type": "SINGLE_CORRECT",
+          "text": "The metric horse power required to overcome the drag force is",
+          "options": {
+            "A": "33.23",
+            "B": "31.23",
+            "C": "23.23",
+            "D": "20.23"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Drag Force",
+          "passage": "p6"
+        },
+        {
+          "number": 84,
+          "type": "SINGLE_CORRECT",
+          "text": "The safe stopping sight distance on the section is",
+          "options": {
+            "A": "221 m",
+            "B": "195 m",
+            "C": "125 m",
+            "D": "65 m"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Transportation Engineering",
+          "topic": "Sight Distance",
+          "passage": "p7"
+        },
+        {
+          "number": 85,
+          "type": "SINGLE_CORRECT",
+          "text": "The set-back distance from the centre line of the inner lane is",
+          "options": {
+            "A": "7.93 m",
+            "B": "8.10 m",
+            "C": "9.60 m",
+            "D": "9.77 m"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Sight Distance",
+          "passage": "p7"
+        }
+      ]
+    }
+  ]
+}

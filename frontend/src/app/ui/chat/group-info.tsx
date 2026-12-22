@@ -139,6 +139,7 @@ export default function GroupInfoScreen() {
                 {d.other.online ? 'Online' : lastSeen(d.other.lastSeen)}
               </T>
             ) : null}
+            {!group && d.other?._id && !d.canBlock ? <Tag title="Mindovia admin" bg={c.yellow} /> : null}
           </Col>
           {group && d.description && !admin ? (
             <T size={15} lh={21} w={500} center>
@@ -219,7 +220,7 @@ export default function GroupInfoScreen() {
           </>
         ) : (
           <>
-            {d.blockedByMe ? (
+            {!d.canBlock ? null : d.blockedByMe ? (
               <MenuRow icon="block" bg={c.green} title="Unblock" onPress={() => void act(() => api.delete(`/chat/blocks/${d.other!._id}`))} />
             ) : (
               <MenuRow icon="block" bg={c.coral} title="Block" onPress={() => setAsking('block')} />

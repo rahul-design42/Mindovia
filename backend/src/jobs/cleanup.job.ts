@@ -14,9 +14,11 @@ import QuestionRecord from '../modules/exam/models/QuestionRecord';
 import Exam from '../modules/exam/models/Exam';
 import ExamAttempt from '../modules/exam/models/ExamAttempt';
 import { ExamEngine } from '../modules/exam/services/exam-engine.service';
+import { Library } from '../modules/library/library.service';
 import { AttendanceService } from '../services/attendance.service';
 import { FeesService } from '../services/fees.service';
 import { forgetPerson } from '../modules/chat/chat.service';
+import { Share } from '../modules/share/share.service';
 import { forgetHandedIn } from '../controllers/teaching.controller';
 import EducatorProfile from '../models/EducatorProfile';
 import Institution from '../models/Institution';
@@ -54,11 +56,13 @@ export const runPermanentDeletionJob = async () => {
         await Notification.deleteMany({ userId: user._id });
         await Block.deleteMany({ $or: [{ blockerId: user._id }, { blockedUserId: user._id }] });
         await QuestionRecord.deleteMany({ userId: user._id });
+        await Library.forget(user._id);
 
         await EducatorProfile.deleteMany({ userId: user._id });
         // What they wrote and sent in chats, and the homework they handed in, with the files.
         await forgetPerson(user._id);
         await forgetHandedIn(user._id);
+        await Share.forget(user._id);
         await AttendanceService.forget(user._id);
         await FeesService.forget(user._id);
         // Their private exams and drafts. Exams given to an institution stay with it.

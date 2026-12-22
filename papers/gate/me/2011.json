@@ -1,0 +1,1110 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-me-2011",
+  "exam": "GATE",
+  "branch": "ME",
+  "year": 2011,
+  "set": null,
+  "title": "GATE 2011 Mechanical Engineering",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "ME2011.pdf",
+    "answerKey": "missing"
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "text": "In an experimental set-up, air flows between two stations P and Q adiabatically. The direction of flow depends on the pressure and temperature conditions maintained at P and Q. The conditions at station P are 150 kPa and 350 K. The temperature at station Q is 300 K.\n\nThe following are the properties and relations pertaining to air:\nSpecific heat at constant pressure, $c_p$ = 1.005 kJ/kgK;\nSpecific heat at constant volume, $c_v$ = 0.718 kJ/kgK;\nCharacteristic gas constant, $R$ = 0.287 kJ/kgK.\nEnthalpy, $h=c_pT$.\nInternal energy, $u=c_vT$."
+    },
+    {
+      "id": "p2",
+      "text": "One unit of product $\\text{P}_1$ requires 3 kg of resource $\\text{R}_1$ and 1 kg of resource $\\text{R}_2$. One unit of product $\\text{P}_2$ requires 2 kg of resource $\\text{R}_1$ and 2 kg of resource $\\text{R}_2$. The profits per unit by selling product $\\text{P}_1$ and $\\text{P}_2$ are Rs. 2000 and Rs. 3000 respectively. The manufacturer has 90 kg of resource $\\text{R}_1$ and 100 kg of resource $\\text{R}_2$."
+    },
+    {
+      "id": "p3",
+      "text": "A triangular-shaped cantilever beam of uniform-thickness is shown in the figure. The Young's modulus of the material of the beam is $E$. A concentrated load $P$ is applied at the free end of the beam.",
+      "image": "p3.png"
+    },
+    {
+      "id": "p4",
+      "text": "The temperature and pressure of air in a large reservoir are 400 K and 3 bar respectively. A converging-diverging nozzle of exit area $0.005\\text{ m}^2$ is fitted to the wall of the reservoir as shown in the figure. The static pressure of air at the exit section for isentropic flow through the nozzle is 50 kPa. The characteristic gas constant and the ratio of specific heats of air are 0.287 kJ/kgK and 1.4 respectively.",
+      "image": "p4.png"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Mechanical Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "A streamline and an equipotential line in a flow field",
+          "options": {
+            "A": "are parallel to each other",
+            "B": "are perpendicular to each other",
+            "C": "intersect at an acute angle",
+            "D": "are identical"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Potential Flow"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "If a mass of moist air in an airtight vessel is heated to a higher temperature, then",
+          "options": {
+            "A": "specific humidity of the air increases",
+            "B": "specific humidity of the air decreases",
+            "C": "relative humidity of the air increases",
+            "D": "relative humidity of the air decreases"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Psychrometrics"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "In a condenser of a power plant, the steam condenses at a temperature of $60\\,^\\circ\\text{C}$. The cooling water enters at $30\\,^\\circ\\text{C}$ and leaves at $45\\,^\\circ\\text{C}$. The logarithmic mean temperature difference (LMTD) of the condenser is",
+          "options": {
+            "A": "$16.2\\,^\\circ\\text{C}$",
+            "B": "$21.6\\,^\\circ\\text{C}$",
+            "C": "$30\\,^\\circ\\text{C}$",
+            "D": "$37.5\\,^\\circ\\text{C}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Heat Transfer",
+          "topic": "Heat Exchangers"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "A simply supported beam PQ is loaded by a moment of 1 kN-m at the mid-span of the beam as shown in the figure. The reaction forces $R_{\\text{P}}$ and $R_{\\text{Q}}$ at supports P and Q respectively are",
+          "image": "q4.png",
+          "options": {
+            "A": "1 kN downward, 1 kN upward",
+            "B": "0.5 kN upward, 0.5 kN downward",
+            "C": "0.5 kN downward, 0.5 kN upward",
+            "D": "1 kN upward, 1 kN upward"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mechanics",
+          "topic": "Beam Reactions"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "A double-parallelogram mechanism is shown in the figure. Note that PQ is a single link. The mobility of the mechanism is",
+          "image": "q5.png",
+          "options": {
+            "A": "$-1$",
+            "B": "0",
+            "C": "1",
+            "D": "2"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Mobility"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "The maximum possible draft in cold rolling of sheet increases with the",
+          "options": {
+            "A": "increase in coefficient of friction",
+            "B": "decrease in coefficient of friction",
+            "C": "decrease in roll radius",
+            "D": "increase in roll velocity"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Rolling"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "The operation in which oil is permeated into the pores of a powder metallurgy product is known as",
+          "options": {
+            "A": "mixing",
+            "B": "sintering",
+            "C": "impregnation",
+            "D": "infiltration"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Powder Metallurgy"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "A hole is of dimension $\\phi 9^{+0.015}_{+0}$ mm. The corresponding shaft is of dimension $\\phi 9^{+0.010}_{+0.001}$ mm. The resulting assembly has",
+          "options": {
+            "A": "loose running fit",
+            "B": "close running fit",
+            "C": "transition fit",
+            "D": "interference fit"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Limits, Fits and Tolerances"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Heat and work are",
+          "options": {
+            "A": "intensive properties",
+            "B": "extensive properties",
+            "C": "point functions",
+            "D": "path functions"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Heat and Work"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "A column has a rectangular cross-section of $10\\text{ mm}\\times 20\\text{ mm}$ and a length of 1 m. The slenderness ratio of the column is close to",
+          "options": {
+            "A": "200",
+            "B": "346",
+            "C": "477",
+            "D": "1000"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Mechanics of Materials",
+          "topic": "Columns"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "A series expansion for the function $\\sin\\theta$ is",
+          "options": {
+            "A": "$1-\\frac{\\theta^2}{2!}+\\frac{\\theta^4}{4!}-\\cdots$",
+            "B": "$\\theta-\\frac{\\theta^3}{3!}+\\frac{\\theta^5}{5!}-\\cdots$",
+            "C": "$1+\\theta+\\frac{\\theta^2}{2!}+\\frac{\\theta^3}{3!}+\\cdots$",
+            "D": "$\\theta+\\frac{\\theta^3}{3!}+\\frac{\\theta^5}{5!}+\\cdots$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Series Expansion"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "Green sand mould indicates that",
+          "options": {
+            "A": "polymeric mould has been cured",
+            "B": "mould has been totally dried",
+            "C": "mould is green in colour",
+            "D": "mould contains moisture"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "What is $\\lim\\limits_{\\theta\\to 0}\\frac{\\sin\\theta}{\\theta}$ equal to?",
+          "options": {
+            "A": "$\\theta$",
+            "B": "$\\sin\\theta$",
+            "C": "0",
+            "D": "1"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Limits"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Eigenvalues of a real symmetric matrix are always",
+          "options": {
+            "A": "positive",
+            "B": "negative",
+            "C": "real",
+            "D": "complex"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "A pipe of 25 mm outer diameter carries steam. The heat transfer coefficient between the cylinder and surroundings is $5\\text{ W/m}^2\\text{K}$. It is proposed to reduce the heat loss from the pipe by adding insulation having a thermal conductivity of 0.05 W/mK. Which one of the following statements is TRUE?",
+          "options": {
+            "A": "The outer radius of the pipe is equal to the critical radius.",
+            "B": "The outer radius of the pipe is less than the critical radius.",
+            "C": "Adding the insulation will reduce the heat loss.",
+            "D": "Adding the insulation will increase the heat loss."
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Heat Transfer",
+          "topic": "Critical Radius of Insulation"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "The contents of a well-insulated tank are heated by a resistor of $23\\ \\Omega$ in which 10 A current is flowing. Consider the tank along with its contents as a thermodynamic system. The work done by the system and the heat transfer to the system are positive. The rates of heat ($Q$), work ($W$) and change in internal energy ($\\Delta U$) during the process in kW are",
+          "options": {
+            "A": "$Q=0$, $W=-2.3$, $\\Delta U=+2.3$",
+            "B": "$Q=+2.3$, $W=0$, $\\Delta U=+2.3$",
+            "C": "$Q=-2.3$, $W=0$, $\\Delta U=-2.3$",
+            "D": "$Q=0$, $W=+2.3$, $\\Delta U=-2.3$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "First Law of Thermodynamics"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the following criteria of material failure, under biaxial stresses $\\sigma_1$ and $\\sigma_2$ and yield stress $\\sigma_y$, with their corresponding graphic representations:\n\nP. Maximum-normal-stress criterion\nQ. Maximum-distortion-energy criterion\nR. Maximum-shear-stress criterion",
+          "image": "q17.png",
+          "options": {
+            "A": "P-M, Q-L, R-N",
+            "B": "P-N, Q-M, R-L",
+            "C": "P-M, Q-N, R-L",
+            "D": "P-N, Q-L, R-M"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Machine Design",
+          "topic": "Theories of Failure",
+          "note": "Printed as a table with P, Q, R on the left and the drawings L, M, N on the right; the left side is typed as a list and the drawings are the picture."
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "The product of two complex numbers $1+i$ and $2-5i$ is",
+          "options": {
+            "A": "$7-3i$",
+            "B": "$3-4i$",
+            "C": "$-3-4i$",
+            "D": "$7+3i$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Numbers"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "Cars arrive at a service station according to Poisson's distribution with a mean rate of 5 per hour. The service time per car is exponential with a mean of 10 minutes. At steady state, the average waiting time in the queue is",
+          "options": {
+            "A": "10 minutes",
+            "B": "20 minutes",
+            "C": "25 minutes",
+            "D": "50 minutes"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Industrial Engineering",
+          "topic": "Queuing Theory"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "The word kanban is most appropriately associated with",
+          "options": {
+            "A": "economic order quantity",
+            "B": "just-in-time production",
+            "C": "capacity planning",
+            "D": "product design"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Industrial Engineering",
+          "topic": "Just-in-Time Production"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "If $f(x)$ is an even function and $a$ is a positive real number, then $\\int_{-a}^{a}f(x)\\text{d}x$ equals",
+          "options": {
+            "A": "0",
+            "B": "$a$",
+            "C": "$2a$",
+            "D": "$2\\int_{0}^{a}f(x)\\text{d}x$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Definite Integrals"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "The coefficient of restitution of a perfectly plastic impact is",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "2",
+            "D": "$\\infty$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mechanics",
+          "topic": "Impact"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "A thin cylinder of inner radius 500 mm and thickness 10 mm is subjected to an internal pressure of 5 MPa. The average circumferential (hoop) stress in MPa is",
+          "options": {
+            "A": "100",
+            "B": "250",
+            "C": "500",
+            "D": "1000"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Mechanics of Materials",
+          "topic": "Thin Cylinders"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one among the following welding processes uses non-consumable electrode?",
+          "options": {
+            "A": "Gas metal arc welding",
+            "B": "Submerged arc welding",
+            "C": "Gas tungsten arc welding",
+            "D": "Flux coated arc welding"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Welding"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "The crystal structure of austenite is",
+          "options": {
+            "A": "body centered cubic",
+            "B": "face centered cubic",
+            "C": "hexagonal closed packed",
+            "D": "body centered tetragonal"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Crystal Structure"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "A torque $T$ is applied at the free end of a stepped rod of circular cross-sections as shown in the figure. The shear modulus of the material of the rod is $G$. The expression for $d$ to produce an angular twist $\\theta$ at the free end is",
+          "image": "q26.png",
+          "options": {
+            "A": "$\\left(\\frac{32TL}{\\pi\\theta G}\\right)^{\\frac{1}{4}}$",
+            "B": "$\\left(\\frac{18TL}{\\pi\\theta G}\\right)^{\\frac{1}{4}}$",
+            "C": "$\\left(\\frac{16TL}{\\pi\\theta G}\\right)^{\\frac{1}{4}}$",
+            "D": "$\\left(\\frac{2TL}{\\pi\\theta G}\\right)^{\\frac{1}{4}}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Mechanics of Materials",
+          "topic": "Torsion"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "Figure shows the schematic for the measurement of velocity of air (density = $1.2\\text{ kg/m}^3$) through a constant-area duct using a pitot tube and a water-tube manometer. The differential head of water (density = $1000\\text{ kg/m}^3$) in the two columns of the manometer is 10 mm. Take acceleration due to gravity as $9.8\\text{ m/s}^2$. The velocity of air in m/s is",
+          "image": "q27.png",
+          "options": {
+            "A": "6.4",
+            "B": "9.0",
+            "C": "12.8",
+            "D": "25.6"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Fluid Mechanics",
+          "topic": "Pitot Tube"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "The values of enthalpy of steam at the inlet and outlet of a steam turbine in a Rankine cycle are 2800 kJ/kg and 1800 kJ/kg respectively. Neglecting pump work, the specific steam consumption in kg/kW-hour is",
+          "options": {
+            "A": "3.60",
+            "B": "0.36",
+            "C": "0.06",
+            "D": "0.01"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Rankine Cycle"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "The integral $\\int_{1}^{3}\\frac{1}{x}\\text{d}x$, when evaluated by using Simpson's 1/3 rule on two equal subintervals each of length 1, equals",
+          "options": {
+            "A": "1.000",
+            "B": "1.098",
+            "C": "1.111",
+            "D": "1.120"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Integration"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "Two identical ball bearings P and Q are operating at loads 30 kN and 45 kN respectively. The ratio of the life of bearing P to the life of bearing Q is",
+          "options": {
+            "A": "81/16",
+            "B": "27/8",
+            "C": "9/4",
+            "D": "3/2"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Machine Design",
+          "topic": "Rolling Contact Bearings"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "For the four-bar linkage shown in the figure, the angular velocity of link AB is 1 rad/s. The length of link CD is 1.5 times the length of link AB. In the configuration shown, the angular velocity of link CD in rad/s is",
+          "image": "q31.png",
+          "options": {
+            "A": "3",
+            "B": "$\\frac{3}{2}$",
+            "C": "1",
+            "D": "$\\frac{2}{3}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Velocity Analysis"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "A stone with mass of 0.1 kg is catapulted as shown in the figure. The total force $F_x$ (in N) exerted by the rubber band as a function of distance $x$ (in m) is given by $F_x=300x^2$. If the stone is displaced by 0.1 m from the un-stretched position ($x=0$) of the rubber band, the energy stored in the rubber band is",
+          "image": "q32.png",
+          "options": {
+            "A": "0.01 J",
+            "B": "0.1 J",
+            "C": "1 J",
+            "D": "10 J"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mechanics",
+          "topic": "Work and Energy"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the differential equation $\\frac{\\text{d}y}{\\text{d}x}=\\left(1+y^2\\right)x$. The general solution with constant $c$ is",
+          "options": {
+            "A": "$y=\\tan\\frac{x^2}{2}+\\tan c$",
+            "B": "$y=\\tan^2\\left(\\frac{x}{2}+c\\right)$",
+            "C": "$y=\\tan^2\\left(\\frac{x}{2}\\right)+c$",
+            "D": "$y=\\tan\\left(\\frac{x^2}{2}+c\\right)$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "An unbiased coin is tossed five times. The outcome of each toss is either a head or a tail. The probability of getting at least one head is",
+          "options": {
+            "A": "$\\frac{1}{32}$",
+            "B": "$\\frac{13}{32}$",
+            "C": "$\\frac{16}{32}$",
+            "D": "$\\frac{31}{32}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "A mass of 1 kg is attached to two identical springs each with stiffness $k$ = 20 kN/m as shown in the figure. Under frictionless condition, the natural frequency of the system in Hz is close to",
+          "image": "q35.png",
+          "options": {
+            "A": "32",
+            "B": "23",
+            "C": "16",
+            "D": "11"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Natural Frequency"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "The shear strength of a sheet metal is 300 MPa. The blanking force required to produce a blank of 100 mm diameter from a 1.5 mm thick sheet is close to",
+          "options": {
+            "A": "45 kN",
+            "B": "70 kN",
+            "C": "141 kN",
+            "D": "3500 kN"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Blanking"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "The ratios of the laminar hydrodynamic boundary layer thickness to thermal boundary layer thickness of flows of two fluids P and Q on a flat plate are $\\frac{1}{2}$ and 2 respectively. The Reynolds number based on the plate length for both the flows is $10^4$. The Prandtl and Nusselt numbers for P are $\\frac{1}{8}$ and 35 respectively. The Prandtl and Nusselt numbers for Q are respectively",
+          "options": {
+            "A": "8 and 140",
+            "B": "8 and 70",
+            "C": "4 and 70",
+            "D": "4 and 35"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Heat Transfer",
+          "topic": "Boundary Layer"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "The crank radius of a single-cylinder I. C. engine is 60 mm and the diameter of the cylinder is 80 mm. The swept volume of the cylinder in $\\text{cm}^3$ is",
+          "options": {
+            "A": "48",
+            "B": "96",
+            "C": "302",
+            "D": "603"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Thermodynamics and Applications",
+          "topic": "IC Engines"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "A pump handling a liquid raises its pressure from 1 bar to 30 bar. Take the density of the liquid as $990\\text{ kg/m}^3$. The isentropic specific work done by the pump in kJ/kg is",
+          "options": {
+            "A": "0.10",
+            "B": "0.30",
+            "C": "2.50",
+            "D": "2.93"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Pump Work"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "A spherical steel ball of 12 mm diameter is initially at 1000 K. It is slowly cooled in a surrounding of 300 K. The heat transfer coefficient between the steel ball and the surrounding is $5\\text{ W/m}^2\\text{K}$. The thermal conductivity of steel is 20 W/mK. The temperature difference between the centre and the surface of the steel ball is",
+          "options": {
+            "A": "large because conduction resistance is far higher than the convective resistance.",
+            "B": "large because conduction resistance is far less than the convective resistance.",
+            "C": "small because conduction resistance is far higher than the convective resistance.",
+            "D": "small because conduction resistance is far less than the convective resistance."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Heat Transfer",
+          "topic": "Lumped Capacitance"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "An ideal Brayton cycle, operating between the pressure limits of 1 bar and 6 bar, has minimum and maximum temperatures of 300 K and 1500 K. The ratio of specific heats of the working fluid is 1.4. The approximate final temperatures in Kelvin at the end of the compression and expansion processes are respectively",
+          "options": {
+            "A": "500 and 900",
+            "B": "900 and 500",
+            "C": "500 and 500",
+            "D": "900 and 900"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Brayton Cycle"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "A disc of mass $m$ is attached to a spring of stiffness $k$ as shown in the figure. The disc rolls without slipping on a horizontal surface. The natural frequency of vibration of the system is",
+          "image": "q42.png",
+          "options": {
+            "A": "$\\frac{1}{2\\pi}\\sqrt{\\frac{k}{m}}$",
+            "B": "$\\frac{1}{2\\pi}\\sqrt{\\frac{2k}{m}}$",
+            "C": "$\\frac{1}{2\\pi}\\sqrt{\\frac{2k}{3m}}$",
+            "D": "$\\frac{1}{2\\pi}\\sqrt{\\frac{3k}{2m}}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Natural Frequency"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "A 1 kg block is resting on a surface with coefficient of friction $\\mu=0.1$. A force of 0.8 N is applied to the block as shown in the figure. The friction force is",
+          "image": "q43.png",
+          "options": {
+            "A": "0",
+            "B": "0.8 N",
+            "C": "0.98 N",
+            "D": "1.2 N"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mechanics",
+          "topic": "Friction"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following system of equations:\n\n$$\\begin{array}{r}2x_1+x_2+x_3=0,\\\\ x_2-x_3=0,\\\\ x_1+x_2=0.\\end{array}$$\n\nThis system has",
+          "options": {
+            "A": "a unique solution",
+            "B": "no solution",
+            "C": "infinite number of solutions",
+            "D": "five solutions"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Linear Equations"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "A single-point cutting tool with $12^\\circ$ rake angle is used to machine a steel work-piece. The depth of cut, i.e. uncut thickness is 0.81 mm. The chip thickness under orthogonal machining condition is 1.8 mm. The shear angle is approximately",
+          "options": {
+            "A": "$22^\\circ$",
+            "B": "$26^\\circ$",
+            "C": "$56^\\circ$",
+            "D": "$76^\\circ$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Machining"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the following non-traditional machining processes with the corresponding material removal mechanisms:\n\n$$\\begin{array}{|l|l|}\\hline \\text{Machining process} & \\text{Mechanism of material removal} \\\\ \\hline \\text{P. Chemical machining} & \\text{1. Erosion} \\\\ \\hline \\text{Q. Electro-chemical machining} & \\text{2. Corrosive reaction} \\\\ \\hline \\text{R. Electro-discharge machining} & \\text{3. Ion displacement} \\\\ \\hline \\text{S. Ultrasonic machining} & \\text{4. Fusion and vaporization} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P-2, Q-3, R-4, S-1",
+            "B": "P-2, Q-4, R-3, S-1",
+            "C": "P-3, Q-2, R-4, S-1",
+            "D": "P-2, Q-3, R-1, S-4"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Non-traditional Machining"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "A cubic casting of 50 mm side undergoes volumetric solidification shrinkage and volumetric solid contraction of 4% and 6% respectively. No riser is used. Assume uniform cooling in all directions. The side of the cube after solidification and contraction is",
+          "options": {
+            "A": "48.32 mm",
+            "B": "49.90 mm",
+            "C": "49.94 mm",
+            "D": "49.96 mm"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "If the air has to flow from station P to station Q, the maximum possible value of pressure in kPa at station Q is close to",
+          "options": {
+            "A": "50",
+            "B": "87",
+            "C": "128",
+            "D": "150"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Entropy",
+          "passage": "p1"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "If the pressure at station Q is 50 kPa, the change in entropy ($s_{\\text{Q}}-s_{\\text{P}}$) in kJ/kgK is",
+          "options": {
+            "A": "$-0.155$",
+            "B": "0",
+            "C": "0.160",
+            "D": "0.355"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Entropy",
+          "passage": "p1"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "The unit worth of resource $\\text{R}_2$, i.e. dual price of resource $\\text{R}_2$ in Rs. per kg is",
+          "options": {
+            "A": "0",
+            "B": "1350",
+            "C": "1500",
+            "D": "2000"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Industrial Engineering",
+          "topic": "Linear Programming",
+          "passage": "p2"
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "The manufacturer can make a maximum profit of Rs.",
+          "options": {
+            "A": "60000",
+            "B": "135000",
+            "C": "150000",
+            "D": "200000"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Industrial Engineering",
+          "topic": "Linear Programming",
+          "passage": "p2"
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "The area moment of inertia about the neutral axis of a cross-section at a distance $x$ measured from the free end is",
+          "options": {
+            "A": "$\\frac{bxt^3}{6l}$",
+            "B": "$\\frac{bxt^3}{12l}$",
+            "C": "$\\frac{bxt^3}{24l}$",
+            "D": "$\\frac{xt^3}{12}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Mechanics of Materials",
+          "topic": "Area Moment of Inertia",
+          "passage": "p3"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "The maximum deflection of the beam is",
+          "options": {
+            "A": "$\\frac{24Pl^3}{Ebt^3}$",
+            "B": "$\\frac{12Pl^3}{Ebt^3}$",
+            "C": "$\\frac{8Pl^3}{Ebt^3}$",
+            "D": "$\\frac{6Pl^3}{Ebt^3}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Deflection of Beams",
+          "passage": "p3"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "The density of air in $\\text{kg/m}^3$ at the nozzle exit is",
+          "options": {
+            "A": "0.560",
+            "B": "0.600",
+            "C": "0.727",
+            "D": "0.800"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Fluid Mechanics",
+          "topic": "Compressible Flow",
+          "passage": "p4"
+        },
+        {
+          "number": 55,
+          "type": "SINGLE_CORRECT",
+          "text": "The mass flow rate of air through the nozzle in kg/s is",
+          "options": {
+            "A": "1.30",
+            "B": "1.77",
+            "C": "1.85",
+            "D": "2.06"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Compressible Flow",
+          "passage": "p4"
+        }
+      ]
+    },
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 56,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the word from the options given below that is most nearly opposite in meaning to the given word:\n\nAmalgamate",
+          "options": {
+            "A": "merge",
+            "B": "split",
+            "C": "collect",
+            "D": "separate"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 57,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following options is the closest in the meaning to the word below:\n\nInexplicable",
+          "options": {
+            "A": "Incomprehensible",
+            "B": "Indelible",
+            "C": "Inextricable",
+            "D": "Infallible"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 58,
+          "type": "SINGLE_CORRECT",
+          "text": "If Log (P) = (1/2)Log (Q) = (1/3) Log (R), then which of the following options is TRUE?",
+          "options": {
+            "A": "$\\text{P}^2=\\text{Q}^3\\text{R}^2$",
+            "B": "$\\text{Q}^2=\\text{PR}$",
+            "C": "$\\text{Q}^2=\\text{R}^3\\text{P}$",
+            "D": "$\\text{R}=\\text{P}^2\\text{Q}^2$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Logarithms"
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most appropriate word(s) from the options given below to complete the following sentence.\n\nI contemplated ______ Singapore for my vacation but decided against it.",
+          "options": {
+            "A": "to visit",
+            "B": "having to visit",
+            "C": "visiting",
+            "D": "for a visit"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 60,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most appropriate word from the options given below to complete the following sentence.\n\nIf you are trying to make a strong impression on your audience, you cannot do so by being understated, tentative or ______.",
+          "options": {
+            "A": "hyperbolic",
+            "B": "restrained",
+            "C": "argumentative",
+            "D": "indifferent"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 61,
+          "type": "SINGLE_CORRECT",
+          "text": "A container originally contains 10 litres of pure spirit. From this container 1 litre of spirit is replaced with 1 litre of water. Subsequently, 1 litre of the mixture is again replaced with 1 litre of water and this process is repeated one more time. How much spirit is now left in the container?",
+          "options": {
+            "A": "7.58 litres",
+            "B": "7.84 litres",
+            "C": "7 litres",
+            "D": "7.29 litres"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Mixtures"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "Few school curricula include a unit on how to deal with bereavement and grief, and yet all students at some point in their lives suffer from losses through death and parting.\n\nBased on the above passage which topic would not be included in a unit on bereavement?",
+          "options": {
+            "A": "how to write a letter of condolence",
+            "B": "what emotional stages are passed through in the healing process",
+            "C": "what the leading causes of death are",
+            "D": "how to give support to a grieving friend"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        },
+        {
+          "number": 63,
+          "type": "SINGLE_CORRECT",
+          "text": "P, Q, R and S are four types of dangerous microbes recently found in a human habitat. The area of each circle with its diameter printed in brackets represents the growth of a single microbe surviving human immunity system within 24 hours of entering the body. The danger to human beings varies proportionately with the toxicity, potency and growth attributed to a microbe shown in the figure below:\n\nA pharmaceutical company is contemplating the development of a vaccine against the most dangerous microbe. Which microbe should the company target in its first attempt?",
+          "image": "ga-q63.png",
+          "options": {
+            "A": "P",
+            "B": "Q",
+            "C": "R",
+            "D": "S"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Data Interpretation"
+        },
+        {
+          "number": 64,
+          "type": "SINGLE_CORRECT",
+          "text": "The variable cost (V) of manufacturing a product varies according to the equation V = 4q, where q is the quantity produced. The fixed cost (F) of production of same product reduces with q according to the equation F = 100/q. How many units should be produced to minimize the total cost (V+F)?",
+          "options": {
+            "A": "5",
+            "B": "4",
+            "C": "7",
+            "D": "6"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Optimization"
+        },
+        {
+          "number": 65,
+          "type": "SINGLE_CORRECT",
+          "text": "A transporter receives the same number of orders each day. Currently, he has some pending orders (backlog) to be shipped. If he uses 7 trucks, then at the end of the 4th day he can clear all the orders. Alternatively, if he uses only 3 trucks, then all the orders are cleared at the end of the 10th day. What is the minimum number of trucks required so that there will be no pending order at the end of the 5th day?",
+          "options": {
+            "A": "4",
+            "B": "5",
+            "C": "6",
+            "D": "7"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Time and Work"
+        }
+      ]
+    }
+  ]
+}

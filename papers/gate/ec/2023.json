@@ -1,0 +1,1011 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ec-2023",
+  "exam": "GATE",
+  "branch": "EC",
+  "year": 2023,
+  "set": null,
+  "title": "GATE 2023 Electronics and Communication Engineering",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2026.iitg.ac.in",
+    "file": "EC2023.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "“I cannot support this proposal. My ______ will not permit it.”",
+          "options": {
+            "A": "conscious",
+            "B": "consensus",
+            "C": "conscience",
+            "D": "consent"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Verbal Ability"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Courts : ______ : : Parliament : Legislature\n\n(By word meaning)",
+          "options": {
+            "A": "Judiciary",
+            "B": "Executive",
+            "C": "Governmental",
+            "D": "Legal"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Word Analogy"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "What is the smallest number with distinct digits whose digits add up to 45?",
+          "options": {
+            "A": "123555789",
+            "B": "123457869",
+            "C": "123456789",
+            "D": "99999"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Number Properties"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "In a class of 100 students,\n(i) there are 30 students who neither like romantic movies nor comedy movies,\n(ii) the number of students who like romantic movies is twice the number of students who like comedy movies, and\n(iii) the number of students who like both romantic movies and comedy movies is 20.\n\nHow many students in the class like romantic movies?",
+          "options": {
+            "A": "40",
+            "B": "20",
+            "C": "60",
+            "D": "30"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Set Theory"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "How many rectangles are present in the given figure?",
+          "image": "ga-q5.png",
+          "options": {
+            "A": "8",
+            "B": "9",
+            "C": "10",
+            "D": "12"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Counting Figures"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Forestland is a planet inhabited by different kinds of creatures. Among other creatures, it is populated by animals all of whom are ferocious. There are also creatures that have claws, and some that do not. All creatures that have claws are ferocious.\n\nBased only on the information provided above, which one of the following options can be logically inferred with certainty?",
+          "options": {
+            "A": "All creatures with claws are animals.",
+            "B": "Some creatures with claws are non-ferocious.",
+            "C": "Some non-ferocious creatures have claws.",
+            "D": "Some ferocious creatures are creatures with claws."
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical Reasoning"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following options represents the given graph?",
+          "image": "ga-q7.png",
+          "options": {
+            "A": "$f(x) = x^2 2^{-|x|}$",
+            "B": "$f(x) = x\\, 2^{-|x|}$",
+            "C": "$f(x) = |x|\\, 2^{-x}$",
+            "D": "$f(x) = x\\, 2^{-x}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Graphs of Functions"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following options can be inferred from the given passage alone?\n\nWhen I was a kid, I was partial to stories about other worlds and interplanetary travel. I used to imagine that I could just gaze off into space and be whisked to another planet.\n\n[Excerpt from The Truth about Stories by T. King]",
+          "options": {
+            "A": "It is a child’s description of what he or she likes.",
+            "B": "It is an adult’s memory of what he or she liked as a child.",
+            "C": "The child in the passage read stories about interplanetary travel only in parts.",
+            "D": "It teaches us that stories are good for children."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Out of 1000 individuals in a town, 100 unidentified individuals are covid positive. Due to lack of adequate covid-testing kits, the health authorities of the town devised a strategy to identify these covid-positive individuals. The strategy is to:\n(i) Collect saliva samples from all 1000 individuals and randomly group them into sets of 5.\n(ii) Mix the samples within each set and test the mixed sample for covid.\n(iii) If the test done in (ii) gives a negative result, then declare all the 5 individuals to be covid negative.\n(iv) If the test done in (ii) gives a positive result, then all the 5 individuals are separately tested for covid.\n\nGiven this strategy, no more than ______ testing kits will be required to identify all the 100 covid positive individuals irrespective of how they are grouped.",
+          "options": {
+            "A": "700",
+            "B": "600",
+            "C": "800",
+            "D": "1000"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Quantitative Reasoning"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "A $100\\ \\text{cm} \\times 32\\ \\text{cm}$ rectangular sheet is folded $5$ times. Each time the sheet is folded, the long edge aligns with its opposite side. Eventually, the folded sheet is a rectangle of dimensions $100\\ \\text{cm} \\times 1\\ \\text{cm}$.\n\nThe total number of creases visible when the sheet is unfolded is ______.",
+          "options": {
+            "A": "32",
+            "B": "5",
+            "C": "31",
+            "D": "63"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Spatial Aptitude"
+        }
+      ]
+    },
+    {
+      "title": "Electronics and Communication Engineering",
+      "questions": [
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $\\mathbf{v}_1 = \\begin{bmatrix} 1 \\\\ 2 \\\\ 0 \\end{bmatrix}$ and $\\mathbf{v}_2 = \\begin{bmatrix} 2 \\\\ 1 \\\\ 3 \\end{bmatrix}$ be two vectors. The value of the coefficient $\\alpha$ in the expression $\\mathbf{v}_1 = \\alpha \\mathbf{v}_2 + \\mathbf{e}$, which minimizes the length of the error vector $\\mathbf{e}$, is",
+          "options": {
+            "A": "$\\frac{7}{2}$",
+            "B": "$\\frac{-2}{7}$",
+            "C": "$\\frac{2}{7}$",
+            "D": "$\\frac{-7}{2}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Linear Algebra"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "The rate of increase, of a scalar field $f(x, y, z) = xyz$, in the direction $\\mathbf{v} = (2,1,2)$ at a point $(0,2,1)$ is",
+          "options": {
+            "A": "$\\frac{2}{3}$",
+            "B": "$\\frac{4}{3}$",
+            "C": "$2$",
+            "D": "$4$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $w^4 = 16j$. Which of the following cannot be a value of $w$?",
+          "options": {
+            "A": "$2e^{\\frac{j2\\pi}{8}}$",
+            "B": "$2e^{\\frac{j\\pi}{8}}$",
+            "C": "$2e^{\\frac{j5\\pi}{8}}$",
+            "D": "$2e^{\\frac{j9\\pi}{8}}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Numbers"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of the contour integral, $\\oint_C \\left(\\frac{z+2}{z^2+2z+2}\\right) dz$, where the contour C is $\\left\\{z: \\left|z + 1 - \\frac{3}{2}j\\right| = 1\\right\\}$, taken in the counter clockwise direction, is",
+          "options": {
+            "A": "$-\\pi(1+j)$",
+            "B": "$\\pi(1+j)$",
+            "C": "$\\pi(1-j)$",
+            "D": "$-\\pi(1-j)$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Analysis"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "Let the sets of eigenvalues and eigenvectors of a matrix $B$ be $\\{\\lambda_k \\mid 1 \\le k \\le n\\}$ and $\\{\\mathbf{v}_k \\mid 1 \\le k \\le n\\}$, respectively. For any invertible matrix $P$, the sets of eigenvalues and eigenvectors of the matrix $A$, where $B = P^{-1}AP$, respectively, are",
+          "options": {
+            "A": "$\\{\\lambda_k \\det(A) \\mid 1 \\le k \\le n\\}$ and $\\{P\\mathbf{v}_k \\mid 1 \\le k \\le n\\}$",
+            "B": "$\\{\\lambda_k \\mid 1 \\le k \\le n\\}$ and $\\{\\mathbf{v}_k \\mid 1 \\le k \\le n\\}$",
+            "C": "$\\{\\lambda_k \\mid 1 \\le k \\le n\\}$ and $\\{P\\mathbf{v}_k \\mid 1 \\le k \\le n\\}$",
+            "D": "$\\{\\lambda_k \\mid 1 \\le k \\le n\\}$ and $\\{P^{-1}\\mathbf{v}_k \\mid 1 \\le k \\le n\\}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues and Eigenvectors"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "In a semiconductor, if the Fermi energy level lies in the conduction band, then the semiconductor is known as",
+          "options": {
+            "A": "degenerate n-type.",
+            "B": "degenerate p-type.",
+            "C": "non-degenerate n-type.",
+            "D": "non-degenerate p-type."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electronic Devices",
+          "topic": "Fermi Level and Doping"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "For an intrinsic semiconductor at temperature $T = 0\\ K$, which of the following statement is true?",
+          "options": {
+            "A": "All energy states in the valence band are filled with electrons and all energy states in the conduction band are empty of electrons.",
+            "B": "All energy states in the valence band are empty of electrons and all energy states in the conduction band are filled with electrons.",
+            "C": "All energy states in the valence and conduction band are filled with holes.",
+            "D": "All energy states in the valence and conduction band are filled with electrons."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electronic Devices",
+          "topic": "Energy Bands"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "A series $RLC$ circuit has a quality factor $Q$ of 1000 at a center frequency of $10^6$ rad/s. The possible values of $R$, $L$ and C are",
+          "options": {
+            "A": "$R = 1\\ \\Omega$, $L = 1\\ \\mu H$ and $C = 1\\ \\mu F$",
+            "B": "$R = 0.1\\ \\Omega$, $L = 1\\ \\mu H$ and $C = 1\\ \\mu F$",
+            "C": "$R = 0.01\\ \\Omega$, $L = 1\\ \\mu H$ and $C = 1\\ \\mu F$",
+            "D": "$R = 0.001\\ \\Omega$, $L = 1\\ \\mu H$ and $C = 1\\ \\mu F$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Resonance"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "For a MOS capacitor, $\\text{V}_{\\text{fb}}$ and $\\text{V}_{\\text{t}}$ are the flat-band voltage and the threshold voltage, respectively. The variation of the depletion width ($\\text{W}_{\\text{dep}}$) for varying gate voltage ($\\text{V}_{\\text{g}}$) is best represented by",
+          "optionImages": {
+            "A": "q19-a.png",
+            "B": "q19-b.png",
+            "C": "q19-c.png",
+            "D": "q19-d.png"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electronic Devices",
+          "topic": "MOS Capacitor"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a narrow band signal, propagating in a lossless dielectric medium ($\\varepsilon_r = 4, \\mu_r = 1$), with phase velocity $v_p$ and group velocity $v_g$. Which of the following statement is true? ($c$ is the velocity of light in vacuum.)",
+          "options": {
+            "A": "$v_p > c, v_g > c$",
+            "B": "$v_p < c, v_g > c$",
+            "C": "$v_p > c, v_g < c$",
+            "D": "$v_p < c, v_g < c$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetics",
+          "topic": "Phase and Group Velocity"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown below, $V_1$ and $V_2$ are bias voltages. Based on input and output impedances, the circuit behaves as a",
+          "image": "q21.png",
+          "options": {
+            "A": "voltage controlled voltage source.",
+            "B": "voltage controlled current source.",
+            "C": "current controlled voltage source.",
+            "D": "current controlled current source."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog Circuits",
+          "topic": "MOSFET Amplifiers"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "A cascade of common-source amplifiers in a unity gain feedback configuration oscillates when",
+          "options": {
+            "A": "the closed loop gain is less than 1 and the phase shift is less than 180°.",
+            "B": "the closed loop gain is greater than 1 and the phase shift is less than 180°.",
+            "C": "the closed loop gain is less than 1 and the phase shift is greater than 180°.",
+            "D": "the closed loop gain is greater than 1 and the phase shift is greater than 180°."
+          },
+          "answer": null,
+          "cancelled": true,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog Circuits",
+          "topic": "Feedback and Oscillation",
+          "note": "The official key gives marks to all (MTA)."
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown below, P and Q are the inputs. The logical function realized by the circuit shown below is",
+          "image": "q23.png",
+          "options": {
+            "A": "$\\text{Y} = \\text{PQ}$",
+            "B": "$\\text{Y} = \\text{P} + \\text{Q}$",
+            "C": "$\\text{Y} = \\overline{\\text{PQ}}$",
+            "D": "$\\text{Y} = \\overline{\\text{P} + \\text{Q}}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "Multiplexers"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "The synchronous sequential circuit shown below works at a clock frequency of 1 GHz. The throughput, in Mbits/s, and the latency, in ns, respectively, are",
+          "image": "q24.png",
+          "options": {
+            "A": "1000, 3",
+            "B": "333.33, 1",
+            "C": "2000, 3",
+            "D": "333.33, 3"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "Sequential Circuits"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "The open loop transfer function of a unity negative feedback system is\n\n$G(s) = \\frac{k}{s(1+sT_1)(1+sT_2)}$, where $k$, $T_1$ and $T_2$ are positive constants. The phase cross-over frequency, in rad/s, is",
+          "options": {
+            "A": "$\\frac{1}{\\sqrt{T_1T_2}}$",
+            "B": "$\\frac{1}{T_1T_2}$",
+            "C": "$\\frac{1}{T_1\\sqrt{T_2}}$",
+            "D": "$\\frac{1}{T_2\\sqrt{T_1}}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Phase Crossover Frequency"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a system with input $x(t)$ and output $y(t) = x(e^t)$. The system is",
+          "options": {
+            "A": "Causal and time invariant.",
+            "B": "Non-causal and time varying.",
+            "C": "Causal and time varying.",
+            "D": "Non-causal and time invariant."
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "System Properties"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $m(t)$ be a strictly band-limited signal with bandwidth $B$ and energy $E$. Assuming $\\omega_0 = 10B$, the energy in the signal $m(t) \\cos \\omega_0 t$ is",
+          "options": {
+            "A": "$\\frac{E}{4}$",
+            "B": "$\\frac{E}{2}$",
+            "C": "$E$",
+            "D": "$2E$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Communications",
+          "topic": "Amplitude Modulation"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "The Fourier transform $X(\\omega)$ of $x(t) = e^{-t^2}$ is\n\nNote: $\\int_{-\\infty}^{\\infty} e^{-y^2} dy = \\sqrt{\\pi}$",
+          "options": {
+            "A": "$\\sqrt{\\pi}\\, e^{\\frac{\\omega^2}{2}}$",
+            "B": "$\\frac{e^{-\\frac{\\omega^2}{4}}}{2\\sqrt{\\pi}}$",
+            "C": "$\\sqrt{\\pi}\\, e^{-\\frac{\\omega^2}{4}}$",
+            "D": "$\\sqrt{\\pi}\\, e^{-\\frac{\\omega^2}{2}}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Fourier Transform"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "In the table shown below, match the signal type with its spectral characteristics.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Signal type} & \\text{Spectral characteristics} \\\\ \\hline \\text{(i) Continuous, aperiodic} & \\text{(a) Continuous, aperiodic} \\\\ \\hline \\text{(ii) Continuous, periodic} & \\text{(b) Continuous, periodic} \\\\ \\hline \\text{(iii) Discrete, aperiodic} & \\text{(c) Discrete, aperiodic} \\\\ \\hline \\text{(iv) Discrete, periodic} & \\text{(d) Discrete, periodic} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "$(i) \\rightarrow (a)$, $(ii) \\rightarrow (b)$, $(iii) \\rightarrow (c)$, $(iv) \\rightarrow (d)$",
+            "B": "$(i) \\rightarrow (a)$, $(ii) \\rightarrow (c)$, $(iii) \\rightarrow (b)$, $(iv) \\rightarrow (d)$",
+            "C": "$(i) \\rightarrow (d)$, $(ii) \\rightarrow (b)$, $(iii) \\rightarrow (c)$, $(iv) \\rightarrow (a)$",
+            "D": "$(i) \\rightarrow (a)$, $(ii) \\rightarrow (c)$, $(iii) \\rightarrow (d)$, $(iv) \\rightarrow (b)$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Fourier Representations"
+        },
+        {
+          "number": 30,
+          "type": "MULTIPLE_CORRECT",
+          "text": "For a real signal, which of the following is/are valid power spectral density/densities?",
+          "options": {
+            "A": "$S_X(\\omega) = \\frac{2}{9+\\omega^2}$",
+            "B": "$S_X(\\omega) = e^{-\\omega^2} \\cos^2 \\omega$"
+          },
+          "optionImages": {
+            "C": "q30-c.png",
+            "D": "q30-d.png"
+          },
+          "answer": "A,B",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Power Spectral Density"
+        },
+        {
+          "number": 31,
+          "type": "NUMERIC",
+          "text": "The signal-to-noise ratio (SNR) of an ADC with a full-scale sinusoidal input is given to be 61.96 dB. The resolution of the ADC is ______ bits (rounded off to the nearest integer).",
+          "answer": "10",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Digital Circuits",
+          "topic": "Data Converters"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "In the circuit shown below, the current $i$ flowing through 200 Ω resistor is ______ mA (rounded off to two decimal places).",
+          "image": "q32.png",
+          "answer": "1.30,1.40",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Circuit Analysis"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "For the two port network shown below, the [Y]-parameters is given as\n\n$$[Y] = \\frac{1}{100}\\begin{bmatrix} 2 & -1 \\\\ -1 & 4/3 \\end{bmatrix}\\ S$$\n\nThe value of load impedance $\\text{Z}_{\\text{L}}$, in Ω, for maximum power transfer will be ______ (rounded off to the nearest integer).",
+          "image": "q33.png",
+          "answer": "80",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Two-Port Networks"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "For the circuit shown below, the propagation delay of each NAND gate is 1 ns. The critical path delay, in ns, is ______ (rounded off to the nearest integer).",
+          "image": "q34.png",
+          "answer": "2",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Digital Circuits",
+          "topic": "Propagation Delay"
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "In the circuit shown below, switch S was closed for a long time. If the switch is opened at $t = 0$, the maximum magnitude of the voltage $\\text{V}_{\\text{R}}$, in volts, is ______ (rounded off to the nearest integer).",
+          "image": "q35.png",
+          "answer": "4",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Transient Analysis"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "A random variable X, distributed normally as $N(0,1)$, undergoes the transformation $\\text{Y} = \\text{h(X)}$, given in the figure. The form of the probability density function of $Y$ is\n\n(In the options given below, $a, b, c$ are non-zero constants and $g(y)$ is piece-wise continuous function)",
+          "image": "q36.png",
+          "options": {
+            "A": "$a\\delta(y-1) + b\\delta(y+1) + g(y)$",
+            "B": "$a\\delta(y+1) + b\\delta(y) + c\\delta(y-1) + g(y)$",
+            "C": "$a\\delta(y+2) + b\\delta(y) + c\\delta(y-2) + g(y)$",
+            "D": "$a\\delta(y+2) + b\\delta(y-2) + g(y)$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Transformation of Random Variables"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of the line integral $\\int_P^Q (z^2\\, dx + 3y^2\\, dy + 2xz\\, dz)$ along the straight line joining the points $P\\,(1,1,2)$ and $Q\\,(2,3,1)$ is",
+          "options": {
+            "A": "20",
+            "B": "24",
+            "C": "29",
+            "D": "-5"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $\\mathbf{x}$ be an $n \\times 1$ real column vector with length $l = \\sqrt{\\mathbf{x}^T\\mathbf{x}}$. The trace of the matrix $P = \\mathbf{x}\\mathbf{x}^T$ is",
+          "options": {
+            "A": "$l^2$",
+            "B": "$\\frac{l^2}{4}$",
+            "C": "$l$",
+            "D": "$\\frac{l^2}{2}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Linear Algebra"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "The $\\frac{\\text{V}_{\\text{OUT}}}{\\text{V}_{\\text{IN}}}$ of the circuit shown below is",
+          "image": "q39.png",
+          "options": {
+            "A": "$-\\frac{\\text{R}_4}{\\text{R}_3}$",
+            "B": "$\\frac{\\text{R}_4}{\\text{R}_3}$",
+            "C": "$1 + \\frac{\\text{R}_4}{\\text{R}_3}$",
+            "D": "$1 - \\frac{\\text{R}_4}{\\text{R}_3}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog Circuits",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown below, $\\text{D}_1$ and $\\text{D}_2$ are silicon diodes with cut-in voltage of 0.7 V. $\\text{V}_{\\text{IN}}$ and $\\text{V}_{\\text{OUT}}$ are input and output voltages in volts. The transfer characteristic is",
+          "image": "q40.png",
+          "optionImages": {
+            "A": "q40-a.png",
+            "B": "q40-b.png",
+            "C": "q40-c.png",
+            "D": "q40-d.png"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog Circuits",
+          "topic": "Diode Circuits"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "A closed loop system is shown in the figure where $\\text{k} > 0$ and $\\alpha > 0$. The steady state error due to a ramp input $(\\text{R(s)} = \\alpha/\\text{s}^2)$ is given by",
+          "image": "q41.png",
+          "options": {
+            "A": "$\\frac{2\\alpha}{\\text{k}}$",
+            "B": "$\\frac{\\alpha}{\\text{k}}$",
+            "C": "$\\frac{\\alpha}{2\\text{k}}$",
+            "D": "$\\frac{\\alpha}{4\\text{k}}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Steady State Error"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "In the following block diagram, $\\text{R(s)}$ and $\\text{D(s)}$ are two inputs. The output Y(s) is expressed as $\\text{Y(s)} = \\text{G}_1\\text{(s)R(s)} + \\text{G}_2\\text{(s)D(s)}$.\n\n$\\text{G}_1\\text{(s)}$ and $\\text{G}_2\\text{(s)}$ are given by",
+          "image": "q42.png",
+          "options": {
+            "A": "$\\text{G}_1\\text{(s)} = \\frac{\\text{G(s)}}{1 + \\text{G(s)} + \\text{G(s)H(s)}}$ and $\\text{G}_2\\text{(s)} = \\frac{\\text{G(s)}}{1 + \\text{G(s)} + \\text{G(s)H(s)}}$",
+            "B": "$\\text{G}_1\\text{(s)} = \\frac{\\text{G(s)}}{1 + \\text{G(s)} + \\text{H(s)}}$ and $\\text{G}_2\\text{(s)} = \\frac{\\text{G(s)}}{1 + \\text{G(s)} + \\text{H(s)}}$",
+            "C": "$\\text{G}_1\\text{(s)} = \\frac{\\text{G(s)}}{1 + \\text{G(s)} + \\text{H(s)}}$ and $\\text{G}_2\\text{(s)} = \\frac{\\text{G(s)}}{1 + \\text{G(s)} + \\text{G(s)H(s)}}$",
+            "D": "$\\text{G}_1\\text{(s)} = \\frac{\\text{G(s)}}{1 + \\text{G(s)} + \\text{G(s)H(s)}}$ and $\\text{G}_2\\text{(s)} = \\frac{\\text{G(s)}}{1 + \\text{G(s)} + \\text{H(s)}}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Block Diagrams"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "The state equation of a second order system is\n\n$\\dot{\\mathbf{x}}(t) = \\text{A}\\mathbf{x}(t)$, $\\mathbf{x}(0)$ is the initial condition.\n\nSuppose $\\lambda_1$ and $\\lambda_2$ are two distinct eigenvalues of A and $\\mathbf{v}_1$ and $\\mathbf{v}_2$ are the corresponding eigenvectors. For constants $\\alpha_1$ and $\\alpha_2$, the solution, $\\mathbf{x}(t)$, of the state equation is",
+          "options": {
+            "A": "$\\sum_{i=1}^{2} \\alpha_i e^{\\lambda_i \\text{t}} \\mathbf{v}_i$",
+            "B": "$\\sum_{i=1}^{2} \\alpha_i e^{2\\lambda_i \\text{t}} \\mathbf{v}_i$",
+            "C": "$\\sum_{i=1}^{2} \\alpha_i e^{3\\lambda_i \\text{t}} \\mathbf{v}_i$",
+            "D": "$\\sum_{i=1}^{2} \\alpha_i e^{4\\lambda_i \\text{t}} \\mathbf{v}_i$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "State Space Analysis"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "The switch $\\text{S}_1$ was closed and $\\text{S}_2$ was open for a long time. At $t = 0$, switch $\\text{S}_1$ is opened and $\\text{S}_2$ is closed, simultaneously. The value of $\\text{i}_{\\text{c}}(0^+)$, in amperes, is",
+          "image": "q44.png",
+          "options": {
+            "A": "$1$",
+            "B": "$-1$",
+            "C": "$0.2$",
+            "D": "$0.8$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Transient Analysis"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "Let a frequency modulated (FM) signal\n\n$x(t) = A \\cos(\\omega_c t + k_f \\int_{-\\infty}^{t} m(\\lambda) d\\lambda)$, where $m(t)$ is a message signal of bandwidth W. It is passed through a non-linear system with output $y(t) = 2x(t) + 5(x(t))^2$. Let $B_T$ denote the FM bandwidth. The minimum value of $\\omega_c$ required to recover $x(t)$ from $y(t)$ is",
+          "options": {
+            "A": "$B_T + W$",
+            "B": "$\\frac{3}{2}B_T$",
+            "C": "$2B_T + W$",
+            "D": "$\\frac{5}{2}B_T$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Communications",
+          "topic": "Frequency Modulation"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "The h-parameters of a two port network are shown below. The condition for the maximum small signal voltage gain $\\frac{\\text{V}_{\\text{out}}}{\\text{V}_{\\text{s}}}$ is",
+          "image": "q46.png",
+          "options": {
+            "A": "$\\text{h}_{11} = 0$, $\\text{h}_{12} = 0$, $\\text{h}_{21} = \\text{very high}$ and $\\text{h}_{22} = 0$",
+            "B": "$\\text{h}_{11} = \\text{very high}$, $\\text{h}_{12} = 0$, $\\text{h}_{21} = \\text{very high}$ and $\\text{h}_{22} = 0$",
+            "C": "$\\text{h}_{11} = 0$, $\\text{h}_{12} = \\text{very high}$, $\\text{h}_{21} = \\text{very high}$ and $\\text{h}_{22} = 0$",
+            "D": "$\\text{h}_{11} = 0$, $\\text{h}_{12} = 0$, $\\text{h}_{21} = \\text{very high}$ and $\\text{h}_{22} = \\text{very high}$"
+          },
+          "answer": null,
+          "cancelled": true,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Two-Port Networks",
+          "note": "The official key gives marks to all (MTA)."
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a discrete-time periodic signal with period $N = 5$. Let the discrete-time Fourier series (DTFS) representation be $x[n] = \\sum_{k=0}^{4} a_k e^{\\frac{jk2\\pi n}{5}}$, where $a_0 = 1$, $a_1 = 3j$, $a_2 = 2j$, $a_3 = -2j$ and $a_4 = -3j$. The value of the sum $\\sum_{n=0}^{4} x[n] \\sin \\frac{4\\pi n}{5}$ is",
+          "options": {
+            "A": "$-10$",
+            "B": "$10$",
+            "C": "$-2$",
+            "D": "$2$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Discrete-Time Fourier Series"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "Let an input $x[n]$ having discrete time Fourier transform\n\n$X(e^{j\\Omega}) = 1 - e^{-j\\Omega} + 2e^{-3j\\Omega}$ be passed through an LTI system. The frequency response of the LTI system is $H(e^{j\\Omega}) = 1 - \\frac{1}{2}e^{-j2\\Omega}$. The output $y[n]$ of the system is",
+          "options": {
+            "A": "$\\delta[n] + \\delta[n-1] - \\frac{1}{2}\\delta[n-2] - \\frac{5}{2}\\delta[n-3] + \\delta[n-5]$",
+            "B": "$\\delta[n] - \\delta[n-1] - \\frac{1}{2}\\delta[n-2] - \\frac{5}{2}\\delta[n-3] + \\delta[n-5]$",
+            "C": "$\\delta[n] - \\delta[n-1] - \\frac{1}{2}\\delta[n-2] + \\frac{5}{2}\\delta[n-3] - \\delta[n-5]$",
+            "D": "$\\delta[n] + \\delta[n-1] + \\frac{1}{2}\\delta[n-2] + \\frac{5}{2}\\delta[n-3] + \\delta[n-5]$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Discrete-Time Fourier Transform"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $x(t) = 10 \\cos(10.5Wt)$ be passed through an LTI system having impulse response $h(t) = \\pi \\left(\\frac{\\sin Wt}{\\pi t}\\right)^2 \\cos 10Wt$. The output of the system is",
+          "options": {
+            "A": "$\\left(\\frac{15W}{4}\\right) \\cos(10.5Wt)$",
+            "B": "$\\left(\\frac{15W}{2}\\right) \\cos(10.5Wt)$",
+            "C": "$\\left(\\frac{15W}{8}\\right) \\cos(10.5Wt)$",
+            "D": "$(15W) \\cos(10.5Wt)$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "LTI Systems"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $\\text{x}_1\\text{(t)}$ and $\\text{x}_2\\text{(t)}$ be two band-limited signals having bandwidth\n\n$B = 4\\pi \\times 10^3\\ \\text{rad/s}$ each. In the figure below, the Nyquist sampling frequency, in rad/s, required to sample $\\text{y(t)}$, is",
+          "image": "q50.png",
+          "options": {
+            "A": "$20\\pi \\times 10^3$",
+            "B": "$40\\pi \\times 10^3$",
+            "C": "$8\\pi \\times 10^3$",
+            "D": "$32\\pi \\times 10^3$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Sampling"
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "The S-parameters of a two port network is given as\n\n$$[S] = \\begin{bmatrix} S_{11} & S_{12} \\\\ S_{21} & S_{22} \\end{bmatrix}$$\n\nwith reference to $Z_0$. Two lossless transmission line sections of electrical lengths $\\theta_1 = \\beta l_1$ and $\\theta_2 = \\beta l_2$ are added to the input and output ports for measurement purposes, respectively. The S-parameters $[S']$ of the resultant two port network is",
+          "image": "q51.png",
+          "options": {
+            "A": "$\\begin{bmatrix} S_{11}e^{-j2\\theta_1} & S_{12}e^{-j(\\theta_1+\\theta_2)} \\\\ S_{21}e^{-j(\\theta_1+\\theta_2)} & S_{22}e^{-j2\\theta_2} \\end{bmatrix}$",
+            "B": "$\\begin{bmatrix} S_{11}e^{j2\\theta_1} & S_{12}e^{-j(\\theta_1+\\theta_2)} \\\\ S_{21}e^{-j(\\theta_1+\\theta_2)} & S_{22}e^{j2\\theta_2} \\end{bmatrix}$",
+            "C": "$\\begin{bmatrix} S_{11}e^{j2\\theta_1} & S_{12}e^{j(\\theta_1+\\theta_2)} \\\\ S_{21}e^{j(\\theta_1+\\theta_2)} & S_{22}e^{j2\\theta_2} \\end{bmatrix}$",
+            "D": "$\\begin{bmatrix} S_{11}e^{-j2\\theta_1} & S_{12}e^{j(\\theta_1+\\theta_2)} \\\\ S_{21}e^{j(\\theta_1+\\theta_2)} & S_{22}e^{-j2\\theta_2} \\end{bmatrix}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetics",
+          "topic": "S-Parameters"
+        },
+        {
+          "number": 52,
+          "type": "MULTIPLE_CORRECT",
+          "text": "The standing wave ratio on a 50 Ω lossless transmission line terminated in an unknown load impedance is found to be 2.0. The distance between successive voltage minima is 30 cm and the first minimum is located at 10 cm from the load. $Z_L$ can be replaced by an equivalent length $l_m$ and terminating resistance $R_m$ of the same line. The value of $R_m$ and $l_m$, respectively, are",
+          "image": "q52.png",
+          "options": {
+            "A": "$R_m = 100\\ \\Omega$, $l_m = 20\\ \\text{cm}$",
+            "B": "$R_m = 25\\ \\Omega$, $l_m = 20\\ \\text{cm}$",
+            "C": "$R_m = 100\\ \\Omega$, $l_m = 5\\ \\text{cm}$",
+            "D": "$R_m = 25\\ \\Omega$, $l_m = 5\\ \\text{cm}$"
+          },
+          "answer": "B,C",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Transmission Lines"
+        },
+        {
+          "number": 53,
+          "type": "MULTIPLE_CORRECT",
+          "text": "The electric field of a plane electromagnetic wave is\n\n$\\mathbf{E} = \\mathbf{a_x} C_{1x} \\cos(\\omega t - \\beta z) + \\mathbf{a_y} C_{1y} \\cos(\\omega t - \\beta z + \\theta)$ V/m.\n\nWhich of the following combination(s) will give rise to a left handed elliptically polarized (LHEP) wave?",
+          "options": {
+            "A": "$C_{1x} = 1$, $C_{1y} = 1$, $\\theta = \\pi/4$",
+            "B": "$C_{1x} = 2$, $C_{1y} = 1$, $\\theta = \\pi/2$",
+            "C": "$C_{1x} = 1$, $C_{1y} = 2$, $\\theta = 3\\pi/2$",
+            "D": "$C_{1x} = 2$, $C_{1y} = 1$, $\\theta = 3\\pi/4$"
+          },
+          "answer": "A,B,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Wave Polarization"
+        },
+        {
+          "number": 54,
+          "type": "MULTIPLE_CORRECT",
+          "text": "The following circuit(s) representing a lumped element equivalent of an infinitesimal section of a transmission line is/are",
+          "optionImages": {
+            "A": "q54-a.png",
+            "B": "q54-b.png",
+            "C": "q54-c.png",
+            "D": "q54-d.png"
+          },
+          "answer": "B,C,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Transmission Lines"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "The value of the integral $\\iint_{\\text{R}} \\text{xy dx dy}$ over the region R, given in the figure, is ______ (rounded off to the nearest integer).",
+          "image": "q55.png",
+          "answer": "0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Multiple Integrals"
+        },
+        {
+          "number": 56,
+          "type": "NUMERIC",
+          "text": "In an extrinsic semiconductor, the hole concentration is given to be $1.5n_i$ where $n_i$ is the intrinsic carrier concentration of $1 \\times 10^{10}\\ cm^{-3}$. The ratio of electron to hole mobility for equal hole and electron drift current is given as ______ (rounded off to two decimal places).",
+          "answer": "2.20,2.30",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "Carrier Transport"
+        },
+        {
+          "number": 57,
+          "type": "NUMERIC",
+          "text": "The asymptotic magnitude Bode plot of a minimum phase system is shown in the figure. The transfer function of the system is $(s) = \\frac{k(s+z)^a}{s^b(s+p)^c}$, where $k, z, p, a, b$ and $c$ are positive constants. The value of $(a + b + c)$ is ______ (rounded off to the nearest integer).",
+          "image": "q57.png",
+          "answer": "4",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Bode Plot",
+          "note": "The transfer function is printed as “(s) = …”; the letter G before (s) is missing in the paper."
+        },
+        {
+          "number": 58,
+          "type": "NUMERIC",
+          "text": "Let $\\text{x}_1\\text{(t)} = \\text{u(t} + 1.5) - \\text{u(t} - 1.5)$ and $\\text{x}_2\\text{(t)}$ is shown in the figure below. For $\\text{y(t)} = \\text{x}_1\\text{(t)} * \\text{x}_2\\text{(t)}$, the $\\int_{-\\infty}^{\\infty} \\text{y(t)dt}$ is ______ (rounded off to the nearest integer).",
+          "image": "q58.png",
+          "answer": "15",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Convolution"
+        },
+        {
+          "number": 59,
+          "type": "NUMERIC",
+          "text": "Let $X(t)$ be a white Gaussian noise with power spectral density $\\frac{1}{2}$ W/Hz. If $X(t)$ is input to an LTI system with impulse response $e^{-t}u(t)$. The average power of the system output is ______ W (rounded off to two decimal places).",
+          "answer": "0.24,0.26",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Random Processes"
+        },
+        {
+          "number": 60,
+          "type": "NUMERIC",
+          "text": "A transparent dielectric coating is applied to glass ($\\varepsilon_r = 4, \\mu_r = 1$) to eliminate the reflection of red light ($\\lambda_0 = 0.75\\ \\mu\\text{m}$). The minimum thickness of the dielectric coating, in μm, that can be used is ______ (rounded off to two decimal places).",
+          "answer": "0.12,0.14",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Plane Waves at Boundaries"
+        },
+        {
+          "number": 61,
+          "type": "NUMERIC",
+          "text": "In a semiconductor device, the Fermi-energy level is 0.35 eV above the valence band energy. The effective density of states in the valence band at $\\text{T} = 300\\ \\text{K}$ is $1 \\times 10^{19}\\ \\text{cm}^{-3}$. The thermal equilibrium hole concentration in silicon at 400 K is ______ $\\times\\ 10^{13}\\ \\text{cm}^{-3}$ (rounded off to two decimal places).\n\nGiven kT at 300 K is 0.026 eV.",
+          "answer": "60.00,70.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "Carrier Concentration"
+        },
+        {
+          "number": 62,
+          "type": "NUMERIC",
+          "text": "A sample and hold circuit is implemented using a resistive switch and a capacitor with a time constant of 1 μs. The time for the sampling switch to stay closed to charge a capacitor adequately to a full scale voltage of 1 V with 12-bit accuracy is ______ μs (rounded off to two decimal places).",
+          "answer": "8.30,8.34",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Digital Circuits",
+          "topic": "Sample and Hold Circuits"
+        },
+        {
+          "number": 63,
+          "type": "NUMERIC",
+          "text": "In a given sequential circuit, initial states are $\\text{Q}_1 = 1$ and $\\text{Q}_2 = 0$. For a clock frequency of 1 MHz, the frequency of signal $\\text{Q}_2$ in kHz, is ______ (rounded off to the nearest integer).",
+          "image": "q63.png",
+          "answer": "250",
+          "alsoAccepted": [
+            "500"
+          ],
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Digital Circuits",
+          "topic": "Sequential Circuits",
+          "note": "The official key accepts \"250 to 250 OR 500 to 500\"."
+        },
+        {
+          "number": 64,
+          "type": "NUMERIC",
+          "text": "In the circuit below, the voltage $\\text{V}_{\\text{L}}$ is ______ V (rounded off to two decimal places).",
+          "image": "q64.png",
+          "answer": "2.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Current Mirrors"
+        },
+        {
+          "number": 65,
+          "type": "NUMERIC",
+          "text": "The frequency of occurrence of 8 symbols (a-h) is shown in the table below. A symbol is chosen and it is determined by asking a series of “yes/no” questions which are assumed to be truthfully answered. The average number of questions when asked in the most efficient sequence, to determine the chosen symbol, is ______ (rounded off to two decimal places).\n\n$$\\begin{array}{|c|c|}\\hline \\text{Symbols} & \\text{Frequency of occurrence} \\\\ \\hline \\text{a} & \\frac{1}{2} \\\\ \\hline \\text{b} & \\frac{1}{4} \\\\ \\hline \\text{c} & \\frac{1}{8} \\\\ \\hline \\text{d} & \\frac{1}{16} \\\\ \\hline \\text{e} & \\frac{1}{32} \\\\ \\hline \\text{f} & \\frac{1}{64} \\\\ \\hline \\text{g} & \\frac{1}{128} \\\\ \\hline \\text{h} & \\frac{1}{128} \\\\ \\hline \\end{array}$$",
+          "answer": "1.97,1.99",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Source Coding",
+          "note": "In print the table has two rows (symbols above, frequencies below); it is typed as two columns here so that it fits a phone."
+        }
+      ]
+    }
+  ]
+}

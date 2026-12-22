@@ -1,0 +1,955 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-cse-2017-set-1",
+  "exam": "GATE",
+  "branch": "CSE",
+  "year": 2017,
+  "set": 1,
+  "title": "GATE 2017 Computer Science and Information Technology, Set 1",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "https://gate2024.iisc.ac.in/download/",
+    "file": "CS1-2017.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "Computer Science and Information Technology",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "The statement $(\\neg p) \\Rightarrow (\\neg q)$ is logically equivalent to which of the statements below?\n\nI. $p \\Rightarrow q$\nII. $q \\Rightarrow p$\nIII. $(\\neg q) \\vee p$\nIV. $(\\neg p) \\vee q$",
+          "options": {
+            "A": "I only",
+            "B": "I and IV only",
+            "C": "II only",
+            "D": "II and III only"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Discrete Mathematics",
+          "topic": "Propositional logic"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the first-order logic sentence $F: \\forall x(\\exists y R(x, y))$. Assuming non-empty logical domains, which of the sentences below are implied by $F$?\n\nI. $\\exists y(\\exists x R(x, y))$\nII. $\\exists y(\\forall x R(x, y))$\nIII. $\\forall y(\\exists x R(x, y))$\nIV. $\\neg \\exists x(\\forall y \\neg R(x, y))$",
+          "options": {
+            "A": "IV only",
+            "B": "I and IV only",
+            "C": "II only",
+            "D": "II and III only"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Discrete Mathematics",
+          "topic": "First-order logic"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $c_1, \\ldots, c_n$ be scalars, not all zero, such that $\\sum_{i=1}^{n} c_i a_i = 0$ where $a_i$ are column vectors in $\\mathbf{R}^n$.\n\nConsider the set of linear equations\n$$Ax = b$$\nwhere $A = [a_1, \\ldots, a_n]$ and $b = \\sum_{i=1}^{n} a_i$. The set of equations has",
+          "options": {
+            "A": "a unique solution at $x = J_n$ where $J_n$ denotes a $n$-dimensional vector of all 1",
+            "B": "no solution",
+            "C": "infinitely many solutions",
+            "D": "finitely many solutions"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Systems of linear equations"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following functions from positive integers to real numbers:\n\n$10$, $\\sqrt{n}$, $n$, $\\log_2 n$, $\\frac{100}{n}$.\n\nThe CORRECT arrangement of the above functions in increasing order of asymptotic complexity is:",
+          "options": {
+            "A": "$\\log_2 n$, $\\frac{100}{n}$, $10$, $\\sqrt{n}$, $n$",
+            "B": "$\\frac{100}{n}$, $10$, $\\log_2 n$, $\\sqrt{n}$, $n$",
+            "C": "$10$, $\\frac{100}{n}$, $\\sqrt{n}$, $\\log_2 n$, $n$",
+            "D": "$\\frac{100}{n}$, $\\log_2 n$, $10$, $\\sqrt{n}$, $n$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Algorithms",
+          "topic": "Asymptotic complexity"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following table:\n$$\\begin{array}{|l|l|}\\hline \\text{Algorithms} & \\text{Design Paradigms} \\\\ \\hline \\text{(P) Kruskal} & \\text{(i) Divide and Conquer} \\\\ \\hline \\text{(Q) Quicksort} & \\text{(ii) Greedy} \\\\ \\hline \\text{(R) Floyd-Warshall} & \\text{(iii) Dynamic Programming} \\\\ \\hline \\end{array}$$\nMatch the algorithms to the design paradigms they are based on.",
+          "options": {
+            "A": "(P) $\\leftrightarrow$ (ii), (Q) $\\leftrightarrow$ (iii), (R) $\\leftrightarrow$ (i)",
+            "B": "(P) $\\leftrightarrow$ (iii), (Q) $\\leftrightarrow$ (i), (R) $\\leftrightarrow$ (ii)",
+            "C": "(P) $\\leftrightarrow$ (ii), (Q) $\\leftrightarrow$ (i), (R) $\\leftrightarrow$ (iii)",
+            "D": "(P) $\\leftrightarrow$ (i), (Q) $\\leftrightarrow$ (ii), (R) $\\leftrightarrow$ (iii)"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Algorithms",
+          "topic": "Design paradigms"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $T$ be a binary search tree with 15 nodes. The minimum and maximum possible heights of $T$ are:\n\nNote: The height of a tree with a single node is 0.",
+          "options": {
+            "A": "4 and 15 respectively",
+            "B": "3 and 14 respectively",
+            "C": "4 and 14 respectively",
+            "D": "3 and 15 respectively"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Programming and Data Structures",
+          "topic": "Binary search trees"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "The $n$-bit fixed-point representation of an unsigned real number $X$ uses $f$ bits for the fraction part. Let $i = n - f$. The range of decimal values for $X$ in this representation is",
+          "options": {
+            "A": "$2^{-f}$ to $2^i$",
+            "B": "$2^{-f}$ to $(2^i - 2^{-f})$",
+            "C": "0 to $2^i$",
+            "D": "0 to $(2^i - 2^{-f})$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Logic",
+          "topic": "Fixed-point representation"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the C code fragment given below.\n\n```\ntypedef struct node {\n    int data;\n    node* next;\n} node;\n\nvoid join(node* m, node* n){\n    node* p = n;\n    while(p->next != NULL) {\n        p = p->next;\n    }\n    p->next = m;\n}\n```\n\nAssuming that m and n point to valid NULL-terminated linked lists, invocation of join will",
+          "options": {
+            "A": "append list m to the end of list n for all inputs.",
+            "B": "either cause a null pointer dereference or append list m to the end of list n.",
+            "C": "cause a null pointer dereference for all inputs.",
+            "D": "append list n to the end of list m for all inputs."
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Programming and Data Structures",
+          "topic": "Linked lists"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "When two 8-bit numbers $A_7 \\cdots A_0$ and $B_7 \\cdots B_0$ in 2’s complement representation (with $A_0$ and $B_0$ as the least significant bits) are added using a ripple-carry adder, the sum bits obtained are $S_7 \\cdots S_0$ and the carry bits are $C_7 \\cdots C_0$. An overflow is said to have occurred if",
+          "options": {
+            "A": "the carry bit $C_7$ is 1",
+            "B": "all the carry bits $(C_7, \\cdots, C_0)$ are 1",
+            "C": "$(A_7 \\cdot B_7 \\cdot \\overline{S_7} + \\overline{A_7} \\cdot \\overline{B_7} \\cdot S_7)$ is 1",
+            "D": "$(A_0 \\cdot B_0 \\cdot \\overline{S_0} + \\overline{A_0} \\cdot \\overline{B_0} \\cdot S_0)$ is 1"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Logic",
+          "topic": "Overflow in addition"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following context-free grammar over the alphabet $\\Sigma = \\{a, b, c\\}$ with $S$ as the start symbol:\n\n$S \\to abScT \\mid abcT$\n$T \\to bT \\mid b$\n\nWhich one of the following represents the language generated by the above grammar?",
+          "options": {
+            "A": "$\\{(ab)^n (cb)^n \\mid n \\ge 1\\}$",
+            "B": "$\\{(ab)^n cb^{m_1} cb^{m_2} \\ldots cb^{m_n} \\mid n, m_1, m_2, \\ldots, m_n \\ge 1\\}$",
+            "C": "$\\{(ab)^n (cb^m)^n \\mid m, n \\ge 1\\}$",
+            "D": "$\\{(ab)^n (cb^n)^m \\mid m, n \\ge 1\\}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Computation",
+          "topic": "Context-free grammars"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the C struct defined below:\n\n```\nstruct data {\n    int marks [100];\n    char grade;\n    int cnumber;\n};\nstruct data student;\n```\n\nThe base address of student is available in register R1. The field student.grade can be accessed efficiently using",
+          "options": {
+            "A": "Post-increment addressing mode, (R1)+",
+            "B": "Pre-decrement addressing mode, −(R1)",
+            "C": "Register direct addressing mode, R1",
+            "D": "Index addressing mode, X(R1), where X is an offset represented in 2’s complement 16-bit representation."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Addressing modes"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following intermediate program in three address code\n\n```\np = a - b\nq = p * c\np = u * v\nq = p + q\n```\n\nWhich one of the following corresponds to a static single assignment form of the above code?",
+          "options": {
+            "A": "$\\begin{array}{l} p_1 = a - b \\\\ q_1 = p_1 * c \\\\ p_1 = u * v \\\\ q_1 = p_1 + q_1 \\end{array}$",
+            "B": "$\\begin{array}{l} p_3 = a - b \\\\ q_4 = p_3 * c \\\\ p_4 = u * v \\\\ q_5 = p_4 + q_4 \\end{array}$",
+            "C": "$\\begin{array}{l} p_1 = a - b \\\\ q_1 = p_2 * c \\\\ p_3 = u * v \\\\ q_2 = p_4 + q_3 \\end{array}$",
+            "D": "$\\begin{array}{l} p_1 = a - b \\\\ q_1 = p * c \\\\ p_2 = u * v \\\\ q_2 = p + q \\end{array}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Compiler Design",
+          "topic": "Static single assignment"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following C code:\n\n```\n#include <stdio.h>\nint *assignval(int *x, int val) {\n    *x = val;\n    return x;\n}\n\nvoid main () {\n    int *x = malloc(sizeof(int));\n    if(NULL == x) return;\n    x = assignval(x,0);\n    if(x) {\n        x = (int *)malloc(sizeof(int));\n        if(NULL == x) return;\n        x = assignval(x,10);\n    }\n    printf(\"%d\\n\", *x);\n    free(x);\n}\n```\n\nThe code suffers from which one of the following problems:",
+          "options": {
+            "A": "compiler error as the return of malloc is not typecast appropriately",
+            "B": "compiler error because the comparison should be made as x == NULL and not as shown",
+            "C": "compiles successfully but execution may result in dangling pointer",
+            "D": "compiles successfully but execution may result in memory leak"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Programming and Data Structures",
+          "topic": "Pointers and dynamic memory"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a TCP client and a TCP server running on two different machines. After completing data transfer, the TCP client calls close to terminate the connection and a FIN segment is sent to the TCP server. Server-side TCP responds by sending an ACK, which is received by the client-side TCP. As per the TCP connection state diagram (RFC 793), in which state does the client-side TCP connection wait for the FIN from the server-side TCP?",
+          "options": {
+            "A": "LAST-ACK",
+            "B": "TIME-WAIT",
+            "C": "FIN-WAIT-1",
+            "D": "FIN-WAIT-2"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Computer Networks",
+          "topic": "TCP connection states"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "A sender S sends a message $m$ to receiver R, which is digitally signed by S with its private key. In this scenario, one or more of the following security violations can take place.\n\n(I) S can launch a birthday attack to replace $m$ with a fraudulent message.\n(II) A third party attacker can launch a birthday attack to replace $m$ with a fraudulent message.\n(III) R can launch a birthday attack to replace $m$ with a fraudulent message.\n\nWhich of the following are possible security violations?",
+          "options": {
+            "A": "(I) and (II) only",
+            "B": "(I) only",
+            "C": "(II) only",
+            "D": "(II) and (III) only"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Computer Networks",
+          "topic": "Digital signatures"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "The following functional dependencies hold true for the relational schema $R\\{V, W, X, Y, Z\\}$:\n\n$V \\to W$\n$VW \\to X$\n$Y \\to VX$\n$Y \\to Z$\n\nWhich of the following is irreducible equivalent for this set of functional dependencies?",
+          "options": {
+            "A": "$V \\to W$\n$V \\to X$\n$Y \\to V$\n$Y \\to Z$",
+            "B": "$V \\to W$\n$W \\to X$\n$Y \\to V$\n$Y \\to Z$",
+            "C": "$V \\to W$\n$V \\to X$\n$Y \\to V$\n$Y \\to X$\n$Y \\to Z$",
+            "D": "$V \\to W$\n$W \\to X$\n$Y \\to V$\n$Y \\to X$\n$Y \\to Z$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Databases",
+          "topic": "Functional dependencies"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following grammar:\n\n$P \\to xQRS$\n$Q \\to yz \\mid z$\n$R \\to w \\mid \\varepsilon$\n$S \\to y$\n\nWhat is FOLLOW($Q$)?",
+          "options": {
+            "A": "$\\{R\\}$",
+            "B": "$\\{w\\}$",
+            "C": "$\\{w, y\\}$",
+            "D": "$\\{w, \\$\\}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Compiler Design",
+          "topic": "FOLLOW sets"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "Threads of a process share",
+          "options": {
+            "A": "global variables but not heap.",
+            "B": "heap but not global variables.",
+            "C": "neither global variables nor heap.",
+            "D": "both heap and global variables."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Operating Systems",
+          "topic": "Threads"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "Let $X$ be a Gaussian random variable with mean 0 and variance $\\sigma^2$. Let $Y = max(X, 0)$ where $max(a, b)$ is the maximum of $a$ and $b$. The median of $Y$ is ______.",
+          "answer": "0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Random variables"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "Let $T$ be a tree with 10 vertices. The sum of the degrees of all the vertices in $T$ is ______.",
+          "answer": "18",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Discrete Mathematics",
+          "topic": "Trees"
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "Consider the Karnaugh map given below, where X represents “don’t care” and blank represents 0.\n$$\\begin{array}{|c|c|c|c|c|}\\hline dc \\backslash ba & 00 & 01 & 11 & 10 \\\\ \\hline 00 & & \\text{X} & \\text{X} & \\\\ \\hline 01 & 1 & & & \\text{X} \\\\ \\hline 11 & 1 & & & 1 \\\\ \\hline 10 & & \\text{X} & \\text{X} & \\\\ \\hline \\end{array}$$\nAssume for all inputs $(a, b, c, d)$, the respective complements $(\\overline{a}, \\overline{b}, \\overline{c}, \\overline{d})$ are also available. The above logic is implemented using 2-input NOR gates only. The minimum number of gates required is ______.",
+          "answer": "1",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Digital Logic",
+          "topic": "Karnaugh maps"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "Consider the language $L$ given by the regular expression $(a+b)^* b (a+b)$ over the alphabet $\\{a, b\\}$. The smallest number of states needed in a deterministic finite-state automaton (DFA) accepting $L$ is ______.",
+          "answer": "4",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Theory of Computation",
+          "topic": "Finite automata"
+        },
+        {
+          "number": 23,
+          "type": "NUMERIC",
+          "text": "Consider a database that has the relation schema EMP (EmpId, EmpName, and DeptName). An instance of the schema EMP and a SQL query on it are given below.\n\nEMP\n$$\\begin{array}{|c|c|c|}\\hline \\text{EmpId} & \\text{EmpName} & \\text{DeptName} \\\\ \\hline 1 & \\text{XYA} & \\text{AA} \\\\ \\hline 2 & \\text{XYB} & \\text{AA} \\\\ \\hline 3 & \\text{XYC} & \\text{AA} \\\\ \\hline 4 & \\text{XYD} & \\text{AA} \\\\ \\hline 5 & \\text{XYE} & \\text{AB} \\\\ \\hline 6 & \\text{XYF} & \\text{AB} \\\\ \\hline 7 & \\text{XYG} & \\text{AB} \\\\ \\hline 8 & \\text{XYH} & \\text{AC} \\\\ \\hline 9 & \\text{XYI} & \\text{AC} \\\\ \\hline 10 & \\text{XYJ} & \\text{AC} \\\\ \\hline 11 & \\text{XYK} & \\text{AD} \\\\ \\hline 12 & \\text{XYL} & \\text{AD} \\\\ \\hline 13 & \\text{XYM} & \\text{AE} \\\\ \\hline \\end{array}$$\n\n```\nSELECT AVG(EC.Num)\nFROM EC\nWHERE (DeptName, Num) IN\n    (SELECT DeptName, COUNT(EmpId) AS\n                        EC(DeptName, Num)\n    FROM EMP\n    GROUP BY DeptName)\n```\n\nThe output of executing the SQL query is ______.",
+          "answer": "2.6",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Databases",
+          "topic": "SQL",
+          "note": "The SQL is typed as printed: \"AS EC(DeptName, Num)\" stands inside the subquery, before its FROM, which is not valid SQL."
+        },
+        {
+          "number": 24,
+          "type": "NUMERIC",
+          "text": "Consider the following CPU processes with arrival times (in milliseconds) and length of CPU bursts (in milliseconds) as given below :\n$$\\begin{array}{|c|c|c|}\\hline \\text{Process} & \\text{Arrival time} & \\text{Burst time} \\\\ \\hline \\text{P1} & 0 & 7 \\\\ \\hline \\text{P2} & 3 & 3 \\\\ \\hline \\text{P3} & 5 & 5 \\\\ \\hline \\text{P4} & 6 & 2 \\\\ \\hline \\end{array}$$\nIf the pre-emptive shortest remaining time first scheduling algorithm is used to schedule the processes, then the average waiting time across all processes is ______ milliseconds.",
+          "answer": "3",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Operating Systems",
+          "topic": "CPU scheduling"
+        },
+        {
+          "number": 25,
+          "type": "NUMERIC",
+          "text": "Consider a two-level cache hierarchy with L1 and L2 caches. An application incurs 1.4 memory accesses per instruction on average. For this application, the miss rate of L1 cache is 0.1; the L2 cache experiences, on average, 7 misses per 1000 instructions. The miss rate of L2 expressed correct to two decimal places is ______.",
+          "answer": "0.05",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Cache miss rate"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $G = (V, E)$ be any connected undirected edge-weighted graph. The weights of the edges in $E$ are positive and distinct. Consider the following statements:\n\n(I) Minimum Spanning Tree of $G$ is always unique.\n(II) Shortest path between any two vertices of $G$ is always unique.\n\nWhich of the above statements is/are necessarily true?",
+          "options": {
+            "A": "(I) only",
+            "B": "(II) only",
+            "C": "both (I) and (II)",
+            "D": "neither (I) nor (II)"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Algorithms",
+          "topic": "Spanning trees and shortest paths"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "A multithreaded program P executes with $x$ number of threads and uses $y$ number of locks for ensuring mutual exclusion while operating on shared memory locations. All locks in the program are non-reentrant, i.e., if a thread holds a lock $l$, then it cannot re-acquire lock $l$ without releasing it. If a thread is unable to acquire a lock, it blocks until the lock becomes available. The minimum value of $x$ and the minimum value of $y$ together for which execution of P can result in a deadlock are:",
+          "options": {
+            "A": "$x = 1, y = 2$",
+            "B": "$x = 2, y = 1$",
+            "C": "$x = 2, y = 2$",
+            "D": "$x = 1, y = 1$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Operating Systems",
+          "topic": "Deadlock"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of $\\lim_{x \\to 1} \\frac{x^7 - 2x^5 + 1}{x^3 - 3x^2 + 2}$",
+          "options": {
+            "A": "is 0",
+            "B": "is -1",
+            "C": "is 1",
+            "D": "does not exist"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Engineering Mathematics",
+          "topic": "Limits"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $p$, $q$, and $r$ be propositions and the expression $(p \\to q) \\to r$ be a contradiction. Then, the expression $(r \\to p) \\to q$ is",
+          "options": {
+            "A": "a tautology.",
+            "B": "a contradiction.",
+            "C": "always TRUE when $p$ is FALSE.",
+            "D": "always TRUE when $q$ is TRUE."
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Discrete Mathematics",
+          "topic": "Propositional logic"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $u$ and $v$ be two vectors in $\\mathbf{R}^2$ whose Euclidean norms satisfy $\\|u\\| = 2\\|v\\|$. What is the value of $\\alpha$ such that $w = u + \\alpha v$ bisects the angle between $u$ and $v$?",
+          "options": {
+            "A": "2",
+            "B": "$1/2$",
+            "C": "1",
+            "D": "$-1/2$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Engineering Mathematics",
+          "topic": "Vectors"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $A$ be $n \\times n$ real valued square symmetric matrix of rank 2 with $\\sum_{i=1}^{n} \\sum_{j=1}^{n} A_{ij}^2 = 50$. Consider the following statements.\n\n(I) One eigenvalue must be in $[-5, 5]$\n(II) The eigenvalue with the largest magnitude must be strictly greater than 5\n\nWhich of the above statements about eigenvalues of $A$ is/are necessarily CORRECT?",
+          "options": {
+            "A": "Both (I) and (II)",
+            "B": "(I) only",
+            "C": "(II) only",
+            "D": "Neither (I) nor (II)"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "A computer network uses polynomials over $GF(2)$ for error checking with 8 bits as information bits and uses $x^3 + x + 1$ as the generator polynomial to generate the check bits. In this network, the message 01011011 is transmitted as",
+          "options": {
+            "A": "01011011010",
+            "B": "01011011011",
+            "C": "01011011101",
+            "D": "01011011100"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Computer Networks",
+          "topic": "Cyclic redundancy check"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a combination of T and D flip-flops connected as shown below. The output of the D flip-flop is connected to the input of the T flip-flop and the output of the T flip-flop is connected to the input of the D flip-flop.\n\nInitially, both $Q_0$ and $Q_1$ are set to 1 (before the $1^{\\text{st}}$ clock cycle). The outputs",
+          "image": "q33.png",
+          "options": {
+            "A": "$Q_1Q_0$ after the $3^{\\text{rd}}$ cycle are 11 and after the $4^{\\text{th}}$ cycle are 00 respectively",
+            "B": "$Q_1Q_0$ after the $3^{\\text{rd}}$ cycle are 11 and after the $4^{\\text{th}}$ cycle are 01 respectively",
+            "C": "$Q_1Q_0$ after the $3^{\\text{rd}}$ cycle are 00 and after the $4^{\\text{th}}$ cycle are 11 respectively",
+            "D": "$Q_1Q_0$ after the $3^{\\text{rd}}$ cycle are 01 and after the $4^{\\text{th}}$ cycle are 01 respectively"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Digital Logic",
+          "topic": "Flip-flops"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "If $G$ is a grammar with productions\n$$S \\to SaS \\mid aSb \\mid bSa \\mid SS \\mid \\epsilon$$\nwhere $S$ is the start variable, then which one of the following strings is not generated by $G$?",
+          "options": {
+            "A": "$abab$",
+            "B": "$aaab$",
+            "C": "$abbaa$",
+            "D": "$babba$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Theory of Computation",
+          "topic": "Context-free grammars"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following two functions.\n\n```\nvoid fun1(int n) {\n    if(n == 0) return;\n    printf(\"%d\", n);\n    fun2(n - 2);\n    printf(\"%d\", n);\n}\n\nvoid fun2(int n) {\n    if(n == 0) return;\n    printf(\"%d\", n);\n    fun1(++n);\n    printf(\"%d\", n);\n}\n```\n\nThe output printed when fun1(5) is called is",
+          "options": {
+            "A": "53423122233445",
+            "B": "53423120112233",
+            "C": "53423122132435",
+            "D": "53423120213243"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Programming and Data Structures",
+          "topic": "Recursion"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the C functions foo and bar given below:\n\n```\nint foo(int val) {\n    int x = 0;\n    while(val > 0) {\n        x = x + foo(val--);\n    }\n    return val;\n}\n\nint bar(int val) {\n    int x = 0;\n    while(val > 0) {\n        x = x + bar(val-1);\n    }\n    return val;\n}\n```\n\nInvocations of foo(3) and bar(3) will result in :",
+          "options": {
+            "A": "Return of 6 and 6 respectively.",
+            "B": "Infinite loop and abnormal termination respectively.",
+            "C": "Abnormal termination and infinite loop respectively.",
+            "D": "Both terminating abnormally."
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Programming and Data Structures",
+          "topic": "Recursion"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the context-free grammars over the alphabet $\\{a, b, c\\}$ given below. $S$ and $T$ are non-terminals.\n\n$G_1: S \\to aSb \\mid T, \\ T \\to cT \\mid \\epsilon$\n$G_2: S \\to bSa \\mid T, \\ T \\to cT \\mid \\epsilon$\n\nThe language $L(G_1) \\cap L(G_2)$ is",
+          "options": {
+            "A": "Finite.",
+            "B": "Not finite but regular.",
+            "C": "Context-Free but not regular.",
+            "D": "Recursive but not context-free."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Theory of Computation",
+          "topic": "Context-free languages"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following languages over the alphabet $\\Sigma = \\{a, b, c\\}$.\nLet $L_1 = \\{a^n b^n c^m \\mid m, n \\ge 0\\}$ and $L_2 = \\{a^m b^n c^n \\mid m, n \\ge 0\\}$.\n\nWhich of the following are context-free languages?\n\nI. $L_1 \\cup L_2$\nII. $L_1 \\cap L_2$",
+          "options": {
+            "A": "I only",
+            "B": "II only",
+            "C": "I and II",
+            "D": "Neither I nor II"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Theory of Computation",
+          "topic": "Context-free languages"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $A$ and $B$ be finite alphabets and let $\\#$ be a symbol outside both $A$ and $B$. Let $f$ be a total function from $A^*$ to $B^*$. We say $f$ is computable if there exists a Turing machine $M$ which given an input $x$ in $A^*$, always halts with $f(x)$ on its tape. Let $L_f$ denote the language $\\{x \\# f(x) \\mid x \\in A^*\\}$. Which of the following statements is true:",
+          "options": {
+            "A": "$f$ is computable if and only if $L_f$ is recursive.",
+            "B": "$f$ is computable if and only if $L_f$ is recursively enumerable.",
+            "C": "If $f$ is computable then $L_f$ is recursive, but not conversely.",
+            "D": "If $f$ is computable then $L_f$ is recursively enumerable, but not conversely."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Theory of Computation",
+          "topic": "Computability"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "Recall that Belady’s anomaly is that the page-fault rate may increase as the number of allocated frames increases. Now, consider the following statements:\n\nS1: Random page replacement algorithm (where a page chosen at random is replaced) suffers from Belady’s anomaly\nS2: LRU page replacement algorithm suffers from Belady’s anomaly\n\nWhich of the following is CORRECT?",
+          "options": {
+            "A": "S1 is true, S2 is true",
+            "B": "S1 is true, S2 is false",
+            "C": "S1 is false, S2 is true",
+            "D": "S1 is false, S2 is false"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Operating Systems",
+          "topic": "Page replacement"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a database that has the relation schemas EMP(EmpId, EmpName, DeptId), and DEPT(DeptName, DeptId). Note that the DeptId can be permitted to be NULL in the relation EMP. Consider the following queries on the database expressed in tuple relational calculus.\n\n(I) $\\{t \\mid \\exists \\text{u} \\in \\text{EMP}(\\text{t[EmpName]} = \\text{u[EmpName]} \\wedge \\forall \\text{v} \\in \\text{DEPT}(\\text{t[DeptId]} \\ne \\text{v[DeptId]}))\\}$\n(II) $\\{t \\mid \\exists \\text{u} \\in \\text{EMP}(\\text{t[EmpName]} = \\text{u[EmpName]} \\wedge \\exists \\text{v} \\in \\text{DEPT}(\\text{t[DeptId]} \\ne \\text{v[DeptId]}))\\}$\n(III) $\\{t \\mid \\exists \\text{u} \\in \\text{EMP}(\\text{t[EmpName]} = \\text{u[EmpName]} \\wedge \\exists \\text{v} \\in \\text{DEPT}(\\text{t[DeptId]} = \\text{v[DeptId]}))\\}$\n\nWhich of the above queries are safe?",
+          "options": {
+            "A": "(I) and (II) only",
+            "B": "(I) and (III) only",
+            "C": "(II) and (III) only",
+            "D": "(I), (II) and (III)"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Databases",
+          "topic": "Tuple relational calculus"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "In a database system, unique timestamps are assigned to each transaction using Lamport’s logical clock. Let $TS(T_1)$ and $TS(T_2)$ be the timestamps of transactions $T_1$ and $T_2$ respectively. Besides, $T_1$ holds a lock on the resource R, and $T_2$ has requested a conflicting lock on the same resource R. The following algorithm is used to prevent deadlocks in the database system assuming that a killed transaction is restarted with the same timestamp.\n$$\\begin{array}{l} \\text{if } TS(T_2) < TS(T_1) \\text{ then} \\\\ \\quad\\quad T_1 \\text{ is killed} \\\\ \\text{else } T_2 \\text{ waits.} \\end{array}$$\nAssume any transaction that is not killed terminates eventually. Which of the following is TRUE about the database system that uses the above algorithm to prevent deadlocks?",
+          "options": {
+            "A": "The database system is both deadlock-free and starvation-free.",
+            "B": "The database system is deadlock-free, but not starvation-free.",
+            "C": "The database system is starvation-free, but not deadlock-free.",
+            "D": "The database system is neither deadlock-free nor starvation-free."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Databases",
+          "topic": "Deadlock prevention"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "Consider the following grammar:\n\n```\nstmt   -> if expr then expr else expr; stmt | ò\nexpr   -> term relop term | term\nterm   -> id | number\nid     -> a | b | c\nnumber -> [0-9]\n```\n\nwhere relop is a relational operator (e.g., $<$, $>$, ...), ò refers to the empty statement, and if, then, else are terminals.\n\nConsider a program $P$ following the above grammar containing ten if terminals. The number of control flow paths in $P$ is ______. For example, the program\n$$\\text{if } e_1 \\text{ then } e_2 \\text{ else } e_3$$\nhas 2 control flow paths, $e_1 \\to e_2$ and $e_1 \\to e_3$.",
+          "answer": "1024",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Compiler Design",
+          "topic": "Control flow paths",
+          "note": "The empty statement is printed as \"ò\" in both places, a misprinted symbol (probably an epsilon). Typed as printed."
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "In a RSA cryptosystem, a participant A uses two prime numbers $p = 13$ and $q = 17$ to generate her public and private keys. If the public key of A is 35, then the private key of A is ______.",
+          "answer": "11",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Networks",
+          "topic": "RSA"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "The values of parameters for the Stop-and-Wait ARQ protocol are as given below:\n\nBit rate of the transmission channel = 1 Mbps.\nPropagation delay from sender to receiver = 0.75 ms.\nTime to process a frame = 0.25 ms.\nNumber of bytes in the information frame = 1980.\nNumber of bytes in the acknowledge frame = 20.\nNumber of overhead bytes in the information frame = 20.\n\nAssume that there are no transmission errors. Then, the transmission efficiency (expressed in percentage) of the Stop-and-Wait ARQ protocol for the above parameters is ______ (correct to 2 decimal places).",
+          "answer": "86.5,89.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Networks",
+          "topic": "Stop-and-wait ARQ"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "Consider a database that has the relation schema CR(StudentName, CourseName). An instance of the schema CR is as given below.\n\nCR\n$$\\begin{array}{|c|c|}\\hline \\text{StudentName} & \\text{CourseName} \\\\ \\hline \\text{SA} & \\text{CA} \\\\ \\hline \\text{SA} & \\text{CB} \\\\ \\hline \\text{SA} & \\text{CC} \\\\ \\hline \\text{SB} & \\text{CB} \\\\ \\hline \\text{SB} & \\text{CC} \\\\ \\hline \\text{SC} & \\text{CA} \\\\ \\hline \\text{SC} & \\text{CB} \\\\ \\hline \\text{SC} & \\text{CC} \\\\ \\hline \\text{SD} & \\text{CA} \\\\ \\hline \\text{SD} & \\text{CB} \\\\ \\hline \\text{SD} & \\text{CC} \\\\ \\hline \\text{SD} & \\text{CD} \\\\ \\hline \\text{SE} & \\text{CD} \\\\ \\hline \\text{SE} & \\text{CA} \\\\ \\hline \\text{SE} & \\text{CB} \\\\ \\hline \\text{SF} & \\text{CA} \\\\ \\hline \\text{SF} & \\text{CB} \\\\ \\hline \\text{SF} & \\text{CC} \\\\ \\hline \\end{array}$$\nThe following query is made on the database.\n\n$T1 \\leftarrow \\pi_{CourseName}(\\sigma_{StudentName='SA'}(\\text{CR}))$\n$T2 \\leftarrow CR \\div T1$\n\nThe number of rows in $T2$ is ______.",
+          "answer": "4",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Databases",
+          "topic": "Relational algebra"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "The number of integers between 1 and 500 (both inclusive) that are divisible by 3 or 5 or 7 is ______.",
+          "answer": "271",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Discrete Mathematics",
+          "topic": "Inclusion-exclusion"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "Let $A$ be an array of 31 numbers consisting of a sequence of 0’s followed by a sequence of 1’s. The problem is to find the smallest index $i$ such that $A[i]$ is 1 by probing the minimum number of locations in $A$. The worst case number of probes performed by an optimal algorithm is ______.",
+          "answer": "5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Algorithms",
+          "topic": "Searching"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "Consider a RISC machine where each instruction is exactly 4 bytes long. Conditional and unconditional branch instructions use PC-relative addressing mode with Offset specified in bytes to the target location of the branch instruction. Further the Offset is always with respect to the address of the next instruction in the program sequence. Consider the following instruction sequence\n\n```\nInstr. No.         Instruction\n     i   :      add   R2, R3, R4\n     i+1 :      sub   R5, R6, R7\n     i+2 :      cmp   R1, R9, R10\n     i+3 :      beq   R1,  Offset\n```\n\nIf the target of the branch instruction is i, then the decimal value of the Offset is ______.",
+          "answer": "-16",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Organization and Architecture",
+          "topic": "PC-relative addressing"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "Instruction execution in a processor is divided into 5 stages, Instruction Fetch (IF), Instruction Decode (ID), Operand Fetch (OF), Execute (EX), and Write Back (WB). These stages take 5, 4, 20, 10, and 3 nanoseconds (ns) respectively. A pipelined implementation of the processor requires buffering between each pair of consecutive stages with a delay of 2 ns. Two pipelined implementations of the processor are contemplated:\n\n(i) a naive pipeline implementation (NP) with 5 stages and\n(ii) an efficient pipeline (EP) where the OF stage is divided into stages OF1 and OF2 with execution times of 12 ns and 8 ns respectively.\n\nThe speedup (correct to two decimal places) achieved by EP over NP in executing 20 independent instructions with no hazards is ______.",
+          "answer": "1.49,1.52",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Pipelining"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "Consider a 2-way set associative cache with 256 blocks and uses LRU replacement. Initially the cache is empty. Conflict misses are those misses which occur due to contention of multiple blocks for the same cache set. Compulsory misses occur due to first time access to the block. The following sequence of accesses to memory blocks\n\n(0,128,256,128,0,128,256,128,1,129,257,129,1,129,257,129)\n\nis repeated 10 times. The number of conflict misses experienced by the cache is ______.",
+          "answer": "76",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Cache misses"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "Consider the expression $(a - 1) * (((b + c) / 3) + d)$. Let X be the minimum number of registers required by an optimal code generation (without any register spill) algorithm for a load/store architecture, in which (i) only load and store instructions can have memory operands and (ii) arithmetic instructions can have only register or immediate operands. The value of X is ______.",
+          "answer": "2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Compiler Design",
+          "topic": "Register allocation"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "Consider the following C program.\n\n```\n#include <stdio.h>\n#include <string.h>\n\nvoid printlength(char *s, char *t) {\n    unsigned int c = 0;\n    int len = ((strlen(s) - strlen(t)) > c) ? strlen(s): strlen(t);\n    printf(\"%d\\n\", len);\n}\n\nvoid main() {\n    char *x = \"abc\";\n    char *y = \"defgh\";\n    printlength(x,y);\n}\n```\n\nRecall that strlen is defined in string.h as returning a value of type size_t, which is an unsigned int. The output of the program is ______.",
+          "answer": "3",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Programming and Data Structures",
+          "topic": "Unsigned arithmetic"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "A cache memory unit with capacity of $N$ words and block size of $B$ words is to be designed. If it is designed as a direct mapped cache, the length of the TAG field is 10 bits. If the cache unit is now designed as a 16-way set-associative cache, the length of the TAG field is ______ bits.",
+          "answer": "14",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Cache mapping"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "The output of executing the following C program is ______.\n\n```\n#include <stdio.h>\n\nint total(int v) {\n    static int count = 0;\n    while(v) {\n        count += v&1;\n        v >>= 1;\n    }\n    return count;\n}\n\nvoid main() {\n    static int x = 0;\n    int i = 5;\n    for(; i > 0; i--) {\n        x = x + total(i);\n    }\n    printf(\"%d\\n\", x);\n}\n```",
+          "answer": "23",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Programming and Data Structures",
+          "topic": "Static variables"
+        }
+      ]
+    },
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 56,
+          "type": "SINGLE_CORRECT",
+          "text": "After Rajendra Chola returned from his voyage to Indonesia, he ______ to visit the temple in Thanjavur.",
+          "options": {
+            "A": "was wishing",
+            "B": "is wishing",
+            "C": "wished",
+            "D": "had wished"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Verb tenses"
+        },
+        {
+          "number": 57,
+          "type": "SINGLE_CORRECT",
+          "text": "Research in the workplace reveals that people work for many reasons ______.",
+          "options": {
+            "A": "money beside",
+            "B": "beside money",
+            "C": "money besides",
+            "D": "besides money"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Word usage"
+        },
+        {
+          "number": 58,
+          "type": "SINGLE_CORRECT",
+          "text": "Rahul, Murali, Srinivas and Arul are seated around a square table. Rahul is sitting to the left of Murali. Srinivas is sitting to the right of Arul. Which of the following pairs are seated opposite each other?",
+          "options": {
+            "A": "Rahul and Murali",
+            "B": "Srinivas and Arul",
+            "C": "Srinivas and Murali",
+            "D": "Srinivas and Rahul"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Seating arrangement"
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "Find the smallest number $y$ such that $y \\times 162$ is a perfect cube.",
+          "options": {
+            "A": "24",
+            "B": "27",
+            "C": "32",
+            "D": "36"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Number theory"
+        },
+        {
+          "number": 60,
+          "type": "SINGLE_CORRECT",
+          "text": "The probability that a $k$-digit number does NOT contain the digits 0, 5, or 9 is",
+          "options": {
+            "A": "$0.3^k$",
+            "B": "$0.6^k$",
+            "C": "$0.7^k$",
+            "D": "$0.9^k$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        },
+        {
+          "number": 61,
+          "type": "SINGLE_CORRECT",
+          "text": "“The hold of the nationalist imagination on our colonial past is such that anything inadequately or improperly nationalist is just not history.”\n\nWhich of the following statements best reflects the author’s opinion?",
+          "options": {
+            "A": "Nationalists are highly imaginative.",
+            "B": "History is viewed through the filter of nationalism.",
+            "C": "Our colonial past never happened.",
+            "D": "Nationalism has to be both adequately and properly imagined."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Reading comprehension"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "Six people are seated around a circular table. There are at least two men and two women. There are at least three right-handed persons. Every woman has a left-handed person to her immediate right. None of the women are right-handed. The number of women at the table is",
+          "options": {
+            "A": "2",
+            "B": "3",
+            "C": "4",
+            "D": "Cannot be determined"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Logical reasoning"
+        },
+        {
+          "number": 63,
+          "type": "SINGLE_CORRECT",
+          "text": "The expression $\\frac{(x+y)-|x-y|}{2}$ is equal to",
+          "options": {
+            "A": "the maximum of $x$ and $y$",
+            "B": "the minimum of $x$ and $y$",
+            "C": "1",
+            "D": "none of the above"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Algebra"
+        },
+        {
+          "number": 64,
+          "type": "SINGLE_CORRECT",
+          "text": "Arun, Gulab, Neel and Shweta must choose one shirt each from a pile of four shirts coloured red, pink, blue and white respectively. Arun dislikes the colour red and Shweta dislikes the colour white. Gulab and Neel like all the colours. In how many different ways can they choose the shirts so that no one has a shirt with a colour he or she dislikes?",
+          "options": {
+            "A": "21",
+            "B": "18",
+            "C": "16",
+            "D": "14"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Counting"
+        },
+        {
+          "number": 65,
+          "type": "SINGLE_CORRECT",
+          "text": "A contour line joins locations having the same height above the mean sea level. The following is a contour plot of a geographical region. Contour lines are shown at 25 m intervals in this plot. If in a flood, the water level rises to 525 m, which of the villages P, Q, R, S, T get submerged?",
+          "image": "ga-q65.png",
+          "options": {
+            "A": "P, Q",
+            "B": "P, Q, T",
+            "C": "R, S, T",
+            "D": "Q, R, S"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Contour maps"
+        }
+      ]
+    }
+  ]
+}

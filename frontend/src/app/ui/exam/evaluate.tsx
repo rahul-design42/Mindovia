@@ -68,8 +68,7 @@ function Marking({
   onBack?: () => void;
   onNext: () => void;
 }) {
-  const whole = Math.floor(answer.max);
-  const [marks, setMarks] = useState(Math.min(whole, Math.round(answer.awarded ?? 0)));
+  const [marks, setMarks] = useState(answer.awarded ?? 0);
   const [feedback, setFeedback] = useState(answer.feedback);
   const [showModel, setShowModel] = useState(false);
   const { busy, error, run } = useAction();
@@ -113,7 +112,7 @@ function Marking({
             Marks
           </T>
           <Row gap={12}>
-            <MarkStepper initial={marks} max={whole} onChange={setMarks} />
+            <MarkStepper initial={marks} max={answer.max} onChange={setMarks} />
           </Row>
         </Row>
         <Field

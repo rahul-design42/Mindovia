@@ -1,0 +1,958 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-cse-2015-set-1",
+  "exam": "GATE",
+  "branch": "CSE",
+  "year": 2015,
+  "set": 1,
+  "title": "GATE 2015 Computer Science and Information Technology, Set 1",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "https://gate2024.iisc.ac.in/download/",
+    "file": "CS2015.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Didn’t you buy ______ when you went shopping?",
+          "options": {
+            "A": "any paper",
+            "B": "much paper",
+            "C": "no paper",
+            "D": "a few paper"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Grammar"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following options is the closest in meaning to the sentence below?\n\nShe enjoyed herself immensely at the party.",
+          "options": {
+            "A": "She had a terrible time at the party",
+            "B": "She had a horrible time at the party",
+            "C": "She had a terrific time at the party",
+            "D": "She had a terrifying time at the party"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence meaning"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following combinations is incorrect?",
+          "options": {
+            "A": "Acquiescence - Submission",
+            "B": "Wheedle - Roundabout",
+            "C": "Flippancy - Lightness",
+            "D": "Profligate - Extravagant"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Based on the given statements, select the most appropriate option to solve the given question.\n\nIf two floors in a certain building are 9 feet apart, how many steps are there in a set of stairs that extends from the first floor to the second floor of the building?\n\nStatements:\n\n(I) Each step is 3/4 foot high.\n(II) Each step is 1 foot wide.",
+          "options": {
+            "A": "Statement I alone is sufficient, but statement II alone is not sufficient.",
+            "B": "Statement II alone is sufficient, but statement I alone is not sufficient.",
+            "C": "Both statements together are sufficient, but neither statement alone is sufficient.",
+            "D": "Statement I and II together are not sufficient."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Data sufficiency"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Given Set A = {2, 3, 4, 5} and Set B = {11, 12, 13, 14, 15}, two numbers are randomly selected, one from each set. What is the probability that the sum of the two numbers equals 16?",
+          "options": {
+            "A": "0.20",
+            "B": "0.25",
+            "C": "0.30",
+            "D": "0.33"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Select the alternative meaning of the underlined part of the sentence.\n\nThe chain snatchers $\\underline{\\text{took to their heels}}$ when the police party arrived.",
+          "options": {
+            "A": "took shelter in a thick jungle",
+            "B": "open indiscriminate fire",
+            "C": "took to flight",
+            "D": "unconditionally surrendered"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Idioms"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "The given statement is followed by some courses of action. Assuming the statement to be true, decide the correct option.\n\nStatement:\n\nThere has been a significant drop in the water level in the lakes supplying water to the city.\n\nCourse of action:\n\n(I) The water supply authority should impose a partial cut in supply to tackle the situation.\n(II) The government should appeal to all the residents through mass media for minimal use of water.\n(III) The government should ban the water supply in lower areas.",
+          "options": {
+            "A": "Statements I and II follow.",
+            "B": "Statements I and III follow.",
+            "C": "Statements II and III follow.",
+            "D": "All statements follow."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical reasoning"
+        },
+        {
+          "number": 8,
+          "type": "NUMERIC",
+          "text": "The pie chart below has the breakup of the number of students from different departments in an engineering college for the year 2012. The proportion of male to female students in each department is 5:4. There are 40 males in Electrical Engineering. What is the difference between the numbers of female students in the Civil department and the female students in the Mechanical department?",
+          "image": "ga-q8.png",
+          "answer": "32",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "General Aptitude",
+          "topic": "Data interpretation"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "The probabilities that a student passes in Mathematics, Physics and Chemistry are m, p, and c respectively. Of these subjects, the student has 75% chance of passing in at least one, a 50% chance of passing in at least two and a 40% chance of passing in exactly two. Following relations are drawn in m, p, c:\n\n(I) $p + m + c = 27/20$\n(II) $p + m + c = 13/20$\n(III) $(p) \\times (m) \\times (c) = 1/10$",
+          "options": {
+            "A": "Only relation I is true.",
+            "B": "Only relation II is true.",
+            "C": "Relations II and III are true.",
+            "D": "Relations I and III are true."
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "The number of students in a class who have answered correctly, wrongly, or not attempted each question in an exam, are listed in the table below. The marks for each question are also listed. There is no negative or partial marking.\n\n$$\\begin{array}{|c|c|c|c|c|}\\hline \\text{Q No.} & \\text{Marks} & \\text{Answered Correctly} & \\text{Answered Wrongly} & \\text{Not Attempted} \\\\ \\hline 1 & 2 & 21 & 17 & 6 \\\\ \\hline 2 & 3 & 15 & 27 & 2 \\\\ \\hline 3 & 1 & 11 & 29 & 4 \\\\ \\hline 4 & 2 & 23 & 18 & 3 \\\\ \\hline 5 & 5 & 31 & 12 & 1 \\\\ \\hline \\end{array}$$\n\nWhat is the average of the marks obtained by the class in the examination?",
+          "options": {
+            "A": "2.290",
+            "B": "2.970",
+            "C": "6.795",
+            "D": "8.795"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Data interpretation"
+        }
+      ]
+    },
+    {
+      "title": "Computer Science and Information Technology",
+      "questions": [
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "If $g(x) = 1 - x$ and $h(x) = \\frac{x}{x-1}$, then $\\frac{g(h(x))}{h(g(x))}$ is:",
+          "options": {
+            "A": "$\\frac{h(x)}{g(x)}$",
+            "B": "$\\frac{-1}{x}$",
+            "C": "$\\frac{g(x)}{h(x)}$",
+            "D": "$\\frac{x}{(1-x)^2}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Discrete Mathematics",
+          "topic": "Functions"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "$\\lim_{x \\to \\infty} x^{1/x}$ is",
+          "options": {
+            "A": "$\\infty$",
+            "B": "0",
+            "C": "1",
+            "D": "Not defined"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Limits"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the following:\n\n(P) Prim’s algorithm for minimum spanning tree\n(Q) Floyd-Warshall algorithm for all pairs shortest paths\n(R) Mergesort\n(S) Hamiltonian circuit\n\n(i) Backtracking\n(ii) Greedy method\n(iii) Dynamic programming\n(iv) Divide and conquer",
+          "options": {
+            "A": "P-iii, Q-ii, R-iv, S-i",
+            "B": "P-i, Q-ii, R-iv, S-iii",
+            "C": "P-ii, Q-iii, R-iv, S-i",
+            "D": "P-ii, Q-i, R-iii, S-iv"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Algorithms",
+          "topic": "Algorithm design techniques"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following is the recurrence equation for the worst case time complexity of the Quicksort algorithm for sorting $n$ ($\\ge 2$) numbers? In the recurrence equations given in the options below, $c$ is a constant.",
+          "options": {
+            "A": "$T(n) = 2T(n/2) + cn$",
+            "B": "$T(n) = T(n-1) + T(1) + cn$",
+            "C": "$T(n) = 2T(n-1) + cn$",
+            "D": "$T(n) = T(n/2) + cn$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Algorithms",
+          "topic": "Quicksort"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "The height of a tree is the length of the longest root-to-leaf path in it. The maximum and minimum number of nodes in a binary tree of height 5 are",
+          "options": {
+            "A": "63 and 6, respectively",
+            "B": "64 and 5, respectively",
+            "C": "32 and 6, respectively",
+            "D": "31 and 5, respectively"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Programming and Data Structures",
+          "topic": "Binary trees"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the following:\n\n(P) Condition coverage\n(Q) Equivalence class partitioning\n(R) Volume testing\n(S) Alpha testing\n\n(i) Black-box testing\n(ii) System testing\n(iii) White-box testing\n(iv) Performance testing",
+          "options": {
+            "A": "P-ii, Q-iii, R-i, S-iv",
+            "B": "P-iii, Q-iv, R-ii, S- i",
+            "C": "P-iii, Q-i, R-iv, S-ii",
+            "D": "P-iii, Q-i, R-ii, S-iv"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Software Engineering and Web Technologies",
+          "topic": "Software testing"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following is/are correct inorder traversal sequence(s) of binary search tree(s)?\n\nI. 3, 5, 7, 8, 15, 19, 25\nII. 5, 8, 9, 12, 10, 15, 25\nIII. 2, 7, 10, 8, 14, 16, 20\nIV. 4, 6, 7, 9 18, 20, 25",
+          "options": {
+            "A": "I and IV only",
+            "B": "II and III only",
+            "C": "II and IV only",
+            "D": "II only"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Programming and Data Structures",
+          "topic": "Binary search trees",
+          "note": "Sequence IV is printed without a comma between 9 and 18."
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following is TRUE at any valid state in shift-reduce parsing?",
+          "options": {
+            "A": "Viable prefixes appear only at the bottom of the stack and not inside",
+            "B": "Viable prefixes appear only at the top of the stack and not inside",
+            "C": "The stack contains only a set of viable prefixes",
+            "D": "The stack never contains viable prefixes"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Compiler Design",
+          "topic": "Shift-reduce parsing"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following is NOT equivalent to $p \\leftrightarrow q$?",
+          "options": {
+            "A": "$(\\neg p \\vee q) \\wedge (p \\vee \\neg q)$",
+            "B": "$(\\neg p \\vee q) \\wedge (q \\rightarrow p)$",
+            "C": "$(\\neg p \\wedge q) \\vee (p \\wedge \\neg q)$",
+            "D": "$(\\neg p \\wedge \\neg q) \\vee (p \\wedge q)$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Discrete Mathematics",
+          "topic": "Propositional logic"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "For a set $A$, the power set of $A$ is denoted by $2^A$. If $A = \\{5, \\{6\\}, \\{7\\}\\}$, which of the following options are TRUE?\n\nI. $\\varnothing \\in 2^A$\nII. $\\varnothing \\subseteq 2^A$\nIII. $\\{5, \\{6\\}\\} \\in 2^A$\nIV. $\\{5, \\{6\\}\\} \\subseteq 2^A$",
+          "options": {
+            "A": "I and III only",
+            "B": "II and III only",
+            "C": "I, II and III only",
+            "D": "I, II and IV only"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Discrete Mathematics",
+          "topic": "Sets"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a 4-bit Johnson counter with an initial value of 0000. The counting sequence of this counter is",
+          "options": {
+            "A": "0, 1, 3, 7, 15, 14, 12, 8, 0",
+            "B": "0, 1, 3, 5, 7, 9, 11, 13, 15, 0",
+            "C": "0, 2, 4, 6, 8, 10, 12, 14, 0",
+            "D": "0, 8, 12, 14, 15, 7, 3, 1, 0"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Logic",
+          "topic": "Counters"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "For computers based on three-address instruction formats, each address field can be used to specify which of the following:\n\n(S1) A memory operand\n(S2) A processor register\n(S3) An implied accumulator register",
+          "options": {
+            "A": "Either S1 or S2",
+            "B": "Either S2 or S3",
+            "C": "Only S2 and S3",
+            "D": "All of S1, S2 and S3"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Instruction formats"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "Suppose two hosts use a TCP connection to transfer a large file. Which of the following statements is/are FALSE with respect to the TCP connection?\n\nI. If the sequence number of a segment is $m$, then the sequence number of the subsequent segment is always $m+1$.\nII. If the estimated round trip time at any given point of time is $t$ sec, the value of the retransmission timeout is always set to greater than or equal to $t$ sec.\nIII. The size of the advertised window never changes during the course of the TCP connection.\nIV. The number of unacknowledged bytes at the sender is always less than or equal to the advertised window.",
+          "options": {
+            "A": "III only",
+            "B": "I and III only",
+            "C": "I and IV only",
+            "D": "II and IV only"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Computer Networks",
+          "topic": "TCP"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "Suppose that everyone in a group of $N$ people wants to communicate secretly with the $N-1$ others using symmetric key cryptographic system. The communication between any two persons should not be decodable by the others in the group. The number of keys required in the system as a whole to satisfy the confidentiality requirement is",
+          "options": {
+            "A": "$2N$",
+            "B": "$N(N-1)$",
+            "C": "$N(N-1)/2$",
+            "D": "$(N-1)^2$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Computer Networks",
+          "topic": "Cryptography"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following statements is/are FALSE?\n\nI. XML overcomes the limitations in HTML to support a structured way of organizing content.\nII. XML specification is not case sensitive while HTML specification is case sensitive.\nIII. XML supports user defined tags while HTML uses pre-defined tags.\nIV. XML tags need not be closed while HTML tags must be closed.",
+          "options": {
+            "A": "II only",
+            "B": "I only",
+            "C": "II and IV only",
+            "D": "III and IV only"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Software Engineering and Web Technologies",
+          "topic": "XML and HTML"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following fields of an IP header is NOT modified by a typical IP router?",
+          "options": {
+            "A": "Checksum",
+            "B": "Source address",
+            "C": "Time to Live (TTL)",
+            "D": "Length"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Computer Networks",
+          "topic": "IP header"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "In one of the pairs of protocols given below, both the protocols can use multiple TCP connections between the same client and the server. Which one is that?",
+          "options": {
+            "A": "HTTP, FTP",
+            "B": "HTTP, TELNET",
+            "C": "FTP, SMTP",
+            "D": "HTTP, SMTP"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Computer Networks",
+          "topic": "Application layer protocols"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "For any two languages $L_1$ and $L_2$ such that $L_1$ is context-free and $L_2$ is recursively enumerable but not recursive, which of the following is/are necessarily true?\n\nI. $\\overline{L}_1$ (complement of $L_1$) is recursive\nII. $\\overline{L}_2$ (complement of $L_2$) is recursive\nIII. $\\overline{L}_1$ is context-free\nIV. $\\overline{L}_1 \\cup L_2$ is recursively enumerable",
+          "options": {
+            "A": "I only",
+            "B": "III only",
+            "C": "III and IV only",
+            "D": "I and IV only"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Computation",
+          "topic": "Closure properties"
+        },
+        {
+          "number": 29,
+          "type": "NUMERIC",
+          "text": "Consider a system with byte-addressable memory, 32-bit logical addresses, 4 kilobyte page size and page table entries of 4 bytes each. The size of the page table in the system in megabytes is ______.",
+          "answer": "4",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Operating Systems",
+          "topic": "Paging"
+        },
+        {
+          "number": 30,
+          "type": "NUMERIC",
+          "text": "The following two functions P1 and P2 that share a variable B with an initial value of 2 execute concurrently.\n\n```\nP1( ) {\n    C = B - 1;\n    B = 2 * C;\n}\n```\n\n```\nP2( ) {\n    D = 2 * B;\n    B = D - 1;\n}\n```\n\nThe number of distinct values that B can possibly take after the execution is ______.",
+          "answer": "3",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Operating Systems",
+          "topic": "Process synchronization"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "SELECT operation in SQL is equivalent to",
+          "options": {
+            "A": "the selection operation in relational algebra",
+            "B": "the selection operation in relational algebra, except that SELECT in SQL retains duplicates",
+            "C": "the projection operation in relational algebra",
+            "D": "the projection operation in relational algebra, except that SELECT in SQL retains duplicates"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Databases",
+          "topic": "SQL"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "A file is organized so that the ordering of data records is the same as or close to the ordering of data entries in some index. Then that index is called",
+          "options": {
+            "A": "Dense",
+            "B": "Sparse",
+            "C": "Clustered",
+            "D": "Unclustered"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Databases",
+          "topic": "Indexing"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "In the LU decomposition of the matrix $\\begin{bmatrix} 2 & 2 \\\\ 4 & 9 \\end{bmatrix}$, if the diagonal elements of $U$ are both 1, then the lower diagonal entry $l_{22}$ of $L$ is ______.",
+          "answer": "5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "LU decomposition"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "The output of the following C program is ______.\n\n```\nvoid f1(int a, int b) {\n    int c;\n    c=a; a=b; b=c;\n}\nvoid f2(int *a, int *b) {\n    int c;\n    c=*a; *a=*b; *b=c;\n}\nint main(){\n    int a=4, b=5, c=6;\n    f1(a,b);\n    f2(&b, &c);\n    printf(\"%d\",c-a-b);\n}\n```",
+          "answer": "-5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Programming and Data Structures",
+          "topic": "Parameter passing"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "What are the worst-case complexities of insertion and deletion of a key in a binary search tree?",
+          "options": {
+            "A": "$\\theta(\\log n)$ for both insertion and deletion",
+            "B": "$\\theta(n)$ for both insertion and deletion",
+            "C": "$\\theta(n)$ for insertion and $\\theta(\\log n)$ for deletion",
+            "D": "$\\theta(\\log n)$ for insertion and $\\theta(n)$ for deletion"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Programming and Data Structures",
+          "topic": "Binary search trees"
+        },
+        {
+          "number": 36,
+          "type": "NUMERIC",
+          "text": "Suppose that the stop-and-wait protocol is used on a link with a bit rate of 64 kilobits per second and 20 milliseconds propagation delay. Assume that the transmission time for the acknowledgement and the processing time at nodes are negligible. Then the minimum frame size in bytes to achieve a link utilization of at least 50% is ______.",
+          "answer": "160",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Networks",
+          "topic": "Stop-and-wait protocol"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a max heap, represented by the array: 40, 30, 20, 10, 15, 16, 17, 8, 4.\n\n$$\\begin{array}{|l|c|c|c|c|c|c|c|c|c|}\\hline \\text{Array Index} & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 \\\\ \\hline \\text{Value} & 40 & 30 & 20 & 10 & 15 & 16 & 17 & 8 & 4 \\\\ \\hline \\end{array}$$\n\nNow consider that a value 35 is inserted into this heap. After insertion, the new heap is",
+          "options": {
+            "A": "40, 30, 20, 10, 15, 16, 17, 8, 4, 35",
+            "B": "40, 35, 20, 10, 30, 16, 17, 8, 4, 15",
+            "C": "40, 30, 20, 10, 35, 16, 17, 8, 4, 15",
+            "D": "40, 35, 20, 10, 15, 16, 17, 8, 4, 30"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Programming and Data Structures",
+          "topic": "Heaps"
+        },
+        {
+          "number": 38,
+          "type": "NUMERIC",
+          "text": "Consider the following C program segment.\n\n```\nwhile(first <= last)\n{\n      if (array[middle] < search)\n         first = middle + 1;\n      else if (array[middle] == search)\n                found = TRUE;\n           else last = middle - 1;\n      middle = (first + last)/2;\n}\nif (first > last)  notPresent = TRUE;\n```\n\nThe cyclomatic complexity of the program segment is ______.",
+          "answer": "5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Software Engineering and Web Technologies",
+          "topic": "Cyclomatic complexity"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "Consider a LAN with four nodes $S_1, S_2, S_3$ and $S_4$. Time is divided into fixed-size slots, and a node can begin its transmission only at the beginning of a slot. A collision is said to have occurred if more than one node transmit in the same slot. The probabilities of generation of a frame in a time slot by $S_1, S_2, S_3$ and $S_4$ are 0.1, 0.2, 0.3 and 0.4, respectively. The probability of sending a frame in the first slot without any collision by any of these four stations is ______.",
+          "answer": "0.40,0.46",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Networks",
+          "topic": "Medium access control"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "The binary operator $\\neq$ is defined by the following truth table.\n\n$$\\begin{array}{|c|c|c|}\\hline p & q & p \\neq q \\\\ \\hline 0 & 0 & 0 \\\\ \\hline 0 & 1 & 1 \\\\ \\hline 1 & 0 & 1 \\\\ \\hline 1 & 1 & 0 \\\\ \\hline \\end{array}$$\n\nWhich one of the following is true about the binary operator $\\neq$?",
+          "options": {
+            "A": "Both commutative and associative",
+            "B": "Commutative but not associative",
+            "C": "Not commutative but associative",
+            "D": "Neither commutative nor associative"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Discrete Mathematics",
+          "topic": "Binary operations"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "$\\displaystyle\\sum_{x=1}^{99} \\frac{1}{x(x+1)} =$ ______.",
+          "answer": "0.99",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Series"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "Suppose $\\mathcal{L} = \\{p, q, r, s, t\\}$ is a lattice represented by the following Hasse diagram:\n\nFor any $x, y \\in \\mathcal{L}$, not necessarily distinct, $x \\vee y$ and $x \\wedge y$ are join and meet of $x, y$, respectively. Let $\\mathcal{L}^3 = \\{(x, y, z) : x, y, z \\in \\mathcal{L}\\}$ be the set of all ordered triplets of the elements of $\\mathcal{L}$. Let $p_r$ be the probability that an element $(x, y, z) \\in \\mathcal{L}^3$ chosen equiprobably satisfies $x \\vee (y \\wedge z) = (x \\vee y) \\wedge (x \\vee z)$. Then",
+          "image": "q42.png",
+          "options": {
+            "A": "$p_r = 0$",
+            "B": "$p_r = 1$",
+            "C": "$0 < p_r \\le \\frac{1}{5}$",
+            "D": "$\\frac{1}{5} < p_r < 1$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Discrete Mathematics",
+          "topic": "Lattices"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the operations\n\n$f(X, Y, Z) = X'YZ + XY' + Y'Z'$ and $g(X, Y, Z) = X'YZ + X'YZ' + XY$.\n\nWhich one of the following is correct?",
+          "options": {
+            "A": "Both $\\{f\\}$ and $\\{g\\}$ are functionally complete",
+            "B": "Only $\\{f\\}$ is functionally complete",
+            "C": "Only $\\{g\\}$ is functionally complete",
+            "D": "Neither $\\{f\\}$ nor $\\{g\\}$ is functionally complete"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Logic",
+          "topic": "Functional completeness"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "Let $G$ be a connected planar graph with 10 vertices. If the number of edges on each face is three, then the number of edges in $G$ is ______.",
+          "answer": "24",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Discrete Mathematics",
+          "topic": "Planar graphs"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $a_n$ represent the number of bit strings of length $n$ containing two consecutive 1s. What is the recurrence relation for $a_n$?",
+          "options": {
+            "A": "$a_{n-2} + a_{n-1} + 2^{n-2}$",
+            "B": "$a_{n-2} + 2a_{n-1} + 2^{n-2}$",
+            "C": "$2a_{n-2} + a_{n-1} + 2^{n-2}$",
+            "D": "$2a_{n-2} + 2a_{n-1} + 2^{n-2}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Discrete Mathematics",
+          "topic": "Recurrence relations"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "A variable $x$ is said to be live at a statement $S_i$ in a program if the following three conditions hold simultaneously:\n\ni. There exists a statement $S_j$ that uses $x$\nii. There is a path from $S_i$ to $S_j$ in the flow graph corresponding to the program\niii. The path has no intervening assignment to $x$ including at $S_i$ and $S_j$\n\nThe variables which are live both at the statement in basic block 2 and at the statement in basic block 3 of the above control flow graph are",
+          "image": "q46.png",
+          "options": {
+            "A": "$p, s, u$",
+            "B": "$r, s, u$",
+            "C": "$r, u$",
+            "D": "$q, v$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Compiler Design",
+          "topic": "Live variable analysis"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "The least number of temporary variables required to create a three-address code in static single assignment form for the expression $q + r / 3 + s - t * 5 + u * v / w$ is ______.",
+          "answer": "8",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Compiler Design",
+          "topic": "Static single assignment"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "Consider an Entity-Relationship (ER) model in which entity sets $E_1$ and $E_2$ are connected by an $m : n$ relationship $R_{12}$. $E_1$ and $E_3$ are connected by a $1 : n$ (1 on the side of $E_1$ and $n$ on the side of $E_3$) relationship $R_{13}$.\n\n$E_1$ has two single-valued attributes $a_{11}$ and $a_{12}$ of which $a_{11}$ is the key attribute. $E_2$ has two single-valued attributes $a_{21}$ and $a_{22}$ of which $a_{21}$ is the key attribute. $E_3$ has two single-valued attributes $a_{31}$ and $a_{32}$ of which $a_{31}$ is the key attribute. The relationships do not have any attributes.\n\nIf a relational model is derived from the above ER model, then the minimum number of relations that would be generated if all the relations are in 3NF is ______.",
+          "answer": "4",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Databases",
+          "topic": "ER model"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "Consider the DFAs M and N given above. The number of states in a minimal DFA that accepts the language $L(M) \\cap L(N)$ is ______",
+          "image": "q49.png",
+          "answer": "1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Computation",
+          "topic": "Finite automata"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the NPDA $\\langle Q = \\{q_0, q_1, q_2\\}, \\Sigma = \\{0, 1\\}, \\Gamma = \\{0, 1, \\bot\\}, \\delta, q_0, \\bot, F = \\{q_2\\} \\rangle$, where (as per usual convention) $Q$ is the set of states, $\\Sigma$ is the input alphabet, $\\Gamma$ is the stack alphabet, $\\delta$ is the state transition function, $q_0$ is the initial state, $\\bot$ is the initial stack symbol, and $F$ is the set of accepting states. The state transition is as follows:\n\nWhich one of the following sequences must follow the string 101100 so that the overall string is accepted by the automaton?",
+          "image": "q50.png",
+          "options": {
+            "A": "10110",
+            "B": "10010",
+            "C": "01010",
+            "D": "01001"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Computation",
+          "topic": "Pushdown automata"
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $G = (V, E)$ be a simple undirected graph, and $s$ be a particular vertex in it called the source. For $x \\in V$, let $d(x)$ denote the shortest distance in $G$ from $s$ to $x$. A breadth first search (BFS) is performed starting at $s$. Let $T$ be the resultant BFS tree. If $(u, v)$ is an edge of $G$ that is not in $T$, then which one of the following CANNOT be the value of $d(u) - d(v)$?",
+          "options": {
+            "A": "$-1$",
+            "B": "0",
+            "C": "1",
+            "D": "2"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Algorithms",
+          "topic": "Breadth first search"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "Consider a uniprocessor system executing three tasks $T_1$, $T_2$ and $T_3$, each of which is composed of an infinite sequence of jobs (or instances) which arrive periodically at intervals of 3, 7 and 20 milliseconds, respectively. The priority of each task is the inverse of its period, and the available tasks are scheduled in order of priority, with the highest priority task scheduled first. Each instance of $T_1$, $T_2$ and $T_3$ requires an execution time of 1, 2 and 4 milliseconds, respectively. Given that all tasks initially arrive at the beginning of the $1^{\\text{st}}$ millisecond and task preemptions are allowed, the first instance of $T_3$ completes its execution at the end of ______ milliseconds.",
+          "answer": "12",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Operating Systems",
+          "topic": "CPU scheduling"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "A positive edge-triggered D flip-flop is connected to a positive edge-triggered JK flip-flop as follows. The $Q$ output of the D flip-flop is connected to both the J and K inputs of the JK flip-flop, while the $Q$ output of the JK flip-flop is connected to the input of the D flip-flop. Initially, the output of the D flip-flop is set to logic one and the output of the JK flip-flop is cleared. Which one of the following is the bit sequence (including the initial state) generated at the $Q$ output of the JK flip-flop when the flip-flops are connected to a free-running common clock? Assume that J = K = 1 is the toggle mode and J = K = 0 is the state-holding mode of the JK flip-flop. Both the flip-flops have non-zero propagation delays.",
+          "options": {
+            "A": "0110110…",
+            "B": "0100100…",
+            "C": "011101110…",
+            "D": "011001100…"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Logic",
+          "topic": "Flip-flops"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "Consider a disk pack with a seek time of 4 milliseconds and rotational speed of 10000 rotations per minute (RPM). It has 600 sectors per track and each sector can store 512 bytes of data. Consider a file stored in the disk. The file contains 2000 sectors. Assume that every sector access necessitates a seek, and the average rotational latency for accessing each sector is half of the time for one complete rotation. The total time (in milliseconds) needed to read the entire file is ______.",
+          "answer": "14020",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Operating Systems",
+          "topic": "Disk access time"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "Consider a non-pipelined processor with a clock rate of 2.5 gigahertz and average cycles per instruction of four. The same processor is upgraded to a pipelined processor with five stages; but due to the internal pipeline delay, the clock speed is reduced to 2 gigahertz. Assume that there are no stalls in the pipeline. The speed up achieved in this pipelined processor is ______.",
+          "answer": "3.2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Pipelining"
+        },
+        {
+          "number": 56,
+          "type": "NUMERIC",
+          "text": "Suppose the following disk request sequence (track numbers) for a disk with 100 tracks is given: 45, 20, 90, 10, 50, 60, 80, 25, 70. Assume that the initial position of the R/W head is on track 50. The additional distance that will be traversed by the R/W head when the Shortest Seek Time First (SSTF) algorithm is used compared to the SCAN (Elevator) algorithm (assuming that SCAN algorithm moves towards 100 when it starts execution) is ______ tracks.",
+          "answer": "10",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Operating Systems",
+          "topic": "Disk scheduling"
+        },
+        {
+          "number": 57,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a main memory with five page frames and the following sequence of page references: 3, 8, 2, 3, 9, 1, 6, 3, 8, 9, 3, 6, 2, 1, 3. Which one of the following is true with respect to page replacement policies First In First Out (FIFO) and Least Recently Used (LRU)?",
+          "options": {
+            "A": "Both incur the same number of page faults",
+            "B": "FIFO incurs 2 more page faults than LRU",
+            "C": "LRU incurs 2 more page faults than FIFO",
+            "D": "FIFO incurs 1 more page faults than LRU"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Operating Systems",
+          "topic": "Page replacement"
+        },
+        {
+          "number": 58,
+          "type": "NUMERIC",
+          "text": "$\\displaystyle\\int_{1/\\pi}^{2/\\pi} \\frac{\\cos(1/x)}{x^2} \\, dx =$ ______.",
+          "answer": "-1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Integration"
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following $2 \\times 2$ matrix $A$ where two elements are unknown and are marked by $a$ and $b$. The eigenvalues of this matrix are $-1$ and 7. What are the values of $a$ and $b$?\n\n$$A = \\begin{pmatrix} 1 & 4 \\\\ b & a \\end{pmatrix}.$$",
+          "options": {
+            "A": "$a = 6, b = 4$",
+            "B": "$a = 4, b = 6$",
+            "C": "$a = 3, b = 5$",
+            "D": "$a = 5, b = 3$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 60,
+          "type": "SINGLE_CORRECT",
+          "text": "An algorithm performs $(\\log N)^{1/2}$ find operations, $N$ insert operations, $(\\log N)^{1/2}$ delete operations, and $(\\log N)^{1/2}$ decrease-key operations on a set of data items with keys drawn from a linearly ordered set. For a delete operation, a pointer is provided to the record that must be deleted. For the decrease-key operation, a pointer is provided to the record that has its key decreased. Which one of the following data structures is the most suited for the algorithm to use, if the goal is to achieve the best total asymptotic complexity considering all the operations?",
+          "options": {
+            "A": "Unsorted array",
+            "B": "Min-heap",
+            "C": "Sorted array",
+            "D": "Sorted doubly linked list"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Programming and Data Structures",
+          "topic": "Choice of data structure"
+        },
+        {
+          "number": 61,
+          "type": "NUMERIC",
+          "text": "Consider the following relations:\n\nStudent\n$$\\begin{array}{|c|l|}\\hline \\underline{\\text{Roll\\_No}} & \\text{Student\\_Name} \\\\ \\hline 1 & \\text{Raj} \\\\ \\hline 2 & \\text{Rohit} \\\\ \\hline 3 & \\text{Raj} \\\\ \\hline \\end{array}$$\n\nPerformance\n$$\\begin{array}{|c|c|c|}\\hline \\underline{\\text{Roll\\_No}} & \\underline{\\text{Course}} & \\text{Marks} \\\\ \\hline 1 & \\text{Math} & 80 \\\\ \\hline 1 & \\text{English} & 70 \\\\ \\hline 2 & \\text{Math} & 75 \\\\ \\hline 3 & \\text{English} & 80 \\\\ \\hline 2 & \\text{Physics} & 65 \\\\ \\hline 3 & \\text{Math} & 80 \\\\ \\hline \\end{array}$$\n\nConsider the following SQL query.\n\n```\nSELECT S.Student_Name, sum(P.Marks)\nFROM Student S, Performance P\nWHERE S.Roll_No = P.Roll_No\nGROUP BY S.Student_Name\n```\n\nThe number of rows that will be returned by the SQL query is ______.",
+          "answer": "2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Databases",
+          "topic": "SQL"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "What is the output of the following C code? Assume that the address of $x$ is 2000 (in decimal) and an integer requires four bytes of memory.\n\n```\nint main () {\n    unsigned int x[4][3] =\n     {{1,2,3},{4,5,6},{7,8,9},{10,11,12}};\n    printf(\"%u, %u, %u\", x+3, *(x+3), *(x+2)+3);\n}\n```",
+          "options": {
+            "A": "2036, 2036, 2036",
+            "B": "2012, 4, 2204",
+            "C": "2036, 10, 10",
+            "D": "2012, 4, 6"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Programming and Data Structures",
+          "topic": "Arrays and pointers"
+        },
+        {
+          "number": 63,
+          "type": "NUMERIC",
+          "text": "The graph shown below has 8 edges with distinct integer edge weights. The minimum spanning tree (MST) is of weight 36 and contains the edges: {(A, C), (B, C), (B, E), (E, F), (D, F)}. The edge weights of only those edges which are in the MST are given in the figure shown below. The minimum possible sum of weights of all 8 edges of this graph is ______.",
+          "image": "q63.png",
+          "answer": "69",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Algorithms",
+          "topic": "Minimum spanning trees"
+        },
+        {
+          "number": 64,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following C function.\n\n```\nint fun1(int n){\n    int i,j,k,p,q=0;\n    for (i=1; i<n; ++i) {\n        p=0;\n        for (j=n; j>1; j=j/2)\n            ++p;\n        for (k=1; k<p; k=k*2)\n            ++q;\n    }\n    return q;\n}\n```\n\nWhich one of the following most closely approximates the return value of the function fun1?",
+          "options": {
+            "A": "$n^3$",
+            "B": "$n(\\log n)^2$",
+            "C": "$n \\log n$",
+            "D": "$n \\log(\\log n)$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Algorithms",
+          "topic": "Time complexity"
+        },
+        {
+          "number": 65,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following pseudo code, where $x$ and $y$ are positive integers.\n\n```\nbegin\n  q := 0\n  r := x\n  while r ≥ y do\n    begin\n       r := r - y\n       q := q + 1\n    end\nend\n```\n\nThe post condition that needs to be satisfied after the program terminates is",
+          "options": {
+            "A": "$\\{r = qx + y \\wedge r < y\\}$",
+            "B": "$\\{x = qy + r \\wedge r < y\\}$",
+            "C": "$\\{y = qx + r \\wedge 0 < r < y\\}$",
+            "D": "$\\{q + 1 < r - y \\wedge y > 0\\}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Programming and Data Structures",
+          "topic": "Program correctness"
+        }
+      ]
+    }
+  ]
+}

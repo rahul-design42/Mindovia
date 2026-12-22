@@ -1,0 +1,925 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ce-2021-set-1",
+  "exam": "GATE",
+  "branch": "CE",
+  "year": 2021,
+  "set": 1,
+  "title": "GATE 2021 Civil Engineering, Set 1",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2026.iitg.ac.in",
+    "file": "CE1-2021.pdf",
+    "answerKey": "official"
+  },
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Getting to the top is ______ than staying on top.",
+          "options": {
+            "A": "more easy",
+            "B": "much easy",
+            "C": "easiest",
+            "D": "easier"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Grammar"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The mirror image of the above text about the x-axis is",
+          "image": "ga-q2.png",
+          "optionImages": {
+            "A": "ga-q2-a.png",
+            "B": "ga-q2-b.png",
+            "C": "ga-q2-c.png",
+            "D": "ga-q2-d.png"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Mirror Image"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "In a company, 35% of the employees drink coffee, 40% of the employees drink tea and 10% of the employees drink both tea and coffee. What % of employees drink neither tea nor coffee?",
+          "options": {
+            "A": "15",
+            "B": "25",
+            "C": "35",
+            "D": "40"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Set Theory"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "$\\oplus$ and $\\odot$ are two operators on numbers $p$ and $q$ such that\n\n$p \\oplus q = \\frac{p^2+q^2}{pq}$ and $p \\odot q = \\frac{p^2}{q}$;\n\nIf $x \\oplus y = 2 \\odot 2$, then $x =$",
+          "options": {
+            "A": "$\\frac{y}{2}$",
+            "B": "$y$",
+            "C": "$\\frac{3y}{2}$",
+            "D": "$2y$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Coded Operations"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Four persons P, Q, R and S are to be seated in a row, all facing the same direction, but not necessarily in the same order. P and R cannot sit adjacent to each other. S should be seated to the right of Q. The number of distinct seating arrangements possible is:",
+          "options": {
+            "A": "2",
+            "B": "4",
+            "C": "6",
+            "D": "8"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Seating Arrangement"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Statement: Either P marries Q or X marries Y\n\nAmong the options below, the logical NEGATION of the above statement is:",
+          "options": {
+            "A": "P does not marry Q and X marries Y.",
+            "B": "Neither P marries Q nor X marries Y.",
+            "C": "X does not marry Y and P marries Q.",
+            "D": "P marries Q and X marries Y."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical Negation"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider two rectangular sheets, Sheet M and Sheet N of dimensions 6 cm x 4 cm each.\n\nFolding operation 1: The sheet is folded into half by joining the short edges of the current shape.\n\nFolding operation 2: The sheet is folded into half by joining the long edges of the current shape.\n\nFolding operation 1 is carried out on Sheet M three times.\n\nFolding operation 2 is carried out on Sheet N three times.\n\nThe ratio of perimeters of the final folded shape of Sheet N to the final folded shape of Sheet M is ______.",
+          "options": {
+            "A": "13 : 7",
+            "B": "3 : 2",
+            "C": "7 : 5",
+            "D": "5 : 13"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Paper Folding"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Five line segments of equal lengths, PR, PS, QS, QT and RT are used to form a star as shown in the figure above.\n\nThe value of θ, in degrees, is ______",
+          "image": "ga-q8.png",
+          "options": {
+            "A": "36",
+            "B": "45",
+            "C": "72",
+            "D": "108"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Geometry"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "A function, $\\lambda$, is defined by\n\n$$\\lambda(p,q) = \\begin{cases} (p-q)^2, & \\text{if } p \\ge q, \\\\ p+q, & \\text{if } p < q. \\end{cases}$$\n\nThe value of the expression $\\frac{\\lambda(-(-3+2),(-2+3))}{(-(-2+1))}$ is:",
+          "options": {
+            "A": "$-1$",
+            "B": "0",
+            "C": "$\\frac{16}{3}$",
+            "D": "16"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Functions"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Humans have the ability to construct worlds entirely in their minds, which don’t exist in the physical world. So far as we know, no other species possesses this ability. This skill is so important that we have different words to refer to its different flavors, such as imagination, invention and innovation.\n\nBased on the above passage, which one of the following is TRUE?",
+          "options": {
+            "A": "No species possess the ability to construct worlds in their minds.",
+            "B": "The terms imagination, invention and innovation refer to unrelated skills.",
+            "C": "We do not know of any species other than humans who possess the ability to construct mental worlds.",
+            "D": "Imagination, invention and innovation are unrelated to the ability to construct mental worlds."
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        }
+      ]
+    },
+    {
+      "title": "Civil Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "The rank of matrix $\\begin{bmatrix} 1 & 2 & 2 & 3 \\\\ 3 & 4 & 2 & 5 \\\\ 5 & 6 & 2 & 7 \\\\ 7 & 8 & 2 & 9 \\end{bmatrix}$ is",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Rank of a Matrix"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "If $P = \\begin{bmatrix} 1 & 2 \\\\ 3 & 4 \\end{bmatrix}$ and $Q = \\begin{bmatrix} 0 & 1 \\\\ 1 & 0 \\end{bmatrix}$ then $Q^T P^T$ is",
+          "options": {
+            "A": "$\\begin{bmatrix} 1 & 2 \\\\ 3 & 4 \\end{bmatrix}$",
+            "B": "$\\begin{bmatrix} 1 & 3 \\\\ 2 & 4 \\end{bmatrix}$",
+            "C": "$\\begin{bmatrix} 2 & 1 \\\\ 4 & 3 \\end{bmatrix}$",
+            "D": "$\\begin{bmatrix} 2 & 4 \\\\ 1 & 3 \\end{bmatrix}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrix Algebra"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "The shape of the cumulative distribution function of Gaussian distribution is",
+          "options": {
+            "A": "Horizontal line",
+            "B": "Straight line at 45 degree angle",
+            "C": "Bell-shaped",
+            "D": "S-shaped"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability Distributions"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "A propped cantilever beam EF is subjected to a unit moving load as shown in the figure (not to scale). The sign convention for positive shear force at the left and right sides of any section is also shown.\n\nThe CORRECT qualitative nature of the influence line diagram for shear force at G is",
+          "image": "q4.png",
+          "optionImages": {
+            "A": "q4-a.png",
+            "B": "q4-b.png",
+            "C": "q4-c.png",
+            "D": "q4-d.png"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Influence Lines"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Gypsum is typically added in cement to",
+          "options": {
+            "A": "prevent quick setting",
+            "B": "enhance hardening",
+            "C": "increase workability",
+            "D": "decrease heat of hydration"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Construction Materials and Management",
+          "topic": "Cement"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "The direct and indirect costs estimated by a contractor for bidding a project is ₹160000 and ₹20000 respectively. If the mark up applied is 10% of the bid price, the quoted price (in ₹) of the contractor is",
+          "options": {
+            "A": "200000",
+            "B": "198000",
+            "C": "196000",
+            "D": "182000"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Construction Materials and Management",
+          "topic": "Cost Estimation"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "In an Oedometer apparatus, a specimen of fully saturated clay has been consolidated under a vertical pressure of 50 $\\text{kN/m}^2$ and is presently at equilibrium. The effective stress and pore water pressure immediately on increasing the vertical stress to 150 $\\text{kN/m}^2$, respectively are",
+          "options": {
+            "A": "150 $\\text{kN/m}^2$ and 0",
+            "B": "100 $\\text{kN/m}^2$ and 50 $\\text{kN/m}^2$",
+            "C": "50 $\\text{kN/m}^2$ and 100 $\\text{kN/m}^2$",
+            "D": "0 and 150 $\\text{kN/m}^2$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Consolidation"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "A partially-saturated soil sample has natural moisture content of 25% and bulk unit weight of 18.5 $\\text{kN/m}^3$. The specific gravity of soil solids is 2.65 and unit weight of water is 9.81 $\\text{kN/m}^3$. The unit weight of the soil sample on full saturation is",
+          "options": {
+            "A": "21.12 $\\text{kN/m}^3$",
+            "B": "19.03 $\\text{kN/m}^3$",
+            "C": "20.12 $\\text{kN/m}^3$",
+            "D": "18.50 $\\text{kN/m}^3$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Phase Relationships"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "If water is flowing at the same depth in most hydraulically efficient triangular and rectangular channel sections then the ratio of hydraulic radius of triangular section to that of rectangular section is",
+          "options": {
+            "A": "$\\frac{1}{\\sqrt{2}}$",
+            "B": "$\\sqrt{2}$",
+            "C": "1",
+            "D": "2"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Open Channel Flow"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "‘Kinematic viscosity’ is dimensionally represented as",
+          "options": {
+            "A": "$\\frac{M}{LT}$",
+            "B": "$\\frac{M}{L^2T}$",
+            "C": "$\\frac{T^2}{L}$",
+            "D": "$\\frac{L^2}{T}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Fluid Properties"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following statements is correct?",
+          "options": {
+            "A": "Pyrolysis is an endothermic process, which takes place in the absence of oxygen.",
+            "B": "Pyrolysis is an exothermic process, which takes place in the absence of oxygen.",
+            "C": "Combustion is an endothermic process, which takes place in the abundance of oxygen.",
+            "D": "Combustion is an exothermic process, which takes place in the absence of oxygen."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Solid Waste Management"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following is correct?",
+          "options": {
+            "A": "The partially treated effluent from a food processing industry, containing high concentration of biodegradable organics, is being discharged into a flowing river at a point P. If the rate of degradation of the organics is higher than the rate of aeration, then dissolved oxygen of the river water will be lowest at point P.",
+            "B": "The most important type of species involved in the degradation of organic matter in the case of activated sludge process based wastewater treatment is chemoheterotrophs.",
+            "C": "For an effluent sample of a sewage treatment plant, the ratio $\\text{BOD}_{\\text{5-day},20^\\circ\\text{C}}$ upon ultimate BOD is more than 1.",
+            "D": "A young lake characterized by low nutrient content and low plant productivity is called eutrophic lake."
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Wastewater Treatment"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "The liquid forms of particulate air pollutants are",
+          "options": {
+            "A": "dust and mist",
+            "B": "mist and spray",
+            "C": "smoke and spray",
+            "D": "fly ash and fumes"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Air Pollution"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "The shape of the most commonly designed highway vertical curve is",
+          "options": {
+            "A": "circular (single radius)",
+            "B": "circular (multiple radii)",
+            "C": "parabolic",
+            "D": "spiral"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Highway Geometric Design"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "A highway designed for 80 km/h speed has a horizontal curve section with radius 250 m. If the design lateral friction is assumed to develop fully, the required super elevation is",
+          "options": {
+            "A": "0.02",
+            "B": "0.05",
+            "C": "0.07",
+            "D": "0.09"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Superelevation"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following is NOT a correct statement?",
+          "options": {
+            "A": "The first reading from a level station is a ‘Fore Sight’.",
+            "B": "Basic principle of surveying is to work from whole to parts.",
+            "C": "Contours of different elevations may intersect each other in case of an overhanging cliff.",
+            "D": "Planimeter is used for measuring ‘area’."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geomatics Engineering",
+          "topic": "Levelling and Contouring"
+        },
+        {
+          "number": 17,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Which of the following is/are correct statement(s)?",
+          "options": {
+            "A": "Back Bearing of a line is equal to Fore Bearing ± 180°.",
+            "B": "If the whole circle bearing of a line is 270°, its reduced bearing is 90° NW.",
+            "C": "The boundary of water of a calm water pond will represent contour line.",
+            "D": "In the case of fixed hair stadia tachometry, the staff intercept will be larger, when the staff is held nearer to the observation point."
+          },
+          "answer": "A,B,C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Geomatics Engineering",
+          "topic": "Surveying"
+        },
+        {
+          "number": 18,
+          "type": "NUMERIC",
+          "text": "Consider the limit:\n\n$$\\lim_{x \\to 1}\\left(\\frac{1}{\\ln x} - \\frac{1}{x-1}\\right)$$\n\nThe limit (correct up to one decimal place) is ______",
+          "answer": "0.5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Limits"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "The volume determined from $\\iiint_V 8\\,xyz\\,dV$ for $V = [2,3] \\times [1,2] \\times [0,1]$ will be (in integer) ______",
+          "answer": "15",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Multiple Integrals"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "The state of stress in a deformable body is shown in the figure. Consider transformation of the stress from the x-y coordinate system to the X-Y coordinate system. The angle $\\theta$, locating the X-axis, is assumed to be positive when measured from the x-axis in counter-clockwise direction.\n\nThe absolute magnitude of the shear stress component $\\sigma_{xy}$ (in MPa, round off to one decimal place) in x-y coordinate system is ______",
+          "image": "q20.png",
+          "answer": "95,97",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Stress Transformation"
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "The equation of deformation is derived to be $y = x^2 - xL$ for a beam shown in the figure.\n\nThe curvature of the beam at the mid-span (in units, in integer) will be ______",
+          "image": "q21.png",
+          "answer": "2",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Bending of Beams"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "A truss EFGH is shown in the figure, in which all the members have the same axial rigidity $R$. In the figure, $P$ is the magnitude of external horizontal forces acting at joints F and G.\n\nIf $R = 500 \\times 10^3$ kN, $P$ = 150 kN and $L$ = 3 m, the magnitude of the horizontal displacement of joint G (in mm, round off to one decimal place) is ______",
+          "image": "q22.png",
+          "answer": "0.9",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Trusses"
+        },
+        {
+          "number": 23,
+          "type": "NUMERIC",
+          "text": "The cohesion ($c$), angle of internal friction ($\\phi$) and unit weight ($\\gamma$) of a soil are 15 kPa, 20° and 17.5 $\\text{kN/m}^3$, respectively. The maximum depth of unsupported excavation in the soil (in m, round off to two decimal places) is ______",
+          "answer": "4.80,5.00",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Earth Pressure"
+        },
+        {
+          "number": 24,
+          "type": "NUMERIC",
+          "text": "Two reservoirs are connected through a homogeneous and isotropic aquifer having hydraulic conductivity ($K$) of 25 m/day and effective porosity ($\\eta$) of 0.3 as shown in the figure (not to scale). Ground water is flowing in the aquifer at the steady state.\n\nIf water in Reservoir 1 is contaminated then the time (in days, round off to one decimal place) taken by the contaminated water to reach to Reservoir 2 will be ______",
+          "image": "q24.png",
+          "answer": "2400",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Groundwater Flow"
+        },
+        {
+          "number": 25,
+          "type": "NUMERIC",
+          "text": "A signalized intersection operates in two phases. The lost time is 3 seconds per phase. The maximum ratios of approach flow to saturation flow for the two phases are 0.37 and 0.40. The optimum cycle length using the Webster’s method (in seconds, round off to one decimal place) is ______",
+          "answer": "60.7,61.1",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Signal Design"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "The solution of the second-order differential equation $\\frac{d^2y}{dx^2} + 2\\frac{dy}{dx} + y = 0$ with boundary conditions $y(0)=1$ and $y(1)=3$ is",
+          "options": {
+            "A": "$e^{-x} + (3e-1)xe^{-x}$",
+            "B": "$e^{-x} - (3e-1)xe^{-x}$",
+            "C": "$e^{-x} + \\left[3e\\sin\\left(\\frac{\\pi x}{2}\\right) - 1\\right]xe^{-x}$",
+            "D": "$e^{-x} - \\left[3e\\sin\\left(\\frac{\\pi x}{2}\\right) - 1\\right]xe^{-x}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of $\\int_0^1 e^x dx$ using the trapezoidal rule with four equal subintervals is",
+          "options": {
+            "A": "1.718",
+            "B": "1.727",
+            "C": "2.192",
+            "D": "2.718"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Integration"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "A 50 mL sample of industrial wastewater is taken into a silica crucible. The empty weight of the crucible is 54.352 g. The crucible with the sample is dried in a hot air oven at 104 °C till a constant weight of 55.129 g. Thereafter, the crucible with the dried sample is fired at 600 °C for 1 h in a muffle furnace, and the weight of the crucible along with residue is determined as 54.783 g. The concentration of total volatile solids is ______.",
+          "options": {
+            "A": "15540 mg/L",
+            "B": "8620 mg/L",
+            "C": "6920 mg/L",
+            "D": "1700 mg/L"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environmental Engineering",
+          "topic": "Solids Analysis"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "A wedge M and a block N are subjected to forces P and Q as shown in the figure. If force P is sufficiently large, then the block N can be raised. The weights of the wedge and the block are negligible compared to the forces P and Q. The coefficient of friction ($\\mu$) along the inclined surface between the wedge and the block is 0.2. All other surfaces are frictionless. The wedge angle is 30°.\n\nThe limiting force P, in terms of Q, required for impending motion of block N to just move it in the upward direction is given as $P = \\alpha Q$. The value of the coefficient ‘$\\alpha$’ (round off to one decimal place) is",
+          "image": "q29.png",
+          "options": {
+            "A": "0.6",
+            "B": "0.5",
+            "C": "2.0",
+            "D": "0.9"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Friction"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "Contractor X is developing his bidding strategy against Contractor Y. The ratio of Y’s bid price to X’s cost for the 30 previous bids in which Contractor X has competed against Contractor Y is given in the Table\n\n$$\\begin{array}{|c|c|}\\hline \\text{Ratio of Y’s bid} & \\text{Number of} \\\\ \\text{price to X’s cost} & \\text{bids} \\\\ \\hline 1.02 & 6 \\\\ \\hline 1.04 & 12 \\\\ \\hline 1.06 & 3 \\\\ \\hline 1.10 & 6 \\\\ \\hline 1.12 & 3 \\\\ \\hline \\end{array}$$\n\nBased on the bidding behaviour of the Contractor Y, the probability of winning against Contractor Y at a mark up of 8% for the next project is",
+          "options": {
+            "A": "0%",
+            "B": "more than 0% but less than 50%",
+            "C": "more than 50% but less than 100%",
+            "D": "100%"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Construction Materials and Management",
+          "topic": "Bidding Strategy"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "Based on drained triaxial shear tests on sands and clays, the representative variations of volumetric strain ($\\Delta V/V$) with the shear strain ($\\gamma$) is shown in the figure.\n\nChoose the CORRECT option regarding the representative behaviour exhibited by Curve $P$ and Curve $Q$.",
+          "image": "q31.png",
+          "options": {
+            "A": "Curve P represents dense sand and overconsolidated clay, while Curve Q represents loose sand and normally consolidated clay",
+            "B": "Curve P represents dense sand and normally consolidated clay, while Curve Q represents loose sand and overconsolidated clay",
+            "C": "Curve P represents loose sand and overconsolidated clay, while Curve Q represents dense sand and normally consolidated clay",
+            "D": "Curve P represents loose sand and normally consolidated clay, while Curve Q represents dense sand and overconsolidated clay"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Shear Strength"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "A fluid flowing steadily in a circular pipe of radius $R$ has a velocity that is everywhere parallel to the axis (centerline) of the pipe. The velocity distribution along the radial direction is $V_r = U\\left(1 - \\frac{r^2}{R^2}\\right)$, where $r$ is the radial distance as measured from the pipe axis and $U$ is the maximum velocity at $r = 0$. The average velocity of the fluid in the pipe is",
+          "options": {
+            "A": "$\\frac{U}{2}$",
+            "B": "$\\frac{U}{3}$",
+            "C": "$\\frac{U}{4}$",
+            "D": "$\\left(\\frac{5}{6}\\right)U$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Water Resources Engineering",
+          "topic": "Pipe Flow"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "A water sample is analyzed for coliform organisms by the multiple-tube fermentation method. The results of confirmed test are as follows:\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Sample size} & \\text{Number of} & \\text{Number of} \\\\ \\text{(mL)} & \\text{positive results} & \\text{negative results} \\\\  & \\text{out of 5 tubes} & \\text{out of 5 tubes} \\\\ \\hline 0.01 & 5 & 0 \\\\ \\hline 0.001 & 3 & 2 \\\\ \\hline 0.0001 & 1 & 4 \\\\ \\hline \\end{array}$$\n\nThe most probable number (MPN) of coliform organisms for the above results is to be obtained using the following MPN Index.\n\nMPN Index for Various Combinations of Positive Results when Five Tubes used per Dilution of 10.0 mL, 1.0 mL and 0.1 mL\n\n$$\\begin{array}{|c|c|}\\hline \\text{Combination of positive} & \\text{MPN Index per} \\\\ \\text{tubes} & \\text{100 mL} \\\\ \\hline \\text{0 – 2 – 4} & 11 \\\\ \\hline \\text{1 – 3 – 5} & 19 \\\\ \\hline \\text{4 – 2 – 0} & 22 \\\\ \\hline \\text{5 – 3 – 1} & 110 \\\\ \\hline \\end{array}$$\n\nThe MPN of coliform organisms per 100 mL is",
+          "options": {
+            "A": "1100000",
+            "B": "110000",
+            "C": "1100",
+            "D": "110"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environmental Engineering",
+          "topic": "Bacteriological Analysis"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "Ammonia nitrogen is present in a given wastewater sample as the ammonium ion ($\\text{NH}_4^+$) and ammonia ($\\text{NH}_3$). If pH is the only deciding factor for the proportion of these two constituents, which of the following is a correct statement?",
+          "options": {
+            "A": "At pH above 9.25, only $\\text{NH}_4^+$ will be present.",
+            "B": "At pH below 9.25, $\\text{NH}_3$ will be predominant.",
+            "C": "At pH 7.0, $\\text{NH}_4^+$ and $\\text{NH}_3$ will be found in equal measures.",
+            "D": "At pH 7.0, $\\text{NH}_4^+$ will be predominant."
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environmental Engineering",
+          "topic": "Water Chemistry"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "On a road, the speed – density relationship of a traffic stream is given by $u = 70 - 0.7k$ (where speed, $u$, is in km/h and density, $k$, is in veh/km). At the capacity condition, the average time headway will be",
+          "options": {
+            "A": "0.5 s",
+            "B": "1.0 s",
+            "C": "1.6 s",
+            "D": "2.1 s"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Flow"
+        },
+        {
+          "number": 36,
+          "type": "NUMERIC",
+          "text": "The values of abscissa ($x$) and ordinate ($y$) of a curve are as follows:\n\n$$\\begin{array}{|c|c|}\\hline X & y \\\\ \\hline 2.0 & 5.00 \\\\ \\hline 2.5 & 7.25 \\\\ \\hline 3.0 & 10.00 \\\\ \\hline 3.5 & 13.25 \\\\ \\hline 4.0 & 17.00 \\\\ \\hline \\end{array}$$\n\nBy Simpson’s $1/3^{\\text{rd}}$ rule, the area under the curve (round off to two decimal places) is ______",
+          "answer": "20.00,21.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Integration"
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "Vehicular arrival at an isolated intersection follows the Poisson distribution. The mean vehicular arrival rate is 2 vehicle per minute. The probability (round off to two decimal places) that at least 2 vehicles will arrive in any given 1-minute interval is ______",
+          "answer": "0.58,0.60",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability Distributions"
+        },
+        {
+          "number": 38,
+          "type": "NUMERIC",
+          "text": "Refer the truss as shown in the figure (not to scale).\n\nIf load, $F = 10\\sqrt{3}$ kN, moment of inertia, $I = 8.33 \\times 10^6$ $\\text{mm}^4$, area of cross-section, $A = 10^4$ $\\text{mm}^2$, and length, $L$ = 2 m for all the members of the truss, the compressive stress (in $\\text{kN/m}^2$, in integer) carried by the member Q-R is ______",
+          "image": "q38.png",
+          "answer": "490,510",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Trusses"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "A prismatic cantilever prestressed concrete beam of span length, $L$ = 1.5 m has one straight tendon placed in the cross-section as shown in the following figure (not to scale). The total prestressing force of 50 kN in the tendon is applied at $d_c$ = 50 mm from the top in the cross-section of width, $b$ = 200 mm and depth, $d$ = 300 mm.\n\nIf the concentrated load, $P$ = 5 kN, the resultant stress (in MPa, in integer) experienced at point ‘Q’ will be ______",
+          "image": "q39.png",
+          "answer": "0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Prestressed Concrete"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "A column is subjected to a total load ($P$) of 60 kN supported through a bracket connection, as shown in the figure (not to scale).\n\nThe resultant force in bolt R (in kN, round off to one decimal place) is ______",
+          "image": "q40.png",
+          "answer": "27.0,29.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Bolted Connections"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "Employ stiffness matrix approach for the simply supported beam as shown in the figure to calculate unknown displacements/rotations. Take length, $L$ = 8 m; modulus of elasticity, $E = 3 \\times 10^4$ $\\text{N/mm}^2$; moment of inertia, $I = 225 \\times 10^6$ $\\text{mm}^4$.\n\nThe mid-span deflection of the beam (in mm, round off to integer) under $P$ = 100 kN in downward direction will be ______",
+          "image": "q41.png",
+          "answer": "100,130",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Matrix Methods"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "A square plate O-P-Q-R of a linear elastic material with sides 1.0 m is loaded in a state of plane stress. Under a given stress condition, the plate deforms to a new configuration O-P′-Q′-R′ as shown in the figure (not to scale). Under the given deformation, the edges of the plate remain straight.\n\nThe horizontal displacement of the point (0.5 m, 0.5 m) in the plate O-P-Q-R (in mm, round off to one decimal place) is ______",
+          "image": "q42.png",
+          "answer": "2.4,2.6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Strain and Displacement"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "A small project has 12 activities – N, P, Q, R, S, T, U, V, W, X, Y, and Z. The relationship among these activities and the duration of these activities are given in the Table.\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Activity} & \\text{Duration} & \\text{Depends} \\\\  & \\text{(in weeks)} & \\text{upon} \\\\ \\hline \\text{N} & 2 & \\text{-} \\\\ \\hline \\text{P} & 5 & \\text{N} \\\\ \\hline \\text{Q} & 3 & \\text{N} \\\\ \\hline \\text{R} & 4 & \\text{P} \\\\ \\hline \\text{S} & 5 & \\text{Q} \\\\ \\hline \\text{T} & 8 & \\text{R} \\\\ \\hline \\text{U} & 7 & \\text{R, S} \\\\ \\hline \\text{V} & 2 & \\text{U} \\\\ \\hline \\text{W} & 3 & \\text{U} \\\\ \\hline \\text{X} & 5 & \\text{T, V} \\\\ \\hline \\text{Y} & 1 & \\text{W} \\\\ \\hline \\text{Z} & 3 & \\text{X, Y} \\\\ \\hline \\end{array}$$\n\nThe total float of the activity “V” (in weeks, in integer) is ______",
+          "answer": "0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Construction Materials and Management",
+          "topic": "Project Scheduling"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "The soil profile at a construction site is shown in the figure (not to scale). Ground water table (GWT) is at 5 m below the ground level at present. An old well data shows that the ground water table was as low as 10 m below the ground level in the past. Take unit weight of water, $\\gamma_w$ = 9.81 $\\text{kN/m}^3$.\n\nThe overconsolidation ratio (OCR) (round off to two decimal places) at the mid-point of the clay layer is ______",
+          "image": "q44.png",
+          "answer": "1.18,1.26",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Consolidation"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "A retaining wall of height 10 m with clay backfill is shown in the figure (not to scale). Weight of the retaining wall is 5000 kN per m acting at 3.3 m from the toe of the retaining wall. The interface friction angle between base of the retaining wall and the base soil is 20°. The depth of clay in front of the retaining wall is 2.0 m. The properties of the clay backfill and the clay placed in front of the retaining wall are the same. Assume that the tension crack is filled with water. Use Rankine’s earth pressure theory. Take unit weight of water, $\\gamma_w$ = 9.81 $\\text{kN/m}^3$.\n\nThe factor of safety (round off to two decimal places) against sliding failure of the retaining wall after ignoring the passive earth pressure will be ______",
+          "image": "q45.png",
+          "answer": "4.20,4.35",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Retaining Walls"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "A combined trapezoidal footing of length $L$ supports two identical square columns ($P_1$ and $P_2$) of size 0.5 m × 0.5 m, as shown in the figure. The columns $P_1$ and $P_2$ carry loads of 2000 kN and 1500 kN, respectively.\n\nIf the stress beneath the footing is uniform, the length of the combined footing $L$ (in m, round off to two decimal places) is ______",
+          "image": "q46.png",
+          "answer": "5.70,5.90",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Combined Footing"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "An unsupported slope of height 15 m is shown in the figure (not to scale), in which the slope face makes an angle 50° with the horizontal. The slope material comprises purely cohesive soil having undrained cohesion 75 kPa. A trial slip circle KLM, with a radius 25 m, passes through the crest and toe of the slope and it subtends an angle 60° at its center O. The weight of the active soil mass ($W$, bounded by KLMN) is 2500 kN/m, which is acting at a horizontal distance of 10 m from the toe of the slope. Consider the water table to be present at a very large depth from the ground surface.\n\nConsidering the trial slip circle KLM, the factor of safety against the failure of slope under undrained condition (round off to two decimal places) is ______",
+          "image": "q47.png",
+          "answer": "1.94,1.98",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Slope Stability"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "An unlined canal under regime conditions along with a silt factor of 1 has a width of flow 71.25 m. Assuming the unlined canal as a wide channel, the corresponding average depth of flow (in m, round off to two decimal places) in the canal will be ______",
+          "answer": "2.80,2.95",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Canal Design"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "A cylinder (2.0 m diameter, 3.0 m long and 25 kN weight) is acted upon by water on one side and oil (specific gravity = 0.8) on other side as shown in the figure.\n\nThe absolute ratio of the net magnitude of vertical forces to the net magnitude of horizontal forces (round off to two decimal places) is ______",
+          "image": "q49.png",
+          "answer": "0.35,0.40",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Hydrostatics"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "A tube-well of 20 cm diameter fully penetrates a horizontal, homogeneous and isotropic confined aquifer of infinite horizontal extent. The aquifer is of 30 m uniform thickness. A steady pumping at the rate of 40 litres/s from the well for a long time results in a steady drawdown of 4 m at the well face. The subsurface flow to the well due to pumping is steady, horizontal and Darcian and the radius of influence of the well is 245 m. The hydraulic conductivity of the aquifer (in m/day, round off to integer) is ______",
+          "answer": "34,38",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Well Hydraulics"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "A baghouse filter has to treat 12 $\\text{m}^3\\text{/s}$ of waste gas continuously. The baghouse is to be divided into 5 sections of equal cloth area such that one section can be shut down for cleaning and/or repairing, while the other 4 sections continue to operate. An air-to-cloth ratio of 6.0 $\\text{m}^3\\text{/min-m}^2$ cloth will provide sufficient treatment to the gas. The individual bags are of 32 cm in diameter and 5 m in length. The total number of bags (in integer) required in the baghouse is ______",
+          "answer": "30",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Air Pollution Control"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "A secondary clarifier handles a total flow of 9600 $\\text{m}^3\\text{/d}$ from the aeration tank of a conventional activated-sludge treatment system. The concentration of solids in the flow from the aeration tank is 3000 mg/L. The clarifier is required to thicken the solids to 12000 mg/L, and hence it is to be designed for a solid flux of 3.2 $\\frac{\\text{kg}}{\\text{m}^2\\text{.h}}$. The surface area of the designed clarifier for thickening (in $\\text{m}^2$, in integer) is ______",
+          "answer": "375",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Secondary Clarifier"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "Spot speeds of vehicles observed at a point on a highway are 40, 55, 60, 65 and 80 km/h. The space-mean speed (in km/h, round off to two decimal places) of the observed vehicles is ______",
+          "answer": "55.50,58.50",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Flow"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "The longitudinal section of a runway provides the following data:\n\n$$\\begin{array}{|c|c|}\\hline \\text{End-to-end runway (m)} & \\text{Gradient (\\%)} \\\\ \\hline \\text{0 to 300} & +1.2 \\\\ \\hline \\text{300 to 600} & -0.7 \\\\ \\hline \\text{600 to 1100} & +0.6 \\\\ \\hline \\text{1100 to 1400} & -0.8 \\\\ \\hline \\text{1400 to 1700} & -1.0 \\\\ \\hline \\end{array}$$\n\nThe effective gradient of the runway (in %, round off to two decimal places) is ______",
+          "answer": "0.30,0.34",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Airport Engineering"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "Traversing is carried out for a closed traverse PQRS. The internal angles at vertices P, Q, R and S are measured as 92°, 68°, 123°, and 77°, respectively. If fore bearing of line PQ is 27°, fore bearing of line RS (in degrees, in integer) is ______",
+          "answer": "196",
+          "alsoAccepted": [
+            "218"
+          ],
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geomatics Engineering",
+          "topic": "Traversing",
+          "note": "Official key: 196 to 196 OR 218 to 218."
+        }
+      ]
+    }
+  ]
+}

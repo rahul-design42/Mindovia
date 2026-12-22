@@ -20,6 +20,8 @@ export interface IQuestion extends Document {
   options?: Record<string, string>;
   /** Letters, "A,C", or for NUMERIC one number or the two ends of a range (see marking.ts). */
   correctAnswer?: string;
+  /** Further answers that are right too, each written like `correctAnswer`. Only in exams made from a past paper. */
+  alsoAccepted?: string[];
   /** Pictures, private files at Cloudinary. An option can be a picture, a text or both. */
   image?: StoredPicture;
   optionImages?: Record<string, StoredPicture>;
@@ -64,6 +66,7 @@ const QuestionSchema: Schema = new Schema({
   questionText: { type: String, default: '' },
   options: { type: Schema.Types.Mixed },
   correctAnswer: { type: String },
+  alsoAccepted: { type: [String], default: undefined },
   image: { type: Schema.Types.Mixed },
   optionImages: { type: Schema.Types.Mixed },
   files: { type: [String], default: undefined, index: true },

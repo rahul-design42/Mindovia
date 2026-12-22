@@ -1,0 +1,966 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ee-2020",
+  "exam": "GATE",
+  "branch": "EE",
+  "year": 2020,
+  "set": null,
+  "title": "GATE 2020 Electrical Engineering",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2026.iitg.ac.in",
+    "file": "EE2020.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "This book, including all its chapters, ______ interesting. The students as well as the instructor ______ in agreement about it.",
+          "options": {
+            "A": "is, was",
+            "B": "are, are",
+            "C": "is, are",
+            "D": "were, was"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Subject-Verb Agreement"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "People were prohibited ______ their vehicles near the entrance of the main administrative building.",
+          "options": {
+            "A": "to park",
+            "B": "from parking",
+            "C": "parking",
+            "D": "to have parked"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Grammar"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Select the word that fits the analogy:\n\nDo : Undo :: Trust : ______",
+          "options": {
+            "A": "Entrust",
+            "B": "Intrust",
+            "C": "Distrust",
+            "D": "Untrust"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Analogies"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Stock markets ______ at the news of the coup.",
+          "options": {
+            "A": "poised",
+            "B": "plunged",
+            "C": "plugged",
+            "D": "probed"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "If $P, Q, R, S$ are four individuals, how many teams of size exceeding one can be formed, with $Q$ as a member?",
+          "options": {
+            "A": "5",
+            "B": "6",
+            "C": "7",
+            "D": "8"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Combinations"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Non-performing Assets (NPAs) of a bank in India is defined as an asset, which remains unpaid by a borrower for a certain period of time in terms of interest, principal, or both. Reserve Bank of India (RBI) has changed the definition of NPA thrice during 1993-2004, in terms of the holding period of loans. The holding period was reduced by one quarter each time. In 1993, the holding period was four quarters (360 days).\n\nBased on the above paragraph, the holding period of loans in 2004 after the third revision was ______ days.",
+          "options": {
+            "A": "45",
+            "B": "90",
+            "C": "135",
+            "D": "180"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Select the next element of the series: Z, WV, RQP, ______",
+          "options": {
+            "A": "LKJI",
+            "B": "JIHG",
+            "C": "KJIH",
+            "D": "NMLK"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Letter Series"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "In four-digit integer numbers from 1001 to 9999, the digit group “37” (in the same sequence) appears ______ times.",
+          "options": {
+            "A": "270",
+            "B": "279",
+            "C": "280",
+            "D": "299"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Counting"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Given a semicircle with $O$ as the centre, as shown in the figure, the ratio $\\frac{\\overline{AC} + \\overline{CB}}{\\overline{AB}}$ is ______, where $\\overline{AC}$, $\\overline{CB}$ and $\\overline{AB}$ are chords.",
+          "image": "ga-q9.png",
+          "options": {
+            "A": "$\\sqrt{2}$",
+            "B": "$\\sqrt{3}$",
+            "C": "2",
+            "D": "3"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Geometry"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "The revenue and expenditure of four different companies P, Q, R and S in 2015 are shown in the figure. If the revenue of company Q in 2015 was 20% more than that in 2014, and company Q had earned a profit of 10% on expenditure in 2014, then its expenditure (in million rupees) in 2014 was ______.",
+          "image": "ga-q10.png",
+          "options": {
+            "A": "32.7",
+            "B": "33.7",
+            "C": "34.1",
+            "D": "35.1"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Data Interpretation"
+        }
+      ]
+    },
+    {
+      "title": "Electrical Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "$ax^3 + bx^2 + cx + d$ is a polynomial on real $x$ over real coefficients $a, b, c, d$ wherein $a \\neq 0$. Which of the following statements is true?",
+          "options": {
+            "A": "$d$ can be chosen to ensure that $x = 0$ is a root for any given set $a, b, c$.",
+            "B": "No choice of coefficients can make all roots identical.",
+            "C": "$a, b, c, d$ can be chosen to ensure that all roots are complex.",
+            "D": "$c$ alone cannot ensure that all roots are real."
+          },
+          "answer": "A",
+          "alsoAccepted": [
+            "D"
+          ],
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Polynomials",
+          "note": "The official key is \"A OR D\"."
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following is true for all possible non-zero choices of integers $m, n;\\ m \\neq n$, or all possible non-zero choices of real numbers $p, q;\\ p \\neq q$, as applicable?",
+          "options": {
+            "A": "$\\frac{1}{\\pi} \\int_0^{\\pi} \\sin m\\theta \\sin n\\theta\\, d\\theta = 0$",
+            "B": "$\\frac{1}{2\\pi} \\int_{-\\pi/2}^{\\pi/2} \\sin p\\theta \\sin q\\theta\\, d\\theta = 0$",
+            "C": "$\\frac{1}{2\\pi} \\int_{-\\pi}^{\\pi} \\sin p\\theta \\cos q\\theta\\, d\\theta = 0$",
+            "D": "$\\lim_{\\alpha \\to \\infty} \\frac{1}{2\\alpha} \\int_{-\\alpha}^{\\alpha} \\sin p\\theta \\sin q\\theta\\, d\\theta = 0$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Definite Integrals"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following statements is true about the two sided Laplace transform?",
+          "options": {
+            "A": "It exists for every signal that may or may not have a Fourier transform.",
+            "B": "It has no poles for any bounded signal that is non-zero only inside a finite time interval.",
+            "C": "The number of finite poles and finite zeroes must be equal.",
+            "D": "If a signal can be expressed as a weighted sum of shifted one sided exponentials, then its Laplace Transform will have no poles."
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Signals and Systems",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a signal $x[n] = \\left(\\frac{1}{2}\\right)^n 1[n]$, where $1[n] = 0$ if $n < 0$, and $1[n] = 1$ if $n \\geq 0$. The z-transform of $x[n-k]$, $k > 0$ is $\\frac{z^{-k}}{1 - \\frac{1}{2}z^{-1}}$ with region of convergence being",
+          "options": {
+            "A": "$|z| < 2$",
+            "B": "$|z| > 2$",
+            "C": "$|z| < 1/2$",
+            "D": "$|z| > 1/2$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Signals and Systems",
+          "topic": "Z-Transform"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of the following complex integral, with $C$ representing the unit circle centered at origin in the counterclockwise sense, is:\n\n$$\\int_C \\frac{z^2+1}{z^2-2z}\\, dz$$",
+          "options": {
+            "A": "$8\\pi i$",
+            "B": "$-8\\pi i$",
+            "C": "$-\\pi i$",
+            "D": "$\\pi i$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Integration"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "$x_R$ and $x_A$ are, respectively, the rms and average values of $x(t) = x(t-T)$, and similarly, $y_R$ and $y_A$ are, respectively, the rms and average values of $y(t) = kx(t)$. $k, T$ are independent of $t$. Which of the following is true?",
+          "options": {
+            "A": "$y_A = kx_A;\\ y_R = kx_R$",
+            "B": "$y_A = kx_A;\\ y_R \\neq kx_R$",
+            "C": "$y_A \\neq kx_A;\\ y_R = kx_R$",
+            "D": "$y_A \\neq kx_A;\\ y_R \\neq kx_R$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Signals and Systems",
+          "topic": "Signal Properties"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "A three-phase cylindrical rotor synchronous generator has a synchronous reactance $X_s$ and a negligible armature resistance. The magnitude of per phase terminal voltage is $V_A$ and the magnitude of per phase induced emf is $E_A$. Considering the following two statements, P and Q,\n\nP: For any three-phase balanced leading load connected across the terminals of this synchronous generator, $V_A$ is always more than $E_A$\nQ: For any three-phase balanced lagging load connected across the terminals of this synchronous generator, $V_A$ is always less than $E_A$\n\nwhich of the following options is correct?",
+          "options": {
+            "A": "P is false and Q is true.",
+            "B": "P is true and Q is false.",
+            "C": "P is false and Q is false.",
+            "D": "P is true and Q is true."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical Machines",
+          "topic": "Synchronous Machines"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "A lossless transmission line with 0.2 pu reactance per phase uniformly distributed along the length of the line, connecting a generator bus to a load bus, is protected up to 80 % of its length by a distance relay placed at the generator bus. The generator terminal voltage is 1 pu. There is no generation at the load bus. The threshold pu current for operation of the distance relay for a solid three phase-to-ground fault on the transmission line is closest to:",
+          "options": {
+            "A": "1.00",
+            "B": "3.61",
+            "C": "5.00",
+            "D": "6.25"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Systems",
+          "topic": "Protection"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Out of the following options, the most relevant information needed to specify the real power (P) at the PV buses in a load flow analysis is",
+          "options": {
+            "A": "solution of economic load dispatch",
+            "B": "rated power output of the generator",
+            "C": "rated voltage of the generator",
+            "D": "base power of the generator"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Systems",
+          "topic": "Load Flow Analysis"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a linear time-invariant system whose input $r(t)$ and output $y(t)$ are related by the following differential equation:\n\n$$\\frac{d^2 y(t)}{dt^2} + 4y(t) = 6r(t)$$\n\nThe poles of this system are at",
+          "options": {
+            "A": "$+2j, -2j$",
+            "B": "$+2, -2$",
+            "C": "$+4, -4$",
+            "D": "$+4j, -4j$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Poles and Zeros"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "A single-phase, full-bridge diode rectifier fed from a 230 V, 50 Hz sinusoidal source supplies a series combination of finite resistance, R, and a very large inductance, L. The two most dominant frequency components in the source current are:",
+          "options": {
+            "A": "50 Hz, 0 Hz",
+            "B": "50 Hz, 100 Hz",
+            "C": "50 Hz, 150 Hz",
+            "D": "150 Hz, 250 Hz"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Electronics",
+          "topic": "Rectifiers"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "Thyristor $T_1$ is triggered at an angle $\\alpha$ (in degree), and $T_2$ at angle $180° + \\alpha$, in each cycle of the sinusoidal input voltage. Assume both thyristors to be ideal. To control the load power over the range 0 to 2 kW, the minimum range of variation in $\\alpha$ is:",
+          "image": "q12.png",
+          "options": {
+            "A": "0° to 60°",
+            "B": "0° to 120°",
+            "C": "60° to 120°",
+            "D": "60° to 180°"
+          },
+          "answer": null,
+          "cancelled": true,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Electronics",
+          "topic": "AC Voltage Controllers"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the options is an equivalent representation of the signal flow graph shown here?",
+          "image": "q13.png",
+          "optionImages": {
+            "A": "q13-a.png",
+            "B": "q13-b.png",
+            "C": "q13-c.png",
+            "D": "q13-d.png"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Signal Flow Graph"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "A common-source amplifier with a drain resistance, $R_D = 4.7\\ k\\Omega$, is powered using a 10 V power supply. Assuming that the transconductance, $g_m$, is $520\\ \\mu\\text{A/V}$, the voltage gain of the amplifier is closest to:",
+          "options": {
+            "A": "$-2.44$",
+            "B": "$-1.22$",
+            "C": "1.22",
+            "D": "2.44"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "MOSFET Amplifiers"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "A sequence detector is designed to detect precisely 3 digital inputs, with overlapping sequences detectable. For the sequence (1,0,1) and input data (1,1,0,1,0,0,1,1,0,1,0,1,1,0), what is the output of this detector?",
+          "options": {
+            "A": "1,1,0,0,0,0,1,1,0,1,0,0",
+            "B": "0,1,0,0,0,0,0,1,0,1,0,0",
+            "C": "0,1,0,0,0,0,0,1,0,1,1,0",
+            "D": "0,1,0,0,0,0,0,0,1,0,0,0"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Sequential Circuits"
+        },
+        {
+          "number": 16,
+          "type": "NUMERIC",
+          "text": "Consider the initial value problem below. The value of y at $x = \\ln 2$, (rounded off to 3 decimal places) is ______.\n\n$$\\frac{dy}{dx} = 2x - y, \\quad y(0) = 1$$",
+          "answer": "0.8774,0.8952",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 17,
+          "type": "NUMERIC",
+          "text": "A three-phase, 50 Hz, 4-pole induction motor runs at no-load with a slip of 1 %. With full load, the slip increases to 5 %. The % speed regulation of the motor (rounded off to 2 decimal places) is ______.",
+          "answer": "4.10,4.40",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Induction Motors"
+        },
+        {
+          "number": 18,
+          "type": "NUMERIC",
+          "text": "Currents through ammeters A2 and A3 in the figure are $1\\angle 10°$ and $1\\angle 70°$, respectively. The reading of the ammeter A1 (rounded off to 3 decimal places) is ______ A.",
+          "image": "q18.png",
+          "answer": "1.700,1.750",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "AC Circuits"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "The Thevenin equivalent voltage, $V_{TH}$, in V (rounded off to 2 decimal places) of the network shown below, is ______",
+          "image": "q19.png",
+          "answer": "13.80,14.20",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Thevenin Theorem"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "A double pulse measurement for an inductively loaded circuit controlled by the IGBT switch is carried out to evaluate the reverse recovery characteristics of the diode, D, represented approximately as a piecewise linear plot of current vs time at diode turn-off. $L_{par}$ is a parasitic inductance due to the wiring of the circuit, and is in series with the diode. The point on the plot (indicate your choice by entering 1, 2, 3 or 4) at which the IGBT experiences the highest current stress is ______.",
+          "image": "q20.png",
+          "answer": "3",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Power Semiconductor Devices"
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "A single-phase, 4 kVA, 200 V/100 V, 50 Hz transformer with laminated CRGO steel core has rated no-load loss of 450 W. When the high-voltage winding is excited with 160 V, 40 Hz sinusoidal ac supply, the no-load losses are found to be 320 W. When the high-voltage winding of the same transformer is supplied from a 100 V, 25 Hz sinusoidal ac source, the no-load losses will be ______ W (rounded off to 2 decimal places).",
+          "answer": "162.41,162.59",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Transformers"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "A single-phase inverter is fed from a 100 V dc source and is controlled using a quasi-square wave modulation scheme to produce an output waveform, $v(t)$, as shown. The angle $\\sigma$ is adjusted to entirely eliminate the $3^{\\text{rd}}$ harmonic component from the output voltage. Under this condition, for $v(t)$, the magnitude of the $5^{\\text{th}}$ harmonic component as a percentage of the magnitude of the fundamental component is ______ (rounded off to 2 decimal places).",
+          "image": "q22.png",
+          "answer": "19.90,20.20",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Inverters"
+        },
+        {
+          "number": 23,
+          "type": "NUMERIC",
+          "text": "A single 50 Hz synchronous generator on droop control was delivering 100 MW power to a system. Due to increase in load, generator power had to be increased by 10 MW, as a result of which, system frequency dropped to 49.75 Hz. Further increase in load in the system resulted in a frequency of 49.25 Hz. At this condition, the power in MW supplied by the generator is ______ (rounded off to 2 decimal places).",
+          "answer": "123.00,135.00",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Load Frequency Control"
+        },
+        {
+          "number": 24,
+          "type": "NUMERIC",
+          "text": "Consider a negative unity feedback system with forward path transfer function $G(s) = \\frac{K}{(s+a)(s-b)(s+c)}$, where $K, a, b, c$ are positive real numbers. For a Nyquist path enclosing the entire imaginary axis and right half of the $s$-plane in the clockwise direction, the Nyquist plot of $(1 + G(s))$, encircles the origin of $(1 + G(s))$-plane once in the clockwise direction and never passes through this origin for a certain value of $K$. Then, the number of poles of $\\frac{G(s)}{1+G(s)}$ lying in the open right half of the $s$-plane is ______.",
+          "answer": "2",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Nyquist Criterion"
+        },
+        {
+          "number": 25,
+          "type": "NUMERIC",
+          "text": "The cross-section of a metal-oxide-semiconductor structure is shown schematically. Starting from an uncharged condition, a bias of +3 V is applied to the gate contact with respect to the body contact. The charge inside the silicon dioxide layer is then measured to be $+Q$. The total charge contained within the dashed box shown, upon application of bias, expressed as a multiple of $Q$ (absolute value in Coulombs, rounded off to the nearest integer) is ______.",
+          "image": "q25.png",
+          "answer": "0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Analog and Digital Electronics",
+          "topic": "MOS Structure"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "For real numbers, $x$ and $y$, with $y = 3x^2 + 3x + 1$, the maximum and minimum value of $y$ for $x \\in [-2, 0]$ are respectively, ______.",
+          "options": {
+            "A": "7 and 1/4.",
+            "B": "7 and 1.",
+            "C": "$-2$ and $-1/2$.",
+            "D": "1 and 1/4."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "The vector function expressed by\n\n$$\\mathbf{F} = \\mathbf{a}_x (5y - k_1 z) + \\mathbf{a}_y (3z + k_2 x) + \\mathbf{a}_z (k_3 y - 4x)$$\n\nrepresents a conservative field, where $\\mathbf{a}_x, \\mathbf{a}_y, \\mathbf{a}_z$ are unit vectors along x, y and z directions, respectively. The values of constants $k_1, k_2, k_3$ are given by:",
+          "options": {
+            "A": "$k_1 = 3, k_2 = 3, k_3 = 7$",
+            "B": "$k_1 = 3, k_2 = 8, k_3 = 5$",
+            "C": "$k_1 = 4, k_2 = 5, k_3 = 3$",
+            "D": "$k_1 = 0, k_2 = 0, k_3 = 0$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "A 250 V dc shunt motor has an armature resistance of 0.2 Ω and a field resistance of 100 Ω. When the motor is operated on no-load at rated voltage, it draws an armature current of 5 A and runs at 1200 rpm. When a load is coupled to the motor, it draws total line current of 50 A at rated voltage, with a 5 % reduction in the air-gap flux due to armature reaction. Voltage drop across the brushes can be taken as 1 V per brush under all operating conditions. The speed of the motor, in rpm, under this loaded condition, is closest to:",
+          "options": {
+            "A": "1200",
+            "B": "1000",
+            "C": "1220",
+            "D": "900"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical Machines",
+          "topic": "DC Machines"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "Two buses, $i$ and $j$, are connected with a transmission line of admittance $Y$, at the two ends of which there are ideal transformers with turns ratios as shown. Bus admittance matrix for the system is:",
+          "image": "q29.png",
+          "options": {
+            "A": "$\\begin{bmatrix} -t_i t_j Y & t_j^2 Y \\\\ t_i^2 Y & -t_i t_j Y \\end{bmatrix}$",
+            "B": "$\\begin{bmatrix} t_i t_j Y & -t_j^2 Y \\\\ -t_i^2 Y & t_i t_j Y \\end{bmatrix}$",
+            "C": "$\\begin{bmatrix} t_i^2 Y & -t_i t_j Y \\\\ -t_i t_j Y & t_j^2 Y \\end{bmatrix}$",
+            "D": "$\\begin{bmatrix} t_i t_j Y & -(t_i - t_j)^2 Y \\\\ -(t_i - t_j)^2 Y & t_i t_j Y \\end{bmatrix}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Systems",
+          "topic": "Bus Admittance Matrix"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the diode circuit shown below. The diode, D, obeys the current-voltage characteristic $I_D = I_S \\left( \\exp\\left( \\frac{V_D}{nV_T} \\right) - 1 \\right)$, where $n > 1$, $V_T > 0$, $V_D$ is the voltage across the diode and $I_D$ is the current through it. The circuit is biased so that voltage, $V > 0$ and current, $I < 0$. If you had to design this circuit to transfer maximum power from the current source ($I_1$) to a resistive load (not shown) at the output, what values of $R_1$ and $R_2$ would you choose?",
+          "image": "q30.png",
+          "options": {
+            "A": "Large $R_1$ and large $R_2$.",
+            "B": "Small $R_1$ and small $R_2$.",
+            "C": "Large $R_1$ and small $R_2$.",
+            "D": "Small $R_1$ and large $R_2$."
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Diode Circuits"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "A non-ideal diode is biased with a voltage of $-0.03$ V, and a diode current of $I_1$ is measured. The thermal voltage is 26 mV and the ideality factor for the diode is 15/13. The voltage, in V, at which the measured current increases to $1.5I_1$ is closest to:",
+          "options": {
+            "A": "$-0.02$",
+            "B": "$-0.09$",
+            "C": "$-1.50$",
+            "D": "$-4.50$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Diode Characteristics"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "A benchtop dc power supply acts as an ideal 4 A current source as long as its terminal voltage is below 10 V. Beyond this point, it begins to behave as an ideal 10 V voltage source for all load currents going down to 0 A. When connected to an ideal rheostat, find the load resistance value at which maximum power is transferred, and the corresponding load voltage and current.",
+          "options": {
+            "A": "Short, ∞ A, 10 V",
+            "B": "Open, 4 A, 0 V",
+            "C": "2.5 Ω, 4 A, 10 V",
+            "D": "2.5 Ω, 4 A, 5 V"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electric Circuits",
+          "topic": "Maximum Power Transfer"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "The static electric field inside a dielectric medium with relative permittivity, $\\varepsilon_r = 2.25$, expressed in cylindrical coordinate system is given by the following expression\n\n$$\\mathbf{E} = \\mathbf{a}_r\\, 2r + \\mathbf{a}_\\varphi \\left( \\frac{3}{r} \\right) + \\mathbf{a}_z\\, 6$$\n\nwhere $\\mathbf{a}_r, \\mathbf{a}_\\varphi, \\mathbf{a}_z$ are unit vectors along r, $\\varphi$ and z directions, respectively. If the above expression represents a valid electrostatic field inside the medium, then the volume charge density associated with this field in terms of free space permittivity, $\\varepsilon_0$, in SI units is given by:",
+          "options": {
+            "A": "$3\\varepsilon_0$",
+            "B": "$4\\varepsilon_0$",
+            "C": "$5\\varepsilon_0$",
+            "D": "$9\\varepsilon_0$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetic Fields",
+          "topic": "Electrostatics"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a permanent magnet dc (PMDC) motor which is initially at rest. At $t = 0$, a dc voltage of 5 V is applied to the motor. Its speed monotonically increases from 0 rad/s to 6.32 rad/s in 0.5 s and finally settles to 10 rad/s. Assuming that the armature inductance of the motor is negligible, the transfer function for the motor is",
+          "options": {
+            "A": "$\\frac{10}{0.5s+1}$",
+            "B": "$\\frac{2}{0.5s+1}$",
+            "C": "$\\frac{2}{s+0.5}$",
+            "D": "$\\frac{10}{s+0.5}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Transfer Function"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following options is correct for the system shown below?",
+          "image": "q35.png",
+          "options": {
+            "A": "$4^{th}$ order and stable",
+            "B": "$3^{rd}$ order and stable",
+            "C": "$4^{th}$ order and unstable",
+            "D": "$3^{rd}$ order and unstable"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Stability"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a negative unity feedback system with the forward path transfer function $\\frac{s^2+s+1}{s^3+2s^2+2s+K}$, where $K$ is a positive real number. The value of $K$ for which the system will have some of its poles on the imaginary axis is ______.",
+          "options": {
+            "A": "9",
+            "B": "8",
+            "C": "7",
+            "D": "6"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Routh-Hurwitz Criterion"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "Suppose for input $x(t)$ a linear time-invariant system with impulse response $h(t)$ produces output $y(t)$, so that $x(t) * h(t) = y(t)$. Further, if $|x(t)| * |h(t)| = z(t)$, which of the following statements is true?",
+          "options": {
+            "A": "For all $t \\in (-\\infty, \\infty)$, $z(t) \\leq y(t)$",
+            "B": "For some but not all $t \\in (-\\infty, \\infty)$, $z(t) \\leq y(t)$",
+            "C": "For all $t \\in (-\\infty, \\infty)$, $z(t) \\geq y(t)$",
+            "D": "For some but not all $t \\in (-\\infty, \\infty)$, $z(t) \\geq y(t)$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "Convolution"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "The causal realization of a system transfer function $H(s)$ having poles at $(2, -1), (-2, 1)$ and zeroes at $(2, 1), (-2, -1)$ will be",
+          "options": {
+            "A": "stable, real, allpass",
+            "B": "unstable, complex, allpass",
+            "C": "unstable, real, highpass",
+            "D": "stable, complex, lowpass"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "Filters"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following options is true for a linear time-invariant discrete time system that obeys the difference equation:\n\n$$y[n] - ay[n-1] = b_0 x[n] - b_1 x[n-1]$$",
+          "options": {
+            "A": "$y[n]$ is unaffected by the values of $x[n-k];\\ k > 2$.",
+            "B": "The system is necessarily causal.",
+            "C": "The system impulse response is non-zero at infinitely many instants.",
+            "D": "When $x[n] = 0, n < 0$, the function $y[n];\\ n > 0$ is solely determined by the function $x[n]$."
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "Discrete-Time Systems"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $\\mathbf{a}_r$, $\\mathbf{a}_\\phi$ and $\\mathbf{a}_z$ be unit vectors along r, $\\phi$ and z directions, respectively in the cylindrical coordinate system. For the electric flux density given by $\\mathbf{D} = (\\mathbf{a}_r\\, 15 + \\mathbf{a}_\\phi\\, 2r - \\mathbf{a}_z\\, 3rz)$ $\\text{Coulomb/m}^2$, the total electric flux, in Coulomb, emanating from the volume enclosed by a solid cylinder of radius 3 m and height 5 m oriented along the z-axis with its base at the origin is:",
+          "options": {
+            "A": "$54\\pi$",
+            "B": "$90\\pi$",
+            "C": "$108\\pi$",
+            "D": "$180\\pi$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetic Fields",
+          "topic": "Electric Flux"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "A stable real linear time-invariant system with single pole at $p$, has a transfer function $H(s) = \\frac{s^2+100}{s-p}$ with a dc gain of 5. The smallest positive frequency, in rad/s, at unity gain is closest to:",
+          "options": {
+            "A": "8.84",
+            "B": "11.08",
+            "C": "78.13",
+            "D": "122.87"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Frequency Response"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "The number of purely real elements in a lower triangular representation of the given $3 \\times 3$ matrix, obtained through the given decomposition is ______.\n\n$$\\begin{bmatrix} 2 & 3 & 3 \\\\ 3 & 2 & 1 \\\\ 3 & 1 & 7 \\end{bmatrix} = \\begin{bmatrix} a_{11} & 0 & 0 \\\\ a_{12} & a_{22} & 0 \\\\ a_{13} & a_{23} & a_{33} \\end{bmatrix} \\begin{bmatrix} a_{11} & 0 & 0 \\\\ a_{12} & a_{22} & 0 \\\\ a_{13} & a_{23} & a_{33} \\end{bmatrix}^{\\text{T}}$$",
+          "options": {
+            "A": "5",
+            "B": "6",
+            "C": "8",
+            "D": "9"
+          },
+          "answer": null,
+          "cancelled": true,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrix Decomposition"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "The figure below shows the per-phase Open Circuit Characteristics (measured in V) and Short Circuit Characteristics (measured in A) of a 14 kVA, 400 V, 50 Hz, 4-pole, 3-phase, delta connected alternator, driven at 1500 rpm. The field current, $I_f$ is measured in A. Readings taken are marked as respective $(x, y)$ coordinates in the figure. Ratio of the unsaturated and saturated synchronous impedances ($Z_{s(unsat)}/Z_{s(sat)}$) of the alternator is closest to:",
+          "image": "q43.png",
+          "options": {
+            "A": "2.100",
+            "B": "2.025",
+            "C": "2.000",
+            "D": "1.000"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical Machines",
+          "topic": "Synchronous Machines"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "Let $\\mathbf{a}_x$ and $\\mathbf{a}_y$ be unit vectors along x and y directions, respectively. A vector function is given by\n\n$$\\mathbf{F} = \\mathbf{a}_x\\, y - \\mathbf{a}_y\\, x$$\n\nThe line integral of the above function\n\n$$\\int_C \\mathbf{F} \\cdot d\\mathbf{l}$$\n\nalong the curve $C$, which follows the parabola $y = x^2$ as shown below is ______ (rounded off to 2 decimal places).",
+          "image": "q44.png",
+          "answer": "-3.05,-2.95",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Line Integrals"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "A resistor and a capacitor are connected in series to a 10 V dc supply through a switch. The switch is closed at $t = 0$, and the capacitor voltage is found to cross 0 V at $t = 0.4\\tau$, where $\\tau$ is the circuit time constant. The absolute value of percentage change required in the initial capacitor voltage if the zero crossing has to happen at $t = 0.2\\tau$ is ______ (rounded off to 2 decimal places).",
+          "answer": "54.00,56.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Transients"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "A cylindrical rotor synchronous generator with constant real power output and constant terminal voltage is supplying 100 A current to a 0.9 lagging power factor load. An ideal reactor is now connected in parallel with the load, as a result of which the total lagging reactive power requirement of the load is twice the previous value while the real power remains unchanged. The armature current is now ______ A (rounded off to 2 decimal places).",
+          "answer": "123.00,127.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Synchronous Machines"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "Bus 1 with voltage magnitude $V_1 = 1.1$ pu is sending reactive power $Q_{12}$ towards bus 2 with voltage magnitude $V_2 = 1$ pu through a lossless transmission line of reactance $X$. Keeping the voltage at bus 2 fixed at 1 pu, magnitude of voltage at bus 1 is changed, so that the reactive power $Q_{12}$ sent from bus 1 is increased by 20%. Real power flow through the line under both the conditions is zero. The new value of the voltage magnitude, $V_1$, in pu (rounded off to 2 decimal places), at bus 1 is ______.",
+          "image": "q47.png",
+          "answer": "1.11,1.13",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Reactive Power Flow"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "Windings ‘A’, ‘B’ and ‘C’ have 20 turns each and are wound on the same iron core as shown, along with winding ‘X’ which has 2 turns. The figure shows the sense (clockwise/anti-clockwise) of each of the windings only and does not reflect the exact number of turns. If windings ‘A’, ‘B’ and ‘C’ are supplied with balanced 3-phase voltages at 50 Hz and there is no core saturation, the no-load RMS voltage (in V, rounded off to 2 decimal places) across winding ‘X’ is ______.",
+          "image": "q48.png",
+          "answer": null,
+          "cancelled": true,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Transformers"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "A cylindrical rotor synchronous generator has steady state synchronous reactance of 0.7 pu and subtransient reactance of 0.2 pu. It is operating at $(1 + j0)$ pu terminal voltage with an internal emf of $(1 + j0.7)$ pu. Following a three-phase solid short circuit fault at the terminal of the generator, the magnitude of the subtransient internal emf (rounded off to 2 decimal places) is ______ pu.",
+          "answer": "1.01,1.03",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Fault Analysis"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "In the dc-dc converter circuit shown, switch Q is switched at a frequency of 10 kHz with a duty ratio of 0.6. All components of the circuit are ideal, and the initial current in the inductor is zero. Energy stored in the inductor in mJ (rounded off to 2 decimal places) at the end of 10 complete switching cycles is ______.",
+          "image": "q50.png",
+          "answer": "4.95,5.05",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "DC-DC Converters"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "A single-phase, full-bridge, fully controlled thyristor rectifier feeds a load comprising a 10 Ω resistance in series with a very large inductance. The rectifier is fed from an ideal 230 V, 50 Hz sinusoidal source through cables which have negligible internal resistance and a total inductance of 2.28 mH. If the thyristors are triggered at an angle $\\alpha = 45°$, the commutation overlap angle in degree (rounded off to 2 decimal places) is ______.",
+          "answer": "4.51,5.10",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Rectifiers"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "A non-ideal Si-based pn junction diode is tested by sweeping the bias applied across its terminals from $-5$ V to $+5$ V. The effective thermal voltage, $V_T$, for the diode is measured to be $(29 \\pm 2)$ mV. The resolution of the voltage source in the measurement range is 1 mV. The percentage uncertainty (rounded off to 2 decimal places) in the measured current at a bias voltage of 0.02 V is ______.",
+          "answer": "11.50,12.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Error Analysis"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "The temperature of the coolant oil bath for a transformer is monitored using the circuit shown. It contains a thermistor with a temperature-dependent resistance, $R_{thermistor} = 2(1 + \\alpha T)$ kΩ, where $T$ is the temperature in °C. The temperature coefficient, $\\alpha$, is $-(4 \\pm 0.25)$ %/°C. Circuit parameters: $R_1 = 1$ kΩ, $R_2 = 1.3$ kΩ, $R_3 = 2.6$ kΩ. The error in the output signal (in V, rounded off to 2 decimal places) at 150°C is ______.",
+          "image": "q53.png",
+          "answer": null,
+          "cancelled": true,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "An 8085 microprocessor accesses two memory locations (2001H) and (2002H), that contain 8-bit numbers 98H and B1H, respectively. The following program is executed:\n\n```\nLXI H,2001H\nMVI A, 21H\nINX H\nADD M\nINX H\nMOV M, A\nHLT\n```\n\nAt the end of this program, the memory location 2003H contains the number in decimal (base 10) form ______.",
+          "answer": "210",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog and Digital Electronics",
+          "topic": "8085 Microprocessor"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "A conducting square loop of side length 1 m is placed at a distance of 1 m from a long straight wire carrying a current $I = 2$ A as shown below. The mutual inductance, in nH (rounded off to 2 decimal places), between the conducting loop and the long wire is ______.",
+          "image": "q55.png",
+          "answer": "138.10,139.20",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetic Fields",
+          "topic": "Mutual Inductance"
+        }
+      ]
+    }
+  ]
+}

@@ -33,11 +33,11 @@ const open = async (id: string, userId: string) => {
     if (!mongoose.isValidObjectId(id)) throw new ApiError(404, 'Class not found');
     const cls = await Class.findById(id);
     if (!cls) throw new ApiError(404, 'Class not found');
-    const { member, can } = await memberWith(cls.institutionId, userId);
-    const admin = can('classes.all');
-    const manages = admin || (member.role !== 'Student' && same(cls.teacherId, userId));
+    const { member, can, viewer } = await memberWith(cls.institutionId, userId);
+    const admin = can('classes.all') && !viewer;
+    const manages = admin || (member.role !== 'Student' && !viewer && same(cls.teacherId, userId));
     if (member.role === 'Student' && !cls.students.some((s) => same(s, userId))) throw new ApiError(403, 'You are not in this class');
-    return { cls, admin, manages, member, can };
+    return { cls, admin, manages, member, can, viewer };
 };
 const mustManage = async (id: string, userId: string) => {
     const found = await open(id, userId);
@@ -87,7 +87,7 @@ export const getClasses = asyncHandler(async (req: Request, res: Response) => {
 });
 
 export const getClassById = asyncHandler(async (req: Request, res: Response) => {
-    const { cls, admin, manages, member, can } = await open(req.params.id, req.user.id);
+    const { cls, admin, manages, member, can, viewer } = await open(req.params.id, req.user.id);
     if (manages && !cls.classCode) {
         cls.classCode = await InstitutionService.generateUniqueJoinCode('S');
         await cls.save();
@@ -101,7 +101,7 @@ export const getClassById = asyncHandler(async (req: Request, res: Response) => 
         _id: c._id, institutionId: c.institutionId, name: c.name, section: c.section ?? '', teacher: person(c.teacherId),
         students: c.students.filter(Boolean).map(person).sort((a: any, b: any) => a.displayName.localeCompare(b.displayName)),
         subjects: c.subjects.map((s: any) => ({ _id: s._id, name: s.name, teacher: person(s.teacherId) })),
-        joining: c.joining ?? 'closed', classCode: manages ? c.classCode : undefined,
+        joining: c.joining ?? 'closed', classCode: manages || viewer ? c.classCode : undefined,
         // A student may walk out of a class they could walk into.
         canLeave: member.role === 'Student' && (c.joining ?? 'closed') !== 'closed',
         manages, admin, attendance: member.role !== 'Student' && (manages || can('attendance.manage') || c.subjects.some((s: any) => same(s.teacherId?._id, req.user.id)))

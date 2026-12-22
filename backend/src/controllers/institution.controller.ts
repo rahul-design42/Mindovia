@@ -277,7 +277,7 @@ export const getProfile = asyncHandler(async (req: Request, res: Response) => {
     ]);
     // With a code: what the code would do, or why it cannot be used.
     let way: any = null, problem = '';
-    if (!member && !request) {
+    if (!member && !request && req.user.globalRole !== 'Platform Admin') {
         try {
             way = req.query.code ? await findByCode(req.query.code, req.user) : await findPublic(id, req.user);
             if (String(way.institution._id) !== String(id)) way = null;
@@ -420,7 +420,7 @@ export const getMembers = asyncHandler(async (req: Request, res: Response) => {
 
 /** One person in the institution: who they are here, their classes, and what the caller may do with them. */
 export const getMember = asyncHandler(async (req: Request, res: Response) => {
-    const { institution, member: me, can } = await memberWith(req.params.id, req.user.id);
+    const { institution, member: me, can, viewer } = await memberWith(req.params.id, req.user.id);
     const target: any = mongoose.isValidObjectId(req.params.memberId)
         ? await InstitutionMember.findOne({ institutionId: institution._id, userId: req.params.memberId, status: 'Active' })
             .populate('userId', 'displayName username avatar email globalRole')
@@ -466,7 +466,7 @@ export const getMember = asyncHandler(async (req: Request, res: Response) => {
         };
     }
     const owner = me.role === 'Owner';
-    const notOwner = target.role !== 'Owner' && !self;
+    const notOwner = target.role !== 'Owner' && !self && !viewer;
     data.can = {
         // Admins are removed, made and unmade by the owner alone.
         remove: notOwner && can('members') && (owner || target.role !== 'Institution Admin'),
@@ -620,10 +620,10 @@ const EVENT_TYPES = ['Lecture', 'Exam', 'Deadline', 'Holiday', 'Workshop', 'Noti
 
 /** What is coming up, and the last month, for every member. */
 export const getCalendarEvents = asyncHandler(async (req: Request, res: Response) => {
-    const { member, can } = await memberWith(req.params.id, req.user.id);
+    const { member, can, viewer } = await memberWith(req.params.id, req.user.id);
     const events = await AcademicCalendar.find({ institutionId: member.institutionId, date: { $gte: new Date(Date.now() - 30 * 86400_000) } })
         .sort({ date: 1 }).limit(300);
-    const admin = can('calendar.manage');
+    const admin = can('calendar.manage') && !viewer;
     res.status(200).json(new ApiResponse(200, events.map((e: any) => ({
         _id: e._id, title: e.title, description: e.description ?? '', eventType: e.eventType, date: e.date,
         mine: admin || String(e.createdBy) === req.user.id

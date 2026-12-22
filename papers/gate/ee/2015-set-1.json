@@ -1,0 +1,955 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ee-2015-set-1",
+  "exam": "GATE",
+  "branch": "EE",
+  "year": 2015,
+  "set": 1,
+  "title": "GATE 2015 Electrical Engineering, Set 1",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "EE2015.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Didn’t you buy ______ when you went shopping?",
+          "options": {
+            "A": "any paper",
+            "B": "much paper",
+            "C": "no paper",
+            "D": "a few paper"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Grammar"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following options is the closest in meaning to the sentence below?\n\nShe enjoyed herself immensely at the party.",
+          "options": {
+            "A": "She had a terrible time at the party",
+            "B": "She had a horrible time at the party",
+            "C": "She had a terrific time at the party",
+            "D": "She had a terrifying time at the party"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Meaning"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following combinations is incorrect?",
+          "options": {
+            "A": "Acquiescence - Submission",
+            "B": "Wheedle - Roundabout",
+            "C": "Flippancy - Lightness",
+            "D": "Profligate - Extravagant"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Based on the given statements, select the most appropriate option to solve the given question.\n\nIf two floors in a certain building are 9 feet apart, how many steps are there in a set of stairs that extends from the first floor to the second floor of the building?\n\nStatements:\n\n(I) Each step is 3/4 foot high.\n(II) Each step is 1 foot wide.",
+          "options": {
+            "A": "Statement I alone is sufficient, but statement II alone is not sufficient.",
+            "B": "Statement II alone is sufficient, but statement I alone is not sufficient.",
+            "C": "Both statements together are sufficient, but neither statement alone is sufficient.",
+            "D": "Statement I and II together are not sufficient."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Data Sufficiency"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Given Set A = {2, 3, 4, 5} and Set B = {11, 12, 13, 14, 15}, two numbers are randomly selected, one from each set. What is the probability that the sum of the two numbers equals 16?",
+          "options": {
+            "A": "0.20",
+            "B": "0.25",
+            "C": "0.30",
+            "D": "0.33"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Select the alternative meaning of the underlined part of the sentence.\n\nThe chain snatchers $\\underline{\\text{took to their heels}}$ when the police party arrived.",
+          "options": {
+            "A": "took shelter in a thick jungle",
+            "B": "open indiscriminate fire",
+            "C": "took to flight",
+            "D": "unconditionally surrendered"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Idioms and Phrases"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "The given statement is followed by some courses of action. Assuming the statement to be true, decide the correct option.\n\nStatement:\n\nThere has been a significant drop in the water level in the lakes supplying water to the city.\n\nCourse of action:\n\n(I) The water supply authority should impose a partial cut in supply to tackle the situation.\n(II) The government should appeal to all the residents through mass media for minimal use of water.\n(III) The government should ban the water supply in lower areas.",
+          "options": {
+            "A": "Statements I and II follow.",
+            "B": "Statements I and III follow.",
+            "C": "Statements II and III follow.",
+            "D": "All statements follow."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Course of Action"
+        },
+        {
+          "number": 8,
+          "type": "NUMERIC",
+          "text": "The pie chart below has the breakup of the number of students from different departments in an engineering college for the year 2012. The proportion of male to female students in each department is 5:4. There are 40 males in Electrical Engineering. What is the difference between the numbers of female students in the Civil department and the female students in the Mechanical department?",
+          "image": "ga-q8.png",
+          "answer": "32",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "General Aptitude",
+          "topic": "Data Interpretation"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "The probabilities that a student passes in Mathematics, Physics and Chemistry are m, p, and c respectively. Of these subjects, the student has 75% chance of passing in at least one, a 50% chance of passing in at least two and a 40% chance of passing in exactly two. Following relations are drawn in m, p, c:\n\n(I) p + m + c = 27/20\n(II) p + m + c = 13/20\n(III) (p)×(m)×(c) = 1/10",
+          "options": {
+            "A": "Only relation I is true.",
+            "B": "Only relation II is true.",
+            "C": "Relations II and III are true.",
+            "D": "Relations I and III are true."
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "The number of students in a class who have answered correctly, wrongly, or not attempted each question in an exam, are listed in the table below. The marks for each question are also listed. There is no negative or partial marking.\n\n$$\\begin{array}{|c|c|c|c|c|}\\hline \\text{Q No.} & \\text{Marks} & \\begin{array}{c}\\text{Answered}\\\\ \\text{Correctly}\\end{array} & \\begin{array}{c}\\text{Answered}\\\\ \\text{Wrongly}\\end{array} & \\begin{array}{c}\\text{Not}\\\\ \\text{Attempted}\\end{array} \\\\ \\hline 1 & 2 & 21 & 17 & 6 \\\\ \\hline 2 & 3 & 15 & 27 & 2 \\\\ \\hline 3 & 1 & 11 & 29 & 4 \\\\ \\hline 4 & 2 & 23 & 18 & 3 \\\\ \\hline 5 & 5 & 31 & 12 & 1 \\\\ \\hline \\end{array}$$\n\nWhat is the average of the marks obtained by the class in the examination?",
+          "options": {
+            "A": "2.290",
+            "B": "2.970",
+            "C": "6.795",
+            "D": "8.795"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Averages"
+        }
+      ]
+    },
+    {
+      "title": "Electrical Engineering",
+      "questions": [
+        {
+          "number": 11,
+          "type": "NUMERIC",
+          "text": "A random variable $X$ has probability density function $f(x)$ as given below:\n\n$$f(x) = \\begin{cases} a + bx & \\text{for } 0 < x < 1 \\\\ 0 & \\text{otherwise} \\end{cases}$$\n\nIf the expected value $E[X] = 2/3$, then $Pr[X < 0.5]$ is ______.",
+          "answer": "0.25",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability Density Function"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "If a continuous function $f(x)$ does not have a root in the interval $[a, b]$, then which one of the following statements is TRUE?",
+          "options": {
+            "A": "$f(a) \\cdot f(b) = 0$",
+            "B": "$f(a) \\cdot f(b) < 0$",
+            "C": "$f(a) \\cdot f(b) > 0$",
+            "D": "$f(a)/f(b) \\le 0$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Roots of Continuous Functions"
+        },
+        {
+          "number": 13,
+          "type": "NUMERIC",
+          "text": "If the sum of the diagonal elements of a $2 \\times 2$ matrix is $-6$, then the maximum possible value of determinant of the matrix is ______.",
+          "answer": "9",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrices"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a function $\\vec{f} = \\frac{1}{r^2}\\hat{r}$, where $r$ is the distance from the origin and $\\hat{r}$ is the unit vector in the radial direction. The divergence of this function over a sphere of radius R, which includes the origin, is",
+          "options": {
+            "A": "$0$",
+            "B": "$2\\pi$",
+            "C": "$4\\pi$",
+            "D": "$\\text{R}\\pi$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "When the Wheatstone bridge shown in the figure is used to find the value of resistor $R_X$, the galvanometer G indicates zero current when $R_1 = 50\\ \\Omega$, $R_2 = 65\\ \\Omega$ and $R_3 = 100\\ \\Omega$. If $R_3$ is known with $\\pm 5\\%$ tolerance on its nominal value of $100\\ \\Omega$, what is the range of $R_X$ in Ohms?",
+          "image": "q15.png",
+          "options": {
+            "A": "$[123.50, 136.50]$",
+            "B": "$[125.89, 134.12]$",
+            "C": "$[117.00, 143.00]$",
+            "D": "$[120.25, 139.75]$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Bridges"
+        },
+        {
+          "number": 16,
+          "type": "NUMERIC",
+          "text": "A (0-50 A) moving coil ammeter has a voltage drop of 0.1 V across its terminals at full scale deflection. The external shunt resistance (in milliohms) needed to extend its range to (0 – 500 A) is ______.",
+          "answer": "0.22,0.23",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Extension of Instrument Range"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "Of the four characteristics given below, which are the major requirements for an instrumentation amplifier?\n\nP. High common mode rejection ratio\nQ. High input impedance\nR. High linearity\nS. High output impedance",
+          "options": {
+            "A": "P, Q and R only",
+            "B": "P and R only",
+            "C": "P, Q and S only",
+            "D": "Q, R and S only"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Instrumentation Amplifier"
+        },
+        {
+          "number": 18,
+          "type": "NUMERIC",
+          "text": "In the following chopper, the duty ratio of switch S is 0.4. If the inductor and capacitor are sufficiently large to ensure continuous inductor current and ripple free capacitor voltage, the charging current (in Ampere) of the 5 V battery, under steady-state, is ______.",
+          "image": "q18.png",
+          "answer": "1",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "DC-DC Converters"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "A moving average function is given by $y(t) = \\frac{1}{T}\\int_{t-T}^{t} u(\\tau)d\\tau$. If the input $u$ is a sinusoidal signal of frequency $\\frac{1}{2T}$ Hz, then in steady state, the output $y$ will lag $u$ (in degree) by ______.",
+          "answer": "90",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Signals and Systems",
+          "topic": "Frequency Response of LTI Systems"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "The impulse response g(t) of a system, $G$, is as shown in Figure (a). What is the maximum value attained by the impulse response of two cascaded blocks of $G$ as shown in Figure (b)?",
+          "image": "q20.png",
+          "options": {
+            "A": "$\\frac{2}{3}$",
+            "B": "$\\frac{3}{4}$",
+            "C": "$\\frac{4}{5}$",
+            "D": "$1$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Signals and Systems",
+          "topic": "Convolution"
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "Consider a one-turn rectangular loop of wire placed in a uniform magnetic field as shown in the figure. The plane of the loop is perpendicular to the field lines. The resistance of the loop is $0.4\\Omega$, and its inductance is negligible. The magnetic flux density (in Tesla) is a function of time, and is given by $B(t) = 0.25 \\sin \\omega t$, where $\\omega = 2\\pi \\times 50$ radian/second. The power absorbed (in Watt) by the loop from the magnetic field is ______.",
+          "image": "q21.png",
+          "answer": "0.17,0.2",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electromagnetic Fields",
+          "topic": "Electromagnetic Induction"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "A steady current $I$ is flowing in the $-x$ direction through each of two infinitely long wires at $y = \\pm\\frac{L}{2}$ as shown in the figure. The permeability of the medium is $\\mu_0$. The $\\vec{B}$-field at (0,L,0) is",
+          "image": "q22.png",
+          "options": {
+            "A": "$-\\frac{4\\mu_0 I}{3\\pi L}\\hat{z}$",
+            "B": "$+\\frac{4\\mu_0 I}{3\\pi L}\\hat{z}$",
+            "C": "$0$",
+            "D": "$-\\frac{3\\mu_0 I}{4\\pi L}\\hat{z}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetic Fields",
+          "topic": "Magnetic Field of Currents"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the circuit shown in the figure. In this circuit R=1 kΩ, and C=1 μF. The input voltage is sinusoidal with a frequency of 50 Hz, represented as a phasor with magnitude $V_i$ and phase angle 0 radian as shown in the figure. The output voltage is represented as a phasor with magnitude $V_o$ and phase angle $\\delta$ radian. What is the value of the output phase angle $\\delta$ (in radian) relative to the phase angle of the input voltage?",
+          "image": "q23.png",
+          "options": {
+            "A": "$0$",
+            "B": "$\\pi$",
+            "C": "$\\pi/2$",
+            "D": "$-\\pi/2$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 24,
+          "type": "NUMERIC",
+          "text": "In the given circuit, the silicon transistor has $\\beta = 75$ and a collector voltage $V_C = 9$ V. Then the ratio of $R_B$ and $R_C$ is ______.",
+          "image": "q24.png",
+          "answer": "100,110",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Analog and Digital Electronics",
+          "topic": "BJT Biasing"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "In the $4 \\times 1$ multiplexer, the output F is given by $\\text{F} = \\text{A} \\oplus \\text{B}$. Find the required input ‘$I_3I_2I_1I_0$’.",
+          "image": "q25.png",
+          "options": {
+            "A": "1010",
+            "B": "0110",
+            "C": "1000",
+            "D": "1110"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Multiplexers"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a HVDC link which uses thyristor based line-commutated converters as shown in the figure. For a power flow of 750 MW from System 1 to System 2, the voltages at the two ends, and the current, are given by: $V_1 = 500$ kV, $V_2 = 485$ kV and $I = 1.5$ kA. If the direction of power flow is to be reversed (that is, from System 2 to System 1) without changing the electrical connections, then which one of the following combinations is feasible?",
+          "image": "q26.png",
+          "options": {
+            "A": "$V_1 = -500$ kV, $V_2 = -485$ kV and $I = 1.5$ kA",
+            "B": "$V_1 = -485$ kV, $V_2 = -500$ kV and $I = 1.5$ kA",
+            "C": "$V_1 = 500$ kV, $V_2 = 485$ kV and $I = -1.5$ kA",
+            "D": "$V_1 = -500$ kV, $V_2 = -485$ kV and $I = -1.5$ kA"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Systems",
+          "topic": "HVDC Transmission"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "Base load power plants are\n\nP: wind farms.\nQ: run-of-river plants.\nR: nuclear power plants.\nS: diesel power plants.",
+          "options": {
+            "A": "P, Q and S only",
+            "B": "P, R and S only",
+            "C": "P, Q and R only",
+            "D": "Q and R only"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Systems",
+          "topic": "Power Generation"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "The voltages developed across the 3 Ω and 2 Ω resistors shown in the figure are 6 $V$ and 2 $V$ respectively, with the polarity as marked. What is the power (in Watt) delivered by the 5 $V$ voltage source?",
+          "image": "q28.png",
+          "options": {
+            "A": "5",
+            "B": "7",
+            "C": "10",
+            "D": "14"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "Kirchhoff's Laws"
+        },
+        {
+          "number": 29,
+          "type": "NUMERIC",
+          "text": "For the given circuit, the Thevenin equivalent is to be determined. The Thevenin voltage, $V_{\\text{Th}}$ (in Volt), seen from terminal AB is ______.",
+          "image": "q29.png",
+          "answer": "3.3,3.4",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Thevenin's Theorem"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "An inductor is connected in parallel with a capacitor as shown in the figure.\n\nAs the frequency of current $i$ is increased, the impedance (Z) of the network varies as",
+          "image": "q30.png",
+          "optionImages": {
+            "A": "q30-a.png",
+            "B": "q30-b.png",
+            "C": "q30-c.png",
+            "D": "q30-d.png"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "Resonance"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "A separately excited DC generator has an armature resistance of $0.1\\Omega$ and negligible armature inductance. At rated field current and rated rotor speed, its open-circuit voltage is 200 V. When this generator is operated at half the rated speed, with half the rated field current, an uncharged 1000 μF capacitor is suddenly connected across the armature terminals. Assume that the speed remains unchanged during the transient. At what time (in microsecond) after the capacitor is connected will the voltage across it reach 25 V?",
+          "options": {
+            "A": "62.25",
+            "B": "69.3",
+            "C": "73.25",
+            "D": "77.3"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical Machines",
+          "topic": "DC Generators"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "The self inductance of the primary winding of a single phase, 50 Hz, transformer is 800 mH, and that of the secondary winding is 600 mH. The mutual inductance between these two windings is 480 mH. The secondary winding of this transformer is short circuited and the primary winding is connected to a 50 Hz, single phase, sinusoidal voltage source. The current flowing in both the windings is less than their respective rated currents. The resistance of both windings can be neglected. In this condition, what is the effective inductance (in mH) seen by the source?",
+          "options": {
+            "A": "416",
+            "B": "440",
+            "C": "200",
+            "D": "920"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical Machines",
+          "topic": "Transformers"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "The primary mmf is least affected by the secondary terminal conditions in a",
+          "options": {
+            "A": "power transformer.",
+            "B": "potential transformer.",
+            "C": "current transformer.",
+            "D": "distribution transformer."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Instrument Transformers"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "A Bode magnitude plot for the transfer function $G(s)$ of a plant is shown in the figure. Which one of the following transfer functions best describes the plant?",
+          "image": "q34.png",
+          "options": {
+            "A": "$\\frac{1000(s+10)}{s+1000}$",
+            "B": "$\\frac{10(s+10)}{s(s+1000)}$",
+            "C": "$\\frac{s+1000}{10s(s+10)}$",
+            "D": "$\\frac{s+1000}{10(s+10)}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Bode Plot"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "For the signal-flow graph shown in the figure, which one of the following expressions is equal to the transfer function $\\left.\\frac{Y(s)}{X_2(s)}\\right|_{X_1(s)=0}$ ?",
+          "image": "q35.png",
+          "options": {
+            "A": "$\\frac{G_1}{1+G_2(1+G_1)}$",
+            "B": "$\\frac{G_2}{1+G_1(1+G_2)}$",
+            "C": "$\\frac{G_1}{1+G_1G_2}$",
+            "D": "$\\frac{G_2}{1+G_1G_2}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Signal Flow Graphs"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "The maximum value of “$a$” such that the matrix $\\begin{pmatrix} -3 & 0 & -2 \\\\ 1 & -1 & 0 \\\\ 0 & a & -2 \\end{pmatrix}$ has three linearly independent real eigenvectors is",
+          "options": {
+            "A": "$\\frac{2}{3\\sqrt{3}}$",
+            "B": "$\\frac{1}{3\\sqrt{3}}$",
+            "C": "$\\frac{1+2\\sqrt{3}}{3\\sqrt{3}}$",
+            "D": "$\\frac{1+\\sqrt{3}}{3\\sqrt{3}}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues and Eigenvectors"
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "A solution of the ordinary differential equation $\\frac{d^2y}{dt^2} + 5\\frac{dy}{dt} + 6y = 0$ is such that $y(0) = 2$ and $y(1) = -\\frac{1-3e}{e^3}$. The value of $\\frac{dy}{dt}(0)$ is ______.",
+          "answer": "-3",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "The signum function is given by\n\n$$sgn(x) = \\begin{cases} \\dfrac{x}{|x|}; & x \\ne 0 \\\\ 0; & x = 0 \\end{cases}$$\n\nThe Fourier series expansion of $sgn(\\cos(t))$ has",
+          "options": {
+            "A": "only sine terms with all harmonics.",
+            "B": "only cosine terms with all harmonics.",
+            "C": "only sine terms with even numbered harmonics.",
+            "D": "only cosine terms with odd numbered harmonics."
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "Fourier Series"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "Two players, A and B, alternately keep rolling a fair dice. The person to get a six first wins the game. Given that player A starts the game, the probability that A wins the game is",
+          "options": {
+            "A": "5/11",
+            "B": "1/2",
+            "C": "7/13",
+            "D": "6/11"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "An unbalanced DC Wheatstone bridge is shown in the figure. At what value of $p$ will the magnitude of $V_0$ be maximum?",
+          "image": "q40.png",
+          "options": {
+            "A": "$\\sqrt{(1+x)}$",
+            "B": "$(1+x)$",
+            "C": "$1/\\sqrt{(1+x)}$",
+            "D": "$\\sqrt{(1-x)}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Bridges"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "The circuit shown is meant to supply a resistive load $R_L$ from two separate DC voltage sources. The switches S1 and S2 are controlled so that only one of them is ON at any instant. S1 is turned on for 0.2 ms and S2 is turned on for 0.3 ms in a 0.5 ms switching cycle time period. Assuming continuous conduction of the inductor current and negligible ripple on the capacitor voltage, the output voltage $V_O$ (in Volt) across $R_L$ is ______.",
+          "image": "q41.png",
+          "answer": "7",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "DC-DC Converters"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "A self commutating switch SW, operated at duty cycle δ is used to control the load voltage as shown in the figure\n\nUnder steady state operating conditions, the average voltage across the inductor and the capacitor respectively, are",
+          "image": "q42.png",
+          "options": {
+            "A": "$\\text{V}_\\text{L} = 0$ and $\\text{V}_\\text{C} = \\frac{1}{1-\\delta}\\text{V}_\\text{dc}$",
+            "B": "$\\text{V}_\\text{L} = \\frac{\\delta}{2}\\text{V}_\\text{dc}$ and $\\text{V}_\\text{C} = \\frac{1}{1-\\delta}\\text{V}_\\text{dc}$",
+            "C": "$\\text{V}_\\text{L} = 0$ and $\\text{V}_\\text{C} = \\frac{\\delta}{1-\\delta}\\text{V}_\\text{dc}$",
+            "D": "$\\text{V}_\\text{L} = \\frac{\\delta}{2}\\text{V}_\\text{dc}$ and $\\text{V}_\\text{C} = \\frac{\\delta}{1-\\delta}\\text{V}_\\text{dc}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Electronics",
+          "topic": "DC-DC Converters"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "The single-phase full-bridge voltage source inverter (VSI), shown in figure, has an output frequency of 50 Hz. It uses unipolar pulse width modulation with switching frequency of 50 kHz and modulation index of 0.7. For $V_{in} = 100$ V DC, $L = 9.55$ mH, $C = 63.66$ μF, and $R = 5\\ \\Omega$, the amplitude of the fundamental component in the output voltage $\\text{V}_\\text{o}$ (in Volt) under steady-state is ______.",
+          "image": "q43.png",
+          "answer": "60,64",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Electronics",
+          "topic": "Inverters"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "A 3-phase 50 Hz square wave (6-step) VSI feeds a 3-phase, 4 pole induction motor. The VSI line voltage has a dominant $5^{\\text{th}}$ harmonic component. If the operating slip of the motor with respect to fundamental component voltage is 0.04, the slip of the motor with respect to $5^{\\text{th}}$ harmonic component of voltage is ______.",
+          "answer": "1.16,1.22",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Induction Motors"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a discrete time signal given by\n\n$$x[n] = (-0.25)^n u[n] + (0.5)^n u[-n-1]$$\n\nThe region of convergence of its Z-transform would be",
+          "options": {
+            "A": "the region inside the circle of radius 0.5 and centered at origin",
+            "B": "the region outside the circle of radius 0.25 and centered at origin",
+            "C": "the annular region between the two circles, both centered at origin and having radii 0.25 and 0.5",
+            "D": "the entire Z plane."
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "Z-Transform"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "A parallel plate capacitor is partially filled with glass of dielectric constant 4.0 as shown below. The dielectric strengths of air and glass are 30 kV/cm and 300 kV/cm, respectively. The maximum voltage (in kilovolts), which can be applied across the capacitor without any breakdown, is ______.",
+          "image": "q46.png",
+          "answer": "17,20",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetic Fields",
+          "topic": "Capacitance and Dielectrics"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "The figure shows a digital circuit constructed using negative edge triggered J-K flip flops. Assume a starting state of $\\text{Q}_2\\text{Q}_1\\text{Q}_0$=000. This state $\\text{Q}_2\\text{Q}_1\\text{Q}_0$=000 will repeat after ______ number of cycles of the clock CLK.",
+          "image": "q47.png",
+          "answer": "6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Counters"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "$f(A,B,C,D) = \\Pi M(0,1,3,4,5,7,9,11,12,13,14,15)$ is a maxterm representation of a Boolean function $f(A,B,C,D)$ where $A$ is the MSB and $D$ is the LSB. The equivalent minimized representation of this function is",
+          "options": {
+            "A": "$(A+\\bar{C}+D)(\\bar{A}+B+D)$",
+            "B": "$A\\bar{C}D+\\bar{A}BD$",
+            "C": "$\\bar{A}C\\bar{D}+A\\bar{B}C\\bar{D}+A\\bar{B}\\bar{C}\\bar{D}$",
+            "D": "$(B+\\bar{C}+D)(A+\\bar{B}+\\bar{C}+D)(\\bar{A}+B+C+D)$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Boolean Algebra",
+          "note": "The official key marks A. The printed function (1 only for 2, 6, 8 and 10) equals option C, not A; the key looks wrong."
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "The op-amp shown in the figure has a finite gain A = 1000 and an infinite input resistance. A step-voltage $V_i = 1\\ mV$ is applied at the input at time t = 0 as shown. Assuming that the operational amplifier is not saturated, the time constant (in millisecond) of the output voltage $V_O$ is",
+          "image": "q49.png",
+          "options": {
+            "A": "1001",
+            "B": "101",
+            "C": "11",
+            "D": "1"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "An 8-bit, unipolar Successive Approximation Register type ADC is used to convert 3.5 V to digital equivalent output. The reference voltage is +5 V. The output of the ADC, at the end of 3rd clock pulse after the start of conversion, is",
+          "options": {
+            "A": "1010 0000",
+            "B": "1000 0000",
+            "C": "0000 0001",
+            "D": "0000 0011"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Analog to Digital Converters"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "Consider the economic dispatch problem for a power plant having two generating units. The fuel costs in Rs/MWh along with the generation limits for the two units are given below:\n\n$C_1(P_1) = 0.01P_1^2 + 30P_1 + 10$ ;  $100\\text{ MW} \\le P_1 \\le 150\\text{ MW}$\n$C_2(P_2) = 0.05P_2^2 + 10P_2 + 10$ ;  $100\\text{ MW} \\le P_2 \\le 180\\text{ MW}$\n\nThe incremental cost (in Rs/MWh) of the power plant when it supplies 200 MW is ______.",
+          "answer": "20",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Economic Dispatch"
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "Determine the correctness or otherwise of the following Assertion [a] and the Reason [r].\n\nAssertion: Fast decoupled load flow method gives approximate load flow solution because it uses several assumptions.\n\nReason: Accuracy depends on the power mismatch vector tolerance.",
+          "options": {
+            "A": "Both [a] and [r] are true and [r] is the correct reason for [a].",
+            "B": "Both [a] and [r] are true but [r] is not the correct reason for [a].",
+            "C": "Both [a] and [r] are false.",
+            "D": "[a] is false and [r] is true."
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Systems",
+          "topic": "Load Flow Analysis"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "A 50 Hz generating unit has $H$-constant of 2 MJ/MVA. The machine is initially operating in steady state at synchronous speed, and producing 1 pu of real power. The initial value of the rotor angle δ is $5^{\\circ}$, when a bolted three phase to ground short circuit fault occurs at the terminal of the generator. Assuming the input mechanical power to remain at 1 pu, the value of δ in degrees, 0.02 second after the fault is ______.",
+          "answer": "5.7,6.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Power Systems",
+          "topic": "Power System Stability"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "A sustained three-phase fault occurs in the power system shown in the figure. The current and voltage phasors during the fault (on a common reference), after the natural transients have died down, are also shown. Where is the fault located?",
+          "image": "q54.png",
+          "options": {
+            "A": "Location P",
+            "B": "Location Q",
+            "C": "Location R",
+            "D": "Location S"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Systems",
+          "topic": "Fault Analysis"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "The circuit shown in the figure has two sources connected in series. The instantaneous voltage of the AC source (in Volt) is given by $v(t) = 12 \\sin t$. If the circuit is in steady state, then the rms value of the current (in Ampere) flowing in the circuit is ______.",
+          "image": "q55.png",
+          "answer": "9.9,10.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "AC Circuits"
+        },
+        {
+          "number": 56,
+          "type": "NUMERIC",
+          "text": "In a linear two-port network, when 10 V is applied to Port 1, a current of 4 A flows through Port 2 when it is short-circuited. When 5 V is applied to Port 1, a current of 1.25 A flows through a 1 Ω resistance connected across Port 2. When 3 V is applied to Port 1, the current (in Ampere) through a 2 Ω resistance connected across Port 2 is ______.",
+          "answer": "0.4,0.6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Two-Port Networks"
+        },
+        {
+          "number": 57,
+          "type": "NUMERIC",
+          "text": "In the given circuit, the parameter $k$ is positive, and the power dissipated in the 2 Ω resistor is 12.5W. The value of $k$ is ______.",
+          "image": "q57.png",
+          "answer": "0.48,0.52",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electric Circuits",
+          "topic": "Dependent Sources"
+        },
+        {
+          "number": 58,
+          "type": "NUMERIC",
+          "text": "A separately excited DC motor runs at 1000 rpm on no load when its armature terminals are connected to a 200V DC source and the rated voltage is applied to the field winding. The armature resistance of this motor is 1 Ω. The no-load armature current is negligible. With the motor developing its full load torque, the armature voltage is set so that the rotor speed is 500 rpm. When the load torque is reduced to 50% of the full load value under the same armature voltage conditions, the speed rises to 520 rpm. Neglecting the rotational losses, the full load armature current (in Ampere) is ______.",
+          "answer": "8",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "DC Motors"
+        },
+        {
+          "number": 59,
+          "type": "NUMERIC",
+          "text": "A DC motor has the following specifications: 10 hp, 37.5 A, 230 V; flux/pole = 0.01 Wb, number of poles = 4, number of conductors = 666, number of parallel paths = 2. Armature resistance = 0.267 Ω. The armature reaction is negligible and rotational losses are 600 W. The motor operates from a 230 V DC supply. If the motor runs at 1000 rpm, the output torque produced (in Nm) is ______.",
+          "answer": "57,58",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "DC Motors"
+        },
+        {
+          "number": 60,
+          "type": "NUMERIC",
+          "text": "A 200/400 V, 50 Hz, two-winding transformer is rated at 20 kVA. Its windings are connected as an auto-transformer of rating 200/600 V. A resistive load of 12 Ω is connected to the high voltage (600 V) side of the auto-transformer. The value of equivalent load resistance (in Ohm) as seen from low voltage side is ______.",
+          "answer": "1.3,1.4",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Auto-transformers"
+        },
+        {
+          "number": 61,
+          "type": "NUMERIC",
+          "text": "Two single-phase transformers $\\text{T}_1$ and $\\text{T}_2$ each rated at 500 kVA are operated in parallel. Percentage impedances of $\\text{T}_1$ and $\\text{T}_2$ are (1 + j6) and (0.8 + j4.8), respectively. To share a load of 1000 kVA at 0.8 lagging power factor, the contribution of $\\text{T}_2$ (in kVA) is ______.",
+          "answer": "554,556",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical Machines",
+          "topic": "Parallel Operation of Transformers"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "In the signal flow diagram given in the figure, $u_1$ and $u_2$ are possible inputs whereas $y_1$ and $y_2$ are possible outputs. When would the SISO system derived from this diagram be controllable and observable?",
+          "image": "q62.png",
+          "options": {
+            "A": "When $u_1$ is the only input and $y_1$ is the only output.",
+            "B": "When $u_2$ is the only input and $y_1$ is the only output.",
+            "C": "When $u_1$ is the only input and $y_2$ is the only output.",
+            "D": "When $u_2$ is the only input and $y_2$ is the only output."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Controllability and Observability"
+        },
+        {
+          "number": 63,
+          "type": "SINGLE_CORRECT",
+          "text": "The transfer function of a second order real system with a perfectly flat magnitude response of unity has a pole at $(2 - j3)$. List all the poles and zeroes.",
+          "options": {
+            "A": "Poles at $(2 \\pm j3)$, no zeroes.",
+            "B": "Poles at $(\\pm 2 - j3)$, one zero at origin.",
+            "C": "Poles at $(2 - j3)$, $(-2 + j3)$, zeroes at $(-2 - j3)$, $(2 + j3)$.",
+            "D": "Poles at $(2 \\pm j3)$, zeroes at $(-2 \\pm j3)$."
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Poles and Zeros"
+        },
+        {
+          "number": 64,
+          "type": "SINGLE_CORRECT",
+          "text": "Find the transfer function $\\frac{Y(s)}{X(s)}$ of the system given below.",
+          "image": "q64.png",
+          "options": {
+            "A": "$\\frac{G_1}{1-HG_1}+\\frac{G_2}{1-HG_2}$",
+            "B": "$\\frac{G_1}{1+HG_1}+\\frac{G_2}{1+HG_2}$",
+            "C": "$\\frac{G_1+G_2}{1+H(G_1+G_2)}$",
+            "D": "$\\frac{G_1+G_2}{1-H(G_1+G_2)}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Block Diagrams"
+        },
+        {
+          "number": 65,
+          "type": "SINGLE_CORRECT",
+          "text": "The open loop poles of a third order unity feedback system are at 0, −1, −2. Let the frequency corresponding to the point where the root locus of the system transits to unstable region be K. Now suppose we introduce a zero in the open loop transfer function at −3, while keeping all the earlier open loop poles intact. Which one of the following is TRUE about the point where the root locus of the modified system transits to unstable region?",
+          "options": {
+            "A": "It corresponds to a frequency greater than K",
+            "B": "It corresponds to a frequency less than K",
+            "C": "It corresponds to a frequency K",
+            "D": "Root locus of modified system never transits to unstable region"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Root Locus"
+        }
+      ]
+    }
+  ]
+}

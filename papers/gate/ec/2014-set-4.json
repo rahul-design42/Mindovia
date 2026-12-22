@@ -1,0 +1,935 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ec-2014-set-4",
+  "exam": "GATE",
+  "branch": "EC",
+  "year": 2014,
+  "set": 4,
+  "title": "GATE 2014 Electronics and Communication Engineering, Set 4",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "EC2014.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following options is the closest in meaning to the word underlined in the sentence below?\n\nIn a democracy, everybody has the freedom to $\\underline{\\text{disagree}}$ with the government.",
+          "options": {
+            "A": "dissent",
+            "B": "descent",
+            "C": "decent",
+            "D": "decadent"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "After the discussion, Tom said to me, 'Please revert!'. He expects me to ______.",
+          "options": {
+            "A": "retract",
+            "B": "get back to him",
+            "C": "move in reverse",
+            "D": "retreat"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "While receiving the award, the scientist said, \"I feel vindicated\". Which of the following is closest in meaning to the word ‘vindicated’?",
+          "options": {
+            "A": "punished",
+            "B": "substantiated",
+            "C": "appreciated",
+            "D": "chastened"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $f(x, y) = x^n y^m = P$. If $x$ is doubled and $y$ is halved, the new value of $f$ is",
+          "options": {
+            "A": "$2^{n-m}P$",
+            "B": "$2^{m-n}P$",
+            "C": "$2(n - m)P$",
+            "D": "$2(m - n)P$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Algebra"
+        },
+        {
+          "number": 5,
+          "type": "NUMERIC",
+          "text": "In a sequence of 12 consecutive odd numbers, the sum of the first 5 numbers is 425. What is the sum of the last 5 numbers in the sequence?",
+          "answer": "495",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "General Aptitude",
+          "topic": "Number series"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Find the next term in the sequence: 13M, 17Q, 19S, ______",
+          "options": {
+            "A": "21W",
+            "B": "21V",
+            "C": "23W",
+            "D": "23V"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Letter and number series"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "If ‘KCLFTSB’ stands for ‘best of luck’ and ‘SHSWDG’ stands for ‘good wishes’, which of the following indicates ‘ace the exam’?",
+          "options": {
+            "A": "MCHTX",
+            "B": "MXHTC",
+            "C": "XMHCT",
+            "D": "XMHTC"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Coding and decoding"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Industrial consumption of power doubled from 2000-2001 to 2010-2011. Find the annual rate of increase in percent assuming it to be uniform over the years.",
+          "options": {
+            "A": "5.6",
+            "B": "7.2",
+            "C": "10.0",
+            "D": "12.2"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Percentages"
+        },
+        {
+          "number": 9,
+          "type": "NUMERIC",
+          "text": "A firm producing air purifiers sold 200 units in 2012. The following pie chart presents the share of raw material, labour, energy, plant & machinery, and transportation costs in the total manufacturing cost of the firm in 2012. The expenditure on labour in 2012 is Rs. 4,50,000. In 2013, the raw material expenses increased by 30% and all other expenses increased by 20%. What is the percentage increase in total cost for the company in 2013?",
+          "image": "ga-q9.png",
+          "answer": "22",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "General Aptitude",
+          "topic": "Data interpretation"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "A five digit number is formed using the digits 1,3,5,7 and 9 without repeating any of them. What is the sum of all such possible five digit numbers?",
+          "options": {
+            "A": "6666660",
+            "B": "6666600",
+            "C": "6666666",
+            "D": "6666606"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Permutations"
+        }
+      ]
+    },
+    {
+      "title": "Electronics and Communication Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "The series $\\sum_{n=0}^{\\infty} \\frac{1}{n!}$ converges to",
+          "options": {
+            "A": "$2 \\ln 2$",
+            "B": "$\\sqrt{2}$",
+            "C": "2",
+            "D": "$e$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Series"
+        },
+        {
+          "number": 2,
+          "type": "NUMERIC",
+          "text": "The magnitude of the gradient for the function $f(x, y, z) = x^2 + 3y^2 + z^3$ at the point (1,1,1) is ______.",
+          "answer": "6.8,7.2",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 3,
+          "type": "NUMERIC",
+          "text": "Let $X$ be a zero mean unit variance Gaussian random variable. $E[|X|]$ is equal to ______",
+          "answer": "0.79,0.81",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Random Variables"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "If $a$ and $b$ are constants, the most general solution of the differential equation\n$$\\frac{d^2x}{dt^2} + 2\\frac{dx}{dt} + x = 0$$\nis",
+          "options": {
+            "A": "$ae^{-t}$",
+            "B": "$ae^{-t} + bte^{-t}$",
+            "C": "$ae^{t} + bte^{-t}$",
+            "D": "$ae^{-2t}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 5,
+          "type": "NUMERIC",
+          "text": "The directional derivative of $f(x, y) = \\frac{xy}{\\sqrt{2}}(x + y)$ at (1, 1) in the direction of the unit vector at an angle of $\\frac{\\pi}{4}$ with y-axis, is given by ______.",
+          "answer": "2.99,3.01",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "The circuit shown in the figure represents a",
+          "image": "q6.png",
+          "options": {
+            "A": "voltage controlled voltage source",
+            "B": "voltage controlled current source",
+            "C": "current controlled current source",
+            "D": "current controlled voltage source"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Dependent Sources"
+        },
+        {
+          "number": 7,
+          "type": "NUMERIC",
+          "text": "The magnitude of current (in mA) through the resistor $R_2$ in the figure shown is ______.",
+          "image": "q7.png",
+          "answer": "2.79,2.81",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Circuit Analysis"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "At T = 300 K, the band gap and the intrinsic carrier concentration of GaAs are 1.42 eV and $10^6\\ \\text{cm}^{-3}$, respectively. In order to generate electron hole pairs in GaAs, which one of the wavelength ($\\lambda_C$) ranges of incident radiation, is most suitable? (Given that: Plank’s constant is $6.62 \\times 10^{-34}$ J-s, velocity of light is $3 \\times 10^{10}$ cm/s and charge of electron is $1.6 \\times 10^{-19}$ C)",
+          "options": {
+            "A": "$0.42\\ \\mu\\text{m} < \\lambda_C < 0.87\\ \\mu\\text{m}$",
+            "B": "$0.87\\ \\mu\\text{m} < \\lambda_C < 1.42\\ \\mu\\text{m}$",
+            "C": "$1.42\\ \\mu\\text{m} < \\lambda_C < 1.62\\ \\mu\\text{m}$",
+            "D": "$1.62\\ \\mu\\text{m} < \\lambda_C < 6.62\\ \\mu\\text{m}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electronic Devices",
+          "topic": "Optoelectronic Devices",
+          "note": "\"Plank’s constant\" is printed so."
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "In the figure, $\\ln(\\rho_i)$ is plotted as a function of 1/T, where $\\rho_i$ is the intrinsic resistivity of silicon, T is the temperature, and the plot is almost linear.\n\nThe slope of the line can be used to estimate",
+          "image": "q9.png",
+          "options": {
+            "A": "band gap energy of silicon ($E_g$)",
+            "B": "sum of electron and hole mobility in silicon ($\\mu_n + \\mu_p$)",
+            "C": "reciprocal of the sum of electron and hole mobility in silicon $(\\mu_n + \\mu_p)^{-1}$",
+            "D": "intrinsic carrier concentration of silicon ($n_i$)"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electronic Devices",
+          "topic": "Semiconductor Physics"
+        },
+        {
+          "number": 10,
+          "type": "NUMERIC",
+          "text": "The cut-off wavelength (in μm) of light that can be used for intrinsic excitation of a semiconductor material of bandgap $E_g = 1.1$ eV is ______",
+          "answer": "1.12,1.14",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "Optoelectronic Devices"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "If the emitter resistance in a common-emitter voltage amplifier is not bypassed, it will",
+          "options": {
+            "A": "reduce both the voltage gain and the input impedance",
+            "B": "reduce the voltage gain and increase the input impedance",
+            "C": "increase the voltage gain and reduce the input impedance",
+            "D": "increase both the voltage gain and the input impedance"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog Circuits",
+          "topic": "BJT Amplifiers"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "Two silicon diodes, with a forward voltage drop of 0.7 V, are used in the circuit shown in the figure. The range of input voltage $V_i$ for which the output voltage $V_o = V_i$, is",
+          "image": "q12.png",
+          "options": {
+            "A": "$-0.3\\ V < V_i < 1.3\\ V$",
+            "B": "$-0.3\\ V < V_i < 2\\ V$",
+            "C": "$-1.0\\ V < V_i < 2.0\\ V$",
+            "D": "$-1.7\\ V < V_i < 2.7\\ V$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog Circuits",
+          "topic": "Diode Circuits"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "The circuit shown represents",
+          "image": "q13.png",
+          "options": {
+            "A": "a bandpass filter",
+            "B": "a voltage controlled oscillator",
+            "C": "an amplitude modulator",
+            "D": "a monostable multivibrator"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog Circuits",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "For a given sample-and-hold circuit, if the value of the hold capacitor is increased, then",
+          "options": {
+            "A": "droop rate decreases and acquisition time decreases",
+            "B": "droop rate decreases and acquisition time increases",
+            "C": "droop rate increases and acquisition time decreases",
+            "D": "droop rate increases and acquisition time increases"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "Sample and Hold Circuits"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown in the figure, if $C = 0$, the expression for $Y$ is",
+          "image": "q15.png",
+          "options": {
+            "A": "$Y = A\\overline{B} + \\overline{A}B$",
+            "B": "$Y = A + B$",
+            "C": "$Y = \\overline{A} + \\overline{B}$",
+            "D": "$Y = AB$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "Logic Gates"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "The output (Y) of the circuit shown in the figure is",
+          "image": "q16.png",
+          "options": {
+            "A": "$\\overline{A} + \\overline{B} + C$",
+            "B": "$A + \\overline{B} \\cdot \\overline{C} + A \\cdot \\overline{C}$",
+            "C": "$\\overline{A} + B + \\overline{C}$",
+            "D": "$A \\cdot B \\cdot \\overline{C}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "CMOS Logic"
+        },
+        {
+          "number": 17,
+          "type": "NUMERIC",
+          "text": "A Fourier transform pair is given by\n$$\\left(\\frac{2}{3}\\right)^n u[n + 3] \\overset{FT}{\\Leftrightarrow} \\frac{A\\,e^{-j6\\pi f}}{1 - \\left(\\frac{2}{3}\\right)e^{-j2\\pi f}}$$\nwhere $u[n]$ denotes the unit step sequence. The values of $A$ is ______.",
+          "answer": "3.36,3.39",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Fourier Transform",
+          "note": "\"The values of A is\" is printed so. The printed exponent of the numerator is −j6πf; a left shift by 3 would give +j6πf."
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "A real-valued signal $x(t)$ limited to the frequency band $|f| \\le \\frac{W}{2}$ is passed through a linear time invariant system whose frequency response is\n$$H(f) = \\begin{cases} e^{-j4\\pi f}, & |f| \\le \\frac{W}{2} \\\\ 0, & |f| > \\frac{W}{2} \\end{cases}.$$\nThe output of the system is",
+          "options": {
+            "A": "$x(t + 4)$",
+            "B": "$x(t - 4)$",
+            "C": "$x(t + 2)$",
+            "D": "$x(t - 2)$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "LTI Systems"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "The sequence $x[n] = 0.5^n u[n]$, where $u[n]$ is the unit step sequence, is convolved with itself to obtain $y[n]$. Then $\\sum_{n=-\\infty}^{+\\infty} y[n]$ is ______.",
+          "answer": "3.9,4.1",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Convolution"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "In a Bode magnitude plot, which one of the following slopes would be exhibited at high frequencies by a $4^{\\text{th}}$ order all-pole system?",
+          "options": {
+            "A": "– 80 dB/decade",
+            "B": "– 40 dB/decade",
+            "C": "+40 dB/decade",
+            "D": "+80 dB/decade"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Bode Plot"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "For the second order closed-loop system shown in the figure, the natural frequency (in rad/s) is",
+          "image": "q21.png",
+          "options": {
+            "A": "16",
+            "B": "4",
+            "C": "2",
+            "D": "1"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Second-Order Systems"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "If calls arrive at a telephone exchange such that the time of arrival of any call is independent of the time of arrival of earlier or future calls, the probability distribution function of the total number of calls in a fixed time interval will be",
+          "options": {
+            "A": "Poisson",
+            "B": "Gaussian",
+            "C": "Exponential",
+            "D": "Gamma"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Communications",
+          "topic": "Random Processes"
+        },
+        {
+          "number": 23,
+          "type": "NUMERIC",
+          "text": "In a double side-band (DSB) full carrier AM transmission system, if the modulation index is doubled, then the ratio of total sideband power to the carrier power increases by a factor of ______.",
+          "answer": "3.95,4.05",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Amplitude Modulation"
+        },
+        {
+          "number": 24,
+          "type": "NUMERIC",
+          "text": "For an antenna radiating in free space, the electric field at a distance of 1 km is found to be 12 mV/m. Given that intrinsic impedance of the free space is $120\\pi\\ \\Omega$, the magnitude of average power density due to this antenna at a distance of 2 km from the antenna (in $\\text{nW/m}^2$) is ______.",
+          "answer": "47.6,47.8",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Antennas"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "Match column A with column B.\n\nColumn A\n1. Point electromagnetic source\n2. Dish antenna\n3. Yagi-Uda antenna\n\nColumn B\nP. Highly directional\nQ. End fire\nR. Isotropic",
+          "options": {
+            "A": "$1 \\rightarrow P$\n$2 \\rightarrow Q$\n$3 \\rightarrow R$",
+            "B": "$1 \\rightarrow R$\n$2 \\rightarrow P$\n$3 \\rightarrow Q$",
+            "C": "$1 \\rightarrow Q$\n$2 \\rightarrow P$\n$3 \\rightarrow R$",
+            "D": "$1 \\rightarrow R$\n$2 \\rightarrow Q$\n$3 \\rightarrow P$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetics",
+          "topic": "Antennas",
+          "note": "The two columns are typed as two lists."
+        },
+        {
+          "number": 26,
+          "type": "NUMERIC",
+          "text": "With initial values $y(0) = y'(0) = 1$, the solution of the differential equation\n$$\\frac{d^2y}{dx^2} + 4\\frac{dy}{dx} + 4y = 0$$\nat $x = 1$ is ______.",
+          "answer": "0.53,0.55",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 27,
+          "type": "NUMERIC",
+          "text": "Parcels from sender S to receiver R pass sequentially through two post-offices. Each post-office has a probability $\\frac{1}{5}$ of losing an incoming parcel, independently of all other parcels. Given that a parcel is lost, the probability that it was lost by the second post-office is ______.",
+          "answer": "0.43,0.45",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "The unilateral Laplace transform of $f(t)$ is $\\frac{1}{s^2+s+1}$. Which one of the following is the unilateral Laplace transform of $g(t) = t \\cdot f(t)$?",
+          "options": {
+            "A": "$\\frac{-s}{(s^2+s+1)^2}$",
+            "B": "$\\frac{-(2s+1)}{(s^2+s+1)^2}$",
+            "C": "$\\frac{s}{(s^2+s+1)^2}$",
+            "D": "$\\frac{2s+1}{(s^2+s+1)^2}$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "For a right angled triangle, if the sum of the lengths of the hypotenuse and a side is kept constant, in order to have maximum area of the triangle, the angle between the hypotenuse and the side is",
+          "options": {
+            "A": "12°",
+            "B": "36°",
+            "C": "60°",
+            "D": "45°"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "The steady state output of the circuit shown in the figure is given by $y(t) = A(\\omega)\\sin(\\omega t + \\phi(\\omega))$. If the amplitude $|A(\\omega)| = 0.25$, then the frequency $\\omega$ is",
+          "image": "q30.png",
+          "options": {
+            "A": "$\\frac{1}{\\sqrt{3}RC}$",
+            "B": "$\\frac{2}{\\sqrt{3}RC}$",
+            "C": "$\\frac{1}{RC}$",
+            "D": "$\\frac{2}{RC}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "AC Circuits",
+          "note": "In the printed figure the lower edge of the source label \"sin(ωt)\" is cut off."
+        },
+        {
+          "number": 31,
+          "type": "NUMERIC",
+          "text": "In the circuit shown in the figure, the value of $v_0(t)$ (in Volts) for $t \\rightarrow \\infty$ is ______.",
+          "image": "q31.png",
+          "answer": "31.24,31.26",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Transient Analysis"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "The equivalent resistance in the infinite ladder network shown in the figure, is $R_e$.\n\nThe value of $R_e/R$ is ______",
+          "image": "q32.png",
+          "answer": "2.60,2.64",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Circuit Analysis"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "For the two-port network shown in the figure, the impedance (Z) matrix (in $\\Omega$) is",
+          "image": "q33.png",
+          "options": {
+            "A": "$\\begin{bmatrix} 6 & 24 \\\\ 42 & 9 \\end{bmatrix}$",
+            "B": "$\\begin{bmatrix} 9 & 8 \\\\ 8 & 24 \\end{bmatrix}$",
+            "C": "$\\begin{bmatrix} 9 & 6 \\\\ 6 & 24 \\end{bmatrix}$",
+            "D": "$\\begin{bmatrix} 42 & 6 \\\\ 6 & 60 \\end{bmatrix}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Two-Port Networks"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "Consider a silicon sample doped with $N_D = 1 \\times 10^{15}/\\text{cm}^3$ donor atoms. Assume that the intrinsic carrier concentration $n_i = 1.5 \\times 10^{10}/\\text{cm}^3$. If the sample is additionally doped with $N_A = 1 \\times 10^{18}/\\text{cm}^3$ acceptor atoms, the approximate number of $\\text{electrons/cm}^3$ in the sample, at T=300 K, will be ______.",
+          "answer": "224.9,225.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "Carrier Concentration"
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "Consider two BJTs biased at the same collector current with area $A_1 = 0.2\\ \\mu\\text{m} \\times 0.2\\ \\mu\\text{m}$ and $A_2 = 300\\ \\mu\\text{m} \\times 300\\ \\mu\\text{m}$. Assuming that all other device parameters are identical, kT/q = 26 mV, the intrinsic carrier concentration is $1 \\times 10^{10}\\ \\text{cm}^{-3}$, and $q = 1.6 \\times 10^{-19}$ C, the difference between the base-emitter voltages (in mV) of the two BJTs (i.e., $V_{BE1} - V_{BE2}$) is ______.",
+          "answer": "378,381",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "BJT"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "An N-type semiconductor having uniform doping is biased as shown in the figure.\n\nIf $E_C$ is the lowest energy level of the conduction band, $E_V$ is the highest energy level of the valance band and $E_F$ is the Fermi level, which one of the following represents the energy band diagram for the biased N-type semiconductor?",
+          "image": "q36.png",
+          "optionImages": {
+            "A": "q36-a.png",
+            "B": "q36-b.png",
+            "C": "q36-c.png",
+            "D": "q36-d.png"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electronic Devices",
+          "topic": "Energy Bands",
+          "note": "\"valance band\" is printed so."
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the common-collector amplifier in the figure (bias circuitry ensures that the transistor operates in forward active region, but has been omitted for simplicity). Let $I_C$ be the collector current, $V_{BE}$ be the base-emitter voltage and $V_T$ be the thermal voltage. Also, $g_m$ and $r_o$ are the small-signal transconductance and output resistance of the transistor, respectively. Which one of the following conditions ensures a nearly constant small signal voltage gain for a wide range of values of $R_E$?",
+          "image": "q37.png",
+          "options": {
+            "A": "$g_m R_E \\ll 1$",
+            "B": "$I_C R_E \\gg V_T$",
+            "C": "$g_m r_o \\gg 1$",
+            "D": "$V_{BE} \\gg V_T$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog Circuits",
+          "topic": "BJT Amplifiers"
+        },
+        {
+          "number": 38,
+          "type": "NUMERIC",
+          "text": "A BJT in a common-base configuration is used to amplify a signal received by a 50 Ω antenna. Assume kT/q = 25 mV. The value of the collector bias current (in mA) required to match the input impedance of the amplifier to the impedance of the antenna is ______.",
+          "answer": "0.49,0.51",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "BJT Amplifiers"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "For the common collector amplifier shown in the figure, the BJT has high $\\beta$, negligible $V_{CE(sat)}$, and $V_{BE} = 0.7$ V. The maximum undistorted peak-to-peak output voltage $v_o$ (in Volts) is ______.",
+          "image": "q39.png",
+          "answer": "9.39,9.41",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "BJT Amplifiers"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "An 8-to-1 multiplexer is used to implement a logical function $Y$ as shown in the figure. The output $Y$ is given by",
+          "image": "q40.png",
+          "options": {
+            "A": "$Y = A\\overline{B}C + A\\overline{C}D$",
+            "B": "$Y = \\overline{A}BC + A\\overline{B}D$",
+            "C": "$Y = AB\\overline{C} + \\overline{A}CD$",
+            "D": "$Y = \\overline{A}\\,\\overline{B}D + A\\overline{B}C$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "Multiplexers"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "A 16-bit ripple carry adder is realized using 16 identical full adders (FA) as shown in the figure. The carry-propagation delay of each FA is 12 ns and the sum-propagation delay of each FA is 15 ns. The worst case delay (in ns) of this 16-bit adder will be ______.",
+          "image": "q41.png",
+          "answer": "194.9,195.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Digital Circuits",
+          "topic": "Adders"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "An 8085 microprocessor executes “STA 1234H” with starting address location 1FFEH (STA copies the contents of the Accumulator to the 16-bit address location). While the instruction is fetched and executed, the sequence of values written at the address pins $A_{15} - A_8$ is",
+          "options": {
+            "A": "1FH, 1FH, 20H, 12H",
+            "B": "1FH, FEH, 1FH, FFH, 12H",
+            "C": "1FH, 1FH, 12H, 12H",
+            "D": "1FH, 1FH, 12H, 20H, 12H"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "Microprocessor 8085"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "A stable linear time invariant (LTI) system has a transfer function $H(s) = \\frac{1}{s^2+s-6}$. To make this system causal it needs to be cascaded with another LTI system having a transfer function $H_1(s)$. A correct choice for $H_1(s)$ among the following options is",
+          "options": {
+            "A": "$s + 3$",
+            "B": "$s - 2$",
+            "C": "$s - 6$",
+            "D": "$s + 1$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "LTI Systems"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "A causal LTI system has zero initial conditions and impulse response $h(t)$. Its input $x(t)$ and output $y(t)$ are related through the linear constant-coefficient differential equation\n$$\\frac{d^2y(t)}{dt^2} + \\alpha\\frac{dy(t)}{dt} + \\alpha^2 y(t) = x(t).$$\nLet another signal $g(t)$ be defined as\n$$g(t) = \\alpha^2 \\int_{0}^{t} h(\\tau)\\,d\\tau + \\frac{dh(t)}{dt} + \\alpha h(t).$$\nIf $G(s)$ is the Laplace transform of $g(t)$, then the number of poles of $G(s)$ is ______.",
+          "answer": "0.99,1.01",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "The $N$-point DFT $X$ of a sequence $x[n]$, $0 \\le n \\le N - 1$ is given by\n$$X[k] = \\frac{1}{\\sqrt{N}} \\sum_{n=0}^{N-1} x[n]e^{-j\\frac{2\\pi}{N}nk}, \\quad 0 \\le k \\le N - 1.$$\nDenote this relation as $X = DFT(x)$. For $N = 4$, which one of the following sequences satisfies $DFT(DFT(x)) = x$?",
+          "options": {
+            "A": "$x = [1\\ \\ 2\\ \\ 3\\ \\ 4]$",
+            "B": "$x = [1\\ \\ 2\\ \\ 3\\ \\ 2]$",
+            "C": "$x = [1\\ \\ 3\\ \\ 2\\ \\ 2]$",
+            "D": "$x = [1\\ \\ 2\\ \\ 2\\ \\ 3]$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Discrete Fourier Transform"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "The state transition matrix $\\phi(t)$ of a system $\\begin{bmatrix} \\dot{x}_1 \\\\ \\dot{x}_2 \\end{bmatrix} = \\begin{bmatrix} 0 & 1 \\\\ 0 & 0 \\end{bmatrix} \\begin{bmatrix} x_1 \\\\ x_2 \\end{bmatrix}$ is",
+          "options": {
+            "A": "$\\begin{bmatrix} t & 1 \\\\ 1 & 0 \\end{bmatrix}$",
+            "B": "$\\begin{bmatrix} 1 & 0 \\\\ t & 1 \\end{bmatrix}$",
+            "C": "$\\begin{bmatrix} 0 & 1 \\\\ 1 & t \\end{bmatrix}$",
+            "D": "$\\begin{bmatrix} 1 & t \\\\ 0 & 1 \\end{bmatrix}$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "State Space Analysis"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "Consider a transfer function $G_p(s) = \\frac{ps^2+3ps-2}{s^2+(3+p)s+(2-p)}$ with $p$ a positive real parameter. The maximum value of $p$ until which $G_p$ remains stable is ______.",
+          "answer": "1.9,2.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Stability"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "The characteristic equation of a unity negative feedback system is $1 + KG(s) = 0$. The open loop transfer function $G(s)$ has one pole at 0 and two poles at -1. The root locus of the system for varying K is shown in the figure.\n\nThe constant damping ratio line, for $\\xi = 0.5$, intersects the root locus at point A. The distance from the origin to point A is given as 0.5. The value of $K$ at point A is ______.",
+          "image": "q48.png",
+          "answer": "0.32,0.41",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Root Locus"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a communication scheme where the binary valued signal $X$ satisfies $P\\{X = +1\\} = 0.75$ and $P\\{X = -1\\} = 0.25$. The received signal $Y = X + Z$, where $Z$ is a Gaussian random variable with zero mean and variance $\\sigma^2$. The received signal $Y$ is fed to the threshold detector. The output of the threshold detector $\\hat{X}$ is:\n$$\\hat{X} = \\begin{cases} +1, & Y > \\tau \\\\ -1, & Y \\le \\tau. \\end{cases}$$\nTo achieve a minimum probability of error $P\\{\\hat{X} \\ne X\\}$, the threshold $\\tau$ should be",
+          "options": {
+            "A": "strictly positive",
+            "B": "zero",
+            "C": "strictly negative",
+            "D": "strictly positive, zero, or strictly negative depending on the nonzero value of $\\sigma^2$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Communications",
+          "topic": "Detection Theory"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "Consider the Z-channel given in the figure. The input is 0 or 1 with equal probability.\n\nIf the output is 0, the probability that the input is also 0 equals ______",
+          "image": "q50.png",
+          "answer": "0.79,0.81",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Information Theory"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "An M-level PSK modulation scheme is used to transmit independent binary digits over a band-pass channel with bandwidth 100 kHz. The bit rate is 200 kbps and the system characteristic is a raised-cosine spectrum with 100% excess bandwidth. The minimum value of M is ______.",
+          "answer": "15.9,16.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Digital Modulation"
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a discrete-time channel $Y = X + Z$, where the additive noise $Z$ is signal-dependent. In particular, given the transmitted symbol $X \\in \\{-a, +a\\}$ at any instant, the noise sample $Z$ is chosen independently from a Gaussian distribution with mean $\\beta X$ and unit variance. Assume a threshold detector with zero threshold at the receiver.\n\nWhen $\\beta = 0$, the BER was found to be $Q(a) = 1 \\times 10^{-8}$.\n($Q(v) = \\frac{1}{\\sqrt{2\\pi}} \\int_{v}^{\\infty} e^{-u^2/2}\\,du$, and for $v > 1$, use $Q(v) \\approx e^{-v^2/2}$)\n\nWhen $\\beta = -0.3$, the BER is closest to",
+          "options": {
+            "A": "$10^{-7}$",
+            "B": "$10^{-6}$",
+            "C": "$10^{-4}$",
+            "D": "$10^{-2}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Communications",
+          "topic": "Detection Theory"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "The electric field (assumed to be one-dimensional) between two points A and B is shown. Let $\\psi_A$ and $\\psi_B$ be the electrostatic potentials at A and B, respectively. The value of $\\psi_B - \\psi_A$ in Volts is ______.",
+          "image": "q53.png",
+          "answer": "-15.1,-14.9",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Electrostatics"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "Given $\\vec{F} = z\\hat{a}_x + x\\hat{a}_y + y\\hat{a}_z$. If $S$ represents the portion of the sphere $x^2 + y^2 + z^2 = 1$ for $z \\ge 0$, then $\\int_{s} \\nabla \\times \\vec{F} \\cdot \\vec{ds}$ is ______.",
+          "answer": "3.13,3.15",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 55,
+          "type": "SINGLE_CORRECT",
+          "text": "If $\\vec{E} = -(2y^3 - 3yz^2)\\hat{x} - (6xy^2 - 3xz^2)\\hat{y} + (6xyz)\\hat{z}$ is the electric field in a source free region, a valid expression for the electrostatic potential is",
+          "options": {
+            "A": "$xy^3 - yz^2$",
+            "B": "$2xy^3 - xyz^2$",
+            "C": "$y^3 + xyz^2$",
+            "D": "$2xy^3 - 3xyz^2$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetics",
+          "topic": "Electrostatics"
+        }
+      ]
+    }
+  ]
+}

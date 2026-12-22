@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "1.0",
+  "id": "upsc-mains-essay-2022",
+  "exam": "UPSC",
+  "branch": "MAINS-ESSAY",
+  "year": 2022,
+  "set": null,
+  "title": "UPSC Civil Services Main Examination 2022, Essay",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 250,
+  "totalQuestions": 8,
+  "source": {
+    "site": "https://www.upsc.gov.in/archived-exam-documents/question-papers/",
+    "file": "essay-3-1.pdf",
+    "answerKey": "none"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "Section A",
+      "instruction": "Write two essays, choosing one topic from each of the Sections A and B, in about 1000-1200 words each.",
+      "attempt": 1,
+      "questions": [
+        {
+          "number": 1,
+          "type": "DESCRIPTIVE",
+          "text": "Forests are the best case studies for economic excellence",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Environment and economy"
+        },
+        {
+          "number": 2,
+          "type": "DESCRIPTIVE",
+          "text": "Poets are the unacknowledged legislators of the world",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Literature and society"
+        },
+        {
+          "number": 3,
+          "type": "DESCRIPTIVE",
+          "text": "History is a series of victories won by the scientific man over the romantic man",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "History and science"
+        },
+        {
+          "number": 4,
+          "type": "DESCRIPTIVE",
+          "text": "A ship in harbour is safe, but that is not what ship is for",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Courage and purpose",
+          "note": "Printed 'what ship is for', without an article before 'ship'."
+        }
+      ]
+    },
+    {
+      "title": "Section B",
+      "instruction": "Write two essays, choosing one topic from each of the Sections A and B, in about 1000-1200 words each.",
+      "attempt": 1,
+      "questions": [
+        {
+          "number": 5,
+          "type": "DESCRIPTIVE",
+          "text": "The time to repair the roof is when the sun is shining",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Foresight and timely action"
+        },
+        {
+          "number": 6,
+          "type": "DESCRIPTIVE",
+          "text": "You cannot step twice in the same river",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Change"
+        },
+        {
+          "number": 7,
+          "type": "DESCRIPTIVE",
+          "text": "A smile is the chosen vehicle for all ambiguities",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Human expression"
+        },
+        {
+          "number": 8,
+          "type": "DESCRIPTIVE",
+          "text": "Just because you have a choice, it does not mean that any of them has to be right",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Choice and judgement"
+        }
+      ]
+    }
+  ]
+}

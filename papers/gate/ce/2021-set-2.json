@@ -1,0 +1,919 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ce-2021-set-2",
+  "exam": "GATE",
+  "branch": "CE",
+  "year": 2021,
+  "set": 2,
+  "title": "GATE 2021 Civil Engineering, Set 2",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2026.iitg.ac.in",
+    "file": "CE2-2021.pdf",
+    "answerKey": "official"
+  },
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "(i) Arun and Aparna are here.\n(ii) Arun and Aparna is here.\n(iii) Arun’s families is here.\n(iv) Arun’s family is here.\n\nWhich of the above sentences are grammatically CORRECT?",
+          "options": {
+            "A": "(i) and (ii)",
+            "B": "(i) and (iv)",
+            "C": "(ii) and (iv)",
+            "D": "(iii) and (iv)"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Grammar"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The mirror image of the above text about the x-axis is",
+          "image": "ga-q2.png",
+          "optionImages": {
+            "A": "ga-q2-a.png",
+            "B": "ga-q2-b.png",
+            "C": "ga-q2-c.png",
+            "D": "ga-q2-d.png"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Mirror Image"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Two identical cube shaped dice each with faces numbered 1 to 6 are rolled simultaneously. The probability that an even number is rolled out on each dice is:",
+          "options": {
+            "A": "$\\frac{1}{36}$",
+            "B": "$\\frac{1}{12}$",
+            "C": "$\\frac{1}{8}$",
+            "D": "$\\frac{1}{4}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "$\\oplus$ and $\\odot$ are two operators on numbers $p$ and $q$ such that\n\n$p \\odot q = p - q$, and $p \\oplus q = p \\times q$\n\nThen, $(9 \\odot (6 \\oplus 7)) \\odot (7 \\oplus (6 \\odot 5)) =$",
+          "options": {
+            "A": "40",
+            "B": "$-26$",
+            "C": "$-33$",
+            "D": "$-40$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Coded Operations"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Four persons P, Q, R and S are to be seated in a row. R should not be seated at the second position from the left end of the row. The number of distinct seating arrangements possible is:",
+          "options": {
+            "A": "6",
+            "B": "9",
+            "C": "18",
+            "D": "24"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Seating Arrangement"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "On a planar field, you travelled 3 units East from a point O. Next you travelled 4 units South to arrive at point P. Then you travelled from P in the North-East direction such that you arrive at a point that is 6 units East of point O. Next, you travelled in the North-West direction, so that you arrive at point Q that is 8 units North of point P.\n\nThe distance of point Q to point O, in the same units, should be ______",
+          "options": {
+            "A": "3",
+            "B": "4",
+            "C": "5",
+            "D": "6"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Directions"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "The author said, “Musicians rehearse before their concerts. Actors rehearse their roles before the opening of a new play. On the other hand, I find it strange that many public speakers think they can just walk on to the stage and start speaking. In my opinion, it is no less important for public speakers to rehearse their talks.”\n\nBased on the above passage, which one of the following is TRUE?",
+          "options": {
+            "A": "The author is of the opinion that rehearsing is important for musicians, actors and public speakers.",
+            "B": "The author is of the opinion that rehearsing is less important for public speakers than for musicians and actors.",
+            "C": "The author is of the opinion that rehearsing is more important only for musicians than public speakers.",
+            "D": "The author is of the opinion that rehearsal is more important for actors than musicians."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "1. Some football players play cricket.\n2. All cricket players play hockey.\n\nAmong the options given below, the statement that logically follows from the two statements 1 and 2 above, is:",
+          "options": {
+            "A": "No football player plays hockey.",
+            "B": "Some football players play hockey.",
+            "C": "All football players play hockey.",
+            "D": "All hockey players play football."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Syllogism"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "In the figure shown above, PQRS is a square. The shaded portion is formed by the intersection of sectors of circles with radius equal to the side of the square and centers at S and Q.\n\nThe probability that any point picked randomly within the square falls in the shaded area is ______",
+          "image": "ga-q9.png",
+          "options": {
+            "A": "$4 - \\frac{\\pi}{2}$",
+            "B": "$\\frac{1}{2}$",
+            "C": "$\\frac{\\pi}{2} - 1$",
+            "D": "$\\frac{\\pi}{4}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Geometric Probability"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "In an equilateral triangle PQR, side PQ is divided into four equal parts, side QR is divided into six equal parts and side PR is divided into eight equal parts. The length of each subdivided part in cm is an integer.\n\nThe minimum area of the triangle PQR possible, in $\\text{cm}^2$, is",
+          "options": {
+            "A": "18",
+            "B": "24",
+            "C": "$48\\sqrt{3}$",
+            "D": "$144\\sqrt{3}$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Geometry"
+        }
+      ]
+    },
+    {
+      "title": "Civil Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of $\\lim_{x \\to \\infty}\\frac{x\\ln(x)}{1+x^2}$ is",
+          "options": {
+            "A": "0",
+            "B": "1.0",
+            "C": "0.5",
+            "D": "$\\infty$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Limits"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The rank of the matrix $\\begin{bmatrix} 5 & 0 & -5 & 0 \\\\ 0 & 2 & 0 & 1 \\\\ -5 & 0 & 5 & 0 \\\\ 0 & 1 & 0 & 2 \\end{bmatrix}$ is",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Rank of a Matrix"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "The unit normal vector to the surface $X^2 + Y^2 + Z^2 - 48 = 0$ at the point (4, 4, 4) is",
+          "options": {
+            "A": "$\\frac{1}{\\sqrt{2}}, \\frac{1}{\\sqrt{2}}, \\frac{1}{\\sqrt{2}}$",
+            "B": "$\\frac{1}{\\sqrt{3}}, \\frac{1}{\\sqrt{3}}, \\frac{1}{\\sqrt{3}}$",
+            "C": "$\\frac{2}{\\sqrt{2}}, \\frac{2}{\\sqrt{2}}, \\frac{2}{\\sqrt{2}}$",
+            "D": "$\\frac{1}{\\sqrt{5}}, \\frac{1}{\\sqrt{5}}, \\frac{1}{\\sqrt{5}}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "If $A$ is a square matrix then orthogonality property mandates",
+          "options": {
+            "A": "$AA^{\\text{T}} = I$",
+            "B": "$AA^{\\text{T}} = 0$",
+            "C": "$AA^{\\text{T}} = A^{-1}$",
+            "D": "$AA^{\\text{T}} = A^2$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrix Algebra"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "In general, the CORRECT sequence of surveying operations is",
+          "options": {
+            "A": "Field observations → Reconnaissance → Data analysis → Map making",
+            "B": "Data analysis → Reconnaissance → Field observations → Map making",
+            "C": "Reconnaissance → Field observations → Data analysis → Map making",
+            "D": "Reconnaissance → Data analysis → Field observations → Map making"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geomatics Engineering",
+          "topic": "Surveying"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Strain hardening of structural steel means",
+          "options": {
+            "A": "experiencing higher stress than yield stress with increased deformation",
+            "B": "strengthening steel member externally for reducing strain experienced",
+            "C": "strain occurring before plastic flow of steel material",
+            "D": "decrease in the stress experienced with increasing strain"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Construction Materials and Management",
+          "topic": "Structural Steel"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "A single story building model is shown in the figure. The rigid bar of mass ‘$m$’ is supported by three massless elastic columns whose ends are fixed against rotation. For each of the columns, the applied lateral force ($P$) and corresponding moment ($M$) are also shown in the figure. The lateral deflection ($\\delta$) of the bar is given by $\\delta = \\frac{PL^3}{12EI}$, where $L$ is the effective length of the column, $E$ is the Young’s modulus of elasticity and $I$ is the area moment of inertia of the column cross-section with respect to its neutral axis.\n\nFor the lateral deflection profile of the columns as shown in the figure, the natural frequency of the system for horizontal oscillation is",
+          "image": "q7.png",
+          "options": {
+            "A": "$6\\sqrt{\\frac{EI}{mL^3}}$ rad/s",
+            "B": "$\\frac{1}{L}\\sqrt{\\frac{2EI}{m}}$ rad/s",
+            "C": "$2\\sqrt{\\frac{6EI}{mL^3}}$ rad/s",
+            "D": "$\\frac{2}{L}\\sqrt{\\frac{EI}{m}}$ rad/s"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Structural Dynamics"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Seasoning of timber for use in construction is done essentially to",
+          "options": {
+            "A": "increase strength and durability",
+            "B": "smoothen timber surfaces",
+            "C": "remove knots from timber logs",
+            "D": "cut timber in right season and geometry"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Construction Materials and Management",
+          "topic": "Timber"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "In case of bids in Two-Envelop System, the correct option is",
+          "options": {
+            "A": "Technical bid is opened first",
+            "B": "Financial bid is opened first",
+            "C": "Both (Technical and Financial) bids are opened simultaneously",
+            "D": "Either of the two (Technical and Financial) bids can be opened first"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Construction Materials and Management",
+          "topic": "Tendering",
+          "note": "\"Two-Envelop System\" is printed this way."
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "The most appropriate triaxial test to assess the long-term stability of an excavated clay slope is",
+          "options": {
+            "A": "consolidated drained test",
+            "B": "unconsolidated undrained test",
+            "C": "consolidated undrained test",
+            "D": "unconfined compression test"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Shear Strength"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "As per the Unified Soil Classification System (USCS), the type of soil represented by ‘MH’ is",
+          "options": {
+            "A": "Inorganic silts of high plasticity with liquid limit more than 50%",
+            "B": "Inorganic silts of low plasticity with liquid limit less than 50%",
+            "C": "Inorganic clays of high plasticity with liquid limit less than 50%",
+            "D": "Inorganic clays of low plasticity with liquid limit more than 50%"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Soil Classification"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "The ratio of the momentum correction factor to the energy correction factor for a laminar flow in a pipe is",
+          "options": {
+            "A": "$\\frac{1}{2}$",
+            "B": "$\\frac{2}{3}$",
+            "C": "1",
+            "D": "$\\frac{3}{2}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Pipe Flow"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "Relationship between traffic speed and density is described using a negatively sloped straight line. If $v_f$ is the free-flow speed then the speed at which the maximum flow occurs is",
+          "options": {
+            "A": "0",
+            "B": "$\\frac{v_f}{4}$",
+            "C": "$\\frac{v_f}{2}$",
+            "D": "$v_f$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Flow"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Determine the correctness or otherwise of the following Assertion [a] and the Reason [r].\n\nAssertion [a]: One of the best ways to reduce the amount of solid wastes is to reduce the consumption of raw materials.\n\nReason [r]: Solid wastes are seldom generated when raw materials are converted to goods for consumption.",
+          "options": {
+            "A": "Both [a] and [r] are true and [r] is the correct reason for [a]",
+            "B": "Both [a] and [r] are true but [r] is not the correct reason for [a]",
+            "C": "Both [a] and [r] are false",
+            "D": "[a] is true but [r] is false"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Solid Waste Management"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "The hardness of a water sample is measured directly by titration with 0.01 M solution of ethylenediamine tetraacetic acid (EDTA) using eriochrome black T (EBT) as an indicator. The EBT reacts and forms complexes with divalent metallic cations present in the water. During titration, the EDTA replaces the EBT in the complex. When the replacement of EBT is complete at the end point of the titration, the colour of the solution changes from",
+          "options": {
+            "A": "blue-green to reddish brown",
+            "B": "blue to colourless",
+            "C": "reddish brown to pinkish yellow",
+            "D": "wine red to blue"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Water Quality"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "The softening point of bitumen has the same unit as that of",
+          "options": {
+            "A": "distance",
+            "B": "temperature",
+            "C": "time",
+            "D": "viscosity"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Highway Materials"
+        },
+        {
+          "number": 17,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Which of the following statement(s) is/are correct?",
+          "options": {
+            "A": "Increased levels of carbon monoxide in the indoor environment result in the formation of carboxyhemoglobin and the long term exposure becomes a cause of cardiovascular diseases.",
+            "B": "Volatile organic compounds act as one of the precursors to the formation of photochemical smog in the presence of sunlight.",
+            "C": "Long term exposure to the increased level of photochemical smog becomes a cause of chest constriction and irritation of the mucous membrane.",
+            "D": "Increased levels of volatile organic compounds in the indoor environment will result in the formation of photochemical smog which is a cause of cardiovascular diseases."
+          },
+          "answer": "A,B,C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Air Pollution"
+        },
+        {
+          "number": 18,
+          "type": "NUMERIC",
+          "text": "The value (round off to one decimal place) of $\\int_{-1}^{1} x\\,e^{|x|}\\,dx$ is ______",
+          "answer": "0.0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Definite Integrals"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "A solid circular torsional member OPQ is subjected to torsional moments as shown in the figure (not to scale). The yield shear strength of the constituent material is 160 MPa.\n\nThe absolute maximum shear stress in the member (in MPa, round off to one decimal place) is ______",
+          "image": "q19.png",
+          "answer": "14,16",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Torsion"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "A propped cantilever beam XY, with an internal hinge at the middle, is carrying a uniformly distributed load of 10 kN/m, as shown in the figure.\n\nThe vertical reaction at support X (in kN, in integer) is ______",
+          "image": "q20.png",
+          "answer": "30",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Beams"
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "The internal ($d_i$) and external ($d_o$) diameters of a Shelby sampler are 48 mm and 52 mm, respectively. The area ratio ($A_r$) of the sampler (in %, round off to two decimal places) is ______",
+          "answer": "17.25,17.45",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Soil Sampling"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "A 12-hour unit hydrograph (of 1 cm excess rainfall) of a catchment is of a triangular shape with a base width of 144 hour and a peak discharge of 23 $\\text{m}^3\\text{/s}$. The area of the catchment (in $\\text{km}^2$, round off to the nearest integer) is ______",
+          "answer": "595,598",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Unit Hydrograph"
+        },
+        {
+          "number": 23,
+          "type": "NUMERIC",
+          "text": "A lake has a maximum depth of 60 m. If the mean atmospheric pressure in the lake region is 91 kPa and the unit weight of the lake water is 9790 $\\text{N/m}^3$, the absolute pressure (in kPa, round off to two decimal places) at the maximum depth of the lake is ______",
+          "answer": "677.50,679.50",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Hydrostatics"
+        },
+        {
+          "number": 24,
+          "type": "NUMERIC",
+          "text": "In a three-phase signal system design for a four-leg intersection, the critical flow ratios for each phase are 0.18, 0.32, and 0.22. The total loss time in each of the phases is 2 s. As per Webster’s formula, the optimal cycle length (in s, round off to the nearest integer) is ______",
+          "answer": "48,52",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Signal Design"
+        },
+        {
+          "number": 25,
+          "type": "NUMERIC",
+          "text": "A horizontal angle θ is measured by four different surveyors multiple times and the values reported are given below.\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Surveyor} & \\text{Angle }\\theta & \\text{Number of} \\\\  &  & \\text{observations} \\\\ \\hline 1 & 36^\\circ 30' & 4 \\\\ \\hline 2 & 36^\\circ 00' & 3 \\\\ \\hline 3 & 35^\\circ 30' & 8 \\\\ \\hline 4 & 36^\\circ 30' & 4 \\\\ \\hline \\end{array}$$\n\nThe most probable value of the angle θ (in degree, round off to two decimal places) is ______",
+          "answer": "36",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Geomatics Engineering",
+          "topic": "Theory of Errors"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "If $k$ is a constant, the general solution of $\\frac{dy}{dx} - \\frac{y}{x} = 1$ will be in the form of",
+          "options": {
+            "A": "$y = x\\ln(kx)$",
+            "B": "$y = k\\ln(kx)$",
+            "C": "$y = x\\ln(x)$",
+            "D": "$y = xk\\ln(k)$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "The smallest eigenvalue and the corresponding eigenvector of the matrix $\\begin{bmatrix} 2 & -2 \\\\ -1 & 6 \\end{bmatrix}$, respectively, are",
+          "options": {
+            "A": "1.55 and $\\begin{Bmatrix} 2.00 \\\\ 0.45 \\end{Bmatrix}$",
+            "B": "2.00 and $\\begin{Bmatrix} 1.00 \\\\ 1.00 \\end{Bmatrix}$",
+            "C": "1.55 and $\\begin{Bmatrix} -2.55 \\\\ -0.45 \\end{Bmatrix}$",
+            "D": "1.55 and $\\begin{Bmatrix} 2.00 \\\\ -0.45 \\end{Bmatrix}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues and Eigenvectors"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "A prismatic steel beam is shown in the figure.\n\nThe plastic moment, $M_{\\text{p}}$ calculated for the collapse mechanism using static method and kinematic method is",
+          "image": "q28.png",
+          "options": {
+            "A": "$M_{\\text{p,static}} > \\frac{2PL}{9} = M_{\\text{p,kinematic}}$",
+            "B": "$M_{\\text{p,static}} = \\frac{2PL}{9} \\ne M_{\\text{p,kinematic}}$",
+            "C": "$M_{\\text{p,static}} = \\frac{2PL}{9} = M_{\\text{p,kinematic}}$",
+            "D": "$M_{\\text{p,static}} < \\frac{2PL}{9} = M_{\\text{p,kinematic}}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Plastic Analysis"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "A frame EFG is shown in the figure. All members are prismatic and have equal flexural rigidity. The member FG carries a uniformly distributed load $w$ per unit length. Axial deformation of any member is neglected.\n\nConsidering the joint F being rigid, the support reaction at G is",
+          "image": "q29.png",
+          "options": {
+            "A": "0.375 $wL$",
+            "B": "0.453 $wL$",
+            "C": "0.482 $wL$",
+            "D": "0.500 $wL$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Indeterminate Structures"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "A clay layer of thickness $H$ has a preconsolidation pressure $p_c$ and an initial void ratio $e_0$. The initial effective overburden stress at the mid-height of the layer is $p_0$. At the same location, the increment in effective stress due to applied external load is $\\Delta p$. The compression and swelling indices of the clay are $C_c$ and $C_s$, respectively. If $p_0 < p_c < (p_0 + \\Delta p)$, then the correct expression to estimate the consolidation settlement $(s_c)$ of the clay layer is",
+          "options": {
+            "A": "$s_c = \\frac{H}{1+e_0}\\left[C_c \\log\\frac{p_c}{p_0} + C_s \\log\\frac{p_0+\\Delta p}{p_c}\\right]$",
+            "B": "$s_c = \\frac{H}{1+e_0}\\left[C_s \\log\\frac{p_c}{p_0} + C_c \\log\\frac{p_0+\\Delta p}{p_c}\\right]$",
+            "C": "$s_c = \\frac{H}{1+e_0}\\left[C_c \\log\\frac{p_0}{p_c} + C_s \\log\\frac{p_0+\\Delta p}{p_c}\\right]$",
+            "D": "$s_c = \\frac{H}{1+e_0}\\left[C_s \\log\\frac{p_0}{p_c} + C_c \\log\\frac{p_0+\\Delta p}{p_c}\\right]$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Consolidation"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "A rectangular open channel of 6 m width is carrying a discharge of 20 $\\text{m}^3\\text{/s}$. Consider the acceleration due to gravity as 9.81 $\\text{m/s}^2$ and assume water as incompressible and inviscid. The depth of flow in the channel at which the specific energy of the flowing water is minimum for the given discharge will then be",
+          "options": {
+            "A": "0.82 m",
+            "B": "1.04 m",
+            "C": "2.56 m",
+            "D": "3.18 m"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Water Resources Engineering",
+          "topic": "Open Channel Flow"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "Read the statements given below.\n\n(i) Value of the wind profile exponent for the ‘very unstable’ atmosphere is smaller than the wind profile exponent for the ‘neutral’ atmosphere.\n(ii) Downwind concentration of air pollutants due to an elevated point source will be inversely proportional to the wind speed.\n(iii) Value of the wind profile exponent for the ‘neutral’ atmosphere is smaller than the wind profile exponent for the ‘very unstable’ atmosphere.\n(iv) Downwind concentration of air pollutants due to an elevated point source will be directly proportional to the wind speed.\n\nSelect the correct option.",
+          "options": {
+            "A": "(i) is False and (iii) is True",
+            "B": "(i) is True and (iv) is True",
+            "C": "(ii) is False and (iii) is False",
+            "D": "(iii) is False and (iv) is False"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environmental Engineering",
+          "topic": "Air Pollution"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "A water filtration unit is made of uniform-size sand particles of 0.4 mm diameter with a shape factor of 0.84 and specific gravity of 2.55. The depth of the filter bed is 0.70 m and the porosity is 0.35. The filter bed is to be expanded to a porosity of 0.65 by hydraulic backwash. If the terminal settling velocity of sand particles during backwash is 4.5 cm/s, the required backwash velocity is",
+          "options": {
+            "A": "$5.79 \\times 10^{-3}$ m/s",
+            "B": "$6.35 \\times 10^{-3}$ m/s",
+            "C": "0.69 cm/s",
+            "D": "0.75 cm/s"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environmental Engineering",
+          "topic": "Water Treatment"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "For a given traverse, latitudes and departures are calculated and it is found that sum of latitudes is equal to $+2.1$ m and the sum of departures is equal to $-2.8$ m. The length and bearing of the closing error, respectively, are",
+          "options": {
+            "A": "3.50 m and 53°7'48\" NW",
+            "B": "2.45 m and 53°7'48\" NW",
+            "C": "0.35 m and 53.13° SE",
+            "D": "3.50 m and 53.13° SE"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geomatics Engineering",
+          "topic": "Traversing"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "From laboratory investigations, the liquid limit, plastic limit, natural moisture content and flow index of a soil specimen are obtained as 60%, 27%, 32% and 27, respectively. The corresponding toughness index and liquidity index of the soil specimen, respectively, are",
+          "options": {
+            "A": "0.15 and 1.22",
+            "B": "0.19 and 6.60",
+            "C": "1.22 and 0.15",
+            "D": "6.60 and 0.19"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Index Properties"
+        },
+        {
+          "number": 36,
+          "type": "NUMERIC",
+          "text": "A function is defined in Cartesian coordinate system as $f(x,y) = xe^y$. The value of the directional derivative of the function (in integer) at the point (2, 0) along the direction of the straight line segment from point (2, 0) to point $\\left(\\frac{1}{2},2\\right)$ is ______",
+          "answer": "1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Directional Derivatives"
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "An elevated cylindrical water storage tank is shown in the figure. The tank has inner diameter of 1.5 m. It is supported on a solid steel circular column of diameter 75 mm and total height ($L$) of 4 m. Take, water density = 1000 $\\text{kg/m}^3$ and acceleration due to gravity = 10 $\\text{m/s}^2$.\n\nIf elastic modulus ($E$) of steel is 200 GPa, ignoring self-weight of the tank, for the supporting steel column to remain unbuckled, the maximum depth ($h$) of the water permissible (in m, round off to one decimal place) is ______",
+          "image": "q37.png",
+          "answer": "2.5,2.9",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Buckling of Columns"
+        },
+        {
+          "number": 38,
+          "type": "NUMERIC",
+          "text": "A prismatic fixed-fixed beam, modelled with a total lumped-mass of 10 kg as a single degree of freedom (SDOF) system is shown in the figure.\n\nIf the flexural stiffness of the beam is $4\\pi^2$ kN/m, its natural frequency of vibration (in Hz, in integer) in the flexural mode will be ______",
+          "image": "q38.png",
+          "answer": "10",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Structural Dynamics"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "A perfectly flexible and inextensible cable is shown in the figure (not to scale). The external loads at F and G are acting vertically.\n\nThe magnitude of tension in the cable segment FG (in kN, round off to two decimal places) is ______",
+          "image": "q39.png",
+          "answer": "8.10,8.40",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Cables"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "A fire hose nozzle directs a steady stream of water of velocity 50 m/s at an angle of 45° above the horizontal. The stream rises initially but then eventually falls to the ground. Assume water as incompressible and inviscid. Consider the density of air and the air friction as negligible, and assume the acceleration due to gravity as 9.81 $\\text{m/s}^2$. The maximum height (in m, round off to two decimal places) reached by the stream above the hose nozzle will then be ______",
+          "answer": "63.50,63.90",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Fluid Kinematics"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "A rectangular cross-section of a reinforced concrete beam is shown in the figure. The diameter of each reinforcing bar is 16 mm. The values of modulus of elasticity of concrete and steel are $2.0 \\times 10^4$ MPa and $2.1 \\times 10^5$ MPa, respectively.\n\nThe distance of the centroidal axis from the centerline of the reinforcement ($x$) for the uncracked section (in mm, round off to one decimal place) is ______",
+          "image": "q41.png",
+          "answer": "129.0,130.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Reinforced Concrete"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "The activity details for a small project are given in the Table.\n\n$$\\begin{array}{|l|l|l|}\\hline \\text{Activity} & \\text{Duration (days)} & \\text{Depends on} \\\\ \\hline \\text{A} & 6 & \\text{-} \\\\ \\hline \\text{B} & 10 & \\text{A} \\\\ \\hline \\text{C} & 14 & \\text{A} \\\\ \\hline \\text{D} & 8 & \\text{B} \\\\ \\hline \\text{E} & 12 & \\text{C} \\\\ \\hline \\text{F} & 8 & \\text{C} \\\\ \\hline \\text{G} & 16 & \\text{D, E} \\\\ \\hline \\text{H} & 8 & \\text{F, G} \\\\ \\hline \\text{K} & 2 & \\text{B} \\\\ \\hline \\text{L} & 5 & \\text{G, K} \\\\ \\hline \\end{array}$$\n\nThe total time (in days, in integer) for project completion is ______",
+          "answer": "56",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Construction Materials and Management",
+          "topic": "Project Scheduling"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "An equipment has been purchased at an initial cost of ₹160000 and has an estimated salvage value of ₹10000. The equipment has an estimated life of 5 years. The difference between the book values (in ₹, in integer) obtained at the end of $4^{\\text{th}}$ year using straight line method and sum of years digit method of depreciation is ______",
+          "answer": "20000",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Construction Materials and Management",
+          "topic": "Depreciation"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "A rectangular footing of size 2.8 m × 3.5 m is embedded in a clay layer and a vertical load is placed with an eccentricity of 0.8 m as shown in the figure (not to scale). Take Bearing capacity factors: $N_c$ = 5.14, $N_q$ = 1.0, and $N_\\gamma$ = 0.0; Shape factors: $s_c$ = 1.16, $s_q$ = 1.0 and $s_\\gamma$ = 1.0; Depth factors: $d_c$ = 1.1, $d_q$ = 1.0 and $d_\\gamma$ = 1.0; and Inclination factors: $i_c$ = 1.0 and $i_q$ = 1.0 and $i_\\gamma$ = 1.0.\n\nUsing Meyerhoff’s method, the load (in kN, round off to two decimal places) that can be applied on the footing with a factor of safety of 2.5 is ______",
+          "image": "q44.png",
+          "answer": "439.00,442.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Bearing Capacity"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "The soil profile at a road construction site is as shown in figure (not to scale). A large embankment is to be constructed at the site. The ground water table (GWT) is located at the surface of the clay layer, and the capillary rise in the sandy soil is negligible. The effective stress at the middle of the clay layer after the application of the embankment loading is 180 $\\text{kN/m}^2$. Take unit weight of water, $\\gamma_w$ = 9.81 $\\text{kN/m}^3$.\n\nThe primary consolidation settlement (in m, round off to two decimal places) of the clay layer resulting from this loading will be ______",
+          "image": "q45.png",
+          "answer": "0.32,0.34",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Consolidation"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "Numerically integrate, $f(x) = 10x - 20x^2$ from lower limit $a = 0$ to upper limit $b = 0.5$. Use Trapezoidal rule with five equal subdivisions. The value (in units, round off to two decimal places) obtained is ______",
+          "answer": "0.38,0.42",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Integration"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "The void ratio of a clay soil sample M decreased from 0.575 to 0.510 when the applied pressure is increased from 120 kPa to 180 kPa. For the same increment in pressure, the void ratio of another clay soil sample N decreases from 0.600 to 0.550. If the ratio of hydraulic conductivity of sample M to sample N is 0.125, then the ratio of coefficient of consolidation of sample M to sample N (round off to three decimal places) is ______",
+          "answer": "0.090,0.105",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Consolidation"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "The hyetograph in the figure corresponds to a rainfall event of 3 cm.\n\nIf the rainfall event has produced a direct runoff of 1.6 cm, the $\\phi$-index of the event (in mm/hour, round off to one decimal place) would be ______",
+          "image": "q48.png",
+          "answer": "4.2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Infiltration"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "A venturimeter as shown in the figure (not to scale) is connected to measure the flow of water in a vertical pipe of 20 cm diameter.\n\nAssume g = 9.8 $\\text{m/s}^2$. When the deflection in the mercury manometer is 15 cm, the flow rate (in lps, round off to two decimal places) considering no loss in the venturimeter is ______",
+          "image": "q49.png",
+          "answer": "49.0,50.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Flow Measurement"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "A reservoir with a live storage of 300 million cubic metre irrigates 40000 hectares (1 hectare = $10^4$ $\\text{m}^2$) of a crop with two fillings of the reservoir. If the base period of the crop is 120 days, the duty for this crop (in hectares per cumec, round off to integer) will then be ______",
+          "answer": "689,693",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Irrigation"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "An activated sludge process (ASP) is designed for secondary treatment of 7500 $\\text{m}^3\\text{/day}$ of municipal wastewater. After primary clarifier, the ultimate BOD of the influent, which enters into ASP reactor is 200 mg/L. Treated effluent after secondary clarifier is required to have an ultimate BOD of 20 mg/L. Mix liquor volatile suspended solids (MLVSS) concentration in the reactor and the underflow is maintained as 3000 mg/L and 12000 mg/L, respectively. The hydraulic retention time and mean cell residence time are 0.2 day and 10 days, respectively. A representative flow diagram of the ASP is shown below.\n\nThe underflow volume (in $\\text{m}^3\\text{/day}$, round off to one decimal place) of sludge wastage is ______",
+          "image": "q51.png",
+          "answer": "37.0,38.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Activated Sludge Process"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "A grit chamber of rectangular cross-section is to be designed to remove particles with diameter of 0.25 mm and specific gravity of 2.70. The terminal settling velocity of the particles is estimated as 2.5 cm/s. The chamber is having a width of 0.50 m and has to carry a peak wastewater flow of 9720 $\\text{m}^3\\text{/d}$ giving the depth of flow as 0.75 m. If a flow-through velocity of 0.3 m/s has to be maintained using a proportional weir at the outlet end of the chamber, the minimum length of the chamber (in m, in integer) to remove 0.25 mm particles completely is ______",
+          "answer": "9",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Grit Chamber"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "In an aggregate mix, the proportions of coarse aggregate, fine aggregate and mineral filler are 55%, 40% and 5%, respectively. The values of bulk specific gravity of the coarse aggregate, fine aggregate and mineral filler are 2.55, 2.65 and 2.70, respectively. The bulk specific gravity of the aggregate mix (round off to two decimal places) is ______",
+          "answer": "2.58,2.61",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Bituminous Mix Design"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "The stopping sight distance (SSD) for a level highway is 140 m for the design speed of 90 km/h. The acceleration due to gravity and deceleration rate are 9.81 $\\text{m/s}^2$ and 3.5 $\\text{m/s}^2$, respectively. The perception/reaction time (in s, round off to two decimal places) used in the SSD calculation is ______",
+          "answer": "1.90,2.10",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Sight Distance"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "For a 2° curve on a high speed Broad Gauge (BG) rail section, the maximum sanctioned speed is 100 km/h and the equilibrium speed is 80 km/h. Consider dynamic gauge of BG rail as 1750 mm. The degree of curve is defined as the angle subtended at its center by a 30.5 m arc. The cant deficiency for the curve (in mm, round off to integer) is ______",
+          "answer": "55,59",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Railway Engineering"
+        }
+      ]
+    }
+  ]
+}

@@ -5,7 +5,7 @@ import User from '../models/User';
 import Subject from '../models/Subject';
 import Resource from '../models/Resource';
 import InstitutionMember from '../models/InstitutionMember';
-import { institutionFor, ALL, SHUT, permissionsOf, titleOf } from '../utils/membership';
+import { activeMember, institutionFor, SHUT, permissionsOf, titleOf } from '../utils/membership';
 import InstitutionJoinRequest from '../models/InstitutionJoinRequest';
 import { MembershipApprovalService } from '../services/membership-approval.service';
 import { AttendanceService } from '../services/attendance.service';
@@ -32,12 +32,13 @@ export const getLearningSpaceDetails = async (req: Request, res: Response) => {
       return res.status(404).json({ success: false, message: 'Learning space not found' });
     }
 
-    const member = await InstitutionMember.findOne({ institutionId: id, userId: req.user.id, status: 'Active' });
-    if (!member && req.user.globalRole !== 'Platform Admin') {
+    const member = await activeMember(id, req.user.id);
+    if (!member) {
       return res.status(403).json({ success: false, message: 'Only members can see this' });
     }
 
-    const permissions = member ? permissionsOf(institution, member) : ALL;
+    const permissions = permissionsOf(institution, member);
+    const shut = SHUT.includes(institution.status) && !member.viewer;
 
     // Get statistics
     const studentsCount = await InstitutionMember.countDocuments({ institutionId: id, role: 'Student', status: 'Active' });
@@ -52,16 +53,16 @@ export const getLearningSpaceDetails = async (req: Request, res: Response) => {
       success: true,
       data: {
         ...institutionFor(institution, permissions),
-        myRole: member?.role ?? null,
-        myTitle: member ? titleOf(institution, member) : null,
+        myRole: member.viewer ? null : member.role,
+        myTitle: member.viewer ? null : titleOf(institution, member),
         myPermissions: permissions,
         // For those who answer them: how many join requests are waiting.
-        ...(SHUT.includes(institution.status) ? {} : {
-          ...(await homeworkCounts(id, req.user.id, member?.role)),
+        ...(shut ? {} : {
+          ...(await homeworkCounts(id, req.user.id, member.role)),
           ...(await AttendanceService.tile(institution, member, req.user.id, permissions)),
           ...(await FeesService.tile(institution._id, member, req.user.id, permissions))
         }),
-        waiting: !SHUT.includes(institution.status) && permissions.includes('requests') ? await InstitutionJoinRequest.countDocuments(MembershipApprovalService.needsAnswer(id)) : 0,
+        waiting: !shut && permissions.includes('requests') ? await InstitutionJoinRequest.countDocuments(MembershipApprovalService.needsAnswer(id)) : 0,
         stats: {
           students: studentsCount,
           teachers: teachersCount,

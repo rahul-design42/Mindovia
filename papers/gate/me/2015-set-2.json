@@ -1,0 +1,921 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-me-2015-set-2",
+  "exam": "GATE",
+  "branch": "ME",
+  "year": 2015,
+  "set": 2,
+  "title": "GATE 2015 Mechanical Engineering, Set 2",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "ME2015.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most appropriate word from the options given below to complete the following sentence.\n\nIf the athlete had wanted to come first in the race, he ______ several hours every day.",
+          "options": {
+            "A": "should practise",
+            "B": "should have practised",
+            "C": "practised",
+            "D": "should be practising"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Verb Forms"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most suitable one word substitute for the following expression:\n\nConnotation of a road or way",
+          "options": {
+            "A": "Pertinacious",
+            "B": "Viaticum",
+            "C": "Clandestine",
+            "D": "Ravenous"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the correct verb to fill in the blank below:\n\nLet us ______.",
+          "options": {
+            "A": "introvert",
+            "B": "alternate",
+            "C": "atheist",
+            "D": "altruist"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Find the missing sequence in the letter series below:\nA, CD, GHI, ?, UVWXY",
+          "options": {
+            "A": "LMN",
+            "B": "MNO",
+            "C": "MNOP",
+            "D": "NOPQ"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Letter Series"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "If $x > y > 1$, which of the following $\\underline{\\text{must}}$ be true?\n\ni. $\\ln x > \\ln y$\nii. $e^x > e^y$\niii. $y^x > x^y$\niv. $\\cos x > \\cos y$",
+          "options": {
+            "A": "(i) and (ii)",
+            "B": "(i) and (iii)",
+            "C": "(iii) and (iv)",
+            "D": "(ii) and (iv)"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Inequalities"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Ram and Shyam shared a secret and promised to each other that it would remain between them. Ram expressed himself in one of the following ways as given in the choices below. Identify the correct way as per standard English.",
+          "options": {
+            "A": "It would remain between you and me.",
+            "B": "It would remain between I and you.",
+            "C": "It would remain between you and I.",
+            "D": "It would remain with me."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Grammar"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "In the following question, the first and the last sentence of the passage are in order and numbered 1 and 6. The rest of the passage is split into 4 parts and numbered as 2, 3, 4, and 5. These 4 parts are not arranged in proper order. Read the sentences and arrange them in a logical sequence to make a passage and choose the correct sequence from the given options.\n\n1. On Diwali, the family rises early in the morning.\n2. The whole family, including the young and the old enjoy doing this.\n3. Children let off fireworks later in the night with their friends.\n4. At sunset, the lamps are lit and the family performs various rituals.\n5. Father, mother, and children visit relatives and exchange gifts and sweets.\n6. Houses look so pretty with lighted lamps all around.",
+          "options": {
+            "A": "2,5,3,4",
+            "B": "5,2,4,3",
+            "C": "3,5,4,2",
+            "D": "4,5,2,3"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Sentence Ordering"
+        },
+        {
+          "number": 8,
+          "type": "NUMERIC",
+          "text": "From a circular sheet of paper of radius 30 cm, a sector of 10% area is removed. If the remaining part is used to make a conical surface, then the ratio of the radius and height of the cone is ______.",
+          "answer": "1.9,2.2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "General Aptitude",
+          "topic": "Mensuration"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "$\\log \\tan 1^\\circ + \\log \\tan 2^\\circ + \\ldots\\ldots + \\log \\tan 89^\\circ$ is….",
+          "options": {
+            "A": "1",
+            "B": "$1/\\sqrt{2}$",
+            "C": "0",
+            "D": "$-1$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logarithms"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Ms. X will be in Bagdogra from 01/05/2014 to 20/05/2014 and from 22/05/2014 to 31/05/2014. On the morning of 21/05/2014, she will reach Kochi via Mumbai.\n\nWhich one of the statements below is logically valid and can be inferred from the above sentences?",
+          "options": {
+            "A": "Ms. X will be in Kochi for one day, only in May.",
+            "B": "Ms. X will be in Kochi for only one day in May.",
+            "C": "Ms. X will be only in Kochi for one day in May.",
+            "D": "Only Ms. X will be in Kochi for one day in May."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical Inference"
+        }
+      ]
+    },
+    {
+      "title": "Mechanical Engineering",
+      "questions": [
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "At least one eigenvalue of a singular matrix is",
+          "options": {
+            "A": "positive",
+            "B": "zero",
+            "C": "negative",
+            "D": "imaginary"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "At $x = 0$, the function $f(x) = |x|$ has",
+          "options": {
+            "A": "a minimum",
+            "B": "a maximum",
+            "C": "a point of inflexion",
+            "D": "neither a maximum nor minimum"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "Curl of vector $\\mathbf{V}(x,y,z) = 2x^2\\mathbf{i} + 3z^2\\mathbf{j} + y^3\\mathbf{k}$ at $x = y = z = 1$ is",
+          "options": {
+            "A": "$-3\\mathbf{i}$",
+            "B": "$3\\mathbf{i}$",
+            "C": "$3\\mathbf{i} - 4\\mathbf{j}$",
+            "D": "$3\\mathbf{i} - 6\\mathbf{k}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "The Laplace transform of $e^{i5t}$ where $i = \\sqrt{-1}$, is",
+          "options": {
+            "A": "$\\frac{s - 5i}{s^2 - 25}$",
+            "B": "$\\frac{s + 5i}{s^2 + 25}$",
+            "C": "$\\frac{s + 5i}{s^2 - 25}$",
+            "D": "$\\frac{s - 5i}{s^2 + 25}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 15,
+          "type": "NUMERIC",
+          "text": "Three vendors were asked to supply a very high precision component. The respective probabilities of their meeting the strict design specifications are 0.8, 0.7 and 0.5. Each vendor supplies one component. The probability that out of total three components supplied by the vendors, at least one will meet the design specification is ______",
+          "answer": "0.96,0.98",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 16,
+          "type": "NUMERIC",
+          "text": "A small ball of mass 1 kg moving with a velocity of 12 m/s undergoes a direct central impact with a stationary ball of mass 2 kg. The impact is perfectly elastic. The speed (in m/s) of 2 kg mass ball after the impact will be ______",
+          "answer": "7.8,8.2",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Impact"
+        },
+        {
+          "number": 17,
+          "type": "NUMERIC",
+          "text": "A rod is subjected to a uni-axial load within linear elastic limit. When the change in the stress is 200 MPa, the change in the strain is 0.001. If the Poisson’s ratio of the rod is 0.3, the modulus of rigidity (in GPa) is ______",
+          "answer": "76,78",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Elastic Constants"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "A gas is stored in a cylindrical tank of inner radius 7 m and wall thickness 50 mm. The gage pressure of the gas is 2 MPa. The maximum shear stress (in MPa) in the wall is",
+          "options": {
+            "A": "35",
+            "B": "70",
+            "C": "140",
+            "D": "280"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Mechanics of Materials",
+          "topic": "Thin Cylinders"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "The number of degrees of freedom of the planetary gear train shown in the figure is",
+          "image": "q19.png",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "2",
+            "D": "3"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Degrees of Freedom"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "In a spring-mass system, the mass is $m$ and the spring constant is $k$. The critical damping coefficient of the system is 0.1 kg/s. In another spring-mass system, the mass is $2m$ and the spring constant is $8k$. The critical damping coefficient (in kg/s) of this system is ______",
+          "answer": "0.38,0.42",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Damped Vibration"
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "The uniaxial yield stress of a material is 300 MPa. According to von Mises criterion, the shear yield stress (in MPa) of the material is ______",
+          "answer": "171,175",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Static Failure Theories"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "If the fluid velocity for a potential flow is given by $\\mathbf{V}(x,y) = u(x,y)\\mathbf{i} + v(x,y)\\mathbf{j}$ with usual notations, then the slope of the potential line at $(x,y)$ is",
+          "options": {
+            "A": "$\\frac{v}{u}$",
+            "B": "$-\\frac{u}{v}$",
+            "C": "$\\frac{v^2}{u^2}$",
+            "D": "$\\frac{u}{v}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Potential Flow"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following statements regarding a Rankine cycle with reheating are TRUE?\n\n(i) increase in average temperature of heat addition\n(ii) reduction in thermal efficiency\n(iii) drier steam at the turbine exit",
+          "options": {
+            "A": "only (i) and (ii) are correct",
+            "B": "only (ii) and (iii) are correct",
+            "C": "only (i) and (iii) are correct",
+            "D": "(i), (ii) and (iii) are correct"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Rankine Cycle"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "Within a boundary layer for a steady incompressible flow, the Bernoulli equation",
+          "options": {
+            "A": "holds because the flow is steady",
+            "B": "holds because the flow is incompressible",
+            "C": "holds because the flow is transitional",
+            "D": "does not hold because the flow is frictional"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Boundary Layer"
+        },
+        {
+          "number": 25,
+          "type": "NUMERIC",
+          "text": "If a foam insulation is added to a 4 cm outer diameter pipe as shown in the figure, the critical radius of insulation (in cm) is ______",
+          "image": "q25.png",
+          "answer": "4.9,5.1",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Critical Radius of Insulation"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "In the laminar flow of air ($Pr = 0.7$) over a heated plate, if $\\delta$ and $\\delta_T$ denote, respectively, the hydrodynamic and thermal boundary layer thicknesses, then",
+          "options": {
+            "A": "$\\delta = \\delta_T$",
+            "B": "$\\delta > \\delta_T$",
+            "C": "$\\delta < \\delta_T$",
+            "D": "$\\delta = 0$ but $\\delta_T \\ne 0$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Heat Transfer",
+          "topic": "Thermal Boundary Layer"
+        },
+        {
+          "number": 27,
+          "type": "NUMERIC",
+          "text": "The COP of a Carnot heat pump operating between $6\\ ^\\circ$C and $37\\ ^\\circ$C is ______",
+          "answer": "9.8,10.2",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Refrigeration and Heat Pumps"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "The Van der Waals equation of state is $\\left(p + \\frac{a}{v^2}\\right)(v - b) = RT$, where $p$ is pressure, $v$ is specific volume, $T$ is temperature and $R$ is characteristic gas constant. The SI unit of $a$ is",
+          "options": {
+            "A": "J/kg-K",
+            "B": "$\\text{m}^3\\text{/kg}$",
+            "C": "$\\text{m}^5\\text{/kg-s}^2$",
+            "D": "Pa/kg"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Equation of State"
+        },
+        {
+          "number": 29,
+          "type": "NUMERIC",
+          "text": "A rope-brake dynamometer attached to the crank shaft of an I.C. engine measures a brake power of 10 kW when the speed of rotation of the shaft is 400 rad/s. The shaft torque (in N-m) sensed by the dynamometer is ______",
+          "answer": "24,26",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Internal Combustion Engines"
+        },
+        {
+          "number": 30,
+          "type": "NUMERIC",
+          "text": "The atomic packing factor for a material with body centered cubic structure is ______",
+          "answer": "0.66,0.69",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Crystal Structure"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "The primary mechanism of material removal in electrochemical machining (ECM) is",
+          "options": {
+            "A": "chemical corrosion",
+            "B": "etching",
+            "C": "ionic dissolution",
+            "D": "spark erosion"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Non-traditional Machining"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following statements is TRUE?",
+          "options": {
+            "A": "The ‘GO’ gage controls the upper limit of a hole",
+            "B": "The ‘NO GO’ gage controls the lower limit of a shaft",
+            "C": "The ‘GO’ gage controls the lower limit of a hole",
+            "D": "The ‘NO GO’ gage controls the lower limit of a hole"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metrology and Inspection"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "During the development of a product, an entirely new process plan is made based on design logic, examination of geometry and tolerance information. This type of process planning is known as",
+          "options": {
+            "A": "retrieval",
+            "B": "generative",
+            "C": "variant",
+            "D": "group technology based"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Process Planning"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "Annual demand of a product is 50000 units and the ordering cost is Rs. 7000 per order. Considering the basic economic order quantity model, the economic order quantity is 10000 units. When the annual inventory cost is minimized, the annual inventory holding cost (in Rs.) is ______",
+          "answer": "34000,36000",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "Inventory Control"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "Sales data of a product is given in the following table:\n$$\\begin{array}{|c|c|c|c|c|c|}\\hline \\text{Month} & \\text{January} & \\text{February} & \\text{March} & \\text{April} & \\text{May} \\\\ \\hline \\begin{array}{c} \\text{Number of} \\\\ \\text{units sold} \\end{array} & 10 & 11 & 16 & 19 & 25 \\\\ \\hline \\end{array}$$\nRegarding forecast for the month of June, which one of the following statements is TRUE?",
+          "options": {
+            "A": "Moving average will forecast a higher value compared to regression.",
+            "B": "Higher the value of order $N$, the greater will be the forecast value by moving average.",
+            "C": "Exponential smoothing will forecast a higher value compared to regression.",
+            "D": "Regression will forecast a higher value compared to moving average."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Industrial Engineering",
+          "topic": "Forecasting"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "The chance of a student passing an exam is 20%. The chance of a student passing the exam and getting above 90% marks in it is 5%. GIVEN that a student passes the examination, the probability that the student gets above 90% marks is",
+          "options": {
+            "A": "$\\frac{1}{18}$",
+            "B": "$\\frac{1}{4}$",
+            "C": "$\\frac{2}{9}$",
+            "D": "$\\frac{5}{18}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Conditional Probability"
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "The surface integral $\\iint_S \\frac{1}{\\pi}(9x\\mathbf{i} - 3y\\mathbf{j}) \\bullet \\mathbf{n}\\,\\mathrm{d}S$ over the sphere given by $x^2 + y^2 + z^2 = 9$ is ______",
+          "answer": "214,218",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Surface Integrals"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following differential equation:\n$$\\frac{\\mathrm{d}y}{\\mathrm{d}t} = -5y;\\quad \\text{initial condition: } y = 2 \\text{ at } t = 0.$$\nThe value of $y$ at $t = 3$ is",
+          "options": {
+            "A": "$-5\\mathrm{e}^{-10}$",
+            "B": "$2\\mathrm{e}^{-10}$",
+            "C": "$2\\mathrm{e}^{-15}$",
+            "D": "$-15\\mathrm{e}^{2}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "The values of function $f(x)$ at 5 discrete points are given below:\n$$\\begin{array}{|c|c|c|c|c|c|}\\hline x & 0 & 0.1 & 0.2 & 0.3 & 0.4 \\\\ \\hline f(x) & 0 & 10 & 40 & 90 & 160 \\\\ \\hline \\end{array}$$\nUsing Trapezoidal rule with step size of 0.1, the value of $\\int_0^{0.4} f(x)\\,\\mathrm{d}x$ is ______",
+          "answer": "21.8,22.2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Integration"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "The initial velocity of an object is 40 m/s. The acceleration $a$ of the object is given by the following expression:\n$$a = -0.1v,$$\nwhere $v$ is the instantaneous velocity of the object. The velocity of the object after 3 seconds will be ______",
+          "answer": "29.5,29.7",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Kinematics of Particles"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "A cantilever beam OP is connected to another beam PQ with a pin joint as shown in the figure. A load of 10 kN is applied at the mid-point of PQ. The magnitude of bending moment (in kN-m) at fixed end O is",
+          "image": "q41.png",
+          "options": {
+            "A": "2.5",
+            "B": "5",
+            "C": "10",
+            "D": "25"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Mechanics of Materials",
+          "topic": "Shear Force and Bending Moment"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "For the truss shown in the figure, the magnitude of the force (in kN) in the member SR is",
+          "image": "q42.png",
+          "options": {
+            "A": "10",
+            "B": "14.14",
+            "C": "20",
+            "D": "28.28"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mechanics",
+          "topic": "Trusses"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "A cantilever beam with square cross-section of 6 mm side is subjected to a load of 2 kN normal to the top surface as shown in the figure. The Young’s modulus of elasticity of the material of the beam is 210 GPa. The magnitude of slope (in radian) at Q (20 mm from the fixed end) is ______",
+          "image": "q43.png",
+          "answer": "0.15,0.17",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Deflection of Beams"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "In a plane stress condition, the components of stress at a point are $\\sigma_x = 20$ MPa, $\\sigma_y = 80$ MPa and $\\tau_{xy} = 40$ MPa. The maximum shear stress (in MPa) at the point is",
+          "options": {
+            "A": "20",
+            "B": "25",
+            "C": "50",
+            "D": "100"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Mechanics of Materials",
+          "topic": "Plane Stress"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "In a certain slider-crank mechanism, lengths of crank and connecting rod are equal. If the crank rotates with a uniform angular speed of 14 rad/s and the crank length is 300 mm, the maximum acceleration of the slider (in $\\text{m/s}^2$) is ______",
+          "answer": "115,120",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Slider Crank Mechanism"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "A single-degree-freedom spring-mass system is subjected to a sinusoidal force of 10 N amplitude and frequency $\\omega$ along the axis of the spring. The stiffness of the spring is 150 N/m, damping factor is 0.2 and the undamped natural frequency is $10\\omega$. At steady state, the amplitude of vibration (in m) is approximately",
+          "options": {
+            "A": "0.05",
+            "B": "0.07",
+            "C": "0.70",
+            "D": "0.90"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Forced Vibration"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "A hollow shaft of 1 m length is designed to transmit a power of 30 kW at 700 rpm. The maximum permissible angle of twist in the shaft is $1^\\circ$. The inner diameter of the shaft is 0.7 times the outer diameter. The modulus of rigidity is 80 GPa. The outside diameter (in mm) of the shaft is ______",
+          "answer": "43,45",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Torsion"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "A hollow shaft ($d_o = 2d_i$ where $d_o$ and $d_i$ are the outer and inner diameters respectively) needs to transmit 20 kW power at 3000 RPM. If the maximum permissible shear stress is 30 MPa, $d_o$ is",
+          "options": {
+            "A": "11.29 mm",
+            "B": "22.58 mm",
+            "C": "33.87 mm",
+            "D": "45.16 mm"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Machine Design",
+          "topic": "Shafts"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "The total emissive power of a surface is 500 $\\text{W/m}^2$ at a temperature $T_1$ and 1200 $\\text{W/m}^2$ at a temperature $T_2$, where the temperatures are in Kelvin. Assuming the emissivity of the surface to be constant, the ratio of the temperatures $\\frac{T_1}{T_2}$ is",
+          "options": {
+            "A": "0.308",
+            "B": "0.416",
+            "C": "0.803",
+            "D": "0.874"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Heat Transfer",
+          "topic": "Radiation"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "The head loss for a laminar incompressible flow through a horizontal circular pipe is $h_1$. Pipe length and fluid remaining the same, if the average flow velocity doubles and the pipe diameter reduces to half its previous value, the head loss is $h_2$. The ratio $h_2/h_1$ is",
+          "options": {
+            "A": "1",
+            "B": "4",
+            "C": "8",
+            "D": "16"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Fluid Mechanics",
+          "topic": "Pipe Flow"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "For a fully developed laminar flow of water (dynamic viscosity 0.001 Pa-s) through a pipe of radius 5 cm, the axial pressure gradient is $-10$ Pa/m. The magnitude of axial velocity (in m/s) at a radial location of 0.2 cm is ______",
+          "answer": "6.2,6.3",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Laminar Flow"
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "A balanced counterflow heat exchanger has a surface area of 20 $\\text{m}^2$ and overall heat transfer coefficient of 20 $\\text{W/m}^2\\text{-K}$. Air ($C_p = 1000$ J/kg-K) entering at 0.4 kg/s and 280 K is to be preheated by the air leaving the system at 0.4 kg/s and 300 K. The outlet temperature (in K) of the preheated air is",
+          "options": {
+            "A": "290",
+            "B": "300",
+            "C": "320",
+            "D": "350"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Heat Transfer",
+          "topic": "Heat Exchangers"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "A cylindrical uranium fuel rod of radius 5 mm in a nuclear reactor is generating heat at the rate of $4 \\times 10^7\\ \\text{W/m}^3$. The rod is cooled by a liquid (convective heat transfer coefficient 1000 $\\text{W/m}^2\\text{-K}$) at $25\\ ^\\circ$C. At steady state, the surface temperature (in K) of the rod is",
+          "options": {
+            "A": "308",
+            "B": "398",
+            "C": "418",
+            "D": "448"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Heat Transfer",
+          "topic": "Heat Generation"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "Work is done on an adiabatic system due to which its velocity changes from 10 m/s to 20 m/s, elevation increases by 20 m and temperature increases by 1 K. The mass of the system is 10 kg, $C_v = 100$ J/(kg.K) and gravitational acceleration is 10 $\\text{m/s}^2$. If there is no change in any other component of the energy of the system, the magnitude of total work done (in kJ) on the system is ______",
+          "answer": "4.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "First Law of Thermodynamics"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "One kg of air ($R = 287$ J/kg-K) undergoes an irreversible process between equilibrium state 1 ($20\\ ^\\circ$C, 0.9 $\\text{m}^3$) and equilibrium state 2 ($20\\ ^\\circ$C, 0.6 $\\text{m}^3$). The change in entropy $s_2 - s_1$ (in J/kg-K) is ______",
+          "answer": "-117,-115",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Entropy"
+        },
+        {
+          "number": 56,
+          "type": "SINGLE_CORRECT",
+          "text": "For the same values of peak pressure, peak temperature and heat rejection, the correct order of efficiencies for Otto, Dual and Diesel cycles is",
+          "options": {
+            "A": "$\\eta_{Otto} > \\eta_{Dual} > \\eta_{Diesel}$",
+            "B": "$\\eta_{Diesel} > \\eta_{Dual} > \\eta_{Otto}$",
+            "C": "$\\eta_{Dual} > \\eta_{Diesel} > \\eta_{Otto}$",
+            "D": "$\\eta_{Diesel} > \\eta_{Otto} > \\eta_{Dual}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Air Standard Cycles"
+        },
+        {
+          "number": 57,
+          "type": "NUMERIC",
+          "text": "In a Rankine cycle, the enthalpies at turbine entry and outlet are 3159 kJ/kg and 2187 kJ/kg, respectively. If the specific pump work is 2 kJ/kg, the specific steam consumption (in kg/kW-h) of the cycle based on net output is ______",
+          "answer": "3.6,3.8",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Rankine Cycle"
+        },
+        {
+          "number": 58,
+          "type": "NUMERIC",
+          "text": "A cube and a sphere made of cast iron (each of volume 1000 $\\text{cm}^3$) were cast under identical conditions. The time taken for solidifying the cube was 4 s. The solidification time (in s) for the sphere is ______",
+          "answer": "6.0,6.3",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting"
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "In a two-stage wire drawing operation, the fractional reduction (ratio of change in cross-sectional area to initial cross-sectional area) in the first stage is 0.4. The fractional reduction in the second stage is 0.3. The overall fractional reduction is",
+          "options": {
+            "A": "0.24",
+            "B": "0.58",
+            "C": "0.60",
+            "D": "1.00"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Wire Drawing"
+        },
+        {
+          "number": 60,
+          "type": "NUMERIC",
+          "text": "The flow stress (in MPa) of a material is given by\n$$\\sigma = 500\\varepsilon^{0.1},$$\nwhere $\\varepsilon$ is true strain. The Young’s modulus of elasticity of the material is 200 GPa. A block of thickness 100 mm made of this material is compressed to 95 mm thickness and then the load is removed. The final dimension of the block (in mm) is ______",
+          "answer": "95.14,95.20",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metal Forming"
+        },
+        {
+          "number": 61,
+          "type": "SINGLE_CORRECT",
+          "text": "During a TIG welding process, the arc current and arc voltage were 50 A and 60 V, respectively, when the welding speed was 150 mm/min. In another process, the TIG welding is carried out at a welding speed of 120 mm/min at the same arc voltage and heat input to the material so that weld quality remains the same. The welding current (in A) for this process is",
+          "options": {
+            "A": "40.00",
+            "B": "44.72",
+            "C": "55.90",
+            "D": "62.25"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Welding"
+        },
+        {
+          "number": 62,
+          "type": "NUMERIC",
+          "text": "A single point cutting tool with $0^\\circ$ rake angle is used in an orthogonal machining process. At a cutting speed of 180 m/min, the thrust force is 490 N. If the coefficient of friction between the tool and the chip is 0.7, then the power consumption (in kW) for the machining operation is ______",
+          "answer": "2.0,2.2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metal Cutting"
+        },
+        {
+          "number": 63,
+          "type": "SINGLE_CORRECT",
+          "text": "A resistance-capacitance relaxation circuit is used in an electrical discharge machining process. The discharge voltage is 100 V. At a spark cycle time of 25 μs, the average power input required is 1 kW. The capacitance (in μF) in the circuit is",
+          "options": {
+            "A": "2.5",
+            "B": "5.0",
+            "C": "7.5",
+            "D": "10.0"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Non-traditional Machining"
+        },
+        {
+          "number": 64,
+          "type": "NUMERIC",
+          "text": "A project consists of 7 activities. The network along with the time durations (in days) for various activities is shown in the figure.\n\nThe minimum time (in days) for completion of the project is ______",
+          "image": "q64.png",
+          "answer": "39,40",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "PERT and CPM"
+        },
+        {
+          "number": 65,
+          "type": "NUMERIC",
+          "text": "A manufacturer has the following data regarding a product:\nFixed cost per month = Rs. 50000\nVariable cost per unit = Rs. 200\nSelling price per unit = Rs. 300\nProduction capacity = 1500 units per month\nIf the production is carried out at 80% of the rated capacity, then the monthly profit (in Rs.) is ______",
+          "answer": "68000,72000",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "Break-even Analysis"
+        }
+      ]
+    }
+  ]
+}

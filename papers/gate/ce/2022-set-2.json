@@ -1,0 +1,943 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ce-2022-set-2",
+  "exam": "GATE",
+  "branch": "CE",
+  "year": 2022,
+  "set": 2,
+  "title": "GATE 2022 Civil Engineering, Set 2",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2026.iitg.ac.in",
+    "file": "CE2-2022.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "The movie was funny and I ______.",
+          "options": {
+            "A": "could help laughing",
+            "B": "couldn’t help laughed",
+            "C": "couldn’t help laughing",
+            "D": "could helped laughed"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Verbal Ability"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "$x : y : z = \\frac{1}{2} : \\frac{1}{3} : \\frac{1}{4}$.\n\nWhat is the value of $\\frac{x + z - y}{y}$ ?",
+          "options": {
+            "A": "0.75",
+            "B": "1.25",
+            "C": "2.25",
+            "D": "3.25"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Ratio and Proportion"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Both the numerator and the denominator of $\\frac{3}{4}$ are increased by a positive integer, $x$, and those of $\\frac{15}{17}$ are decreased by the same integer. This operation results in the same value for both the fractions.\n\nWhat is the value of $x$?",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Fractions"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "A survey of 450 students about their subjects of interest resulted in the following outcome.\n\n• 150 students are interested in Mathematics.\n• 200 students are interested in Physics.\n• 175 students are interested in Chemistry.\n• 50 students are interested in Mathematics and Physics.\n• 60 students are interested in Physics and Chemistry.\n• 40 students are interested in Mathematics and Chemistry.\n• 30 students are interested in Mathematics, Physics and Chemistry.\n• Remaining students are interested in Humanities.\n\nBased on the above information, the number of students interested in Humanities is",
+          "options": {
+            "A": "10",
+            "B": "30",
+            "C": "40",
+            "D": "45"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sets"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "For the picture shown above, which one of the following is the correct picture representing reflection with respect to the mirror shown as the dotted line?",
+          "image": "ga-q5.png",
+          "optionImages": {
+            "A": "ga-q5-a.png",
+            "B": "ga-q5-b.png",
+            "C": "ga-q5-c.png",
+            "D": "ga-q5-d.png"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Mirror Images"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "In the last few years, several new shopping malls were opened in the city. The total number of visitors in the malls is impressive. However, the total revenue generated through sales in the shops in these malls is generally low.\n\nWhich one of the following is the CORRECT logical inference based on the information in the above passage?",
+          "options": {
+            "A": "Fewer people are visiting the malls but spending more",
+            "B": "More people are visiting the malls but not spending enough",
+            "C": "More people are visiting the malls and spending more",
+            "D": "Fewer people are visiting the malls and not spending enough"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical Inference"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "In a partnership business the monthly investment by three friends for the first six months is in the ratio $3 : 4 : 5$. After six months, they had to increase their monthly investments by 10%, 15% and 20%, respectively, of their initial monthly investment. The new investment ratio was kept constant for the next six months.\n\nWhat is the ratio of their shares in the total profit (in the same order) at the end of the year such that the share is proportional to their individual total investment over the year?",
+          "options": {
+            "A": "22 : 23 : 24",
+            "B": "22 : 33 : 50",
+            "C": "33 : 46 : 60",
+            "D": "63 : 86 : 110"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Partnership"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following equations of straight lines:\n\nLine L1: $2x - 3y = 5$\nLine L2: $3x + 2y = 8$\nLine L3: $4x - 6y = 5$\nLine L4: $6x - 9y = 6$\n\nWhich one among the following is the correct statement?",
+          "options": {
+            "A": "L1 is parallel to L2 and L1 is perpendicular to L3",
+            "B": "L2 is parallel to L4 and L2 is perpendicular to L1",
+            "C": "L3 is perpendicular to L4 and L3 is parallel to L2",
+            "D": "L4 is perpendicular to L2 and L4 is parallel to L3"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Coordinate Geometry"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Given below are two statements and four conclusions drawn based on the statements.\n\nStatement 1: Some soaps are clean.\nStatement 2: All clean objects are wet.\n\nConclusion I: Some clean objects are soaps.\nConclusion II: No clean object is a soap.\nConclusion III: Some wet objects are soaps.\nConclusion IV: All wet objects are soaps.\n\nWhich one of the following options can be logically inferred?",
+          "options": {
+            "A": "Only conclusion I is correct",
+            "B": "Either conclusion I or conclusion II is correct",
+            "C": "Either conclusion III or conclusion IV is correct",
+            "D": "Only conclusion I and conclusion III are correct"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Syllogism"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "An ant walks in a straight line on a plane leaving behind a trace of its movement. The initial position of the ant is at point P facing east.\n\nThe ant first turns $72^\\circ$ anticlockwise at P, and then does the following two steps in sequence exactly FIVE times before halting.\n\n1. moves forward for 10 cm.\n2. turns $144^\\circ$ clockwise.\n\nThe pattern made by the trace left behind by the ant is",
+          "image": "ga-q10.png",
+          "options": {
+            "A": "PQ = QR = RS = ST = TP = 10 cm",
+            "B": "PQ = QR = RS = ST = TU = UP = 10 cm",
+            "C": "SQ = QT = TR = RP = PS = 10 cm",
+            "D": "SW = WR = RP = PT = TQ = QU = US = 10 cm"
+          },
+          "optionImages": {
+            "A": "ga-q10-a.png",
+            "B": "ga-q10-b.png",
+            "C": "ga-q10-c.png",
+            "D": "ga-q10-d.png"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Direction Sense"
+        }
+      ]
+    },
+    {
+      "title": "Civil Engineering",
+      "questions": [
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "The function $f(x, y)$ satisfies the Laplace equation\n\n$$\\nabla^2 f(x, y) = 0$$\n\non a circular domain of radius $r = 1$ with its center at point $P$ with coordinates $x = 0, y = 0$. The value of this function on the circular boundary of this domain is equal to 3.\n\nThe numerical value of $f(0, 0)$ is:",
+          "options": {
+            "A": "0",
+            "B": "2",
+            "C": "3",
+            "D": "1"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Laplace Equation"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "$$\\int \\left(x - \\frac{x^2}{2} + \\frac{x^3}{3} - \\frac{x^4}{4} + \\cdots\\right) \\mathrm{d}x$$\n\nis equal to",
+          "cancelled": true,
+          "options": {
+            "A": "$\\frac{1}{1 + x}$ + Constant",
+            "B": "$\\frac{1}{1 + x^2}$ + Constant",
+            "C": "$-\\frac{1}{1 - x}$ + Constant",
+            "D": "$-\\frac{1}{1 - x^2}$ + Constant"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Integration",
+          "note": "Official key: MTA (marks to all)"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "For a linear elastic and isotropic material, the correct relationship among Young’s modulus of elasticity ($E$), Poisson’s ratio ($\\nu$), and shear modulus ($G$) is",
+          "options": {
+            "A": "$G = \\frac{E}{2(1 + \\nu)}$",
+            "B": "$G = \\frac{E}{(1 + 2\\nu)}$",
+            "C": "$E = \\frac{G}{2(1 + \\nu)}$",
+            "D": "$E = \\frac{G}{(1 + 2\\nu)}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Elastic Constants"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Read the following statements relating to flexure of reinforced concrete beams:\n\nI. In over-reinforced sections, the failure strain in concrete reaches earlier than the yield strain in steel.\nII. In under-reinforced sections, steel reaches yielding at a load lower than the load at which the concrete reaches failure strain.\nIII. Over-reinforced beams are recommended in practice as compared to the under-reinforced beams.\nIV. In balanced sections, the concrete reaches failure strain earlier than the yield strain in tensile steel.\n\nEach of the above statements is either True or False.\n\nWhich one of the following combinations is correct?",
+          "options": {
+            "A": "I (True), II (True), III (False), IV (False)",
+            "B": "I (True), II (True), III (False), IV (True)",
+            "C": "I (False), II (False), III (True), IV (False)",
+            "D": "I (False), II (True), III (True), IV (False)"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Flexure of RC Beams"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "Match all the possible combinations between Column X (Cement compounds) and Column Y (Cement properties):\n\n$$\\begin{array}{|l|l|}\\hline \\text{Column X} & \\text{Column Y} \\\\ \\hline \\text{(i) C}_3\\text{S} & \\text{(P) Early age strength} \\\\ \\hline \\text{(ii) C}_2\\text{S} & \\text{(Q) Later age strength} \\\\ \\hline \\text{(iii) C}_3\\text{A} & \\text{(R) Flash setting} \\\\ \\hline & \\text{(S) Highest heat of hydration} \\\\ \\hline & \\text{(T) Lowest heat of hydration} \\\\ \\hline \\end{array}$$\n\nWhich one of the following combinations is correct?",
+          "options": {
+            "A": "(i) - (P), (ii) - (Q) and (T), (iii) - (R) and (S)",
+            "B": "(i) - (Q) and (T), (ii) - (P) and (S), (iii) - (R)",
+            "C": "(i) - (P), (ii) - (Q) and (R), (iii) - (T)",
+            "D": "(i) - (T), (ii) - (S), (iii) - (P) and (Q)"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Construction Materials and Management",
+          "topic": "Cement Compounds"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a beam PQ fixed at P, hinged at Q, and subjected to a load $F$ as shown in figure (not drawn to scale). The static and kinematic degrees of indeterminacy, respectively, are",
+          "image": "q16.png",
+          "options": {
+            "A": "2 and 1",
+            "B": "2 and 0",
+            "C": "1 and 2",
+            "D": "2 and 2"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Degree of Indeterminacy"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "Read the following statements:\n\n(P) While designing a shallow footing in sandy soil, monsoon season is considered for critical design in terms of bearing capacity.\n(Q) For slope stability of an earthen dam, sudden drawdown is never a critical condition.\n(R) In a sandy sea beach, quicksand condition can arise only if the critical hydraulic gradient exceeds the existing hydraulic gradient.\n(S) The active earth thrust on a rigid retaining wall supporting homogeneous cohesionless backfill will reduce with the lowering of water table in the backfill.\n\nWhich one of the following combinations is correct?",
+          "options": {
+            "A": "(P)-True, (Q)-False, (R)-False, (S)-False",
+            "B": "(P)-False, (Q)-True, (R)-True, (S)-True",
+            "C": "(P)-True, (Q)-False, (R)-True, (S)-True",
+            "D": "(P)-False, (Q)-True, (R)-False, (S)-False"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Soil Mechanics"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "Stresses acting on an infinitesimal soil element are shown in the figure (with $\\sigma_z > \\sigma_x$ ). The major and minor principal stresses are $\\sigma_1$ and $\\sigma_3$, respectively. Considering the compressive stresses as positive, which one of the following expressions correctly represents the angle between the major principal stress plane and the horizontal plane?",
+          "image": "q18.png",
+          "options": {
+            "A": "$\\tan^{-1}\\left(\\frac{\\tau_{zx}}{\\sigma_1 - \\sigma_x}\\right)$",
+            "B": "$\\tan^{-1}\\left(\\frac{\\tau_{zx}}{\\sigma_3 - \\sigma_x}\\right)$",
+            "C": "$\\tan^{-1}\\left(\\frac{\\tau_{zx}}{\\sigma_1 + \\sigma_x}\\right)$",
+            "D": "$\\tan^{-1}\\left(\\frac{\\tau_{zx}}{\\sigma_1 + \\sigma_3}\\right)$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Mohr Circle"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "Match Column X with Column Y:\n\n$$\\begin{array}{|l|l|}\\hline \\text{Column X} & \\text{Column Y} \\\\ \\hline \\text{(P) Horton equation} & \\text{(I) Design of alluvial channel} \\\\ \\hline \\text{(Q) Penman method} & \\text{(II) Maximum flood discharge} \\\\ \\hline \\text{(R) Chezy’s formula} & \\text{(III) Evapotranspiration} \\\\ \\hline \\text{(S) Lacey’s theory} & \\text{(IV) Infiltration} \\\\ \\hline \\text{(T) Dicken’s formula} & \\text{(V) Flow velocity} \\\\ \\hline \\end{array}$$\n\nWhich one of the following combinations is correct?",
+          "options": {
+            "A": "(P)-(IV), (Q)-(III), (R)-(V), (S)-(I), (T)-(II)",
+            "B": "(P)-(III), (Q)-(IV), (R)-(V), (S)-(I), (T)-(II)",
+            "C": "(P)-(IV), (Q)-(III), (R)-(II), (S)-(I), (T)-(V)",
+            "D": "(P)-(III), (Q)-(IV), (R)-(I), (S)-(V), (T)-(II)"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Hydrology and Hydraulics Formulae"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "In a certain month, the reference crop evapotranspiration at a location is 6 mm/day. If the crop coefficient and soil coefficient are 1.2 and 0.8, respectively, the actual evapotranspiration in mm/day is",
+          "options": {
+            "A": "5.76",
+            "B": "7.20",
+            "C": "6.80",
+            "D": "8.00"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Evapotranspiration"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "The dimension of dynamic viscosity is:",
+          "options": {
+            "A": "$\\text{M L}^{-1}\\ \\text{T}^{-1}$",
+            "B": "$\\text{M L}^{-1}\\ \\text{T}^{-2}$",
+            "C": "$\\text{M L}^{-2}\\ \\text{T}^{-2}$",
+            "D": "$\\text{M L}^{0}\\ \\text{T}^{-1}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Dimensions"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "A process equipment emits 5 kg/h of volatile organic compounds (VOCs). If a hood placed over the process equipment captures 95% of the VOCs, then the fugitive emission in kg/h is",
+          "options": {
+            "A": "0.25",
+            "B": "4.75",
+            "C": "2.50",
+            "D": "0.48"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Air Pollution"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the following attributes of a city with the appropriate scale of measurements.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Attribute} & \\begin{array}{c}\\text{Scale of}\\\\ \\text{measurement}\\end{array} \\\\ \\hline \\begin{array}{l}\\text{(P) Average temperature}\\\\ \\text{(°C) of a city}\\end{array} & \\text{(I) Interval} \\\\ \\hline \\text{(Q) Name of a city} & \\text{(II) Ordinal} \\\\ \\hline \\begin{array}{l}\\text{(R) Population density}\\\\ \\text{of a city}\\end{array} & \\text{(III) Nominal} \\\\ \\hline \\begin{array}{l}\\text{(S) Ranking of a city}\\\\ \\text{based on ease of business}\\end{array} & \\text{(IV) Ratio} \\\\ \\hline \\end{array}$$\n\nWhich one of the following combinations is correct?",
+          "options": {
+            "A": "(P)-(I), (Q)-(III), (R)-(IV), (S)-(II)",
+            "B": "(P)-(II), (Q)-(I), (R)-(IV), (S)-(III)",
+            "C": "(P)-(II), (Q)-(III), (R)-(IV), (S)-(I)",
+            "D": "(P)-(I), (Q)-(II), (R)-(III), (S)-(IV)"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Scales of Measurement"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "If the magnetic bearing of the Sun at a place at noon is S 2° E, the magnetic declination (in degrees) at that place is",
+          "options": {
+            "A": "2° E",
+            "B": "2° W",
+            "C": "4° E",
+            "D": "4° W"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geomatics Engineering",
+          "topic": "Magnetic Declination"
+        },
+        {
+          "number": 25,
+          "type": "MULTIPLE_CORRECT",
+          "text": "$\\mathbf{P}$ and $\\mathbf{Q}$ are two square matrices of the same order. Which of the following statement(s) is/are correct?",
+          "options": {
+            "A": "If $\\mathbf{P}$ and $\\mathbf{Q}$ are invertible, then $[\\mathbf{PQ}]^{-1} = \\mathbf{Q}^{-1}\\mathbf{P}^{-1}$ .",
+            "B": "If $\\mathbf{P}$ and $\\mathbf{Q}$ are invertible, then $[\\mathbf{QP}]^{-1} = \\mathbf{P}^{-1}\\mathbf{Q}^{-1}$ .",
+            "C": "If $\\mathbf{P}$ and $\\mathbf{Q}$ are invertible, then $[\\mathbf{PQ}]^{-1} = \\mathbf{P}^{-1}\\mathbf{Q}^{-1}$ .",
+            "D": "If $\\mathbf{P}$ and $\\mathbf{Q}$ are not invertible, then $[\\mathbf{PQ}]^{-1} = \\mathbf{Q}^{-1}\\mathbf{P}^{-1}$ ."
+          },
+          "answer": "A,B",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrices"
+        },
+        {
+          "number": 26,
+          "type": "MULTIPLE_CORRECT",
+          "text": "In a solid waste handling facility, the moisture contents (MC) of food waste, paper waste, and glass waste were found to be MCf, MCp, and MCg, respectively. Similarly, the energy contents (EC) of plastic waste, food waste, and glass waste were found to be ECpp, ECf, and ECg, respectively. Which of the following statement(s) is/are correct?",
+          "options": {
+            "A": "MCf > MCp > MCg",
+            "B": "ECpp > ECf > ECg",
+            "C": "MCf < MCp < MCg",
+            "D": "ECpp < ECf < ECg"
+          },
+          "answer": "A,B",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Solid Waste Properties"
+        },
+        {
+          "number": 27,
+          "type": "MULTIPLE_CORRECT",
+          "text": "To design an optimum municipal solid waste collection route, which of the following is/are NOT desired:",
+          "options": {
+            "A": "Collection vehicle should not travel twice down the same street in a day.",
+            "B": "Waste collection on congested roads should not occur during rush hours in morning or evening.",
+            "C": "Collection should occur in the uphill direction.",
+            "D": "The last collection point on a route should be as close as possible to the waste disposal facility."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Solid Waste Collection"
+        },
+        {
+          "number": 28,
+          "type": "MULTIPLE_CORRECT",
+          "text": "For a traffic stream, $v$ is the space mean speed, $k$ is the density, $q$ is the flow, $v_f$ is the free flow speed, and $k_j$ is the jam density. Assume that the speed decreases linearly with density.\n\nWhich of the following relation(s) is/are correct?",
+          "options": {
+            "A": "$q = k_j k - \\left(\\frac{k_j}{v_f}\\right) k^2$",
+            "B": "$q = v_f k - \\left(\\frac{v_f}{k_j}\\right) k^2$",
+            "C": "$q = v_f v - \\left(\\frac{v_f}{k_j}\\right) v^2$",
+            "D": "$q = k_j v - \\left(\\frac{k_j}{v_f}\\right) v^2$"
+          },
+          "answer": "B,D",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Flow Theory"
+        },
+        {
+          "number": 29,
+          "type": "NUMERIC",
+          "text": "The error in measuring the radius of a 5 cm circular rod was 0.2%. If the cross-sectional area of the rod was calculated using this measurement, then the resulting absolute percentage error in the computed area is ______. (round off to two decimal places)",
+          "answer": "0.39,0.41",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Error Analysis"
+        },
+        {
+          "number": 30,
+          "type": "NUMERIC",
+          "text": "The components of pure shear strain in a sheared material are given in the matrix form:\n\n$$\\boldsymbol{\\varepsilon} = \\begin{bmatrix} 1 & 1 \\\\ 1 & -1 \\end{bmatrix}$$\n\nHere, $\\text{Trace}(\\boldsymbol{\\varepsilon}) = 0$. Given, $P = \\text{Trace}(\\boldsymbol{\\varepsilon}^8)$ and $Q = \\text{Trace}(\\boldsymbol{\\varepsilon}^{11})$.\n\nThe numerical value of $(P + Q)$ is ______. (in integer)",
+          "answer": "32",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrices"
+        },
+        {
+          "number": 31,
+          "type": "NUMERIC",
+          "text": "The inside diameter of a sampler tube is 50 mm. The inside diameter of the cutting edge is kept such that the Inside Clearance Ratio (ICR) is 1.0 % to minimize the friction on the sample as the sampler tube enters into the soil.\n\nThe inside diameter (in mm) of the cutting edge is ______. (round off to two decimal places)",
+          "answer": "49.49,49.52",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Soil Sampling"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "A concentrically loaded isolated square footing of size 2 m × 2 m carries a concentrated vertical load of 1000 kN. Considering Boussinesq’s theory of stress distribution, the maximum depth (in m) of the pressure bulb corresponding to 10 % of the vertical load intensity will be ______. (round off to two decimal places)",
+          "answer": "4.35,4.39",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Stress Distribution"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "In a triaxial unconsolidated undrained (UU) test on a saturated clay sample, the cell pressure was 100 kPa. If the deviatoric stress at failure was 150 kPa, then the undrained shear strength of the soil is ______ kPa. (in integer)",
+          "answer": "75",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Shear Strength"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "A flood control structure having an expected life of $n$ years is designed by considering a flood of return period $T$ years. When $T = n$, and $n \\rightarrow \\infty$, the structure’s hydrologic risk of failure in percentage is ______. (round off to one decimal place)",
+          "answer": "63.0,63.5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Hydrologic Risk"
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "The base length of the runway at the mean sea level (MSL) is 1500 m. If the runway is located at an altitude of 300 m above the MSL, the actual length (in m) of the runway to be provided is ______. (round off to the nearest integer)",
+          "answer": "1602,1606",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Runway Length"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the polynomial $f(x) = x^3 - 6x^2 + 11x - 6$ on the domain $S$ given by $1 \\leq x \\leq 3$. The first and second derivatives are $f'(x)$ and $f''(x)$.\n\nConsider the following statements:\n\nI. The given polynomial is zero at the boundary points $x = 1$ and $x = 3$.\nII. There exists one local maxima of $f(x)$ within the domain $S$.\nIII. The second derivative $f''(x) > 0$ throughout the domain $S$.\nIV. There exists one local minima of $f(x)$ within the domain $S$.\n\nThe correct option is:",
+          "options": {
+            "A": "Only statements I, II and III are correct.",
+            "B": "Only statements I, II and IV are correct.",
+            "C": "Only statements I and IV are correct.",
+            "D": "Only statements II and IV are correct."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "An undamped spring-mass system with mass $m$ and spring stiffness $k$ is shown in the figure. The natural frequency and natural period of this system are $\\omega$ rad/s and $T$ s, respectively. If the stiffness of the spring is doubled and the mass is halved, then the natural frequency and the natural period of the modified system, respectively, are",
+          "image": "q37.png",
+          "options": {
+            "A": "$2\\omega$ rad/s and $T/2$ s",
+            "B": "$\\omega/2$ rad/s and $2T$ s",
+            "C": "$4\\omega$ rad/s and $T/4$ s",
+            "D": "$\\omega$ rad/s and $T$ s"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Free Vibration"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "For the square steel beam cross-section shown in the figure, the shape factor about $z - z$ axis is $S$ and the plastic moment capacity is $M_P$. Consider yield stress $f_y$ = 250 MPa and $a$ = 100 mm.\n\nThe values of $S$ and $M_P$ (rounded-off to one decimal place) are",
+          "image": "q38.png",
+          "options": {
+            "A": "$S = 2.0$, $M_P$ = 58.9 kN-m",
+            "B": "$S = 2.0$, $M_P$ = 100.2 kN-m",
+            "C": "$S = 1.5$, $M_P$ = 58.9 kN-m",
+            "D": "$S = 1.5$, $M_P$ = 100.2 kN-m"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Plastic Analysis"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "A post-tensioned concrete member of span 15 m and cross-section of 450 mm × 450 mm is prestressed with three steel tendons, each of cross-sectional area 200 $\\text{mm}^2$. The tendons are tensioned one after another to a stress of 1500 MPa. All the tendons are straight and located at 125 mm from the bottom of the member. Assume the prestress to be the same in all tendons and the modular ratio to be 6. The average loss of prestress, due to elastic deformation of concrete, considering all three tendons is",
+          "options": {
+            "A": "14.16 MPa",
+            "B": "7.08 MPa",
+            "C": "28.32 MPa",
+            "D": "42.48 MPa"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Prestressed Concrete"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the following in Column X with Column Y:\n\n$$\\begin{array}{|l|l|}\\hline \\text{Column X} & \\text{Column Y} \\\\ \\hline \\begin{array}{l}\\text{(P) In a triaxial compression}\\\\ \\text{test, with increase of axial}\\\\ \\text{strain in loose sand under}\\\\ \\text{drained shear condition, the}\\\\ \\text{volumetric strain}\\end{array} & \\text{(I) decreases.} \\\\ \\hline \\begin{array}{l}\\text{(Q) In a triaxial compression}\\\\ \\text{test, with increase of axial}\\\\ \\text{strain in loose sand under}\\\\ \\text{undrained shear condition, the}\\\\ \\text{excess pore water pressure}\\end{array} & \\text{(II) increases.} \\\\ \\hline \\begin{array}{l}\\text{(R) In a triaxial compression}\\\\ \\text{test, the pore pressure}\\\\ \\text{parameter “}B\\text{” for a}\\\\ \\text{saturated soil}\\end{array} & \\text{(III) remains same.} \\\\ \\hline \\begin{array}{l}\\text{(S) For shallow strip footing}\\\\ \\text{in pure saturated clay,}\\\\ \\text{Terzaghi’s bearing capacity}\\\\ \\text{factor (}N_q\\text{) due to}\\\\ \\text{surcharge}\\end{array} & \\text{(IV) is always 0.0.} \\\\ \\hline & \\text{(V) is always 1.0.} \\\\ \\hline & \\text{(VI) is always 0.5.} \\\\ \\hline \\end{array}$$\n\nWhich one of the following combinations is correct?",
+          "options": {
+            "A": "(P)-(I), (Q)-(II), (R)-(V), (S)-(V)",
+            "B": "(P)-(II), (Q)-(I), (R)-(IV), (S)-(V)",
+            "C": "(P)-(I), (Q)-(III), (R)-(VI), (S)-(IV)",
+            "D": "(P)-(I), (Q)-(II), (R)-(V), (S)-(VI)"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Triaxial Test"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "A soil sample is underlying a water column of height $h_1$, as shown in the figure. The vertical effective stresses at points A, B, and C are $\\sigma'_\\text{A}$, $\\sigma'_\\text{B}$, and $\\sigma'_\\text{C}$, respectively. Let $\\gamma_\\text{sat}$ and $\\gamma'$ be the saturated and submerged unit weights of the soil sample, respectively, and $\\gamma_\\text{w}$ be the unit weight of water. Which one of the following expressions correctly represents the sum $(\\sigma'_\\text{A} + \\sigma'_\\text{B} + \\sigma'_\\text{C})$ ?",
+          "image": "q41.png",
+          "options": {
+            "A": "$(2h_2 + h_3)\\gamma'$",
+            "B": "$(h_1 + h_2 + h_3)\\gamma'$",
+            "C": "$(h_2 + h_3)\\,(\\gamma_\\text{sat} - \\gamma_\\text{w})$",
+            "D": "$(h_1 + h_2 + h_3)\\gamma_\\text{sat}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Effective Stress"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "A 100 mg of $\\text{HNO}_3$ (strong acid) is added to water, bringing the final volume to 1.0 liter. Consider the atomic weights of H, N, and O, as 1 g/mol, 14 g/mol, and 16 g/mol, respectively. The final pH of this water is\n\n(Ignore the dissociation of water.)",
+          "options": {
+            "A": "2.8",
+            "B": "6.5",
+            "C": "3.8",
+            "D": "8.5"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environmental Engineering",
+          "topic": "pH"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "In a city, the chemical formula of biodegradable fraction of municipal solid waste (MSW) is $\\text{C}_{100}\\text{H}_{250}\\text{O}_{80}\\text{N}$. The waste has to be treated by forced-aeration composting process for which air requirement has to be estimated.\n\nAssume oxygen in air (by weight) = 23 %, and density of air = 1.3 $\\text{kg/m}^3$. Atomic mass: C = 12, H = 1, O = 16, N = 14.\n\nC and H are oxidized completely whereas N is converted only into $\\text{NH}_3$ during oxidation.\n\nFor oxidative degradation of 1 tonne of the waste, the required theoretical volume of air (in $\\text{m}^3\\text{/tonne}$) will be (round off to the nearest integer)",
+          "options": {
+            "A": "4749",
+            "B": "8025",
+            "C": "1418",
+            "D": "1092"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environmental Engineering",
+          "topic": "Composting"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "A single-lane highway has a traffic density of 40 vehicles/km. If the time-mean speed and space-mean speed are 40 kmph and 30 kmph, respectively, the average headway (in seconds) between the vehicles is",
+          "options": {
+            "A": "3.00",
+            "B": "2.25",
+            "C": "$8.33 \\times 10^{-4}$",
+            "D": "$6.25 \\times 10^{-4}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Flow Theory"
+        },
+        {
+          "number": 45,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Let $\\boldsymbol{y}$ be a non-zero vector of size 2022 × 1. Which of the following statement(s) is/are TRUE?",
+          "options": {
+            "A": "$\\boldsymbol{y}\\boldsymbol{y}^T$ is a symmetric matrix.",
+            "B": "$\\boldsymbol{y}^T\\boldsymbol{y}$ is an eigenvalue of $\\boldsymbol{y}\\boldsymbol{y}^T$.",
+            "C": "$\\boldsymbol{y}\\boldsymbol{y}^T$ has a rank of 2022.",
+            "D": "$\\boldsymbol{y}\\boldsymbol{y}^T$ is invertible."
+          },
+          "answer": "A,B",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrices"
+        },
+        {
+          "number": 46,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Which of the following statement(s) is/are correct?",
+          "options": {
+            "A": "If a linearly elastic structure is subjected to a set of loads, the partial derivative of the total strain energy with respect to the deflection at any point is equal to the load applied at that point.",
+            "B": "If a linearly elastic structure is subjected to a set of loads, the partial derivative of the total strain energy with respect to the load at any point is equal to the deflection at that point.",
+            "C": "If a structure is acted upon by two force system $P_a$ and $P_b$ , in equilibrium separately, the external virtual work done by a system of forces $P_b$ during the deformations caused by another system of forces $P_a$ is equal to the external virtual work done by the $P_a$ system during the deformation caused by the $P_b$ system.",
+            "D": "The shear force in a conjugate beam loaded by the M/EI diagram of the real beam is equal to the corresponding deflection of the real beam."
+          },
+          "answer": "A,B,C",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Energy Theorems"
+        },
+        {
+          "number": 47,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Water is flowing in a horizontal, frictionless, rectangular channel. A smooth hump is built on the channel floor at a section and its height is gradually increased to reach choked condition in the channel. The depth of water at this section is $y_2$ and that at its upstream section is $y_1$. The correct statement(s) for the choked and unchoked conditions in the channel is/are",
+          "options": {
+            "A": "In choked condition, $y_1$ decreases if the flow is supercritical and increases if the flow is subcritical.",
+            "B": "In choked condition, $y_2$ is equal to the critical depth if the flow is supercritical or subcritical.",
+            "C": "In unchoked condition, $y_1$ remains unaffected when the flow is supercritical or subcritical.",
+            "D": "In choked condition, $y_1$ increases if the flow is supercritical and decreases if the flow is subcritical."
+          },
+          "answer": "A,B,C",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Specific Energy"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "The concentration $s(x, t)$ of pollutants in a one-dimensional reservoir at position $x$ and time $t$ satisfies the diffusion equation\n\n$$\\frac{\\partial s(x, t)}{\\partial t} = D\\,\\frac{\\partial^2 s(x, t)}{\\partial x^2}$$\n\non the domain $0 \\leq x \\leq L$, where $D$ is the diffusion coefficient of the pollutants. The initial condition $s(x, 0)$ is defined by the step-function shown in the figure.\n\nThe boundary conditions of the problem are given by $\\frac{\\partial s(x, t)}{\\partial x} = 0$ at the boundary points $x = 0$ and $x = L$ at all times. Consider $D = 0.1\\ \\text{m}^2\\text{/s}$, $s_0 = 5\\ \\mu\\text{mol/m}$, and $L = 10\\ \\text{m}$.\n\nThe steady-state concentration $\\tilde{s}\\left(\\frac{L}{2}\\right) = s\\left(\\frac{L}{2}, \\infty\\right)$ at the center $x = \\frac{L}{2}$ of the reservoir (in $\\mu\\text{mol/m}$) is ______. (in integer)",
+          "image": "q48.png",
+          "answer": "2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Partial Differential Equations"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "A pair of six-faced dice is rolled thrice. The probability that the sum of the outcomes in each roll equals 4 in exactly two of the three attempts is ______. (round off to three decimal places)",
+          "answer": "0.018,0.020",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "Consider two linearly elastic rods $HI$ and $IJ$, each of length $b$, as shown in the figure. The rods are co-linear, and confined between two fixed supports at $H$ and $J$. Both the rods are initially stress free. The coefficient of linear thermal expansion is $\\alpha$ for both the rods. The temperature of the rod $IJ$ is raised by $\\Delta T$, whereas the temperature of rod $HI$ remains unchanged. An external horizontal force $P$ is now applied at node $I$. It is given that $\\alpha = 10^{-6}\\ ^\\circ\\text{C}^{-1}$, $\\Delta T = 50\\ ^\\circ\\text{C}$, $b = 2\\ \\text{m}$, $AE = 10^6\\ \\text{N}$. The axial rigidities of the rods $HI$ and $IJ$ are $2AE$ and $AE$, respectively.\n\nTo make the axial force in rod $HI$ equal to zero, the value of the external force $P$ (in N) is ______. (round off to the nearest integer)",
+          "image": "q50.png",
+          "answer": "47,53",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Thermal Stresses"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "The linearly elastic planar structure shown in the figure is acted upon by two vertical concentrated forces. The horizontal beams $UV$ and $WX$ are connected with the help of the vertical linear spring with spring constant $k$ = 20 kN/m. The fixed supports are provided at $U$ and $X$. It is given that flexural rigidity $EI = 10^5\\ \\text{kN-m}^2$, $P$ = 100 kN, and $a$ = 5 m. Force $Q$ is applied at the center of beam $WX$ such that the force in the spring $VW$ becomes zero.\n\nThe magnitude of force $Q$ (in kN) is ______. (round off to the nearest integer)",
+          "image": "q51.png",
+          "answer": "620,660",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Deflection of Beams"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "A uniform rod $KJ$ of weight $w$ shown in the figure rests against a frictionless vertical wall at the point $K$ and a rough horizontal surface at point $J$. It is given that $w$ = 10 kN, $a$ = 4 m and $b$ = 3 m.\n\nThe minimum coefficient of static friction that is required at the point $J$ to hold the rod in equilibrium is ______. (round off to three decimal places)",
+          "image": "q52.png",
+          "answer": "0.350,0.400",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Friction"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "The activities of a project are given in the following table along with their durations and dependency.\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Activities} & \\text{Duration (days)} & \\text{Depends on} \\\\ \\hline \\text{A} & 10 & \\text{-} \\\\ \\hline \\text{B} & 12 & \\text{-} \\\\ \\hline \\text{C} & 5 & \\text{A} \\\\ \\hline \\text{D} & 14 & \\text{B} \\\\ \\hline \\text{E} & 10 & \\text{B, C} \\\\ \\hline \\end{array}$$\n\nThe total float of the activity E (in days) is ______. (in integer)",
+          "answer": "1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Construction Materials and Management",
+          "topic": "Critical Path Method"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "A group of total 16 piles are arranged in a square grid format. The center-to-center spacing ($s$) between adjacent piles is 3 m. The diameter ($d$) and length of embedment of each pile are 1 m and 20 m, respectively. The design capacity of each pile is 1000 kN in the vertical downward direction. The pile group efficiency ($\\eta_g$) is given by\n\n$$\\eta_g = 1 - \\frac{\\theta}{90}\\left[\\frac{(n - 1)m + (m - 1)n}{mn}\\right]$$\n\nwhere $m$ and $n$ are number of rows and columns in the plan grid of pile arrangement, and $\\theta = \\tan^{-1}\\left(\\frac{d}{s}\\right)$.\n\nThe design value of the pile group capacity (in kN) in the vertical downward direction is ______. (round off to the nearest integer)",
+          "answer": "11000,11200",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Pile Groups"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "A saturated compressible clay layer of thickness $h$ is sandwiched between two sand layers, as shown in the figure. Initially, the total vertical stress and pore water pressure at point P, which is located at the mid-depth of the clay layer, were 150 kPa and 25 kPa, respectively. Construction of a building caused an additional total vertical stress of 100 kPa at P. When the vertical effective stress at P is 175 kPa, the percentage of consolidation in the clay layer at P is ______. (in integer)",
+          "image": "q55.png",
+          "answer": "50",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Consolidation"
+        },
+        {
+          "number": 56,
+          "type": "NUMERIC",
+          "text": "A hydraulic jump takes place in a 6 m wide rectangular channel at a point where the upstream depth is 0.5 m (just before the jump). If the discharge in the channel is 30 $\\text{m}^3\\text{/s}$ and the energy loss in the jump is 1.6 m, then the Froude number computed at the end of the jump is ______. (round off to two decimal places)\n\n(Consider the acceleration due to gravity as 10 $\\text{m/s}^2$.)",
+          "answer": "0.20,0.41",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Hydraulic Jump"
+        },
+        {
+          "number": 57,
+          "type": "NUMERIC",
+          "text": "A pump with an efficiency of 80% is used to draw groundwater from a well for irrigating a flat field of area 108 hectares. The base period and delta for paddy crop on this field are 120 days and 144 cm, respectively. Water application efficiency in the field is 80%. The lowest level of water in the well is 10 m below the ground. The minimum required horse power (h.p.) of the pump is ______. (round off to two decimal places)\n\n(Consider 1 h.p. = 746 W; unit weight of water = 9810 $\\text{N/m}^3$)",
+          "answer": "30.00,32.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Irrigation Pumps"
+        },
+        {
+          "number": 58,
+          "type": "NUMERIC",
+          "text": "Two discrete spherical particles (P and Q) of equal mass density are independently released in water. Particle P and particle Q have diameters of 0.5 mm and 1.0 mm, respectively. Assume Stokes’ law is valid.\n\nThe drag force on particle Q will be ______ times the drag force on particle P. (round off to the nearest integer)",
+          "answer": "8",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Stokes' Law"
+        },
+        {
+          "number": 59,
+          "type": "NUMERIC",
+          "text": "At a municipal waste handling facility, 30 metric ton mixture of food waste, yard waste, and paper waste was available. The moisture content of this mixture was found to be 10%. The ideal moisture content for composting this mixture is 50%. The amount of water to be added to this mixture to bring its moisture content to the ideal condition is ______ metric ton. (in integer)",
+          "answer": "24",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Composting"
+        },
+        {
+          "number": 60,
+          "type": "NUMERIC",
+          "text": "A sewage treatment plant receives sewage at a flow rate of 5000 $\\text{m}^3\\text{/day}$. The total suspended solids (TSS) concentration in the sewage at the inlet of primary clarifier is 200 mg/L. After the primary treatment, the TSS concentration in sewage is reduced by 60 %. The sludge from the primary clarifier contains 2 % solids concentration. Subsequently, the sludge is subjected to gravity thickening process to achieve a solids concentration of 6 %. Assume that the density of sludge, before and after thickening, is 1000 $\\text{kg/m}^3$.\n\nThe daily volume of the thickened sludge (in $\\text{m}^3\\text{/day}$) will be ______. (round off to the nearest integer)",
+          "answer": "10",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Sludge Treatment"
+        },
+        {
+          "number": 61,
+          "type": "NUMERIC",
+          "text": "A sample of air analyzed at 25 °C and 1 atm pressure is reported to contain 0.04 ppm of $\\text{SO}_2$. Atomic mass of S = 32, O = 16.\n\nThe equivalent $\\text{SO}_2$ concentration (in $\\mu\\text{g/m}^3$) will be ______. (round off to the nearest integer)",
+          "answer": "102,108",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Air Pollution"
+        },
+        {
+          "number": 62,
+          "type": "NUMERIC",
+          "text": "A parabolic vertical crest curve connects two road segments with grades +1.0% and −2.0%. If a 200 m stopping sight distance is needed for a driver at a height of 1.2 m to avoid an obstacle of height 0.15 m, then the minimum curve length should be ______ m. (round off to the nearest integer)",
+          "answer": "270,275",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Vertical Curves"
+        },
+        {
+          "number": 63,
+          "type": "NUMERIC",
+          "text": "Assuming that traffic on a highway obeys the Greenshields model, the speed of a shockwave between two traffic streams (P) and (Q) as shown in the schematic is ______ kmph. (in integer)",
+          "image": "q63.png",
+          "answer": "15",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Shock Waves"
+        },
+        {
+          "number": 64,
+          "type": "NUMERIC",
+          "text": "It is given that an aggregate mix has 260 grams of coarse aggregates and 240 grams of fine aggregates. The specific gravities of the coarse and fine aggregates are 2.6 and 2.4, respectively. The bulk specific gravity of the mix is 2.3.\n\nThe percentage air voids in the mix is ______. (round off to the nearest integer)",
+          "answer": "8",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Bituminous Mix"
+        },
+        {
+          "number": 65,
+          "type": "NUMERIC",
+          "text": "The lane configuration with lane volumes in vehicles per hour of a four-arm signalized intersection is shown in the figure. There are only two phases: the first phase is for the East-West and the West-East through movements, and the second phase is for the North-South and the South-North through movements. There are no turning movements. Assume that the saturation flow is 1800 vehicles per hour per lane for each lane and the total lost time for the first and the second phases together is 9 seconds.\n\nThe optimum cycle length (in seconds), as per the Webster’s method, is ______. (round off to the nearest integer)",
+          "image": "q65.png",
+          "answer": "37",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Signals"
+        }
+      ]
+    }
+  ]
+}

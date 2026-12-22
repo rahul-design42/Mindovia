@@ -6,7 +6,7 @@ import { Note, useAction, useLoad, Waiting } from '@/ui/data';
 import { mark, minutes, plural, swap, when } from '@/ui/exams';
 import { Icon, type IconName } from '@/ui/icons';
 import { CheckLine } from '@/ui/inputs';
-import { Body, Button, Card, Footer, go, Header, MenuRow, Row, Screen, T, Tile } from '@/ui/kit';
+import { Body, Button, Card, Footer, go, Header, IconButton, MenuRow, Row, Screen, T, Tile } from '@/ui/kit';
 import { c } from '@/ui/theme';
 
 type Summary = {
@@ -16,6 +16,8 @@ type Summary = {
   marks: number;
   durationMinutes: number;
   personal: boolean;
+  /** The person may send it to someone in a chat. */
+  canShare?: boolean;
   owner: boolean;
   staff: boolean;
   startAt: string | null;
@@ -31,6 +33,12 @@ type Summary = {
   attemptId: string | null;
   done: number;
   blocked: string;
+  /** A past paper. `rubric` is what it prints above its sections. */
+  library?: boolean;
+  added?: boolean;
+  unkeyed?: number;
+  provisional?: boolean;
+  rubric?: { title: string; text: string }[];
 };
 
 const nth = (n: number) => `${n}${n === 1 ? 'st' : n === 2 ? 'nd' : n === 3 ? 'rd' : 'th'}`;
@@ -38,12 +46,13 @@ const nth = (n: number) => `${n}${n === 1 ? 'st' : n === 2 ? 'nd' : n === 3 ? 'r
 /** Design 24: Instructions */
 export default function InstructionsScreen() {
   const { id } = useLocalSearchParams<{ id?: string }>();
-  const { data, error, reload } = useLoad<Summary>(id ? `/exams/${id}` : null);
+  const { data, error, viewing, reload } = useLoad<Summary>(id ? `/exams/${id}` : null);
   const [ready, setReady] = useState(false);
   const { busy, error: problem, run } = useAction();
 
   const start = () =>
     run(async () => {
+      if (data!.library && !data!.added) await api.post(`/library/${id}`);
       const attemptId = data!.attemptId ?? (await api.post(`/exams/${id}/attempts`)).data.data.attemptId;
       swap('attempt', { id: attemptId });
     });
@@ -61,6 +70,10 @@ export default function InstructionsScreen() {
   const facts: [IconName, string, string][] = !data
     ? []
     : [
+        ...(data.unkeyed
+          ? [['info', c.coral, data.unkeyed === data.questions - data.written ? 'No official answers were published, so there is no score' : `${plural(data.unkeyed, 'question')} without an official answer`] as [IconName, string, string]]
+          : []),
+        ...(data.provisional ? [['info', c.yellow, 'Marked with the provisional answer key'] as [IconName, string, string]] : []),
         data.marksEach !== null
           ? [
               'check',
@@ -99,7 +112,10 @@ export default function InstructionsScreen() {
 
   return (
     <Screen>
-      <Header title={data?.attemptId ? 'Continue' : 'Before you start'} />
+      <Header
+        title={viewing ? 'Exam' : data?.attemptId ? 'Continue' : 'Before you start'}
+        right={data?.canShare ? <IconButton icon="share" label="Share" onPress={() => go('shareTo', { kind: 'exam', id: data._id, title: data.title })} /> : undefined}
+      />
       <Body gap={16}>
         {!data ? (
           <Waiting error={id ? error : 'Open an exam from My exams.'} retry={reload} />
@@ -153,12 +169,22 @@ export default function InstructionsScreen() {
                 </Row>
               ))}
             </Card>
-            {data.blocked ? (
+            {data.rubric?.length ? (
+              <Card lift={4} gap={12}>
+                {data.rubric.map((r) => (
+                  <T key={r.title} size={15} lh={22} w={600}>
+                    {r.text}
+                  </T>
+                ))}
+              </Card>
+            ) : null}
+            {viewing ? null : data.blocked ? (
               <Note text={data.blocked} />
             ) : data.attemptId ? null : (
               <CheckLine title="I have read this and I am ready" on={ready} onChange={setReady} />
             )}
-            {(data.done && !data.personal) || data.staff ? (
+            {(data.done && !data.personal) || data.staff || data.library ? (
+
               <Card lift={4} gap={12}>
                 {data.done && !data.personal ? (
                   <MenuRow
@@ -174,12 +200,18 @@ export default function InstructionsScreen() {
                     icon="people"
                     bg={c.green}
                     title="Submissions"
-                    note="Who has taken it, and marking"
+                    note={viewing ? 'Who has taken it' : 'Who has taken it, and marking'}
                     onPress={() => go('submissions', { id: data._id })}
                   />
                 ) : null}
                 {data.staff ? (
                   <MenuRow icon="file" bg={c.coral} title="Questions and right answers" onPress={() => go('editExam', { id: data._id })} />
+                ) : null}
+                {data.library ? (
+                  <>
+                    {data.done ? <MenuRow icon="chart" bg={c.blue} title="Results" note={plural(data.done, 'attempt')} onPress={() => go('attempts', { id: data._id })} /> : null}
+                    <MenuRow icon="copy" bg={c.purple} title="Make a copy to edit" onPress={busy ? undefined : copy} />
+                  </>
                 ) : null}
                 {data.owner ? (
                   <>
@@ -195,7 +227,7 @@ export default function InstructionsScreen() {
           </>
         )}
       </Body>
-      {data && (data.attemptId || !data.blocked) ? (
+      {data && !viewing && (data.attemptId || !data.blocked) ? (
         <Footer>
           <Button
             title={busy ? 'Please wait…' : data.attemptId ? 'Continue exam' : 'Start exam'}

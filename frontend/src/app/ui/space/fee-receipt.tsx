@@ -26,7 +26,7 @@ type Receipt = Payment & {
 /** A receipt. Params: id (payment). */
 export default function FeeReceiptScreen() {
   const { id } = useLocalSearchParams<{ id?: string }>();
-  const { data, error, reload } = useLoad<Receipt>(id ? `/fees/payments/${id}` : null);
+  const { data, error, viewing, reload } = useLoad<Receipt>(id ? `/fees/payments/${id}` : null);
   const [cancelling, setCancelling] = useState(false);
   const { busy, error: problem, run } = useAction();
   const print = () =>
@@ -108,7 +108,7 @@ export default function FeeReceiptScreen() {
           </>
         )}
       </Body>
-      {data ? (
+      {data && !viewing ? (
         <Footer>
           <Button title={busy ? 'Opening…' : 'Print or save'} dark iconRight="download" flex off={busy} onPress={print} />
         </Footer>

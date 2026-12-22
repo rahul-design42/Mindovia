@@ -1,0 +1,965 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ec-2016-set-3",
+  "exam": "GATE",
+  "branch": "EC",
+  "year": 2016,
+  "set": 3,
+  "title": "GATE 2016 Electronics and Communication Engineering, Set 3",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "EC2016.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "An apple costs Rs. 10. An onion costs Rs. 8.\n\nSelect the most suitable sentence with respect to grammar and usage.",
+          "options": {
+            "A": "The price of an apple is greater than an onion.",
+            "B": "The price of an apple is more than onion.",
+            "C": "The price of an apple is greater than that of an onion.",
+            "D": "Apples are more costlier than onions."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Grammar"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The Buddha said, “Holding on to anger is like $\\underline{\\text{grasping}}$ a hot coal with the intent of throwing it at someone else; you are the one who gets burnt.”\n\nSelect the word below which is closest in meaning to the word underlined above.",
+          "options": {
+            "A": "burning",
+            "B": "igniting",
+            "C": "clutching",
+            "D": "flinging"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Synonyms"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "M has a son Q and a daughter R. He has no other children. E is the mother of P and daughter-in-law of M. How is P related to M?",
+          "options": {
+            "A": "P is the son-in-law of M.",
+            "B": "P is the grandchild of M.",
+            "C": "P is the daughter-in law of M.",
+            "D": "P is the grandfather of M."
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Blood Relations"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "The number that least fits this set: (324, 441, 97 and 64) is ______.",
+          "options": {
+            "A": "324",
+            "B": "441",
+            "C": "97",
+            "D": "64"
+          },
+          "answer": "C",
+          "alsoAccepted": [
+            "D"
+          ],
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Odd One Out",
+          "note": "Official key: C;D."
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "It takes 10 s and 15 s, respectively, for two trains travelling at different constant speeds to completely pass a telegraph post. The length of the first train is 120 m and that of the second train is 150 m. The magnitude of the difference in the speeds of the two trains (in m/s) is ______.",
+          "options": {
+            "A": "2.0",
+            "B": "10.0",
+            "C": "12.0",
+            "D": "22.0"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Speed, Time and Distance"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "The velocity V of a vehicle along a straight line is measured in m/s and plotted as shown with respect to time in seconds. At the end of the 7 seconds, how much will the odometer reading increase by (in m)?",
+          "image": "ga-q6.png",
+          "options": {
+            "A": "0",
+            "B": "3",
+            "C": "4",
+            "D": "5"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Graphs"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "The overwhelming number of people infected with rabies in India has been flagged by the World Health Organization as a source of concern. It is estimated that inoculating 70% of pets and stray dogs against rabies can lead to a significant reduction in the number of people infected with rabies.\n\nWhich of the following can be logically inferred from the above sentences?",
+          "options": {
+            "A": "The number of people in India infected with rabies is high.",
+            "B": "The number of people in other parts of the world who are infected with rabies is low.",
+            "C": "Rabies can be eradicated in India by vaccinating 70% of stray dogs.",
+            "D": "Stray dogs are the main source of rabies worldwide."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Verbal Inference"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "A flat is shared by four first year undergraduate students. They agreed to allow the oldest of them to enjoy some extra space in the flat. Manu is two months older than Sravan, who is three months younger than Trideep. Pavan is one month older than Sravan. Who should occupy the extra space in the flat?",
+          "options": {
+            "A": "Manu",
+            "B": "Sravan",
+            "C": "Trideep",
+            "D": "Pavan"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical Reasoning"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Find the area bounded by the lines $3x+2y=14$, $2x-3y=5$ in the first quadrant.",
+          "options": {
+            "A": "14.95",
+            "B": "15.25",
+            "C": "15.70",
+            "D": "20.35"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Coordinate Geometry"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "A straight line is fit to a data set (ln $x$, $y$). This line intercepts the abscissa at ln $x$ = 0.1 and has a slope of −0.02. What is the value of $y$ at $x = 5$ from the fit?",
+          "options": {
+            "A": "−0.030",
+            "B": "−0.014",
+            "C": "0.014",
+            "D": "0.030"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Coordinate Geometry"
+        }
+      ]
+    },
+    {
+      "title": "Electronics and Communication Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a 2 × 2 square matrix\n\n$$\\mathbf{A} = \\begin{bmatrix} \\sigma & x \\\\ \\omega & \\sigma \\end{bmatrix},$$\n\nwhere $x$ is unknown. If the eigenvalues of the matrix $\\mathbf{A}$ are $(\\sigma + j\\omega)$ and $(\\sigma - j\\omega)$, then $x$ is equal to",
+          "options": {
+            "A": "$+j\\omega$",
+            "B": "$-j\\omega$",
+            "C": "$+\\omega$",
+            "D": "$-\\omega$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 2,
+          "type": "NUMERIC",
+          "text": "For $f(z) = \\frac{\\sin(z)}{z^2}$, the residue of the pole at $z = 0$ is ______",
+          "answer": "1.0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Residues"
+        },
+        {
+          "number": 3,
+          "type": "NUMERIC",
+          "text": "The probability of getting a “head” in a single toss of a biased coin is 0.3. The coin is tossed repeatedly till a “head” is obtained. If the tosses are independent, then the probability of getting “head” for the first time in the fifth toss is ______",
+          "answer": "0.07,0.08",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 4,
+          "type": "NUMERIC",
+          "text": "The integral $\\int_0^1 \\frac{dx}{\\sqrt{(1-x)}}$ is equal to ______",
+          "answer": "2.0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Improper Integrals"
+        },
+        {
+          "number": 5,
+          "type": "NUMERIC",
+          "text": "Consider the first order initial value problem\n\n$$y' = y + 2x - x^2, \\quad y(0) = 1, \\ (0 \\le x < \\infty)$$\n\nwith exact solution $y(x) = x^2 + e^x$. For $x = 0.1$, the percentage difference between the exact solution and the solution obtained using a single iteration of the second-order Runge-Kutta method with step-size $h = 0.1$is ______",
+          "answer": "0.060,0.063",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Methods",
+          "note": "Printed without a space: \"0.1is\"."
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the signal $x(t) = \\cos(6\\pi t) + \\sin(8\\pi t)$, where $t$ is in seconds. The Nyquist sampling rate (in samples/second) for the signal $y(t) = x(2t + 5)$ is",
+          "options": {
+            "A": "8",
+            "B": "12",
+            "C": "16",
+            "D": "32"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Sampling"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "If the signal $x(t) = \\frac{\\sin(t)}{\\pi t} * \\frac{\\sin(t)}{\\pi t}$ with $*$ denoting the convolution operation, then $x(t)$ is equal to",
+          "options": {
+            "A": "$\\frac{\\sin(t)}{\\pi t}$",
+            "B": "$\\frac{\\sin(2t)}{2\\pi t}$",
+            "C": "$\\frac{2\\sin(t)}{\\pi t}$",
+            "D": "$\\left(\\frac{\\sin(t)}{\\pi t}\\right)^2$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Convolution"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "A discrete-time signal $x[n] = \\delta[n-3] + 2\\,\\delta[n-5]$ has $z$-transform $X(z)$. If $Y(z) = X(-z)$ is the $z$-transform of another signal $y[n]$, then",
+          "options": {
+            "A": "$y[n] = x[n]$",
+            "B": "$y[n] = x[-n]$",
+            "C": "$y[n] = -x[n]$",
+            "D": "$y[n] = -x[-n]$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Z-Transform"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "In the RLC circuit shown in the figure, the input voltage is given by\n\n$$v_i(t) = 2\\cos(200t) + 4\\sin(500t).$$\n\nThe output voltage $v_o(t)$ is",
+          "image": "q9.png",
+          "options": {
+            "A": "$\\cos(200t) + 2\\sin(500t)$",
+            "B": "$2\\cos(200t) + 4\\sin(500t)$",
+            "C": "$\\sin(200t) + 2\\cos(500t)$",
+            "D": "$2\\sin(200t) + 4\\cos(500t)$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Resonance"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "The I-V characteristics of three types of diodes at the room temperature, made of semiconductors X, Y and Z, are shown in the figure. Assume that the diodes are uniformly doped and identical in all respects except their materials. If $E_{gX}$, $E_{gY}$ and $E_{gZ}$ are the band gaps of X, Y and Z, respectively, then",
+          "image": "q10.png",
+          "options": {
+            "A": "$E_{gX} > E_{gY} > E_{gZ}$",
+            "B": "$E_{gX} = E_{gY} = E_{gZ}$",
+            "C": "$E_{gX} < E_{gY} < E_{gZ}$",
+            "D": "no relationship among these band gaps exists."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electronic Devices",
+          "topic": "Diode Characteristics"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "The figure shows the band diagram of a Metal Oxide Semiconductor (MOS). The surface region of this MOS is in",
+          "image": "q11.png",
+          "options": {
+            "A": "inversion",
+            "B": "accumulation",
+            "C": "depletion",
+            "D": "flat band"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electronic Devices",
+          "topic": "MOS Capacitor"
+        },
+        {
+          "number": 12,
+          "type": "NUMERIC",
+          "text": "The figure shows the I-V characteristics of a solar cell illuminated uniformly with solar light of power 100 mW/cm$^2$. The solar cell has an area of 3 cm$^2$ and a fill factor of 0.7. The maximum efficiency (in %) of the device is ______",
+          "image": "q12.png",
+          "answer": "20.5,21.5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "Solar Cell"
+        },
+        {
+          "number": 13,
+          "type": "NUMERIC",
+          "text": "The diodes D1 and D2 in the figure are ideal and the capacitors are identical. The product RC is very large compared to the time period of the ac voltage. Assuming that the diodes do not breakdown in the reverse bias, the output voltage $V_O$ (in volt) at the steady state is ______",
+          "image": "q13.png",
+          "answer": "0.0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Rectifiers"
+        },
+        {
+          "number": 14,
+          "type": "NUMERIC",
+          "text": "Consider the circuit shown in the figure. Assuming $V_{BE1} = V_{EB2} = 0.7$ volt, the value of the dc voltage $V_{C2}$ (in volt) is ______",
+          "image": "q14.png",
+          "answer": "0.45,0.55",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "BJT Biasing"
+        },
+        {
+          "number": 15,
+          "type": "NUMERIC",
+          "text": "In the astable multivibrator circuit shown in the figure, the frequency of oscillation (in kHz) at the output pin 3 is ______",
+          "image": "q15.png",
+          "answer": "5.55,5.75",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "555 Timer"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "In an 8085 microprocessor, the contents of the accumulator and the carry flag are A7 (in hex) and 0, respectively. If the instruction RLC is executed, then the contents of the accumulator (in hex) and the carry flag, respectively, will be",
+          "options": {
+            "A": "4E and 0",
+            "B": "4E and 1",
+            "C": "4F and 0",
+            "D": "4F and 1"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "8085 Microprocessor"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "The logic functionality realized by the circuit shown below is",
+          "image": "q17.png",
+          "options": {
+            "A": "OR",
+            "B": "XOR",
+            "C": "NAND",
+            "D": "AND"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "Pass Transistor Logic"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "The minimum number of 2-input NAND gates required to implement a 2-input XOR gate is",
+          "options": {
+            "A": "4",
+            "B": "5",
+            "C": "6",
+            "D": "7"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "Logic Gates"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "The block diagram of a feedback control system is shown in the figure. The overall closed-loop gain $G$ of the system is",
+          "image": "q19.png",
+          "options": {
+            "A": "$G = \\frac{G_1G_2}{1+G_1H_1}$",
+            "B": "$G = \\frac{G_1G_2}{1+G_1G_2+G_1H_1}$",
+            "C": "$G = \\frac{G_1G_2}{1+G_1G_2H_1}$",
+            "D": "$G = \\frac{G_1G_2}{1+G_1G_2+G_1G_2H_1}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Block Diagrams"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "For the unity feedback control system shown in the figure, the open-loop transfer function $G(s)$ is given as\n\n$$G(s) = \\frac{2}{s(s+1)}.$$\n\nThe steady state error $e_{ss}$ due to a unit step input is",
+          "image": "q20.png",
+          "options": {
+            "A": "0",
+            "B": "0.5",
+            "C": "1.0",
+            "D": "$\\infty$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Steady State Error"
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "For a superheterodyne receiver, the intermediate frequency is 15 MHz and the local oscillator frequency is 3.5 GHz. If the frequency of the received signal is greater than the local oscillator frequency, then the image frequency (in MHz) is ______",
+          "answer": "3485",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Superheterodyne Receiver"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "An analog baseband signal, bandlimited to 100 Hz, is sampled at the Nyquist rate. The samples are quantized into four message symbols that occur independently with probabilities $p_1 = p_4 = 0.125$ and $p_2 = p_3$. The information rate (bits/sec) of the message source is ______",
+          "answer": "360,363",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Information Rate"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "A binary baseband digital communication system employs the signal\n\n$$p(t) = \\begin{cases} \\frac{1}{\\sqrt{T_S}}, & 0 \\le t \\le T_S \\\\ 0, & \\text{otherwise} \\end{cases}$$\n\nfor transmission of bits. The graphical representation of the matched filter output $y(t)$ for this signal will be",
+          "optionImages": {
+            "A": "q23-a.png",
+            "B": "q23-b.png",
+            "C": "q23-c.png",
+            "D": "q23-d.png"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Communications",
+          "topic": "Matched Filter"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "If a right-handed circularly polarized wave is incident normally on a plane perfect conductor, then the reflected wave will be",
+          "options": {
+            "A": "right-handed circularly polarized",
+            "B": "left-handed circularly polarized",
+            "C": "elliptically polarized with a tilt angle of $45^0$",
+            "D": "horizontally polarized"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetics",
+          "topic": "Wave Polarization",
+          "note": "In option C the degree sign is printed as a raised zero."
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "Faraday’s law of electromagnetic induction is mathematically described by which one of the following equations?",
+          "options": {
+            "A": "$\\nabla \\bullet \\vec{B} = 0$",
+            "B": "$\\nabla \\bullet \\vec{D} = \\rho_V$",
+            "C": "$\\nabla \\times \\vec{E} = -\\frac{\\partial \\vec{B}}{\\partial t}$",
+            "D": "$\\nabla \\times \\vec{H} = \\sigma\\vec{E} + \\frac{\\partial \\vec{D}}{\\partial t}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetics",
+          "topic": "Maxwell's Equations"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "The particular solution of the initial value problem given below is\n\n$$\\frac{d^2y}{dx^2} + 12\\frac{dy}{dx} + 36y = 0$$\n\nwith $y(0) = 3$ and $\\left.\\frac{dy}{dx}\\right|_{x=0} = -36$",
+          "options": {
+            "A": "$(3 - 18x)\\,e^{-6x}$",
+            "B": "$(3 + 25x)\\,e^{-6x}$",
+            "C": "$(3 + 20x)\\,e^{-6x}$",
+            "D": "$(3 - 12x)\\,e^{-6x}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "If the vectors $\\mathbf{e}_1 = (1, 0, 2)$, $\\mathbf{e}_2 = (0, 1, 0)$ and $\\mathbf{e}_3 = (-2, 0, 1)$ form an orthogonal basis of the three-dimensional real space $\\mathbb{R}^3$, then the vector $\\mathbf{u} = (4, 3, -3) \\in \\mathbb{R}^3$ can be expressed as",
+          "options": {
+            "A": "$\\mathbf{u} = -\\frac{2}{5}\\mathbf{e}_1 - 3\\mathbf{e}_2 - \\frac{11}{5}\\mathbf{e}_3$",
+            "B": "$\\mathbf{u} = -\\frac{2}{5}\\mathbf{e}_1 - 3\\mathbf{e}_2 + \\frac{11}{5}\\mathbf{e}_3$",
+            "C": "$\\mathbf{u} = -\\frac{2}{5}\\mathbf{e}_1 + 3\\mathbf{e}_2 + \\frac{11}{5}\\mathbf{e}_3$",
+            "D": "$\\mathbf{u} = -\\frac{2}{5}\\mathbf{e}_1 + 3\\mathbf{e}_2 - \\frac{11}{5}\\mathbf{e}_3$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Spaces"
+        },
+        {
+          "number": 28,
+          "type": "NUMERIC",
+          "text": "A triangle in the $xy$-plane is bounded by the straight lines $2x = 3y$, $y = 0$ and $x = 3$. The volume above the triangle and under the plane $x + y + z = 6$ is ______",
+          "answer": "10.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Multiple Integrals"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "The values of the integral $\\frac{1}{2\\pi j}\\oint_c \\frac{e^z}{z-2}dz$ along a closed contour $c$ in anti-clockwise direction for\n\n(i) the point $z_0 = 2$ inside the contour $c$, and\n(ii) the point $z_0 = 2$ outside the contour $c$,\n\nrespectively, are",
+          "options": {
+            "A": "(i) 2.72, (ii) 0",
+            "B": "(i) 7.39, (ii) 0",
+            "C": "(i) 0, (ii) 2.72",
+            "D": "(i) 0, (ii) 7.39"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Integration"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "A signal $2\\cos\\left(\\frac{2\\pi}{3}t\\right) - \\cos(\\pi t)$ is the input to an LTI system with the transfer function\n\n$$H(s) = e^s + e^{-s}.$$\n\nIf $C_k$ denotes the $k^{\\text{th}}$ coefficient in the exponential Fourier series of the output signal, then $C_3$ is equal to",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "2",
+            "D": "3"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Fourier Series"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "The ROC (region of convergence) of the $z$-transform of a discrete-time signal is represented by the shaded region in the $z$-plane. If the signal $x[n] = (2.0)^{|n|}, -\\infty < n < +\\infty$, then the ROC of its $z$-transform is represented by",
+          "optionImages": {
+            "A": "q31-a.png",
+            "B": "q31-b.png",
+            "C": "q31-c.png",
+            "D": "q31-d.png"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Z-Transform"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "Assume that the circuit in the figure has reached the steady state before time $t = 0$ when the 3 Ω resistor suddenly burns out, resulting in an open circuit. The current $i(t)$ (in ampere) at $t = 0^+$ is ______",
+          "image": "q32.png",
+          "answer": "0.98,1.02",
+          "alsoAccepted": [
+            "-1.02,-0.98",
+            "1.96,2.04",
+            "-2.04,-1.96"
+          ],
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Transient Analysis",
+          "note": "Official key: 0.98 : 1.02 ; -1.02 : -0.98 ; 1.96 : 2.04 ; -2.04 : -1.96."
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "In the figure shown, the current $i$ (in ampere) is ______",
+          "image": "q33.png",
+          "answer": "-1.05,-0.95",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Circuit Analysis"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "The z-parameter matrix $\\begin{bmatrix} z_{11} & z_{12} \\\\ z_{21} & z_{22} \\end{bmatrix}$ for the two-port network shown is",
+          "image": "q34.png",
+          "options": {
+            "A": "$\\begin{bmatrix} 2 & -2 \\\\ -2 & 2 \\end{bmatrix}$",
+            "B": "$\\begin{bmatrix} 2 & 2 \\\\ 2 & 2 \\end{bmatrix}$",
+            "C": "$\\begin{bmatrix} 9 & -3 \\\\ 6 & 9 \\end{bmatrix}$",
+            "D": "$\\begin{bmatrix} 9 & 3 \\\\ 6 & 9 \\end{bmatrix}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Two-Port Networks"
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "A continuous-time speech signal $x_a(t)$ is sampled at a rate of 8 kHz and the samples are subsequently grouped in blocks, each of size $N$. The DFT of each block is to be computed in real time using the radix-2 decimation-in-frequency FFT algorithm. If the processor performs all operations sequentially, and takes 20 µs for computing each complex multiplication (including multiplications by 1 and −1) and the time required for addition/subtraction is negligible, then the maximum value of $N$ is ______",
+          "answer": "4096",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Fast Fourier Transform"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "The direct form structure of an FIR (finite impulse response) filter is shown in the figure.\n\nThe filter can be used to approximate a",
+          "image": "q36.png",
+          "options": {
+            "A": "low-pass filter",
+            "B": "high-pass filter",
+            "C": "band-pass filter",
+            "D": "band-stop filter"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Digital Filters"
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "The injected excess electron concentration profile in the base region of an npn BJT, biased in the active region, is linear, as shown in the figure. If the area of the emitter-base junction is 0.001 cm$^2$, $\\mu_n = 800$ cm$^2$/(V-s) in the base region and depletion layer widths are negligible, then the collector current $I_C$ (in mA) at room temperature is ______\n\n(Given: thermal voltage $V_T = 26$ mV at room temperature, electronic charge $q = 1.6 \\times 10^{-19}$ C)",
+          "image": "q37.png",
+          "answer": "6.55,6.75",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "Bipolar Junction Transistor"
+        },
+        {
+          "number": 38,
+          "type": "NUMERIC",
+          "text": "Figures I and II show two MOS capacitors of unit area. The capacitor in Figure I has insulator materials X (of thickness $t_1 = 1$ nm and dielectric constant $\\varepsilon_1 = 4$) and Y (of thickness $t_2 = 3$ nm and dielectric constant $\\varepsilon_2 = 20$). The capacitor in Figure II has only insulator material X of thickness $t_{Eq}$. If the capacitors are of equal capacitance, then the value of $t_{Eq}$ (in nm) is ______",
+          "image": "q38.png",
+          "answer": "1.55,1.65",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "MOS Capacitor"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "The I-V characteristics of the zener diodes D1 and D2 are shown in Figure I. These diodes are used in the circuit given in Figure II. If the supply voltage is varied from 0 to 100 V, then breakdown occurs in",
+          "image": "q39.png",
+          "options": {
+            "A": "D1 only",
+            "B": "D2 only",
+            "C": "both D1and D2",
+            "D": "none of D1 and D2"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog Circuits",
+          "topic": "Zener Diodes",
+          "note": "In option C \"D1and\" is printed without a space."
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "For the circuit shown in the figure, $R_1 = R_2 = R_3 = 1$ Ω, $L = 1$ µH and $C = 1$ µF. If the input $V_{in} = \\cos(10^6 t)$, then the overall voltage gain ($V_{out}/V_{in}$) of the circuit is ______",
+          "image": "q40.png",
+          "answer": "-1.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown in the figure, the channel length modulation of all transistors is non-zero ($\\lambda \\ne 0$). Also, all transistors operate in saturation and have negligible body effect. The ac small signal voltage gain ($V_o/V_{in}$) of the circuit is",
+          "image": "q41.png",
+          "options": {
+            "A": "$-g_{m1}(r_{o1}||r_{o2}||r_{o3})$",
+            "B": "$-g_{m1}(r_{o1}||\\frac{1}{g_{m3}}||r_{o3})$",
+            "C": "$-g_{m1}\\left(r_{o1}||\\left(\\frac{1}{g_{m2}}||r_{o2}\\right)||r_{o3}\\right)$",
+            "D": "$-g_{m1}(r_{o1}||\\left(\\frac{1}{g_{m3}}||r_{o3}\\right)||r_{o2})$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog Circuits",
+          "topic": "MOSFET Amplifiers"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "In the circuit shown in the figure, transistor M1 is in saturation and has transconductance $g_m = 0.01$ siemens. Ignoring internal parasitic capacitances and assuming the channel length modulation $\\lambda$ to be zero, the small signal input pole frequency (in kHz) is ______",
+          "image": "q42.png",
+          "answer": "56,63",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Frequency Response"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "Following is the K-map of a Boolean function of five variables P, Q, R, S and X. The minimum sum-of-product (SOP) expression for the function is\n\nX=0\n\n$$\\begin{array}{|c|c|c|c|c|}\\hline RS \\backslash PQ & 00 & 01 & 11 & 10 \\\\ \\hline 00 & 0 & 0 & 0 & 0 \\\\ \\hline 01 & 1 & 0 & 0 & 1 \\\\ \\hline 11 & 1 & 0 & 0 & 1 \\\\ \\hline 10 & 0 & 0 & 0 & 0 \\\\ \\hline \\end{array}$$\n\nX=1\n\n$$\\begin{array}{|c|c|c|c|c|}\\hline RS \\backslash PQ & 00 & 01 & 11 & 10 \\\\ \\hline 00 & 0 & 1 & 1 & 0 \\\\ \\hline 01 & 0 & 0 & 0 & 0 \\\\ \\hline 11 & 0 & 0 & 0 & 0 \\\\ \\hline 10 & 0 & 1 & 1 & 0 \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "$\\overline{P}\\,\\overline{Q}\\,S\\,\\overline{X} + P\\,\\overline{Q}\\,S\\,\\overline{X} + Q\\,\\overline{R}\\,\\overline{S}\\,X + Q\\,R\\,\\overline{S}\\,X$",
+            "B": "$\\overline{Q}\\,S\\,\\overline{X} + Q\\,\\overline{S}\\,X$",
+            "C": "$\\overline{Q}\\,S\\,X + Q\\,\\overline{S}\\,\\overline{X}$",
+            "D": "$\\overline{Q}\\,S + Q\\,\\overline{S}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "Karnaugh Maps"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "For the circuit shown in the figure, the delays of NOR gates, multiplexers and inverters are 2 ns, 1.5 ns and 1 ns, respectively. If all the inputs P, Q, R, S and T are applied at the same time instant, the maximum propagation delay (in ns) of the circuit is ______",
+          "image": "q44.png",
+          "answer": "6.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Digital Circuits",
+          "topic": "Propagation Delay"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "For the circuit shown in the figure, the delay of the bubbled NAND gate is 2 ns and that of the counter is assumed to be zero.\n\nIf the clock (Clk) frequency is 1 GHz, then the counter behaves as a",
+          "image": "q45.png",
+          "options": {
+            "A": "mod-5 counter",
+            "B": "mod-6 counter",
+            "C": "mod-7 counter",
+            "D": "mod-8 counter"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "Counters"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "The first two rows in the Routh table for the characteristic equation of a certain closed-loop control system are given as\n\n$$\\begin{array}{|c|cc}\\hline s^3 & 1 & (2K+3) \\\\ s^2 & 2K & 4 \\end{array}$$\n\nThe range of $K$ for which the system is stable is",
+          "options": {
+            "A": "$-2.0 < K < 0.5$",
+            "B": "$0 < K < 0.5$",
+            "C": "$0 < K < \\infty$",
+            "D": "$0.5 < K < \\infty$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Routh-Hurwitz Criterion"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "A second-order linear time-invariant system is described by the following state equations\n\n$$\\frac{d}{dt}x_1(t) + 2x_1(t) = 3u(t)$$\n\n$$\\frac{d}{dt}x_2(t) + x_2(t) = u(t)$$\n\nwhere $x_1(t)$ and $x_2(t)$ are the two state variables and $u(t)$ denotes the input. If the output $c(t) = x_1(t)$, then the system is",
+          "options": {
+            "A": "controllable but not observable",
+            "B": "observable but not controllable",
+            "C": "both controllable and observable",
+            "D": "neither controllable nor observable"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "State Space Analysis"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "The forward-path transfer function and the feedback-path transfer function of a single loop negative feedback control system are given as\n\n$$G(s) = \\frac{K(s+2)}{s^2+2s+2} \\text{ and } H(s) = 1,$$\n\nrespectively. If the variable parameter $K$ is real positive, then the location of the breakaway point on the root locus diagram of the system is ______",
+          "answer": "-3.45,-3.35",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Root Locus"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "A wide sense stationary random process $X(t)$ passes through the LTI system shown in the figure. If the autocorrelation function of $X(t)$ is $R_X(\\tau)$, then the autocorrelation function $R_Y(\\tau)$ of the output $Y(t)$ is equal to",
+          "image": "q49.png",
+          "options": {
+            "A": "$2R_X(\\tau) + R_X(\\tau - T_0) + R_X(\\tau + T_0)$",
+            "B": "$2R_X(\\tau) - R_X(\\tau - T_0) - R_X(\\tau + T_0)$",
+            "C": "$2R_X(\\tau) + 2R_X(\\tau - 2T_0)$",
+            "D": "$2R_X(\\tau) - 2R_X(\\tau - 2T_0)$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Communications",
+          "topic": "Random Processes"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "A voice-grade AWGN (additive white Gaussian noise) telephone channel has a bandwidth of 4.0 kHz and two-sided noise power spectral density $\\frac{\\eta}{2} = 2.5 \\times 10^{-5}$ Watt per Hz. If information at the rate of 52 kbps is to be transmitted over this channel with arbitrarily small bit error rate, then the minimum bit-energy $E_b$ (in mJ/bit) necessary is ______",
+          "answer": "30.0,33.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Channel Capacity"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "The bit error probability of a memoryless binary symmetric channel is $10^{-5}$. If $10^5$ bits are sent over this channel, then the probability that not more than one bit will be in error is ______",
+          "answer": "0.70,0.75",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Bit Error Probability"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "Consider an air-filled rectangular waveguide with dimensions $a = 2.286$ cm and $b = 1.016$ cm. At 10 GHz operating frequency, the value of the propagation constant (per meter) of the corresponding propagating mode is ______",
+          "answer": "155.0,162.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Waveguides"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider an air-filled rectangular waveguide with dimensions $a = 2.286$ cm and $b = 1.016$ cm. The increasing order of the cut-off frequencies for different modes is",
+          "options": {
+            "A": "$\\text{TE}_{01} < \\text{TE}_{10} < \\text{TE}_{11} < \\text{TE}_{20}$",
+            "B": "$\\text{TE}_{20} < \\text{TE}_{11} < \\text{TE}_{10} < \\text{TE}_{01}$",
+            "C": "$\\text{TE}_{10} < \\text{TE}_{20} < \\text{TE}_{01} < \\text{TE}_{11}$",
+            "D": "$\\text{TE}_{10} < \\text{TE}_{11} < \\text{TE}_{20} < \\text{TE}_{01}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetics",
+          "topic": "Waveguides"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "A radar operating at 5 GHz uses a common antenna for transmission and reception. The antenna has a gain of 150 and is aligned for maximum directional radiation and reception to a target 1 km away having radar cross-section of 3 m$^2$. If it transmits 100 kW, then the received power (in µW) is ______",
+          "answer": "0.01,0.02",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Radar Equation"
+        },
+        {
+          "number": 55,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the charge profile shown in the figure. The resultant potential distribution is best described by",
+          "image": "q55.png",
+          "optionImages": {
+            "A": "q55-a.png",
+            "B": "q55-b.png",
+            "C": "q55-c.png",
+            "D": "q55-d.png"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetics",
+          "topic": "Electrostatics"
+        }
+      ]
+    }
+  ]
+}

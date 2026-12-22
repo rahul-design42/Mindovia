@@ -59,6 +59,8 @@ export function CodeInput({
 /** Minus and plus buttons around a mark, kept between 0 and `max`. */
 export function MarkStepper({ initial, max, onChange }: { initial: number; max: number; onChange?: (mark: number) => void }) {
   const [mark, setMark] = useState(initial);
+  // An essay of 125 marks would take a tap for each.
+  const step = max > 30 ? 5 : max % 1 ? 0.5 : 1;
   const move = (by: number) => {
     const next = Math.min(max, Math.max(0, mark + by));
     setMark(next);
@@ -66,7 +68,7 @@ export function MarkStepper({ initial, max, onChange }: { initial: number; max: 
   };
   return (
     <>
-      <Press label="One mark less" onPress={() => move(-1)} style={[s.step, shadow(3)]}>
+      <Press label="Fewer marks" onPress={() => move(-step)} style={[s.step, shadow(3)]}>
         <T size={24} w={800} center>
           −
         </T>
@@ -75,7 +77,7 @@ export function MarkStepper({ initial, max, onChange }: { initial: number; max: 
         {mark}
         <Run size={17} w={700} color={c.soft}>{` / ${max}`}</Run>
       </T>
-      <Press label="One mark more" onPress={() => move(1)} style={[s.step, shadow(3)]}>
+      <Press label="More marks" onPress={() => move(step)} style={[s.step, shadow(3)]}>
         <T size={24} w={800} center>
           +
         </T>

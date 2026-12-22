@@ -16,6 +16,7 @@ import { useKeyboardOpen } from '@/ui/keyboard';
 import { back, Button, Col, go, IconButton, Row, Screen, T } from '@/ui/kit';
 import { useLive, useLiveLink } from '@/ui/live';
 import { c, font } from '@/ui/theme';
+import { SharedCard, SharePicker, type Shareable } from '@/ui/share';
 import { mark, RightClick, useWide } from '@/ui/wide';
 
 const PAGE = 40;
@@ -26,7 +27,7 @@ const order = (a: Message, b: Message) => Number(!!a.state) - Number(!!b.state) 
 const put = (list: Message[], m: Message) => [...list.filter((x) => x._id !== m._id && !(m.clientId && x.clientId === m.clientId)), m].sort(order);
 const sameDay = (a: string, b: string) => new Date(a).toDateString() === new Date(b).toDateString();
 
-type Draft = { text: string; files: PickedFile[]; replyTo: Message | null };
+type Draft = { text: string; files: PickedFile[]; replyTo: Message | null; share?: Shareable };
 
 /** Design 46: one chat or group. Messages arrive live; what is written here is saved by the server and then shown to everyone. */
 export default function ConversationScreen() {
@@ -56,6 +57,8 @@ function Conversation({ id }: { id: string }) {
   const [away, setAway] = useState(false);
   const [tall, setTall] = useState(22);
   const [blocking, setBlocking] = useState(false);
+  const [attaching, setAttaching] = useState(false);
+  const [sharing, setSharing] = useState(false);
   const { busy, error, setError, run } = useAction();
 
   const list = useRef<FlatList<Message>>(null);
@@ -195,7 +198,7 @@ function Conversation({ id }: { id: string }) {
           fields,
           draft.files.map((file) => ({ field: 'files', file })),
         )
-        : await api.post(path, fields);
+        : await api.post(path, { ...fields, share: draft.share && { kind: draft.share.kind, id: draft.share.id } });
       drafts.current.delete(clientId);
       setMessages((old) => put(old ?? [], res.data.data));
     } catch (e) {
@@ -205,7 +208,7 @@ function Conversation({ id }: { id: string }) {
     }
   };
 
-  const send = () => {
+  const send = (share?: Shareable) => {
     const words = text.trim();
     if (editing) {
       if (!words) return;
@@ -218,9 +221,11 @@ function Conversation({ id }: { id: string }) {
         input.current?.clear();
       });
     }
-    if (!words && !files.length) return;
+    if (!words && !files.length && !share) return;
+    // What is shared goes with the words written so far; files chosen before stay for the next message.
+    const sending = share ? [] : files;
     const clientId = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 10)}`;
-    drafts.current.set(clientId, { text: words, files, replyTo });
+    drafts.current.set(clientId, { text: words, files: sending, replyTo, share });
     // Shown at once, with a clock until the server has it.
     const placeholder: Message = {
       _id: clientId,
@@ -231,11 +236,12 @@ function Conversation({ id }: { id: string }) {
       senderAvatar: '',
       kind: 'text',
       text: words,
-      files: files.map((f) => ({ url: f.uri, name: f.name, type: f.type, size: f.size })),
+      shared: share ? { kind: share.type, title: share.title, line: share.line } : null,
+      files: sending.map((f) => ({ url: f.uri, name: f.name, type: f.type, size: f.size })),
       deleted: false,
       edited: false,
       replyTo: replyTo
-        ? { _id: replyTo._id, senderId: replyTo.senderId, senderName: replyTo.senderName, text: replyTo.text || replyTo.files[0]?.name || '' }
+        ? { _id: replyTo._id, senderId: replyTo.senderId, senderName: replyTo.senderName, text: replyTo.text || replyTo.shared?.title || replyTo.files[0]?.name || '' }
         : null,
       clientId,
       at: new Date().toISOString(),
@@ -243,7 +249,7 @@ function Conversation({ id }: { id: string }) {
     };
     setMessages((old) => put(old ?? [], placeholder));
     setText('');
-    setFiles([]);
+    if (!share) setFiles([]);
     setReplyTo(null);
     setError('');
     input.current?.clear();
@@ -343,7 +349,7 @@ function Conversation({ id }: { id: string }) {
             ) : null}
             <RightClick on={() => setHeld(m)} style={s.held}>
               <Pressable
-                accessibilityLabel={`${mine ? 'You' : m.senderName}: ${m.deleted ? 'deleted message' : m.text || 'attachment'}, ${clock(m.at)}`}
+                accessibilityLabel={`${mine ? 'You' : m.senderName}: ${m.deleted ? 'deleted message' : m.text || m.shared?.title || 'attachment'}, ${clock(m.at)}`}
                 onLongPress={() => setHeld(m)}
                 onPress={m.state === 'failed' ? () => setHeld(m) : undefined}
                 delayLongPress={300}
@@ -363,6 +369,9 @@ function Conversation({ id }: { id: string }) {
                       {m.replyTo.text}
                     </T>
                   </View>
+                ) : null}
+                {m.shared ? (
+                  <SharedCard item={m.shared} onPress={m.state ? undefined : () => go('shared', { id: m._id })} onLongPress={() => setHeld(m)} />
                 ) : null}
                 {pictures.map((f) => (
                   <Pressable
@@ -520,7 +529,7 @@ function Conversation({ id }: { id: string }) {
             {`Allow ${d.name} to chat with you?`}
           </T>
           <Row gap={8}>
-            <Button title="Block" height={46} flex off={busy} onPress={() => setBlocking(true)} />
+            {d.canBlock ? <Button title="Block" height={46} flex off={busy} onPress={() => setBlocking(true)} /> : null}
             <Button
               title="Allow"
               height={46}
@@ -547,7 +556,7 @@ function Conversation({ id }: { id: string }) {
                   {editing ? 'Editing' : replyTo!.senderId === me ? 'You' : replyTo!.senderName}
                 </T>
                 <T size={14} lh={18} w={500} color={c.soft} lines={1}>
-                  {(editing ?? replyTo)!.text || (editing ?? replyTo)!.files[0]?.name}
+                  {(editing ?? replyTo)!.text || (editing ?? replyTo)!.shared?.title || (editing ?? replyTo)!.files[0]?.name}
                 </T>
               </Col>
               <Pressable
@@ -571,7 +580,7 @@ function Conversation({ id }: { id: string }) {
             <FileRow key={`${f.uri}${i}`} file={f} onRemove={() => setFiles((old) => old.filter((_, at) => at !== i))} />
           ))}
           <Row gap={8} style={{ alignItems: 'flex-end' }}>
-            {editing ? null : <IconButton icon="clip" label="Attach a file" onPress={() => void attach()} />}
+            {editing ? null : <IconButton icon="clip" label="Attach" onPress={() => setAttaching(true)} />}
             <View style={s.box}>
               <TextInput
                 ref={input}
@@ -596,12 +605,29 @@ function Conversation({ id }: { id: string }) {
               icon={editing ? 'check' : 'send'}
               label={editing ? 'Save' : 'Send'}
               bg={text.trim() || files.length ? c.yellow : c.white}
-              onPress={send}
+              onPress={() => send()}
             />
           </Row>
         </Col>
       )}
 
+      <Menu
+        open={attaching}
+        onClose={() => setAttaching(false)}
+        items={[
+          { title: 'Photo or file', icon: 'clip', onPress: () => void attach() },
+          { title: 'Exam, homework or notes', icon: 'book', onPress: () => setSharing(true) },
+        ]}
+      />
+      {sharing ? (
+        <SharePicker
+          onClose={() => setSharing(false)}
+          onPick={(it) => {
+            setSharing(false);
+            send(it);
+          }}
+        />
+      ) : null}
       <Menu open={!!held} onClose={() => setHeld(null)} items={menu()} />
       <Confirm
         open={blocking}

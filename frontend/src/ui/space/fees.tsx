@@ -221,7 +221,7 @@ type Overview = {
   classes: { _id: string; name: string; students: number; plans: number; outstanding: number; overdue: number }[];
 };
 function Staff({ space }: { space: Space }) {
-  const { data, error, reload } = useLoad<Overview>(`/fees/space/${space._id}`);
+  const { data, error, viewing, reload } = useLoad<Overview>(`/fees/space/${space._id}`);
   const [editing, setEditing] = useState(false);
   const [asking, setAsking] = useState<Claim | null>(null);
   const [refusing, setRefusing] = useState<Claim | null>(null);
@@ -277,10 +277,10 @@ function Staff({ space }: { space: Space }) {
                 {rupees(p.amount)}
               </T>
             </Row>
-            <Row gap={10}>
+            {viewing ? null : <Row gap={10}>
               <Button title="Not found" height={42} flex off={busy} onPress={() => setRefusing(p)} />
               <Button title="Received" icon="check" bg={c.green} height={42} flex off={busy} onPress={() => setAsking(p)} />
-            </Row>
+            </Row>}
           </Card>
         ))}
       </Grid>

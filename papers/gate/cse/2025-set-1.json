@@ -1,0 +1,951 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-cse-2025-set-1",
+  "exam": "GATE",
+  "branch": "CSE",
+  "year": 2025,
+  "set": 1,
+  "title": "GATE 2025 Computer Science and Information Technology, Set 1",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "https://gate2026.iitg.ac.in/download.html",
+    "file": "CS12025.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Ravi had ______ younger brother who taught at ______ university. He was widely regarded as ______ honorable man.\n\nSelect the option with the correct sequence of articles to fill in the blanks.",
+          "options": {
+            "A": "a; a; an",
+            "B": "the; an; a",
+            "C": "a; an; a",
+            "D": "an; an; a"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Articles"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The CEO’s decision to downsize the workforce was considered myopic because it sacrificed long-term stability to accommodate short-term gains.\n\nSelect the most appropriate option that can replace the word “myopic” without changing the meaning of the sentence.",
+          "options": {
+            "A": "visionary",
+            "B": "shortsighted",
+            "C": "progressive",
+            "D": "innovative"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Synonyms"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "The average marks obtained by a class in an examination were calculated as 30.8. However, while checking the marks entered, the teacher found that the marks of one student were entered incorrectly as 24 instead of 42. After correcting the marks, the average becomes 31.4. How many students does the class have?",
+          "options": {
+            "A": "25",
+            "B": "28",
+            "C": "30",
+            "D": "32"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Averages"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the relationships among P, Q, R, S, and T:\n• P is the brother of Q.\n• S is the daughter of Q.\n• T is the sister of S.\n• R is the mother of Q.\n\nThe following statements are made based on the relationships given above.\n(1) R is the grandmother of S.\n(2) P is the uncle of S and T.\n(3) R has only one son.\n(4) Q has only one daughter.\n\nWhich one of the following options is correct?",
+          "options": {
+            "A": "Both (1) and (2) are true.",
+            "B": "Both (1) and (3) are true.",
+            "C": "Only (3) is true.",
+            "D": "Only (4) is true."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Blood relations"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "According to the map shown in the figure, which one of the following statements is correct?\n\nNote: The figure shown is representative.",
+          "image": "ga-q5.png",
+          "options": {
+            "A": "The library is located to the northwest of the canteen.",
+            "B": "The hospital is located to the east of the chemistry lab.",
+            "C": "The chemistry lab is to the southeast of physics lab.",
+            "D": "The classrooms and canteen are next to each other."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Directions"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "“I put the brown paper in my pocket along with the chalks, and possibly other things. I suppose every one must have reflected how primeval and how poetical are the things that one carries in one’s pocket: the pocket-knife, for instance the type of all human tools, the infant of the sword. Once I planned to write a book of poems entirely about the things in my pocket. But I found it would be too long: and the age of the great epics is past.”\n\n(From G.K. Chesterton’s “A Piece of Chalk”)\n\nBased only on the information provided in the above passage, which one of the following statements is true?",
+          "options": {
+            "A": "The author of the passage carries a mirror in his pocket to reflect upon things.",
+            "B": "The author of the passage had decided to write a poem on epics.",
+            "C": "The pocket-knife is described as the infant of the sword.",
+            "D": "Epics are described as too inconvenient to write."
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading comprehension"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "In the diagram, the lines QR and ST are parallel to each other. The shortest distance between these two lines is half the shortest distance between the point P and line QR. What is the ratio of the area of the triangle PST to the area of the trapezium SQRT?\n\nNote: The figure shown is representative.",
+          "image": "ga-q7.png",
+          "options": {
+            "A": "$\\frac{1}{3}$",
+            "B": "$\\frac{1}{4}$",
+            "C": "$\\frac{2}{5}$",
+            "D": "$\\frac{1}{2}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Geometry"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "A fair six-faced dice, with the faces labelled ‘1’, ‘2’, ‘3’, ‘4’, ‘5’, and ‘6’, is rolled thrice. What is the probability of rolling ‘6’ exactly once?",
+          "options": {
+            "A": "$\\frac{75}{216}$",
+            "B": "$\\frac{1}{6}$",
+            "C": "$\\frac{1}{18}$",
+            "D": "$\\frac{25}{216}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "A square paper, shown in figure (I), is folded along the dotted lines as shown in the figures (II) and (III). Then a few cuts are made as shown in figure (IV). Which one of the following patterns will be obtained when the paper is unfolded?\n\nNote: The figures shown are representative.",
+          "image": "ga-q9.png",
+          "optionImages": {
+            "A": "ga-q9-a.png",
+            "B": "ga-q9-b.png",
+            "C": "ga-q9-c.png",
+            "D": "ga-q9-d.png"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Paper folding"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "A shop has 4 distinct flavors of ice-cream. One can purchase any number of scoops of any flavor. The order in which the scoops are purchased is inconsequential. If one wants to purchase 3 scoops of ice-cream, in how many ways can one make that purchase?",
+          "options": {
+            "A": "4",
+            "B": "20",
+            "C": "24",
+            "D": "48"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Combinations"
+        }
+      ]
+    },
+    {
+      "title": "Computer Science and Information Technology",
+      "questions": [
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "Suppose a program is running on a non-pipelined single processor computer system. The computer is connected to an external device that can interrupt the processor asynchronously. The processor needs to execute the interrupt service routine (ISR) to serve this interrupt. The following steps (not necessarily in order) are taken by the processor when the interrupt arrives:\n(i) The processor saves the content of the program counter.\n(ii) The program counter is loaded with the start address of the ISR.\n(iii) The processor finishes the present instruction.\n\nWhich ONE of the following is the CORRECT sequence of steps?",
+          "options": {
+            "A": "(iii), (i), (ii)",
+            "B": "(i), (iii), (ii)",
+            "C": "(i), (ii), (iii)",
+            "D": "(iii), (ii), (i)"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Interrupts"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "Which ONE of the following statements is FALSE regarding the symbol table?",
+          "options": {
+            "A": "Symbol table is responsible for keeping track of the scope of variables.",
+            "B": "Symbol table can be implemented using a binary search tree.",
+            "C": "Symbol table is not required after the parsing phase.",
+            "D": "Symbol table is created during the lexical analysis phase."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Compiler Design",
+          "topic": "Symbol table"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "Which ONE of the following techniques used in compiler code optimization uses live variable analysis?",
+          "options": {
+            "A": "Run-time function call management",
+            "B": "Register assignment to variables",
+            "C": "Strength reduction",
+            "D": "Constant folding"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Compiler Design",
+          "topic": "Live variable analysis"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a demand paging memory management system with 32-bit logical address, 20-bit physical address, and page size of 2048 bytes. Assuming that the memory is byte addressable, what is the maximum number of entries in the page table?",
+          "options": {
+            "A": "$2^{21}$",
+            "B": "$2^{20}$",
+            "C": "$2^{22}$",
+            "D": "$2^{24}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Operating Systems",
+          "topic": "Paging"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "A schedule of three database transactions $T_1$, $T_2$, and $T_3$ is shown. $R_i(A)$ and $W_i(A)$ denote read and write of data item $A$ by transaction $T_i$, $i = 1,2,3$. The transaction $T_1$ aborts at the end. Which other transaction(s) will be required to be rolled back?\n$$R_1(X)\\ W_1(Y)\\ R_2(X)\\ R_2(Y)\\ R_3(Y)\\ \\mathit{ABORT}(T_1)$$",
+          "options": {
+            "A": "Only $T_2$",
+            "B": "Only $T_3$",
+            "C": "Both $T_2$ and $T_3$",
+            "D": "Neither $T_2$ nor $T_3$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Databases",
+          "topic": "Transactions"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "Identify the ONE CORRECT matching between the OSI layers and their corresponding functionalities as shown.\n$$\\begin{array}{|l|l|}\\hline \\text{OSI Layers} & \\text{Functionalities} \\\\ \\hline \\text{(a) Network layer} & \\text{(I) Packet routing} \\\\ \\hline \\text{(b) Transport layer} & \\text{(II) Framing and error handling} \\\\ \\hline \\text{(c) Datalink layer} & \\text{(III) Host to host communication} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "(a)-(I), (b)-(II), (c)-(III)",
+            "B": "(a)-(I), (b)-(III), (c)-(II)",
+            "C": "(a)-(II), (b)-(I), (c)-(III)",
+            "D": "(a)-(III), (b)-(II), (c)-(I)"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Computer Networks",
+          "topic": "OSI model"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "$g(.)$ is a function from $A$ to $B$, $f(.)$ is a function from $B$ to $C$, and their composition defined as $f(g(.))$ is a mapping from $A$ to $C$.\n\nIf $f(.)$ and $f(g(.))$ are onto (surjective) functions, which ONE of the following is TRUE about the function $g(.)$?",
+          "options": {
+            "A": "$g(.)$ must be an onto (surjective) function.",
+            "B": "$g(.)$ must be a one-to-one (injective) function.",
+            "C": "$g(.)$ must be a bijective function, that is, both one-to-one and onto.",
+            "D": "$g(.)$ is not required to be a one-to-one or onto function."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Discrete Mathematics",
+          "topic": "Functions"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $G$ be any undirected graph with positive edge weights, and $T$ be a minimum spanning tree of $G$. For any two vertices, $u$ and $v$, let $d_1(u, v)$ and $d_2(u, v)$ be the shortest distances between $u$ and $v$ in $G$ and $T$, respectively. Which ONE of the options is CORRECT for all possible $G$, $T$, $u$ and $v$?",
+          "options": {
+            "A": "$d_1(u, v) = d_2(u, v)$",
+            "B": "$d_1(u, v) \\le d_2(u, v)$",
+            "C": "$d_1(u, v) \\ge d_2(u, v)$",
+            "D": "$d_1(u, v) \\ne d_2(u, v)$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Algorithms",
+          "topic": "Minimum spanning trees"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following context-free grammar $G$, where $S$, $A$, and $B$ are the variables (non-terminals), $a$ and $b$ are the terminal symbols, $S$ is the start variable, and the rules of $G$ are described as:\n$$S \\rightarrow aaB \\mid Abb$$\n$$A \\rightarrow a \\mid aA$$\n$$B \\rightarrow b \\mid bB$$\nWhich ONE of the languages $L(G)$ is accepted by $G$?",
+          "options": {
+            "A": "$L(G) = \\{a^2 b^n \\mid n \\ge 1\\} \\cup \\{a^n b^2 \\mid n \\ge 1\\}$",
+            "B": "$L(G) = \\{a^n b^{2n} \\mid n \\ge 1\\} \\cup \\{a^{2n} b^n \\mid n \\ge 1\\}$",
+            "C": "$L(G) = \\{a^n b^n \\mid n \\ge 1\\}$",
+            "D": "$L(G) = \\{a^{2n} b^{2n} \\mid n \\ge 1\\}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Computation",
+          "topic": "Context-free grammars"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following recurrence relation:\n\n$T(n) = 2T(n - 1) + n2^n$ for $n > 0$, $T(0) = 1$.\n\nWhich ONE of the following options is CORRECT?",
+          "options": {
+            "A": "$T(n) = \\Theta(n^2 2^n)$",
+            "B": "$T(n) = \\Theta(n 2^n)$",
+            "C": "$T(n) = \\Theta((\\log n)^2\\, 2^n)$",
+            "D": "$T(n) = \\Theta(4^n)$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Algorithms",
+          "topic": "Recurrence relations"
+        },
+        {
+          "number": 21,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider the following $B^+$ tree with 5 nodes, in which a node can store at most 3 key values. The value 23 is now inserted in the $B^+$ tree. Which of the following options(s) is/are CORRECT?",
+          "image": "q21.png",
+          "options": {
+            "A": "None of the nodes will split.",
+            "B": "At least one node will split and redistribute.",
+            "C": "The total number of nodes will remain same.",
+            "D": "The height of the tree will increase."
+          },
+          "answer": "B,D",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Databases",
+          "topic": "B+ trees",
+          "note": "The first leaf of the tree is printed as 1, 4, 3 (not in order), and the text says \"options(s)\". Both are kept as printed."
+        },
+        {
+          "number": 22,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider the 3-way handshaking protocol for TCP connection establishment. Let the three packets exchanged during the connection establishment be denoted as P1, P2, and P3, in order. Which of the following option(s) is/are TRUE with respect to TCP header flags that are set in the packets?",
+          "options": {
+            "A": "P3: SYN = 1, ACK = 1",
+            "B": "P2: SYN = 1, ACK = 1",
+            "C": "P2: SYN = 0, ACK = 1",
+            "D": "P1: SYN = 1"
+          },
+          "answer": "B,D",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Computer Networks",
+          "topic": "TCP"
+        },
+        {
+          "number": 23,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider the given system of linear equations for variables $x$ and $y$, where $k$ is a real-valued constant. Which of the following option(s) is/are CORRECT?\n$$x + ky = 1$$\n$$kx + y = -1$$",
+          "options": {
+            "A": "There is exactly one value of $k$ for which the above system of equations has no solution.",
+            "B": "There exist an infinite number of values of $k$ for which the system of equations has no solution.",
+            "C": "There exists exactly one value of $k$ for which the system of equations has exactly one solution.",
+            "D": "There exists exactly one value of $k$ for which the system of equations has an infinite number of solutions."
+          },
+          "answer": "A,D",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Systems of linear equations"
+        },
+        {
+          "number": 24,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Let $X$ be a 3-variable Boolean function that produces output as ‘1’ when at least two of the input variables are ‘1’. Which of the following statement(s) is/are CORRECT, where $a, b, c, d, e$ are Boolean variables?",
+          "options": {
+            "A": "$X(a, b, X(c, d, e)) = X(X(a, b, c), d, e)$",
+            "B": "$X(a, b, X(a, b, c)) = X(a, b, c)$",
+            "C": "$X(a, b, X(a, c, d)) = (X(a, b, a) \\text{ AND } X(c, d, c))$",
+            "D": "$X(a, b, c) = X(a, X(a, b, c), X(a, c, c))$"
+          },
+          "answer": "B,D",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Digital Logic",
+          "topic": "Boolean functions"
+        },
+        {
+          "number": 25,
+          "type": "MULTIPLE_CORRECT",
+          "text": "The number $-6$ can be represented as 1010 in 4-bit 2’s complement representation. Which of the following is/are CORRECT 2’s complement representation(s) of $-6$?",
+          "options": {
+            "A": "1000 1010 in 8-bits",
+            "B": "1111 1010 in 8-bits",
+            "C": "1000 0000 0000 1010 in 16-bits",
+            "D": "1111 1111 1111 1010 in 16-bits"
+          },
+          "answer": "B,D",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Digital Logic",
+          "topic": "Number representation"
+        },
+        {
+          "number": 26,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Which of the following statement(s) is/are TRUE for any binary search tree (BST) having $n$ distinct integers?",
+          "options": {
+            "A": "The maximum length of a path from the root node to any other node is $(n - 1)$.",
+            "B": "An inorder traversal will always produce a sorted sequence of elements.",
+            "C": "Finding an element takes $O(\\log_2 n)$ time in the worst case.",
+            "D": "Every BST is also a Min-Heap."
+          },
+          "answer": "A,B",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Programming and Data Structures",
+          "topic": "Binary search trees"
+        },
+        {
+          "number": 27,
+          "type": "MULTIPLE_CORRECT",
+          "text": "A partial data path of a processor is given in the figure, where RA, RB, and RZ are 32-bit registers. Which option(s) is/are CORRECT related to arithmetic operations using the data path as shown?",
+          "image": "q27.png",
+          "options": {
+            "A": "The data path can implement arithmetic operations involving two registers.",
+            "B": "The data path can implement arithmetic operations involving one register and one immediate value.",
+            "C": "The data path can implement arithmetic operations involving two immediate values.",
+            "D": "The data path can only implement arithmetic operations involving one register and one immediate value."
+          },
+          "answer": "A,B,C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Data path"
+        },
+        {
+          "number": 28,
+          "type": "MULTIPLE_CORRECT",
+          "text": "A regular language $L$ is accepted by a non-deterministic finite automaton (NFA) with $n$ states. Which of the following statement(s) is/are FALSE?",
+          "options": {
+            "A": "$L$ may have an accepting NFA with $< n$ states.",
+            "B": "$L$ may have an accepting DFA with $< n$ states.",
+            "C": "There exists a DFA with $\\le 2^n$ states that accepts $L$.",
+            "D": "Every DFA that accepts $L$ has $> 2^n$ states."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Theory of Computation",
+          "topic": "Finite automata"
+        },
+        {
+          "number": 29,
+          "type": "NUMERIC",
+          "text": "Suppose in a multiprogramming environment, the following C program segment is executed. A process goes into I/O queue whenever an I/O related operation is performed. Assume that there will always be a context switch whenever a process requests for an I/O, and also whenever the process returns from an I/O. The number of times the process will enter the ready queue during its lifetime (not counting the time the process enters the ready queue when it is run initially) is ______. (Answer in integer)\n```\nint main()\n{\n    int x=0,i=0;\n    scanf(\"%d\",&x);\n    for(i=0; i<20; i++)\n    {\n        x = x+20;\n        printf(\"%d\\n\",x);\n    }\n    return 0;\n}\n```",
+          "answer": "21",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Operating Systems",
+          "topic": "Process states"
+        },
+        {
+          "number": 30,
+          "type": "NUMERIC",
+          "text": "Let $S$ be the set of all ternary strings defined over the alphabet $\\{a, b, c\\}$. Consider all strings in $S$ that contain at least one occurrence of two consecutive symbols, that is, “aa”, “bb” or “cc”. The number of such strings of length 5 that are possible is ______. (Answer in integer)",
+          "answer": "195",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Discrete Mathematics",
+          "topic": "Combinatorics"
+        },
+        {
+          "number": 31,
+          "type": "NUMERIC",
+          "text": "Consider the given function $f(x)$.\n$$f(x) = \\begin{cases} ax + b & \\text{for } x < 1 \\\\ x^3 + x^2 + 1 & \\text{for } x \\ge 1 \\end{cases}$$\nIf the function is differentiable everywhere, the value of $b$ must be ______. (rounded off to one decimal place)",
+          "answer": "-2.1,-1.9",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Differentiability"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "A box contains 5 coins: 4 regular coins and 1 fake coin. When a regular coin is tossed, the probability $P(\\mathit{head}) = 0.5$ and for a fake coin, $P(\\mathit{head}) = 1$. You pick a coin at random and toss it twice, and get two heads. The probability that the coin you have chosen is the fake coin is ______. (rounded off to two decimal places)",
+          "answer": "0.49,0.51",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Bayes theorem"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "The pseudocode of a function fun() is given below:\n```\nfun(int A[0,…,n-1]){\n    for i=0 to n-2\n        for j=0 to n-i-2\n            if (A[j]>A[j+1])\n                then swap A[j] and A[j+1]\n\n}\n```\nLet $A[0, \\ldots, 29]$ be an array storing 30 distinct integers in descending order. The number of swap operations that will be performed, if the function fun() is called with $A[0, \\ldots, 29]$ as argument, is ______. (Answer in integer)",
+          "answer": "435",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Algorithms",
+          "topic": "Sorting"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "```\n#include <stdio.h>\nvoid foo(int *p, int x){\n    *p=x;\n}\nint main(){\n    int *z;\n    int a = 20, b = 25;\n    z = &a;\n    foo(z,b);\n    printf(\"%d\",a);\n    return 0;\n}\n```\nThe output of the given C program is ______. (Answer in integer)",
+          "answer": "25",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Programming and Data Structures",
+          "topic": "Pointers"
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "The height of any rooted tree is defined as the maximum number of edges in the path from the root node to any leaf node.\n\nSuppose a Min-Heap $T$ stores 32 keys. The height of $T$ is ______. (Answer in integer)",
+          "answer": "5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Programming and Data Structures",
+          "topic": "Heaps"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a memory system with 1M bytes of main memory and 16K bytes of cache memory. Assume that the processor generates 20-bit memory address, and the cache block size is 16 bytes. If the cache uses direct mapping, how many bits will be required to store all the tag values? [Assume memory is byte addressable, 1K=$2^{10}$, 1M=$2^{20}$.]",
+          "options": {
+            "A": "$6 \\times 2^{10}$",
+            "B": "$8 \\times 2^{10}$",
+            "C": "$2^{12}$",
+            "D": "$2^{14}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Cache memory"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "A processor has 64 general-purpose registers and 50 distinct instruction types. An instruction is encoded in 32-bits. What is the maximum number of bits that can be used to store the immediate operand for the given instruction?\n```\nADD R1, #25     // R1 = R1 + 25\n```",
+          "options": {
+            "A": "16",
+            "B": "20",
+            "C": "22",
+            "D": "24"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Instruction format"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "A computer has two processors, $M_1$ and $M_2$. Four processes $P_1$, $P_2$, $P_3$, $P_4$ with CPU bursts of 20, 16, 25, and 10 milliseconds, respectively, arrive at the same time and these are the only processes in the system. The scheduler uses non-preemptive priority scheduling, with priorities decided as follows:\n• $M_1$ uses priority of execution for the processes as, $P_1 > P_3 > P_2 > P_4$, i.e., $P_1$ and $P_4$ have highest and lowest priorities, respectively.\n• $M_2$ uses priority of execution for the processes as, $P_2 > P_3 > P_4 > P_1$, i.e., $P_2$ and $P_1$ have highest and lowest priorities, respectively.\n\nA process $P_i$ is scheduled to a processor $M_k$, if the processor is free and no other process $P_j$ is waiting with higher priority. At any given point of time, a process can be allocated to any one of the free processors without violating the execution priority rules. Ignore the context switch time. What will be the average waiting time of the processes in milliseconds?",
+          "options": {
+            "A": "9.00",
+            "B": "8.75",
+            "C": "6.50",
+            "D": "7.50"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Operating Systems",
+          "topic": "CPU scheduling"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider two relations describing $\\mathit{teams}$ and $\\mathit{players}$ in a sports league:\n• $\\mathit{teams}(\\mathit{tid}, \\mathit{tname})$: $\\mathit{tid}$, $\\mathit{tname}$ are team-id and team-name, respectively\n• $\\mathit{players}(\\mathit{pid}, \\mathit{pname}, \\mathit{tid})$: $\\mathit{pid}$, $\\mathit{pname}$, and $\\mathit{tid}$ denote player-id, player-name and the team-id of the player, respectively\n\nWhich ONE of the following tuple relational calculus queries returns the name of the players who play for the team having $\\mathit{tname}$ as $\\text{'}\\mathit{MI}\\text{'}$?",
+          "options": {
+            "A": "$\\{\\, p.\\mathit{pname} \\mid p \\in \\mathit{players} \\land \\exists t\\, (t \\in \\mathit{teams} \\land p.\\mathit{tid} = t.\\mathit{tid} \\land t.\\mathit{tname} = \\text{'}\\mathit{MI}\\text{'})\\}$",
+            "B": "$\\{\\, p.\\mathit{pname} \\mid p \\in \\mathit{teams} \\land \\exists t\\, (t \\in \\mathit{players} \\land p.\\mathit{tid} = t.\\mathit{tid} \\land t.\\mathit{tname} = \\text{'}\\mathit{MI}\\text{'})\\}$",
+            "C": "$\\{\\, p.\\mathit{pname} \\mid p \\in \\mathit{players} \\land \\exists t\\, (t \\in \\mathit{teams} \\land t.\\mathit{tname} = \\text{'}\\mathit{MI}\\text{'})\\}$",
+            "D": "$\\{\\, p.\\mathit{pname} \\mid p \\in \\mathit{teams} \\land \\exists t\\, (t \\in \\mathit{players} \\land t.\\mathit{tname} = \\text{'}\\mathit{MI}\\text{'})\\}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Databases",
+          "topic": "Tuple relational calculus"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "A packet with the destination IP address 145.36.109.70 arrives at a router whose routing table is shown. Which interface will the packet be forwarded to?\n$$\\begin{array}{|c|c|c|}\\hline \\text{Subnet Address} & \\text{Subnet Mask (in CIDR notation)} & \\text{Interface} \\\\ \\hline \\text{145.36.0.0} & \\text{/16} & \\text{E1} \\\\ \\hline \\text{145.36.128.0} & \\text{/17} & \\text{E2} \\\\ \\hline \\text{145.36.64.0} & \\text{/18} & \\text{E3} \\\\ \\hline \\text{145.36.255.0} & \\text{/24} & \\text{E4} \\\\ \\hline \\text{Default} & \\text{-{}-} & \\text{E5} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "E3",
+            "B": "E1",
+            "C": "E2",
+            "D": "E5"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Computer Networks",
+          "topic": "Routing tables"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $A$ be a $2 \\times 2$ matrix as given.\n$$A = \\begin{bmatrix} 1 & 1 \\\\ 1 & -1 \\end{bmatrix}$$\nWhat are the eigenvalues of the matrix $A^{13}$ ?",
+          "options": {
+            "A": "$1, -1$",
+            "B": "$2\\sqrt{2}, -2\\sqrt{2}$",
+            "C": "$4\\sqrt{2}, -4\\sqrt{2}$",
+            "D": "$64\\sqrt{2}, -64\\sqrt{2}$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following four variable Boolean function in sum-of-product form\n$$F(b_3, b_2, b_1, b_0) = \\sum(0, 2, 4, 8, 10, 11, 12).$$\nwhere the value of the function is computed by considering $b_3 b_2 b_1 b_0$ as a 4-bit binary number, where $b_3$ denotes the most significant bit and $b_0$ denotes the least significant bit. Note that there are no don’t care terms. Which ONE of the following options is the CORRECT minimized Boolean expression for $F$?",
+          "options": {
+            "A": "$\\bar{b}_1 \\bar{b}_0 + \\bar{b}_2 \\bar{b}_0 + b_1 \\bar{b}_2 b_3$",
+            "B": "$\\bar{b}_1 \\bar{b}_0 + \\bar{b}_2 \\bar{b}_0$",
+            "C": "$\\bar{b}_2 \\bar{b}_0 + b_1 b_2 b_3$",
+            "D": "$\\bar{b}_0 \\bar{b}_2 + \\bar{b}_3$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Logic",
+          "topic": "Minimization"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $G(V, E)$ be an undirected and unweighted graph with 100 vertices. Let $d(u, v)$ denote the number of edges in a shortest path between vertices $u$ and $v$ in $V$. Let the maximum value of $d(u, v)$, $u, v \\in V$ such that $u \\ne v$, be 30. Let $T$ be any breadth-first-search tree of $G$. Which ONE of the given options is CORRECT for every such graph $G$?",
+          "options": {
+            "A": "The height of $T$ is exactly 15.",
+            "B": "The height of $T$ is exactly 30.",
+            "C": "The height of $T$ is at least 15.",
+            "D": "The height of $T$ is at least 30."
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Algorithms",
+          "topic": "Breadth-first search"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following two languages over the alphabet $\\{a, b\\}$:\n$$L_1 = \\{\\, \\alpha\\beta\\alpha \\mid \\alpha \\in \\{a, b\\}^+ \\text{ AND } \\beta \\in \\{a, b\\}^+ \\,\\}$$\n$$L_2 = \\{\\, \\alpha\\beta\\alpha \\mid \\alpha \\in \\{a\\}^+ \\text{ AND } \\beta \\in \\{a, b\\}^+ \\,\\}$$\nWhich ONE of the following statements is CORRECT?",
+          "options": {
+            "A": "Both $L_1$ and $L_2$ are regular languages.",
+            "B": "$L_1$ is a regular language but $L_2$ is not a regular language.",
+            "C": "$L_1$ is not a regular language but $L_2$ is a regular language.",
+            "D": "Neither $L_1$ nor $L_2$ is a regular language."
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Computation",
+          "topic": "Regular languages"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following two languages over the alphabet $\\{a, b, c\\}$, where $m$ and $n$ are natural numbers.\n$$L_1 = \\{a^m b^m c^{m+n} \\mid m, n \\ge 1\\}$$\n$$L_2 = \\{a^m b^n c^{m+n} \\mid m, n \\ge 1\\}$$\nWhich ONE of the following statements is CORRECT?",
+          "options": {
+            "A": "Both $L_1$ and $L_2$ are context-free languages.",
+            "B": "$L_1$ is a context-free language but $L_2$ is not a context-free language.",
+            "C": "$L_1$ is not a context-free language but $L_2$ is a context-free language.",
+            "D": "Neither $L_1$ nor $L_2$ are context-free languages."
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Computation",
+          "topic": "Context-free languages"
+        },
+        {
+          "number": 46,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Which of the following statement(s) is/are TRUE while computing First and Follow during top down parsing by a compiler?",
+          "options": {
+            "A": "For a production $A \\rightarrow \\epsilon$, $\\epsilon$ will be added to $\\mathit{First}(A)$.",
+            "B": "If there is any input right end marker, it will be added to $\\mathit{First}(S)$, where $S$ is the start symbol.",
+            "C": "For a production $A \\rightarrow \\epsilon$, $\\epsilon$ will be added to $\\mathit{Follow}(A)$.",
+            "D": "If there is any input right end marker, it will be added to $\\mathit{Follow}(S)$, where $S$ is the start symbol."
+          },
+          "answer": "A,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Compiler Design",
+          "topic": "First and Follow sets"
+        },
+        {
+          "number": 47,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider a relational schema $\\mathit{team}(\\mathit{name}, \\mathit{city}, \\mathit{owner})$, with functional dependencies $\\{\\mathit{name} \\rightarrow \\mathit{city},\\ \\mathit{name} \\rightarrow \\mathit{owner}\\}$.\n\nThe relation $\\mathit{team}$ is decomposed into two relations, $t1(\\mathit{name}, \\mathit{city})$ and $t2(\\mathit{name}, \\mathit{owner})$. Which of the following statement(s) is/are TRUE?",
+          "options": {
+            "A": "The relation $\\mathit{team}$ is NOT in BCNF.",
+            "B": "The relations $t1$ and $t2$ are in BCNF.",
+            "C": "The decomposition constitutes a lossless join.",
+            "D": "The relation $\\mathit{team}$ is NOT in 3NF."
+          },
+          "answer": "B,C",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Databases",
+          "topic": "Normalization"
+        },
+        {
+          "number": 48,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Which of the following predicate logic formulae/formula is/are CORRECT representation(s) of the statement: “Everyone has exactly one mother”?\n\nThe meanings of the predicates used are:\n• $\\mathit{mother}(y, x)$: $y$ is the mother of $x$\n• $\\mathit{noteq}(x, y)$: $x$ and $y$ are not equal",
+          "options": {
+            "A": "$\\forall x \\exists y \\exists z \\big(\\mathit{mother}(y, x) \\land \\neg \\mathit{mother}(z, x)\\big)$",
+            "B": "$\\forall x \\exists y \\big[\\mathit{mother}(y, x) \\land \\forall z \\big(\\mathit{noteq}(z, y) \\rightarrow \\neg \\mathit{mother}(z, x)\\big)\\big]$",
+            "C": "$\\forall x \\forall y [\\mathit{mother}(y, x) \\rightarrow \\exists z (\\mathit{mother}(z, x) \\land \\neg \\mathit{noteq}(z, y))]$",
+            "D": "$\\forall x \\exists y \\big[\\mathit{mother}(y, x) \\land \\neg \\exists z \\big(\\mathit{noteq}(z, y) \\land \\mathit{mother}(z, x)\\big)\\big]$"
+          },
+          "answer": "B,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Discrete Mathematics",
+          "topic": "Predicate logic"
+        },
+        {
+          "number": 49,
+          "type": "MULTIPLE_CORRECT",
+          "text": "$A = \\{0, 1, 2, 3, \\ldots\\}$ is the set of non-negative integers. Let $\\mathrm{F}$ be the set of functions from $A$ to itself. For any two functions, $f_1, f_2 \\in \\mathrm{F}$, we define\n$$(f_1 \\odot f_2)(n) = f_1(n) + f_2(n)$$\nfor every number $n$ in $A$. Which of the following is/are CORRECT about the mathematical structure $(\\mathrm{F}, \\odot)$?",
+          "options": {
+            "A": "$(\\mathrm{F}, \\odot)$ is an Abelian group.",
+            "B": "$(\\mathrm{F}, \\odot)$ is an Abelian monoid.",
+            "C": "$(\\mathrm{F}, \\odot)$ is a non-Abelian group.",
+            "D": "$(\\mathrm{F}, \\odot)$ is a non-Abelian monoid."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Discrete Mathematics",
+          "topic": "Group theory"
+        },
+        {
+          "number": 50,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider the following deterministic finite automaton (DFA) defined over the alphabet, $\\Sigma = \\{a, b\\}$. Identify which of the following language(s) is/are accepted by the given DFA.",
+          "image": "q50.png",
+          "options": {
+            "A": "The set of all strings containing an even number of $b$’s.",
+            "B": "The set of all strings containing the pattern $bab$.",
+            "C": "The set of all strings ending with the pattern $bab$.",
+            "D": "The set of all strings not containing the pattern $aba$."
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Computation",
+          "topic": "Finite automata"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "A disk of size 512M bytes is divided into blocks of 64K bytes. A file is stored in the disk using linked allocation. In linked allocation, each data block reserves 4 bytes to store the pointer to the next data block. The link part of the last data block contains a NULL pointer (also of 4 bytes). Suppose a file of 1M bytes needs to be stored in the disk. Assume, 1K = $2^{10}$ and 1M = $2^{20}$. The amount of space in bytes that will be wasted due to internal fragmentation is ______. (Answer in integer)",
+          "answer": "65468",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Operating Systems",
+          "topic": "File allocation"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "Refer to the given 3-address code sequence. This code sequence is split into basic blocks. The number of basic blocks is ______. (Answer in integer)\n```\n1001: i = 1\n1002: j = 1\n1003: t1 = 10*i\n1004: t2 = t1+j\n1005: t3 = 8*t2\n1006: t4 = t3-88\n1007: a[t4] = 0.0\n1008: j = j+1\n1009: if j <= 10 goto 1003\n1010: i = i+1\n1011: if i <= 10 goto 1002\n1012: i = 1\n1013: t5 = i-1\n1014: t6 = 88*t5\n1015: a[t6] = 1.0\n1016: i = i+1\n1017: if i <= 10 goto 1013\n```",
+          "answer": "6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Compiler Design",
+          "topic": "Basic blocks"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "A computer has a memory hierarchy consisting of two-level cache (L1 and L2) and a main memory. If the processor needs to access data from memory, it first looks into L1 cache. If the data is not found in L1 cache, it goes to L2 cache. If it fails to get the data from L2 cache, it goes to main memory, where the data is definitely available. Hit rates and access times of various memory units are shown in the figure. The average memory access time in nanoseconds (ns) is ______. (rounded off to two decimal places)",
+          "image": "q53.png",
+          "answer": "11.83,11.87",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Organization and Architecture",
+          "topic": "Memory hierarchy"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "In optimal page replacement algorithm, information about all future page references is available to the operating system (OS). A modification of the optimal page replacement algorithm is as follows:\n\nThe OS correctly predicts only up to next 4 page references (including the current page) at the time of allocating a frame to a page.\n\nA process accesses the pages in the following order of page numbers:\n$$1, 3, 2, 4, 2, 3, 1, 2, 4, 3, 1, 4.$$\nIf the system has three memory frames that are initially empty, the number of page faults that will occur during execution of the process is ______ . (Answer in integer)",
+          "answer": "6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Operating Systems",
+          "topic": "Page replacement"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "Consider the following database tables of a sports league.\n```\nplayer(pid,pname,age)        team(tid,tname,city,cid)\ncoach(cid,cname)             members(pid,tid)\n```\nAn instance of the table and an SQL query are given.\n\nplayer\n$$\\begin{array}{|l|l|l|}\\hline \\text{pid} & \\text{pname} & \\text{age} \\\\ \\hline \\text{1} & \\text{Jasprit} & \\text{31} \\\\ \\hline \\text{2} & \\text{Atharva} & \\text{24} \\\\ \\hline \\text{3} & \\text{Ishan} & \\text{26} \\\\ \\hline \\text{4} & \\text{Axar} & \\text{30} \\\\ \\hline \\end{array}$$\ncoach\n$$\\begin{array}{|l|l|}\\hline \\text{cid} & \\text{cname} \\\\ \\hline \\text{101} & \\text{Ricky} \\\\ \\hline \\text{102} & \\text{Mark} \\\\ \\hline \\text{103} & \\text{Trevor} \\\\ \\hline \\end{array}$$\nteam\n$$\\begin{array}{|l|l|l|l|}\\hline \\text{tid} & \\text{tname} & \\text{city} & \\text{cid} \\\\ \\hline \\text{10} & \\text{MI} & \\text{Mumbai} & \\text{102} \\\\ \\hline \\text{20} & \\text{DC} & \\text{Delhi} & \\text{101} \\\\ \\hline \\text{30} & \\text{PK} & \\text{Mohali} & \\text{103} \\\\ \\hline \\end{array}$$\nmembers\n$$\\begin{array}{|l|l|}\\hline \\text{pid} & \\text{tid} \\\\ \\hline \\text{1} & \\text{10} \\\\ \\hline \\text{2} & \\text{30} \\\\ \\hline \\text{3} & \\text{10} \\\\ \\hline \\text{4} & \\text{20} \\\\ \\hline \\end{array}$$\n```\nSELECT MIN(P.age)\nFROM player P\nWHERE P.pid IN (\n    SELECT M.pid\n    FROM team T, coach C, members M\n    WHERE C.cname = 'Mark'\n          AND T.cid = C.cid\n          AND M.tid = T.tid\n    )\n```\nThe value returned by the given SQL query is ______ . (Answer in integer)",
+          "answer": "26",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Databases",
+          "topic": "SQL"
+        },
+        {
+          "number": 56,
+          "type": "NUMERIC",
+          "text": "Suppose a 5-bit message is transmitted from a source to a destination through a noisy channel. The probability that a bit of the message gets flipped during transmission is 0.01. Flipping of each bit is independent of one another. The probability that the message is delivered error-free to the destination is ______ . (rounded off to three decimal places)",
+          "answer": "0.949,0.952",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 57,
+          "type": "NUMERIC",
+          "text": "Suppose a message of size 15000 bytes is transmitted from a source to a destination using IPv4 protocol via two routers as shown in the figure. Each router has a defined maximum transmission unit (MTU) as shown in the figure, including IP header. The number of fragments that will be delivered to the destination is ______ . (Answer in integer)",
+          "image": "q57.png",
+          "answer": "7",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Computer Networks",
+          "topic": "IP fragmentation"
+        },
+        {
+          "number": 58,
+          "type": "NUMERIC",
+          "text": "Consider a probability distribution given by the density function $P(x)$.\n$$P(x) = \\begin{cases} Cx^2, & \\text{for } 1 \\le x \\le 4 \\\\ 0, & \\text{for } x < 1 \\text{ or } x > 4 \\end{cases}$$\nThe probability that $x$ lies between 2 and 3, i.e., $P(2 \\le x \\le 3)$ is ______. (rounded off to three decimal places)",
+          "answer": "0.300,0.302",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability distributions"
+        },
+        {
+          "number": 59,
+          "type": "NUMERIC",
+          "text": "Consider a finite state machine (FSM) with one input $X$ and one output $f$, represented by the given state transition table. The minimum number of states required to realize this FSM is ______. (Answer in integer)\n$$\\begin{array}{|c|cc|cc|}\\hline \\text{Present state} & \\text{Next state} & & \\text{Output } f & \\\\ & X = 0 & X = 1 & X = 0 & X = 1 \\\\ \\hline \\text{A} & \\text{F} & \\text{B} & 0 & 0 \\\\ \\hline \\text{B} & \\text{D} & \\text{C} & 0 & 0 \\\\ \\hline \\text{C} & \\text{F} & \\text{E} & 0 & 0 \\\\ \\hline \\text{D} & \\text{G} & \\text{A} & 1 & 0 \\\\ \\hline \\text{E} & \\text{D} & \\text{C} & 0 & 0 \\\\ \\hline \\text{F} & \\text{F} & \\text{B} & 1 & 1 \\\\ \\hline \\text{G} & \\text{G} & \\text{H} & 0 & 1 \\\\ \\hline \\text{H} & \\text{G} & \\text{A} & 1 & 0 \\\\ \\hline \\end{array}$$",
+          "answer": "5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Digital Logic",
+          "topic": "Finite state machines"
+        },
+        {
+          "number": 60,
+          "type": "NUMERIC",
+          "text": "Consider the given sequential circuit designed using D-Flip-flops. The circuit is initialized with some value (initial state). The number of distinct states the circuit will go through before returning back to the initial state is ______ . (Answer in integer)",
+          "image": "q60.png",
+          "answer": "7,8",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Digital Logic",
+          "topic": "Sequential circuits"
+        },
+        {
+          "number": 61,
+          "type": "NUMERIC",
+          "text": "```\n#include <stdio.h>\nint foo(int S[],int size){\n    if(size == 0) return 0;\n    if(size == 1) return 1;\n    if(S[0] != S[1]) return 1+foo(S+1,size-1);\n    return foo(S+1,size-1);\n}\nint main(){\n    int A[]={0,1,2,2,2,0,0,1,1};\n    printf(\"%d\",foo(A,9));\n    return 0;\n}\n```\nThe value printed by the given C program is ______ . (Answer in integer)",
+          "answer": "5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Programming and Data Structures",
+          "topic": "Recursion"
+        },
+        {
+          "number": 62,
+          "type": "NUMERIC",
+          "text": "Let LIST be a datatype for an implementation of linked list defined as follows:\n```\ntypedef struct list {\n    int data;\n    struct list *next;\n} LIST;\n```\nSuppose a program has created two linked lists, L1 and L2, whose contents are given in the figure below (code for creating L1 and L2 is not provided here). L1 contains 9 nodes, and L2 contains 7 nodes.\n\nConsider the following C program segment that modifies the list L1. The number of nodes that will be there in L1 after the execution of the code segment is ______ . (Answer in integer)\n```\nint find (int query, LIST *list) {\n    while (list != NULL){\n        if(list->data == query) return 1;\n        list = list->next;\n    }\n    return 0;\n}\nint main () {\n     … … …\n    ptr1=L1; ptr2=L2;\n    while (ptr1->next != NULL){\n        query = ptr1->next->data;\n        if (find (query, L2))\n            ptr1->next = ptr1->next->next;\n        else ptr1 = ptr1->next;\n    }\n     … … …\n    return 0;\n}\n```",
+          "image": "q62.png",
+          "answer": "5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Programming and Data Structures",
+          "topic": "Linked lists"
+        },
+        {
+          "number": 63,
+          "type": "NUMERIC",
+          "text": "Consider the following C program:\n```\n#include <stdio.h>\nint gate (int n) {\n    int d, t, newnum, turn;\n    newnum = turn = 0; t=1;\n    while (n>=t) t *= 10;\n    t /=10;\n    while (t>0) {\n        d = n/t;\n        n = n%t;\n        t /= 10;\n        if (turn) newnum = 10*newnum + d;\n        turn = (turn + 1) % 2;\n    }\n    return newnum;\n}\nint main () {\n    printf (\"%d\", gate(14362));\n    return 0;\n\n}\n```\nThe value printed by the given C program is ______ . (Answer in integer)",
+          "answer": "46",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Programming and Data Structures",
+          "topic": "C programming"
+        },
+        {
+          "number": 64,
+          "type": "NUMERIC",
+          "text": "The maximum value of $x$ such that the edge between the nodes B and C is included in every minimum spanning tree of the given graph is ______ . (answer in integer)",
+          "image": "q64.png",
+          "answer": "5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Algorithms",
+          "topic": "Minimum spanning trees"
+        },
+        {
+          "number": 65,
+          "type": "NUMERIC",
+          "text": "In a double hashing scheme, $h_1(k) = k \\bmod 11$ and $h_2(k) = 1 + (k \\bmod 7)$ are the auxiliary hash functions. The size $m$ of the hash table is 11. The hash function for the $i$-th probe in the open address table is $[h_1(k) + i\\, h_2(k)] \\bmod m$. The following keys are inserted in the given order: 63, 50, 25, 79, 67, 24.\n\nThe slot at which key 24 gets stored is ______. (Answer in integer)",
+          "answer": "10,11",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Programming and Data Structures",
+          "topic": "Hashing"
+        }
+      ]
+    }
+  ]
+}

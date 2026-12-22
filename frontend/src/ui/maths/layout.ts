@@ -316,3 +316,59 @@ export const partsOf = (text: string): Part[] => {
   return parts;
 };
 export const hasMaths = (text: string) => /\$|\\\(|\\\[/.test(text) && partsOf(text).some((p) => 'tex' in p);
+
+/* ---------- a formula too long for its line ---------- */
+
+const JOINS = new Set(
+  ('= < > + - , ; \\le \\leq \\leqslant \\ge \\geq \\geqslant \\ne \\neq \\equiv \\approx \\sim \\to \\rightarrow \\longrightarrow \\Rightarrow \\Longrightarrow \\implies ' +
+    '\\leftrightarrow \\Leftrightarrow \\iff \\longleftrightarrow \\leftarrow \\Leftarrow \\land \\wedge \\lor \\vee \\cup \\cap \\cdot \\times \\oplus \\in \\subset \\subseteq \\mid \\pm').split(' '),
+);
+const SPACES = new Set(['\\quad', '\\qquad', '\\ ', '\\;', '~']);
+/** A style that holds for everything after it, and so for every piece. */
+const STYLE = /^\s*(\\(?:displaystyle|textstyle|rm|bf|it|tt|sf)(?![a-zA-Z])\s*)+/;
+
+/**
+ * Cuts a formula where a line may end: after "=", "+", "," and the like, and between the words of a text in it.
+ * Never inside a fraction, a root, a table or brackets that grow with what they hold. One piece when there is no such place.
+ * `deep`: inside how many ordinary brackets a line may end, so that "(u, v)" stays together where it can.
+ */
+export const piecesOf = (tex: string, deep = Infinity): string[] => {
+  const style = tex.match(STYLE)?.[0] ?? '';
+  const pieces: string[] = [];
+  let now = '';
+  let depth = 0;
+  let inside = 0; // ordinary brackets around this place
+  let before = ''; // the token before this one
+  // An empty group after a sign keeps the space the sign would have had.
+  const cut = (sign = false) => {
+    if (now.trim()) pieces.push(style + now + (sign ? '{}' : ''));
+    now = '';
+  };
+  const body = tex.slice(style.length);
+  const tokens = body.match(/\\(?:begin|end)\s*\{[^}]*\}|\\(?:left|right)\s*(?:\\[a-zA-Z]+|\\.|.)|\\(?:text|textbf|textit|mathrm|texttt)\s*\{[^{}$\\]*\}|\\[a-zA-Z]+|\\.|\s+|./gsu) ?? [];
+  for (const [i, token] of tokens.entries()) {
+    const words = depth === 0 && inside <= deep && !/[_^]$/.test(before) ? token.match(/^(\\text(?:bf|it|tt)?)\s*\{(.* .*)\}$/s) : null;
+    if (words) {
+      for (const [, word] of words[2].matchAll(/(\s*\S+\s*|\s+)/g)) {
+        now += `${words[1]}{${word}}`;
+        if (/\s$/.test(word)) cut();
+      }
+      before = token;
+      continue;
+    }
+    now += token;
+    if (/^\\begin|^\\left(?![a-zA-Z])/.test(token) || token === '{') depth++;
+    else if (/^\\end|^\\right(?![a-zA-Z])/.test(token) || token === '}') depth--;
+    if (/^\s+$/.test(token)) continue;
+    if (/^([([]|\\[{]|\\langle)$/.test(token)) inside++;
+    else if (/^([)\]]|\\}|\\rangle)$/.test(token)) inside = Math.max(0, inside - 1);
+    const sign = JOINS.has(token);
+    // In "= -1" the minus belongs to the number, in "x^+" the plus to the x, and "1,000" is one number.
+    const alone = !before || JOINS.has(before) || /^[(\[_^]$|^\\[{(]$/.test(before);
+    if (depth === 0 && inside <= deep && ((sign && !alone && !(token === ',' && /^\d/.test(tokens[i + 1] ?? ''))) || SPACES.has(token))) cut(sign);
+    before = token;
+  }
+  cut();
+  // A sign with nothing after it needs no line of its own.
+  return pieces.length > 1 ? pieces : [tex];
+};

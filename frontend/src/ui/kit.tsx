@@ -388,6 +388,8 @@ export function BottomNav({ active }: { active: 'Home' | 'Learn' | 'Messages' | 
   if (typing || wide) return null;
   // For a platform admin the last tab holds settings, not a learner's profile.
   const settings = (t: (typeof TABS)[number]) => t.title === 'Profile' && user?.globalRole === 'Platform Admin';
+  // A platform admin finds every space there.
+  const spaces = (t: (typeof TABS)[number]) => t.title === 'Learn' && user?.globalRole === 'Platform Admin';
   // An institution account runs one institution, so that is its second tab.
   const place = (t: (typeof TABS)[number]) => t.title === 'Learn' && user?.globalRole === 'Institution Admin';
   return (
@@ -404,7 +406,7 @@ export function BottomNav({ active }: { active: 'Home' | 'Learn' | 'Messages' | 
           >
             <View style={[s.navIcon, on && s.navIconOn]}>
               <Icon
-                name={settings(t) ? 'gear' : place(t) ? 'building' : t.icon}
+                name={settings(t) ? 'gear' : place(t) || spaces(t) ? 'building' : t.icon}
                 size={on ? 20 : 22}
                 stroke={on ? 2.5 : 2.25}
                 color={on ? c.ink : c.soft}
@@ -418,7 +420,7 @@ export function BottomNav({ active }: { active: 'Home' | 'Learn' | 'Messages' | 
               ) : null}
             </View>
             <T size={13} lh={16} w={on ? 800 : 600} color={on ? c.ink : c.soft}>
-              {settings(t) ? 'Settings' : place(t) ? 'Institution' : t.title}
+              {settings(t) ? 'Settings' : place(t) ? 'Institution' : spaces(t) ? 'Space' : t.title}
             </T>
           </Pressable>
         );
@@ -753,6 +755,38 @@ export function Tabs({
   );
 }
 
+export type BarItem = { title: string; icon: IconName; bg: string };
+/**
+ * Up to five choices in a box under the header, all in sight, each with its icon; the chosen one is filled with its
+ * own colour. It stands between Header and Body, so it stays while the list below it moves.
+ */
+export function TabBar({ items, at, onChange }: { items: BarItem[]; at: number; onChange: (i: number) => void }) {
+  const page = usePageStyle();
+  const bar = (
+    <View style={[s.border, s.bar, shadow(4), page && s.barWide]} accessibilityRole="tablist">
+      {items.map((t, i) => {
+        const on = i === at;
+        return (
+          <Pressable
+            key={t.title}
+            accessibilityRole="tab"
+            accessibilityLabel={t.title}
+            accessibilityState={{ selected: on }}
+            onPress={() => onChange(i)}
+            style={[s.barTab, page && s.barTabWide, i > 0 && s.barNext, on && { backgroundColor: t.bg }]}
+          >
+            <Icon name={t.icon} size={20} stroke={on ? 2.5 : 2.25} color={on ? c.ink : c.soft} />
+            <T size={page ? 15 : 13} lh={18} w={on ? 800 : 700} center lines={1} color={on ? c.ink : c.soft}>
+              {t.title}
+            </T>
+          </Pressable>
+        );
+      })}
+    </View>
+  );
+  return page ? <View style={page}>{bar}</View> : bar;
+}
+
 /** Pill filters. `multi` lets several be on at once. */
 export function Chips({
   items,
@@ -1067,6 +1101,12 @@ const s = StyleSheet.create({
     paddingHorizontal: 4,
   },
   tabOn: { backgroundColor: c.ink },
+  bar: { flexDirection: 'row', marginTop: 14, marginLeft: 10, marginRight: 14, borderRadius: 18, overflow: 'hidden', backgroundColor: c.white },
+  barWide: { marginTop: 18, marginLeft: 0, marginRight: 4 },
+  // As wide as its word needs, and an equal share of what is left.
+  barTab: { flexGrow: 1, flexShrink: 1, flexBasis: 'auto', height: 58, gap: 2, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 1 },
+  barTabWide: { flexBasis: 0, height: 50, flexDirection: 'row', gap: 8 },
+  barNext: { borderLeftWidth: 2, borderColor: c.ink },
   tabWide: { flexGrow: 0, flexShrink: 0, flexBasis: 'auto', paddingHorizontal: 16 },
   tabsWide: { width: '100%', maxWidth: 560 },
   tabStrip: { marginTop: 10 },

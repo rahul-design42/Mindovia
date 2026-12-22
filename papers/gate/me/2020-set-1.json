@@ -1,0 +1,926 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-me-2020-set-1",
+  "exam": "GATE",
+  "branch": "ME",
+  "year": 2020,
+  "set": 1,
+  "title": "GATE 2020 Mechanical Engineering, Set 1",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2026.iitg.ac.in",
+    "file": "ME1-2020.pdf",
+    "answerKey": "official"
+  },
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "He is known for his unscrupulous ways. He always sheds ______ tears to deceive people.",
+          "options": {
+            "A": "fox’s",
+            "B": "crocodile’s",
+            "C": "crocodile",
+            "D": "fox"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Idioms"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Jofra Archer, the England fast bowler, is ______ than accurate.",
+          "options": {
+            "A": "more fast",
+            "B": "faster",
+            "C": "less fast",
+            "D": "more faster"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Comparatives"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Select the word that fits the analogy:\n\nBuild : Building :: Grow : ______",
+          "options": {
+            "A": "Grown",
+            "B": "Grew",
+            "C": "Growth",
+            "D": "Growed"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Verbal Analogy"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "I do not think you know the case well enough to have opinions. Having said that, I agree with your other point.\n\nWhat does the phrase “having said that” mean in the given text?",
+          "options": {
+            "A": "as opposed to what I have said",
+            "B": "despite what I have said",
+            "C": "in addition to what I have said",
+            "D": "contrary to what I have said"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Phrase Meaning"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Define $[x]$ as the greatest integer less than or equal to $x$, for each $x \\in (-\\infty, \\infty)$. If $y = [x]$, then area under $y$ for $x \\in [1,4]$ is ______.",
+          "options": {
+            "A": "1",
+            "B": "3",
+            "C": "4",
+            "D": "6"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Greatest Integer Function"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Crowd funding deals with mobilisation of funds for a project from a large number of people, who would be willing to invest smaller amounts through web-based platforms in the project.\n\nBased on the above paragraph, which of the following is correct about crowd funding?",
+          "options": {
+            "A": "Funds raised through unwilling contributions on web-based platforms.",
+            "B": "Funds raised through large contributions on web-based platforms.",
+            "C": "Funds raised through coerced contributions on web-based platforms.",
+            "D": "Funds raised through voluntary contributions on web-based platforms."
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "P, Q, R and S are to be uniquely coded using α and β. If P is coded as αα and Q as αβ, then R and S, respectively, can be coded as ______.",
+          "options": {
+            "A": "βα and αβ",
+            "B": "ββ and αα",
+            "C": "αβ and ββ",
+            "D": "βα and ββ"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Coding"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "The sum of the first $n$ terms in the sequence 8, 88, 888, 8888, … is ______.",
+          "options": {
+            "A": "$\\frac{81}{80}(10^n - 1) + \\frac{9}{8}n$",
+            "B": "$\\frac{81}{80}(10^n - 1) - \\frac{9}{8}n$",
+            "C": "$\\frac{80}{81}(10^n - 1) + \\frac{8}{9}n$",
+            "D": "$\\frac{80}{81}(10^n - 1) - \\frac{8}{9}n$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Series"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Select the graph that schematically represents BOTH $y = x^m$ and $y = x^{1/m}$ properly in the interval $0 \\le x \\le 1$, for integer values of $m$, where $m > 1$.",
+          "options": {},
+          "optionImages": {
+            "A": "ga-q9-a.png",
+            "B": "ga-q9-b.png",
+            "C": "ga-q9-c.png",
+            "D": "ga-q9-d.png"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Graphs of Functions"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "The bar graph shows the data of the students who appeared and passed in an examination for four schools P, Q, R and S. The average of success rates (in percentage) of these four schools is ______.",
+          "image": "ga-q10.png",
+          "options": {
+            "A": "58.5 %",
+            "B": "58.8 %",
+            "C": "59.0 %",
+            "D": "59.3 %"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Data Interpretation"
+        }
+      ]
+    },
+    {
+      "title": "Mechanical Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Multiplication of real valued square matrices of same dimension is",
+          "options": {
+            "A": "associative",
+            "B": "commutative",
+            "C": "always positive definite",
+            "D": "not always possible to compute"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrix Multiplication"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of\n\n$$\\lim_{x \\to 1} \\left( \\frac{1 - e^{-c(1-x)}}{1 - x\\, e^{-c(1-x)}} \\right)$$\n\nis",
+          "options": {
+            "A": "$c$",
+            "B": "$c + 1$",
+            "C": "$\\frac{c}{c+1}$",
+            "D": "$\\frac{c+1}{c}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Limits"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "The Laplace transform of a function $f(t)$ is $\\mathcal{L}(f) = \\frac{1}{(s^2 + \\omega^2)}$. Then, $f(t)$ is",
+          "options": {
+            "A": "$f(t) = \\frac{1}{\\omega^2}(1 - \\cos \\omega t)$",
+            "B": "$f(t) = \\frac{1}{\\omega} \\cos \\omega t$",
+            "C": "$f(t) = \\frac{1}{\\omega} \\sin \\omega t$",
+            "D": "$f(t) = \\frac{1}{\\omega^2}(1 - \\sin \\omega t)$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following function $f(z)$, of the complex variable $z$, is NOT analytic at all the points of the complex plane?",
+          "options": {
+            "A": "$f(z) = z^2$",
+            "B": "$f(z) = e^z$",
+            "C": "$f(z) = \\sin z$",
+            "D": "$f(z) = \\log z$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Analytic Functions"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "The members carrying zero force (i.e. zero-force members) in the truss shown in the figure, for any load $P > 0$ with no appreciable deformation of the truss (i.e. with no appreciable change in angles between the members), are",
+          "image": "q5.png",
+          "options": {
+            "A": "BF and DH only",
+            "B": "BF, DH and GC only",
+            "C": "BF, DH, GC, CD and DE only",
+            "D": "BF, DH, GC, FG and GH only"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mechanics",
+          "topic": "Trusses"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "A single-degree-of-freedom oscillator is subjected to harmonic excitation $F(t) = F_0 \\cos(\\omega t)$ as shown in the figure.\n\nThe non-zero value of $\\omega$, for which the amplitude of the force transmitted to the ground will be $F_0$, is",
+          "image": "q6.png",
+          "options": {
+            "A": "$\\sqrt{\\frac{k}{2m}}$",
+            "B": "$\\sqrt{\\frac{k}{m}}$",
+            "C": "$\\sqrt{\\frac{2k}{m}}$",
+            "D": "$2\\sqrt{\\frac{k}{m}}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Force Transmissibility"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "The stress state at a point in a material under plane stress condition is equi-biaxial tension with a magnitude of 10 MPa. If one unit on the $\\sigma - \\tau$ plane is 1 MPa, the Mohr’s circle representation of the state-of-stress is given by",
+          "options": {
+            "A": "a circle with a radius equal to principal stress and its center at the origin of the $\\sigma - \\tau$ plane",
+            "B": "a point on the $\\sigma$ axis at a distance of 10 units from the origin",
+            "C": "a circle with a radius of 10 units on the $\\sigma - \\tau$ plane",
+            "D": "a point on the $\\tau$ axis at a distance of 10 units from the origin"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Mechanics of Materials",
+          "topic": "Mohr's Circle"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "A four bar mechanism is shown below.\n\nFor the mechanism to be a crank-rocker mechanism, the length of the link PQ can be",
+          "image": "q8.png",
+          "options": {
+            "A": "80 mm",
+            "B": "200 mm",
+            "C": "300 mm",
+            "D": "350 mm"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Four Bar Mechanism"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "A helical gear with 20° pressure angle and 30° helix angle mounted at the mid-span of a shaft that is supported between two bearings at the ends. The nature of the stresses induced in the shaft is",
+          "options": {
+            "A": "normal stress due to bending only",
+            "B": "normal stress due to bending in one plane and axial loading; shear stress due to torsion",
+            "C": "normal stress due to bending in two planes and axial loading; shear stress due to torsion",
+            "D": "normal stress due to bending in two planes; shear stress due to torsion"
+          },
+          "answer": "A",
+          "alsoAccepted": [
+            "C"
+          ],
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Machine Design",
+          "topic": "Helical Gears",
+          "note": "Official key: A OR C."
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "The crystal structure of γ iron (austenite phase) is",
+          "options": {
+            "A": "BCC",
+            "B": "FCC",
+            "C": "HCP",
+            "D": "BCT"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Crystal Structure"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the following.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Heat treatment process} & \\text{Effect} \\\\ \\hline \\text{P: Tempering} & \\text{1. Strengthening} \\\\ \\hline \\text{Q: Quenching} & \\text{2. Toughening} \\\\ \\hline \\text{R: Annealing} & \\text{3. Hardening} \\\\ \\hline \\text{S: Normalizing} & \\text{4. Softening} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P-2, Q-3, R-4, S-1",
+            "B": "P-1, Q-1, R-3, S-2",
+            "C": "P-3, Q-3, R-1, S-3",
+            "D": "P-4, Q-3, R-2, S-1"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Heat Treatment"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "The base of a brass bracket needs rough grinding. For this purpose, the most suitable grinding wheel grade specification is",
+          "options": {
+            "A": "C30Q12V",
+            "B": "A50G8V",
+            "C": "C90J4B",
+            "D": "A30D12V"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Grinding"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "In the Critical Path Method (CPM), the cost-time slope of an activity is given by",
+          "options": {
+            "A": "$\\frac{\\text{Crash Cost} - \\text{Normal Cost}}{\\text{Crash Time}}$",
+            "B": "$\\frac{\\text{Normal Cost}}{\\text{Crash Time} - \\text{Normal Time}}$",
+            "C": "$\\frac{\\text{Crash Cost}}{\\text{Crash Time} - \\text{Normal Time}}$",
+            "D": "$\\frac{\\text{Crash Cost} - \\text{Normal Cost}}{\\text{Normal Time} - \\text{Crash Time}}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Industrial Engineering",
+          "topic": "CPM"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Froude number is the ratio of",
+          "options": {
+            "A": "buoyancy forces to viscous forces",
+            "B": "inertia forces to viscous forces",
+            "C": "buoyancy forces to inertia forces",
+            "D": "inertia forces to gravity forces"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Dimensionless Numbers"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the following non-dimensional numbers with the corresponding definitions:\n\n$$\\begin{array}{|c|l|c|c|}\\hline & \\text{Non-dimensional} & & \\text{Definition} \\\\ & \\text{number} & & \\\\ \\hline \\text{P} & \\text{Reynolds number} & \\text{1} & \\frac{\\text{Buoyancy force}}{\\text{Viscous force}} \\\\ \\hline \\text{Q} & \\text{Grashof number} & \\text{2} & \\frac{\\text{Momentum diffusivity}}{\\text{Thermal diffusivity}} \\\\ \\hline \\text{R} & \\text{Nusselt number} & \\text{3} & \\frac{\\text{Inertia force}}{\\text{Viscous force}} \\\\ \\hline \\text{S} & \\text{Prandtl number} & \\text{4} & \\frac{\\text{Convective heat transfer}}{\\text{Conduction heat transfer}} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P-1, Q-3, R-2, S-4",
+            "B": "P-3, Q-1, R-2, S-4",
+            "C": "P-4, Q-3, R-1, S-2",
+            "D": "P-3, Q-1, R-4, S-2"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Heat Transfer",
+          "topic": "Dimensionless Numbers"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "The velocity field of an incompressible flow in a Cartesian system is represented by\n\n$$\\vec{V} = 2(x^2 - y^2)\\hat{i} + v\\hat{j} + 3\\hat{k}$$\n\nWhich one of the following expressions for $v$ is valid?",
+          "options": {
+            "A": "$-4xz + 6xy$",
+            "B": "$-4xy - 4xz$",
+            "C": "$4xz - 6xy$",
+            "D": "$4xy + 4xz$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Continuity Equation"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "For an ideal gas, the value of the Joule-Thomson coefficient is",
+          "options": {
+            "A": "positive",
+            "B": "negative",
+            "C": "zero",
+            "D": "indeterminate"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Joule-Thomson Coefficient"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "For an ideal gas, a constant pressure line and a constant volume line intersect at a point, in the Temperature ($T$) versus specific entropy ($s$) diagram. $C_P$ is the specific heat at constant pressure and $C_V$ is the specific heat at constant volume. The ratio of the slopes of the constant pressure and constant volume lines at the point of intersection is",
+          "options": {
+            "A": "$\\frac{C_P - C_V}{C_P}$",
+            "B": "$\\frac{C_P}{C_V}$",
+            "C": "$\\frac{C_P - C_V}{C_V}$",
+            "D": "$\\frac{C_V}{C_P}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "T-s Diagram"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "For three vectors $\\vec{A} = 2\\hat{j} - 3\\hat{k}$, $\\vec{B} = -2\\hat{i} + \\hat{k}$ and $\\vec{C} = 3\\hat{i} - \\hat{j}$, where $\\hat{i}$, $\\hat{j}$ and $\\hat{k}$ are unit vectors along the axes of a right-handed rectangular/Cartesian coordinate system, the value of $\\left(\\vec{A} \\cdot \\left(\\vec{B} \\times \\vec{C}\\right) + 6\\right)$ is ______.",
+          "answer": "6",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Scalar Triple Product"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "A flywheel is attached to an engine to keep its rotational speed between 100 rad/s and 110 rad/s. If the energy fluctuation in the flywheel between these two speeds is 1.05 kJ then the moment of inertia of the flywheel is ______ kg.m$^2$ (round off to 2 decimal places).",
+          "answer": "0.98,1.02",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Flywheel"
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "A balanced rigid disc mounted on a rigid rotor has four identical point masses, each of 10 grams, attached to four points on the 100 mm radius circle shown in the figure.\n\nThe rotor is driven by a motor at uniform angular speed of 10 rad/s. If one of the masses gets detached then the magnitude of the resultant unbalance force on the rotor is ______ N (round off to 2 decimal places).",
+          "image": "q21.png",
+          "answer": "0.09,0.11",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Balancing"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "A sheet metal with a stock hardness of 250 HRC has to be sheared using a punch and a die having a clearance of 1 mm between them. If the stock hardness of the sheet metal increases to 400 HRC, the clearance between the punch and the die should be ______ mm.",
+          "answer": "1.0,1.3",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Sheet Metal Shearing"
+        },
+        {
+          "number": 23,
+          "type": "NUMERIC",
+          "text": "A company is hiring to fill four managerial vacancies. The candidates are five men and three women. If every candidate is equally likely to be chosen then the probability that at least one woman will be selected is ______ (round off to 2 decimal places).",
+          "answer": "0.90,0.95",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 24,
+          "type": "NUMERIC",
+          "text": "The compressor of a gas turbine plant, operating on an ideal intercooled Brayton cycle, accomplishes an overall compression ratio of 6 in a two-stage compression process. Intercooling is used to cool the air coming out from the first stage to the inlet temperature of the first stage, before its entry to the second stage. Air enters the compressor at 300 K and 100 kPa. If the properties of gas are constant, the intercooling pressure for minimum compressor work is ______ kPa (round off to 2 decimal places).",
+          "answer": null,
+          "cancelled": true,
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Brayton Cycle",
+          "note": "Official key: MTA (marks to all)."
+        },
+        {
+          "number": 25,
+          "type": "NUMERIC",
+          "text": "In a concentric tube counter-flow heat exchanger, hot oil enters at 102°C and leaves at 65°C. Cold water enters at 25°C and leaves at 42°C. The log mean temperature difference (LMTD) is ______ °C (round off to one decimal place).",
+          "answer": "48.8,49.8",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Heat Exchangers"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "The evaluation of the definite integral $\\int_{-1}^{1.4} x|x|\\, \\mathrm{d}x$ by using Simpson’s $1/3^{\\text{rd}}$ (one-third) rule with step size $h = 0.6$ yields",
+          "options": {
+            "A": "0.914",
+            "B": "1.248",
+            "C": "0.581",
+            "D": "0.592"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Integration"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "A vector field is defined as\n\n$$\\vec{f}(x,y,z) = \\frac{x}{[x^2 + y^2 + z^2]^{\\frac{3}{2}}}\\hat{i} + \\frac{y}{[x^2 + y^2 + z^2]^{\\frac{3}{2}}}\\hat{j} + \\frac{z}{[x^2 + y^2 + z^2]^{\\frac{3}{2}}}\\hat{k}$$\n\nwhere, $\\hat{i}, \\hat{j}, \\hat{k}$ are unit vectors along the axes of a right-handed rectangular /Cartesian coordinate system. The surface integral $\\iint \\vec{f} . \\mathrm{d}\\vec{S}$ (where $\\mathrm{d}\\vec{S}$ is an elemental surface area vector) evaluated over the inner and outer surfaces of a spherical shell formed by two concentric spheres with origin as the center, and internal and external radii of 1 and 2, respectively, is",
+          "options": {
+            "A": "0",
+            "B": "$2\\pi$",
+            "C": "$4\\pi$",
+            "D": "$8\\pi$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Surface Integrals"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "Bars of square and circular cross-section with 0.5 m length are made of a material with shear strength of 20 MPa. The square bar cross-section dimension is 4 cm × 4 cm and the cylindrical bar cross-section diameter is 4 cm. The specimens are loaded as shown in the figure.\n\nWhich specimen(s) will fail due to the applied load as per maximum shear stress theory?",
+          "image": "q28.png",
+          "options": {
+            "A": "Tensile and compressive load specimens",
+            "B": "Torsional load specimen",
+            "C": "Bending load specimen",
+            "D": "None of the specimens"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Mechanics of Materials",
+          "topic": "Theories of Failure"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "The 2 kg block shown in figure (top view) rests on a smooth horizontal surface and is attached to a massless elastic cord that has a stiffness 5 N/m.\n\nThe cord hinged at O is initially unstretched and always remains elastic. The block is given a velocity $v$ of 1.5 m/s perpendicular to the cord. The magnitude of velocity in m/s of the block at the instant the cord is stretched by 0.4 m is",
+          "image": "q29.png",
+          "options": {
+            "A": "0.83",
+            "B": "1.07",
+            "C": "1.36",
+            "D": "1.50"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mechanics",
+          "topic": "Work and Energy"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "The truss shown in the figure has four members of length $l$ and flexural rigidity $EI$, and one member of length $l\\sqrt{2}$ and flexural rigidity $4EI$. The truss is loaded by a pair of forces of magnitude $P$, as shown in the figure.\n\nThe smallest value of $P$, at which any of the truss members will buckle is",
+          "image": "q30.png",
+          "options": {
+            "A": "$\\frac{\\sqrt{2}\\pi^2 EI}{l^2}$",
+            "B": "$\\frac{\\pi^2 EI}{l^2}$",
+            "C": "$\\frac{2\\pi^2 EI}{l^2}$",
+            "D": "$\\frac{\\pi^2 EI}{2l^2}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Mechanics of Materials",
+          "topic": "Buckling"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "A rigid mass-less rod of length $L$ is connected to a disc (pulley) of mass $m$ and radius $r = L/4$ through a friction-less revolute joint. The other end of that rod is attached to a wall through a friction-less hinge. A spring of stiffness $2k$ is attached to the rod at its mid-span. An inextensible rope passes over half the disc periphery and is securely tied to a spring of stiffness $k$ at point C as shown in the figure. There is no slip between the rope and the pulley. The system is in static equilibrium in the configuration shown in the figure and the rope is always taut.\n\nNeglecting the influence of gravity, the natural frequency of the system for small amplitude vibration is",
+          "image": "q31.png",
+          "options": {
+            "A": "$\\sqrt{\\frac{3}{2}}\\sqrt{\\frac{k}{m}}$",
+            "B": "$\\frac{3}{\\sqrt{2}}\\sqrt{\\frac{k}{m}}$",
+            "C": "$\\sqrt{3}\\sqrt{\\frac{k}{m}}$",
+            "D": "$\\sqrt{\\frac{k}{m}}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Natural Frequency"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "A strip of thickness 40 mm is to be rolled to a thickness of 20 mm using a two-high mill having rolls of diameter 200 mm. Coefficient of friction and arc length in mm, respectively are",
+          "options": {
+            "A": "0.45 and 38.84",
+            "B": "0.39 and 38.84",
+            "C": "0.39 and 44.72",
+            "D": "0.45 and 44.72"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Rolling"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "For an assembly line, the production rate was 4 pieces per hour and the average processing time was 60 minutes. The WIP inventory was calculated. Now, the production rate is kept the same, and the average processing time is brought down by 30 percent. As a result of this change in the processing time, the WIP inventory",
+          "options": {
+            "A": "decreases by 25%",
+            "B": "increases by 25%",
+            "C": "decreases by 30%",
+            "D": "increases by 30%"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Industrial Engineering",
+          "topic": "Little's Law"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "A small metal bead (radius 0.5 mm), initially at 100°C, when placed in a stream of fluid at 20°C, attains a temperature of 28°C in 4.35 seconds. The density and specific heat of the metal are 8500 kg/m$^3$ and 400 J/kg.K, respectively. If the bead is considered as lumped system, the convective heat transfer coefficient (in W/m$^2$.K) between the metal bead and the fluid stream is",
+          "options": {
+            "A": "283.3",
+            "B": "299.8",
+            "C": "149.9",
+            "D": "449.7"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Heat Transfer",
+          "topic": "Lumped System Analysis"
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "Consider two exponentially distributed random variables X and Y, both having a mean of 0.50. Let Z = X + Y and $r$ be the correlation coefficient between X and Y. If the variance of Z equals 0, then the value of $r$ is ______ (round off to 2 decimal places).",
+          "answer": "-1.00,-0.98",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Correlation"
+        },
+        {
+          "number": 36,
+          "type": "NUMERIC",
+          "text": "An analytic function of a complex variable $z = x + iy$ $(i = \\sqrt{-1})$ is defined as\n\n$$f(z) = x^2 - y^2 + i\\,\\psi(x,y),$$\n\nwhere $\\psi(x,y)$ is a real function. The value of the imaginary part of $f(z)$ at $z = (1 + i)$ is ______ (round off to 2 decimal places).",
+          "answer": "1.99,2.01",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Analytic Functions"
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "In a disc-type axial clutch, the frictional contact takes place within an annular region with outer and inner diameters 250 mm and 50 mm, respectively. An axial force $F_1$ is needed to transmit a torque by a new clutch. However, to transmit the same torque, one needs an axial force $F_2$ when the clutch wears out. If contact pressure remains uniform during operation of a new clutch while the wear is assumed to be uniform for an old clutch, and the coefficient of friction does not change, then the ratio $F_1/F_2$ is ______ (round off to 2 decimal places).",
+          "answer": "0.85,0.89",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Clutches"
+        },
+        {
+          "number": 38,
+          "type": "NUMERIC",
+          "text": "A cam with a translating flat-face follower is desired to have the follower motion\n\n$$y(\\theta) = 4\\left[2\\pi\\theta - \\theta^2\\right], \\quad 0 \\le \\theta \\le 2\\pi.$$\n\nContact stress considerations dictate that the radius of curvature of the cam profile should not be less than 40 mm anywhere. The minimum permissible base circle radius is ______ mm (round off to one decimal place).",
+          "answer": "47.9,48.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Cams"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "A rectangular steel bar of length 500 mm, width 100 mm, and thickness 15 mm is cantilevered to a 200 mm steel channel using 4 bolts, as shown.\n\nFor an external load of 10 kN applied at the tip of the steel bar, the resultant shear load on the bolt at B, is ______ kN (round off to one decimal place).",
+          "image": "q39.png",
+          "answer": "15.9,16.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Bolted Joints",
+          "note": "The text gives the bar width as 100 mm but the figure shows 200; both are as printed."
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "The barrier shown between two water tanks of unit width (1 m) into the plane of the screen is modeled as a cantilever.\n\nTaking the density of water as 1000 kg/m$^3$, and the acceleration due to gravity as 10 m/s$^2$, the maximum absolute bending moment developed in the cantilever is ______ kN·m (round off to the nearest integer).",
+          "image": "q40.png",
+          "answer": "104,106",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Hydrostatic Forces"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "The magnitude of reaction force at joint C of the hinge-beam shown in the figure is ______ kN (round off to 2 decimal places).",
+          "image": "q41.png",
+          "answer": "19.95,20.05",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Beams"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "A slot of 25 mm × 25 mm is to be milled in a workpiece of 300 mm length using a side and face milling cutter of diameter 100 mm, width 25 mm and having 20 teeth.\n\nFor a depth of cut 5 mm, feed per tooth 0.1 mm, cutting speed 35 m/min and approach and over travel distance of 5 mm each, the time required for milling the slot is ______ minutes (round off to one decimal place).",
+          "answer": "7,9",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Milling"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "The following data applies to basic shaft system:\ntolerance for hole = 0.002 mm,\ntolerance for shaft = 0.001 mm,\nallowance = 0.003 mm,\nbasic size = 50 mm.\n\nThe maximum hole size is ______ mm (round off to 3 decimal places).",
+          "answer": "50.005",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Limits, Fits and Tolerances"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "A steel part with surface area of 125 cm$^2$ is to be chrome coated through an electroplating process using chromium acid sulphate as an electrolyte. An increasing current is applied to the part according to the following current time relation:\n\n$$I = 12 + 0.2t$$\n\nwhere, $I$ = current (A) and $t$ = time (minutes). The part is submerged in the plating solution for a duration of 20 minutes for plating purpose. Assuming the cathode efficiency of chromium to be 15% and the plating constant of chromium acid sulphate to be $2.50 \\times 10^{-2}$ mm$^3$/A·s, the resulting coating thickness on the part surface is ______ μm (round off to one decimal place).",
+          "answer": "0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Electroplating",
+          "note": "The official key prints \"0 to 0\", which looks wrong (the data give about 5.0 μm). The key is kept."
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "In a turning process using orthogonal tool geometry, a chip length of 100 mm is obtained for an uncut chip length of 250 mm.\n\nThe cutting conditions are: cutting speed = 30 m/min, rake angle = 20°.\n\nThe shear plane angle is ______ degrees (round off to one decimal place).",
+          "answer": "22,25",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metal Cutting"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "The thickness of a steel plate with material strength coefficient of 210 MPa, has to be reduced from 20 mm to 15 mm in a single pass in a two-high rolling mill with a roll radius of 450 mm and rolling velocity of 28 m/min. If the plate has a width of 200 mm and its strain hardening exponent, $n$ is 0.25, the rolling force required for the operation is ______ kN (round off to 2 decimal places).\n\nNote: Average Flow Stress = Material Strength Coefficient × $\\frac{(\\text{True Strain})^n}{(1+n)}$",
+          "answer": "1164,1168",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Rolling"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "Two business owners Shveta and Ashok run their businesses in two different states. Each of them, independent of the other, produces two products A and B, sells them at Rs. 2,000 per kg and Rs. 3,000 per kg, respectively, and uses Linear Programming to determine the optimal quantity of A and B to maximize their respective daily revenue. Their constraints are as follows: i) for each business owner, the production process is such that the daily production of A has to be at least as much as B, and the upper limit for production of B is 10 kg per day, and ii) the respective state regulations restrict Shveta’s production of A to less than 20 kg per day, and Ashok’s production of A to less than 15 kg per day. The demand of both A and B in both the states is very high and everything produced is sold.\n\nThe absolute value of the difference in daily (optimal) revenue of Shveta and Ashok is ______ thousand Rupees (round off to 2 decimal places).",
+          "answer": "9.90,10.10",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "Linear Programming"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "Consider two cases as below.\n\nCase 1: A company buys 1000 pieces per year of a certain part from vendor ‘X’. The changeover time is 2 hours and the price is Rs. 10 per piece. The holding cost rate per part is 10% per year.\n\nCase 2: For the same part, another vendor ‘Y’ offers a design where the changeover time is 6 minutes, with a price of Rs. 5 per piece, and a holding cost rate per part of 100% per year. The order size is 800 pieces per year from ‘X’ and 200 pieces per year from ‘Y’.\n\nAssume the cost of downtime as Rs. 200 per hour. The percentage reduction in the annual cost for Case 2, as compared to Case 1 is ______ (round off to 2 decimal places).",
+          "answer": "8.19,8.23",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "Inventory Control"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "Consider steady, viscous, fully developed flow of a fluid through a circular pipe of internal diameter $D$. We know that the velocity profile forms a paraboloid about the pipe centre line, given by: $V = -C\\left(r^2 - \\frac{D^2}{4}\\right)$ m/s, where $C$ is a constant. The rate of kinetic energy (in J/s) at the control surface A-B, as shown in the figure, is proportional to $D^n$. The value of $n$ is ______.",
+          "image": "q49.png",
+          "answer": "8",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Pipe Flow"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "Air discharges steadily through a horizontal nozzle and impinges on a stationary vertical plate as shown in figure.\n\nThe inlet and outlet areas of the nozzle are 0.1 m$^2$ and 0.02 m$^2$, respectively. Take air density as constant and equal to 1.2 kg/m$^3$. If the inlet gauge pressure of air is 0.36 kPa, the gauge pressure at point O on the plate is ______ kPa (round off to two decimal places).",
+          "image": "q50.png",
+          "answer": "0.37,0.45",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Bernoulli Equation"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "Air (ideal gas) enters a perfectly insulated compressor at a temperature of 310 K. The pressure ratio of the compressor is 6. Specific heat at constant pressure for air is 1005 J/kg.K and ratio of specific heats at constant pressure and constant volume is 1.4. Assume that specific heats of air are constant. If the isentropic efficiency of the compressor is 85 percent, the difference in enthalpies of air between the exit and the inlet of the compressor is ______ kJ/kg (round off to nearest integer).",
+          "answer": "244,246",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Isentropic Efficiency"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "One kg of air, initially at a temperature of 127°C, expands reversibly at a constant pressure until the volume is doubled. If the gas constant of air is 287 J/kg.K, the magnitude of work transfer is ______ kJ (round off to 2 decimal places).",
+          "answer": "114.6,115.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Work Transfer"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "For an ideal Rankine cycle operating between pressures of 30 bar and 0.04 bar, the work output from the turbine is 903 kJ/kg and the work input to the feed pump is 3 kJ/kg. The specific steam consumption is ______ kg/kW.h (round off to 2 decimal places).",
+          "answer": "3.98,4.02",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Rankine Cycle"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "For a Kaplan (axial flow) turbine, the outlet blade velocity diagram at a section is shown in figure.\n\nThe diameter at this section is 3 m. The hub and tip diameters of the blade are 2 m and 4 m, respectively. The water volume flow rate is 100 m$^3$/s. The rotational speed of the turbine is 300 rpm. The blade outlet angle β is ______ degrees (round off to one decimal place).",
+          "image": "q54.png",
+          "answer": "11.0,14.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Hydraulic Turbines"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "The indicated power developed by an engine with compression ratio of 8, is calculated using an air-standard Otto cycle (constant properties). The rate of heat addition is 10 kW. The ratio of specific heats at constant pressure and constant volume is 1.4. The mechanical efficiency of the engine is 80 percent.\n\nThe brake power output of the engine is ______ kW (round off to one decimal place).",
+          "answer": "4.4,4.6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Otto Cycle"
+        }
+      ]
+    }
+  ]
+}

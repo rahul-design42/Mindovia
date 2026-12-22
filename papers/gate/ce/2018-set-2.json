@@ -1,0 +1,935 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ce-2018-set-2",
+  "exam": "GATE",
+  "branch": "CE",
+  "year": 2018,
+  "set": 2,
+  "title": "GATE 2018 Civil Engineering, Set 2",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "CE2-2018.pdf",
+    "answerKey": "official"
+  },
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "“His face ______ with joy when the solution of the puzzle was ______ to him.”\n\nThe words that best fill the blanks in the above sentence are",
+          "options": {
+            "A": "shone, shown",
+            "B": "shone, shone",
+            "C": "shown, shone",
+            "D": "shown, shown"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Fill in the Blanks"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "“Although it does contain some pioneering ideas, one would hardly characterize the work as ______.”\n\nThe word that best fills the blank in the above sentence is",
+          "options": {
+            "A": "innovative",
+            "B": "simple",
+            "C": "dull",
+            "D": "boring"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Fill in the Blanks"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "$\\underbrace{a + a + a + \\cdots + a}_{n\\text{ times}} = a^2b$ and $\\underbrace{b + b + b + \\cdots + b}_{m\\text{ times}} = ab^2$, where $a, b, n$ and $m$ are natural numbers. What is the value of $\\left(\\underbrace{m + m + m + \\cdots + m}_{n\\text{ times}}\\right)$ $\\left(\\underbrace{n + n + n + \\cdots + n}_{m\\text{ times}}\\right)$?",
+          "options": {
+            "A": "$2a^2b^2$",
+            "B": "$a^4b^4$",
+            "C": "$ab(a + b)$",
+            "D": "$a^2 + b^2$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Algebra"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "A three-member committee has to be formed from a group of 9 people. How many such distinct committees can be formed?",
+          "options": {
+            "A": "27",
+            "B": "72",
+            "C": "81",
+            "D": "84"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Permutations and Combinations"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "For non-negative integers, $a$, $b$, $c$, what would be the value of $a + b + c$ if\n\n$$\\log a + \\log b + \\log c = 0?$$",
+          "options": {
+            "A": "3",
+            "B": "1",
+            "C": "0",
+            "D": "$-1$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Logarithms"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "In manufacturing industries, loss is usually taken to be proportional to the square of the deviation from a target. If the loss is Rs. 4900 for a deviation of 7 units, what would be the loss in Rupees for a deviation of 4 units from the target?",
+          "options": {
+            "A": "400",
+            "B": "1200",
+            "C": "1600",
+            "D": "2800"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Proportion"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "A faulty wall clock is known to gain 15 minutes every 24 hours. It is synchronized to the correct time at 9 AM on $11^{\\text{th}}$ July. What will be the correct time to the nearest minute when the clock shows 2 PM on $15^{\\text{th}}$ July of the same year?",
+          "options": {
+            "A": "12:45 PM",
+            "B": "12:58 PM",
+            "C": "1:00 PM",
+            "D": "2:00 PM"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Clocks"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "The annual average rainfall in a tropical city is 1000 mm. On a particular rainy day (24-hour period), the cumulative rainfall experienced by the city is shown in the graph. Over the 24-hour period, 50% of the rainfall falling on a rooftop, which had an obstruction-free area of 50 $\\text{m}^2$, was harvested into a tank. What is the total volume of water collected in the tank in liters?",
+          "image": "ga-q8.png",
+          "options": {
+            "A": "25,000",
+            "B": "18,750",
+            "C": "7,500",
+            "D": "3,125"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Data Interpretation"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Given that $\\frac{\\log P}{y-z} = \\frac{\\log Q}{z-x} = \\frac{\\log R}{x-y} = 10$ for $x \\ne y \\ne z$, what is the value of the product $PQR$?",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "$xyz$",
+            "D": "$10^{xyz}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logarithms"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Each of the letters in the figure below represents a unique integer from 1 to 9. The letters are positioned in the figure such that each of (A+B+C), (C+D+E), (E+F+G) and (G+H+K) is equal to 13. Which integer does E represent?",
+          "image": "ga-q10.png",
+          "options": {
+            "A": "1",
+            "B": "4",
+            "C": "6",
+            "D": "7"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Number Puzzles"
+        }
+      ]
+    },
+    {
+      "title": "Civil Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "The solution of the equation $x\\frac{dy}{dx} + y = 0$ passing through the point (1,1) is",
+          "options": {
+            "A": "$x$",
+            "B": "$x^2$",
+            "C": "$x^{-1}$",
+            "D": "$x^{-2}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The graph of a function $\\text{f}(x)$ is shown in the figure.\n\nFor $\\text{f}(x)$ to be a valid probability density function, the value of h is",
+          "image": "q2.png",
+          "options": {
+            "A": "1/3",
+            "B": "2/3",
+            "C": "1",
+            "D": "3"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability Distributions"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "A probability distribution with right skew is shown in the figure.\n\nThe correct statement for the probability distribution is",
+          "image": "q3.png",
+          "options": {
+            "A": "Mean is equal to mode",
+            "B": "Mean is greater than median but less than mode",
+            "C": "Mean is greater than median and mode",
+            "D": "Mode is greater than median"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability Distributions"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "All the members of the planar truss (see figure), have the same properties in terms of area of cross-section ($A$) and modulus of elasticity ($E$).\n\nFor the loads shown on the truss, the statement that correctly represents the nature of forces in the members of the truss is:",
+          "image": "q4.png",
+          "options": {
+            "A": "There are 3 members in tension, and 2 members in compression",
+            "B": "There are 2 members in tension, 2 members in compression, and 1 zero-force member",
+            "C": "There are 2 members in tension, 1 member in compression, and 2 zero-force members",
+            "D": "There are 2 members in tension, and 3 zero-force members"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Trusses"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "The setting time of cement is determined using",
+          "options": {
+            "A": "Le Chatelier apparatus",
+            "B": "Briquette testing apparatus",
+            "C": "Vicat apparatus",
+            "D": "Casagrande’s apparatus"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Construction Materials and Management",
+          "topic": "Cement"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "A structural member subjected to compression, has both translation and rotation restrained at one end, while only translation is restrained at the other end. As per IS 456 : 2000, the effective length factor recommended for design is",
+          "options": {
+            "A": "0.50",
+            "B": "0.65",
+            "C": "0.70",
+            "D": "0.80"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Effective Length of Columns"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "A vertical load of 10 kN acts on a hinge located at a distance of $L/4$ from the roller support Q of a beam of length $L$ (see figure).\n\nThe vertical reaction at support Q is",
+          "image": "q7.png",
+          "options": {
+            "A": "0.0 kN",
+            "B": "2.5 kN",
+            "C": "7.5 kN",
+            "D": "10.0 kN"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Beams with Internal Hinge"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "A flownet below a dam consists of 24 equipotential drops and 7 flow channels. The difference between the upstream and downstream water levels is 6 m. The length of the flow line adjacent to the toe of the dam at exit is 1 m. The specific gravity and void ratio of the soil below the dam are 2.70 and 0.70, respectively. The factor of safety against piping is",
+          "options": {
+            "A": "1.67",
+            "B": "2.5",
+            "C": "3.4",
+            "D": "4"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Seepage"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "The contact pressure and settlement distribution for a footing are shown in the figure.\n\nThe figure corresponds to a",
+          "image": "q9.png",
+          "options": {
+            "A": "rigid footing on granular soil",
+            "B": "flexible footing on granular soil",
+            "C": "flexible footing on saturated clay",
+            "D": "rigid footing on cohesive soil"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Contact Pressure"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following statements is NOT correct?",
+          "options": {
+            "A": "When the water content of soil lies between its liquid limit and plastic limit, the soil is said to be in plastic state.",
+            "B": "Boussinesq’s theory is used for the analysis of stratified soil.",
+            "C": "The inclination of stable slope in cohesive soil can be greater than its angle of internal friction.",
+            "D": "For saturated dense fine sand, after applying overburden correction, if the Standard Penetration Test value exceeds 15, dilatancy correction is to be applied."
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Soil Properties"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "The clay mineral, whose structural units are held together by potassium bond is",
+          "options": {
+            "A": "Halloysite",
+            "B": "Illite",
+            "C": "Kaolinite",
+            "D": "Smectite"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Clay Minerals"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "Dupuit’s assumptions are valid for",
+          "options": {
+            "A": "artesian aquifer",
+            "B": "confined aquifer",
+            "C": "leaky aquifer",
+            "D": "unconfined aquifer"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Groundwater"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "For a given discharge in an open channel, there are two depths which have the same specific energy. These two depths are known as",
+          "options": {
+            "A": "alternate depths",
+            "B": "critical depths",
+            "C": "normal depths",
+            "D": "sequent depths"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Open Channel Flow"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "As per IS 10500:2012, for drinking water in the absence of alternate source of water, the permissible limits for chloride and sulphate, in mg/L, respectively are",
+          "options": {
+            "A": "250 and 200",
+            "B": "1000 and 400",
+            "C": "200 and 250",
+            "D": "500 and 1000"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Drinking Water Standards"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "In the figures, Group I represents the atmospheric temperature profiles (P, Q, R and S) and Group II represents dispersion of pollutants from a smoke stack (1, 2, 3 and 4). In the figures of Group I, the dashed line represents the dry adiabatic lapse rate, whereas the horizontal axis represents temperature and the vertical axis represents the altitude.\n\nThe correct match is",
+          "image": "q15.png",
+          "options": {
+            "A": "P-1, Q-2, R-3, S-4",
+            "B": "P-1, Q-2, R-4, S-3",
+            "C": "P-1, Q-4, R-3, S-2",
+            "D": "P-3, Q-1, R-2, S-4"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Air Pollution"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "Peak Hour Factor (PHF) is used to represent the proportion of peak sub-hourly traffic flow within the peak hour. If 15-minute sub-hours are considered, the theoretically possible range of PHF will be",
+          "options": {
+            "A": "0 to 1.0",
+            "B": "0.25 to 0.75",
+            "C": "0.25 to 1.0",
+            "D": "0.5 to 1.0"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Flow"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "As per IRC:37-2012, in order to control subgrade rutting in flexible pavements, the parameter to be considered is",
+          "options": {
+            "A": "horizontal tensile strain at the bottom of bituminous layer",
+            "B": "vertical compressive strain on top of subgrade",
+            "C": "vertical compressive stress on top of granular layer",
+            "D": "vertical deflection at the surface of the pavement"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Pavement Design"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "The initial concavity in the load-penetration curve of a CBR test is NOT due to",
+          "options": {
+            "A": "uneven top surface",
+            "B": "high impact at start of loading",
+            "C": "inclined penetration plunger",
+            "D": "soft top layer of soaked soil"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "CBR Test"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "Probability (up to one decimal place) of consecutively picking 3 red balls without replacement from a box containing 5 red balls and 1 white ball is ______",
+          "answer": "0.5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "The quadratic equation $2x^2 - 3x + 3 = 0$ is to be solved numerically starting with an initial guess as $x_0 = 2$. The new estimate of $x$ after the first iteration using Newton-Raphson method is ______",
+          "answer": "1",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Methods"
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "As per IS 456 : 2000, the minimum percentage of tension reinforcement (up to two decimal places) required in reinforced-concrete beams of rectangular cross-section (considering effective depth in the calculation of area) using Fe500 grade steel is ______",
+          "answer": "0.17",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Reinforced Concrete Beams"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "A reinforced-concrete slab with effective depth of 80 mm is simply supported at two opposite ends on 230 mm thick masonry walls. The centre-to-centre distance between the walls is 3.3 m. As per IS 456 : 2000, the effective span of the slab (in m, up to two decimal places) is ______",
+          "answer": "3.15",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Reinforced Concrete Slabs"
+        },
+        {
+          "number": 23,
+          "type": "NUMERIC",
+          "text": "A fillet weld is simultaneously subjected to factored normal and shear stresses of 120 MPa and 50 MPa, respectively. As per IS 800 : 2007, the equivalent stress (in MPa, up to two decimal places) is ______",
+          "answer": "147.50,148.50",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Welded Connections"
+        },
+        {
+          "number": 24,
+          "type": "NUMERIC",
+          "text": "The intensity of irrigation for the Kharif season is 50% for an irrigation project with culturable command area of 50,000 hectares. The duty for the Kharif season is 1000 hectare/cumec. Assuming transmission loss of 10%, the required discharge (in cumec, up to two decimal places) at the head of the canal is ______",
+          "answer": "27.00,28.00",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Irrigation"
+        },
+        {
+          "number": 25,
+          "type": "NUMERIC",
+          "text": "A culvert is designed for a flood frequency of 100 years and a useful life of 20 years. The risk involved in the design of the culvert (in percentage, up to two decimal places) is ______",
+          "answer": "17.50,18.50",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Flood Frequency"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "The matrix $\\begin{pmatrix} 2 & -4 \\\\ 4 & -2 \\end{pmatrix}$ has",
+          "options": {
+            "A": "real eigenvalues and eigenvectors",
+            "B": "real eigenvalues but complex eigenvectors",
+            "C": "complex eigenvalues but real eigenvectors",
+            "D": "complex eigenvalues and eigenvectors"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues and Eigenvectors"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "The Laplace transform $F(s)$ of the exponential function, $f(t) = e^{at}$ when $t \\ge 0$, where $a$ is a constant and $(s - a) > 0$, is",
+          "options": {
+            "A": "$\\frac{1}{s+a}$",
+            "B": "$\\frac{1}{s-a}$",
+            "C": "$\\frac{1}{a-s}$",
+            "D": "$\\infty$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "The rank of the following matrix is\n\n$$\\begin{pmatrix} 1 & 1 & 0 & -2 \\\\ 2 & 0 & 2 & 2 \\\\ 4 & 1 & 3 & 1 \\end{pmatrix}$$",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrices"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "Two rigid bodies of mass 5 kg and 4 kg are at rest on a frictionless surface until acted upon by a force of 36 N as shown in the figure. The contact force generated between the two bodies is",
+          "image": "q29.png",
+          "options": {
+            "A": "4.0 N",
+            "B": "7.2 N",
+            "C": "9.0 N",
+            "D": "16.0 N"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Newton’s Laws of Motion"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "Four bolts P, Q, R and S of equal diameter are used for a bracket subjected to a load of 130 kN as shown in the figure.\n\nThe force in bolt P is",
+          "image": "q30.png",
+          "options": {
+            "A": "32.50 kN",
+            "B": "69.32 kN",
+            "C": "82.50 kN",
+            "D": "119.32 kN"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Bolted Connections"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "A singly-reinforced rectangular concrete beam of width 300 mm and effective depth 400 mm is to be designed using M25 grade concrete and Fe500 grade reinforcing steel. For the beam to be under-reinforced, the maximum number of 16 mm diameter reinforcing bars that can be provided is",
+          "options": {
+            "A": "3",
+            "B": "4",
+            "C": "5",
+            "D": "6"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Reinforced Concrete Beams"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "A 3 m high vertical earth retaining wall retains a dry granular backfill with angle of internal friction of $30^\\circ$ and unit weight of 20 $\\text{kN/m}^3$. If the wall is prevented from yielding (no movement), the total horizontal thrust (in kN per unit length) on the wall is",
+          "options": {
+            "A": "0",
+            "B": "30",
+            "C": "45",
+            "D": "270"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Earth Pressure"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "Three soil specimens (Soil 1, Soil 2 and Soil 3), each 150 mm long and 100 mm diameter, are placed in series in a constant head flow set-up as shown in the figure. Suitable screens are provided at the boundaries of the specimens to keep them intact. The values of coefficient of permeability of Soil 1, Soil 2 and Soil 3 are 0.01, 0.003 and 0.03 cm/s, respectively.\n\nThe value of $h$ in the set-up is",
+          "image": "q33.png",
+          "options": {
+            "A": "0 mm",
+            "B": "40 mm",
+            "C": "255 mm",
+            "D": "560 mm"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Permeability"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "In a 5 m wide rectangular channel, the velocity $u$ distribution in the vertical direction $y$ is given by $u = 1.25y^{\\frac{1}{6}}$. The distance $y$ is measured from the channel bed. If the flow depth is 2 m, the discharge per unit width of the channel is",
+          "options": {
+            "A": "2.40 $\\text{m}^3\\text{/s/m}$",
+            "B": "2.80 $\\text{m}^3\\text{/s/m}$",
+            "C": "3.27 $\\text{m}^3\\text{/s/m}$",
+            "D": "12.02 $\\text{m}^3\\text{/s/m}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Water Resources Engineering",
+          "topic": "Open Channel Flow"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "A car follows a slow moving truck (travelling at a speed of 10 m/s) on a two-lane two-way highway. The car reduces its speed to 10 m/s and follows the truck maintaining a distance of 16 m from the truck. On finding a clear gap in the opposing traffic stream, the car accelerates at an average rate of 4 $\\text{m/s}^2$, overtakes the truck and returns to its original lane. When it returns to its original lane, the distance between the car and the truck is 16 m. The total distance covered by the car during this period (from the time it leaves its lane and subsequently returns to its lane after overtaking) is",
+          "options": {
+            "A": "64 m",
+            "B": "72 m",
+            "C": "128 m",
+            "D": "144 m"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Transportation Engineering",
+          "topic": "Overtaking Sight Distance"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "A level instrument at a height of 1.320 m has been placed at a station having a Reduced Level (RL) of 112.565 m. The instrument reads $-2.835$ m on a levelling staff held at the bottom of a bridge deck. The RL (in m) of the bottom of the bridge deck is",
+          "options": {
+            "A": "116.720",
+            "B": "116.080",
+            "C": "114.080",
+            "D": "111.050"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geomatics Engineering",
+          "topic": "Levelling"
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "The value (up to two decimal places) of a line integral $\\int_C \\vec{\\mathbf{F}}(\\vec{\\mathbf{r}}) \\cdot d\\vec{\\mathbf{r}}$, for $\\vec{\\mathbf{F}}(\\vec{\\mathbf{r}}) = x^2\\hat{i} + y^2\\hat{j}$ along $C$ which is a straight line joining (0,0) to (1,1) is ______",
+          "answer": "0.60,0.70",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 38,
+          "type": "NUMERIC",
+          "text": "An 8 m long simply-supported elastic beam of rectangular cross-section (100 mm × 200 mm) is subjected to a uniformly distributed load of 10 kN/m over its entire span. The maximum principal stress (in MPa, up to two decimal places) at a point located at the extreme compression edge of a cross-section and at 2 m from the support is ______",
+          "answer": "0.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Principal Stresses"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "A prismatic beam P-Q-R of flexural rigidity $EI = 1 \\times 10^4\\ \\text{kNm}^2$ is subjected to a moment of 180 kNm at Q as shown in the figure.\n\nThe rotation at Q (in rad, up to two decimal places) is ______",
+          "image": "q39.png",
+          "answer": "0.01",
+          "alsoAccepted": [
+            "-0.01"
+          ],
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Indeterminate Beams",
+          "note": "Official key: 0.01 to 0.01 (or) -0.01 to -0.01."
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "A prismatic propped cantilever beam of span $L$ and plastic moment capacity $M_p$ is subjected to a concentrated load at its mid-span. If the collapse load of the beam is $\\alpha\\frac{M_p}{L}$, the value of $\\alpha$ is ______",
+          "answer": "6.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Plastic Analysis"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "A 6 m long simply-supported beam is prestressed as shown in the figure.\n\nThe beam carries a uniformly distributed load of 6 kN/m over its entire span. If the effective flexural rigidity $EI = 2 \\times 10^4\\ \\text{kNm}^2$ and the effective prestressing force is 200 kN, the net increase in length of the prestressing cable (in mm, up to two decimal places) is ______",
+          "image": "q41.png",
+          "answer": "0.10,0.12",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Prestressed Concrete"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "A cable PQ of length 25 m is supported at two ends at the same level as shown in the figure. The horizontal distance between the supports is 20 m. A point load of 150 kN is applied at point R which divides it into two equal parts.\n\nNeglecting the self-weight of the cable, the tension (in kN, in integer value) in the cable due to the applied load will be ______",
+          "image": "q42.png",
+          "answer": "125",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Cables"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "The compression curve (void ratio, $e$ vs. effective stress, $\\sigma_{\\text{v}}'$) for a certain clayey soil is a straight line in a semi-logarithmic plot and it passes through the points ($e$ = 1.2; $\\sigma_{\\text{v}}'$ = 50 kPa) and ($e$ = 0.6; $\\sigma_{\\text{v}}'$ = 800 kPa). The compression index (up to two decimal places) of the soil is ______",
+          "answer": "0.45,0.55",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Consolidation"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "The total horizontal and vertical stresses at a point X in a saturated sandy medium are 170 kPa and 300 kPa, respectively. The static pore-water pressure is 30 kPa. At failure, the excess pore-water pressure is measured to be 94.50 kPa, and the shear stresses on the vertical and horizontal planes passing through the point X are zero. Effective cohesion is 0 kPa and effective angle of internal friction is $36^\\circ$. The shear strength (in kPa, up to two decimal places) at point X is ______",
+          "answer": "51.50,53.50",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Shear Strength"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "A group of nine piles in a 3 × 3 square pattern is embedded in a soil strata comprising dense sand underlying recently filled clay layer, as shown in the figure. The perimeter of an individual pile is 126 cm. The size of pile group is 240 cm × 240 cm. The recently filled clay has undrained shear strength of 15 kPa and unit weight of 16 $\\text{kN/m}^3$.\n\nThe negative frictional load (in kN, up to two decimal places) acting on the pile group is ______",
+          "image": "q45.png",
+          "answer": "472.00,472.50",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Pile Foundations"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "A three-fluid system (immiscible) is connected to a vacuum pump. The specific gravity values of the fluids ($S_1$, $S_2$) are given in the figure.\n\nThe gauge pressure value (in $\\text{kN/m}^2$, up to two decimal places) of $p_1$ is ______",
+          "image": "q46.png",
+          "answer": "-9.0,-8.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Fluid Pressure"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "The total rainfall in a catchment of area 1000 $\\text{km}^2$, during a 6 h storm, is 19 cm. The surface runoff due to this storm computed from triangular direct runoff hydrograph is $1 \\times 10^8\\ \\text{m}^3$. The $\\phi_{index}$ for this storm (in cm/h, up to one decimal place) is ______",
+          "answer": "1.50",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Infiltration"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "A rough pipe of 0.5 m diameter, 300 m length and roughness height of 0.25 mm, carries water (kinematic viscosity = $0.9 \\times 10^{-6}\\ \\text{m}^2\\text{/s}$) with velocity of 3 m/s. Friction factor ($f$) for laminar flow is given by $f = 64/R_e$, and for turbulent flow it is given by $\\frac{1}{\\sqrt{f}} = 2\\log_{10}\\left(\\frac{r}{k}\\right) + 1.74$, where, $R_e$ = Reynolds number, $r$ = radius of pipe, $k$ = roughness height and $g = 9.81\\ \\text{m/s}^2$. The head loss (in m, up to three decimal places) in the pipe due to friction is ______",
+          "answer": "4.50,4.70",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Pipe Flow"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "A flocculation tank contains 1800 $\\text{m}^3$ of water, which is mixed using paddles at an average velocity gradient $G$ of 100/s. The water temperature and the corresponding dynamic viscosity are $30^\\circ\\text{C}$ and $0.798 \\times 10^{-3}\\ \\text{Ns/m}^2$, respectively. The theoretical power required to achieve the stated value of $G$ (in kW, up to two decimal places) is ______",
+          "answer": "14.00,15.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Flocculation"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "A coal containing 2% sulfur is burned completely to ash in a brick kiln at a rate of 30 kg/min. The sulfur content in the ash was found to be 6% of the initial amount of sulfur present in the coal fed to the brick kiln. The molecular weights of S, H and O are 32, 1 and 16 g/mole, respectively. The annual rate of sulfur dioxide ($\\text{SO}_2$) emission from the kiln (in tonnes/year, up to two decimal places) is ______",
+          "answer": "590.00,595.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Air Pollution"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "At a small water treatment plant which has 4 filters, the rates of filtration and backwashing are 200 $\\text{m}^3\\text{/d/m}^2$ and 1000 $\\text{m}^3\\text{/d/m}^2$, respectively. Backwashing is done for 15 min per day. The maturation, which occurs initially as the filter is put back into service after cleaning, takes 30 min. It is proposed to recover the water being wasted during backwashing and maturation. The percentage increase in the filtered water produced (up to two decimal places) would be ______",
+          "answer": "7.75,7.95",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Filtration"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "A schematic flow diagram of a completely mixed biological reactor with provision for recycling of solids is shown in the figure.\n\n$S_0$, $S$ = readily biodegradable soluble BOD, mg/L\n$Q$, $Q_r$, $Q_w$ = flow rates, $\\text{m}^3\\text{/d}$\n$X_0$, $X$, $X_e$, $X_u$ = microorganism concentrations (mixed-liquor volatile suspended solids or MLVSS), mg/L\n\nThe mean cell residence time (in days, up to one decimal place) is ______",
+          "image": "q52.png",
+          "answer": "7.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Activated Sludge Process"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "The space mean speed (kmph) and density (vehicles/km) of a traffic stream are linearly related. The free flow speed and jam density are 80 kmph and 100 vehicles/km respectively. The traffic flow (in vehicles/h, up to one decimal place) corresponding to a speed of 40 kmph is ______",
+          "answer": "2000.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Flow"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "A 7.5 m wide two-lane road on a plain terrain is to be laid along a horizontal curve of radius 510 m. For a design speed of 100 kmph, super-elevation is provided as per IRC: 73-1980. Consider acceleration due to gravity as 9.81 $\\text{m/s}^2$. The level difference between the inner and outer edges of the road (in m, up to three decimal places) is ______",
+          "answer": "0.520,0.530",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Superelevation"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "An aerial photograph of a terrain having an average elevation of 1400 m is taken at a scale of 1:7500. The focal length of the camera is 15 cm. The altitude of the flight above mean sea level (in m, up to one decimal place) is ______",
+          "answer": "2520.0,2530.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geomatics Engineering",
+          "topic": "Photogrammetry"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "1.0",
+  "id": "upsc-mains-essay-2012",
+  "exam": "UPSC",
+  "branch": "MAINS-ESSAY",
+  "year": 2012,
+  "set": null,
+  "title": "UPSC Civil Services Main Examination 2012, Essay",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 200,
+  "totalQuestions": 4,
+  "source": {
+    "site": "https://vajiramandravi.com/upsc-previous-year-papers/",
+    "file": "UPSC_Essay_Question_Paper_2012_b09c7640c7.pdf",
+    "answerKey": "none"
+  },
+  "sections": [
+    {
+      "title": "Essay",
+      "instruction": "Write an essay on any one of the following topics. Examiners will pay special attention to the candidate’s grasp of his/her material, its relevance to the subject chosen, and to his/her ability to think constructively and to present his/her ideas concisely, logically and effectively.",
+      "attempt": 1,
+      "questions": [
+        {
+          "number": 1,
+          "type": "DESCRIPTIVE",
+          "text": "In the context of Gandhiji’s views on the matter, explore, on an evolutionary scale, the terms ‘Swadhinata’, ‘Swaraj’ and ‘Dharmarajya’. Critically comment on their contemporary relevance to Indian democracy.",
+          "options": {},
+          "answer": null,
+          "marks": 200,
+          "negativeMarks": 0,
+          "subject": "Essay",
+          "topic": "Gandhiji’s idea of Swaraj"
+        },
+        {
+          "number": 2,
+          "type": "DESCRIPTIVE",
+          "text": "Is the criticism that the ‘Public-Private-Partnership’ (PPP) model for development is more of a bane than a boon in the Indian context, justified?",
+          "options": {},
+          "answer": null,
+          "marks": 200,
+          "negativeMarks": 0,
+          "subject": "Essay",
+          "topic": "Public-private partnership"
+        },
+        {
+          "number": 3,
+          "type": "DESCRIPTIVE",
+          "text": "Science and Mysticism: Are they compatible?",
+          "options": {},
+          "answer": null,
+          "marks": 200,
+          "negativeMarks": 0,
+          "subject": "Essay",
+          "topic": "Science and mysticism"
+        },
+        {
+          "number": 4,
+          "type": "DESCRIPTIVE",
+          "text": "Managing work and home — is the Indian working woman getting a fair deal?",
+          "options": {},
+          "answer": null,
+          "marks": 200,
+          "negativeMarks": 0,
+          "subject": "Essay",
+          "topic": "Working women"
+        }
+      ]
+    }
+  ]
+}

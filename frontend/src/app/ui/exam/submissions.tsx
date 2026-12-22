@@ -40,7 +40,7 @@ type Data = {
 /** Design 29: Exam submissions */
 export default function SubmissionsScreen() {
   const { id } = useLocalSearchParams<{ id?: string }>();
-  const { data, error, reload } = useLoad<Data>(id ? `/exams/${id}/submissions` : null);
+  const { data, error, viewing, reload } = useLoad<Data>(id ? `/exams/${id}/submissions` : null);
   const [tab, setTab] = useState(0);
   const { busy, error: problem, run } = useAction();
   const release = () =>
@@ -61,7 +61,7 @@ export default function SubmissionsScreen() {
   // Those still to take it, with whoever is taking it now first.
   const waiting = data ? [...data.running.map((r) => ({ ...r, now: true })), ...data.missing.map((m) => ({ ...m, now: false, endsAt: '' }))] : [];
   const more = (a: About) =>
-    a.userId ? <IconButton icon="more" label={`More for ${a.name}`} onPress={() => go('allowance', { id: id!, user: a.userId! })} /> : null;
+    a.userId && !viewing ? <IconButton icon="more" label={`More for ${a.name}`} onPress={() => go('allowance', { id: id!, user: a.userId! })} /> : null;
   return (
     <Screen size="page">
       <Header
@@ -101,7 +101,7 @@ export default function SubmissionsScreen() {
             {data.resultsLater && !data.resultsReleased ? (
               <Card bg={c.yellow} lift={4} gap={10}>
                 <T w={700}>Students cannot see their results yet</T>
-                <Button title={busy ? 'Releasing…' : 'Release results'} icon="check" height={44} off={busy} onPress={release} />
+                {viewing ? null : <Button title={busy ? 'Releasing…' : 'Release results'} icon="check" height={44} off={busy} onPress={release} />}
               </Card>
             ) : null}
             {data.state === 'open' && !data.answersOpen ? (
@@ -109,7 +109,7 @@ export default function SubmissionsScreen() {
                 <T w={700}>
                   {data.endAt ? `Open until ${when(data.endAt)}. Students see the right answers after that.` : 'Students see the right answers once everyone has taken it, or you close it.'}
                 </T>
-                <Button title="Close the exam" icon="clock" height={44} off={busy} onPress={() => setClosing(true)} />
+                {viewing ? null : <Button title="Close the exam" icon="clock" height={44} off={busy} onPress={() => setClosing(true)} />}
               </Card>
             ) : null}
             <Note bad text={problem} />
@@ -123,7 +123,7 @@ export default function SubmissionsScreen() {
               {rows
                 ? rows.map((s, i) => (
                   <Row key={s.attemptId} gap={10}>
-                    <Press row gap={12} style={{ flex: 1 }} onPress={() => go(tab === 0 ? 'evaluate' : 'result', { id: s.attemptId })}>
+                    <Press row gap={12} style={{ flex: 1 }} onPress={() => go(tab === 0 && !viewing ? 'evaluate' : 'result', { id: s.attemptId })}>
                       <Avatar uri={s.avatar} name={s.name} size={44} bg={TINTS[i % TINTS.length]} />
                       <Col flex>
                         <T size={17} w={700} lines={1}>
@@ -160,7 +160,7 @@ export default function SubmissionsScreen() {
           </>
         )}
       </Body>
-      {data?.toEvaluate.length ? (
+      {data?.toEvaluate.length && !viewing ? (
         <Footer>
           <Button
             title={`Evaluate ${plural(data.toEvaluate.length, 'submission')}`}

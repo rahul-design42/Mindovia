@@ -1,0 +1,923 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ec-2015-set-2",
+  "exam": "GATE",
+  "branch": "EC",
+  "year": 2015,
+  "set": 2,
+  "title": "GATE 2015 Electronics and Communication Engineering, Set 2",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "EC2015.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the appropriate word/phrase, out of the four options given below, to complete the following sentence:\n\nDhoni, as well as the other team members of Indian team, ______ present on the occasion.",
+          "options": {
+            "A": "were",
+            "B": "was",
+            "C": "has",
+            "D": "have"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Subject-verb agreement"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the word most similar in meaning to the given word:\n\nAwkward",
+          "options": {
+            "A": "Inept",
+            "B": "Graceful",
+            "C": "Suitable",
+            "D": "Dreadful"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Synonyms"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "What is the adverb for the given word below?\n\nMisogynous",
+          "options": {
+            "A": "Misogynousness",
+            "B": "Misogynity",
+            "C": "Misogynously",
+            "D": "Misogynous"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Parts of speech"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "An electric bus has onboard instruments that report the total electricity consumed since the start of the trip as well as the total distance covered. During a single day of operation, the bus travels on stretches M, N, O, and P, in that order. The $\\underline{\\text{cumulative}}$ distances travelled and the corresponding electricity consumption are shown in the Table below:\n$$\\begin{array}{|c|c|c|}\\hline \\text{Stretch} & \\begin{array}{c} \\text{Cumulative} \\\\ \\text{distance (km)} \\end{array} & \\begin{array}{c} \\text{Electricity} \\\\ \\text{used (kWh)} \\end{array} \\\\ \\hline \\text{M} & 20 & 12 \\\\ \\hline \\text{N} & 45 & 25 \\\\ \\hline \\text{O} & 75 & 45 \\\\ \\hline \\text{P} & 100 & 57 \\\\ \\hline \\end{array}$$\nThe stretch where the electricity consumption per km is minimum is",
+          "options": {
+            "A": "M",
+            "B": "N",
+            "C": "O",
+            "D": "P"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Data interpretation"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Ram and Ramesh appeared in an interview for two vacancies in the same department. The probability of Ram’s selection is 1/6 and that of Ramesh is 1/8. What is the probability that only one of them will be selected?",
+          "options": {
+            "A": "$47/48$",
+            "B": "$1/4$",
+            "C": "$13/48$",
+            "D": "$35/48$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "In the following sentence certain parts are underlined and marked P, Q, and R. One of the parts may contain certain error or may not be acceptable in standard written communication. Select the part containing an error. Choose D as your answer if there is no error.\n\nThe student corrected $\\underset{\\text{P}}{\\underline{\\text{all the errors}}}$ that $\\underset{\\text{Q}}{\\underline{\\text{the instructor marked}}}$ on the $\\underset{\\text{R}}{\\underline{\\text{answer book}}}$.",
+          "options": {
+            "A": "P",
+            "B": "Q",
+            "C": "R",
+            "D": "No Error"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Error spotting"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Given below are two statements followed by two conclusions. Assuming these statements to be true, decide which one logically follows.\n\nStatements:\nI. All film stars are playback singers.\nII. All film directors are film stars.\n\nConclusions:\nI. All film directors are playback singers.\nII. Some film stars are film directors.",
+          "options": {
+            "A": "Only conclusion I follows.",
+            "B": "Only conclusion II follows.",
+            "C": "Neither conclusion I nor II follows.",
+            "D": "Both conclusions I and II follow."
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Syllogisms"
+        },
+        {
+          "number": 8,
+          "type": "NUMERIC",
+          "text": "A tiger is 50 leaps of its own behind a deer. The tiger takes 5 leaps per minute to the deer’s 4. If the tiger and the deer cover 8 metre and 5metre per leap respectively, what distance in metres will the tiger have to run before it catches the deer?",
+          "answer": "800",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "General Aptitude",
+          "topic": "Speed and distance",
+          "note": "\"5metre\" is printed so."
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "If $a^2+b^2+c^2=1$, then $ab+bc+ac$ lies in the interval",
+          "options": {
+            "A": "$[1, 2/3]$",
+            "B": "$[-1/2, 1]$",
+            "C": "$[-1, 1/2]$",
+            "D": "$[2, -4]$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Algebra"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Lamenting the gradual sidelining of the arts in school curricula, a group of prominent artists wrote to the Chief Minister last year, asking him to allocate more funds to support arts education in schools. However, no such increase has been announced in this year’s Budget. The artists expressed their deep anguish at their request not being approved, but many of them remain optimistic about funding in the future.\n\nWhich of the statement(s) below is/are logically valid and can be inferred from the above statements?\n\n(i) The artists expected funding for the arts to increase this year.\n(ii) The Chief Minister was receptive to the idea of increasing funding for the arts.\n(iii) The Chief Minister is a prominent artist.\n(iv) Schools are giving less importance to arts education nowadays.",
+          "options": {
+            "A": "(iii) and (iv)",
+            "B": "(i) and (iv)",
+            "C": "(i), (ii) and (iv)",
+            "D": "(i) and (iii)"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical reasoning"
+        }
+      ]
+    },
+    {
+      "title": "Electronics and Communication Engineering",
+      "questions": [
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "The bilateral Laplace transform of a function $f(t) = \\begin{cases} 1 & \\text{if } a \\le t \\le b \\\\ 0 & \\text{otherwise} \\end{cases}$ is",
+          "options": {
+            "A": "$\\frac{a-b}{s}$",
+            "B": "$\\frac{e^{s}(a-b)}{s}$",
+            "C": "$\\frac{e^{-as}-e^{-bs}}{s}$",
+            "D": "$\\frac{e^{s(a-b)}}{s}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of $x$ for which all the eigen-values of the matrix given below are real is\n$$\\begin{bmatrix} 10 & 5+j & 4 \\\\ x & 20 & 2 \\\\ 4 & 2 & -10 \\end{bmatrix}$$",
+          "options": {
+            "A": "$5+j$",
+            "B": "$5-j$",
+            "C": "$1-5j$",
+            "D": "$1+5j$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 13,
+          "type": "NUMERIC",
+          "text": "Let $f(z) = \\frac{az+b}{cz+d}$. If $f(z_1) = f(z_2)$ for all $z_1 \\ne z_2$, $a = 2, b = 4$ and $c = 5$, then $d$ should be equal to ______.",
+          "answer": "9.9,10.1",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Analysis"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "The general solution of the differential equation $\\frac{dy}{dx} = \\frac{1+\\cos 2y}{1-\\cos 2x}$ is",
+          "options": {
+            "A": "$\\tan y - \\cot x = c$ ($c$ is a constant)",
+            "B": "$\\tan x - \\cot y = c$ ($c$ is a constant)",
+            "C": "$\\tan y + \\cot x = c$ ($c$ is a constant)",
+            "D": "$\\tan x + \\cot y = c$ ($c$ is a constant)"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "The magnitude and phase of the complex Fourier series coefficients $a_k$ of a periodic signal $x(t)$ are shown in the figure. Choose the correct statement from the four choices given. Notation: $C$ is the set of complex numbers, $R$ is the set of purely real numbers, and $P$ is the set of purely imaginary numbers.",
+          "image": "q15.png",
+          "options": {
+            "A": "$x(t) \\in R$",
+            "B": "$x(t) \\in P$",
+            "C": "$x(t) \\in (C-R)$",
+            "D": "the information given is not sufficient to draw any conclusion about $x(t)$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Fourier Series"
+        },
+        {
+          "number": 16,
+          "type": "NUMERIC",
+          "text": "The voltage ($V_C$) across the capacitor (in Volts) in the network shown is ______.",
+          "image": "q16.png",
+          "answer": "100",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "RLC Circuits"
+        },
+        {
+          "number": 17,
+          "type": "NUMERIC",
+          "text": "In the circuit shown, the average value of the voltage $V_{ab}$ (in Volts) in steady state condition is ______.",
+          "image": "q17.png",
+          "answer": "4.9,5.1",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "AC Circuits"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "The 2-port admittance matrix of the circuit shown is given by",
+          "image": "q18.png",
+          "options": {
+            "A": "$\\begin{bmatrix} 0.3 & 0.2 \\\\ 0.2 & 0.3 \\end{bmatrix}$",
+            "B": "$\\begin{bmatrix} 15 & 5 \\\\ 5 & 15 \\end{bmatrix}$",
+            "C": "$\\begin{bmatrix} 3.33 & 5 \\\\ 5 & 3.33 \\end{bmatrix}$",
+            "D": "$\\begin{bmatrix} 0.3 & 0.4 \\\\ 0.4 & 0.3 \\end{bmatrix}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Two-Port Networks",
+          "note": "No option has the minus signs that the off-diagonal terms of such a network should have; printed so."
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "An n-type silicon sample is uniformly illuminated with light which generates $10^{20}$ electron-hole pairs per $\\text{cm}^3$ per second. The minority carrier lifetime in the sample is 1 $\\mu$s. In the steady state, the hole concentration in the sample is approximately $10^x$, where $x$ is an integer. The value of $x$ is ______.",
+          "answer": "14",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "Carrier Generation and Recombination"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "A piece of silicon is doped uniformly with phosphorous with a doping concentration of $10^{16}/\\text{cm}^3$. The expected value of mobility versus doping concentration for silicon assuming full dopant ionization is shown below. The charge of an electron is $1.6 \\times 10^{-19}\\ \\text{C}$. The conductivity (in $\\text{S cm}^{-1}$) of the silicon sample at 300 K is ______.",
+          "image": "q20.png",
+          "answer": "1.8,2.0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "Carrier Transport"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "If the circuit shown has to function as a clamping circuit, then which one of the following conditions should be satisfied for the sinusoidal signal of period T ?",
+          "image": "q21.png",
+          "options": {
+            "A": "$RC \\ll T$",
+            "B": "$RC = 0.35\\ T$",
+            "C": "$RC \\approx T$",
+            "D": "$RC \\gg T$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog Circuits",
+          "topic": "Diode Circuits"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "In the circuit shown, $V_0 = V_{0A}$ for switch SW in position $A$ and $V_0 = V_{0B}$ for SW in position $B$. Assume that the opamp is ideal. The value of $\\frac{V_{0B}}{V_{0A}}$ is ______.",
+          "image": "q22.png",
+          "answer": "1.5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 23,
+          "type": "NUMERIC",
+          "text": "In the bistable circuit shown, the ideal opamp has saturation levels of ± 5 V. The value of $R_1$ (in k$\\Omega$) that gives a hysteresis width of 500 mV is ______.",
+          "image": "q23.png",
+          "answer": "1",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Schmitt Trigger"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "In the figure shown, the output $Y$ is required to be $Y = A\\,B + \\overline{C}\\,\\overline{D}$. The gates G1 and G2 must be, respectively,",
+          "image": "q24.png",
+          "options": {
+            "A": "NOR, OR",
+            "B": "OR, NAND",
+            "C": "NAND, OR",
+            "D": "AND, NAND"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "Logic Gates"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "In an 8085 microprocessor, which one of the following instructions changes the content of the accumulator?",
+          "options": {
+            "A": "MOV B,M",
+            "B": "PCHL",
+            "C": "RNZ",
+            "D": "SBI BEH"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "Microprocessors"
+        },
+        {
+          "number": 26,
+          "type": "NUMERIC",
+          "text": "A mod-$n$ counter using a synchronous binary up-counter with synchronous clear input is shown in the figure. The value of $n$ is ______.",
+          "image": "q26.png",
+          "answer": "7",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Digital Circuits",
+          "topic": "Counters"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "Let the signal $f(t) = 0$ outside the interval $[T_1, T_2]$, where $T_1$ and $T_2$ are finite. Furthermore, $|f(t)| < \\infty$. The region of convergence (RoC) of the signal’s bilateral Laplace transform $F(s)$ is",
+          "options": {
+            "A": "a parallel strip containing the $j\\Omega$ axis",
+            "B": "a parallel strip not containing the $j\\Omega$ axis",
+            "C": "the entire $s$-plane",
+            "D": "a half plane containing the $j\\Omega$ axis"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 28,
+          "type": "NUMERIC",
+          "text": "Two causal discrete-time signals $x[n]$ and $y[n]$ are related as $y[n] = \\sum_{m=0}^{n} x[m]$. If the $z$-transform of $y[n]$ is $\\frac{2}{z(z-1)^2}$, the value of $x[2]$ is ______.",
+          "answer": "0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Z-Transform"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "By performing cascading and/or summing/differencing operations using transfer function blocks $G_1(s)$ and $G_2(s)$, one CANNOT realize a transfer function of the form",
+          "options": {
+            "A": "$G_1(s)G_2(s)$",
+            "B": "$\\frac{G_1(s)}{G_2(s)}$",
+            "C": "$G_1(s)\\left(\\frac{1}{G_1(s)}+G_2(s)\\right)$",
+            "D": "$G_1(s)\\left(\\frac{1}{G_1(s)}-G_2(s)\\right)$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Block Diagrams"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "For the signal flow graph shown in the figure, the value of $\\frac{C(s)}{R(s)}$ is",
+          "image": "q30.png",
+          "options": {
+            "A": "$\\frac{G_1G_2G_3G_4}{1-G_1G_2H_1-G_3G_4H_2-G_2G_3H_3+G_1G_2G_3G_4H_1H_2}$",
+            "B": "$\\frac{G_1G_2G_3G_4}{1+G_1G_2H_1+G_3G_4H_2+G_2G_3H_3+G_1G_2G_3G_4H_1H_2}$",
+            "C": "$\\frac{1}{1+G_1G_2H_1+G_3G_4H_2+G_2G_3H_3+G_1G_2G_3G_4H_1H_2}$",
+            "D": "$\\frac{1}{1-G_1G_2H_1-G_3G_4H_2-G_2G_3H_3+G_1G_2G_3G_4H_1H_2}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Signal Flow Graphs"
+        },
+        {
+          "number": 31,
+          "type": "NUMERIC",
+          "text": "A unity negative feedback system has an open-loop transfer function $G(s) = \\frac{K}{s(s+10)}$. The gain $K$ for the system to have a damping ratio of 0.25 is ______.",
+          "answer": "400",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Second-Order Systems"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "A sinusoidal signal of amplitude $A$ is quantized by a uniform quantizer. Assume that the signal utilizes all the representation levels of the quantizer. If the signal to quantization noise ratio is 31.8 dB, the number of levels in the quantizer is ______.",
+          "answer": "32",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Quantization"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "The signal $\\cos\\left(10\\pi t + \\frac{\\pi}{4}\\right)$ is ideally sampled at a sampling frequency of 15 Hz. The sampled signal is passed through a filter with impulse response $\\left(\\frac{\\sin(\\pi t)}{\\pi t}\\right)\\cos\\left(40\\pi t - \\frac{\\pi}{2}\\right)$. The filter output is",
+          "options": {
+            "A": "$\\frac{15}{2}\\cos\\left(40\\pi t - \\frac{\\pi}{4}\\right)$",
+            "B": "$\\frac{15}{2}\\left(\\frac{\\sin(\\pi t)}{\\pi t}\\right)\\cos\\left(10\\pi t + \\frac{\\pi}{4}\\right)$",
+            "C": "$\\frac{15}{2}\\cos\\left(10\\pi t - \\frac{\\pi}{4}\\right)$",
+            "D": "$\\frac{15}{2}\\left(\\frac{\\sin(\\pi t)}{\\pi t}\\right)\\cos\\left(40\\pi t - \\frac{\\pi}{2}\\right)$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Sampling"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "In a source free region in vacuum, if the electrostatic potential $\\varphi = 2x^2 + y^2 + cz^2$, the value of constant $c$ must be ______.",
+          "answer": "-3.1,-2.9",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Electrostatics"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "The electric field of a uniform plane electromagnetic wave is\n$$\\vec{E} = (\\vec{a}_x + j4\\vec{a}_y)\\exp[j(2\\pi \\times 10^7 t - 0.2z)].$$\nThe polarization of the wave is",
+          "options": {
+            "A": "right handed circular",
+            "B": "right handed elliptical",
+            "C": "left handed circular",
+            "D": "left handed elliptical"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetics",
+          "topic": "Polarization"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the differential equation $\\frac{dx}{dt} = 10 - 0.2x$ with initial condition $x(0) = 1$. The response $x(t)$ for $t > 0$ is",
+          "options": {
+            "A": "$2-e^{-0.2t}$",
+            "B": "$2-e^{0.2t}$",
+            "C": "$50-49e^{-0.2t}$",
+            "D": "$50-49e^{0.2t}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "The value of the integral $\\int_{-\\infty}^{\\infty} 12\\cos(2\\pi t)\\frac{\\sin(4\\pi t)}{4\\pi t}dt$ is ______.",
+          "answer": "3",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Fourier Transform"
+        },
+        {
+          "number": 38,
+          "type": "NUMERIC",
+          "text": "If $C$ denotes the counterclockwise unit circle, the value of the contour integral\n$$\\frac{1}{2\\pi j}\\oint_C Re\\{z\\}dz$$\nis ______.",
+          "answer": "0.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Integration"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "Let the random variable $X$ represent the number of times a fair coin needs to be tossed till two consecutive heads appear for the first time. The expectation of $X$ is ______.",
+          "answer": "1.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Expectation",
+          "note": "The official key says 1.5; the expected number of tosses should be 6."
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "An $LC$ tank circuit consists of an ideal capacitor $C$ connected in parallel with a coil of inductance $L$ having an internal resistance $R$. The resonant frequency of the tank circuit is",
+          "options": {
+            "A": "$\\frac{1}{2\\pi\\sqrt{LC}}$",
+            "B": "$\\frac{1}{2\\pi\\sqrt{LC}}\\sqrt{1-R^2\\frac{C}{L}}$",
+            "C": "$\\frac{1}{2\\pi\\sqrt{LC}}\\sqrt{1-\\frac{L}{R^2C}}$",
+            "D": "$\\frac{1}{2\\pi\\sqrt{LC}}\\left(1-R^2\\frac{C}{L}\\right)$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Resonance"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "In the circuit shown, the Norton equivalent resistance (in $\\Omega$) across terminals a-b is ______.",
+          "image": "q41.png",
+          "answer": "1.30,1.35",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Thevenin and Norton"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "In the circuit shown, the initial voltages across the capacitors $C_1$ and $C_2$ are 1 V and 3 V, respectively. The switch is closed at time $t = 0$. The total energy dissipated (in Joules) in the resistor R until steady state is reached, is ______.",
+          "image": "q42.png",
+          "answer": "1.4,1.6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Transient Analysis"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "A dc voltage of 10 V is applied across an n-type silicon bar having a rectangular cross-section and a length of 1 cm as shown in figure. The donor doping concentration $N_D$ and the mobility of electrons $\\mu_n$ are $10^{16}\\ \\text{cm}^{-3}$ and $1000\\ \\text{cm}^2\\text{V}^{-1}\\text{s}^{-1}$, respectively. The average time (in $\\mu$s) taken by the electrons to move from one end of the bar to other end is ______.",
+          "image": "q43.png",
+          "answer": "95,105",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "Carrier Transport"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "In a MOS capacitor with an oxide layer thickness of 10 nm, the maximum depletion layer thickness is 100 nm. The permittivities of the semiconductor and the oxide layer are $\\varepsilon_s$ and $\\varepsilon_{ox}$ respectively. Assuming $\\varepsilon_s/\\varepsilon_{ox} = 3$, the ratio of the maximum capacitance to the minimum capacitance of this MOS capacitor is ______.",
+          "answer": "4.3,4.4",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "MOS Capacitor"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "The energy band diagram and the electron density profile $n(x)$ in a semiconductor are shown in the figures. Assume that $n(x) = 10^{15}e^{\\left(\\frac{q\\alpha x}{kT}\\right)}\\ \\text{cm}^{-3}$, with $\\alpha = 0.1\\ \\text{V/cm}$ and $x$ expressed in cm. Given $\\frac{kT}{q} = 0.026\\ \\text{V}$, $D_n = 36\\ \\text{cm}^2\\text{s}^{-1}$, and $\\frac{D}{\\mu} = \\frac{kT}{q}$. The electron current density (in $\\text{A/cm}^2$) at $x = 0$ is",
+          "image": "q45.png",
+          "options": {
+            "A": "$-4.4 \\times 10^{-2}$",
+            "B": "$-2.2 \\times 10^{-2}$",
+            "C": "$0$",
+            "D": "$2.2 \\times 10^{-2}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electronic Devices",
+          "topic": "Carrier Transport"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "A function of Boolean variables $X$, $Y$ and $Z$ is expressed in terms of the min-terms as\n$$F(X, Y, Z) = \\Sigma\\,(1, 2, 5, 6, 7)$$\nWhich one of the product of sums given below is equal to the function $F(X, Y, Z)$?",
+          "options": {
+            "A": "$(\\overline{X}+\\overline{Y}+\\overline{Z}) \\cdot (\\overline{X}+Y+Z) \\cdot (X+\\overline{Y}+\\overline{Z})$",
+            "B": "$(X+Y+Z) \\cdot (X+\\overline{Y}+\\overline{Z}) \\cdot (\\overline{X}+Y+Z)$",
+            "C": "$(\\overline{X}+\\overline{Y}+Z) \\cdot (\\overline{X}+Y+\\overline{Z}) \\cdot (X+\\overline{Y}+Z) \\cdot (X+Y+\\overline{Z}) \\cdot (X+Y+Z)$",
+            "D": "$(X+Y+\\overline{Z}) \\cdot (\\overline{X}+Y+Z) \\cdot (\\overline{X}+Y+\\overline{Z}) \\cdot (\\overline{X}+\\overline{Y}+Z) \\cdot (\\overline{X}+\\overline{Y}+\\overline{Z})$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "Boolean Algebra"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "The figure shows a binary counter with synchronous clear input. With the decoding logic shown, the counter works as a",
+          "image": "q47.png",
+          "options": {
+            "A": "mod-2 counter",
+            "B": "mod-4 counter",
+            "C": "mod-5 counter",
+            "D": "mod-6 counter"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "Counters"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "A 1-to-8 demultiplexer with data input $D_{in}$, address inputs $S_0$, $S_1$, $S_2$ (with $S_0$ as the LSB) and $\\overline{Y}_0$ to $\\overline{Y}_7$ as the eight demultiplexed outputs, is to be designed using two 2-to-4 decoders (with enable input $\\overline{E}$ and address inputs $A_0$ and $A_1$) as shown in the figure. $D_{in}$, $S_0$, $S_1$ and $S_2$ are to be connected to P, Q, R and S, but not necessarily in this order. The respective input connections to P, Q, R, and S terminals should be",
+          "image": "q48.png",
+          "options": {
+            "A": "$S_2, D_{in}, S_0, S_1$",
+            "B": "$S_1, D_{in}, S_0, S_2$",
+            "C": "$D_{in}, S_0, S_1, S_2$",
+            "D": "$D_{in}, S_2, S_0, S_1$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Digital Circuits",
+          "topic": "Multiplexers and Decoders"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "The diode in the circuit given below has $V_{ON} = 0.7\\ V$ but is ideal otherwise. The current (in mA) in the 4 k$\\Omega$ resistor is ______.",
+          "image": "q49.png",
+          "answer": "0.59,0.61",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Diode Circuits"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "Assuming that the opamp in the circuit shown below is ideal, the output voltage $V_o$ (in volts) is ______.",
+          "image": "q50.png",
+          "answer": "11,12",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "For the voltage regulator circuit shown, the input voltage ($V_{in}$) is 20 V ± 20% and the regulated output voltage ($V_{out}$) is 10 V. Assume the opamp to be ideal. For a load $R_L$ drawing 200 mA, the maximum power dissipation in $Q_1$ (in Watts) is ______.",
+          "image": "q51.png",
+          "answer": "2.7,2.9",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Voltage Regulators"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "In the ac equivalent circuit shown, the two BJTs are biased in active region and have identical parameters with $\\beta \\gg 1$. The open circuit small signal voltage gain is approximately ______.",
+          "image": "q52.png",
+          "answer": "-1.1,-0.9",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "BJT Amplifiers"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "Input $x(t)$ and output $y(t)$ of an LTI system are related by the differential equation $y''(t) - y'(t) - 6y(t) = x(t)$. If the system is neither causal nor stable, the impulse response $h(t)$ of the system is",
+          "options": {
+            "A": "$\\frac{1}{5}e^{3t}u(-t)+\\frac{1}{5}e^{-2t}u(-t)$",
+            "B": "$-\\frac{1}{5}e^{3t}u(-t)+\\frac{1}{5}e^{-2t}u(-t)$",
+            "C": "$\\frac{1}{5}e^{3t}u(-t)-\\frac{1}{5}e^{-2t}u(t)$",
+            "D": "$-\\frac{1}{5}e^{3t}u(-t)-\\frac{1}{5}e^{-2t}u(t)$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Networks, Signals and Systems",
+          "topic": "LTI Systems"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "Consider two real sequences with time-origin marked by the bold value,\n$$x_1[n] = \\{\\mathbf{1}, 2, 3, 0\\},\\quad x_2[n] = \\{\\mathbf{1}, 3, 2, 1\\}$$\nLet $X_1(k)$ and $X_2(k)$ be 4-point DFTs of $x_1[n]$ and $x_2[n]$, respectively.\nAnother sequence $x_3[n]$ is derived by taking 4-point inverse DFT of $X_3(k) = X_1(k)X_2(k)$.\nThe value of $x_3[2]$ is ______.",
+          "answer": "10.9,11.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Discrete Fourier Transform"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "Let $x(t) = \\alpha\\,s(t) + s(-t)$ with $s(t) = \\beta e^{-4t}u(t)$, where $u(t)$ is unit step function. If the bilateral Laplace transform of $x(t)$ is\n$$X(s) = \\frac{16}{s^2-16}\\quad -4 < \\text{Re}\\{s\\} < 4;$$\nthen the value of $\\beta$ is ______.",
+          "answer": "-2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 56,
+          "type": "SINGLE_CORRECT",
+          "text": "The state variable representation of a system is given as\n$$\\dot{x} = \\begin{bmatrix} 0 & 1 \\\\ 0 & -1 \\end{bmatrix}x;\\quad x(0) = \\begin{bmatrix} 1 \\\\ 0 \\end{bmatrix}$$\n$$y = \\begin{bmatrix} 0 & 1 \\end{bmatrix}x$$\nThe response $y(t)$ is",
+          "options": {
+            "A": "$\\sin(t)$",
+            "B": "$1-e^t$",
+            "C": "$1-\\cos(t)$",
+            "D": "$0$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "State Space"
+        },
+        {
+          "number": 57,
+          "type": "SINGLE_CORRECT",
+          "text": "The output of a standard second-order system for a unit step input is given as $y(t) = 1 - \\frac{2}{\\sqrt{3}}e^{-t}\\cos\\left(\\sqrt{3}t - \\frac{\\pi}{6}\\right)$. The transfer function of the system is",
+          "options": {
+            "A": "$\\frac{2}{(s+2)(s+\\sqrt{3})}$",
+            "B": "$\\frac{1}{s^2+2s+1}$",
+            "C": "$\\frac{3}{s^2+2s+3}$",
+            "D": "$\\frac{4}{s^2+2s+4}$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Second-Order Systems"
+        },
+        {
+          "number": 58,
+          "type": "NUMERIC",
+          "text": "The transfer function of a mass-spring-damper system is given by\n$$G(s) = \\frac{1}{Ms^2+Bs+K}$$\nThe frequency response data for the system are given in the following table.\n$$\\begin{array}{|l|l|l|}\\hline \\begin{array}{l} \\omega \\\\ \\text{in rad/s} \\end{array} & \\begin{array}{l} |G(j\\omega)| \\\\ \\text{in dB} \\end{array} & \\begin{array}{l} \\arg(G(j\\omega)) \\\\ \\text{in deg} \\end{array} \\\\ \\hline 0.01 & -18.5 & -0.2 \\\\ \\hline 0.1 & -18.5 & -1.3 \\\\ \\hline 0.2 & -18.4 & -2.6 \\\\ \\hline 1 & -16 & -16.9 \\\\ \\hline 2 & -11.4 & -89.4 \\\\ \\hline 3 & -21.5 & -151 \\\\ \\hline 5 & -32.8 & -167 \\\\ \\hline 10 & -45.3 & -174.5 \\\\ \\hline \\end{array}$$\nThe unit step response of the system approaches a steady state value of ______.",
+          "answer": "0.10,0.13",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Frequency Response"
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "A zero mean white Gaussian noise having power spectral density $\\frac{N_0}{2}$ is passed through an LTI filter whose impulse response $h(t)$ is shown in the figure. The variance of the filtered noise at $t = 4$ is",
+          "image": "q59.png",
+          "options": {
+            "A": "$\\frac{3}{2}A^2N_0$",
+            "B": "$\\frac{3}{4}A^2N_0$",
+            "C": "$A^2N_0$",
+            "D": "$\\frac{1}{2}A^2N_0$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Communications",
+          "topic": "Noise"
+        },
+        {
+          "number": 60,
+          "type": "SINGLE_CORRECT",
+          "text": "$\\{X_n\\}_{n=-\\infty}^{n=\\infty}$ is an independent and identically distributed (i.i.d.) random process with $X_n$ equally likely to be $+1$ or $-1$. $\\{Y_n\\}_{n=-\\infty}^{n=\\infty}$ is another random process obtained as $Y_n = X_n + 0.5\\ X_{n-1}$. The autocorrelation function of $\\{Y_n\\}_{n=-\\infty}^{n=\\infty}$, denoted by $R_Y[k]$, is",
+          "optionImages": {
+            "A": "q60-a.png",
+            "B": "q60-b.png",
+            "C": "q60-c.png",
+            "D": "q60-d.png"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Communications",
+          "topic": "Random Processes"
+        },
+        {
+          "number": 61,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a binary, digital communication system which uses pulses $g(t)$ and $-g(t)$ for transmitting bits over an AWGN channel. If the receiver uses a matched filter, which one of the following pulses will give the minimum probability of bit error?",
+          "optionImages": {
+            "A": "q61-a.png",
+            "B": "q61-b.png",
+            "C": "q61-c.png",
+            "D": "q61-d.png"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Communications",
+          "topic": "Matched Filter"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $X \\in \\{0,1\\}$ and $Y \\in \\{0,1\\}$ be two independent binary random variables. If $P(X=0) = p$ and $P(Y=0) = q$, then $P(X+Y \\ge 1)$ is equal to",
+          "options": {
+            "A": "$pq+(1-p)(1-q)$",
+            "B": "$pq$",
+            "C": "$p(1-q)$",
+            "D": "$1-pq$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Communications",
+          "topic": "Probability"
+        },
+        {
+          "number": 63,
+          "type": "NUMERIC",
+          "text": "An air-filled rectangular waveguide of internal dimensions $a$ cm $\\times$ $b$ cm $(a > b)$ has a cutoff frequency of 6 GHz for the dominant $TE_{10}$ mode. For the same waveguide, if the cutoff frequency of the $TM_{11}$ mode is 15 GHz, the cutoff frequency of the $TE_{01}$ mode in GHz is ______.",
+          "answer": "13.5,13.8",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Waveguides"
+        },
+        {
+          "number": 64,
+          "type": "NUMERIC",
+          "text": "Two half-wave dipole antennas placed as shown in the figure are excited with sinusoidally varying currents of frequency 3 MHz and phase shift of $\\pi/2$ between them (the element at the origin leads in phase). If the maximum radiated E-field at the point P in the $x$-$y$ plane occurs at an azimuthal angle of 60°, the distance $d$ (in meters) between the antennas is ______.",
+          "image": "q64.png",
+          "answer": "49,51",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Antennas"
+        },
+        {
+          "number": 65,
+          "type": "SINGLE_CORRECT",
+          "text": "The electric field of a plane wave propagating in a lossless non-magnetic medium is given by the following expression\n$$\\begin{array}{l} \\mathbf{E}(z,t) = \\mathbf{a}_x\\,5\\cos(2\\pi \\times 10^9 t + \\beta z) \\\\ \\quad +\\ \\mathbf{a}_y\\,3\\cos\\left(2\\pi \\times 10^9 t + \\beta z - \\frac{\\pi}{2}\\right) \\end{array}$$\nThe type of the polarization is",
+          "options": {
+            "A": "Right Hand Circular.",
+            "B": "Left Hand Elliptical.",
+            "C": "Right Hand Elliptical.",
+            "D": "Linear."
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetics",
+          "topic": "Polarization"
+        }
+      ]
+    }
+  ]
+}

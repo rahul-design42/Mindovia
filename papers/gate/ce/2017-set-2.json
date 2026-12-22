@@ -1,0 +1,941 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ce-2017-set-2",
+  "exam": "GATE",
+  "branch": "CE",
+  "year": 2017,
+  "set": 2,
+  "title": "GATE 2017 Civil Engineering, Set 2",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "CE2-2017.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "Civil Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following simultaneous equations (with $c_1$ and $c_2$ being constants):\n\n$3\\,x_1 + 2\\,x_2 = c_1$\n$4\\,x_1 + x_2 = c_2$\n\nThe characteristic equation for these simultaneous equations is",
+          "options": {
+            "A": "$\\lambda^2 - 4\\,\\lambda - 5 = 0$",
+            "B": "$\\lambda^2 - 4\\,\\lambda + 5 = 0$",
+            "C": "$\\lambda^2 + 4\\,\\lambda - 5 = 0$",
+            "D": "$\\lambda^2 + 4\\,\\lambda + 5 = 0$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Characteristic Equation"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $w = f(x, y)$, where $x$ and $y$ are functions of $t$. Then, according to the chain rule, $\\frac{dw}{dt}$ is equal to",
+          "options": {
+            "A": "$\\frac{dw}{dx}\\frac{dx}{dt} + \\frac{dw}{dy}\\frac{dt}{dt}$",
+            "B": "$\\frac{\\partial w}{\\partial x}\\frac{\\partial x}{\\partial t} + \\frac{\\partial w}{\\partial y}\\frac{\\partial y}{\\partial t}$",
+            "C": "$\\frac{\\partial w}{\\partial x}\\frac{dx}{dt} + \\frac{\\partial w}{\\partial y}\\frac{dy}{dt}$",
+            "D": "$\\frac{dw}{dx}\\frac{\\partial x}{\\partial t} + \\frac{dw}{dy}\\frac{\\partial y}{\\partial t}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Partial Derivatives",
+          "note": "In option (A) the last fraction is printed $\\frac{dt}{dt}$ (not $\\frac{dy}{dt}$)."
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Given that the scope of the construction work is well-defined with all its drawings, specifications, quantities and estimates, which one of the following types of contract would be most preferred?",
+          "options": {
+            "A": "EPC contract",
+            "B": "Percentage rate contract",
+            "C": "Item rate contract",
+            "D": "Lump sum contract"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Construction Materials and Management",
+          "topic": "Types of Contracts"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $G$ be the specific gravity of soil solids, $w$ the water content in the soil sample, $\\gamma_w$ the unit weight of water, and $\\gamma_d$ the dry unit weight of the soil. The equation for the zero air voids line in a compaction test plot is",
+          "options": {
+            "A": "$\\gamma_d = \\frac{G\\gamma_w}{1 + Gw}$",
+            "B": "$\\gamma_d = \\frac{G\\gamma_w}{Gw}$",
+            "C": "$\\gamma_d = \\frac{Gw}{1 + \\gamma_w}$",
+            "D": "$\\gamma_d = \\frac{Gw}{1 - \\gamma_w}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Compaction"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following statements related to the pore pressure parameters, $A$ and $B$:\n\nP. $A$ always lies between 0 and 1.0\nQ. $A$ can be less than 0 or greater than 1.0\nR. $B$ always lies between 0 and 1.0\nS. $B$ can be less than 0 or greater than 1.0\n\nFor these statements, which one of the following options is correct?",
+          "options": {
+            "A": "P and R",
+            "B": "P and S",
+            "C": "Q and R",
+            "D": "Q and S"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Pore Pressure Parameters"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a rigid retaining wall with partially submerged cohesionless backfill with a surcharge. Which one of the following diagrams closely represents the Rankine’s active earth pressure distribution against this wall?",
+          "optionImages": {
+            "A": "q6-a.png",
+            "B": "q6-b.png",
+            "C": "q6-c.png",
+            "D": "q6-d.png"
+          },
+          "answer": null,
+          "cancelled": true,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Earth Pressure",
+          "note": "Official key: \"Mark to all\"."
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "If a centrifugal pump has an impeller speed of $N$ (in rpm), discharge $Q$ (in $\\text{m}^3\\text{/s}$) and the total head $H$ (in m), the expression for the specific speed $N_s$ of the pump is given by",
+          "options": {
+            "A": "$N_s = \\frac{NQ^{0.5}}{H^{0.5}}$",
+            "B": "$N_s = \\frac{NQ^{0.5}}{H}$",
+            "C": "$N_s = \\frac{NQ^{0.5}}{H^{0.75}}$",
+            "D": "$N_s = \\frac{NQ}{H^{0.75}}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Centrifugal Pumps"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "As per Noise Pollution (Regulation and Control) Rules 2000 of India, the day time noise limit for a residential zone, expressed in dB(A) $\\text{L}_{\\text{eq}}$, is",
+          "options": {
+            "A": "55",
+            "B": "65",
+            "C": "75",
+            "D": "85"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Noise Pollution"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Following observations have been made for the elevation and temperature to ascertain the stability of the atmosphere:\n\n$$\\begin{array}{|c|c|}\\hline \\text{Elevation (in m)} & \\text{Temperature (in }^\\circ\\text{C)} \\\\ \\hline 10 & 15.5 \\\\ \\hline 60 & 15.0 \\\\ \\hline 130 & 14.3 \\\\ \\hline \\end{array}$$\n\nThe atmosphere is classified as",
+          "options": {
+            "A": "Stable",
+            "B": "Unstable",
+            "C": "Neutral",
+            "D": "Inverse"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Atmospheric Stability"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "The most important type of species involved in the degradation of organic matter in the case of activated sludge process is",
+          "options": {
+            "A": "autotrophs",
+            "B": "heterotrophs",
+            "C": "prototrophs",
+            "D": "photo-autotrophs"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Activated Sludge Process"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "For a broad gauge railway track on a horizontal curve of radius $R$ (in m), the equilibrium cant $e$ required for a train moving at a speed of $V$ (in km per hour) is",
+          "options": {
+            "A": "$e = 1.676 \\frac{V^2}{R}$",
+            "B": "$e = 1.315 \\frac{V^2}{R}$",
+            "C": "$e = 0.80 \\frac{V^2}{R}$",
+            "D": "$e = 0.60 \\frac{V^2}{R}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Railway Superelevation"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "The safety within a roundabout and the efficiency of a roundabout can be increased, respectively, by",
+          "options": {
+            "A": "increasing the entry radius and increasing the exit radius",
+            "B": "increasing the entry radius and decreasing the exit radius",
+            "C": "decreasing the entry radius and increasing the exit radius",
+            "D": "decreasing the entry radius and decreasing the exit radius"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Roundabouts"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "The method of orientation used, when the plane table occupies a position not yet located on the map, is called as",
+          "options": {
+            "A": "traversing",
+            "B": "radiation",
+            "C": "levelling",
+            "D": "resection"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geomatics Engineering",
+          "topic": "Plane Table Surveying"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the frame shown in the figure:\n\nIf the axial and shear deformations in different members of the frame are assumed to be negligible, the reduction in the degree of kinematical indeterminacy would be equal to",
+          "image": "q14.png",
+          "options": {
+            "A": "5",
+            "B": "6",
+            "C": "7",
+            "D": "8"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Kinematic Indeterminacy"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "Let the characteristic strength be defined as that value, below which not more than 50% of the results are expected to fall. Assuming a standard deviation of 4 MPa, the target mean strength (in MPa) to be considered in the mix design of a M25 concrete would be",
+          "options": {
+            "A": "18.42",
+            "B": "21.00",
+            "C": "25.00",
+            "D": "31.58"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Construction Materials and Management",
+          "topic": "Concrete Mix Design"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "In a material under a state of plane strain, a $10 \\times 10$ mm square centered at a point gets deformed as shown in the figure.\n\nIf the shear strain $\\gamma_{xy}$ at this point is expressed as $0.001k$ (in rad), the value of $k$ is",
+          "image": "q16.png",
+          "options": {
+            "A": "0.50",
+            "B": "0.25",
+            "C": "$-0.25$",
+            "D": "$-0.50$"
+          },
+          "answer": "A",
+          "alsoAccepted": [
+            "D"
+          ],
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Plane Strain",
+          "note": "Official key: \"A or D\"."
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "The plate load test was conducted on a clayey strata by using a plate of 0.3 m $\\times$ 0.3 m dimensions, and the ultimate load per unit area for the plate was found to be 180 kPa. The ultimate bearing capacity (in kPa) of a 2 m wide square footing would be",
+          "options": {
+            "A": "27",
+            "B": "180",
+            "C": "1200",
+            "D": "2000"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Plate Load Test"
+        },
+        {
+          "number": 18,
+          "type": "NUMERIC",
+          "text": "For a construction project, the mean and standard deviation of the completion time are 200 days and 6.1 days, respectively. Assume normal distribution and use the value of standard normal deviate $z = 1.64$ for the 95% confidence level. The maximum time required (in days) for the completion of the project would be ______",
+          "answer": "209,219",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Construction Materials and Management",
+          "topic": "PERT"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "The divergence of the vector field $\\mathbf{V} = x^2\\,\\mathbf{i} + 2\\,y^3\\,\\mathbf{j} + z^4\\,\\mathbf{k}$ at $x = 1,\\ y = 2,\\ z = 3$ is ______",
+          "answer": "133.9,134.1",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "A two-faced fair coin has its faces designated as head (H) and tail (T). This coin is tossed three times in succession to record the following outcomes: H, H, H. If the coin is tossed one more time, the probability (up to one decimal place) of obtaining H again, given the previous realizations of H, H and H, would be ______",
+          "answer": "0.5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "A sheet pile has an embedment depth of 12 m in a homogeneous soil stratum. The coefficient of permeability of soil is $10^{-6}$ m/s. Difference in the water levels between the two sides of the sheet pile is 4 m. The flow net is constructed with five number of flow lines and eleven number of equipotential lines. The quantity of seepage (in $\\text{cm}^3\\text{/s}$ per m, up to one decimal place) under the sheet pile is ______",
+          "answer": "1.6",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Seepage and Flow Nets"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "The VPI (vertical point of intersection) is 100 m away (when measured along the horizontal) from the VPC (vertical point of curvature). If the vertical curve is parabolic, the length of the curve (in meters and measured along the horizontal) is ______",
+          "answer": "199.99,200.01",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Vertical Curves"
+        },
+        {
+          "number": 23,
+          "type": "NUMERIC",
+          "text": "During a storm event in a certain period, the rainfall intensity is 3.5 cm/hour and the $\\Phi$-index is 1.5 cm/hour. The intensity of effective rainfall (in cm/hour, up to one decimal place) for this period is ______",
+          "answer": "1.9,2.1",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Infiltration"
+        },
+        {
+          "number": 24,
+          "type": "NUMERIC",
+          "text": "The infiltration capacity of a soil follows the Horton’s exponential model, $f = c_1 + c_2 e^{-kt}$. During an experiment, the initial infiltration capacity was observed to be 200 mm/h. After a long time, the infiltration capacity was reduced to 25 mm/h. If the infiltration capacity after 1 hour was 90 mm/h, the value of the decay rate constant, $k$ (in $\\text{h}^{-1}$, up to two decimal places) is ______",
+          "answer": "0.98,1.00",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Infiltration"
+        },
+        {
+          "number": 25,
+          "type": "NUMERIC",
+          "text": "While aligning a hill road with a ruling gradient of 6%, a horizontal curve of radius 50 m is encountered. The grade compensation (in percentage, up to two decimal places) to be provided for this case would be ______",
+          "answer": "1.49,1.51",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Grade Compensation"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "The tangent to the curve represented by $y = x \\ln x$ is required to have $45^\\circ$ inclination with the $x$-axis. The coordinates of the tangent point would be",
+          "options": {
+            "A": "$(1,0)$",
+            "B": "$(0,1)$",
+            "C": "$(1,1)$",
+            "D": "$(\\sqrt{2},\\sqrt{2})$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Engineering Mathematics",
+          "topic": "Tangent to a Curve"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following definite integral:\n\n$$I = \\int_{0}^{1} \\frac{(\\sin^{-1} x)^2}{\\sqrt{1 - x^2}}\\, dx$$\n\nThe value of the integral is",
+          "options": {
+            "A": "$\\frac{\\pi^3}{24}$",
+            "B": "$\\frac{\\pi^3}{12}$",
+            "C": "$\\frac{\\pi^3}{48}$",
+            "D": "$\\frac{\\pi^3}{64}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Engineering Mathematics",
+          "topic": "Definite Integrals"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "If $\\mathbf{A} = \\begin{bmatrix} 1 & 5 \\\\ 6 & 2 \\end{bmatrix}$ and $\\mathbf{B} = \\begin{bmatrix} 3 & 7 \\\\ 8 & 4 \\end{bmatrix}$, $\\mathbf{AB}^{\\text{T}}$ is equal to",
+          "options": {
+            "A": "$\\begin{bmatrix} 38 & 28 \\\\ 32 & 56 \\end{bmatrix}$",
+            "B": "$\\begin{bmatrix} 3 & 40 \\\\ 42 & 8 \\end{bmatrix}$",
+            "C": "$\\begin{bmatrix} 43 & 27 \\\\ 34 & 50 \\end{bmatrix}$",
+            "D": "$\\begin{bmatrix} 38 & 32 \\\\ 28 & 56 \\end{bmatrix}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrix Algebra"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following second-order differential equation:\n\n$$y'' - 4y' + 3y = 2t - 3t^2$$\n\nThe particular solution of the differential equation is",
+          "options": {
+            "A": "$-2 - 2t - t^2$",
+            "B": "$-2t - t^2$",
+            "C": "$2t - 3t^2$",
+            "D": "$-2 - 2t - 3t^2$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "Group I gives a list of test methods and test apparatus for evaluating some of the properties of Ordinary Portland Cement (OPC) and concrete. Group II gives the list of these properties.\n\n$$\\begin{array}{ll} \\underline{\\text{Group I}} & \\underline{\\text{Group II}} \\\\ \\text{P. Le Chatelier test} & \\text{1. Soundness of OPC} \\\\ \\text{Q. Vee-Bee test} & \\begin{array}{l}\\text{2. Consistency and}\\\\\\text{setting time of OPC}\\end{array} \\\\ \\begin{array}{l}\\text{R. Blaine air}\\\\\\text{permeability test}\\end{array} & \\begin{array}{l}\\text{3. Consistency or}\\\\\\text{workability of concrete}\\end{array} \\\\ \\text{S. The Vicat apparatus} & \\text{4. Fineness of OPC} \\end{array}$$\n\nThe correct match of the items in Group I with the items in Group II is",
+          "options": {
+            "A": "P-1, Q-3, R-4, S-2",
+            "B": "P-2, Q-3, R-1, S-4",
+            "C": "P-4, Q-2, R-4, S-1",
+            "D": "P-1, Q-4, R-2, S-3"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Construction Materials and Management",
+          "topic": "Tests on Cement and Concrete",
+          "note": "Option (C) is printed with R-4 although it also has P-4."
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "Two prismatic beams having the same flexural rigidity of 1000 $\\text{kN-m}^2$ are shown in the figures.\n\nIf the mid-span deflections of these beams are denoted by $\\delta_1$ and $\\delta_2$ (as indicated in the figures), the correct option is",
+          "image": "q31.png",
+          "options": {
+            "A": "$\\delta_1 = \\delta_2$",
+            "B": "$\\delta_1 < \\delta_2$",
+            "C": "$\\delta_1 > \\delta_2$",
+            "D": "$\\delta_1 >> \\delta_2$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Structural Engineering",
+          "topic": "Beam Deflection"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the three prismatic beams with the clamped supports P, Q, and R as shown in the figures.\n\nGiven that the modulus of elasticity, $E$ is $2.5 \\times 10^4$ MPa; and the moment of inertia, $I$ is $8 \\times 10^8\\ \\text{mm}^4$, the correct comparison of the magnitudes of the shear force $S$ and the bending moment $M$ developed at the supports is",
+          "image": "q32.png",
+          "options": {
+            "A": "$S_P < S_Q < S_R;\\quad M_P = M_Q = M_R$",
+            "B": "$S_P = S_Q > S_R;\\quad M_P = M_Q > M_R$",
+            "C": "$S_P < S_Q > S_R;\\quad M_P = M_Q = M_R$",
+            "D": "$S_P < S_Q < S_R;\\quad M_P < M_Q < M_R$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Structural Engineering",
+          "topic": "Shear Force and Bending Moment"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following statements:\n\nP. Walls of one brick thick are measured in square meters.\nQ. Walls of one brick thick are measured in cubic meters.\nR. No deduction in the brickwork quantity is made for openings in walls up to 0.1 $\\text{m}^2$ area.\nS. For the measurement of excavation from the borrow pit in a fairly uniform ground, deadmen are left at suitable intervals.\n\nFor the above statements, the correct option is",
+          "options": {
+            "A": "P – False; Q – True; R – False; S – True",
+            "B": "P – False; Q – True; R – False; S – False",
+            "C": "P – True; Q – False; R – True; S – False",
+            "D": "P – True; Q – False; R – True; S – True"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Construction Materials and Management",
+          "topic": "Measurement of Works"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "Two identical concrete piles having the plan dimensions 50 cm $\\times$ 50 cm are driven into a homogeneous sandy layer as shown in the figures. Consider the bearing capacity factor $N_q$ for $\\phi = 30^\\circ$ as 24.\n\nIf $\\text{Q}_{\\text{P1}}$ and $\\text{Q}_{\\text{P2}}$ represent the ultimate point bearing resistances of the piles under dry and submerged conditions, respectively, which one of the following statements is correct?",
+          "image": "q34.png",
+          "options": {
+            "A": "$\\text{Q}_{\\text{P1}} > \\text{Q}_{\\text{P2}}$ by about 100%",
+            "B": "$\\text{Q}_{\\text{P1}} < \\text{Q}_{\\text{P2}}$ by about 100%",
+            "C": "$\\text{Q}_{\\text{P1}} > \\text{Q}_{\\text{P2}}$ by about 5%",
+            "D": "$\\text{Q}_{\\text{P1}} < \\text{Q}_{\\text{P2}}$ by about 5%"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Geotechnical Engineering",
+          "topic": "Pile Foundations"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "Following are the statements related to the stress paths in a triaxial testing of soils:\n\nP. If $\\sigma_1 = \\sigma_3$, the stress point lies at the origin of the $p$-$q$ plot.\nQ. If $\\sigma_1 = \\sigma_3$, the stress point lies on the $p$-axis of the $p$-$q$ plot.\nR. If $\\sigma_1 > \\sigma_3$, both the stress points $p$ and $q$ are positive.\n\nFor the above statements, the correct combination is",
+          "options": {
+            "A": "P – False; Q – True; R – True",
+            "B": "P – True; Q – False; R – True",
+            "C": "P – False; Q – True; R – False",
+            "D": "P – True; Q – False; R – False"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Geotechnical Engineering",
+          "topic": "Stress Paths"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "Two cars P and Q are moving in a racing track continuously for two hours. Assume that no other vehicles are using the track during this time. The expressions relating the distance travelled $d$ (in km) and time $t$ (in hour) for both the vehicles are given as\n\nP: $d = 60\\ t$\nQ: $d = 60\\ t^2$\n\nWithin the first one hour, the maximum space headway would be",
+          "options": {
+            "A": "15 km at 30 minutes",
+            "B": "15 km at 15 minutes",
+            "C": "30 km at 30 minutes",
+            "D": "30 km at 15 minutes"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Transportation Engineering",
+          "topic": "Space Headway"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "For the construction of a highway, a cut is to be made as shown in the figure.\n\nThe soil exhibits $c' = 20$ kPa, $\\phi' = 18^\\circ$, and the undrained shear strength = 80 kPa. The unit weight of water is 9.81 $\\text{kN/m}^3$. The unit weights of the soil above and below the ground water table are 18 and 20 $\\text{kN/m}^3$, respectively. If the shear stress at Point $A$ is 50 kPa, the factors of safety against the shear failure at this point, considering the undrained and drained conditions, respectively, would be",
+          "image": "q37.png",
+          "options": {
+            "A": "1.6 and 0.9",
+            "B": "0.9 and 1.6",
+            "C": "0.6 and 1.2",
+            "D": "1.2 and 0.6"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Geotechnical Engineering",
+          "topic": "Slope Stability"
+        },
+        {
+          "number": 38,
+          "type": "NUMERIC",
+          "text": "Two towers, A and B, standing vertically on a horizontal ground, appear in a vertical aerial photograph as shown in the figure.\n\nThe length of the image of the tower A on the photograph is 1.5 cm and of the tower B is 2.0 cm. The distance of the top of the tower A (as shown by the arrowhead) is 4.0 cm and the distance of the top of the tower B is 6.0 cm, as measured from the principal point $p$ of the photograph. If the height of the tower B is 80 m, the height (in meters) of the tower A is ______",
+          "image": "q38.png",
+          "answer": "89,91",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geomatics Engineering",
+          "topic": "Photogrammetry"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "A hollow circular shaft has an outer diameter of 100 mm and inner diameter of 50 mm. If the allowable shear stress is 125 MPa, the maximum torque (in kN-m) that the shaft can resist is ______",
+          "answer": "20,25",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Torsion of Shafts"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "A simply supported rectangular concrete beam of span 8 m has to be prestressed with a force of 1600 kN. The tendon is of parabolic profile having zero eccentricity at the supports. The beam has to carry an external uniformly distributed load of intensity 30 kN/m. Neglecting the self-weight of the beam, the maximum dip (in meters, up to two decimal places) of the tendon at the mid-span to balance the external load should be ______",
+          "answer": "0.14,0.16",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Prestressed Concrete"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "Two plates of 8 mm thickness each are connected by a fillet weld of 6 mm thickness as shown in the figure.\n\nThe permissible stresses in the plate and the weld are 150 MPa and 110 MPa, respectively. Assuming the length of the weld shown in the figure to be the effective length, the permissible load $P$ (in kN) is ______",
+          "image": "q41.png",
+          "answer": "59,61",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Welded Connections"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "Consider the portal frame shown in the figure and assume the modulus of elasticity, $E = 2.5 \\times 10^4$ MPa and the moment of inertia, $I = 8 \\times 10^8\\ \\text{mm}^4$ for all the members of the frame.\n\nThe rotation (in degrees, up to one decimal place) at the rigid joint Q would be ______",
+          "image": "q42.png",
+          "answer": "0.9,1.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Portal Frames"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "A 2 m long, axially loaded mild steel rod of 8 mm diameter exhibits the load-displacement ($P$-$\\delta$) behavior as shown in the figure.\n\nAssume the yield stress of steel as 250 MPa. The complementary strain energy (in N-mm) stored in the bar up to its linear elastic behavior will be ______",
+          "image": "q43.png",
+          "answer": null,
+          "cancelled": true,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Strain Energy",
+          "note": "Official key: \"Mark to all\"."
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "Consider a square-shaped area ABCD on the ground with its centre at M as shown in the figure. Four concentrated vertical loads of $P = 5000$ kN are applied on this area, one at each corner.\n\nThe vertical stress increment (in kPa, up to one decimal place) due to these loads according to the Boussinesq’s equation, at a point 5 m right below M, is ______",
+          "image": "q44.png",
+          "answer": "187.0,192.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Stress Distribution in Soils"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "The figure shows a U-tube having a 5 mm $\\times$ 5 mm square cross-section filled with mercury (specific gravity = 13.6) up to a height of 20 cm in each limb (open to the atmosphere).\n\nIf 5 $\\text{cm}^3$ of water is added to the right limb, the new height (in cm, up to two decimal places) of mercury in the LEFT limb will be ______",
+          "image": "q45.png",
+          "answer": "20.70,20.76",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Manometry"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "A 1 m wide rectangular channel carries a discharge of 2 $\\text{m}^3\\text{/s}$. The specific energy-depth diagram is prepared for the channel. It is observed in this diagram that corresponding to a particular specific energy, the subcritical depth is twice the supercritical depth. The subcritical depth (in meters, up to two decimal places) is equal to ______",
+          "answer": "1.06,1.08",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Specific Energy"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "A catchment is idealized as a 25 km $\\times$ 25 km square. It has five rain gauges, one at each corner and one at the center, as shown in the figure.\n\nDuring a month, the precipitation at these gauges is measured as $G_1 = 300$ mm, $G_2 = 285$ mm, $G_3 = 272$ mm, $G_4 = 290$ mm and $G_5 = 288$ mm. The average precipitation (in mm, up to one decimal place) over the catchment during this month by using the Thiessen polygon method is ______",
+          "image": "q47.png",
+          "answer": "286.9,287.9",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Thiessen Polygon Method"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "The culturable command area of a canal is 10,000 ha. The area grows only two crops—rice in the Kharif season and wheat in the Rabi season. The design discharge of the canal is based on the rice requirements, which has an irrigated area of 2500 ha, base period of 150 days and delta of 130 cm. The maximum permissible irrigated area (in ha) for wheat, with a base period of 120 days and delta of 50 cm, is ______",
+          "answer": "5150,5250",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Irrigation Water Requirement"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "Water is pumped at a steady uniform flow rate of 0.01 $\\text{m}^3\\text{/s}$ through a horizontal smooth circular pipe of 100 mm diameter. Given that the Reynolds number is 800 and $g$ is 9.81 $\\text{m/s}^2$, the head loss (in meters, up to one decimal place) per km length due to friction would be ______",
+          "answer": "65.0,69.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Pipe Flow"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "The composition of a municipal solid waste sample is given below:\n\n$$\\begin{array}{|l|c|c|c|}\\hline \\text{Component} & \\begin{array}{c}\\text{Percent}\\\\\\text{by Mass}\\end{array} & \\begin{array}{c}\\text{Moisture}\\\\\\text{Content}\\\\\\text{(\\%)}\\end{array} & \\begin{array}{c}\\text{Energy Content}\\\\\\text{(kJ/kg, on as-}\\\\\\text{discarded basis)}\\end{array} \\\\ \\hline \\text{Food Waste} & 20 & 70 & 2500 \\\\ \\hline \\text{Paper} & 10 & 4 & 10000 \\\\ \\hline \\text{Cardboard} & 10 & 4 & 8000 \\\\ \\hline \\text{Plastics} & 10 & 1 & 14000 \\\\ \\hline \\text{Garden Trimmings} & 40 & 60 & 3500 \\\\ \\hline \\text{Wood} & 5 & 20 & 14000 \\\\ \\hline \\text{Tin Cans} & 5 & 2 & 100 \\\\ \\hline \\end{array}$$\n\nThe difference between the energy content of the waste sample calculated on dry basis and as-discarded basis (in kJ/kg) would be ______",
+          "answer": "3850,3900",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Energy Content of Solid Waste"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "For a given water sample, the ratio between $\\text{BOD}_{\\text{5-day, }20^\\circ\\text{C}}$ and the ultimate BOD is 0.68. The value of the reaction rate constant $k$ (on base $e$) (in $\\text{day}^{-1}$, up to two decimal places) is ______",
+          "answer": "0.22,0.24",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Biochemical Oxygen Demand"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "A municipal corporation is required to treat 1000 $\\text{m}^3\\text{/day}$ of water. It is found that an overflow rate of 20 m/day will produce a satisfactory removal of the discrete suspended particles at a depth of 3 m. The diameter (in meters, rounded to the nearest integer) of a circular settling tank designed for the removal of these particles would be ______",
+          "answer": "8",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Sedimentation"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "The analysis of a water sample produces the following results:\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Ion} & \\begin{array}{c}\\text{milligram per}\\\\\\text{milli-equivalent}\\\\\\text{for the ion}\\end{array} & \\begin{array}{c}\\text{Concentration}\\\\\\text{(mg/L)}\\end{array} \\\\ \\hline \\text{Ca}^{2+} & 20.0 & 60 \\\\ \\hline \\text{Mg}^{2+} & 12.2 & 36.6 \\\\ \\hline \\text{Na}^{+} & 23.0 & 92 \\\\ \\hline \\text{K}^{+} & 39.1 & 78.2 \\\\ \\hline \\text{Cl}^{-} & 35.5 & 71 \\\\ \\hline \\text{SO}_4^{2-} & 48.0 & 72 \\\\ \\hline \\text{HCO}_3^{-} & 61.0 & 122 \\\\ \\hline \\end{array}$$\n\nThe total hardness (in mg/L as $\\text{CaCO}_3$) of the water sample is ______",
+          "answer": "300",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Hardness of Water"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "The radii of relative stiffness of the rigid pavements P and Q are denoted by $l_P$ and $l_Q$, respectively. The geometric and material properties of the concrete slab and underlying soil are given below:\n\n$$\\begin{array}{|l|l|c|c|}\\hline & \\text{Pavement} & \\text{P} & \\text{Q} \\\\ \\hline \\text{Concrete} & \\text{Length of Slab} & L & L \\\\ \\hline \\text{Concrete} & \\text{Breadth of Slab} & B & B \\\\ \\hline \\text{Concrete} & \\text{Thickness of Slab} & h & 0.5h \\\\ \\hline \\text{Concrete} & \\text{Modulus of Elasticity} & E & E \\\\ \\hline \\text{Concrete} & \\text{Poisson’s Ratio} & \\mu & \\mu \\\\ \\hline \\text{Soil} & \\begin{array}{l}\\text{Subgrade Reaction}\\\\\\text{Modulus}\\end{array} & K & 2K \\\\ \\hline \\end{array}$$\n\nThe ratio (up to one decimal place) of $l_P/l_Q$ is ______",
+          "answer": "1.9,2.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Rigid Pavements",
+          "note": "The table is turned: in the paper P and Q are the rows and the properties are the columns, with \"Concrete\" printed once over its five columns and \"Soil\" over the last one. All entries are as printed."
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "An observer standing on the deck of a ship just sees the top of a lighthouse. The top of the lighthouse is 40 m above the sea level and the height of the observer’s eye is 5 m above the sea level. The distance (in km, up to one decimal place) of the observer from the lighthouse is ______",
+          "answer": "32.5,33.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geomatics Engineering",
+          "topic": "Curvature and Refraction"
+        }
+      ]
+    },
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 56,
+          "type": "SINGLE_CORRECT",
+          "text": "The event would have been successful if you ______ able to come.",
+          "options": {
+            "A": "are",
+            "B": "had been",
+            "C": "have been",
+            "D": "would have been"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Grammar"
+        },
+        {
+          "number": 57,
+          "type": "SINGLE_CORRECT",
+          "text": "There was no doubt that their work was $\\underline{\\text{thorough}}$.\n\nWhich of the words below is closest in meaning to the underlined word above?",
+          "options": {
+            "A": "pretty",
+            "B": "complete",
+            "C": "sloppy",
+            "D": "haphazard"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 58,
+          "type": "SINGLE_CORRECT",
+          "text": "Four cards lie on a table. Each card has a number printed on one side and a colour on the other. The faces visible on the cards are 2, 3, red, and blue.\n\nProposition: If a card has an even value on one side, then its opposite face is red.\n\nThe cards which MUST be turned over to verify the above proposition are",
+          "options": {
+            "A": "2, red",
+            "B": "2, 3, red",
+            "C": "2, blue",
+            "D": "2, red, blue"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Logical Reasoning"
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "What is the value of $x$ when $81 \\times \\left(\\frac{16}{25}\\right)^{x+2} \\div \\left(\\frac{3}{5}\\right)^{2x+4} = 144$ ?",
+          "options": {
+            "A": "1",
+            "B": "$-1$",
+            "C": "$-2$",
+            "D": "Cannot be determined"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Exponents"
+        },
+        {
+          "number": 60,
+          "type": "SINGLE_CORRECT",
+          "text": "Two dice are thrown simultaneously. The probability that the product of the numbers appearing on the top faces of the dice is a perfect square is",
+          "options": {
+            "A": "1/9",
+            "B": "2/9",
+            "C": "1/3",
+            "D": "4/9"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        },
+        {
+          "number": 61,
+          "type": "SINGLE_CORRECT",
+          "text": "Bhaichung was observing the pattern of people entering and leaving a car service centre. There was a single window where customers were being served. He saw that people inevitably came out of the centre in the order that they went in. However, the time they spent inside seemed to vary a lot: some people came out in a matter of minutes while for others it took much longer.\n\nFrom this, what can one conclude?",
+          "options": {
+            "A": "The centre operates on a first-come-first-served basis, but with variable service times, depending on specific customer needs.",
+            "B": "Customers were served in an arbitrary order, since they took varying amounts of time for service completion in the centre.",
+            "C": "Since some people came out within a few minutes of entering the centre, the system is likely to operate on a last-come-first-served basis.",
+            "D": "Entering the centre early ensured that one would have shorter service times and most people attempted to do this."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "A map shows the elevations of Darjeeling, Gangtok, Kalimpong, Pelling, and Siliguri. Kalimpong is at a lower elevation than Gangtok. Pelling is at a lower elevation than Gangtok. Pelling is at a higher elevation than Siliguri. Darjeeling is at a higher elevation than Gangtok.\n\nWhich of the following statements can be inferred from the paragraph above?\n\ni. Pelling is at a higher elevation than Kalimpong\nii. Kalimpong is at a lower elevation than Darjeeling\niii. Kalimpong is at a higher elevation than Siliguri\niv. Siliguri is at a lower elevation than Gangtok",
+          "options": {
+            "A": "Only ii",
+            "B": "Only ii and iii",
+            "C": "Only ii and iv",
+            "D": "Only iii and iv"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Logical Deduction"
+        },
+        {
+          "number": 63,
+          "type": "SINGLE_CORRECT",
+          "text": "P, Q, R, S, T and U are seated around a circular table. R is seated two places to the right of Q. P is seated three places to the left of R. S is seated opposite U. If P and U now switch seats, which of the following must necessarily be true?",
+          "options": {
+            "A": "P is immediately to the right of R",
+            "B": "T is immediately to the left of P",
+            "C": "T is immediately to the left of P or P is immediately to the right of Q",
+            "D": "U is immediately to the right of R or P is immediately to the left of T"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Seating Arrangement"
+        },
+        {
+          "number": 64,
+          "type": "SINGLE_CORRECT",
+          "text": "Budhan covers a distance of 19 km in 2 hours by cycling one fourth of the time and walking the rest. The next day he cycles (at the same speed as before) for half the time and walks the rest (at the same speed as before) and covers 26 km in 2 hours. The speed in km/h at which Budhan walks is",
+          "options": {
+            "A": "1",
+            "B": "4",
+            "C": "5",
+            "D": "6"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Time, Speed and Distance"
+        },
+        {
+          "number": 65,
+          "type": "SINGLE_CORRECT",
+          "text": "The points in the graph below represent the halts of a lift for durations of 1 minute, over a period of 1 hour.\n\nWhich of the following statements are correct?\n\ni. The elevator never moves directly from any non-ground floor to another non-ground floor over the one hour period\nii. The elevator stays on the fourth floor for the longest duration over the one hour period",
+          "image": "ga-q65.png",
+          "options": {
+            "A": "Only i",
+            "B": "Only ii",
+            "C": "Both i and ii",
+            "D": "Neither i nor ii"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Data Interpretation",
+          "note": "Option (A) is printed with a stray bracket: \"(A) ) Only i\"."
+        }
+      ]
+    }
+  ]
+}

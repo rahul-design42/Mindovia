@@ -1,0 +1,914 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ec-2017-set-2",
+  "exam": "GATE",
+  "branch": "EC",
+  "year": 2017,
+  "set": 2,
+  "title": "GATE 2017 Electronics and Communication Engineering, Set 2",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "EC2-2017.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "Electronics and Communication Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "NUMERIC",
+          "text": "The rank of the matrix\n\n$$\\begin{bmatrix} 1 & -1 & 0 & 0 & 0 \\\\ 0 & 0 & 1 & -1 & 0 \\\\ 0 & 1 & -1 & 0 & 0 \\\\ -1 & 0 & 0 & 0 & 1 \\\\ 0 & 0 & 0 & 1 & -1 \\end{bmatrix}$$\n\nis ______.",
+          "answer": "4",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Rank of a Matrix"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The general solution of the differential equation\n\n$$\\frac{d^2y}{dx^2} + 2\\frac{dy}{dx} - 5y = 0$$\n\nin terms of arbitrary constants $K_1$ and $K_2$ is",
+          "options": {
+            "A": "$K_1 e^{(-1+\\sqrt{6})x} + K_2 e^{(-1-\\sqrt{6})x}$",
+            "B": "$K_1 e^{(-1+\\sqrt{8})x} + K_2 e^{(-1-\\sqrt{8})x}$",
+            "C": "$K_1 e^{(-2+\\sqrt{6})x} + K_2 e^{(-2-\\sqrt{6})x}$",
+            "D": "$K_1 e^{(-2+\\sqrt{8})x} + K_2 e^{(-2-\\sqrt{8})x}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 3,
+          "type": "NUMERIC",
+          "text": "The smaller angle (in degrees) between the planes $x + y + z = 1$ and $2x - y + 2z = 0$ is ______.",
+          "answer": "54.0,55.0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Geometry"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "The residues of a function\n\n$$f(z) = \\frac{1}{(z-4)(z+1)^3}$$\n\nare",
+          "options": {
+            "A": "$\\frac{-1}{27}$ and $\\frac{-1}{125}$",
+            "B": "$\\frac{1}{125}$ and $\\frac{-1}{125}$",
+            "C": "$\\frac{-1}{27}$ and $\\frac{1}{5}$",
+            "D": "$\\frac{1}{125}$ and $\\frac{-1}{5}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Residues"
+        },
+        {
+          "number": 5,
+          "type": "NUMERIC",
+          "text": "In the circuit shown, V is a sinusoidal voltage source. The current I is in phase with voltage V. The ratio\n\n$$\\frac{\\text{amplitude of voltage across the capacitor}}{\\text{amplitude of voltage across the resistor}}$$\n\nis ______.",
+          "image": "q5.png",
+          "answer": "0.19,0.21",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Resonance"
+        },
+        {
+          "number": 6,
+          "type": "NUMERIC",
+          "text": "A connection is made consisting of resistance A in series with a parallel combination of resistances B and C. Three resistors of value 10 Ω, 5 Ω, 2 Ω are provided. Consider all possible permutations of the given resistors into the positions A, B, C, and identify the configurations with maximum possible overall resistance, and also the ones with minimum possible overall resistance. The ratio of maximum to minimum values of the resistances (up to second decimal place) is ______.",
+          "answer": "2.12,2.16",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Resistive Networks"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "An LTI system with unit sample response $h[n] = 5\\delta[n] - 7\\delta[n-1] + 7\\delta[n-3] - 5\\delta[n-4]$ is a",
+          "options": {
+            "A": "low-pass filter",
+            "B": "high-pass filter",
+            "C": "band-pass filter",
+            "D": "band-stop filter"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Digital Filters"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "The input $x(t)$ and the output $y(t)$ of a continuous-time system are related as\n\n$$y(t) = \\int_{t-T}^{t} x(u)\\,du.$$\n\nThe system is",
+          "options": {
+            "A": "linear and time-variant",
+            "B": "linear and time-invariant",
+            "C": "non-linear and time-variant",
+            "D": "non-linear and time-invariant"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Networks, Signals and Systems",
+          "topic": "System Properties"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "An $n$-channel enhancement mode MOSFET is biased at $V_{\\text{GS}} > V_{\\text{TH}}$ and $V_{\\text{DS}} > (V_{\\text{GS}} - V_{\\text{TH}})$, where $V_{\\text{GS}}$ is the gate-to-source voltage, $V_{\\text{DS}}$ is the drain-to-source voltage and $V_{\\text{TH}}$ is the threshold voltage. Considering channel length modulation effect to be significant, the MOSFET behaves as a",
+          "options": {
+            "A": "voltage source with zero output impedance",
+            "B": "voltage source with non-zero output impedance",
+            "C": "current source with finite output impedance",
+            "D": "current source with infinite output impedance"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electronic Devices",
+          "topic": "MOSFET"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "An $npn$ bipolar junction transistor (BJT) is operating in the active region. If the reverse bias across the base-collector junction is increased, then",
+          "options": {
+            "A": "the effective base width increases and common-emitter current gain increases",
+            "B": "the effective base width increases and common-emitter current gain decreases",
+            "C": "the effective base width decreases and common-emitter current gain increases",
+            "D": "the effective base width decreases and common-emitter current gain decreases"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electronic Devices",
+          "topic": "Early Effect"
+        },
+        {
+          "number": 11,
+          "type": "NUMERIC",
+          "text": "Consider an $n$-channel MOSFET having width $W$, length $L$, electron mobility in the channel $\\mu_n$ and oxide capacitance per unit area $C_{\\text{ox}}$. If gate-to-source voltage $V_{\\text{GS}} = 0.7$ V, drain-to-source voltage $V_{\\text{DS}} = 0.1$ V, $(\\mu_n C_{\\text{ox}}) = 100\\ \\mu\\text{A/V}^2$, threshold voltage $V_{\\text{TH}} = 0.3$ V and $(W/L) = 50$, then the transconductance $g_{\\text{m}}$ (in mA/V) is ______",
+          "answer": "0.45,0.55",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "MOSFET"
+        },
+        {
+          "number": 12,
+          "type": "NUMERIC",
+          "text": "The output $V_o$ of the diode circuit shown in the figure is connected to an averaging DC voltmeter. The reading on the DC voltmeter in Volts, neglecting the voltage drop across the diode, is ______.",
+          "image": "q12.png",
+          "answer": "3.15,3.21",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Diode Circuits"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "In the figure, D1 is a real silicon $pn$ junction diode with a drop of 0.7 V under forward bias condition and D2 is a Zener diode with breakdown voltage of $-6.8$ V. The input $V_{\\text{in}}(t)$ is a periodic square wave of period T, whose one period is shown in the figure.\n\nAssuming $10\\tau \\ll \\text{T}$, where $\\tau$ is the time constant of the circuit, the maximum and minimum values of the output waveform are respectively,",
+          "image": "q13.png",
+          "options": {
+            "A": "7.5 V and −20.5 V",
+            "B": "6.1 V and −21.9 V",
+            "C": "7.5 V and −21.2 V",
+            "D": "6.1 V and −22.6 V"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog Circuits",
+          "topic": "Diode Circuits"
+        },
+        {
+          "number": 14,
+          "type": "NUMERIC",
+          "text": "Consider the circuit shown in the figure. Assume base-to-emitter voltage $V_{\\text{BE}} = 0.8$ V and common-base current gain ($\\alpha$) of the transistor is unity.\n\nThe value of the collector-to-emitter voltage $V_{\\text{CE}}$ (in volt) is ______",
+          "image": "q14.png",
+          "answer": "5.5,6.5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "BJT Biasing"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "For the circuit shown in the figure, $P$ and $Q$ are the inputs and $Y$ is the output.\n\nThe logic implemented by the circuit is",
+          "image": "q15.png",
+          "options": {
+            "A": "XNOR",
+            "B": "XOR",
+            "C": "NOR",
+            "D": "OR"
+          },
+          "answer": null,
+          "cancelled": true,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "CMOS Logic",
+          "note": "Official key: \"Mark to all\"."
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the circuit shown in the figure.\n\nThe Boolean expression $F$ implemented by the circuit is",
+          "image": "q16.png",
+          "options": {
+            "A": "$\\bar{X}\\bar{Y}\\bar{Z} + XY + \\bar{Y}Z$",
+            "B": "$\\bar{X}Y\\bar{Z} + XZ + \\bar{Y}Z$",
+            "C": "$\\bar{X}Y\\bar{Z} + XY + \\bar{Y}Z$",
+            "D": "$\\bar{X}\\bar{Y}\\bar{Z} + XZ + \\bar{Y}Z$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "Multiplexers"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "In a DRAM,",
+          "options": {
+            "A": "periodic refreshing is not required",
+            "B": "information is stored in a capacitor",
+            "C": "information is stored in a latch",
+            "D": "both read and write operations can be performed simultaneously"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Digital Circuits",
+          "topic": "Semiconductor Memories"
+        },
+        {
+          "number": 18,
+          "type": "NUMERIC",
+          "text": "For the system shown in the figure, $Y(s)/X(s) =$ ______",
+          "image": "q18.png",
+          "answer": "0.95,1.05",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Block Diagrams"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "Consider the state space realization\n\n$$\\begin{bmatrix} \\dot{x}_1(t) \\\\ \\dot{x}_2(t) \\end{bmatrix} = \\begin{bmatrix} 0 & 0 \\\\ 0 & -9 \\end{bmatrix} \\begin{bmatrix} x_1(t) \\\\ x_2(t) \\end{bmatrix} + \\begin{bmatrix} 0 \\\\ 45 \\end{bmatrix} u(t),$$\n\nwith the initial condition $\\begin{bmatrix} x_1(0) \\\\ x_2(0) \\end{bmatrix} = \\begin{bmatrix} 0 \\\\ 0 \\end{bmatrix}$, where $u(t)$ denotes the unit step function. The value of $\\lim_{t \\to \\infty} \\left| \\sqrt{x_1^2(t) + x_2^2(t)} \\right|$ is ______.",
+          "answer": "4.99,5.01",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "State Space"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following statements is incorrect?",
+          "options": {
+            "A": "Lead compensator is used to reduce the settling time.",
+            "B": "Lag compensator is used to reduce the steady state error.",
+            "C": "Lead compensator may increase the order of a system.",
+            "D": "Lag compensator always stabilizes an unstable system."
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Compensators"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following graphs shows the Shannon capacity (channel capacity) in bits of a memoryless binary symmetric channel with crossover probability $p$?",
+          "optionImages": {
+            "A": "q21-a.png",
+            "B": "q21-b.png",
+            "C": "q21-c.png",
+            "D": "q21-d.png"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Communications",
+          "topic": "Channel Capacity"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "Consider the random process\n\n$$X(t) = U + Vt,$$\n\nwhere $U$ is a zero-mean Gaussian random variable and $V$ is a random variable uniformly distributed between 0 and 2. Assume that $U$ and $V$ are statistically independent. The mean value of the random process at $t = 2$ is ______",
+          "answer": "2.0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Random Processes"
+        },
+        {
+          "number": 23,
+          "type": "NUMERIC",
+          "text": "A sinusoidal message signal is converted to a PCM signal using a uniform quantizer. The required signal-to-quantization noise ratio (SQNR) at the output of the quantizer is 40 dB. The minimum number of bits per sample needed to achieve the desired SQNR is ______",
+          "answer": "7",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "PCM"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "Two conducting spheres S1 and S2 of radii $a$ and $b$ ($b > a$) respectively, are placed far apart and connected by a long, thin conducting wire, as shown in the figure.\n\nFor some charge placed on this structure, the potential and surface electric field on S1 are $V_a$ and $E_a$, and that on S2 are $V_b$ and $E_b$, respectively. Then, which of the following is CORRECT?",
+          "image": "q24.png",
+          "options": {
+            "A": "$V_a = V_b$ and $E_a < E_b$",
+            "B": "$V_a > V_b$ and $E_a > E_b$",
+            "C": "$V_a = V_b$ and $E_a > E_b$",
+            "D": "$V_a > V_b$ and $E_a = E_b$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electromagnetics",
+          "topic": "Electrostatics"
+        },
+        {
+          "number": 25,
+          "type": "NUMERIC",
+          "text": "A two-wire transmission line terminates in a television set. The VSWR measured on the line is 5.8. The percentage of power that is reflected from the television set is ______",
+          "answer": "48.0,51.0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Transmission Lines"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "The values of the integrals\n\n$$\\int_0^1 \\left( \\int_0^1 \\frac{x-y}{(x+y)^3}\\,dy \\right) dx$$\n\nand\n\n$$\\int_0^1 \\left( \\int_0^1 \\frac{x-y}{(x+y)^3}\\,dx \\right) dy$$\n\nare",
+          "options": {
+            "A": "same and equal to 0.5",
+            "B": "same and equal to $-0.5$",
+            "C": "0.5 and $-0.5$, respectively",
+            "D": "$-0.5$ and 0.5, respectively"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Engineering Mathematics",
+          "topic": "Multiple Integrals"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "An integral $I$ over a counterclockwise circle $\\boldsymbol{C}$ is given by\n\n$$I = \\oint_{\\boldsymbol{C}} \\frac{z^2 - 1}{z^2 + 1}\\, e^z\\, dz.$$\n\nIf $\\boldsymbol{C}$ is defined as $|z| = 3$, then the value of $I$ is",
+          "options": {
+            "A": "$-\\pi i \\sin(1)$",
+            "B": "$-2\\pi i \\sin(1)$",
+            "C": "$-3\\pi i \\sin(1)$",
+            "D": "$-4\\pi i \\sin(1)$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Integration"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "If the vector function $\\vec{F} = \\widehat{a_x}(3y - k_1 z) + \\widehat{a_y}(k_2 x - 2z) - \\widehat{a_z}(k_3 y + z)$ is irrotational, then the values of the constants $k_1$, $k_2$ and $k_3$, respectively, are",
+          "options": {
+            "A": "0.3, −2.5, 0.5",
+            "B": "0.0, 3.0, 2.0",
+            "C": "0.3, 0.33, 0.5",
+            "D": "4.0, 3.0, 2.0"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 29,
+          "type": "NUMERIC",
+          "text": "Passengers try repeatedly to get a seat reservation in any train running between two stations until they are successful. If there is 40% chance of getting reservation in any attempt by a passenger, then the average number of attempts that passengers need to make to get a seat reserved is ______",
+          "answer": "2.4,2.6",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 30,
+          "type": "NUMERIC",
+          "text": "The minimum value of the function $f(x) = \\frac{1}{3}x(x^2 - 3)$ in the interval $-100 \\le x \\le 100$ occurs at $x =$ ______.",
+          "answer": "-100.01,-99.99",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 31,
+          "type": "NUMERIC",
+          "text": "The switch in the circuit, shown in the figure, was open for a long time and is closed at $t = 0$.\n\nThe current $i(t)$ (in ampere) at $t = 0.5$ seconds is ______",
+          "image": "q31.png",
+          "answer": "8.0,8.3",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Transient Analysis"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "Consider the circuit shown in the figure.\n\nThe Thevenin equivalent resistance (in Ω) across P-Q is ______",
+          "image": "q32.png",
+          "answer": "-1.01,-0.99",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Network Theorems"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "Consider an LTI system with magnitude response\n\n$$|H(f)| = \\begin{cases} 1 - \\frac{|f|}{20}, & |f| \\le 20 \\\\ 0, & |f| > 20 \\end{cases}$$\n\nand phase response\n\n$$\\arg\\{H(f)\\} = -2f.$$\n\nIf the input to the system is\n\n$$x(t) = 8\\cos\\left(20\\pi t + \\frac{\\pi}{4}\\right) + 16\\sin\\left(40\\pi t + \\frac{\\pi}{8}\\right) + 24\\cos\\left(80\\pi t + \\frac{\\pi}{16}\\right),$$\n\nthen the average power of the output signal $y(t)$ is ______",
+          "answer": "7.95,8.05",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Frequency Response"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "The transfer function of a causal LTI system is $H(s) = 1/s$. If the input to the system is $x(t) = [\\sin(t)/\\pi t]\\,u(t)$, where $u(t)$ is a unit step function, the system output $y(t)$ as $t \\to \\infty$ is ______",
+          "answer": "0.45,0.55",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "Consider the parallel combination of two LTI systems shown in the figure.\n\nThe impulse responses of the systems are\n\n$$h_1(t) = 2\\delta(t+2) - 3\\delta(t+1)$$\n\n$$h_2(t) = \\delta(t-2).$$\n\nIf the input $x(t)$ is a unit step signal, then the energy of $y(t)$ is ______",
+          "image": "q35.png",
+          "answer": "7.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Networks, Signals and Systems",
+          "topic": "LTI Systems"
+        },
+        {
+          "number": 36,
+          "type": "NUMERIC",
+          "text": "A MOS capacitor is fabricated on $p$-type Si (Silicon) where the metal work function is 4.1 eV and electron affinity of Si is 4.0 eV. $E_C - E_F = 0.9$ eV, where $E_C$ and $E_F$ are the conduction band minimum and the Fermi energy levels of Si, respectively. Oxide $\\epsilon_r = 3.9$, $\\epsilon_o = 8.85 \\times 10^{-14}$ F/cm, oxide thickness $t_{ox} = 0.1$ µm and electronic charge $q = 1.6 \\times 10^{-19}$ C. If the measured flat band voltage of this capacitor is $-1$ V, then the magnitude of the fixed charge at the oxide-semiconductor interface, in $\\text{nC/cm}^2$, is ______.",
+          "answer": "6.85,6.95",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "MOS Capacitor"
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "For a particular intensity of incident light on a silicon $pn$ junction solar cell, the photocurrent density ($J_{\\text{L}}$) is 2.5 $\\text{mA/cm}^2$ and the open-circuit voltage ($V_{\\text{oc}}$) is 0.451 V. Consider thermal voltage ($V_{\\text{T}}$) to be 25 mV. If the intensity of the incident light is increased by 20 times, assuming that the temperature remains unchanged, $V_{\\text{oc}}$ (in volts) will be ______",
+          "answer": "0.51,0.62",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electronic Devices",
+          "topic": "Solar Cell"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "Two $n$-channel MOSFETs, T1 and T2, are identical in all respects except that the width of T2 is double that of T1. Both the transistors are biased in the saturation region of operation, but the gate overdrive voltage ($V_{\\text{GS}} - V_{\\text{TH}}$) of T2 is double that of T1, where $V_{\\text{GS}}$ and $V_{\\text{TH}}$ are the gate-to-source voltage and threshold voltage of the transistors, respectively. If the drain current and transconductance of T1 are $I_{\\text{D1}}$ and $g_{\\text{m1}}$ respectively, the corresponding values of these two parameters for T2 are",
+          "options": {
+            "A": "$8I_{\\text{D1}}$ and $2g_{\\text{m1}}$",
+            "B": "$8I_{\\text{D1}}$ and $4g_{\\text{m1}}$",
+            "C": "$4I_{\\text{D1}}$ and $4g_{\\text{m1}}$",
+            "D": "$4I_{\\text{D1}}$ and $2g_{\\text{m1}}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Analog Circuits",
+          "topic": "MOSFET"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "An abrupt $pn$ junction (located at $x = 0$) is uniformly doped on both $p$ and $n$ sides. The width of the depletion region is $W$ and the electric field variation in the $x$-direction is $E(x)$. Which of the following figures represents the electric field profile near the $pn$ junction?",
+          "optionImages": {
+            "A": "q39-a.png",
+            "B": "q39-b.png",
+            "C": "q39-c.png",
+            "D": "q39-d.png"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Electronic Devices",
+          "topic": "PN Junction"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "Assuming that transistors $\\text{M}_1$ and $\\text{M}_2$ are identical and have a threshold voltage of 1 V, the state of transistors $\\text{M}_1$ and $\\text{M}_2$ are respectively",
+          "image": "q40.png",
+          "options": {
+            "A": "Saturation, Saturation",
+            "B": "Linear, Linear",
+            "C": "Linear, Saturation",
+            "D": "Saturation, Linear"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Analog Circuits",
+          "topic": "MOSFET Biasing"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "In the circuit shown, transistors $\\text{Q}_1$ and $\\text{Q}_2$ are biased at a collector current of 2.6 mA. Assuming that transistor current gains are sufficiently large to assume collector current equal to emitter current and thermal voltage of 26 mV, the magnitude of voltage gain $V_o/V_s$ in the mid-band frequency range is ______ (up to second decimal place).",
+          "image": "q41.png",
+          "answer": "49.0,51.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "BJT Amplifiers"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "In the voltage reference circuit shown in the figure, the op-amp is ideal and the transistors $\\text{Q}_1, \\text{Q}_2, \\ldots, \\text{Q}_{32}$ are identical in all respects and have infinitely large values of common-emitter current gain ($\\beta$). The collector current ($I_{\\text{c}}$) of the transistors is related to their base-emitter voltage ($V_{\\text{BE}}$) by the relation $I_{\\text{C}} = I_{\\text{S}} \\exp(V_{\\text{BE}}/V_{\\text{T}})$, where $I_{\\text{S}}$ is the saturation current. Assume that the voltage $V_{\\text{p}}$ shown in the figure is 0.7 V and the thermal voltage $V_{\\text{T}} = 26$ mV.\n\nThe output voltage $V_{\\text{out}}$ (in volts) is ______",
+          "image": "q42.png",
+          "answer": "1.1,1.2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Voltage Reference"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "The state diagram of a finite state machine (FSM) designed to detect an overlapping sequence of three bits is shown in the figure. The FSM has an input ‘In’ and an output ‘Out’. The initial state of the FSM is $\\text{S}_0$.\n\nIf the input sequence is 10101101001101, starting with the left-most bit, then the number of times ‘Out’ will be 1 is ______",
+          "image": "q43.png",
+          "answer": "4",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Digital Circuits",
+          "topic": "Finite State Machines"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "Figure I shows a 4-bit ripple carry adder realized using full adders and Figure II shows the circuit of a full-adder (FA). The propagation delay of the XOR, AND and OR gates in Figure II are 20 ns, 15 ns and 10 ns, respectively. Assume all the inputs to the 4-bit adder are initially reset to 0.\n\nAt $t = 0$, the inputs to the 4-bit adder are changed to $X_3X_2X_1X_0 = 1100$, $Y_3Y_2Y_1Y_0 = 0100$ and $Z_0 = 1$. The output of the ripple carry adder will be stable at $t$ (in ns) = ______",
+          "image": "q44.png",
+          "answer": "50.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Digital Circuits",
+          "topic": "Adders"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "A programmable logic array (PLA) is shown in the figure.\n\nThe Boolean function $F$ implemented is",
+          "image": "q45.png",
+          "options": {
+            "A": "$\\bar{P}\\bar{Q}R + \\bar{P}QR + P\\bar{Q}\\bar{R}$",
+            "B": "$(\\bar{P} + \\bar{Q} + R)(\\bar{P} + Q + R)(P + \\bar{Q} + \\bar{R})$",
+            "C": "$\\bar{P}\\bar{Q}R + \\bar{P}QR + P\\bar{Q}R$",
+            "D": "$(\\bar{P} + \\bar{Q} + R)(\\bar{P} + Q + R)(P + \\bar{Q} + R)$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Digital Circuits",
+          "topic": "Programmable Logic Array"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "A unity feedback control system is characterized by the open-loop transfer function\n\n$$G(s) = \\frac{2(s+1)}{s^3 + ks^2 + 2s + 1}$$\n\nThe value of $k$ for which the system oscillates at 2 rad/s is ______",
+          "answer": "0.74,0.76",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Stability"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "A second-order LTI system is described by the following state equations,\n\n$$\\frac{d}{dt}x_1(t) - x_2(t) = 0$$\n\n$$\\frac{d}{dt}x_2(t) + 2x_1(t) + 3x_2(t) = r(t)$$\n\nwhere $x_1(t)$ and $x_2(t)$ are the two state variables and $r(t)$ denotes the input. The output $c(t) = x_1(t)$. The system is",
+          "options": {
+            "A": "undamped (oscillatory)",
+            "B": "underdamped",
+            "C": "critically damped",
+            "D": "overdamped"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Control Systems",
+          "topic": "State Space"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "A unity feedback control system is characterized by the open-loop transfer function\n\n$$G(s) = \\frac{10K(s+2)}{s^3 + 3s^2 + 10}$$\n\nThe Nyquist path and the corresponding Nyquist plot of $G(s)$ are shown in the figures below.\n\nIf $0 < K < 1$, then the number of poles of the closed-loop transfer function that lie in the right-half of the $s$-plane is",
+          "image": "q48.png",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "2",
+            "D": "3"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Control Systems",
+          "topic": "Nyquist Criterion"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "The signal $x(t) = \\sin(14000\\pi t)$, where $t$ is in seconds, is sampled at a rate of 9000 samples per second. The sampled signal is the input to an ideal lowpass filter with frequency response $H(f)$ as follows:\n\n$$H(f) = \\begin{cases} 1, & |f| \\le 12 \\text{ kHz} \\\\ 0, & |f| > 12 \\text{ kHz}. \\end{cases}$$\n\nWhat is the number of sinusoids in the output and their frequencies in kHz?",
+          "options": {
+            "A": "Number = 1, frequency = 7",
+            "B": "Number = 3, frequencies = 2, 7, 11",
+            "C": "Number = 2, frequencies = 2, 7",
+            "D": "Number = 2, frequencies = 7, 11"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Communications",
+          "topic": "Sampling"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "The unmodulated carrier power in an AM transmitter is 5 kW. This carrier is modulated by a sinusoidal modulating signal. The maximum percentage of modulation is 50%. If it is reduced to 40%, then the maximum unmodulated carrier power (in kW) that can be used without overloading the transmitter is ______",
+          "answer": "5.19,5.23",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Amplitude Modulation"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "A modulating signal given by $x(t) = 5\\sin(4\\pi 10^3 t - 10\\pi \\cos 2\\pi\\, 10^3 t)$ V is fed to a phase modulator with phase deviation constant $k_p = 5$ rad/V. If the carrier frequency is 20 kHz, the instantaneous frequency (in kHz) at $t = 0.5$ ms is ______",
+          "answer": "69.9,70.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Phase Modulation"
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a binary memoryless channel characterized by the transition probability diagram shown in the figure.\n\nThe channel is",
+          "image": "q52.png",
+          "options": {
+            "A": "lossless",
+            "B": "noiseless",
+            "C": "useless",
+            "D": "deterministic"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Communications",
+          "topic": "Channel Models"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "An electron ($q_1$) is moving in free space with velocity $10^5$ m/s towards a stationary electron ($q_2$) far away. The closest distance that this moving electron gets to the stationary electron before the repulsive force diverts its path is ______ $\\times 10^{-8}$ m.\n\n[Given, mass of electron $m = 9.11 \\times 10^{-31}$ kg, charge of electron $e = -1.6 \\times 10^{-19}$ C, and permittivity $\\varepsilon_0 = (1/36\\pi) \\times 10^{-9}$ F/m]",
+          "answer": "4.55,5.55",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Electrostatics"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "Standard air-filled rectangular waveguides of dimensions $a = 2.29$ cm and $b = 1.02$ cm are designed for radar applications. It is desired that these waveguides operate only in the dominant $\\text{TE}_{10}$ mode with the operating frequency at least 25% above the cutoff frequency of the $\\text{TE}_{10}$ mode but not higher than 95% of the next higher cutoff frequency. The range of the allowable operating frequency $f$ is",
+          "options": {
+            "A": "$8.19\\text{ GHz} \\le f \\le 13.1\\text{ GHz}$",
+            "B": "$8.19\\text{ GHz} \\le f \\le 12.45\\text{ GHz}$",
+            "C": "$6.55\\text{ GHz} \\le f \\le 13.1\\text{ GHz}$",
+            "D": "$1.64\\text{ GHz} \\le f \\le 10.24\\text{ GHz}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "Electromagnetics",
+          "topic": "Waveguides"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "The permittivity of water at optical frequencies is $1.75\\varepsilon_0$. It is found that an isotropic light source at a distance $d$ under water forms an illuminated circular area of radius 5 m, as shown in the figure. The critical angle is $\\theta_c$.\n\nThe value of $d$ (in meter) is ______",
+          "image": "q55.png",
+          "answer": "4.2,4.4",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetics",
+          "topic": "Wave Refraction"
+        }
+      ]
+    },
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 56,
+          "type": "SINGLE_CORRECT",
+          "text": "The ninth and the tenth of this month are Monday and Tuesday ______.",
+          "options": {
+            "A": "figuratively",
+            "B": "retrospectively",
+            "C": "respectively",
+            "D": "rightfully"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 57,
+          "type": "SINGLE_CORRECT",
+          "text": "It is ______ to read this year’s textbook ______ the last year’s.",
+          "options": {
+            "A": "easier, than",
+            "B": "most easy, than",
+            "C": "easier, from",
+            "D": "easiest, from"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 58,
+          "type": "SINGLE_CORRECT",
+          "text": "A rule states that in order to drink beer, one must be over 18 years old. In a bar, there are 4 people. P is 16 years old, Q is 25 years old, R is drinking milkshake and S is drinking a beer. What must be checked to ensure that the rule is being followed?",
+          "options": {
+            "A": "Only P’s drink",
+            "B": "Only P’s drink and S’s age",
+            "C": "Only S’s age",
+            "D": "Only P’s drink, Q’s drink and S’s age"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Logical Reasoning"
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "Fatima starts from point P, goes North for 3 km, and then East for 4 km to reach point Q. She then turns to face point P and goes 15 km in that direction. She then goes North for 6 km. How far is she from point P, and in which direction should she go to reach point P?",
+          "options": {
+            "A": "8 km, East",
+            "B": "12 km, North",
+            "C": "6 km, East",
+            "D": "10 km, North"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Direction Sense"
+        },
+        {
+          "number": 60,
+          "type": "SINGLE_CORRECT",
+          "text": "500 students are taking one or more courses out of Chemistry, Physics, and Mathematics. Registration records indicate course enrolment as follows: Chemistry (329), Physics (186), Mathematics (295), Chemistry and Physics (83), Chemistry and Mathematics (217), and Physics and Mathematics (63). How many students are taking all 3 subjects?",
+          "options": {
+            "A": "37",
+            "B": "43",
+            "C": "47",
+            "D": "53"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sets"
+        },
+        {
+          "number": 61,
+          "type": "SINGLE_CORRECT",
+          "text": "“If you are looking for a history of India, or for an account of the rise and fall of the British Raj, or for the reason of the cleaving of the subcontinent into two mutually antagonistic parts and the effects this mutilation will have in the respective sections, and ultimately on Asia, you will not find it in these pages; for though I have spent a lifetime in the country, I lived too near the seat of events, and was too intimately associated with the actors, to get the perspective needed for the impartial recording of these matters.”\n\nWhich of the following statements best reflects the author’s opinion?",
+          "options": {
+            "A": "An intimate association does not allow for the necessary perspective.",
+            "B": "Matters are recorded with an impartial perspective.",
+            "C": "An intimate association offers an impartial perspective.",
+            "D": "Actors are typically associated with the impartial recording of matters."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "Each of P, Q, R, S, W, X, Y and Z has been married at most once. X and Y are married and have two children P and Q. Z is the grandfather of the daughter S of P. Further, Z and W are married and are parents of R. Which one of the following must necessarily be FALSE?",
+          "options": {
+            "A": "X is the mother-in-law of R",
+            "B": "P and R are not married to each other",
+            "C": "P is a son of X and Y",
+            "D": "Q cannot be married to R"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Family Relations"
+        },
+        {
+          "number": 63,
+          "type": "SINGLE_CORRECT",
+          "text": "1200 men and 500 women can build a bridge in 2 weeks. 900 men and 250 women will take 3 weeks to build the same bridge. How many men will be needed to build the bridge in one week?",
+          "options": {
+            "A": "3000",
+            "B": "3300",
+            "C": "3600",
+            "D": "3900"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Work and Time"
+        },
+        {
+          "number": 64,
+          "type": "SINGLE_CORRECT",
+          "text": "The number of 3-digit numbers such that the digit 1 is never to the immediate right of 2 is",
+          "options": {
+            "A": "781",
+            "B": "791",
+            "C": "881",
+            "D": "891"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Counting"
+        },
+        {
+          "number": 65,
+          "type": "SINGLE_CORRECT",
+          "text": "A contour line joins locations having the same height above the mean sea level. The following is a contour plot of a geographical region. Contour lines are shown at 25 m intervals in this plot.\n\nWhich of the following is the steepest path leaving from P?",
+          "image": "ga-q65.png",
+          "options": {
+            "A": "P to Q",
+            "B": "P to R",
+            "C": "P to S",
+            "D": "P to T"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.66,
+          "subject": "General Aptitude",
+          "topic": "Contour Plots"
+        }
+      ]
+    }
+  ]
+}

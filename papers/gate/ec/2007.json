@@ -1,0 +1,1460 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ec-2007",
+  "exam": "GATE",
+  "branch": "EC",
+  "year": 2007,
+  "set": null,
+  "title": "GATE 2007 Electronics and Communication Engineering",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 150,
+  "totalQuestions": 85,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "EC2007.pdf",
+    "answerKey": "missing"
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "text": "The figure shows the high-frequency capacitance-voltage (C-V) characteristics of a Metal/SiO$_2$/silicon (MOS) capacitor having an area of $1\\times 10^{-4}$ cm$^2$. Assume that the permittivities ($\\varepsilon_0\\varepsilon_r$) of silicon and SiO$_2$ are $1\\times 10^{-12}$ F/cm and $3.5\\times 10^{-13}$ F/cm respectively.",
+      "image": "p1.png"
+    },
+    {
+      "id": "p2",
+      "text": "Two 4-ary signal constellations are shown. It is given that $\\phi_1$ and $\\phi_2$ constitute an orthonormal basis for the two constellations. Assume that the four symbols in both the constellations are equiprobable. Let $\\frac{N_0}{2}$ denote the power spectral density of white Gaussian noise.",
+      "image": "p2.png"
+    },
+    {
+      "id": "p3",
+      "text": "Consider the Op-Amp circuit shown in the figure.",
+      "image": "p3.png"
+    },
+    {
+      "id": "p4",
+      "text": "An 8085 assembly language program is given below.\n```\nLine 1: MVI A,B5H\n     2: MVI B,0EH\n     3: XRI 69H\n     4: ADD B\n     5: ANI 9BH\n     6: CPI 9FH\n     7: STA 3010H\n     8: HLT\n```"
+    },
+    {
+      "id": "p5",
+      "text": "Consider a linear system whose state space representation is $\\dot{\\mathbf{x}}(t)=\\mathbf{A}\\mathbf{x}(t)$. If the initial state vector of the system is $\\mathbf{x}(0)=\\begin{bmatrix}1\\\\-2\\end{bmatrix}$, then the system response is $\\mathbf{x}(t)=\\begin{bmatrix}e^{-2t}\\\\-2e^{-2t}\\end{bmatrix}$\n\nIf the initial state vector of the system changes to $\\mathbf{x}(0)=\\begin{bmatrix}1\\\\-1\\end{bmatrix}$, then the system response becomes $\\mathbf{x}(t)=\\begin{bmatrix}e^{-t}\\\\-e^{-t}\\end{bmatrix}$."
+    },
+    {
+      "id": "p6",
+      "text": "An input to a 6-level quantizer has the probability density function $f(x)$ as shown in the figure. Decision boundaries of the quantizer are chosen so as to maximize the entropy of the quantizer output. It is given that 3 consecutive decision boundaries are ‘−1’, ‘0’ and ‘1’.",
+      "image": "p6.png"
+    },
+    {
+      "id": "p7",
+      "text": "In the Digital-to-Analog converter circuit shown in the figure below, $V_R=10$ V and R = 10 kΩ.",
+      "image": "p7.png"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Electronics and Communication Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "If $E$ denotes expectation, the variance of a random variable $X$ is given by",
+          "options": {
+            "A": "$E[X^2]-E^2[X]$",
+            "B": "$E[X^2]+E^2[X]$",
+            "C": "$E[X^2]$",
+            "D": "$E^2[X]$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Engineering Mathematics",
+          "topic": "Random Variables"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The following plot shows a function $y$ which varies linearly with $x$. The value of the integral $I=\\int_1^2 y\\,dx$ is",
+          "image": "q2.png",
+          "options": {
+            "A": "1.0",
+            "B": "2.5",
+            "C": "4.0",
+            "D": "5.0"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Engineering Mathematics",
+          "topic": "Definite Integrals"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "For $|x|\\ll 1$, $\\coth(x)$ can be approximated as",
+          "options": {
+            "A": "$x$",
+            "B": "$x^2$",
+            "C": "$\\frac{1}{x}$",
+            "D": "$\\frac{1}{x^2}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Engineering Mathematics",
+          "topic": "Series Approximation"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "$\\lim\\limits_{\\theta\\to 0}\\frac{\\sin(\\theta/2)}{\\theta}$ is",
+          "options": {
+            "A": "0.5",
+            "B": "1",
+            "C": "2",
+            "D": "not defined"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Engineering Mathematics",
+          "topic": "Limits"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following functions is strictly bounded?",
+          "options": {
+            "A": "$\\frac{1}{x^2}$",
+            "B": "$e^x$",
+            "C": "$x^2$",
+            "D": "$e^{-x^2}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Engineering Mathematics",
+          "topic": "Functions"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "For the function $e^{-x}$, the linear approximation around $x=2$ is",
+          "options": {
+            "A": "$(3-x)e^{-2}$",
+            "B": "$1-x$",
+            "C": "$\\left[3+2\\sqrt{2}-\\left(1+\\sqrt{2}\\right)x\\right]e^{-2}$",
+            "D": "$e^{-2}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Engineering Mathematics",
+          "topic": "Taylor Series"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "An independent voltage source in series with an impedance $\\mathbf{Z}_S=R_S+jX_S$ delivers a maximum average power to a load impedance $\\mathbf{Z}_L$ when",
+          "options": {
+            "A": "$\\mathbf{Z}_L=R_S+jX_S$",
+            "B": "$\\mathbf{Z}_L=R_S$",
+            "C": "$\\mathbf{Z}_L=jX_S$",
+            "D": "$\\mathbf{Z}_L=R_S-jX_S$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Maximum Power Transfer"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "The $RC$ circuit shown in the figure is",
+          "image": "q8.png",
+          "options": {
+            "A": "a low-pass filter",
+            "B": "a high-pass filter",
+            "C": "a band-pass filter",
+            "D": "a band-reject filter"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Filters"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "The electron and hole concentrations in an intrinsic semiconductor are $n_i$ per cm$^3$ at 300 K. Now, if acceptor impurities are introduced with a concentration of $N_A$ per cm$^3$ (where $N_A\\gg n_i$), the electron concentration per cm$^3$ at 300 K will be",
+          "options": {
+            "A": "$n_i$",
+            "B": "$n_i+N_A$",
+            "C": "$N_A-n_i$",
+            "D": "$\\frac{n_i^2}{N_A}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Electronic Devices",
+          "topic": "Carrier Concentration"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "In a $p^+n$ junction diode under reverse bias, the magnitude of electric field is maximum at",
+          "options": {
+            "A": "the edge of the depletion region on the $p$-side",
+            "B": "the edge of the depletion region on the $n$-side",
+            "C": "the $p^+n$ junction",
+            "D": "the centre of the depletion region on the $n$-side"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Electronic Devices",
+          "topic": "P-N Junction"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "The correct full wave rectifier circuit is",
+          "optionImages": {
+            "A": "q11-a.png",
+            "B": "q11-b.png",
+            "C": "q11-c.png",
+            "D": "q11-d.png"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Analog Circuits",
+          "topic": "Rectifiers"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "In a transconductance amplifier, it is desirable to have",
+          "options": {
+            "A": "a large input resistance and a large output resistance",
+            "B": "a large input resistance and a small output resistance",
+            "C": "a small input resistance and a large output resistance",
+            "D": "a small input resistance and a small output resistance"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Analog Circuits",
+          "topic": "Amplifiers"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "X = 01110 and Y = 11001 are two 5-bit binary numbers represented in two’s complement format. The sum of X and Y represented in two’s complement format using 6 bits is",
+          "options": {
+            "A": "100111",
+            "B": "001000",
+            "C": "000111",
+            "D": "101001"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Digital Circuits",
+          "topic": "Number Representation"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "The Boolean function $Y=AB+CD$ is to be realized using only 2-input NAND gates. The minimum number of gates required is",
+          "options": {
+            "A": "2",
+            "B": "3",
+            "C": "4",
+            "D": "5"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Digital Circuits",
+          "topic": "Logic Gates"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "If the closed-loop transfer function of a control system is given as $T(s)=\\frac{s-5}{(s+2)(s+3)}$, then it is",
+          "options": {
+            "A": "an unstable system",
+            "B": "an uncontrollable system",
+            "C": "a minimum phase system",
+            "D": "a non-minimum phase system"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Control Systems",
+          "topic": "Transfer Function"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "If the Laplace transform of a signal $y(t)$ is $Y(s)=\\frac{1}{s(s-1)}$, then its final value is",
+          "options": {
+            "A": "$-1$",
+            "B": "0",
+            "C": "1",
+            "D": "Unbounded"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "If $R(\\tau)$ is the autocorrelation function of a real, wide-sense stationary random process, then which of the following is NOT true?",
+          "options": {
+            "A": "$R(\\tau)=R(-\\tau)$",
+            "B": "$|R(\\tau)|\\le R(0)$",
+            "C": "$R(\\tau)=-R(-\\tau)$",
+            "D": "The mean square value of the process is $R(0)$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Communications",
+          "topic": "Random Processes"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "If $S(f)$ is the power spectral density of a real, wide-sense stationary random process, then which of the following is ALWAYS true?",
+          "options": {
+            "A": "$S(0)\\ge S(f)$",
+            "B": "$S(f)\\ge 0$",
+            "C": "$S(-f)=-S(f)$",
+            "D": "$\\int_{-\\infty}^{\\infty}S(f)\\,df=0$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Communications",
+          "topic": "Random Processes"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "A plane wave of wavelength $\\lambda$ is travelling in a direction making an angle $30^\\circ$ with positive $x$-axis and $90^\\circ$ with positive $y$-axis. The $\\vec{E}$ field of the plane wave can be represented as ($E_0$ is a constant)",
+          "options": {
+            "A": "$\\vec{E}=\\hat{y}\\,E_0\\,e^{j\\left(\\omega t-\\frac{\\sqrt{3}\\pi}{\\lambda}x-\\frac{\\pi}{\\lambda}z\\right)}$",
+            "B": "$\\vec{E}=\\hat{y}\\,E_0\\,e^{j\\left(\\omega t-\\frac{\\pi}{\\lambda}x-\\frac{\\sqrt{3}\\pi}{\\lambda}z\\right)}$",
+            "C": "$\\vec{E}=\\hat{y}\\,E_0\\,e^{j\\left(\\omega t+\\frac{\\sqrt{3}\\pi}{\\lambda}x+\\frac{\\pi}{\\lambda}z\\right)}$",
+            "D": "$\\vec{E}=\\hat{y}\\,E_0\\,e^{j\\left(\\omega t-\\frac{\\pi}{\\lambda}x+\\frac{\\sqrt{3}\\pi}{\\lambda}z\\right)}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Electromagnetics",
+          "topic": "Plane Waves"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "If C is a closed curve enclosing a surface $S$, then the magnetic field intensity $\\vec{H}$, the current density $\\vec{J}$ and the electric flux density $\\vec{D}$ are related by",
+          "options": {
+            "A": "$\\iint\\limits_S\\vec{H}\\cdot d\\vec{s}=\\oint\\limits_C\\left(\\vec{J}+\\frac{\\partial\\vec{D}}{\\partial t}\\right)\\cdot d\\vec{l}$",
+            "B": "$\\int\\limits_C\\vec{H}\\cdot d\\vec{l}=\\oiint\\limits_S\\left(\\vec{J}+\\frac{\\partial\\vec{D}}{\\partial t}\\right)\\cdot d\\vec{s}$",
+            "C": "$\\oiint\\limits_S\\vec{H}\\cdot d\\vec{s}=\\int\\limits_C\\left(\\vec{J}+\\frac{\\partial\\vec{D}}{\\partial t}\\right)\\cdot d\\vec{l}$",
+            "D": "$\\oint\\limits_C\\vec{H}\\cdot d\\vec{l}=\\iint\\limits_S\\left(\\vec{J}+\\frac{\\partial\\vec{D}}{\\partial t}\\right)\\cdot d\\vec{s}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Electromagnetics",
+          "topic": "Maxwell's Equations"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "It is given that $X_1,X_2,\\cdots X_M$ are $M$ non-zero, orthogonal vectors. The dimension of the vector space spanned by the $2M$ vectors $X_1,X_2,\\cdots X_M,-X_1,-X_2,\\cdots -X_M$ is",
+          "options": {
+            "A": "$2M$",
+            "B": "$M+1$",
+            "C": "$M$",
+            "D": "dependent on the choice of $X_1,X_2,\\cdots X_M$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Spaces"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the function $f(x)=x^2-x-2$. The maximum value of $f(x)$ in the closed interval $[-4,4]$ is",
+          "options": {
+            "A": "18",
+            "B": "10",
+            "C": "$-2.25$",
+            "D": "indeterminate"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "An examination consists of two papers, Paper 1 and Paper 2. The probability of failing in Paper 1 is 0.3 and that in Paper 2 is 0.2. Given that a student has failed in Paper 2, the probability of failing in Paper 1 is 0.6. The probability of a student failing in both the papers is",
+          "options": {
+            "A": "0.5",
+            "B": "0.18",
+            "C": "0.12",
+            "D": "0.06"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Conditional Probability"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "The solution of the differential equation $k^2\\frac{d^2y}{dx^2}=y-y_2$ under the boundary conditions (i) $y=y_1$ at $x=0$ and (ii) $y=y_2$ at $x=\\infty$, where $k$, $y_1$ and $y_2$ are constants, is",
+          "options": {
+            "A": "$y=(y_1-y_2)\\exp(-x/k^2)+y_2$",
+            "B": "$y=(y_2-y_1)\\exp(-x/k)+y_1$",
+            "C": "$y=(y_1-y_2)\\sinh(x/k)+y_1$",
+            "D": "$y=(y_1-y_2)\\exp(-x/k)+y_2$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "The equation $x^3-x^2+4x-4=0$ is to be solved using the Newton-Raphson method. If $x=2$ is taken as the initial approximation of the solution, then the next approximation using this method will be",
+          "options": {
+            "A": "$\\frac{2}{3}$",
+            "B": "$\\frac{4}{3}$",
+            "C": "1",
+            "D": "$\\frac{3}{2}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Methods"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "Three functions $f_1(t)$, $f_2(t)$ and $f_3(t)$, which are zero outside the interval $[0,T]$, are shown in the figure. Which of the following statements is correct?",
+          "image": "q26.png",
+          "options": {
+            "A": "$f_1(t)$ and $f_2(t)$ are orthogonal",
+            "B": "$f_1(t)$ and $f_3(t)$ are orthogonal",
+            "C": "$f_2(t)$ and $f_3(t)$ are orthogonal",
+            "D": "$f_1(t)$ and $f_2(t)$ are orthonormal"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Orthogonal Signals"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "If the semi-circular contour $D$ of radius 2 is as shown in the figure, then the value of the integral $\\oint\\limits_D\\frac{1}{(s^2-1)}ds$ is",
+          "image": "q27.png",
+          "options": {
+            "A": "$j\\pi$",
+            "B": "$-j\\pi$",
+            "C": "$-\\pi$",
+            "D": "$\\pi$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Integration"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "Two series resonant filters are as shown in the figure. Let the 3-dB bandwidth of Filter 1 be $B_1$ and that of Filter 2 be $B_2$. The value of $\\frac{B_1}{B_2}$ is",
+          "image": "q28.png",
+          "options": {
+            "A": "4",
+            "B": "1",
+            "C": "$\\frac{1}{2}$",
+            "D": "$\\frac{1}{4}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Resonance"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "For the circuit shown in the figure, the Thevenin voltage and resistance looking into X-Y are",
+          "image": "q29.png",
+          "options": {
+            "A": "4/3 V, 2 Ω",
+            "B": "4 V, 2/3 Ω",
+            "C": "4/3 V, 2/3 Ω",
+            "D": "4 V, 2 Ω"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Network Theorems"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown, $V_C$ is 0 volts at $t=0$ sec. For $t>0$, the capacitor current $i_C(t)$, where $t$ is in seconds, is given by",
+          "image": "q30.png",
+          "options": {
+            "A": "$0.50\\exp(-25t)$ mA",
+            "B": "$0.25\\exp(-25t)$ mA",
+            "C": "$0.50\\exp(-12.5t)$ mA",
+            "D": "$0.25\\exp(-6.25t)$ mA"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Transient Analysis"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "In the AC network shown in the figure, the phasor voltage $\\text{V}_{\\text{AB}}$ (in Volts) is",
+          "image": "q31.png",
+          "options": {
+            "A": "0",
+            "B": "$5\\angle 30^\\circ$",
+            "C": "$12.5\\angle 30^\\circ$",
+            "D": "$17\\angle 30^\\circ$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Networks, Signals and Systems",
+          "topic": "AC Circuits"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "A $p^+n$ junction has a built-in potential of 0.8 V. The depletion layer width at a reverse bias of 1.2 V is 2 μm. For a reverse bias of 7.2 V, the depletion layer width will be",
+          "options": {
+            "A": "4 μm",
+            "B": "4.9 μm",
+            "C": "8 μm",
+            "D": "12 μm"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Electronic Devices",
+          "topic": "P-N Junction"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "Group I lists four types of $p$-$n$ junction diodes. Match each device in Group I with one of the options in Group II to indicate the bias condition of that device in its normal mode of operation.\n$$\\begin{array}{ll}\\text{Group I} & \\text{Group II} \\\\ \\text{P. Zener Diode} & \\text{1. Forward bias} \\\\ \\text{Q. Solar cell} & \\text{2. Reverse bias} \\\\ \\text{R. LASER diode} &  \\\\ \\text{S. Avalanche Photodiode} & \\end{array}$$",
+          "options": {
+            "A": "P-1, Q-2, R-1, S-2",
+            "B": "P-2, Q-1, R-1, S-2",
+            "C": "P-2, Q-2, R-1, S-1",
+            "D": "P-2, Q-1, R-2, S-2"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Electronic Devices",
+          "topic": "Special Diodes"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "The DC current gain ($\\beta$) of a BJT is 50. Assuming that the emitter injection efficiency is 0.995, the base transport factor is",
+          "options": {
+            "A": "0.980",
+            "B": "0.985",
+            "C": "0.990",
+            "D": "0.995"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Electronic Devices",
+          "topic": "BJT"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "Group I lists four different semiconductor devices. Match each device in Group I with its characteristic property in Group II.\n$$\\begin{array}{ll}\\text{Group I} & \\text{Group II} \\\\ \\text{P. BJT} & \\text{1. Population inversion} \\\\ \\text{Q. MOS capacitor} & \\text{2. Pinch-off voltage} \\\\ \\text{R. LASER diode} & \\text{3. Early effect} \\\\ \\text{S. JFET} & \\text{4. Flat-band voltage}\\end{array}$$",
+          "options": {
+            "A": "P-3, Q-1, R-4, S-2",
+            "B": "P-1, Q-4, R-3, S-2",
+            "C": "P-3, Q-4, R-1, S-2",
+            "D": "P-3, Q-2, R-1, S-4"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Electronic Devices",
+          "topic": "Semiconductor Devices"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "For the Op-Amp circuit shown in the figure, $V_o$ is",
+          "image": "q36.png",
+          "options": {
+            "A": "$-2$ V",
+            "B": "$-1$ V",
+            "C": "$-0.5$ V",
+            "D": "0.5 V"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Analog Circuits",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "For the BJT circuit shown, assume that the $\\beta$ of the transistor is very large and $V_{BE}=0.7$ V. The mode of operation of the BJT is",
+          "image": "q37.png",
+          "options": {
+            "A": "cut-off",
+            "B": "saturation",
+            "C": "normal active",
+            "D": "reverse active"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Analog Circuits",
+          "topic": "BJT Biasing"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "In the Op-Amp circuit shown, assume that the diode current follows the equation $I=I_s\\exp(V/V_T)$. For $V_i=2$ V, $V_o=V_{o1}$, and for $V_i=4$ V, $V_o=V_{o2}$. The relationship between $V_{o1}$ and $V_{o2}$ is",
+          "image": "q38.png",
+          "options": {
+            "A": "$V_{o2}=\\sqrt{2}\\,V_{o1}$",
+            "B": "$V_{o2}=e^2\\,V_{o1}$",
+            "C": "$V_{o2}=V_{o1}\\ln 2$",
+            "D": "$V_{o1}-V_{o2}=V_T\\ln 2$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Analog Circuits",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "In the CMOS inverter circuit shown, if the transconductance parameters of the NMOS and PMOS transistors are $k_n=k_p=\\mu_nC_{ox}\\frac{W_n}{L_n}=\\mu_pC_{ox}\\frac{W_p}{L_p}=40\\ \\mu\\text{A}/\\text{V}^2$ and their threshold voltages are $V_{THn}=|V_{THp}|=1$ V, the current $I$ is",
+          "image": "q39.png",
+          "options": {
+            "A": "0 A",
+            "B": "25 μA",
+            "C": "45 μA",
+            "D": "90 μA"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Analog Circuits",
+          "topic": "MOSFET Circuits"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "For the Zener diode shown in the figure, the Zener voltage at knee is 7 V, the knee current is negligible and the Zener dynamic resistance is 10 Ω. If the input voltage ($V_i$) range is from 10 to 16 V, the output voltage ($V_0$) ranges from",
+          "image": "q40.png",
+          "options": {
+            "A": "7.00 to 7.29 V",
+            "B": "7.14 to 7.29 V",
+            "C": "7.14 to 7.43 V",
+            "D": "7.29 to 7.43 V"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Analog Circuits",
+          "topic": "Zener Regulator"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "The Boolean expression $Y=\\overline{A}\\,\\overline{B}\\,\\overline{C}\\,D+\\overline{A}\\,B\\,C\\,\\overline{D}+A\\,\\overline{B}\\,\\overline{C}\\,D+A\\,B\\,\\overline{C}\\,\\overline{D}$ can be minimized to",
+          "options": {
+            "A": "$Y=\\overline{A}\\,\\overline{B}\\,\\overline{C}\\,D+\\overline{A}\\,B\\,\\overline{C}+A\\,\\overline{C}\\,D$",
+            "B": "$Y=\\overline{A}\\,\\overline{B}\\,\\overline{C}\\,D+B\\,C\\,\\overline{D}+A\\,\\overline{B}\\,\\overline{C}\\,D$",
+            "C": "$Y=\\overline{A}\\,B\\,C\\,\\overline{D}+\\overline{B}\\,\\overline{C}\\,D+A\\,\\overline{B}\\,\\overline{C}\\,D$",
+            "D": "$Y=\\overline{A}\\,B\\,C\\,\\overline{D}+\\overline{B}\\,\\overline{C}\\,D+A\\,B\\,\\overline{C}\\,\\overline{D}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Digital Circuits",
+          "topic": "Boolean Minimization"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "The circuit diagram of a standard TTL NOT gate is shown in the figure. When $V_i=2.5$ V, the modes of operation of the transistors will be",
+          "image": "q42.png",
+          "options": {
+            "A": "$Q_1$: reverse active; $Q_2$: normal active; $Q_3$: saturation; $Q_4$: cut-off",
+            "B": "$Q_1$: reverse active; $Q_2$: saturation; $Q_3$: saturation; $Q_4$: cut-off",
+            "C": "$Q_1$: normal active; $Q_2$: cut-off; $Q_3$: cut-off; $Q_4$: saturation",
+            "D": "$Q_1$: saturation; $Q_2$: saturation; $Q_3$: saturation; $Q_4$: normal active"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Digital Circuits",
+          "topic": "Logic Families"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "In the following circuit, $X$ is given by",
+          "image": "q43.png",
+          "options": {
+            "A": "$X=A\\,\\overline{B}\\,\\overline{C}+\\overline{A}\\,B\\,\\overline{C}+\\overline{A}\\,\\overline{B}\\,C+A\\,B\\,C$",
+            "B": "$X=\\overline{A}\\,B\\,C+A\\,\\overline{B}\\,C+A\\,B\\,\\overline{C}+\\overline{A}\\,\\overline{B}\\,\\overline{C}$",
+            "C": "$X=A\\,B+B\\,C+A\\,C$",
+            "D": "$X=\\overline{A}\\,\\overline{B}+\\overline{B}\\,\\overline{C}+\\overline{A}\\,\\overline{C}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Digital Circuits",
+          "topic": "Multiplexers"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "The following binary values were applied to the X and Y inputs of the NAND latch shown in the figure in the sequence indicated below:\nX = 0, Y = 1; X = 0, Y = 0; X = 1, Y = 1.\nThe corresponding stable P, Q outputs will be",
+          "image": "q44.png",
+          "options": {
+            "A": "P = 1, Q = 0; P = 1, Q = 0; P = 1, Q = 0 or P = 0, Q = 1",
+            "B": "P = 1, Q = 0; P = 0, Q = 1 or P = 0, Q = 1; P = 0, Q = 1",
+            "C": "P = 1, Q = 0; P = 1, Q = 1; P = 1, Q = 0 or P = 0, Q = 1",
+            "D": "P = 1, Q = 0; P = 1, Q = 1; P = 1, Q = 1"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Digital Circuits",
+          "topic": "Latches",
+          "note": "Option (B) prints \"P = 0, Q = 1 or P = 0, Q = 1\", the same pair twice."
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "For the circuit shown, the counter state ($Q_1Q_0$) follows the sequence",
+          "image": "q45.png",
+          "options": {
+            "A": "00, 01, 10, 11, 00 ...",
+            "B": "00, 01, 10, 00, 01 ...",
+            "C": "00, 01, 11, 00, 01 ...",
+            "D": "00, 10, 11, 00, 10 ..."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Digital Circuits",
+          "topic": "Counters"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "An 8255 chip is interfaced to an 8085 microprocessor system as an I/O mapped I/O as shown in the figure. The address lines $A_0$ and $A_1$ of the 8085 are used by the 8255 chip to decode internally its three ports and the Control register. The address lines $A_3$ to $A_7$ as well as the $IO/\\overline{M}$ signal are used for address decoding. The range of addresses for which the 8255 chip would get selected is",
+          "image": "q46.png",
+          "options": {
+            "A": "F8H – FBH",
+            "B": "F8H – FCH",
+            "C": "F8H – FFH",
+            "D": "F0H – F7H"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Digital Circuits",
+          "topic": "Microprocessors"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "The 3-dB bandwidth of the low-pass signal $e^{-t}u(t)$, where $u(t)$ is the unit step function, is given by",
+          "options": {
+            "A": "$\\frac{1}{2\\pi}$ Hz",
+            "B": "$\\frac{1}{2\\pi}\\sqrt{\\sqrt{2}-1}$ Hz",
+            "C": "$\\infty$",
+            "D": "1 Hz"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Fourier Transform"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "A Hilbert transformer is a",
+          "options": {
+            "A": "non-linear system",
+            "B": "non-causal system",
+            "C": "time-varying system",
+            "D": "low-pass system"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Hilbert Transform"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "The frequency response of a linear, time-invariant system is given by $H(f)=\\frac{5}{1+j10\\pi f}$. The step response of the system is",
+          "options": {
+            "A": "$5\\left(1-e^{-5t}\\right)u(t)$",
+            "B": "$5\\left(1-e^{-\\frac{t}{5}}\\right)u(t)$",
+            "C": "$\\frac{1}{5}\\left(1-e^{-5t}\\right)u(t)$",
+            "D": "$\\frac{1}{5}\\left(1-e^{-\\frac{t}{5}}\\right)u(t)$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Networks, Signals and Systems",
+          "topic": "LTI Systems"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "A 5-point sequence $x[n]$ is given as\n$x[-3]=1,\\ x[-2]=1,\\ x[-1]=0,\\ x[0]=5,\\ x[1]=1$.\nLet $X(e^{j\\omega})$ denote the discrete-time Fourier transform of $x[n]$. The value of $\\int_{-\\pi}^{\\pi}X(e^{j\\omega})\\,d\\omega$ is",
+          "options": {
+            "A": "5",
+            "B": "$10\\pi$",
+            "C": "$16\\pi$",
+            "D": "$5+j10\\pi$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Discrete-Time Fourier Transform"
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "The $z$-transform $X[z]$ of a sequence $x[n]$ is given by $X[z]=\\frac{0.5}{1-2z^{-1}}$. It is given that the region of convergence of $X[z]$ includes the unit circle. The value of $x[0]$ is",
+          "options": {
+            "A": "$-0.5$",
+            "B": "0",
+            "C": "0.25",
+            "D": "0.5"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Networks, Signals and Systems",
+          "topic": "Z-Transform"
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "A control system with a PD controller is shown in the figure. If the velocity error constant $K_v=1000$ and the damping ratio $\\zeta=0.5$, then the values of $K_P$ and $K_D$ are",
+          "image": "q52.png",
+          "options": {
+            "A": "$K_P=100,\\ K_D=0.09$",
+            "B": "$K_P=100,\\ K_D=0.9$",
+            "C": "$K_P=10,\\ K_D=0.09$",
+            "D": "$K_P=10,\\ K_D=0.9$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Control Systems",
+          "topic": "PD Controller"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "The transfer function of a plant is $T(s)=\\frac{5}{(s+5)(s^2+s+1)}$. The second-order approximation of $T(s)$ using dominant pole concept is",
+          "options": {
+            "A": "$\\frac{1}{(s+5)(s+1)}$",
+            "B": "$\\frac{5}{(s+5)(s+1)}$",
+            "C": "$\\frac{5}{s^2+s+1}$",
+            "D": "$\\frac{1}{s^2+s+1}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Control Systems",
+          "topic": "Dominant Poles"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "The open-loop transfer function of a plant is given as $G(s)=\\frac{1}{s^2-1}$. If the plant is operated in a unity feedback configuration, then the lead compensator that can stabilize this control system is",
+          "options": {
+            "A": "$\\frac{10(s-1)}{s+2}$",
+            "B": "$\\frac{10(s+4)}{s+2}$",
+            "C": "$\\frac{10(s+2)}{s+10}$",
+            "D": "$\\frac{2(s+2)}{s+10}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Control Systems",
+          "topic": "Compensators"
+        },
+        {
+          "number": 55,
+          "type": "SINGLE_CORRECT",
+          "text": "A unity feedback control system has an open-loop transfer function $G(s)=\\frac{K}{s(s^2+7s+12)}$. The gain $K$ for which $s=-1+j1$ will lie on the root locus of this system is",
+          "options": {
+            "A": "4",
+            "B": "5.5",
+            "C": "6.5",
+            "D": "10"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Control Systems",
+          "topic": "Root Locus"
+        },
+        {
+          "number": 56,
+          "type": "SINGLE_CORRECT",
+          "text": "The asymptotic Bode plot of a transfer function is as shown in the figure. The transfer function $G(s)$ corresponding to this Bode plot is",
+          "image": "q56.png",
+          "options": {
+            "A": "$\\frac{1}{(s+1)(s+20)}$",
+            "B": "$\\frac{1}{s(s+1)(s+20)}$",
+            "C": "$\\frac{100}{s(s+1)(s+20)}$",
+            "D": "$\\frac{100}{s(s+1)(1+0.05s)}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Control Systems",
+          "topic": "Bode Plot"
+        },
+        {
+          "number": 57,
+          "type": "SINGLE_CORRECT",
+          "text": "The state space representation of a separately excited DC servo motor dynamics is given as\n$$\\begin{bmatrix}\\frac{d\\omega}{dt}\\\\[4pt]\\frac{di_a}{dt}\\end{bmatrix}=\\begin{bmatrix}-1 & 1\\\\-1 & -10\\end{bmatrix}\\begin{bmatrix}\\omega\\\\i_a\\end{bmatrix}+\\begin{bmatrix}0\\\\10\\end{bmatrix}u$$\nwhere $\\omega$ is the speed of the motor, $i_a$ is the armature current and $u$ is the armature voltage. The transfer function $\\frac{\\omega(s)}{U(s)}$ of the motor is",
+          "options": {
+            "A": "$\\frac{10}{s^2+11s+11}$",
+            "B": "$\\frac{1}{s^2+11s+11}$",
+            "C": "$\\frac{10s+10}{s^2+11s+11}$",
+            "D": "$\\frac{1}{s^2+s+1}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Control Systems",
+          "topic": "State Space"
+        },
+        {
+          "number": 58,
+          "type": "SINGLE_CORRECT",
+          "text": "In delta modulation, the slope overload distortion can be reduced by",
+          "options": {
+            "A": "decreasing the step size",
+            "B": "decreasing the granular noise",
+            "C": "decreasing the sampling rate",
+            "D": "increasing the step size"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Communications",
+          "topic": "Delta Modulation"
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "The raised cosine pulse $p(t)$ is used for zero ISI in digital communications. The expression for $p(t)$ with unity roll-off factor is given by $p(t)=\\frac{\\sin 4\\pi Wt}{4\\pi Wt(1-16W^2t^2)}$.\n\nThe value of $p(t)$ at $t=\\frac{1}{4W}$ is",
+          "options": {
+            "A": "$-0.5$",
+            "B": "0",
+            "C": "0.5",
+            "D": "$\\infty$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Communications",
+          "topic": "Pulse Shaping"
+        },
+        {
+          "number": 60,
+          "type": "SINGLE_CORRECT",
+          "text": "In the following scheme, if the spectrum $M(f)$ of $m(t)$ is as shown, then the spectrum $Y(f)$ of $y(t)$ will be",
+          "image": "q60.png",
+          "optionImages": {
+            "A": "q60-a.png",
+            "B": "q60-b.png",
+            "C": "q60-c.png",
+            "D": "q60-d.png"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Communications",
+          "topic": "SSB Modulation"
+        },
+        {
+          "number": 61,
+          "type": "SINGLE_CORRECT",
+          "text": "During transmission over a certain binary communication channel, bit errors occur independently with probability $p$. The probability of AT MOST one bit in error in a block of $n$ bits is given by",
+          "options": {
+            "A": "$p^n$",
+            "B": "$1-p^n$",
+            "C": "$np(1-p)^{n-1}+(1-p)^n$",
+            "D": "$1-(1-p)^n$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Communications",
+          "topic": "Probability of Error"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "In a GSM system, 8 channels can co-exist in 200 kHz bandwidth using TDMA. A GSM based cellular operator is allocated 5 MHz bandwidth. Assuming a frequency reuse factor of $\\frac{1}{5}$, i.e. a five-cell repeat pattern, the maximum number of simultaneous channels that can exist in one cell is",
+          "options": {
+            "A": "200",
+            "B": "40",
+            "C": "25",
+            "D": "5"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Communications",
+          "topic": "Multiple Access"
+        },
+        {
+          "number": 63,
+          "type": "SINGLE_CORRECT",
+          "text": "In a Direct Sequence CDMA system the chip rate is $1.2288\\times 10^6$ chips per second. If the processing gain is desired to be AT LEAST 100, the data rate",
+          "options": {
+            "A": "must be less than or equal to $12.288\\times 10^3$ bits per sec",
+            "B": "must be greater than $12.288\\times 10^3$ bits per sec",
+            "C": "must be exactly equal to $12.288\\times 10^3$ bits per sec",
+            "D": "can take any value less than $122.88\\times 10^3$ bits per sec"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Communications",
+          "topic": "CDMA"
+        },
+        {
+          "number": 64,
+          "type": "SINGLE_CORRECT",
+          "text": "An air-filled rectangular waveguide has inner dimensions of 3 cm × 2 cm. The wave impedance of the $\\text{TE}_{20}$ mode of propagation in the waveguide at a frequency of 30 GHz is (free space impedance $\\eta_0=377$ Ω)",
+          "options": {
+            "A": "308 Ω",
+            "B": "355 Ω",
+            "C": "400 Ω",
+            "D": "461 Ω"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Electromagnetics",
+          "topic": "Waveguides"
+        },
+        {
+          "number": 65,
+          "type": "SINGLE_CORRECT",
+          "text": "The $\\vec{H}$ field (in A/m) of a plane wave propagating in free space is given by\n$$\\vec{H}=\\hat{x}\\frac{5\\sqrt{3}}{\\eta_0}\\cos(\\omega t-\\beta z)+\\hat{y}\\frac{5}{\\eta_0}\\sin\\left(\\omega t-\\beta z+\\frac{\\pi}{2}\\right).$$\nThe time average power flow density in Watts is",
+          "options": {
+            "A": "$\\frac{\\eta_0}{100}$",
+            "B": "$\\frac{100}{\\eta_0}$",
+            "C": "$50\\eta_0^2$",
+            "D": "$\\frac{50}{\\eta_0}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Electromagnetics",
+          "topic": "Poynting Vector"
+        },
+        {
+          "number": 66,
+          "type": "SINGLE_CORRECT",
+          "text": "The $\\vec{E}$ field in a rectangular waveguide of inner dimensions $a\\times b$ is given by\n$$\\vec{E}=\\frac{\\omega\\mu}{h^2}\\left(\\frac{\\pi}{a}\\right)H_0\\sin\\left(\\frac{2\\pi x}{a}\\right)\\sin(\\omega t-\\beta z)\\,\\hat{y}$$\nwhere $H_0$ is a constant, and $a$ and $b$ are the dimensions along the $x$-axis and the $y$-axis respectively. The mode of propagation in the waveguide is",
+          "options": {
+            "A": "$\\text{TE}_{20}$",
+            "B": "$\\text{TM}_{11}$",
+            "C": "$\\text{TM}_{20}$",
+            "D": "$\\text{TE}_{10}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Electromagnetics",
+          "topic": "Waveguides"
+        },
+        {
+          "number": 67,
+          "type": "SINGLE_CORRECT",
+          "text": "A load of 50 Ω is connected in shunt in a 2-wire transmission line of $Z_0=50$ Ω as shown in the figure. The 2-port scattering parameter matrix (S-matrix) of the shunt element is",
+          "image": "q67.png",
+          "options": {
+            "A": "$\\begin{bmatrix}-\\frac{1}{2} & \\frac{1}{2}\\\\[4pt]\\frac{1}{2} & -\\frac{1}{2}\\end{bmatrix}$",
+            "B": "$\\begin{bmatrix}0 & 1\\\\1 & 0\\end{bmatrix}$",
+            "C": "$\\begin{bmatrix}-\\frac{1}{3} & \\frac{2}{3}\\\\[4pt]\\frac{2}{3} & -\\frac{1}{3}\\end{bmatrix}$",
+            "D": "$\\begin{bmatrix}\\frac{1}{4} & -\\frac{3}{4}\\\\[4pt]-\\frac{3}{4} & \\frac{1}{4}\\end{bmatrix}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Electromagnetics",
+          "topic": "S-Parameters"
+        },
+        {
+          "number": 68,
+          "type": "SINGLE_CORRECT",
+          "text": "The parallel branches of a 2-wire transmission line are terminated in 100 Ω and 200 Ω resistors as shown in the figure. The characteristic impedance of the line is $Z_0=50$ Ω and each section has a length of $\\lambda/4$. The voltage reflection coefficient $\\Gamma$ at the input is",
+          "image": "q68.png",
+          "options": {
+            "A": "$-j\\frac{7}{5}$",
+            "B": "$\\frac{-5}{7}$",
+            "C": "$j\\frac{5}{7}$",
+            "D": "$\\frac{5}{7}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Electromagnetics",
+          "topic": "Transmission Lines"
+        },
+        {
+          "number": 69,
+          "type": "SINGLE_CORRECT",
+          "text": "A $\\frac{\\lambda}{2}$ dipole is kept horizontally at a height of $\\frac{\\lambda_0}{2}$ above a perfectly conducting infinite ground plane. The radiation pattern in the plane of the dipole ($\\vec{E}$ plane) looks approximately as",
+          "optionImages": {
+            "A": "q69-a.png",
+            "B": "q69-b.png",
+            "C": "q69-c.png",
+            "D": "q69-d.png"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Electromagnetics",
+          "topic": "Antennas"
+        },
+        {
+          "number": 70,
+          "type": "SINGLE_CORRECT",
+          "text": "A right circularly polarized (RCP) plane wave is incident at an angle of $60^\\circ$ to the normal, on an air-dielectric interface. If the reflected wave is linearly polarized, the relative dielectric constant $\\varepsilon_{r2}$ is",
+          "image": "q70.png",
+          "options": {
+            "A": "$\\sqrt{2}$",
+            "B": "$\\sqrt{3}$",
+            "C": "2",
+            "D": "3"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Electromagnetics",
+          "topic": "Reflection of Waves"
+        },
+        {
+          "number": 71,
+          "type": "SINGLE_CORRECT",
+          "text": "The gate oxide thickness in the MOS capacitor is",
+          "options": {
+            "A": "50 nm",
+            "B": "143 nm",
+            "C": "350 nm",
+            "D": "1 μm"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Electronic Devices",
+          "topic": "MOS Capacitor",
+          "passage": "p1"
+        },
+        {
+          "number": 72,
+          "type": "SINGLE_CORRECT",
+          "text": "The maximum depletion layer width in silicon is",
+          "options": {
+            "A": "0.143 μm",
+            "B": "0.857 μm",
+            "C": "1 μm",
+            "D": "1.143 μm"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Electronic Devices",
+          "topic": "MOS Capacitor",
+          "passage": "p1"
+        },
+        {
+          "number": 73,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following statements about the C-V characteristics plot:\nS1: The MOS capacitor has an $n$-type substrate.\nS2: If positive charges are introduced in the oxide, the C-V plot will shift to the left.\n\nThen which of the following is true?",
+          "options": {
+            "A": "Both S1 and S2 are true",
+            "B": "S1 is true and S2 is false",
+            "C": "S1 is false and S2 is true",
+            "D": "Both S1 and S2 are false"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Electronic Devices",
+          "topic": "MOS Capacitor",
+          "passage": "p1"
+        },
+        {
+          "number": 74,
+          "type": "SINGLE_CORRECT",
+          "text": "The ratio of the average energy of Constellation 1 to the average energy of Constellation 2 is",
+          "options": {
+            "A": "$4a^2$",
+            "B": "4",
+            "C": "2",
+            "D": "8"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Communications",
+          "topic": "Signal Constellations",
+          "passage": "p2"
+        },
+        {
+          "number": 75,
+          "type": "SINGLE_CORRECT",
+          "text": "If these constellations are used for digital communications over an AWGN channel, then which of the following statements is true?",
+          "options": {
+            "A": "Probability of symbol error for Constellation 1 is lower",
+            "B": "Probability of symbol error for Constellation 1 is higher",
+            "C": "Probability of symbol error is equal for both the constellations",
+            "D": "The value of $N_0$ will determine which of the two constellations has a lower probability of symbol error"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Communications",
+          "topic": "Signal Constellations",
+          "passage": "p2"
+        },
+        {
+          "number": 76,
+          "type": "SINGLE_CORRECT",
+          "text": "The transfer function $V_o(s)/V_i(s)$ is",
+          "options": {
+            "A": "$\\frac{1-sRC}{1+sRC}$",
+            "B": "$\\frac{1+sRC}{1-sRC}$",
+            "C": "$\\frac{1}{1-sRC}$",
+            "D": "$\\frac{1}{1+sRC}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Analog Circuits",
+          "topic": "Operational Amplifiers",
+          "passage": "p3"
+        },
+        {
+          "number": 77,
+          "type": "SINGLE_CORRECT",
+          "text": "If $V_i=V_1\\sin(\\omega t)$ and $V_o=V_2\\sin(\\omega t+\\phi)$, then the minimum and maximum values of $\\phi$ (in radians) are respectively",
+          "options": {
+            "A": "$-\\pi/2$ and $\\pi/2$",
+            "B": "0 and $\\pi/2$",
+            "C": "$-\\pi$ and 0",
+            "D": "$-\\pi/2$ and 0"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "Operational Amplifiers",
+          "passage": "p3"
+        },
+        {
+          "number": 78,
+          "type": "SINGLE_CORRECT",
+          "text": "The contents of the accumulator just after execution of the ADD instruction in line 4 will be",
+          "options": {
+            "A": "C3H",
+            "B": "EAH",
+            "C": "DCH",
+            "D": "69H"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Digital Circuits",
+          "topic": "Microprocessors",
+          "passage": "p4"
+        },
+        {
+          "number": 79,
+          "type": "SINGLE_CORRECT",
+          "text": "After execution of line 7 of the program, the status of the CY and Z flags will be",
+          "options": {
+            "A": "CY = 0, Z = 0",
+            "B": "CY = 0, Z = 1",
+            "C": "CY = 1, Z = 0",
+            "D": "CY = 1, Z = 1"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Digital Circuits",
+          "topic": "Microprocessors",
+          "passage": "p4"
+        },
+        {
+          "number": 80,
+          "type": "SINGLE_CORRECT",
+          "text": "The eigenvalue and eigenvector pairs ($\\lambda_i,v_i$) for the system are",
+          "options": {
+            "A": "$\\left(-1,\\begin{bmatrix}1\\\\-1\\end{bmatrix}\\right)$ and $\\left(-2,\\begin{bmatrix}1\\\\-2\\end{bmatrix}\\right)$",
+            "B": "$\\left(-2,\\begin{bmatrix}1\\\\-1\\end{bmatrix}\\right)$ and $\\left(-1,\\begin{bmatrix}1\\\\-2\\end{bmatrix}\\right)$",
+            "C": "$\\left(-1,\\begin{bmatrix}1\\\\-1\\end{bmatrix}\\right)$ and $\\left(2,\\begin{bmatrix}1\\\\-2\\end{bmatrix}\\right)$",
+            "D": "$\\left(-2,\\begin{bmatrix}1\\\\-1\\end{bmatrix}\\right)$ and $\\left(1,\\begin{bmatrix}1\\\\-2\\end{bmatrix}\\right)$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Control Systems",
+          "topic": "State Space",
+          "passage": "p5"
+        },
+        {
+          "number": 81,
+          "type": "SINGLE_CORRECT",
+          "text": "The system matrix $\\mathbf{A}$ is",
+          "options": {
+            "A": "$\\begin{bmatrix}0 & 1\\\\-1 & 1\\end{bmatrix}$",
+            "B": "$\\begin{bmatrix}1 & 1\\\\-1 & -2\\end{bmatrix}$",
+            "C": "$\\begin{bmatrix}2 & 1\\\\-1 & -1\\end{bmatrix}$",
+            "D": "$\\begin{bmatrix}0 & 1\\\\-2 & -3\\end{bmatrix}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "State Space",
+          "passage": "p5"
+        },
+        {
+          "number": 82,
+          "type": "SINGLE_CORRECT",
+          "text": "The values of $a$ and $b$ are",
+          "options": {
+            "A": "$a=1/6$ and $b=1/12$",
+            "B": "$a=1/5$ and $b=3/40$",
+            "C": "$a=1/4$ and $b=1/16$",
+            "D": "$a=1/3$ and $b=1/24$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Communications",
+          "topic": "Quantization",
+          "passage": "p6"
+        },
+        {
+          "number": 83,
+          "type": "SINGLE_CORRECT",
+          "text": "Assuming that the reconstruction levels of the quantizer are the mid-points of the decision boundaries, the ratio of signal power to quantization noise power is",
+          "options": {
+            "A": "$\\frac{152}{9}$",
+            "B": "$\\frac{64}{3}$",
+            "C": "$\\frac{76}{3}$",
+            "D": "28"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Communications",
+          "topic": "Quantization",
+          "passage": "p6"
+        },
+        {
+          "number": 84,
+          "type": "SINGLE_CORRECT",
+          "text": "The current $i$ is",
+          "options": {
+            "A": "31.25 μA",
+            "B": "62.5 μA",
+            "C": "125 μA",
+            "D": "250 μA"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Analog Circuits",
+          "topic": "D/A Converters",
+          "passage": "p7"
+        },
+        {
+          "number": 85,
+          "type": "SINGLE_CORRECT",
+          "text": "The voltage $V_o$ is",
+          "options": {
+            "A": "$-0.781$ V",
+            "B": "$-1.562$ V",
+            "C": "$-3.125$ V",
+            "D": "$-6.250$ V"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog Circuits",
+          "topic": "D/A Converters",
+          "passage": "p7"
+        }
+      ]
+    }
+  ]
+}

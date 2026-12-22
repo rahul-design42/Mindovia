@@ -1,0 +1,1029 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-me-2009",
+  "exam": "GATE",
+  "branch": "ME",
+  "year": 2009,
+  "set": null,
+  "title": "GATE 2009 Mechanical Engineering",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 60,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "ME2009.pdf",
+    "answerKey": "missing"
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "text": "The inlet and the outlet conditions of steam for an adiabatic steam turbine are as indicated in the figure. The notations are as usually followed.",
+      "image": "p1.png"
+    },
+    {
+      "id": "p2",
+      "text": "Radiative heat transfer is intended between the inner surfaces of two very large isothermal parallel metal plates. While the upper plate (designated as plate 1) is a black surface and is the warmer one being maintained at 727 °C, the lower plate (plate 2) is a diffuse and gray surface with an emissivity of 0.7 and is kept at 227 °C. Assume that the surfaces are sufficiently large to form a two-surface enclosure and steady-state conditions to exist. Stefan-Boltzmann constant is given as $5.67\\times10^{-8}\\ \\text{W/m}^2\\text{K}^4$."
+    },
+    {
+      "id": "p3",
+      "text": "Consider the following PERT network :\n\nThe optimistic time, most likely time and pessimistic time of all the activities are given in the table below :\n\n$$\\begin{array}{|c|c|c|c|}\\hline \\text{Activity} & \\text{Optimistic} & \\text{Most likely} & \\text{Pessimistic} \\\\ & \\text{time (days)} & \\text{time (days)} & \\text{time (days)} \\\\ \\hline \\text{1-2} & 1 & 2 & 3 \\\\ \\hline \\text{1-3} & 5 & 6 & 7 \\\\ \\hline \\text{1-4} & 3 & 5 & 7 \\\\ \\hline \\text{2-5} & 5 & 7 & 9 \\\\ \\hline \\text{3-5} & 2 & 4 & 6 \\\\ \\hline \\text{5-6} & 4 & 5 & 6 \\\\ \\hline \\text{4-7} & 4 & 6 & 8 \\\\ \\hline \\text{6-7} & 2 & 3 & 4 \\\\ \\hline \\end{array}$$",
+      "image": "p3.png"
+    },
+    {
+      "id": "p4",
+      "text": "In a machining experiment, tool life was found to vary with the cutting speed in the following manner:\n\n$$\\begin{array}{|c|c|}\\hline \\text{Cutting speed (m/min)} & \\text{Tool life (minutes)} \\\\ \\hline 60 & 81 \\\\ \\hline 90 & 36 \\\\ \\hline \\end{array}$$"
+    },
+    {
+      "id": "p5",
+      "text": "A 20° full depth involute spur pinion of 4 mm module and 21 teeth is to transmit 15 kW at 960 rpm. Its face width is 25 mm."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Mechanical Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "For a matrix $[M]=\\begin{bmatrix}\\frac{3}{5}&\\frac{4}{5}\\\\x&\\frac{3}{5}\\end{bmatrix}$, the transpose of the matrix is equal to the inverse of the matrix, $[M]^T=[M]^{-1}$. The value of $x$ is given by",
+          "options": {
+            "A": "$-\\frac{4}{5}$",
+            "B": "$-\\frac{3}{5}$",
+            "C": "$\\frac{3}{5}$",
+            "D": "$\\frac{4}{5}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrix Algebra"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The divergence of the vector field $3xz\\,\\hat{i}+2xy\\,\\hat{j}-yz^2\\,\\hat{k}$ at a point (1,1,1) is equal to",
+          "options": {
+            "A": "7",
+            "B": "4",
+            "C": "3",
+            "D": "0"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "The inverse Laplace transform of $\\frac{1}{(s^2+s)}$ is",
+          "options": {
+            "A": "$1+e^t$",
+            "B": "$1-e^t$",
+            "C": "$1-e^{-t}$",
+            "D": "$1+e^{-t}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "If three coins are tossed simultaneously, the probability of getting at least one head is",
+          "options": {
+            "A": "1/8",
+            "B": "3/8",
+            "C": "1/2",
+            "D": "7/8"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "If a closed system is undergoing an irreversible process, the entropy of the system",
+          "options": {
+            "A": "must increase",
+            "B": "always remains constant",
+            "C": "must decrease",
+            "D": "can increase, decrease or remain constant"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Entropy"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "A coolant fluid at 30 °C flows over a heated flat plate maintained at a constant temperature of 100 °C. The boundary layer temperature distribution at a given location on the plate may be approximated as $T=30+70\\exp(-y)$ where $y$ (in m) is the distance normal to the plate and $T$ is in °C. If thermal conductivity of the fluid is 1.0 W/mK, the local convective heat transfer coefficient (in $\\text{W/m}^2\\text{K}$) at that location will be",
+          "options": {
+            "A": "0.2",
+            "B": "1",
+            "C": "5",
+            "D": "10"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Heat Transfer",
+          "topic": "Convection"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "A frictionless piston-cylinder device contains a gas initially at 0.8 MPa and $0.015\\ \\text{m}^3$. It expands quasi-statically at constant temperature to a final volume of $0.030\\ \\text{m}^3$. The work output (in kJ) during this process will be",
+          "options": {
+            "A": "8.32",
+            "B": "12.00",
+            "C": "554.67",
+            "D": "8320.00"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Work and Heat"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "In an ideal vapour compression refrigeration cycle, the specific enthalpy of refrigerant (in kJ/kg) at the following states is given as :\n\nInlet of condenser : 283\nExit of condenser : 116\nExit of evaporator : 232\n\nThe COP of this cycle is",
+          "options": {
+            "A": "2.27",
+            "B": "2.75",
+            "C": "3.27",
+            "D": "3.75"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Refrigeration"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "A compressor undergoes a reversible, steady flow process. The gas at inlet and outlet of the compressor is designated as state 1 and state 2 respectively. Potential and kinetic energy changes are to be ignored. The following notations are used :\n\n$v$ = specific volume and $P$ = pressure of the gas.\n\nThe specific work required to be supplied to the compressor for this gas compression process is",
+          "options": {
+            "A": "$\\int\\limits_1^2 P\\,dv$",
+            "B": "$\\int\\limits_1^2 v\\,dP$",
+            "C": "$v_1(P_2-P_1)$",
+            "D": "$-P_2(v_1-v_2)$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Work and Heat"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "A block weighing 981 N is resting on a horizontal surface. The coefficient of friction between the block and the horizontal surface is μ = 0.2. A vertical cable attached to the block provides partial support as shown. A man can pull horizontally with a force of 100 N. What will be the tension, T (in N) in the cable if the man is just able to move the block to the right ?",
+          "image": "q10.png",
+          "options": {
+            "A": "176.2",
+            "B": "196.0",
+            "C": "481.0",
+            "D": "981.0"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mechanics",
+          "topic": "Friction"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "If the principal stresses in a plane stress problem are $\\sigma_1$ = 100 MPa, $\\sigma_2$ = 40 MPa, the magnitude of the maximum shear stress (in MPa) will be",
+          "options": {
+            "A": "60",
+            "B": "50",
+            "C": "30",
+            "D": "20"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Mechanics of Materials",
+          "topic": "Principal Stresses"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "A simple quick return mechanism is shown in the figure. The forward to return ratio of the quick return mechanism is 2 : 1. If the radius of the crank $\\text{O}_1\\text{P}$ is 125 mm, then the distance ‘d’ (in mm) between the crank centre to lever pivot centre point should be",
+          "image": "q12.png",
+          "options": {
+            "A": "144.3",
+            "B": "216.5",
+            "C": "240.0",
+            "D": "250.0"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Quick Return Mechanism"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "The rotor shaft of a large electric motor supported between short bearings at both the ends shows a deflection of 1.8 mm in the middle of the rotor. Assuming the rotor to be perfectly balanced and supported at knife edges at both the ends, the likely critical speed (in rpm) of the shaft is",
+          "options": {
+            "A": "350",
+            "B": "705",
+            "C": "2810",
+            "D": "4430"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Critical Speed of Shafts"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "A solid circular shaft of diameter $d$ is subjected to a combined bending moment $M$ and torque, $T$. The material property to be used for designing the shaft using the relation $\\frac{16}{\\pi d^3}\\sqrt{M^2+T^2}$ is",
+          "options": {
+            "A": "ultimate tensile strength ($S_u$)",
+            "B": "tensile yield strength ($S_y$)",
+            "C": "torsional yield strength ($S_{sy}$)",
+            "D": "endurance strength ($S_e$)"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Machine Design",
+          "topic": "Shafts"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "The effective number of lattice points in the unit cell of simple cubic, body centered cubic, and face centered cubic space lattices, respectively, are",
+          "options": {
+            "A": "1, 2, 2",
+            "B": "1, 2, 4",
+            "C": "2, 3, 4",
+            "D": "2, 4, 4"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Crystal Structure"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "Friction at the tool-chip interface can be reduced by",
+          "options": {
+            "A": "decreasing the rake angle",
+            "B": "increasing the depth of cut",
+            "C": "decreasing the cutting speed",
+            "D": "increasing the cutting speed"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metal Cutting"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "Two streams of liquid metal which are not hot enough to fuse properly result into a casting defect known as",
+          "options": {
+            "A": "cold shut",
+            "B": "swell",
+            "C": "sand wash",
+            "D": "scab"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "The expected time ($t_e$) of a PERT activity in terms of optimistic time ($t_o$), pessimistic time ($t_p$) and most likely time ($t_l$) is given by",
+          "options": {
+            "A": "$t_e=\\frac{t_o+4t_l+t_p}{6}$",
+            "B": "$t_e=\\frac{t_o+4t_p+t_l}{6}$",
+            "C": "$t_e=\\frac{t_o+4t_l+t_p}{3}$",
+            "D": "$t_e=\\frac{t_o+4t_p+t_l}{3}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Industrial Engineering",
+          "topic": "PERT and CPM"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following is the correct data structure for solid models ?",
+          "options": {
+            "A": "solid part → faces → edges → vertices",
+            "B": "solid part → edges → faces → vertices",
+            "C": "vertices → edges → faces → solid parts",
+            "D": "vertices → faces → edges → solid parts"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Computer Aided Design"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following forecasting methods takes a fraction of forecast error into account for the next period forecast ?",
+          "options": {
+            "A": "simple average method",
+            "B": "moving average method",
+            "C": "weighted moving average method",
+            "D": "exponential smoothening method"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Industrial Engineering",
+          "topic": "Forecasting"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "An analytic function of a complex variable $z=x+iy$ is expressed as $f(z)=u(x,y)+i\\,v(x,y)$ where $i=\\sqrt{-1}$. If $u=xy$, the expression for $v$ should be",
+          "options": {
+            "A": "$\\frac{(x+y)^2}{2}+k$",
+            "B": "$\\frac{x^2-y^2}{2}+k$",
+            "C": "$\\frac{y^2-x^2}{2}+k$",
+            "D": "$\\frac{(x-y)^2}{2}+k$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Analytic Functions"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "The solution of $x\\frac{dy}{dx}+y=x^4$ with the condition $y(1)=\\frac{6}{5}$ is",
+          "options": {
+            "A": "$y=\\frac{x^4}{5}+\\frac{1}{x}$",
+            "B": "$y=\\frac{4x^4}{5}+\\frac{4}{5x}$",
+            "C": "$y=\\frac{x^4}{5}+1$",
+            "D": "$y=\\frac{x^5}{5}+1$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Ordinary Differential Equations"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "A path AB in the form of one quarter of a circle of unit radius is shown in the figure. Integration of $(x+y)^2$ on path AB traversed in a counter-clockwise sense is",
+          "image": "q23.png",
+          "options": {
+            "A": "$\\frac{\\pi}{2}-1$",
+            "B": "$\\frac{\\pi}{2}+1$",
+            "C": "$\\frac{\\pi}{2}$",
+            "D": "1"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Line Integrals"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "The distance between the origin and the point nearest to it on the surface $z^2=1+xy$ is",
+          "options": {
+            "A": "1",
+            "B": "$\\frac{\\sqrt{3}}{2}$",
+            "C": "$\\sqrt{3}$",
+            "D": "2"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "The area enclosed between the curves $y^2=4x$ and $x^2=4y$ is",
+          "options": {
+            "A": "$\\frac{16}{3}$",
+            "B": "8",
+            "C": "$\\frac{32}{3}$",
+            "D": "16"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Area under Curves"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "The standard deviation of a uniformly distributed random variable between 0 and 1 is",
+          "options": {
+            "A": "$\\frac{1}{\\sqrt{12}}$",
+            "B": "$\\frac{1}{\\sqrt{3}}$",
+            "C": "$\\frac{5}{\\sqrt{12}}$",
+            "D": "$\\frac{7}{\\sqrt{12}}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Uniform Distribution"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider steady, incompressible and irrotational flow through a reducer in a horizontal pipe where the diameter is reduced from 20 cm to 10 cm. The pressure in the 20 cm pipe just upstream of the reducer is 150 kPa. The fluid has a vapour pressure of 50 kPa and a specific weight of $5\\ \\text{kN/m}^3$. Neglecting frictional effects, the maximum discharge (in $\\text{m}^3/\\text{s}$) that can pass through the reducer without causing cavitation is",
+          "options": {
+            "A": "0.05",
+            "B": "0.16",
+            "C": "0.27",
+            "D": "0.38"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Fluid Mechanics",
+          "topic": "Bernoulli Equation"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "In a parallel flow heat exchanger operating under steady state, the heat capacity rates (product of specific heat at constant pressure and mass flow rate) of the hot and cold fluid are equal. The hot fluid, flowing at 1 kg/s with $C_p$ = 4 kJ/kgK, enters the heat exchanger at 102 °C while the cold fluid has an inlet temperature of 15 °C. The overall heat transfer coefficient for the heat exchanger is estimated to be $1\\ \\text{kW/m}^2\\text{K}$ and the corresponding heat transfer surface area is $5\\ \\text{m}^2$. Neglect heat transfer between the heat exchanger and the ambient. The heat exchanger is characterized by the following relation: $2\\varepsilon=1-\\exp(-2NTU)$.\n\nThe exit temperature (in °C) for the cold fluid is",
+          "options": {
+            "A": "45",
+            "B": "55",
+            "C": "65",
+            "D": "75"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Heat Transfer",
+          "topic": "Heat Exchangers"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "In an air-standard Otto cycle, the compression ratio is 10. The condition at the beginning of the compression process is 100 kPa and 27 °C. Heat added at constant volume is 1500 kJ/kg, while 700 kJ/kg of heat is rejected during the other constant volume process in the cycle. Specific gas constant for air = 0.287 kJ/kgK. The mean effective pressure (in kPa) of the cycle is",
+          "options": {
+            "A": "103",
+            "B": "310",
+            "C": "515",
+            "D": "1032"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Gas Power Cycles"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "An irreversible heat engine extracts heat from a high temperature source at a rate of 100 kW and rejects heat to a sink at a rate of 50 kW. The entire work output of the heat engine is used to drive a reversible heat pump operating between a set of independent isothermal heat reservoirs at 17 °C and 75 °C. The rate (in kW) at which the heat pump delivers heat to its high temperature sink is",
+          "options": {
+            "A": "50",
+            "B": "250",
+            "C": "300",
+            "D": "360"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Second Law of Thermodynamics"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "You are asked to evaluate assorted fluid flows for their suitability in a given laboratory application. The following three flow choices, expressed in terms of the two-dimensional velocity fields in the $xy$-plane, are made available.\n\nP. $u=2y,\\ v=-3x$\nQ. $u=3xy,\\ v=0$\nR. $u=-2x,\\ v=2y$\n\nWhich flow(s) should be recommended when the application requires the flow to be incompressible and irrotational ?",
+          "options": {
+            "A": "P and R",
+            "B": "Q",
+            "C": "Q and R",
+            "D": "R"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Fluid Mechanics",
+          "topic": "Fluid Kinematics"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "Water at 25 °C is flowing through a 1.0 km long G.I. pipe of 200 mm diameter at the rate of $0.07\\ \\text{m}^3/\\text{s}$. If value of Darcy friction factor for this pipe is 0.02 and density of water is $1000\\ \\text{kg/m}^3$, the pumping power (in kW) required to maintain the flow is",
+          "options": {
+            "A": "1.8",
+            "B": "17.4",
+            "C": "20.5",
+            "D": "41.0"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Fluid Mechanics",
+          "topic": "Flow through Pipes"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider steady-state heat conduction across the thickness in a plane composite wall (as shown in the figure) exposed to convection conditions on both sides.\n\nGiven: $h_i=20\\ \\text{W/m}^2\\text{K}$; $h_o=50\\ \\text{W/m}^2\\text{K}$; $T_{\\infty,i}=20$ °C; $T_{\\infty,o}=-2$ °C; $k_1=20$ W/mK; $k_2=50$ W/mK; $L_1=0.30$ m and $L_2=0.15$ m. Assuming negligible contact resistance between the wall surfaces, the interface temperature, T (in °C), of the two walls will be",
+          "image": "q33.png",
+          "options": {
+            "A": "$-0.50$",
+            "B": "2.75",
+            "C": "3.75",
+            "D": "4.50"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Heat Transfer",
+          "topic": "Conduction"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "The velocity profile of a fully developed laminar flow in a straight circular pipe, as shown in the figure, is given by the expression $$u(r)=-\\frac{R^2}{4\\mu}\\left(\\frac{dp}{dx}\\right)\\left(1-\\frac{r^2}{R^2}\\right)$$ where $\\frac{dp}{dx}$ is a constant.\n\nThe average velocity of fluid in the pipe is",
+          "image": "q34.png",
+          "options": {
+            "A": "$-\\frac{R^2}{8\\mu}\\left(\\frac{dp}{dx}\\right)$",
+            "B": "$-\\frac{R^2}{4\\mu}\\left(\\frac{dp}{dx}\\right)$",
+            "C": "$-\\frac{R^2}{2\\mu}\\left(\\frac{dp}{dx}\\right)$",
+            "D": "$-\\frac{R^2}{\\mu}\\left(\\frac{dp}{dx}\\right)$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Fluid Mechanics",
+          "topic": "Laminar Pipe Flow"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "A solid shaft of diameter, $d$ and length, $L$ is fixed at both the ends. A torque, $T_0$ is applied at a distance, $L/4$ from the left end as shown in the figure given below.\n\nThe maximum shear stress in the shaft is",
+          "image": "q35.png",
+          "options": {
+            "A": "$\\frac{16T_0}{\\pi d^3}$",
+            "B": "$\\frac{12T_0}{\\pi d^3}$",
+            "C": "$\\frac{8T_0}{\\pi d^3}$",
+            "D": "$\\frac{4T_0}{\\pi d^3}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Mechanics of Materials",
+          "topic": "Torsion"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "An epicyclic gear train is shown schematically in the adjacent figure.\n\nThe sun gear 2 on the input shaft is a 20 teeth external gear. The planet gear 3 is a 40 teeth external gear. The ring gear 5 is a 100 teeth internal gear. The ring gear 5 is fixed and the gear 2 is rotating at 60 rpm ccw (ccw = counter-clockwise and cw = clockwise).\n\nThe arm 4 attached to the output shaft will rotate at",
+          "image": "q36.png",
+          "options": {
+            "A": "10 rpm ccw",
+            "B": "10 rpm cw",
+            "C": "12 rpm cw",
+            "D": "12 rpm ccw"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Gear Trains"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "A forged steel link with uniform diameter of 30 mm at the centre is subjected to an axial force that varies from 40 kN in compression to 160 kN in tension. The tensile ($S_u$), yield ($S_y$) and corrected endurance ($S_e$) strengths of the steel material are 600 MPa, 420 MPa and 240 MPa respectively. The factor of safety against fatigue endurance as per Soderberg’s criterion is",
+          "options": {
+            "A": "1.26",
+            "B": "1.37",
+            "C": "1.45",
+            "D": "2.00"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Machine Design",
+          "topic": "Fatigue"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "An automotive engine weighing 240 kg is supported on four springs with linear characteristics. Each of the front two springs have a stiffness of 16 MN/m while the stiffness of each rear spring is 32 MN/m. The engine speed (in rpm), at which resonance is likely to occur, is",
+          "options": {
+            "A": "6040",
+            "B": "3020",
+            "C": "1424",
+            "D": "955"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Free Vibration"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "A vehicle suspension system consists of a spring and a damper. The stiffness of the spring is 3.6 kN/m and the damping constant of the damper is 400 Ns/m. If the mass is 50 kg, then the damping factor (d) and damped natural frequency ($f_n$), respectively, are",
+          "options": {
+            "A": "0.471 and 1.19 Hz",
+            "B": "0.471 and 7.48 Hz",
+            "C": "0.666 and 1.35 Hz",
+            "D": "0.666 and 8.50 Hz"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Damped Vibration"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "A frame of two arms of equal length $L$ is shown in the adjacent figure. The flexural rigidity of each arm of the frame is $EI$. The vertical deflection at the point of application of load $P$ is",
+          "image": "q40.png",
+          "options": {
+            "A": "$\\frac{PL^3}{3EI}$",
+            "B": "$\\frac{2PL^3}{3EI}$",
+            "C": "$\\frac{PL^3}{EI}$",
+            "D": "$\\frac{4PL^3}{3EI}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Mechanics of Materials",
+          "topic": "Deflection of Frames"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "A uniform rigid rod of mass $M$ and length $L$ is hinged at one end as shown in the adjacent figure. A force $P$ is applied at a distance of $2L/3$ from the hinge so that the rod swings to the right. The reaction at the hinge is",
+          "image": "q41.png",
+          "options": {
+            "A": "$-P$",
+            "B": "0",
+            "C": "$P/3$",
+            "D": "$2P/3$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mechanics",
+          "topic": "Rigid Body Dynamics"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the approaches given below to perform stated kinematics / dynamics analysis of machine.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Analysis} & \\text{Approach} \\\\ \\hline \\text{P. Continuous relative} & \\text{1. D’Alembert’s principle} \\\\ \\text{rotation} & \\\\ \\hline \\text{Q. Velocity and} & \\text{2. Grubler’s criterion} \\\\ \\text{acceleration} & \\\\ \\hline \\text{R. Mobility} & \\text{3. Grashoff’s law} \\\\ \\hline \\text{S. Dynamic-static} & \\text{4. Kennedy’s theorem} \\\\ \\text{analysis} & \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P-1, Q-2, R-3, S-4",
+            "B": "P-3, Q-4, R-2, S-1",
+            "C": "P-2, Q-3, R-4, S-1",
+            "D": "P-4, Q-2, R-1, S-3"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Kinematics of Machines"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "A company uses 2555 units of an item annually. Delivery lead time is 8 days. The reorder point (in number of units) to achieve optimum inventory is",
+          "options": {
+            "A": "7",
+            "B": "8",
+            "C": "56",
+            "D": "60"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Industrial Engineering",
+          "topic": "Inventory Control"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following Linear Programming Problem (LPP) :\n\nMaximize $z=3x_1+2x_2$\nSubject to\n$x_1\\le 4$\n$x_2\\le 6$\n$3x_1+2x_2\\le 18$\n$x_1\\ge 0,\\ x_2\\ge 0$",
+          "options": {
+            "A": "The LPP has a unique optimal solution.",
+            "B": "The LPP is infeasible.",
+            "C": "The LPP is unbounded.",
+            "D": "The LPP has multiple optimal solutions."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Industrial Engineering",
+          "topic": "Linear Programming"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "Six jobs arrived in a sequence as given below:\n\n$$\\begin{array}{|c|c|}\\hline \\text{Jobs} & \\text{Processing Time (days)} \\\\ \\hline \\text{I} & 4 \\\\ \\hline \\text{II} & 9 \\\\ \\hline \\text{III} & 5 \\\\ \\hline \\text{IV} & 10 \\\\ \\hline \\text{V} & 6 \\\\ \\hline \\text{VI} & 8 \\\\ \\hline \\end{array}$$\n\nAverage flow time (in days) for the above jobs using Shortest Processing Time rule is",
+          "options": {
+            "A": "20.83",
+            "B": "23.16",
+            "C": "125.00",
+            "D": "139.00"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Industrial Engineering",
+          "topic": "Sequencing"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "Minimum shear strain in orthogonal turning with a cutting tool of zero rake angle is",
+          "options": {
+            "A": "0.0",
+            "B": "0.5",
+            "C": "1.0",
+            "D": "2.0"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metal Cutting"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "Electrochemical machining is performed to remove material from an iron surface of 20 mm × 20 mm under the following conditions:\n\nInter electrode gap = 0.2 mm\nSupply voltage (DC) = 12 V\nSpecific resistance of electrolyte = 2 Ω cm\nAtomic weight of Iron = 55.85\nValency of Iron = 2\nFaraday’s constant = 96540 Coulombs\n\nThe material removal rate (in g/s) is",
+          "options": {
+            "A": "0.3471",
+            "B": "3.471",
+            "C": "34.71",
+            "D": "347.1"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Unconventional Machining"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the following :\n\n$$\\begin{array}{|l|l|}\\hline \\text{NC Code} & \\text{Definition} \\\\ \\hline \\text{P. M05} & \\text{1. Absolute coordinate system} \\\\ \\hline \\text{Q. G01} & \\text{2. Dwell} \\\\ \\hline \\text{R. G04} & \\text{3. Spindle stop} \\\\ \\hline \\text{S. G90} & \\text{4. Linear interpolation} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P-2,Q-3,R-4,S-1",
+            "B": "P-3,Q-4,R-1,S-2",
+            "C": "P-3,Q-4,R-2,S-1",
+            "D": "P-4,Q-3,R-2,S-1"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "CNC Machines"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "What are the upper and lower limits of the shaft represented by $60\\ \\text{f}_8$ ?\n\nUse the following data:\nDiameter 60 lies in the diameter step of 50-80 mm.\nFundamental tolerance unit, $i$, in $\\mu\\text{m}=0.45\\,D^{1/3}+0.001\\,D$, where $D$ is the representative size in mm;\nTolerance value for IT8 = $25i$. Fundamental deviation for ‘f’ shaft = $-5.5D^{0.41}$",
+          "options": {
+            "A": "Lower limit = 59.924 mm, Upper Limit = 59.970 mm",
+            "B": "Lower limit = 59.954 mm, Upper Limit = 60.000 mm",
+            "C": "Lower limit = 59.970 mm, Upper Limit = 60.016 mm",
+            "D": "Lower limit = 60.000 mm, Upper Limit = 60.046 mm"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Limits, Fits and Tolerances"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the items in Column I and Column II.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Column I} & \\text{Column II} \\\\ \\hline \\text{P. Metallic Chills} & \\text{1. Support for the core} \\\\ \\hline \\text{Q. Metallic Chaplets} & \\text{2. Reservoir of the molten} \\\\ & \\text{metal} \\\\ \\hline \\text{R. Riser} & \\text{3. Control cooling of critical} \\\\ & \\text{sections} \\\\ \\hline \\text{S. Exothermic Padding} & \\text{4. Progressive solidification} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P-1, Q-3, R-2, S-4",
+            "B": "P-1, Q-4, R-2, S-3",
+            "C": "P-3, Q-4, R-2, S-1",
+            "D": "P-4, Q-1, R-2, S-3"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Casting"
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "If mass flow rate of steam through the turbine is 20 kg/s, the power output of the turbine (in MW) is",
+          "options": {
+            "A": "12.157",
+            "B": "12.941",
+            "C": "168.001",
+            "D": "168.785"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Steam Turbines",
+          "passage": "p1",
+          "note": "In the common data the word \"figure.\" is printed to the right of the drawing, away from its sentence \"as indicated in the\"; it is typed in its sentence."
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "Assume the above turbine to be part of a simple Rankine cycle. The density of water at the inlet to the pump is $1000\\ \\text{kg/m}^3$. Ignoring kinetic and potential energy effects, the specific work (in kJ/kg) supplied to the pump is",
+          "options": {
+            "A": "0.293",
+            "B": "0.351",
+            "C": "2.930",
+            "D": "3.510"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Rankine Cycle",
+          "passage": "p1"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "The irradiation (in $\\text{kW/m}^2$) for the upper plate (plate 1) is",
+          "options": {
+            "A": "2.5",
+            "B": "3.6",
+            "C": "17.0",
+            "D": "19.5"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Heat Transfer",
+          "topic": "Radiation",
+          "passage": "p2"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "If plate 1 is also a diffuse and gray surface with an emissivity value of 0.8, the net radiation heat exchange (in $\\text{kW/m}^2$) between plate 1 and plate 2 is",
+          "options": {
+            "A": "17.0",
+            "B": "19.5",
+            "C": "23.0",
+            "D": "31.7"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Heat Transfer",
+          "topic": "Radiation",
+          "passage": "p2"
+        },
+        {
+          "number": 55,
+          "type": "SINGLE_CORRECT",
+          "text": "The critical path duration of the network (in days) is",
+          "options": {
+            "A": "11",
+            "B": "14",
+            "C": "17",
+            "D": "18"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Industrial Engineering",
+          "topic": "PERT and CPM",
+          "passage": "p3"
+        },
+        {
+          "number": 56,
+          "type": "SINGLE_CORRECT",
+          "text": "The standard deviation of the critical path is",
+          "options": {
+            "A": "0.33",
+            "B": "0.55",
+            "C": "0.77",
+            "D": "1.66"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Industrial Engineering",
+          "topic": "PERT and CPM",
+          "passage": "p3"
+        },
+        {
+          "number": 57,
+          "type": "SINGLE_CORRECT",
+          "text": "The exponent (n) and constant (k) of the Taylor’s tool life equation are",
+          "options": {
+            "A": "$n=0.5$ and $k=540$",
+            "B": "$n=1$ and $k=4860$",
+            "C": "$n=-1$ and $k=0.74$",
+            "D": "$n=-0.5$ and $k=1.155$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Tool Life",
+          "passage": "p4"
+        },
+        {
+          "number": 58,
+          "type": "SINGLE_CORRECT",
+          "text": "What is the percentage increase in tool life when the cutting speed is halved ?",
+          "options": {
+            "A": "50%",
+            "B": "200%",
+            "C": "300%",
+            "D": "400%"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Tool Life",
+          "passage": "p4"
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "The tangential force transmitted (in N) is",
+          "options": {
+            "A": "3552",
+            "B": "2611",
+            "C": "1776",
+            "D": "1305"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Machine Design",
+          "topic": "Gears",
+          "passage": "p5"
+        },
+        {
+          "number": 60,
+          "type": "SINGLE_CORRECT",
+          "text": "Given that the tooth geometry factor is 0.32 and the combined effect of dynamic load and allied factors intensifying the stress is 1.5; the minimum allowable stress (in MPa) for the gear material is",
+          "options": {
+            "A": "242.0",
+            "B": "166.5",
+            "C": "121.0",
+            "D": "74.0"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Gears",
+          "passage": "p5"
+        }
+      ]
+    }
+  ]
+}

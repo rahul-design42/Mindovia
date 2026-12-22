@@ -1,0 +1,944 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ce-2020-set-1",
+  "exam": "GATE",
+  "branch": "CE",
+  "year": 2020,
+  "set": 1,
+  "title": "GATE 2020 Civil Engineering, Set 1",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2026.iitg.ac.in",
+    "file": "CE1-2020.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "It is a common criticism that most of the academicians live in their ______, so, they are not aware of the real life challenges.",
+          "options": {
+            "A": "homes",
+            "B": "ivory towers",
+            "C": "glass palaces",
+            "D": "big flats"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "His hunger for reading is insatiable. He reads indiscriminately. He is most certainly a/an ______ reader.",
+          "options": {
+            "A": "all-round",
+            "B": "precocious",
+            "C": "voracious",
+            "D": "wise"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Select the word that fits the analogy:\n\nFuse : Fusion :: Use : ______",
+          "options": {
+            "A": "Usage",
+            "B": "User",
+            "C": "Uses",
+            "D": "Usion"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Analogy"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "If 0, 1, 2, …,7, 8, 9 are coded as O, P, Q, …, V, W, X, then 45 will be coded as ______.",
+          "options": {
+            "A": "TS",
+            "B": "ST",
+            "C": "SS",
+            "D": "SU"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Coding and Decoding"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "The sum of two positive numbers is 100. After subtracting 5 from each number, the product of the resulting numbers is 0. One of the original numbers is ______.",
+          "options": {
+            "A": "80",
+            "B": "85",
+            "C": "90",
+            "D": "95"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Algebra"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "The American psychologist Howard Gardner expounds that human intelligence can be sub-categorised into multiple kinds, in such a way that individuals differ with respect to their relative competence in each kind. Based on this theory, modern educationists insist on prescribing multi-dimensional curriculum and evaluation parameters that enable development and assessment of multiple intelligences.\n\nWhich of the following statements can be inferred from the given text?",
+          "options": {
+            "A": "Howard Gardner insists that the teaching curriculum and evaluation needs to be multi-dimensional.",
+            "B": "Howard Gardner wants to develop and assess the theory of multiple intelligences.",
+            "C": "Modern educationists want to develop and assess the theory of multiple intelligences.",
+            "D": "Modern educationists insist that the teaching curriculum and evaluation needs to be multi-dimensional."
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Five friends P, Q, R, S and T went camping. At night, they had to sleep in a row inside the tent. P, Q and T refused to sleep next to R since he snored loudly. P and S wanted to avoid Q as he usually hugged people in sleep.\n\nAssuming everyone was satisfied with the sleeping arrangements, what is the order in which they slept?",
+          "options": {
+            "A": "RSPTQ",
+            "B": "SPRTQ",
+            "C": "QRSPT",
+            "D": "QTSPR"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Seating Arrangement"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "Insert seven numbers between 2 and 34, such that the resulting sequence including 2 and 34 is an arithmetic progression. The sum of these inserted seven numbers is ______.",
+          "options": {
+            "A": "120",
+            "B": "124",
+            "C": "126",
+            "D": "130"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Progressions"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "The unit’s place in $26591749^{110016}$ is ______.",
+          "options": {
+            "A": "1",
+            "B": "3",
+            "C": "6",
+            "D": "9"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Number System"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "The total expenditure of a family, on different activities in a month, is shown in the pie-chart. The extra money spent on education as compared to transport (in percent) is ______.",
+          "image": "ga-q10.png",
+          "options": {
+            "A": "5",
+            "B": "33.3",
+            "C": "50",
+            "D": "100"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Data Interpretation"
+        }
+      ]
+    },
+    {
+      "title": "Civil Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "In the following partial differential equation, $\\theta$ is a function of $t$ and $z$, and $D$ and $K$ are functions of $\\theta$\n\n$$D(\\theta)\\frac{\\partial^2 \\theta}{\\partial z^2} + \\frac{\\partial K(\\theta)}{\\partial z} - \\frac{\\partial \\theta}{\\partial t} = 0$$\n\nThe above equation is",
+          "options": {
+            "A": "a second order linear equation",
+            "B": "a second degree linear equation",
+            "C": "a second order non-linear equation",
+            "D": "a second degree non-linear equation"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Partial Differential Equations"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of $\\lim_{x \\to \\infty} \\frac{x^2 - 5x + 4}{4x^2 + 2x}$ is",
+          "options": {
+            "A": "0",
+            "B": "$\\frac{1}{4}$",
+            "C": "$\\frac{1}{2}$",
+            "D": "1"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Limits"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "The true value of $\\ln(2)$ is 0.69. If the value of $\\ln(2)$ is obtained by linear interpolation between $\\ln(1)$ and $\\ln(6)$, the percentage of absolute error (round off to the nearest integer), is",
+          "options": {
+            "A": "35",
+            "B": "48",
+            "C": "69",
+            "D": "84"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Methods"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "The area of an ellipse represented by an equation $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ is",
+          "options": {
+            "A": "$\\frac{\\pi ab}{4}$",
+            "B": "$\\frac{\\pi ab}{2}$",
+            "C": "$\\pi ab$",
+            "D": "$\\frac{4\\pi ab}{3}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Integral Calculus"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the planar truss shown in the figure (not drawn to the scale)\n\nNeglecting self-weight of the members, the number of zero-force members in the truss under the action of the load $P$, is",
+          "image": "q5.png",
+          "options": {
+            "A": "6",
+            "B": "7",
+            "C": "8",
+            "D": "9"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Trusses"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "A reinforcing steel bar, partially embedded in concrete, is subjected to a tensile force $P$. The figure that appropriately represents the distribution of the magnitude of bond stress (represented as hatched region), along the embedded length of the bar, is",
+          "optionImages": {
+            "A": "q6-a.png",
+            "B": "q6-b.png",
+            "C": "q6-c.png",
+            "D": "q6-d.png"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Bond Stress"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "In a two-dimensional stress analysis, the state of stress at a point $P$ is\n\n$$[\\sigma] = \\begin{bmatrix} \\sigma_{xx} & \\tau_{xy} \\\\ \\tau_{xy} & \\sigma_{yy} \\end{bmatrix}$$\n\nThe necessary and sufficient condition for existence of the state of pure shear at the point $P$, is",
+          "options": {
+            "A": "$\\sigma_{xx}\\sigma_{yy} - \\tau_{xy}^2 = 0$",
+            "B": "$\\tau_{xy} = 0$",
+            "C": "$\\sigma_{xx} + \\sigma_{yy} = 0$",
+            "D": "$\\left(\\sigma_{xx} - \\sigma_{yy}\\right)^2 + 4\\tau_{xy}^2 = 0$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Stress Analysis"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "During the process of hydration of cement, due to increase in Dicalcium Silicate ($\\text{C}_2\\text{S}$) content in cement clinker, the heat of hydration",
+          "options": {
+            "A": "increases",
+            "B": "decreases",
+            "C": "intially decreases and then increases",
+            "D": "does not change"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Construction Materials and Management",
+          "topic": "Cement",
+          "note": "Option C is printed “intially” (initially)."
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "The Los Angeles test for stone aggregates is used to examine",
+          "options": {
+            "A": "abrasion resistance",
+            "B": "crushing strength",
+            "C": "soundness",
+            "D": "specific gravity"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Highway Materials"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following statements is NOT correct?",
+          "options": {
+            "A": "A clay deposit with a liquidity index greater than unity is in a state of plastic consistency.",
+            "B": "The cohesion of normally consolidated clay is zero when triaxial test is conducted under consolidated undrained condition.",
+            "C": "The ultimate bearing capacity of a strip foundation supported on the surface of sandy soil increases in direct proportion to the width of footing.",
+            "D": "In case of a point load, Boussinesq’s equation predicts higher value of vertical stress at a point directly beneath the load as compared to Westergaard’s equation."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Soil Properties"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "In a soil investigation work at a site, Standard Penetration Test (SPT) was conducted at every 1.5 m interval up to 30 m depth. At 3 m depth, the observed number of hammer blows for three successive 150 mm penetrations were 8, 6 and 9, respectively. The SPT N-value at 3 m depth, is",
+          "options": {
+            "A": "23",
+            "B": "17",
+            "C": "15",
+            "D": "14"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Site Investigation"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "Velocity of flow is proportional to the first power of hydraulic gradient in Darcy’s law. This law is applicable to",
+          "options": {
+            "A": "laminar flow in porous media",
+            "B": "transitional flow in porous media",
+            "C": "turbulent flow in porous media",
+            "D": "laminar as well as turbulent flow in porous media"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Permeability"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "A body floating in a liquid is in a stable state of equilibrium if its",
+          "options": {
+            "A": "metacentre lies above its centre of gravity",
+            "B": "metacentre lies below its centre of gravity",
+            "C": "metacentre coincides with its centre of gravity",
+            "D": "centre of gravity is below its centre of bouyancy"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Buoyancy and Floatation",
+          "note": "Option D is printed “bouyancy” (buoyancy)."
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "Uniform flow with velocity U makes an angle $\\theta$ with the $y$-axis, as shown in the figure\n\nThe velocity potential ($\\phi$), is",
+          "image": "q14.png",
+          "options": {
+            "A": "$\\pm \\text{U}(\\text{x}\\sin\\theta + \\text{y}\\cos\\theta)$",
+            "B": "$\\pm \\text{U}(\\text{y}\\sin\\theta - \\text{x}\\cos\\theta)$",
+            "C": "$\\pm \\text{U}(\\text{x}\\sin\\theta - \\text{y}\\cos\\theta)$",
+            "D": "$\\pm \\text{U}(\\text{y}\\sin\\theta + \\text{x}\\cos\\theta)$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Potential Flow"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "The data for an agricultural field for a specific month are given below:\n\nPan Evaporation = 100 mm\nEffective Rainfall = 20 mm (after deducting losses due to runoff and deep percolation)\nCrop Coefficient = 0.4\nIrrigation Efficiency = 0.5\n\nThe amount of irrigation water (in mm) to be applied to the field in that month, is",
+          "options": {
+            "A": "0",
+            "B": "20",
+            "C": "40",
+            "D": "80"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Irrigation"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "During chlorination process, aqueous (aq) chlorine reacts rapidly with water to form $\\text{Cl}^-$, HOCl, and $\\text{H}^+$ as shown below\n\n$$\\text{Cl}_2\\text{(aq)} + \\text{H}_2\\text{O} \\rightleftharpoons \\text{HOCl} + \\text{Cl}^- + \\text{H}^+$$\n\nThe most active disinfectant in the chlorination process from amongst the following, is",
+          "options": {
+            "A": "$\\text{H}^+$",
+            "B": "HOCl",
+            "C": "$\\text{Cl}^-$",
+            "D": "$\\text{H}_2\\text{O}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Disinfection"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "An amount of 35.67 mg HCl is added to distilled water and the total solution volume is made to one litre. The atomic weights of H and Cl are 1 and 35.5, respectively. Neglecting the dissociation of water, the pH of the solution, is",
+          "options": {
+            "A": "3.50",
+            "B": "3.01",
+            "C": "2.50",
+            "D": "2.01"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Water Quality"
+        },
+        {
+          "number": 18,
+          "type": "NUMERIC",
+          "text": "The probability that a 50 year flood may NOT occur at all during 25 years life of a project (round off to two decimal places), is ______.",
+          "answer": "0.59,0.61",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Hydrology"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "A planar elastic structure is subjected to uniformly distributed load, as shown in the figure (not drawn to the scale)\n\nNeglecting self-weight, the maximum bending moment generated in the structure (in kN.m, round off to the nearest integer), is ______.",
+          "image": "q19.png",
+          "answer": "95,97",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Arches"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "In an urban area, a median is provided to separate the opposing streams of traffic. As per IRC:86-1983, the desirable minimum width (in m, expressed as integer) of the median, is ______.",
+          "answer": "5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Geometric Design"
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "A road in a hilly terrain is to be laid at a gradient of 4.5%. A horizontal curve of radius 100 m is laid at a location on this road. Gradient needs to be eased due to combination of curved horizontal and vertical profiles of the road. As per IRC, the compensated gradient (in %, round off to one decimal place), is ______.",
+          "answer": "4.0",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Geometric Design"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "In a drained triaxial compression test, a sample of sand fails at deviator stress of 150 kPa under confining pressure of 50 kPa. The angle of internal friction (in degree, round off to the nearest integer) of the sample, is ______.",
+          "answer": "36,38",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Shear Strength"
+        },
+        {
+          "number": 23,
+          "type": "NUMERIC",
+          "text": "A fully submerged infinite sandy slope has an inclination of $30^\\circ$ with the horizontal. The saturated unit weight and effective angle of internal friction of sand are 18 $\\text{kN/m}^3$ and $38^\\circ$, respectively. The unit weight of water is 10 $\\text{kN/m}^3$. Assume that the seepage is parallel to the slope. Against shear failure of the slope, the factor of safety (round off to two decimal places) is ______.",
+          "answer": "0.59,0.61",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Slope Stability"
+        },
+        {
+          "number": 24,
+          "type": "NUMERIC",
+          "text": "A 4 m wide rectangular channel carries 6 $\\text{m}^3\\text{/s}$ of water. The Manning’s ‘$n$’ of the open channel is 0.02. Considering $g$ = 9.81 $\\text{m/s}^2$, the critical velocity of flow (in m/s, round off to two decimal places) in the channel, is ______.",
+          "answer": "2.35,2.55",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Open Channel Flow"
+        },
+        {
+          "number": 25,
+          "type": "NUMERIC",
+          "text": "A river has a flow of 1000 million litres per day (MLD), $\\text{BOD}_5$ of 5 mg/litre and Dissolved Oxygen (DO) level of 8 mg/litre before receiving the wastewater discharge at a location. For the existing environmental conditions, the saturation DO level is 10 mg/litre in the river. Wastewater discharge of 100 MLD with the $\\text{BOD}_5$ of 200 mg/litre and DO level of 2 mg/litre falls at that location. Assuming complete mixing of wastewater and river water, the immediate DO deficit (in mg/litre, round off to two decimal places), is ______.",
+          "answer": "2.45,2.65",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Stream Pollution"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "For the Ordinary Differential Equation $\\frac{d^2x}{dt^2} - 5\\frac{dx}{dt} + 6x = 0$, with initial conditions $x(0) = 0$ and $\\frac{dx}{dt}(0) = 10$, the solution is",
+          "options": {
+            "A": "$-5e^{2t} + 6e^{3t}$",
+            "B": "$5e^{2t} + 6e^{3t}$",
+            "C": "$-10e^{2t} + 10e^{3t}$",
+            "D": "$10e^{2t} + 10e^{3t}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Ordinary Differential Equations"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "A continuous function $f(x)$ is defined. If the third derivative at $x_i$ is to be computed by using the fourth order central finite-divided-difference scheme (with step length = $h$), the correct formula is",
+          "options": {
+            "A": "$f'''(x_i) = \\frac{-f(x_{i+3})+8f(x_{i+2})-13f(x_{i+1})+13f(x_{i-1})-8f(x_{i-2})+f(x_{i-3})}{8h^3}$",
+            "B": "$f'''(x_i) = \\frac{f(x_{i+3})-8f(x_{i+2})-13f(x_{i+1})+13f(x_{i-1})+8f(x_{i-2})+f(x_{i-3})}{8h^3}$",
+            "C": "$f'''(x_i) = \\frac{-f(x_{i+3})-8f(x_{i+2})-13f(x_{i+1})+13f(x_{i-1})+8f(x_{i-2})-f(x_{i-3})}{8h^3}$",
+            "D": "$f'''(x_i) = \\frac{f(x_{i+3})-8f(x_{i+2})+13f(x_{i+1})+13f(x_{i-1})-8f(x_{i-2})-f(x_{i-3})}{8h^3}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Methods"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "Distributed load(s) of 50 kN/m may occupy any position(s) (either continuously or in patches) on the girder PQRST as shown in the figure (not drawn to the scale)\n\nThe maximum negative (hogging) bending moment (in kN.m) that occurs at point R, is",
+          "image": "q28.png",
+          "options": {
+            "A": "22.50",
+            "B": "56.25",
+            "C": "93.75",
+            "D": "150.00"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Influence Lines"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "A rigid weightless platform PQRS shown in the figure (not drawn to the scale) can slide freely in the vertical direction. The platform is held in position by the weightless member OJ and four weightless, frictionless rollers. Points O and J are pin connections. A block of 90 kN rests on the platform as shown in the figure\n\nThe magnitude of horizontal component of the reaction (in kN) at pin O, is",
+          "image": "q29.png",
+          "options": {
+            "A": "90",
+            "B": "120",
+            "C": "150",
+            "D": "180"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Engineering Mechanics"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "A cantilever beam PQ of uniform flexural rigidity ($EI$) is subjected to a concentrated moment $M$ at R as shown in the figure\n\nThe deflection at the free end Q is",
+          "image": "q30.png",
+          "options": {
+            "A": "$\\frac{ML^2}{6EI}$",
+            "B": "$\\frac{ML^2}{4EI}$",
+            "C": "$\\frac{3ML^2}{8EI}$",
+            "D": "$\\frac{3ML^2}{4EI}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Deflection of Beams"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "A dowel bar is placed at a contraction joint. When contraction occurs, the concrete slab cracks at predetermined location(s). Identify the arrangement, which shows the correct placement of dowel bar and the place of occurrence of the contraction crack(s).",
+          "optionImages": {
+            "A": "q31-a.png",
+            "B": "q31-b.png",
+            "C": "q31-c.png",
+            "D": "q31-d.png"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Transportation Engineering",
+          "topic": "Rigid Pavements"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "The relationship between traffic flow rate (q) and density (D) is shown in the figure\n\nThe shock wave condition is depicted by",
+          "image": "q32.png",
+          "options": {
+            "A": "flow with respect to point 1 ($\\text{q}_1 = \\text{q}_{\\text{max}}$)",
+            "B": "flow changing from point 2 to point 6 ($\\text{q}_2 > \\text{q}_6$)",
+            "C": "flow changing from point 3 to point 7 ($\\text{q}_3 < \\text{q}_7$)",
+            "D": "flow with respect to point 4 and point 5 ($\\text{q}_4 = \\text{q}_5$)"
+          },
+          "answer": null,
+          "cancelled": true,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Flow",
+          "note": "The official key says MTA (marks to all)."
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "The appropriate design length of a clearway is calculated on the basis of ‘Normal Take-off’ condition. Which one of the following options correctly depicts the length of the clearway? (Note: None of the options are drawn to scale)",
+          "optionImages": {
+            "A": "q33-a.png",
+            "B": "q33-b.png",
+            "C": "q33-c.png",
+            "D": "q33-d.png"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Transportation Engineering",
+          "topic": "Airport Engineering"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "The total stress paths corresponding to different loading conditions, for a soil specimen under the isotropically consolidated stress state (O), are shown below\n\n$$\\begin{array}{|c|l|}\\hline \\text{Stress Path} & \\text{Loading Condition} \\\\ \\hline \\text{OP} & \\text{I - Compression loading} \\\\ & (\\sigma_1 - \\text{increasing; }\\sigma_3 - \\text{constant}) \\\\ \\hline \\text{OQ} & \\text{II - Compression unloading} \\\\ & (\\sigma_1 - \\text{constant; }\\sigma_3 - \\text{decreasing}) \\\\ \\hline \\text{OR} & \\text{III - Extension unloading} \\\\ & (\\sigma_1 - \\text{decreasing; }\\sigma_3 - \\text{constant}) \\\\ \\hline \\text{OS} & \\text{IV - Extension loading} \\\\ & (\\sigma_1 - \\text{constant; }\\sigma_3 - \\text{increasing}) \\\\ \\hline \\end{array}$$\n\nThe correct match between the stress paths and the listed loading conditions, is",
+          "image": "q34.png",
+          "options": {
+            "A": "OP – I, OQ – II, OR – IV, OS – III",
+            "B": "OP – IV, OQ – III, OR – I, OS – II",
+            "C": "OP – III, OQ – II, OR – I, OS – IV",
+            "D": "OP – I, OQ – III, OR – II, OS – IV"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Stress Paths"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "The soil profile at a site up to a depth of 10 m is shown in the figure (not drawn to the scale). The soil is preloaded with a uniform surcharge ($q$) of 70 $\\text{kN/m}^2$ at the ground level. The water table is at a depth of 3 m below ground level. The soil unit weight of the respective layers is shown in the figure. Consider unit weight of water as 9.81 $\\text{kN/m}^3$ and assume that the surcharge ($q$) is applied instantaneously.\n\nImmediately after preloading, the effective stresses (in kPa) at points P and Q, respectively, are",
+          "image": "q35.png",
+          "options": {
+            "A": "124 and 204",
+            "B": "36 and 90",
+            "C": "36 and 126",
+            "D": "54 and 95"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Effective Stress"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "Water flows at the rate of 12 $\\text{m}^3\\text{/s}$ in a 6 m wide rectangular channel. A hydraulic jump is formed in the channel at a point where the upstream depth is 30 cm (just before the jump). Considering acceleration due to gravity as 9.81 $\\text{m/s}^2$ and density of water as 1000 $\\text{kg/m}^3$, the energy loss in the jump is",
+          "options": {
+            "A": "114.2 kW",
+            "B": "114.2 MW",
+            "C": "141.2 h.p.",
+            "D": "141.2 J/s"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Water Resources Engineering",
+          "topic": "Hydraulic Jump"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "A water supply scheme transports 10 MLD (Million Litres per Day) water through a 450 mm diameter pipeline for a distance of 2.5 km. A chlorine dose of 3.50 mg/litre is applied at the starting point of the pipeline to attain a certain level of disinfection at the downstream end. It is decided to increase the flow rate from 10 MLD to 13 MLD in the pipeline. Assume exponent for concentration, $n$ = 0.86. With this increased flow, in order to attain the same level of disinfection, the chlorine dose (in mg/litre) to be applied at the starting point should be",
+          "options": {
+            "A": "3.95",
+            "B": "4.40",
+            "C": "4.75",
+            "D": "5.55"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environmental Engineering",
+          "topic": "Disinfection"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "An open traverse PQRST is surveyed using theodolite and the consecutive coordinates obtained are given in the table\n\n$$\\begin{array}{c} \\text{Consecutive Coordinates} \\\\ \\begin{array}{|c|c|c|c|c|}\\hline \\text{Line} & \\text{Northing} & \\text{Southing} & \\text{Easting} & \\text{Westing} \\\\ & \\text{(m)} & \\text{(m)} & \\text{(m)} & \\text{(m)} \\\\ \\hline \\text{PQ} & 110.2 & \\text{-} & 45.5 & \\text{-} \\\\ \\hline \\text{QR} & 80.6 & \\text{-} & \\text{-} & 60.1 \\\\ \\hline \\text{RS} & \\text{-} & 90.7 & \\text{-} & 70.8 \\\\ \\hline \\text{ST} & \\text{-} & 105.4 & 55.5 & \\text{-} \\\\ \\hline \\end{array} \\end{array}$$\n\nIf the independent coordinates (Northing, Easting) of station P are (400 m, 200 m), the independent coordinates (in m) of station T, are",
+          "options": {
+            "A": "194.7, 370.1",
+            "B": "205.3, 429.9",
+            "C": "394.7, 170.1",
+            "D": "405.3, 229.9"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geomatics Engineering",
+          "topic": "Traversing",
+          "note": "In the paper “Consecutive Coordinates” is one heading over the four columns Northing to Westing; here it stands above the table."
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "If $C$ represents a line segment between (0,0,0) and (1,1,1) in Cartesian coordinate system, the value (expressed as integer) of the line integral\n\n$$\\int_C \\left[(y + z)dx + (x + z)dy + (x + y)dz\\right]$$\n\nis ______.",
+          "answer": "3",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "Consider the system of equations\n\n$$\\begin{bmatrix} 1 & 3 & 2 \\\\ 2 & 2 & -3 \\\\ 4 & 4 & -6 \\\\ 2 & 5 & 2 \\end{bmatrix} \\begin{bmatrix} x_1 \\\\ x_2 \\\\ x_3 \\end{bmatrix} = \\begin{bmatrix} 1 \\\\ 1 \\\\ 2 \\\\ 1 \\end{bmatrix}$$\n\nThe value of $x_3$ (round off to the nearest integer), is ______.",
+          "answer": "3",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Linear Algebra"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "A rigid, uniform, weightless, horizontal bar is connected to three vertical members P, Q and R as shown in the figure (not drawn to the scale). All three members have identical axial stiffness of 10 kN/mm. The lower ends of bars P and R rest on a rigid horizontal surface. When NO load is applied, a gap of 2 mm exists between the lower end of the bar Q and the rigid horizontal surface. When a vertical load $W$ is placed on the horizontal bar in the downward direction, the bar still remains horizontal and gets displaced by 5 mm in the vertically downward direction.\n\nThe magnitude of the load $W$ (in kN, round off to the nearest integer), is ______.",
+          "image": "q41.png",
+          "answer": "129,131",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Axially Loaded Members"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "The flange and web plates of the doubly symmetric built-up section are connected by continuous 10 mm thick fillet welds as shown in the figure (not drawn to the scale). The moment of inertia of the section about its principal axis X−X is $7.73 \\times 10^6$ $\\text{mm}^4$. The permissible shear stress in the fillet welds is 100 $\\text{N/mm}^2$. The design shear strength of the section is governed by the capacity of the fillet welds.\n\nThe maximum shear force (in kN, round off to one decimal place) that can be carried by the section, is ______.",
+          "image": "q42.png",
+          "answer": "393.5,399.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Welded Connections"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "The singly reinforced concrete beam section shown in the figure (not drawn to the scale) is made of M25 grade concrete and Fe500 grade reinforcing steel. The total cross-sectional area of the tension steel is 942 $\\text{mm}^2$.\n\nAs per Limit State Design of IS 456:2000, the design moment capacity (in kN.m, round off to two decimal places) of the beam section, is ______.",
+          "image": "q43.png",
+          "answer": "158.00,158.80",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Limit State Design"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "A simply supported prismatic concrete beam of rectangular cross-section, having a span of 8 m, is prestressed with an effective prestressing force of 600 kN. The eccentricity of the prestressing tendon is zero at supports and varies linearly to a value of $e$ at the mid-span. In order to balance an external concentrated load of 12 kN applied at the mid-span, the required value of $e$ (in mm, round off to the nearest integer) of the tendon, is ______.",
+          "answer": "39,41",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Prestressed Concrete"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "Traffic volume count has been collected on a 2-lane road section which needs upgradation due to severe traffic flow condition. Maximum service flow rate per lane is observed as 1280 veh/h at level of service ‘C’. The Peak Hour Factor is reported as 0.78125. Historical traffic volume count provides Annual Average Daily Traffic as 12270 veh/day. Directional split of the traffic flow is observed to be 60:40. Assuming that traffic stream consists of ‘All Cars’ and all drivers are ‘Regular Commuters’, the number of extra lane(s) (round off to the next higher integer) to be provided, is ______.",
+          "answer": null,
+          "cancelled": true,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Highway Capacity",
+          "note": "The official key says MTA (marks to all)."
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "A vertical retaining wall of 5 m height has to support soil having unit weight of 18 $\\text{kN/m}^3$, effective cohesion of 12 $\\text{kN/m}^2$, and effective friction angle of $30^\\circ$. As per Rankine’s earth pressure theory and assuming that a tension crack has occurred, the lateral active thrust on the wall per meter length (in kN/m, round off to two decimal places), is ______.",
+          "answer": "21.00,23.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Earth Pressure"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "Water flows in the upward direction in a tank through 2.5 m thick sand layer as shown in the figure. The void ratio and specific gravity of sand are 0.58 and 2.7, respectively. The sand is fully saturated. Unit weight of water is 10 $\\text{kN/m}^3$.\n\nThe effective stress (in kPa, round off to two decimal places) at point A, located 1 m above the base of tank, is ______.",
+          "image": "q47.png",
+          "answer": "8.70,9.30",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Effective Stress"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "A 10 m thick clay layer is resting over a 3 m thick sand layer and is submerged. A fill of 2 m thick sand with unit weight of 20 $\\text{kN/m}^3$ is placed above the clay layer to accelerate the rate of consolidation of the clay layer. Coefficient of consolidation of clay is $9 \\times 10^{-2}$ $\\text{m}^2\\text{/year}$ and coefficient of volume compressibility of clay is $2.2 \\times 10^{-4}$ $\\text{m}^2\\text{/kN}$. Assume Taylor’s relation between time factor and average degree of consolidation.\n\nThe settlement (in mm, round off to two decimal places) of the clay layer, 10 years after the construction of the fill, is ______.",
+          "image": "q48.png",
+          "answer": "18.40,19.50",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Consolidation"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "Three reservoirs P, Q, and R are interconnected by pipes as shown in the figure (not drawn to the scale). Piezometric head at the junction S of the pipes is 100 m. Assume acceleration due to gravity as 9.81 $\\text{m/s}^2$ and density of water as 1000 $\\text{kg/m}^3$. The length of the pipe from junction S to the inlet of reservoir R is 180 m.\n\nConsidering head loss only due to friction (with friction factor of 0.03 for all the pipes), the height of water level in the lowermost reservoir R (in m, round off to one decimal place) with respect to the datum, is ______.",
+          "image": "q49.png",
+          "answer": "97.2,97.8",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Pipe Flow"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "In a homogeneous unconfined aquifer of area 3.00 $\\text{km}^2$, the water table was at an elevation of 102.00 m. After a natural recharge of volume 0.90 million cubic meter ($\\text{Mm}^3$), the water table rose to 103.20 m. After this recharge, ground water pumping took place and the water table dropped down to 101.20 m. The volume of ground water pumped after the natural recharge, expressed (in $\\text{Mm}^3$ and round off to two decimal places), is ______.",
+          "answer": "1.40,1.60",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Groundwater"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "A circular water tank of 2 m diameter has a circular orifice of diameter 0.1 m at the bottom. Water enters the tank steadily at a flow rate of 20 litre/s and escapes through the orifice. The coefficient of discharge of the orifice is 0.8. Consider the acceleration due to gravity as 9.81 $\\text{m/s}^2$ and neglect frictional losses. The height of the water level (in m, round off to two decimal places) in the tank at the steady state, is ______.",
+          "answer": "0.50,0.54",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Flow Measurement"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "Surface Overflow Rate (SOR) of a primary settling tank (discrete settling) is 20000 $\\text{litre/m}^2$ per day. Kinematic viscosity of water in the tank is $1.01 \\times 10^{-2}$ $\\text{cm}^2\\text{/s}$. Specific gravity of the settling particles is 2.64. Acceleration due to gravity is 9.81 $\\text{m/s}^2$. The minimum diameter (in μm, round off to one decimal place) of the particles that will be removed with 80% efficiency in the tank, is ______.",
+          "answer": "14.0,15.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Sedimentation"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "A gaseous chemical has a concentration of 41.6 $\\mu\\text{mol/m}^3$ in air at 1 atm pressure and temperature 293 K. The universal gas constant $R$ is $82.05 \\times 10^{-6}$ $(\\text{m}^3\\text{ atm)/(mol K)}$. Assuming that ideal gas law is valid, the concentration of the gaseous chemical (in ppm, round off to one decimal place), is ______.",
+          "answer": "0.9,1.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Air Pollution"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "A stream with a flow rate of 5 $\\text{m}^3\\text{/s}$ is having an ultimate BOD of 30 mg/litre. A wastewater discharge of 0.20 $\\text{m}^3\\text{/s}$ having $\\text{BOD}_5$ of 500 mg/litre joins the stream at a location and instantaneously gets mixed up completely. The cross-sectional area of the stream is 40 $\\text{m}^2$ which remains constant. BOD exertion rate constant is 0.3 per day (logarithm base to $e$). The BOD (in mg/litre, round off to two decimal places) remaining at 3 km downstream from the mixing location, is ______.",
+          "answer": "49.00,50.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Stream Pollution"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "The lengths and bearings of a traverse PQRS are:\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Segment} & \\text{Length (m)} & \\text{Bearing} \\\\ \\hline \\text{PQ} & 40 & 80^\\circ \\\\ \\hline \\text{QR} & 50 & 10^\\circ \\\\ \\hline \\text{RS} & 30 & 210^\\circ \\\\ \\hline \\end{array}$$\n\nThe length of line segment SP (in m, round off to two decimal places), is ______.",
+          "answer": "44.00,45.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geomatics Engineering",
+          "topic": "Traversing"
+        }
+      ]
+    }
+  ]
+}

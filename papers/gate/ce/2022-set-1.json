@@ -1,0 +1,947 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ce-2022-set-1",
+  "exam": "GATE",
+  "branch": "CE",
+  "year": 2022,
+  "set": 1,
+  "title": "GATE 2022 Civil Engineering, Set 1",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2026.iitg.ac.in",
+    "file": "CE1-2022.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "You should ______ when to say ______.",
+          "options": {
+            "A": "no / no",
+            "B": "no / know",
+            "C": "know / know",
+            "D": "know / no"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Verbal Ability"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Two straight lines pass through the origin $(x_0, y_0) = (0,0)$. One of them passes through the point $(x_1, y_1) = (1,3)$ and the other passes through the point $(x_2, y_2) = (1,2)$.\n\nWhat is the area enclosed between the straight lines in the interval $[0, 1]$ on the $x$-axis?",
+          "options": {
+            "A": "0.5",
+            "B": "1.0",
+            "C": "1.5",
+            "D": "2.0"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Coordinate Geometry"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "If\n$p : q = 1 : 2$\n$q : r = 4 : 3$\n$r : s = 4 : 5$\nand $u$ is 50% more than $s$, what is the ratio $p : u$?",
+          "options": {
+            "A": "$2 : 15$",
+            "B": "$16 : 15$",
+            "C": "$1 : 5$",
+            "D": "$16 : 45$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Ratio and Proportion"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Given the statements:\n\n• P is the sister of Q.\n• Q is the husband of R.\n• R is the mother of S.\n• T is the husband of P.\n\nBased on the above information, T is ______ of S.",
+          "options": {
+            "A": "the grandfather",
+            "B": "an uncle",
+            "C": "the father",
+            "D": "a brother"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Blood Relations"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "In the following diagram, the point R is the center of the circle. The lines PQ and ZV are tangential to the circle. The relation among the areas of the squares, PXWR, RUVZ and SPQT is",
+          "image": "ga-q5.png",
+          "options": {
+            "A": "Area of SPQT = Area of RUVZ = Area of PXWR",
+            "B": "Area of SPQT = Area of PXWR − Area of RUVZ",
+            "C": "Area of PXWR = Area of SPQT − Area of RUVZ",
+            "D": "Area of PXWR = Area of RUVZ − Area of SPQT"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Geometry"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Healthy eating is a critical component of healthy aging. When should one start eating healthy? It turns out that it is never too early. For example, babies who start eating healthy in the first year are more likely to have better overall health as they get older.\n\nWhich one of the following is the CORRECT logical inference based on the information in the above passage?",
+          "options": {
+            "A": "Healthy eating is important for those with good health conditions, but not for others",
+            "B": "Eating healthy can be started at any age, earlier the better",
+            "C": "Eating healthy and better overall health are more correlated at a young age, but not older age",
+            "D": "Healthy eating is more important for adults than kids"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical Inference"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "P invested ₹ 5000 per month for 6 months of a year and Q invested ₹ $x$ per month for 8 months of the year in a partnership business. The profit is shared in proportion to the total investment made in that year.\n\nIf at the end of that investment year, Q receives $\\frac{4}{9}$ of the total profit, what is the value of $x$ (in ₹)?",
+          "options": {
+            "A": "2500",
+            "B": "3000",
+            "C": "4687",
+            "D": "8437"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Partnership"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "The above frequency chart shows the frequency distribution of marks obtained by a set of students in an exam.\n\nFrom the data presented above, which one of the following is CORRECT?",
+          "image": "ga-q8.png",
+          "options": {
+            "A": "mean > mode > median",
+            "B": "mode > median > mean",
+            "C": "mode > mean > median",
+            "D": "median > mode > mean"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Data Interpretation"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "In the square grid shown on the left, a person standing at P2 position is required to move to P5 position.\n\nThe only movement allowed for a step involves, “two moves along one direction followed by one move in a perpendicular direction”. The permissible directions for movement are shown as dotted arrows in the right.\n\nFor example, a person at a given position Y can move only to the positions marked X on the right.\n\nWithout occupying any of the shaded squares at the end of each step, the minimum number of steps required to go from P2 to P5 is",
+          "image": "ga-q9.png",
+          "options": {
+            "A": "4",
+            "B": "5",
+            "C": "6",
+            "D": "7"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Spatial Aptitude"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a cube made by folding a single sheet of paper of appropriate shape.\n\nThe interior faces of the cube are all blank. However, the exterior faces that are not visible in the above view may not be blank.\n\nWhich one of the following represents a possible unfolding of the cube?",
+          "image": "ga-q10.png",
+          "cancelled": true,
+          "optionImages": {
+            "A": "ga-q10-a.png",
+            "B": "ga-q10-b.png",
+            "C": "ga-q10-c.png",
+            "D": "ga-q10-d.png"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Cube Folding",
+          "note": "Official key: MTA (marks to all)"
+        }
+      ]
+    },
+    {
+      "title": "Civil Engineering",
+      "questions": [
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following expression:\n\n$$z = \\sin(y + it) + \\cos(y - it)$$\n\nwhere $z$, $y$, and $t$ are variables, and $i = \\sqrt{-1}$ is a complex number. The partial differential equation derived from the above expression is",
+          "options": {
+            "A": "$\\frac{\\partial^2 z}{\\partial t^2} + \\frac{\\partial^2 z}{\\partial y^2} = 0$",
+            "B": "$\\frac{\\partial^2 z}{\\partial t^2} - \\frac{\\partial^2 z}{\\partial y^2} = 0$",
+            "C": "$\\frac{\\partial z}{\\partial t} - i\\frac{\\partial z}{\\partial y} = 0$",
+            "D": "$\\frac{\\partial z}{\\partial t} + i\\frac{\\partial z}{\\partial y} = 0$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Partial Differential Equations"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "For the equation\n\n$$\\frac{d^3 y}{dx^3} + x\\left(\\frac{dy}{dx}\\right)^{3/2} + x^2 y = 0$$\n\nthe correct description is",
+          "options": {
+            "A": "an ordinary differential equation of order 3 and degree 2.",
+            "B": "an ordinary differential equation of order 3 and degree 3.",
+            "C": "an ordinary differential equation of order 2 and degree 3.",
+            "D": "an ordinary differential equation of order 3 and degree 3/2."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Ordinary Differential Equations"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "The hoop stress at a point on the surface of a thin cylindrical pressure vessel is computed to be 30.0 MPa. The value of maximum shear stress at this point is",
+          "options": {
+            "A": "7.5 MPa",
+            "B": "15.0 MPa",
+            "C": "30.0 MPa",
+            "D": "22.5 MPa"
+          },
+          "answer": "A",
+          "alsoAccepted": [
+            "B"
+          ],
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Thin Cylinders",
+          "note": "Official key: A OR B"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "In the context of elastic theory of reinforced concrete, the modular ratio is defined as the ratio of",
+          "options": {
+            "A": "Young’s modulus of elasticity of reinforcement material to Young’s modulus of elasticity of concrete.",
+            "B": "Young’s modulus of elasticity of concrete to Young’s modulus of elasticity of reinforcement material.",
+            "C": "shear modulus of reinforcement material to the shear modulus of concrete.",
+            "D": "Young’s modulus of elasticity of reinforcement material to the shear modulus of concrete."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Modular Ratio"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following equations is correct for the Pozzolanic reaction?",
+          "options": {
+            "A": "$\\text{Ca(OH)}_2$ + Reactive Superplasticiser + $\\text{H}_2\\text{O} \\rightarrow$ C-S-H",
+            "B": "$\\text{Ca(OH)}_2$ + Reactive Silicon dioxide + $\\text{H}_2\\text{O} \\rightarrow$ C-S-H",
+            "C": "$\\text{Ca(OH)}_2$ + Reactive Sulphates + $\\text{H}_2\\text{O} \\rightarrow$ C-S-H",
+            "D": "$\\text{Ca(OH)}_2$ + Reactive Sulphur + $\\text{H}_2\\text{O} \\rightarrow$ C-S-H"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Construction Materials and Management",
+          "topic": "Pozzolanic Reaction"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the cross-section of a beam made up of thin uniform elements having thickness $t$ $(t \\ll a)$ shown in the figure. The $(x, y)$ coordinates of the points along the center-line of the cross-section are given in the figure.\n\nThe coordinates of the shear center of this cross-section are:",
+          "image": "q16.png",
+          "options": {
+            "A": "$x = 0,\\ y = 3a$",
+            "B": "$x = 2a,\\ y = 2a$",
+            "C": "$x = -a,\\ y = 2a$",
+            "D": "$x = -2a,\\ y = a$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Shear Center"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "Four different soils are classified as CH, ML, SP, and SW, as per the Unified Soil Classification System. Which one of the following options correctly represents their arrangement in the decreasing order of hydraulic conductivity?",
+          "options": {
+            "A": "SW, SP, ML, CH",
+            "B": "CH, ML, SP, SW",
+            "C": "SP, SW, CH, ML",
+            "D": "ML, SP, CH, SW"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Hydraulic Conductivity"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $\\sigma'_v$ and $\\sigma'_h$ denote the effective vertical stress and effective horizontal stress, respectively. Which one of the following conditions must be satisfied for a soil element to reach the failure state under Rankine’s passive earth pressure condition?",
+          "options": {
+            "A": "$\\sigma'_v < \\sigma'_h$",
+            "B": "$\\sigma'_v > \\sigma'_h$",
+            "C": "$\\sigma'_v = \\sigma'_h$",
+            "D": "$\\sigma'_v + \\sigma'_h = 0$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Earth Pressure"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "With respect to fluid flow, match the following in Column X with Column Y:\n\n$$\\begin{array}{|l|l|}\\hline \\text{Column X} & \\text{Column Y} \\\\ \\hline \\text{(P) Viscosity} & \\text{(I) Mach number} \\\\ \\hline \\text{(Q) Gravity} & \\text{(II) Reynolds number} \\\\ \\hline \\text{(R) Compressibility} & \\text{(III) Euler number} \\\\ \\hline \\text{(S) Pressure} & \\text{(IV) Froude number} \\\\ \\hline \\end{array}$$\n\nWhich one of the following combinations is correct?",
+          "options": {
+            "A": "(P) – (II), (Q) – (IV), (R) – (I), (S) – (III)",
+            "B": "(P) – (III), (Q) – (IV), (R) – (I), (S) – (II)",
+            "C": "(P) – (IV), (Q) – (II), (R) – (I), (S) – (III)",
+            "D": "(P) – (II), (Q) – (IV), (R) – (III), (S) – (I)"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Dimensionless Numbers"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $\\psi$ represent soil suction head and $K$ represent hydraulic conductivity of the soil. If the soil moisture content $\\theta$ increases, which one of the following statements is TRUE?",
+          "options": {
+            "A": "$\\psi$ decreases and $K$ increases.",
+            "B": "$\\psi$ increases and $K$ decreases.",
+            "C": "Both $\\psi$ and $K$ decrease.",
+            "D": "Both $\\psi$ and $K$ increase."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Soil Moisture"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "A rectangular channel with Gradually Varied Flow (GVF) has a changing bed slope. If the change is from a steeper slope to a steep slope, the resulting GVF profile is",
+          "options": {
+            "A": "$\\text{S}_3$",
+            "B": "$\\text{S}_1$",
+            "C": "$\\text{S}_2$",
+            "D": "either $\\text{S}_1$ or $\\text{S}_2$, depending on the magnitude of the slopes"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Gradually Varied Flow"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "The total hardness in raw water is 500 milligram per liter as $\\text{CaCO}_3$. The total hardness of this raw water, expressed in milligram equivalent per liter, is\n\n(Consider the atomic weights of Ca, C, and O as 40 g/mol, 12 g/mol, and 16 g/mol, respectively.)",
+          "options": {
+            "A": "10",
+            "B": "100",
+            "C": "1",
+            "D": "5"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Hardness of Water"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "An aerial photograph is taken from a flight at a height of 3.5 km above mean sea level, using a camera of focal length 152 mm. If the average ground elevation is 460 m above mean sea level, then the scale of the photograph is",
+          "options": {
+            "A": "1 : 20000",
+            "B": "1 : 20",
+            "C": "1 : 100000",
+            "D": "1 : 2800"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geomatics Engineering",
+          "topic": "Photogrammetry"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "A line between stations P and Q laid on a slope of 1 in 5 was measured as 350 m using a 50 m tape. The tape is known to be short by 0.1 m.\n\nThe corrected horizontal length (in m) of the line PQ will be",
+          "options": {
+            "A": "342.52",
+            "B": "349.30",
+            "C": "356.20",
+            "D": "350.70"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geomatics Engineering",
+          "topic": "Tape Corrections"
+        },
+        {
+          "number": 25,
+          "type": "MULTIPLE_CORRECT",
+          "text": "The matrix $\\boldsymbol{M}$ is defined as\n\n$$\\boldsymbol{M} = \\begin{bmatrix} 1 & 3 \\\\ 4 & 2 \\end{bmatrix}$$\n\nand has eigenvalues 5 and $-2$. The matrix $\\boldsymbol{Q}$ is formed as\n\n$$\\boldsymbol{Q} = \\boldsymbol{M}^3 - 4\\boldsymbol{M}^2 - 2\\boldsymbol{M}$$\n\nWhich of the following is/are the eigenvalue(s) of matrix $\\boldsymbol{Q}$ ?",
+          "options": {
+            "A": "15",
+            "B": "25",
+            "C": "$-20$",
+            "D": "$-30$"
+          },
+          "answer": "A,C",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 26,
+          "type": "MULTIPLE_CORRECT",
+          "text": "For wastewater coming from a wood pulping industry, Chemical Oxygen Demand (COD) and 5-day Biochemical Oxygen Demand ($\\text{BOD}_5$) were determined. For this wastewater, which of the following statement(s) is/are correct?",
+          "options": {
+            "A": "$\\text{COD} > \\text{BOD}_5$",
+            "B": "$\\text{COD} \\neq \\text{BOD}_5$",
+            "C": "$\\text{COD} < \\text{BOD}_5$",
+            "D": "$\\text{COD} = \\text{BOD}_5$"
+          },
+          "answer": "A,B",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "BOD and COD"
+        },
+        {
+          "number": 27,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Which of the following process(es) can be used for conversion of salt water into fresh water?",
+          "options": {
+            "A": "Microfiltration",
+            "B": "Electrodialysis",
+            "C": "Ultrafiltration",
+            "D": "Reverse osmosis"
+          },
+          "answer": "B,D",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Desalination"
+        },
+        {
+          "number": 28,
+          "type": "MULTIPLE_CORRECT",
+          "text": "A horizontal curve is to be designed in a region with limited space. Which of the following measure(s) can be used to decrease the radius of curvature?",
+          "options": {
+            "A": "Decrease the design speed.",
+            "B": "Increase the superelevation.",
+            "C": "Increase the design speed.",
+            "D": "Restrict vehicles with higher weight from using the facility."
+          },
+          "answer": "A,B",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Horizontal Curves"
+        },
+        {
+          "number": 29,
+          "type": "NUMERIC",
+          "text": "Consider the following recursive iteration scheme for different values of variable $P$ with the initial guess $x_1 = 1$:\n\n$$x_{n+1} = \\frac{1}{2}\\left(x_n + \\frac{P}{x_n}\\right), \\quad n = 1, 2, 3, 4, 5$$\n\nFor $P = 2$, $x_5$ is obtained to be 1.414, rounded-off to three decimal places. For $P = 3$, $x_5$ is obtained to be 1.732, rounded-off to three decimal places.\n\nIf $P = 10$, the numerical value of $x_5$ is ______ . (round off to three decimal places)",
+          "answer": "3.100,3.200",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Newton-Raphson Method"
+        },
+        {
+          "number": 30,
+          "type": "NUMERIC",
+          "text": "The Fourier cosine series of a function is given by:\n\n$$f(x) = \\sum_{n=0}^{\\infty} f_n \\cos nx$$\n\nFor $f(x) = \\cos^4 x$, the numerical value of $(f_4 + f_5)$ is ______ . (round off to three decimal places)",
+          "answer": "0.120,0.130",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Fourier Series"
+        },
+        {
+          "number": 31,
+          "type": "NUMERIC",
+          "text": "An uncompacted heap of soil has a volume of 10000 $\\text{m}^3$ and void ratio of 1. If the soil is compacted to a volume of 7500 $\\text{m}^3$, then the corresponding void ratio of the compacted soil is ______. (round off to one decimal place)",
+          "answer": "0.5",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Void Ratio"
+        },
+        {
+          "number": 32,
+          "type": "NUMERIC",
+          "text": "A concentrated vertical load of 3000 kN is applied on a horizontal ground surface. Points P and Q are at depths 1 m and 2 m below the ground, respectively, along the line of application of the load. Considering the ground to be a linearly elastic, isotropic, semi-infinite medium, the ratio of the increase in vertical stress at P to the increase in vertical stress at Q is ______. (in integer)",
+          "answer": "4",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Stress Distribution"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "At a site, Static Cone Penetration Test was carried out. The measured point (tip) resistance $q_c$ was 1000 kPa at a certain depth. The friction ratio ($f_r$) was estimated as 1 % at the same depth.\n\nThe value of sleeve (side) friction (in kPa) at that depth was ______ . (in integer)",
+          "answer": "10",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Cone Penetration Test"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "During a particular stage of the growth of a crop, the consumptive use of water is 2.8 mm/day. The amount of water available in the soil is 50 % of the maximum depth of available water in the root zone. Consider the maximum root zone depth of the crop as 80 mm and the irrigation efficiency as 70 %.\n\nThe interval between irrigation (in days) will be ______. (round off to the nearest integer)",
+          "cancelled": true,
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Irrigation",
+          "note": "Official key: MTA (marks to all)"
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "The bearing of a survey line is $\\text{N}31^\\circ 17'\\text{W}$. Its azimuth observed from north is ______ deg. (round off to two decimal places)",
+          "answer": "328.60,328.80",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Geomatics Engineering",
+          "topic": "Bearings"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "The Cartesian coordinates of a point P in a right-handed coordinate system are (1, 1, 1). The transformed coordinates of P due to a $45^\\circ$ clockwise rotation of the coordinate system about the positive $x$-axis are",
+          "options": {
+            "A": "$(1, 0, \\sqrt{2})$",
+            "B": "$(1, 0, -\\sqrt{2})$",
+            "C": "$(-1, 0, \\sqrt{2})$",
+            "D": "$(-1, 0, -\\sqrt{2})$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Coordinate Transformation"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "A semi-circular bar of radius $R$ m, in a vertical plane, is fixed at the end G, as shown in the figure. A horizontal load of magnitude $P$ kN is applied at the end H. The magnitude of the axial force, shear force, and bending moment at point Q for $\\theta = 45^\\circ$, respectively, are",
+          "image": "q37.png",
+          "options": {
+            "A": "$\\frac{P}{\\sqrt{2}}$ kN, $\\frac{P}{\\sqrt{2}}$ kN, and $\\frac{PR}{\\sqrt{2}}$ kNm",
+            "B": "$\\frac{P}{\\sqrt{2}}$ kN, $\\frac{P}{\\sqrt{2}}$ kN, and 0 kNm",
+            "C": "0 kN, $\\frac{P}{\\sqrt{2}}$ kN, and $\\frac{PR}{\\sqrt{2}}$ kNm",
+            "D": "$\\frac{P}{\\sqrt{2}}$ kN, 0 kN, and $\\frac{PR}{\\sqrt{2}}$ kNm"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Internal Forces"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "A weld is used for joining an angle section ISA 100 mm × 100 mm × 10 mm to a gusset plate of thickness 15 mm to transmit a tensile load. The permissible stress in the angle is 150 MPa and the permissible shear stress on the section through the throat of the fillet weld is 108 MPa. The location of the centroid of the angle is represented by $C_{yy}$ in the figure, where $C_{yy}$ = 28.4 mm. The area of cross-section of the angle is 1903 $\\text{mm}^2$. Assuming the effective throat thickness of the weld to be 0.7 times the given weld size, the lengths $L_1$ and $L_2$ (rounded-off to the nearest integer) of the weld required to transmit a load equal to the full strength of the tension member are, respectively",
+          "image": "q38.png",
+          "options": {
+            "A": "541 mm and 214 mm",
+            "B": "214 mm and 541 mm",
+            "C": "380 mm and 151 mm",
+            "D": "151 mm and 380 mm"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Welded Connections"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "The project activities are given in the following table along with the duration and dependency.\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Activities} & \\text{Duration (days)} & \\text{Depends on} \\\\ \\hline \\text{P} & 10 & \\text{-} \\\\ \\hline \\text{Q} & 12 & \\text{-} \\\\ \\hline \\text{R} & 5 & \\text{P} \\\\ \\hline \\text{S} & 10 & \\text{Q} \\\\ \\hline \\text{T} & 10 & \\text{P, Q} \\\\ \\hline \\end{array}$$\n\nWhich one of the following combinations is correct?",
+          "options": {
+            "A": "Total duration of the project = 22 days, Critical path is $\\text{Q} \\rightarrow \\text{S}$",
+            "B": "Total duration of the project = 20 days, Critical path is $\\text{Q} \\rightarrow \\text{T}$",
+            "C": "Total duration of the project = 22 days, Critical path is $\\text{P} \\rightarrow \\text{T}$",
+            "D": "Total duration of the project = 20 days, Critical path is $\\text{P} \\rightarrow \\text{R}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Construction Materials and Management",
+          "topic": "Critical Path Method"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "The correct match between the physical states of the soils given in Group I and the governing conditions given in Group II is\n\n$$\\begin{array}{|l|l|}\\hline \\text{Group I} & \\text{Group II} \\\\ \\hline \\begin{array}{l}\\text{1. normally}\\\\ \\text{consolidated soil}\\end{array} & \\text{P. sensitivity > 16} \\\\ \\hline \\text{2. quick clay} & \\text{Q. dilation angle = 0} \\\\ \\hline \\begin{array}{l}\\text{3. sand in}\\\\ \\text{critical state}\\end{array} & \\text{R. liquid limit > 50} \\\\ \\hline \\begin{array}{l}\\text{4. clay of high}\\\\ \\text{plasticity}\\end{array} & \\begin{array}{l}\\text{S. over consolidation}\\\\ \\text{ratio = 1}\\end{array} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "1-S, 2-P, 3-Q, 4-R",
+            "B": "1-Q, 2-S, 3-P, 4-R",
+            "C": "1-Q, 2-P, 3-R, 4-S",
+            "D": "1-S, 2-Q, 3-P, 4-R"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Soil States"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "As per Rankine’s theory of earth pressure, the inclination of failure planes is $\\left(45 + \\frac{\\phi}{2}\\right)^\\circ$ with respect to the direction of the minor principal stress.\n\nThe above statement is correct for which one of the following options?",
+          "options": {
+            "A": "Only the active state and not the passive state",
+            "B": "Only the passive state and not the active state",
+            "C": "Both active as well as passive states",
+            "D": "Neither active nor passive state"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Earth Pressure"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "Henry’s law constant for transferring $\\text{O}_2$ from air into water, at room temperature, is $1.3\\ \\frac{\\text{mmol}}{\\text{liter-atm}}$ . Given that the partial pressure of $\\text{O}_2$ in the atmosphere is 0.21 atm, the concentration of dissolved oxygen (mg/liter) in water in equilibrium with the atmosphere at room temperature is\n\n(Consider the molecular weight of $\\text{O}_2$ as 32 g/mol)",
+          "options": {
+            "A": "8.7",
+            "B": "0.8",
+            "C": "198.1",
+            "D": "0.2"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environmental Engineering",
+          "topic": "Henry's Law"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "In a water sample, the concentrations of $\\text{Ca}^{2+}$, $\\text{Mg}^{2+}$ and $\\text{HCO}_3^-$ are 100 mg/L, 36 mg/L and 122 mg/L, respectively. The atomic masses of various elements are: Ca = 40, Mg = 24, H = 1, C = 12, O = 16.\n\nThe total hardness and the temporary hardness in the water sample (in mg/L as $\\text{CaCO}_3$) will be",
+          "options": {
+            "A": "400 and 100, respectively.",
+            "B": "400 and 300, respectively.",
+            "C": "500 and 100, respectively.",
+            "D": "800 and 200, respectively."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environmental Engineering",
+          "topic": "Hardness of Water"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the four points P, Q, R, and S shown in the Greenshields fundamental speed-flow diagram. Denote their corresponding traffic densities by $k_\\text{P}$, $k_\\text{Q}$, $k_\\text{R}$, and $k_\\text{S}$, respectively. The correct order of these densities is",
+          "image": "q44.png",
+          "options": {
+            "A": "$k_\\text{P} > k_\\text{Q} > k_\\text{R} > k_\\text{S}$",
+            "B": "$k_\\text{S} > k_\\text{R} > k_\\text{Q} > k_\\text{P}$",
+            "C": "$k_\\text{Q} > k_\\text{R} > k_\\text{S} > k_\\text{P}$",
+            "D": "$k_\\text{Q} > k_\\text{R} > k_\\text{P} > k_\\text{S}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Flow Theory"
+        },
+        {
+          "number": 45,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Let $\\max\\{a, b\\}$ denote the maximum of two real numbers $a$ and $b$.\n\nWhich of the following statement(s) is/are TRUE about the function $f(x) = \\max\\{3 - x, x - 1\\}$ ?",
+          "options": {
+            "A": "It is continuous on its domain.",
+            "B": "It has a local minimum at $x = 2$.",
+            "C": "It has a local maximum at $x = 2$.",
+            "D": "It is differentiable on its domain."
+          },
+          "answer": "A,B",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Continuity and Differentiability"
+        },
+        {
+          "number": 46,
+          "type": "MULTIPLE_CORRECT",
+          "text": "A horizontal force of $P$ kN is applied to a homogeneous body of weight 25 kN, as shown in the figure. The coefficient of friction between the body and the floor is 0.3. Which of the following statement(s) is/are correct?",
+          "image": "q46.png",
+          "options": {
+            "A": "The motion of the body will occur by overturning.",
+            "B": "Sliding of the body never occurs.",
+            "C": "No motion occurs for $P \\leq 6$ kN.",
+            "D": "The motion of the body will occur by sliding only."
+          },
+          "answer": "A,C",
+          "alsoAccepted": [
+            "A,B,C"
+          ],
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Friction",
+          "note": "Official key: A, C OR A, B, C"
+        },
+        {
+          "number": 47,
+          "type": "MULTIPLE_CORRECT",
+          "text": "In the context of cross-drainage structures, the correct statement(s) regarding the relative positions of a natural drain (stream/river) and an irrigation canal, is/are",
+          "options": {
+            "A": "In an aqueduct, natural drain water goes under the irrigation canal, whereas in a super-passage, natural drain water goes over the irrigation canal.",
+            "B": "In a level crossing, natural drain water goes through the irrigation canal.",
+            "C": "In an aqueduct, natural drain water goes over the irrigation canal, whereas in a super-passage, natural drain water goes under the irrigation canal.",
+            "D": "In a canal syphon, natural drain water goes through the irrigation canal."
+          },
+          "answer": "A,B",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Cross-Drainage Works"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "Consider the differential equation\n\n$$\\frac{\\mathrm{d}y}{\\mathrm{d}x} = 4(x + 2) - y$$\n\nFor the initial condition $y = 3$ at $x = 1$, the value of $y$ at $x = 1.4$ obtained using Euler’s method with a step-size of 0.2 is ______. (round off to one decimal place)",
+          "answer": "6.3,6.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Euler's Method"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "A set of observations of independent variable ($x$) and the corresponding dependent variable ($y$) is given below.\n\n$$\\begin{array}{|c|c|c|c|c|}\\hline x & 5 & 2 & 4 & 3 \\\\ \\hline y & 16 & 10 & 13 & 12 \\\\ \\hline \\end{array}$$\n\nBased on the data, the coefficient $a$ of the linear regression model\n\n$$y = a + bx$$\n\nis estimated as 6.1.\n\nThe coefficient $b$ is ______ . (round off to one decimal place)",
+          "answer": "1.9",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Linear Regression"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "The plane truss shown in the figure is subjected to an external force $P$. It is given that $P$ = 70 kN, $a$ = 2 m, and $b$ = 3 m.\n\nThe magnitude (absolute value) of force (in kN) in member $EF$ is ______. (round off to the nearest integer)",
+          "image": "q50.png",
+          "answer": "28,32",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Trusses"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "Consider the linearly elastic plane frame shown in the figure. Members $HF$, $FK$ and $FG$ are welded together at joint $F$. Joints $K$, $G$ and $H$ are fixed supports. A counter-clockwise moment $M$ is applied at joint $F$. Consider flexural rigidity $EI = 10^5\\ \\text{kN-m}^2$ for each member and neglect axial deformations.\n\nIf the magnitude (absolute value) of the support moment at $H$ is 10 kN-m, the magnitude (absolute value) of the applied moment $M$ (in kN-m) to maintain static equilibrium is ______. (round off to the nearest integer)",
+          "image": "q51.png",
+          "answer": "57,63",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Indeterminate Frames"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "Consider a simply supported beam PQ as shown in the figure. A truck having 100 kN on the front axle and 200 kN on the rear axle, moves from left to right. The spacing between the axles is 3 m. The maximum bending moment at point R is ______ kNm. (in integer)",
+          "image": "q52.png",
+          "answer": "180",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Influence Lines"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "A reinforced concrete beam with rectangular cross section (width = 300 mm, effective depth = 580 mm) is made of M30 grade concrete. It has 1% longitudinal tension reinforcement of Fe 415 grade steel. The design shear strength for this beam is 0.66 $\\text{N/mm}^2$. The beam has to resist a factored shear force of 440 kN. The spacing of two-legged, 10 mm diameter vertical stirrups of Fe 415 grade steel is ______ mm. (round off to the nearest integer)",
+          "answer": "100,102",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Shear Design of Beams"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "A square concrete pile of 10 m length is driven into a deep layer of uniform homogeneous clay. Average unconfined compressive strength of the clay, determined through laboratory tests on undisturbed samples extracted from the clay layer, is 100 kPa. If the ultimate compressive load capacity of the driven pile is 632 kN, the required width of the pile is ______ mm. (in integer)\n\n(Bearing capacity factor $N_c$ = 9; adhesion factor $\\alpha$ = 0.7)",
+          "answer": "400",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Pile Foundations"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "A raft foundation of 30 m × 25 m is proposed to be constructed at a depth of 8 m in a sand layer. A 25 m thick saturated clay layer exists 2 m below the base of the raft foundation. Below the clay layer, a dense sand layer exists at the site. A 25 mm thick undisturbed sample was collected from the mid-depth of the clay layer and tested in a laboratory oedometer under double drainage condition. It was found that the soil sample had undergone 50 % consolidation settlement in 10 minutes.\n\nThe time (in days) required for 25 % consolidation settlement of the raft foundation will be ______. (round off to the nearest integer)",
+          "answer": "1730,1740",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Consolidation"
+        },
+        {
+          "number": 56,
+          "type": "NUMERIC",
+          "text": "A two-hour duration storm event with uniform excess rainfall of 3 cm occurred on a watershed. The ordinates of streamflow hydrograph resulting from this event are given in the table.\n\n$$\\begin{array}{|c|c|c|c|c|c|c|c|c|}\\hline \\begin{array}{c}\\text{Time}\\\\ \\text{(hours)}\\end{array} & 0 & 1 & 2 & 3 & 4 & 5 & 6 & 7 \\\\ \\hline \\begin{array}{c}\\text{Streamflow}\\\\ (\\text{m}^3\\text{/s})\\end{array} & 10 & 16 & 34 & 40 & 31 & 25 & 16 & 10 \\\\ \\hline \\end{array}$$\n\nConsidering a constant baseflow of 10 $\\text{m}^3\\text{/s}$, the peak flow ordinate (in $\\text{m}^3\\text{/s}$) of one-hour unit hydrograph for the watershed is ______ . (in integer)",
+          "answer": "12",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Unit Hydrograph"
+        },
+        {
+          "number": 57,
+          "type": "NUMERIC",
+          "text": "Two reservoirs are connected by two parallel pipes of equal length and of diameters 20 cm and 10 cm, as shown in the figure (not drawn to scale). When the difference in the water levels of the reservoirs is 5 m, the ratio of discharge in the larger diameter pipe to the discharge in the smaller diameter pipe is ______. (round off to two decimal places)\n\n(Consider only loss due to friction and neglect all other losses. Assume the friction factor to be the same for both the pipes)",
+          "image": "q57.png",
+          "answer": "5.60,5.70",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Pipe Flow"
+        },
+        {
+          "number": 58,
+          "type": "NUMERIC",
+          "text": "Depth of water flowing in a 3 m wide rectangular channel is 2 m. The channel carries a discharge of 12 $\\text{m}^3\\text{/s}$. Take $g = 9.8\\ \\text{m/s}^2$.\n\nThe bed width (in m) at contraction, which just causes the critical flow, is ______ without changing the upstream water level. (round off to two decimal places)",
+          "answer": "2.05,2.35",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Open Channel Flow"
+        },
+        {
+          "number": 59,
+          "type": "NUMERIC",
+          "text": "A wastewater sample contains two nitrogen species, namely ammonia and nitrate. Consider the atomic weight of N, H, and O as 14 g/mol, 1 g/mol, and 16 g/mol, respectively. In this wastewater, the concentration of ammonia is 34 mg $\\text{NH}_3$/liter and that of nitrate is 6.2 mg $\\text{NO}_3^-$/liter. The total nitrogen concentration in this wastewater is ______ milligram nitrogen per liter. (round off to one decimal place)",
+          "answer": "29.0,30.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Nitrogen in Wastewater"
+        },
+        {
+          "number": 60,
+          "type": "NUMERIC",
+          "text": "A 2 % sewage sample (in distilled water) was incubated for 3 days at 27 °C temperature. After incubation, a dissolved oxygen depletion of 10 mg/L was recorded. The biochemical oxygen demand (BOD) rate constant at 27 °C was found to be 0.23 $\\text{day}^{-1}$ (at base $e$).\n\nThe ultimate BOD (in mg/L) of the sewage will be ______. (round off to the nearest integer)",
+          "answer": "1000,1005",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Biochemical Oxygen Demand"
+        },
+        {
+          "number": 61,
+          "type": "NUMERIC",
+          "text": "A water treatment plant has a sedimentation basin of depth 3 m, width 5 m, and length 40 m. The water inflow rate is 500 $\\text{m}^3\\text{/h}$. The removal fraction of particles having a settling velocity of 1.0 m/h is ______. (round off to one decimal place)\n\n(Consider the particle density as 2650 $\\text{kg/m}^3$ and liquid density as 991 $\\text{kg/m}^3$)",
+          "answer": "0.38,0.42",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Sedimentation"
+        },
+        {
+          "number": 62,
+          "type": "NUMERIC",
+          "text": "A two-phase signalized intersection is designed with a cycle time of 100 s. The amber and red times for each phase are 4 s and 50 s, respectively. If the total lost time per phase due to start-up and clearance is 2 s, the effective green time of each phase is ______ s. (in integer)",
+          "answer": "48",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Signals"
+        },
+        {
+          "number": 63,
+          "type": "NUMERIC",
+          "text": "At a traffic intersection, cars and buses arrive randomly according to independent Poisson processes at an average rate of 4 vehicles per hour and 2 vehicles per hour, respectively. The probability of observing at least 2 vehicles in 30 minutes is ______. (round off to two decimal places)",
+          "answer": "0.78,0.82",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Poisson Arrivals"
+        },
+        {
+          "number": 64,
+          "type": "NUMERIC",
+          "text": "The vehicle count obtained in every 10 minute interval of a traffic volume survey done in peak one hour is given below.\n\n$$\\begin{array}{|c|c|}\\hline \\begin{array}{c}\\text{Time Interval}\\\\ \\text{(in minutes)}\\end{array} & \\text{Vehicle Count} \\\\ \\hline \\text{0 – 10} & 10 \\\\ \\hline \\text{10 – 20} & 11 \\\\ \\hline \\text{20 – 30} & 12 \\\\ \\hline \\text{30 – 40} & 15 \\\\ \\hline \\text{40 – 50} & 13 \\\\ \\hline \\text{50 – 60} & 11 \\\\ \\hline \\end{array}$$\n\nThe peak hour factor (PHF) for 10 minute sub-interval is ______. (round off to one decimal place)",
+          "answer": "0.8",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Peak Hour Factor"
+        },
+        {
+          "number": 65,
+          "type": "NUMERIC",
+          "text": "For the dual-wheel carrying assembly shown in the figure, P is the load on each wheel, $a$ is the radius of the contact area of the wheel, $s$ is the spacing between the wheels, and $d$ is the clear distance between the wheels. Assuming that the ground is an elastic, homogeneous, and isotropic half space, the ratio of Equivalent Single Wheel Load (ESWL) at depth $z = d/2$ to the ESWL at depth $z = 2s$ is ______. (round off to one decimal place)\n\n(Consider the influence angle to be $45^\\circ$ for the linear dispersion of stress with depth)",
+          "image": "q65.png",
+          "answer": "0.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Equivalent Single Wheel Load"
+        }
+      ]
+    }
+  ]
+}

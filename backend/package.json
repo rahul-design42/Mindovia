@@ -12,6 +12,7 @@
     "db:backup": "ts-node --transpile-only src/scripts/backupDb.ts",
     "db:restore": "ts-node --transpile-only src/scripts/restoreDb.ts",
     "make-admin": "ts-node --transpile-only src/scripts/makeAdmin.ts",
+    "papers:upload": "ts-node --transpile-only src/scripts/uploadPapers.ts",
     "test": "node -r ts-node/register/transpile-only --test src/tests/*.test.ts",
     "dev:local": "ts-node --transpile-only src/scripts/devLocal.ts"
   },

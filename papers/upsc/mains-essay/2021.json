@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "1.0",
+  "id": "upsc-mains-essay-2021",
+  "exam": "UPSC",
+  "branch": "MAINS-ESSAY",
+  "year": 2021,
+  "set": null,
+  "title": "UPSC Civil Services Main Examination 2021, Essay",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 250,
+  "totalQuestions": 8,
+  "source": {
+    "site": "https://www.upsc.gov.in/archived-exam-documents/question-papers/",
+    "file": "essay-4-1.pdf",
+    "answerKey": "none"
+  },
+  "sections": [
+    {
+      "title": "Section A",
+      "instruction": "Write TWO Essays, choosing ONE from each of the Sections A and B, in about 1000–1200 words each.",
+      "attempt": 1,
+      "questions": [
+        {
+          "number": 1,
+          "type": "DESCRIPTIVE",
+          "text": "The process of self-discovery has now been technologically outsourced.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Technology and the self"
+        },
+        {
+          "number": 2,
+          "type": "DESCRIPTIVE",
+          "text": "Your perception of me is a reflection of you; my reaction to you is an awareness of me.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Perception and self-awareness"
+        },
+        {
+          "number": 3,
+          "type": "DESCRIPTIVE",
+          "text": "Philosophy of wantlessness is Utopian, while materialism is a chimera.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Wantlessness and materialism"
+        },
+        {
+          "number": 4,
+          "type": "DESCRIPTIVE",
+          "text": "The real is rational and the rational is real.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Reality and reason"
+        }
+      ]
+    },
+    {
+      "title": "Section B",
+      "instruction": "Write TWO Essays, choosing ONE from each of the Sections A and B, in about 1000–1200 words each.",
+      "attempt": 1,
+      "questions": [
+        {
+          "number": 5,
+          "type": "DESCRIPTIVE",
+          "text": "Hand that rocks the cradle rules the world.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Motherhood and women's influence"
+        },
+        {
+          "number": 6,
+          "type": "DESCRIPTIVE",
+          "text": "What is research, but a blind date with knowledge!",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Research and knowledge"
+        },
+        {
+          "number": 7,
+          "type": "DESCRIPTIVE",
+          "text": "History repeats itself, first as a tragedy, second as a farce.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Lessons of history"
+        },
+        {
+          "number": 8,
+          "type": "DESCRIPTIVE",
+          "text": "There are better practices to “best practices”.",
+          "options": {},
+          "answer": null,
+          "marks": 125,
+          "negativeMarks": 0,
+          "wordLimit": 1200,
+          "subject": "Essay",
+          "topic": "Improvement and innovation"
+        }
+      ]
+    }
+  ]
+}

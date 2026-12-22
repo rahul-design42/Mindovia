@@ -201,7 +201,7 @@ export const FeesService = {
   /* ---------- for staff ---------- */
 
   async overview(institutionId: string, userId: string) {
-    const { institution, can } = await memberWith(institutionId, userId, 'fees');
+    const { institution, can, viewer } = await memberWith(institutionId, userId, 'fees');
     const [classes, plans, all, claims] = await Promise.all([
       Class.find({ institutionId }).sort({ name: 1 }).select('name students').lean() as Promise<any[]>,
       FeePlan.find({ institutionId }).select('classId').lean() as Promise<any[]>,
@@ -218,7 +218,7 @@ export const FeesService = {
       return n;
     };
     return {
-      account: await accountOf(institutionId), canChangeAccount: can('fees.account'),
+      account: await accountOf(institutionId), canChangeAccount: can('fees.account') && !viewer,
       outstanding: [...all.values()].reduce((n, l) => n + l.outstanding, 0), overdue: [...all.values()].reduce((n, l) => n + l.overdue, 0), thisMonth: got[0]?.sum ?? 0,
       claims: claims.map((p) => ({ ...paymentOut(p), student: { _id: p.studentId, displayName: who.get(String(p.studentId))?.displayName ?? '', avatar: who.get(String(p.studentId))?.avatar } })),
       classes: classes.map((k) => ({ _id: k._id, name: k.name, students: k.students.length, plans: plans.filter((p) => same(p.classId, k._id)).length, outstanding: sum(k, 'left'), overdue: sum(k, 'overdue') }))
@@ -407,7 +407,7 @@ export const FeesService = {
     const p: any = await FeePayment.findById(asId(paymentId, 'Receipt not found'));
     if (!p || !p.receiptNo) throw new ApiError(404, 'Receipt not found');
     // The student keeps their receipts, also after leaving.
-    const staff = same(p.studentId, userId) ? false : !!(await memberWith(p.institutionId, userId, 'fees'));
+    const staff = same(p.studentId, userId) ? false : !(await memberWith(p.institutionId, userId, 'fees')).viewer;
     return { ...paymentOut(p), ...(p.receipt?.toObject?.() ?? p.receipt), staff, institutionId: p.institutionId, studentId: p.studentId, words: inWords(p.amount) };
   },
 

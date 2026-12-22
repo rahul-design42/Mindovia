@@ -30,7 +30,7 @@ const MANY = 12;
 
 /** Design 43: who is in the institution, in three tabs of cards that open the person, and (for those who answer them) who is asking to join. */
 export function People({ space, onChange }: { space: Space; onChange: () => void }) {
-  const answers = can(space).holds('requests');
+  const answers = can(space).holds('requests') || !!space.viewing;
   const members = useLoad<Member[]>(`/institutions/${space._id}/members`);
   const requests = useLoad<Request[]>(answers ? `/institutions/${space._id}/requests` : null);
   const [search, setSearch] = useState('');
@@ -91,7 +91,7 @@ export function People({ space, onChange }: { space: Space; onChange: () => void
                 {`${r.answered ? 'You approved. Waiting for' : 'Also needs a yes from'} ${r.waitingFor.join(', ')}`}
               </T>
             ) : null}
-            <Row gap={10}>
+            {space.viewing ? null : <Row gap={10}>
               <Button title="Decline" height={42} flex off={busy} onPress={() => answer(r, 'reject')} />
               {r.answered ? null : (
                 <Button
@@ -104,7 +104,7 @@ export function People({ space, onChange }: { space: Space; onChange: () => void
                   onPress={() => answer(r, 'approve')}
                 />
               )}
-            </Row>
+            </Row>}
           </Card>
         ))}
       </Grid>

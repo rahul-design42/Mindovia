@@ -44,6 +44,7 @@ export const database = () => {
 export const missingParts = () =>
   Object.entries({
     'sign-up and password emails': ['BREVO_API_KEY', 'MAIL_FROM'],
+    'past papers': process.env.LIBRARY_DIR ? [] : ['FIREBASE_SERVICE_ACCOUNT'],
     'pictures and files': ['CLOUDINARY_CLOUD_NAME', 'CLOUDINARY_API_KEY', 'CLOUDINARY_API_SECRET']
   }).flatMap(([what, names]) => {
     const absent = names.filter((n) => !process.env[n]);

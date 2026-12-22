@@ -1,0 +1,927 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-me-2018-set-1",
+  "exam": "GATE",
+  "branch": "ME",
+  "year": 2018,
+  "set": 1,
+  "title": "GATE 2018 Mechanical Engineering, Set 1",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "ME1-2018.pdf",
+    "answerKey": "official"
+  },
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "“Going by the ______ that many hands make light work, the school ______ involved all the students in the task.”\n\nThe words that best fill the blanks in the above sentence are",
+          "options": {
+            "A": "principle, principal",
+            "B": "principal, principle",
+            "C": "principle, principle",
+            "D": "principal, principal"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "“Her ______ should not be confused with miserliness; she is ever willing to assist those in need.”\n\nThe word that best fills the blank in the above sentence is",
+          "options": {
+            "A": "cleanliness",
+            "B": "punctuality",
+            "C": "frugality",
+            "D": "greatness"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Vocabulary"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Seven machines take 7 minutes to make 7 identical toys. At the same rate, how many minutes would it take for 100 machines to make 100 toys?",
+          "options": {
+            "A": "1",
+            "B": "7",
+            "C": "100",
+            "D": "700"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Work and Time"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "A rectangle becomes a square when its length and breadth are reduced by 10 m and 5 m, respectively. During this process, the rectangle loses 650 m$^2$ of area. What is the area of the original rectangle in square meters?",
+          "options": {
+            "A": "1125",
+            "B": "2250",
+            "C": "2924",
+            "D": "4500"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Mensuration"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "A number consists of two digits. The sum of the digits is 9. If 45 is subtracted from the number, its digits are interchanged. What is the number?",
+          "options": {
+            "A": "63",
+            "B": "72",
+            "C": "81",
+            "D": "90"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Number System"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "For integers $a$, $b$ and $c$, what would be the minimum and maximum values respectively of $a + b + c$ if $\\log |a| + \\log |b| + \\log |c| = 0$?",
+          "options": {
+            "A": "$-3$ and 3",
+            "B": "$-1$ and 1",
+            "C": "$-1$ and 3",
+            "D": "1 and 3"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logarithms"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Given that $a$ and $b$ are integers and $a + a^2 b^3$ is odd, which one of the following statements is correct?",
+          "options": {
+            "A": "$a$ and $b$ are both odd",
+            "B": "$a$ and $b$ are both even",
+            "C": "$a$ is even and $b$ is odd",
+            "D": "$a$ is odd and $b$ is even"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Number System"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "From the time the front of a train enters a platform, it takes 25 seconds for the back of the train to leave the platform, while travelling at a constant speed of 54 km/h. At the same speed, it takes 14 seconds to pass a man running at 9 km/h in the same direction as the train. What is the length of the train and that of the platform in meters, respectively?",
+          "options": {
+            "A": "210 and 140",
+            "B": "162.5 and 187.5",
+            "C": "245 and 130",
+            "D": "175 and 200"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Speed, Time and Distance"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Which of the following functions describe the graph shown in the below figure?",
+          "image": "ga-q9.png",
+          "options": {
+            "A": "$y = \\left||x| + 1\\right| - 2$",
+            "B": "$y = \\left||x| - 1\\right| - 1$",
+            "C": "$y = \\left||x| + 1\\right| - 1$",
+            "D": "$y = \\left||x - 1| - 1\\right|$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Functions and Graphs"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following three statements:\n\n(i) Some roses are red.\n(ii) All red flowers fade quickly.\n(iii) Some roses fade quickly.\n\nWhich of the following statements can be logically inferred from the above statements?",
+          "options": {
+            "A": "If (i) is true and (ii) is false, then (iii) is false.",
+            "B": "If (i) is true and (ii) is false, then (iii) is true.",
+            "C": "If (i) and (ii) are true, then (iii) is true.",
+            "D": "If (i) and (ii) are false, then (iii) is false."
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Syllogisms"
+        }
+      ]
+    },
+    {
+      "title": "Mechanical Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Four red balls, four green balls and four blue balls are put in a box. Three balls are pulled out of the box at random one after another without replacement. The probability that all the three balls are red is",
+          "options": {
+            "A": "1/72",
+            "B": "1/55",
+            "C": "1/36",
+            "D": "1/27"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The rank of the matrix $\\begin{bmatrix} -4 & 1 & -1 \\\\ -1 & -1 & -1 \\\\ 7 & -3 & 1 \\end{bmatrix}$ is",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Rank of a Matrix"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "According to the Mean Value Theorem, for a continuous function $f(x)$ in the interval $[a, b]$, there exists a value $\\xi$ in this interval such that $\\int\\limits_a^b f(x)\\,dx =$",
+          "options": {
+            "A": "$f(\\xi)(b - a)$",
+            "B": "$f(b)(\\xi - a)$",
+            "C": "$f(a)(b - \\xi)$",
+            "D": "0"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Mean Value Theorems"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "$F(z)$ is a function of the complex variable $z = x + iy$ given by\n\n$$F(z) = i\\,z + k\\,Re(z) + i\\,Im(z).$$\n\nFor what value of $k$ will $F(z)$ satisfy the Cauchy-Riemann equations?",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "$-1$",
+            "D": "$y$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Variables"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "A bar of uniform cross section and weighing 100 N is held horizontally using two massless and inextensible strings S1 and S2 as shown in the figure.\n\nThe tensions in the strings are",
+          "image": "q5.png",
+          "options": {
+            "A": "$T_1$ = 100 N and $T_2$ = 0 N",
+            "B": "$T_1$ = 0 N and $T_2$ = 100 N",
+            "C": "$T_1$ = 75 N and $T_2$ = 25 N",
+            "D": "$T_1$ = 25 N and $T_2$ = 75 N"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mechanics",
+          "topic": "Equilibrium of Rigid Bodies"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "If $\\sigma_1$ and $\\sigma_3$ are the algebraically largest and smallest principal stresses respectively, the value of the maximum shear stress is",
+          "options": {
+            "A": "$\\frac{\\sigma_1 + \\sigma_3}{2}$",
+            "B": "$\\frac{\\sigma_1 - \\sigma_3}{2}$",
+            "C": "$\\sqrt{\\frac{\\sigma_1 + \\sigma_3}{2}}$",
+            "D": "$\\sqrt{\\frac{\\sigma_1 - \\sigma_3}{2}}$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Mechanics of Materials",
+          "topic": "Principal Stresses"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "The equation of motion for a spring-mass system excited by a harmonic force is\n\n$$M\\ddot{x} + Kx = F\\cos(\\omega t),$$\n\nwhere $M$ is the mass, $K$ is the spring stiffness, $F$ is the force amplitude and $\\omega$ is the angular frequency of excitation. Resonance occurs when $\\omega$ is equal to",
+          "options": {
+            "A": "$\\sqrt{\\frac{M}{K}}$",
+            "B": "$\\frac{1}{2\\pi}\\sqrt{\\frac{K}{M}}$",
+            "C": "$2\\pi\\sqrt{\\frac{K}{M}}$",
+            "D": "$\\sqrt{\\frac{K}{M}}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Forced Vibration"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "For an Oldham coupling used between two shafts, which among the following statements are correct?\n\nI. Torsional load is transferred along shaft axis.\nII. A velocity ratio of 1:2 between shafts is obtained without using gears.\nIII. Bending load is transferred transverse to shaft axis.\nIV. Rotation is transferred along shaft axis.",
+          "options": {
+            "A": "I and III",
+            "B": "I and IV",
+            "C": "II and III",
+            "D": "II and IV"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Couplings"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "For a two-dimensional incompressible flow field given by $\\vec{u} = A\\left(x\\hat{i} - y\\hat{j}\\right)$, where $A > 0$, which one of the following statements is FALSE?",
+          "options": {
+            "A": "It satisfies continuity equation.",
+            "B": "It is unidirectional when $x \\to 0$ and $y \\to \\infty$.",
+            "C": "Its streamlines are given by $x = y$.",
+            "D": "It is irrotational."
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Fluid Mechanics",
+          "topic": "Fluid Kinematics"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following statements is correct for a superheated vapour?",
+          "options": {
+            "A": "Its pressure is less than the saturation pressure at a given temperature.",
+            "B": "Its temperature is less than the saturation temperature at a given pressure.",
+            "C": "Its volume is less than the volume of the saturated vapour at a given temperature.",
+            "D": "Its enthalpy is less than the enthalpy of the saturated vapour at a given pressure."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Properties of Pure Substances"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "In a linearly hardening plastic material, the true stress beyond initial yielding",
+          "options": {
+            "A": "increases linearly with the true strain",
+            "B": "decreases linearly with the true strain",
+            "C": "first increases linearly and then decreases linearly with the true strain",
+            "D": "remains constant"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Mechanics of Materials",
+          "topic": "Stress-Strain Curve"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "The type of weld represented by the shaded region in the figure is",
+          "image": "q12.png",
+          "options": {
+            "A": "groove",
+            "B": "spot",
+            "C": "fillet",
+            "D": "plug"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Welding"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "Using the Taylor’s tool life equation with exponent $n = 0.5$, if the cutting speed is reduced by 50%, the ratio of new tool life to original tool life is",
+          "options": {
+            "A": "4",
+            "B": "2",
+            "C": "1",
+            "D": "0.5"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Tool Life"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "A grinding ratio of 200 implies that the",
+          "options": {
+            "A": "grinding wheel wears 200 times the volume of the material removed",
+            "B": "grinding wheel wears 0.005 times the volume of the material removed",
+            "C": "aspect ratio of abrasive particles used in the grinding wheel is 200",
+            "D": "ratio of volume of abrasive particle to that of grinding wheel is 200"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Grinding"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "Interpolator in a CNC machine",
+          "options": {
+            "A": "controls spindle speed",
+            "B": "coordinates axes movements",
+            "C": "operates tool changer",
+            "D": "commands canned cycle"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "CNC Machines"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "The time series forecasting method that gives equal weightage to each of the $m$ most recent observations is",
+          "options": {
+            "A": "Moving average method",
+            "B": "Exponential smoothing with linear trend",
+            "C": "Triple Exponential smoothing",
+            "D": "Kalman Filter"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Industrial Engineering",
+          "topic": "Forecasting"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "The number of atoms per unit cell and the number of slip systems, respectively, for a face-centered cubic (FCC) crystal are",
+          "options": {
+            "A": "3, 3",
+            "B": "3, 12",
+            "C": "4, 12",
+            "D": "4, 48"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Materials and Manufacturing",
+          "topic": "Crystal Structure"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "A six-faced fair dice is rolled five times. The probability (in %) of obtaining “ONE” at least four times is",
+          "options": {
+            "A": "33.3",
+            "B": "3.33",
+            "C": "0.33",
+            "D": "0.0033"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Binomial Distribution"
+        },
+        {
+          "number": 19,
+          "type": "NUMERIC",
+          "text": "A steel column of rectangular section (15 mm × 10 mm) and length 1.5 m is simply supported at both ends. Assuming modulus of elasticity, E = 200 GPa for steel, the critical axial load (in kN) is ______ (correct to two decimal places).",
+          "answer": "1.00,1.20",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Buckling of Columns"
+        },
+        {
+          "number": 20,
+          "type": "NUMERIC",
+          "text": "A four bar mechanism is made up of links of length 100, 200, 300 and 350 mm. If the 350 mm link is fixed, the number of links that can rotate fully is ______.",
+          "answer": "1",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Four Bar Mechanism"
+        },
+        {
+          "number": 21,
+          "type": "NUMERIC",
+          "text": "If the wire diameter of a compressive helical spring is increased by 2%, the change in spring stiffness (in %) is ______ (correct to two decimal places).",
+          "answer": "8.00,8.50",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Springs"
+        },
+        {
+          "number": 22,
+          "type": "NUMERIC",
+          "text": "A flat plate of width $L$ = 1 m is pushed down with a velocity $U$ = 0.01 m/s towards a wall resulting in the drainage of the fluid between the plate and the wall as shown in the figure. Assume two-dimensional incompressible flow and that the plate remains parallel to the wall. The average velocity, $u_{\\text{avg}}$ of the fluid (in m/s) draining out at the instant shown in the figure is ______ (correct to three decimal places).",
+          "image": "q22.png",
+          "answer": "0.045,0.055",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Continuity Equation"
+        },
+        {
+          "number": 23,
+          "type": "NUMERIC",
+          "text": "An ideal gas undergoes a process from state 1 ($T_1$ = 300 K, $p_1$ = 100 kPa) to state 2 ($T_2$ = 600 K, $p_2$ = 500 kPa). The specific heats of the ideal gas are : $c_p$ = 1 kJ/kg-K and $c_v$ = 0.7 kJ/kg-K. The change in specific entropy of the ideal gas from state 1 to state 2 (in kJ/kg-K) is ______ (correct to two decimal places).",
+          "answer": "0.20,0.22",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Entropy"
+        },
+        {
+          "number": 24,
+          "type": "NUMERIC",
+          "text": "For a Pelton wheel with a given water jet velocity, the maximum output power from the Pelton wheel is obtained when the ratio of the bucket speed to the water jet speed is ______ (correct to two decimal places).",
+          "answer": "0.45,0.52",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Hydraulic Turbines"
+        },
+        {
+          "number": 25,
+          "type": "NUMERIC",
+          "text": "The height (in mm) for a 125 mm sine bar to measure a taper of $27^\\circ 32'$ on a flat work piece is ______ (correct to three decimal places).",
+          "answer": "57.000,58.000",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Metrology and Inspection"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $X_1$, $X_2$ be two independent normal random variables with means $\\mu_1$, $\\mu_2$ and standard deviations $\\sigma_1$, $\\sigma_2$, respectively. Consider $Y = X_1 - X_2$; $\\mu_1 = \\mu_2 = 1$, $\\sigma_1 = 1$, $\\sigma_2 = 2$. Then,",
+          "options": {
+            "A": "$Y$ is normally distributed with mean 0 and variance 1",
+            "B": "$Y$ is normally distributed with mean 0 and variance 5",
+            "C": "$Y$ has mean 0 and variance 5, but is NOT normally distributed",
+            "D": "$Y$ has mean 0 and variance 1, but is NOT normally distributed"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Normal Distribution"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of the integral\n\n$$\\oiint\\limits_S \\vec{r} \\cdot \\vec{n}\\,dS$$\n\nover the closed surface $S$ bounding a volume $V$, where $\\vec{r} = x\\hat{i} + y\\hat{j} + z\\hat{k}$ is the position vector and $\\vec{n}$ is the normal to the surface $S$, is",
+          "options": {
+            "A": "$V$",
+            "B": "$2V$",
+            "C": "$3V$",
+            "D": "$4V$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "A point mass is shot vertically up from ground level with a velocity of 4 m/s at time, $t = 0$. It loses 20% of its impact velocity after each collision with the ground. Assuming that the acceleration due to gravity is 10 m/s$^2$ and that air resistance is negligible, the mass stops bouncing and comes to complete rest on the ground after a total time (in seconds) of",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "4",
+            "D": "$\\infty$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mechanics",
+          "topic": "Impact"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "The state of stress at a point, for a body in plane stress, is shown in the figure below. If the minimum principal stress is 10 kPa, then the normal stress $\\sigma_y$ (in kPa) is",
+          "image": "q29.png",
+          "options": {
+            "A": "9.45",
+            "B": "18.88",
+            "C": "37.78",
+            "D": "75.50"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Mechanics of Materials",
+          "topic": "Principal Stresses"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "An epicyclic gear train is shown in the figure below. The number of teeth on the gears A, B and D are 20, 30 and 20, respectively. Gear C has 80 teeth on the inner surface and 100 teeth on the outer surface. If the carrier arm AB is fixed and the sun gear A rotates at 300 rpm in the clockwise direction, then the rpm of D in the clockwise direction is",
+          "image": "q30.png",
+          "options": {
+            "A": "240",
+            "B": "$-240$",
+            "C": "375",
+            "D": "$-375$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Gear Trains"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "A carpenter glues a pair of cylindrical wooden logs by bonding their end faces at an angle of $\\theta = 30^\\circ$ as shown in the figure.\n\nThe glue used at the interface fails if\n\nCriterion 1: the maximum normal stress exceeds 2.5 MPa.\nCriterion 2: the maximum shear stress exceeds 1.5 MPa.\n\nAssume that the interface fails before the logs fail. When a uniform tensile stress of 4 MPa is applied, the interface",
+          "image": "q31.png",
+          "options": {
+            "A": "fails only because of criterion 1",
+            "B": "fails only because of criterion 2",
+            "C": "fails because of both criteria 1 and 2",
+            "D": "does not fail"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Mechanics of Materials",
+          "topic": "Stress Transformation"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "A self-aligning ball bearing has a basic dynamic load rating (C$_{10}$, for $10^6$ revolutions) of 35 kN. If the equivalent radial load on the bearing is 45 kN, the expected life (in $10^6$ revolutions) is",
+          "options": {
+            "A": "below 0.5",
+            "B": "0.5 to 0.8",
+            "C": "0.8 to 1.0",
+            "D": "above 1.0"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Machine Design",
+          "topic": "Rolling Contact Bearings"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "A tank open at the top with a water level of 1 m, as shown in the figure, has a hole at a height of 0.5 m. A free jet leaves horizontally from the smooth hole. The distance X (in m) where the jet strikes the floor is",
+          "image": "q33.png",
+          "options": {
+            "A": "0.5",
+            "B": "1.0",
+            "C": "2.0",
+            "D": "4.0"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Fluid Mechanics",
+          "topic": "Bernoulli’s Equation"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "In a Lagrangian system, the position of a fluid particle in a flow is described as $x = x_o e^{-kt}$ and $y = y_o e^{kt}$ where $t$ is the time while $x_o$, $y_o$, and $k$ are constants. The flow is",
+          "options": {
+            "A": "unsteady and one-dimensional",
+            "B": "steady and two-dimensional",
+            "C": "steady and one-dimensional",
+            "D": "unsteady and two-dimensional"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Fluid Mechanics",
+          "topic": "Fluid Kinematics"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "The maximum reduction in cross-sectional area per pass ($R$) of a cold wire drawing process is\n\n$$R = 1 - e^{-(n+1)},$$\n\nwhere $n$ represents the strain hardening coefficient. For the case of a perfectly plastic material, $R$ is",
+          "options": {
+            "A": "0.865",
+            "B": "0.826",
+            "C": "0.777",
+            "D": "0.632"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Materials and Manufacturing",
+          "topic": "Wire Drawing"
+        },
+        {
+          "number": 36,
+          "type": "NUMERIC",
+          "text": "The percentage scrap in a sheet metal blanking operation of a continuous strip of sheet metal as shown in the figure is ______ (correct to two decimal places).",
+          "image": "q36.png",
+          "answer": "52.00,54.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Sheet Metal Forming"
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "An explicit forward Euler method is used to numerically integrate the differential equation\n\n$$\\frac{dy}{dt} = y$$\n\nusing a time step of 0.1. With the initial condition $y(0) = 1$, the value of $y(1)$ computed by this method is ______ (correct to two decimal places).",
+          "answer": "2.55,2.65",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Methods"
+        },
+        {
+          "number": 38,
+          "type": "NUMERIC",
+          "text": "$F(s)$ is the Laplace transform of the function\n\n$$f(t) = 2t^2 e^{-t}$$\n\n$F(1)$ is ______ (correct to two decimal places).",
+          "answer": "0.48,0.52",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "A simply supported beam of width 100 mm, height 200 mm and length 4 m is carrying a uniformly distributed load of intensity 10 kN/m. The maximum bending stress (in MPa) in the beam is ______ (correct to one decimal place).",
+          "image": "q39.png",
+          "answer": "29.8,30.1",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "Bending of Beams"
+        },
+        {
+          "number": 40,
+          "type": "NUMERIC",
+          "text": "A machine of mass $m = 200$ kg is supported on two mounts, each of stiffness $k = 10$ kN/m. The machine is subjected to an external force (in N) $F(t) = 50 \\cos 5t$. Assuming only vertical translatory motion, the magnitude of the dynamic force (in N) transmitted from each mount to the ground is ______ (correct to two decimal places).",
+          "image": "q40.png",
+          "answer": "33.00,33.50",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Forced Vibration"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "A slider crank mechanism is shown in the figure. At some instant, the crank angle is 45° and a force of 40 N is acting towards the left on the slider. The length of the crank is 30 mm and the connecting rod is 70 mm. Ignoring the effect of gravity, friction and inertial forces, the magnitude of the crankshaft torque (in Nm) needed to keep the mechanism in equilibrium is ______ (correct to two decimal places).",
+          "image": "q41.png",
+          "answer": "1.00,1.20",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Theory of Machines and Vibrations",
+          "topic": "Slider Crank Mechanism"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "A sprinkler shown in the figure rotates about its hinge point in a horizontal plane due to water flow discharged through its two exit nozzles.\n\nThe total flow rate $Q$ through the sprinkler is 1 litre/sec and the cross-sectional area of each exit nozzle is 1 cm$^2$. Assuming equal flow rate through both arms and a frictionless hinge, the steady state angular speed of rotation (in rad/s) of the sprinkler is ______ (correct to two decimal places).",
+          "image": "q42.png",
+          "answer": "9.50,10.50",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Momentum Equation"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "A solid block of 2.0 kg mass slides steadily at a velocity V along a vertical wall as shown in the figure below. A thin oil film of thickness h = 0.15 mm provides lubrication between the block and the wall. The surface area of the face of the block in contact with the oil film is 0.04 m$^2$. The velocity distribution within the oil film gap is linear as shown in the figure. Take dynamic viscosity of oil as $7 \\times 10^{-3}$ Pa-s and acceleration due to gravity as 10 m/s$^2$. Neglect weight of the oil. The terminal velocity V (in m/s) of the block is ______ (correct to one decimal place).",
+          "image": "q43.png",
+          "answer": "10.6,10.8",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Fluid Mechanics",
+          "topic": "Viscosity"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "A tank of volume 0.05 m$^3$ contains a mixture of saturated water and saturated steam at 200°C. The mass of the liquid present is 8 kg. The entropy (in kJ/kg K) of the mixture is ______ (correct to two decimal places).\n\nProperty data for saturated steam and water are:\nAt 200°C, $p_{sat}$ = 1.5538 MPa\n$v_f$ = 0.001157 m$^3$/kg, $v_g$ = 0.12736 m$^3$/kg\n$s_{fg}$ = 4.1014 kJ/kg K, $s_f$ = 2.3309 kJ/kg K",
+          "answer": "2.45,2.55",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Properties of Pure Substances"
+        },
+        {
+          "number": 45,
+          "type": "NUMERIC",
+          "text": "Steam flows through a nozzle at a mass flow rate of $\\dot{m} = 0.1$ kg/s with a heat loss of 5 kW. The enthalpies at inlet and exit are 2500 kJ/kg and 2350 kJ/kg, respectively. Assuming negligible velocity at inlet ($C_1 \\approx 0$), the velocity ($C_2$) of steam (in m/s) at the nozzle exit is ______ (correct to two decimal places).",
+          "image": "q45.png",
+          "answer": "445.00,450.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Steady Flow Energy Equation"
+        },
+        {
+          "number": 46,
+          "type": "NUMERIC",
+          "text": "An engine working on air standard Otto cycle is supplied with air at 0.1 MPa and 35°C. The compression ratio is 8. The heat supplied is 500 kJ/kg. Property data for air: $c_p$ = 1.005 kJ/kg K, $c_v$ = 0.718 kJ/kg K, $R$ = 0.287 kJ/kg K. The maximum temperature (in K) of the cycle is ______ (correct to one decimal place).",
+          "answer": "1402.0,1406.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Thermodynamics and Applications",
+          "topic": "Otto Cycle"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "A plane slab of thickness $L$ and thermal conductivity $k$ is heated with a fluid on one side (P), and the other side (Q) is maintained at a constant temperature, $T_{\\text{Q}}$ of 25°C, as shown in the figure. The fluid is at 45°C and the surface heat transfer coefficient, $h$, is 10 W/m$^2$K. The steady state temperature, $T_{\\text{P}}$, (in °C) of the side which is exposed to the fluid is ______ (correct to two decimal places).",
+          "image": "q47.png",
+          "answer": "33.50,34.30",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Heat Transfer",
+          "topic": "Combined Heat Transfer"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "The true stress ($\\sigma$) - true strain ($\\varepsilon$) diagram of a strain hardening material is shown in figure. First, there is loading up to point A, i.e., up to stress of 500 MPa and strain of 0.5. Then from point A, there is unloading up to point B, i.e., to stress of 100 MPa. Given that the Young’s modulus E = 200 GPa, the natural strain at point B ($\\varepsilon_B$) is ______ (correct to three decimal places).",
+          "image": "q48.png",
+          "answer": "0.498",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "True Stress and Strain"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "An orthogonal cutting operation is being carried out in which uncut thickness is 0.010 mm, cutting speed is 130 m/min, rake angle is 15° and width of cut is 6 mm. It is observed that the chip thickness is 0.015 mm, the cutting force is 60 N and the thrust force is 25 N. The ratio of friction energy to total energy is ______ (correct to two decimal places).",
+          "answer": "0.39,0.49",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Orthogonal Cutting"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "A bar is compressed to half of its original length. The magnitude of true strain produced in the deformed bar is ______ (correct to two decimal places).",
+          "answer": "0.69,0.70",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Mechanics of Materials",
+          "topic": "True Stress and Strain"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "The minimum value of $3x + 5y$ such that:\n\n$3x + 5y \\le 15$\n$4x + 9y \\le 8$\n$13x + 2y \\le 2$\n$x \\ge 0, y \\ge 0$\n\nis ______.",
+          "answer": "0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "Linear Programming"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "Processing times (including setup times) and due dates for six jobs waiting to be processed at a work centre are given in the table. The average tardiness (in days) using shortest processing time rule is ______ (correct to two decimal places).\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Job} & \\text{Processing time (days)} & \\text{Due date (days)} \\\\ \\hline \\text{A} & 3 & 8 \\\\ \\hline \\text{B} & 7 & 16 \\\\ \\hline \\text{C} & 4 & 4 \\\\ \\hline \\text{D} & 9 & 18 \\\\ \\hline \\text{E} & 5 & 17 \\\\ \\hline \\text{F} & 13 & 19 \\\\ \\hline \\end{array}$$",
+          "answer": "6.31,6.35",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Industrial Engineering",
+          "topic": "Sequencing"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "The schematic of an external drum rotating clockwise engaging with a short shoe is shown in the figure. The shoe is mounted at point Y on a rigid lever XYZ hinged at point X. A force $F = 100\\ N$ is applied at the free end of the lever as shown. Given that the coefficient of friction between the shoe and the drum is 0.3, the braking torque (in Nm) applied on the drum is ______ (correct to two decimal places).",
+          "image": "q53.png",
+          "answer": "8.00,9.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Machine Design",
+          "topic": "Brakes"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "Block P of mass 2 kg slides down the surface and has a speed 20 m/s at the lowest point, Q, where the local radius of curvature is 2 m as shown in the figure. Assuming g = 10 m/s$^2$, the normal force (in N) at Q is ______ (correct to two decimal places).",
+          "image": "q54.png",
+          "answer": "419.00,421.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mechanics",
+          "topic": "Circular Motion"
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "An electrochemical machining (ECM) is to be used to cut a through hole into a 12 mm thick aluminum plate. The hole has a rectangular cross-section, 10 mm × 30 mm. The ECM operation will be accomplished in 2 minutes, with efficiency of 90%. Assuming specific removal rate for aluminum as $3.44 \\times 10^{-2}$ mm$^3$/(A s), the current (in A) required is ______ (correct to two decimal places).",
+          "answer": "968.80,969.20",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Materials and Manufacturing",
+          "topic": "Electrochemical Machining"
+        }
+      ]
+    }
+  ]
+}

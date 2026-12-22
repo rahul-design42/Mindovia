@@ -8,6 +8,8 @@ import { c } from '@/ui/theme';
 import { Grid, useWide } from '@/ui/wide';
 
 export type Space = Institution & {
+  /** A platform admin looks at it, and can change nothing in it. Set from the answer of the server. */
+  viewing?: boolean;
   stats: { students: number; teachers: number; classes: number };
   /** The name of the person's role here, as the institution calls it. */
   myTitle?: string | null;
@@ -29,10 +31,10 @@ export const isShut = (space: { status: string }) => ['Suspended', 'Rejected', '
  * What this person may do in the institution. `may` asks about one permission (see the server's list);
  * nothing is made in an institution that is not open yet.
  */
-export const can = (space: Institution) => {
+export const can = (space: Institution & { viewing?: boolean }) => {
   const admin = isAdmin(space.myRole);
   const open = space.status === 'Active';
-  const allowed = space.myPermissions ?? [];
+  const allowed = space.viewing ? [] : (space.myPermissions ?? []);
   return {
     admin,
     owner: space.myRole === 'Owner',

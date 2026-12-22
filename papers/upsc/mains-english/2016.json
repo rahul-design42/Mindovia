@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "1.0",
+  "id": "upsc-mains-english-2016",
+  "exam": "UPSC",
+  "branch": "MAINS-ENGLISH",
+  "year": 2016,
+  "set": null,
+  "title": "UPSC Civil Services Main Examination 2016, English (Compulsory)",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 300,
+  "totalQuestions": 15,
+  "source": {
+    "site": "https://www.upsc.gov.in/archived-exam-documents/question-papers/",
+    "file": "english-compulsory-6-1.pdf",
+    "answerKey": "none"
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "text": "Read carefully the passage given below and write your answers to the questions that follow in clear, correct and concise language:\n\nThe thought of Young Bengal (Pearychand Mitra, one of the circle, called it in 1877 ‘Young Calcutta’) flowed through the fourth decade of the 19th century, arising in the late twenties and ebbing away after the mid-forties. Its inspirer was Derozio (1809-31), competent scholar, gifted writer, radical thinker, and the most famous of our teachers in the new education. It will be unusual to link with Young Bengal a second name, that of David Hare (1775-1841) who seems so different from Derozio in so many ways. Hare was indeed no professional instructor or intellectual, no man of letters or of academic learning. He had neither the brilliance nor the waywardness of his contemporary; unlike him he had become in diet and habits almost a half-Hindu. Yet between the two may be detected an underlying resemblance which furnishes a key to a proper estimation of Young Bengal.\n\nCommon to both was the passionate conviction that for India nothing was more essential than “a dissemination of European learning and science among her people.” Both encouraged freedom of thinking and discussion and inspired a courage and personal integrity in their followers “to throw off the fetters of that antiquated bigotry which still clung to their countrymen.” And unlike other leaders around them, both were ‘godless’ secularists with little faith in denominations or religious instruction, and yet staunch idealists. Nor can one forget that in the hour of trial Hare tried to stand by Derozio and his maligned pupils about whom he declared – “your countrymen look upon you as – their reformers and instructors”; while the Derozians were the first to honour Hare publicly, and after his death they were in the forefront in the endeavour to perpetuate his memory, in the unique First of June anniversaries for 25 years without a break.\n\nHenry Louis Vivian Derozio was a Calcutta Eurasian of Portuguese-Indian ancestry, the son of an officer in an English mercantile firm. (In the Hindu College Records of 1831, the name is occasionally spelt as De Rozio; Max Muller wrote D. Rozario). He was educated in one of the pioneer English-teaching private schools of the early 19th century, run by the Scotsman Drummond in the Dharmatala area. Drummond was a scholar-poet, and as a notorious free-thinker an exile from his native land. It may safely be conjectured that Derozio derived from Drummond his taste in literature and philosophy, his love of Burns, his faith in the French Revolution and English Radicalism.\n\nDerozio’s youthful critique on Kant was considered as something which “would not disgrace even gifted philosophers”; his translation of a French essay on Moral Philosophy was printed posthumously. The fame already won secured him an appointment as teacher to the senior classes in the Hindu College before he had ended his ‘teens’.\n\nDerozio’s personality brought “a new era in the annals of the College”, the youthful teacher drawing the senior boys “like a magnet” round him. According to his biographer “neither before, nor since his day has any teacher, within the walls of any native educational establishment in India, ever exercised such an influence over his pupils.” Not alone in the classrooms, but outside the hours as well, he strove with success “to broaden and deepen the knowledge of his pupils” in Western thought and literature, the new fountain which emancipated and intoxicated. The College students clustered round him and very many of them carried down to their last days the deep impress stamped on them by their Master. This was the cementing link which held together the Young Bengal group, the memory which made a close-knit fellowship of affection and friendship even in later life.\n\nUnlike most teachers, Derozio encouraged his students to debate freely and question authority. He urged them to think for themselves, “to be in no way influenced by any of the idols mentioned by Bacon-to live and die for truth.” One of his pupils, Radhanath Sikdar, said of him: “he has been the cause and the sole cause of that spirit of enquiry after truth, and that contempt of vice – which cannot but be beneficial to India.” Another, Ramgopal Ghosh, held up the motto: “He who will not reason is a bigot; he who cannot is a fool, and he who does not is a slave.”"
+    }
+  ],
+  "sections": [
+    {
+      "title": "English (Compulsory)",
+      "instruction": "All questions are to be attempted. Answers must be written in ENGLISH only. Word limit in questions, wherever specified, should be adhered to and if answered in much longer or shorter than the prescribed length, marks will be deducted.",
+      "questions": [
+        {
+          "number": 1,
+          "type": "DESCRIPTIVE",
+          "text": "Write an essay in about 600 words on any one topic:\n(a) Majoritarianism conflicting with the constitutional spirit, an unhealthy trend in true democracy.\n(b) The Indian girl child — still a victim of exploitation.\n(c) Industrialization should not affect but contribute to agricultural growth in India.\n(d) Mass media has great responsibility in transforming the society.",
+          "options": {},
+          "answer": null,
+          "marks": 100,
+          "negativeMarks": 0,
+          "wordLimit": 600,
+          "subject": "Essay",
+          "topic": "Essay on one of four topics"
+        },
+        {
+          "number": 2,
+          "part": "a",
+          "type": "DESCRIPTIVE",
+          "text": "Which was the period when the thought of Young Bengal, the youthful band of reformers flourished in Bengal? Who were the two main teachers of the new education and in what ways were they different from each other?",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "Young Bengal and its teachers",
+          "passage": "p1",
+          "note": "The passage prints “Bacon-to live” with a hyphen (for a dash)."
+        },
+        {
+          "number": 2,
+          "part": "b",
+          "type": "DESCRIPTIVE",
+          "text": "What was common to both these teachers? How did they support each other?",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "Derozio and Hare",
+          "passage": "p1"
+        },
+        {
+          "number": 2,
+          "part": "c",
+          "type": "DESCRIPTIVE",
+          "text": "Comment on the education of Derozio. Did Drummond have any influence on him? Justify your answer.",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "Education of Derozio",
+          "passage": "p1"
+        },
+        {
+          "number": 2,
+          "part": "d",
+          "type": "DESCRIPTIVE",
+          "text": "What kind of influence did Derozio have on his pupils i.e., the Young Bengal group?",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "Derozio and his pupils",
+          "passage": "p1"
+        },
+        {
+          "number": 2,
+          "part": "e",
+          "type": "DESCRIPTIVE",
+          "text": "‘He has been the cause and the sole cause of the spirit of enquiry after truth.’ Explain the significance of the statement by Radhanath Sikdar.",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "Spirit of enquiry",
+          "passage": "p1",
+          "note": "The passage has “that spirit of enquiry”, the question “the spirit of enquiry”; both typed as printed."
+        },
+        {
+          "number": 3,
+          "type": "DESCRIPTIVE",
+          "text": "Make a précis of the following passage in about one-third of its length. Do not give a title to it. The précis should be written in your own language.\n\nIndia is essentially a land of knowledge and it must rediscover itself in this aspect. Once this rediscovery is done, it will not require much struggle to achieve the quality of life, strength and sovereignty of a developed nation.\n\nKnowledge has many forms and it is available at many places. It is acquired through education, information, intelligence and experience. It is available in academic institutions, with teachers, in libraries, in research papers, seminar proceedings and in various organizations and workplaces with workers, managers, in drawings, in process sheets and on the shop floors. Knowledge, though closely linked to education, comes equally from learning skills such as those possessed by our artists, craftsmen, hakims, vaidyas, philosophers and saints, as also our housewives. Knowledge plays a very important role in their performance and output too. Our heritage and history, the rituals, epics and traditions that form part of our consciousness are also vast resources of knowledge as are our libraries and universities. There is an abundance of unorthodox, earthy wisdom in our villages. There are hidden treasures of knowledge in our environment, in the oceans, bioreserves and deserts, in the plant and animal life. Every state in our country has a unique core competence for a knowledge society.\n\nKnowledge has always been the prime mover of prosperity and power. The acquisition of knowledge has therefore been the thrust area throughout the world. Additionally, in India, there has been a culture of sharing it, not only through the traditions of guru-shishya but also by its spread to neighbouring countries through travellers who came to Nalanda and other universities drawn by their reputation as centres of learning. India is endowed with natural and competitive advantages as also certain distinctive competencies. But these are scattered in isolated pockets and the awareness of these is inadequate. During the last century the world has changed from being an agricultural society, in which manual labour was the critical factor, to an industrial society where the management of technology, capital and labour provide the competitive advantage. In the twenty-first century, a new society is emerging where knowledge is the primary production resource instead of capital and labour. Efficient utilization of this existing knowledge base can create wealth for us in the form of better health, education and other indicators of progress. The ability to create and maintain the knowledge infrastructure, to enhance skills and increase productivity through the exploitation of advances in various fields will be the key factors in deciding the prosperity of this society.\n\nThe knowledge society has two very important components driven by societal transformation and wealth generation. The societal transformation is in respect of education, healthcare, agriculture and governance. These will lead to employment generation, high productivity and rural prosperity.\n\nThe task of wealth generation for the nation has to be woven around national competencies. The TIFAC task team has identified core areas that will spearhead our march towards becoming a knowledge society. The areas are: information technology, biotechnology, space technology, weather forecasting, disaster management, telemedicine and tele-education, technologies utilizing traditional knowledge, service sector and infotainment which is the emerging area resulting from convergence of information and entertainment. These core technologies, fortunately, can be interwoven by IT, a sector that took off only due to the enterprising spirit of the young.\n\nThus there are multiple technologies and appropriate management structures that have to work together to generate a knowledge society. With India carving a niche for itself in information technology, the country is uniquely placed to fully capitalize on the opportunity to quickly transform itself into a knowledge society.\n\nThe Planning Commission has taken a lead in generating a roadmap for transforming India into a knowledge society.\n\nEvolving suitable policy and administrative procedures, changes in regulatory methods, identification of partners and most important, creation of young and dynamic leaders are the components that have to be put in place. In order to generate wealth, which is the second component for establishing a knowledge society, it is essential that simultaneously a citizen-centric approach to shaping of business policy, user-driven technology generation and intensified industry-lab-academia linkages have also to be established.\n\nA knowledge society has a two-dimensional objective of societal transformation and wealth generation, and a third dimension emerges if India is to transform itself into a knowledge superpower. This is knowledge protection and it entails a tremendous responsibility. It is very important that our communication network and information generators are protected from electronic attacks through surveillance and monitoring. There should be a focussed approach to intellectual property rights and related issues, and our ancient knowledge and culture too are part of our resource base and need to be protected as such.\n\n(776 words)",
+          "options": {},
+          "answer": null,
+          "marks": 75,
+          "negativeMarks": 0,
+          "subject": "Precis",
+          "topic": "Knowledge society"
+        },
+        {
+          "number": 4,
+          "part": "a",
+          "type": "DESCRIPTIVE",
+          "text": "Rewrite the following sentences after making necessary corrections. Do not make unnecessary changes in the original sentence.\n(i) I request your favour to grant me leave.\n(ii) He lived there for a day.\n(iii) He is the fastest runner and he came last.\n(iv) They know each other since January.\n(v) All the patients have been admitted and received attention.\n(vi) They didn’t see any movies since March.\n(vii) We shall go on a tour as soon as the schools will close.\n(viii) Each of the answers was not correct.\n(ix) If we had had money we would go shopping.\n(x) I wanted that he should get leave.",
+          "options": {},
+          "answer": null,
+          "marks": 10,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Correction of sentences"
+        },
+        {
+          "number": 4,
+          "part": "b",
+          "type": "DESCRIPTIVE",
+          "text": "Supply the missing words:\n(i) The scene ________ us is magnificient, isn’t it?\n(ii) ________ your proposals, we shall meet later.\n(iii) You can’t climb ________ that high roof.\n(iv) He pushed his way ________ the crowd of people.\n(v) She ________ in with the wrong group of friends in her teens.",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Missing words",
+          "note": "(i) Printed “magnificient” (for “magnificent”)."
+        },
+        {
+          "number": 4,
+          "part": "c",
+          "type": "DESCRIPTIVE",
+          "text": "Use the correct forms of the verbs given in brackets:\n(i) All our plans of starting a new venture ________ up in smoke. (end)\n(ii) Men of straw are not ________ in the society. (respect)\n(iii) He got angry before I ________ a word. (say)\n(iv) Later on he ________ his mistake. (realize)\n(v) Television is a powerful means of ________ knowledge. (diffuse)",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Verb forms"
+        },
+        {
+          "number": 4,
+          "part": "d",
+          "type": "DESCRIPTIVE",
+          "text": "Write the antonyms of the following:\n(i) Awkward\n(ii) Diligently\n(iii) Persist\n(iv) Traitor\n(v) Enrich",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Antonyms"
+        },
+        {
+          "number": 5,
+          "part": "a",
+          "type": "DESCRIPTIVE",
+          "text": "Rewrite each of the following sentences as directed without changing the meaning:\n(i) I have many debts to repay. (Change into a complex sentence)\n(ii) He hasn’t been informed. (Change into active voice)\n(iii) He wanted to get a raise. He had to study Accounting. (Use ‘in order to’)\n(iv) He didn’t complain at all. He was kind. (Rewrite the sentence starting with ‘It’)\n(v) Arvind said, “I must write it”. (Change into indirect speech)\n(vi) I didn’t meet the government official from France. I didn’t meet his friend too. (Rewrite using ‘neither ...... nor’)\n(vii) He didn’t describe it well. He was very excited (Use ‘too’)\n(viii) People respect politicians only when they change their ways. (Rewrite the sentence using ‘unless’)\n(ix) We seldom see them nowadays, ________? (Supply an appropriate question tag)\n(x) The girl worked hard but she didn’t succeed. (Change into a simple sentence)",
+          "options": {},
+          "answer": null,
+          "marks": 10,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Transformation of sentences",
+          "note": "(vii) The full stop after “excited” is missing in print."
+        },
+        {
+          "number": 5,
+          "part": "b",
+          "type": "DESCRIPTIVE",
+          "text": "Use the following words to make sentences that bring out their meaning clearly. Do not change the form of the words. (No marks will be given for vague and ambiguous sentences.)\n(i) nebulous\n(ii) expeditious\n(iii) contiguous\n(iv) fastidious\n(v) proscribe",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Words in sentences"
+        },
+        {
+          "number": 5,
+          "part": "c",
+          "type": "DESCRIPTIVE",
+          "text": "Choose the appropriate word to fill in the blanks:\n(i) We are ________ to learn that the President has given his assent to the act. (gratified/grateful)\n(ii) He did not make a single ________ to the examination results in his speech. (illusion/allusion)\n(iii) Make a ________ selection of the books in this library. (judicial/judicious)\n(iv) The sight of home gave the boys the ________ to walk fast. (impetus/impetuous)\n(v) The lawyer used many ________ arguments which did not deceive the Judge. (specious/spacious)",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Choice of words"
+        },
+        {
+          "number": 5,
+          "part": "d",
+          "type": "DESCRIPTIVE",
+          "text": "Use these idioms/phrases in sentences of your own to bring out their meaning clearly. Do not change the form of the words.\n(i) with impunity\n(ii) under a cloud\n(iii) loaves and fishes\n(iv) a leap in the dark\n(v) yeoman service",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Idioms and phrases"
+        }
+      ]
+    }
+  ]
+}

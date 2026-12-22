@@ -1,0 +1,1122 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ee-2012",
+  "exam": "GATE",
+  "branch": "EE",
+  "year": 2012,
+  "set": null,
+  "title": "GATE 2012 Electrical Engineering",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "EE2012.pdf",
+    "answerKey": "official"
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "text": "In the 3-phase inverter circuit shown, the load is balanced and the gating scheme is $180^0$-conduction mode. All the switching devices are ideal.",
+      "image": "p1.png"
+    },
+    {
+      "id": "p2",
+      "text": "With 10 V dc connected at port A in the linear nonreciprocal two-port network shown below, the following were observed:\n\n(i) 1 $\\Omega$ connected at port B draws a current of 3 A\n(ii) 2.5 $\\Omega$ connected at port B draws a current of 2 A",
+      "image": "p2.png"
+    },
+    {
+      "id": "p3",
+      "text": "In the circuit shown, the three voltmeter readings are $V_1=220$ V, $V_2=122$ V, $V_3=136$ V.",
+      "image": "p3.png"
+    },
+    {
+      "id": "p4",
+      "text": "The transfer function of a compensator is given as\n\n$$G_c(s)=\\frac{s+a}{s+b}.$$"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Electrical Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Two independent random variables X and Y are uniformly distributed in the interval $[-1,1]$. The probability that $\\max[X, Y]$ is less than $1/2$ is",
+          "options": {
+            "A": "$3/4$",
+            "B": "$9/16$",
+            "C": "$1/4$",
+            "D": "$2/3$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "If $x=\\sqrt{-1}$, then the value of $x^x$ is",
+          "options": {
+            "A": "$e^{-\\pi/2}$",
+            "B": "$e^{\\pi/2}$",
+            "C": "$x$",
+            "D": "$1$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Numbers"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Given\n\n$f(z)=\\frac{1}{z+1}-\\frac{2}{z+3}$. If $C$ is a counterclockwise path in the $z$-plane such that $|z+1|=1$, the value of $\\frac{1}{2\\pi j}\\oint_C f(z)dz$ is",
+          "options": {
+            "A": "$-2$",
+            "B": "$-1$",
+            "C": "1",
+            "D": "2"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Integration"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown below, the current through the inductor is",
+          "image": "q4.png",
+          "options": {
+            "A": "$\\frac{2}{1+j}$ A",
+            "B": "$\\frac{-1}{1+j}$ A",
+            "C": "$\\frac{1}{1+j}$ A",
+            "D": "0 A"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "AC Circuits"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "The impedance looking into nodes 1 and 2 in the given circuit is",
+          "image": "q5.png",
+          "options": {
+            "A": "50 $\\Omega$",
+            "B": "100 $\\Omega$",
+            "C": "5 k$\\Omega$",
+            "D": "10.1 k$\\Omega$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "Dependent Sources"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "A system with transfer function\n\n$$G(s)=\\frac{(s^2+9)(s+2)}{(s+1)(s+3)(s+4)}$$\n\nis excited by $\\sin(\\omega t)$. The steady-state output of the system is zero at",
+          "options": {
+            "A": "$\\omega=1$ rad/s",
+            "B": "$\\omega=2$ rad/s",
+            "C": "$\\omega=3$ rad/s",
+            "D": "$\\omega=4$ rad/s"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Control Systems",
+          "topic": "Frequency Response"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "In the sum of products function $f(X, Y, Z)=\\sum(2, 3, 4, 5)$, the prime implicants are",
+          "options": {
+            "A": "$\\overline{X}Y, X\\overline{Y}$",
+            "B": "$\\overline{X}Y, X\\overline{Y}\\,\\overline{Z}, X\\overline{Y}Z$",
+            "C": "$\\overline{X}Y\\overline{Z}, \\overline{X}YZ, X\\overline{Y}$",
+            "D": "$\\overline{X}Y\\overline{Z}, \\overline{X}YZ, X\\overline{Y}\\,\\overline{Z}, X\\overline{Y}Z$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Prime Implicants"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "If $x[n]=(1/3)^{|n|}-(1/2)^n u[n]$, then the region of convergence (ROC) of its $Z$-transform in the $Z$-plane will be",
+          "options": {
+            "A": "$\\frac{1}{3}<|z|<3$",
+            "B": "$\\frac{1}{3}<|z|<\\frac{1}{2}$",
+            "C": "$\\frac{1}{2}<|z|<3$",
+            "D": "$\\frac{1}{3}<|z|$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Signals and Systems",
+          "topic": "Z-Transform"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "The bus admittance matrix of a three-bus three-line system is\n\n$$Y=j\\begin{bmatrix}-13 & 10 & 5 \\\\ 10 & -18 & 10 \\\\ 5 & 10 & -13\\end{bmatrix}$$\n\nIf each transmission line between the two buses is represented by an equivalent $\\pi$–network, the magnitude of the shunt susceptance of the line connecting bus 1 and 2 is",
+          "options": {
+            "A": "4",
+            "B": "2",
+            "C": "1",
+            "D": "0"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Systems",
+          "topic": "Bus Admittance Matrix",
+          "note": "The square brackets of the matrix are printed without their upper corners in this PDF."
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "The slip of an induction motor normally does not depend on",
+          "options": {
+            "A": "rotor speed",
+            "B": "synchronous speed",
+            "C": "shaft torque",
+            "D": "core-loss component"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical Machines",
+          "topic": "Induction Motors"
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "A two-phase load draws the following phase currents: $i_1(t)=I_m\\sin(\\omega t-\\phi_1)$, $i_2(t)=I_m\\cos(\\omega t-\\phi_2)$. These currents are balanced if $\\phi_1$ is equal to",
+          "options": {
+            "A": "$-\\phi_2$",
+            "B": "$\\phi_2$",
+            "C": "$(\\pi/2-\\phi_2)$",
+            "D": "$(\\pi/2+\\phi_2)$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "Polyphase Circuits"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "A periodic voltage waveform observed on an oscilloscope across a load is shown. A permanent magnet moving coil (PMMC) meter connected across the same load reads",
+          "image": "q12.png",
+          "options": {
+            "A": "4 V",
+            "B": "5 V",
+            "C": "8 V",
+            "D": "10 V"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "PMMC Instruments"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "The bridge method commonly used for finding mutual inductance is",
+          "options": {
+            "A": "Heaviside Campbell bridge",
+            "B": "Schering bridge",
+            "C": "De Sauty bridge",
+            "D": "Wien bridge"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "AC Bridges"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "With initial condition $x(1)=0.5$, the solution of the differential equation\n\n$t\\frac{dx}{dt}+x=t$ is",
+          "options": {
+            "A": "$x=t-\\frac{1}{2}$",
+            "B": "$x=t^2-\\frac{1}{2}$",
+            "C": "$x=\\frac{t^2}{2}$",
+            "D": "$x=\\frac{t}{2}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "The unilateral Laplace transform of $f(t)$ is $\\frac{1}{s^2+s+1}$. The unilateral Laplace transform of $t\\,f(t)$ is",
+          "options": {
+            "A": "$-\\frac{s}{(s^2+s+1)^2}$",
+            "B": "$-\\frac{2s+1}{(s^2+s+1)^2}$",
+            "C": "$\\frac{s}{(s^2+s+1)^2}$",
+            "D": "$\\frac{2s+1}{(s^2+s+1)^2}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Signals and Systems",
+          "topic": "Laplace Transform"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "The average power delivered to an impedance $(4-j3)$ $\\Omega$ by a current $5\\cos(100\\pi t+100)$ A is",
+          "options": {
+            "A": "44.2 W",
+            "B": "50 W",
+            "C": "62.5 W",
+            "D": "125 W"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "AC Power"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "In the following figure, $C_1$ and $C_2$ are ideal capacitors. $C_1$ has been charged to 12 V before the ideal switch S is closed at $t = 0$. The current $i(t)$ for all $t$ is",
+          "image": "q17.png",
+          "options": {
+            "A": "zero",
+            "B": "a step function",
+            "C": "an exponentially decaying function",
+            "D": "an impulse function"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electric Circuits",
+          "topic": "Transients"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "The $i$-$v$ characteristics of the diode in the circuit given below are\n\n$$i=\\begin{cases}\\frac{v-0.7}{500}\\text{ A}, & v\\geq 0.7\\text{ V} \\\\ 0\\text{ A}, & v<0.7\\text{ V}\\end{cases}$$\n\nThe current in the circuit is",
+          "image": "q18.png",
+          "options": {
+            "A": "10 mA",
+            "B": "9.3 mA",
+            "C": "6.67 mA",
+            "D": "6.2 mA"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Diode Circuits"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "The output Y of a 2-bit comparator is logic 1 whenever the 2-bit input A is greater than the 2-bit input B. The number of combinations for which the output is logic 1, is",
+          "options": {
+            "A": "4",
+            "B": "6",
+            "C": "8",
+            "D": "10"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Comparators"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the given circuit.\n\nIn this circuit, the race around",
+          "image": "q20.png",
+          "options": {
+            "A": "does not occur",
+            "B": "occurs when CLK = 0",
+            "C": "occurs when CLK = 1 and A = B = 1",
+            "D": "occurs when CLK = 1 and A = B = 0"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Flip-Flops"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "The figure shows a two-generator system supplying a load of $P_D$ = 40 MW, connected at bus 2.\n\nThe fuel cost of generators $G_1$ and $G_2$ are :\n\n$C_1(P_{G1})=10{,}000$ Rs/MWh and $C_2(P_{G2})=12{,}500$ Rs/MWh\n\nand the loss in the line is $P_{loss(\\text{pu})}=0.5\\,P_{G1(\\text{pu})}^2$, where the loss coefficient is specified in pu on a 100 MVA base. The most economic power generation schedule in MW is",
+          "image": "q21.png",
+          "options": {
+            "A": "$P_{G1}$ = 20, $P_{G2}$ = 22",
+            "B": "$P_{G1}$ = 22, $P_{G2}$ = 20",
+            "C": "$P_{G1}$ = 20, $P_{G2}$ = 20",
+            "D": "$P_{G1}$ = 0, $P_{G2}$ = 40"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Systems",
+          "topic": "Economic Load Dispatch"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "The sequence components of the fault current are as follows: $I_{\\text{positive}}=j1.5$ pu, $I_{\\text{negative}}=-j0.5$ pu, $I_{\\text{zero}}=-j1$ pu. The type of fault in the system is",
+          "options": {
+            "A": "LG",
+            "B": "LL",
+            "C": "LLG",
+            "D": "LLLG"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Systems",
+          "topic": "Fault Analysis"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "A half-controlled single-phase bridge rectifier is supplying an R-L load. It is operated at a firing angle $\\alpha$ and the load current is continuous. The fraction of cycle that the freewheeling diode conducts is",
+          "options": {
+            "A": "$1/2$",
+            "B": "$\\left(1-\\alpha/\\pi\\right)$",
+            "C": "$\\alpha/2\\pi$",
+            "D": "$\\alpha/\\pi$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Electronics",
+          "topic": "Rectifiers"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "The typical ratio of latching current to holding current in a 20 A thyristor is",
+          "options": {
+            "A": "5.0",
+            "B": "2.0",
+            "C": "1.0",
+            "D": "0.5"
+          },
+          "answer": null,
+          "cancelled": true,
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Power Electronics",
+          "topic": "Thyristors"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "For the circuit shown in the figure, the voltage and current expressions are\n\n$v(t)=E_1\\sin(\\omega t)+E_3\\sin(3\\omega t)$ and $i(t)=I_1\\sin(\\omega t-\\phi_1)+I_3\\sin(3\\omega t-\\phi_3)+I_5\\sin(5\\omega t)$.\n\nThe average power measured by the Wattmeter is",
+          "image": "q25.png",
+          "options": {
+            "A": "$\\frac{1}{2}E_1I_1\\cos\\phi_1$",
+            "B": "$\\frac{1}{2}[E_1I_1\\cos\\phi_1+E_1I_3\\cos\\phi_3+E_1I_5]$",
+            "C": "$\\frac{1}{2}[E_1I_1\\cos\\phi_1+E_3I_3\\cos\\phi_3]$",
+            "D": "$\\frac{1}{2}[E_1I_1\\cos\\phi_1+E_3I_1\\cos\\phi_1]$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Wattmeters"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "Given that\n\n$\\mathbf{A}=\\begin{bmatrix}-5 & -3 \\\\ 2 & 0\\end{bmatrix}$ and $\\mathbf{I}=\\begin{bmatrix}1 & 0 \\\\ 0 & 1\\end{bmatrix}$, the value of $\\mathbf{A}^3$ is",
+          "options": {
+            "A": "$15\\mathbf{A}+12\\mathbf{I}$",
+            "B": "$19\\mathbf{A}+30\\mathbf{I}$",
+            "C": "$17\\mathbf{A}+15\\mathbf{I}$",
+            "D": "$17\\mathbf{A}+21\\mathbf{I}$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrices",
+          "note": "The square brackets of the matrices are printed without their upper corners in this PDF."
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "The maximum value of $f(x)=x^3-9x^2+24x+5$ in the interval $[1, 6]$ is",
+          "options": {
+            "A": "21",
+            "B": "25",
+            "C": "41",
+            "D": "46"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "If $V_A-V_B=6$ V, then $V_C-V_D$ is",
+          "image": "q28.png",
+          "options": {
+            "A": "$-5$ V",
+            "B": "2 V",
+            "C": "3 V",
+            "D": "6 V"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electric Circuits",
+          "topic": "Network Analysis"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "The voltage gain $A_v$ of the circuit shown below is",
+          "image": "q29.png",
+          "options": {
+            "A": "$|A_v|\\approx 200$",
+            "B": "$|A_v|\\approx 100$",
+            "C": "$|A_v|\\approx 20$",
+            "D": "$|A_v|\\approx 10$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Transistor Amplifiers"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "The state transition diagram for the logic circuit shown is",
+          "image": "q30.png",
+          "optionImages": {
+            "A": "q30-a.png",
+            "B": "q30-b.png",
+            "C": "q30-c.png",
+            "D": "q30-d.png"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "State Diagrams"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $y[n]$ denote the convolution of $h[n]$ and $g[n]$, where $h[n]=(1/2)^n u[n]$ and $g[n]$ is a causal sequence. If $y[0] = 1$ and $y[1] = 1/2$, then $g[1]$ equals",
+          "options": {
+            "A": "0",
+            "B": "1/2",
+            "C": "1",
+            "D": "3/2"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "Convolution"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "The circuit shown is a",
+          "image": "q32.png",
+          "options": {
+            "A": "low pass filter with $f_{3dB}=\\frac{1}{(R_1+R_2)C}$ rad/s",
+            "B": "high pass filter with $f_{3dB}=\\frac{1}{R_1C}$ rad/s",
+            "C": "low pass filter with $f_{3dB}=\\frac{1}{R_1C}$ rad/s",
+            "D": "high pass filter with $f_{3dB}=\\frac{1}{(R_1+R_2)C}$ rad/s"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Active Filters"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "For the system shown below, $S_{D1}$ and $S_{D2}$ are complex power demands at bus 1 and bus 2 respectively. If $|V_2|=1$ pu, the VAR rating of the capacitor ($Q_{G2}$) connected at bus 2 is",
+          "image": "q33.png",
+          "options": {
+            "A": "0.2 pu",
+            "B": "0.268 pu",
+            "C": "0.312 pu",
+            "D": "0.4 pu"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Systems",
+          "topic": "Reactive Power Compensation"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "A cylindrical rotor generator delivers 0.5 pu power in the steady-state to an infinite bus through a transmission line of reactance 0.5 pu. The generator no-load voltage is 1.5 pu and the infinite bus voltage is 1 pu. The inertia constant of the generator is 5 MW-s/MVA and the generator reactance is 1 pu. The critical clearing angle, in degrees, for a three-phase dead short circuit fault at the generator terminal is",
+          "options": {
+            "A": "53.5",
+            "B": "60.2",
+            "C": "70.8",
+            "D": "79.6"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Systems",
+          "topic": "Transient Stability"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown, an ideal switch S is operated at 100 kHz with a duty ratio of 50 %. Given that $\\Delta i_c$ is 1.6 A peak-to-peak and $I_0$ is 5 A dc, the peak current in S is",
+          "image": "q35.png",
+          "options": {
+            "A": "6.6 A",
+            "B": "5.0 A",
+            "C": "5.8 A",
+            "D": "4.2 A"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Electronics",
+          "topic": "DC-DC Converters"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "A 220 V, 15 kW, 1000 rpm shunt motor with armature resistance of 0.25 $\\Omega$, has a rated line current of 68 A and a rated field current of 2.2 A. The change in field flux required to obtain a speed of 1600 rpm while drawing a line current of 52.8 A and a field current of 1.8 A is",
+          "options": {
+            "A": "18.18 % increase",
+            "B": "18.18 % decrease",
+            "C": "36.36 % increase",
+            "D": "36.36 % decrease"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical Machines",
+          "topic": "DC Motors"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "A fair coin is tossed till a head appears for the first time. The probability that the number of required tosses is odd, is",
+          "options": {
+            "A": "1/3",
+            "B": "1/2",
+            "C": "2/3",
+            "D": "3/4"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "The direction of vector $\\mathbf{A}$ is radially outward from the origin, with $|\\mathbf{A}|=k\\,r^n$ where $r^2=x^2+y^2+z^2$ and $k$ is a constant. The value of $n$ for which $\\nabla\\cdot\\mathbf{A}=\\mathbf{0}$ is",
+          "options": {
+            "A": "$-2$",
+            "B": "2",
+            "C": "1",
+            "D": "0"
+          },
+          "answer": null,
+          "cancelled": true,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electromagnetic Fields",
+          "topic": "Divergence"
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the differential equation\n\n$$\\frac{d^2y(t)}{dt^2}+2\\frac{dy(t)}{dt}+y(t)=\\delta(t)$$\n\nwith $\\left.y(t)\\right|_{t=0^-}=-2$ and $\\left.\\frac{dy}{dt}\\right|_{t=0^-}=0$.\n\nThe numerical value of $\\left.\\frac{dy}{dt}\\right|_{t=0^+}$ is",
+          "options": {
+            "A": "$-2$",
+            "B": "$-1$",
+            "C": "0",
+            "D": "1"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "Differential Equations"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "Assuming both the voltage sources are in phase, the value of R for which maximum power is transferred from circuit A to circuit B is",
+          "image": "q40.png",
+          "options": {
+            "A": "0.8 $\\Omega$",
+            "B": "1.4 $\\Omega$",
+            "C": "2 $\\Omega$",
+            "D": "2.8 $\\Omega$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electric Circuits",
+          "topic": "Maximum Power Transfer"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "The state variable description of an LTI system is given by\n\n$$\\begin{pmatrix}\\dot{x}_1 \\\\ \\dot{x}_2 \\\\ \\dot{x}_3\\end{pmatrix}=\\begin{pmatrix}0 & a_1 & 0 \\\\ 0 & 0 & a_2 \\\\ a_3 & 0 & 0\\end{pmatrix}\\begin{pmatrix}x_1 \\\\ x_2 \\\\ x_3\\end{pmatrix}+\\begin{pmatrix}0 \\\\ 0 \\\\ 1\\end{pmatrix}u$$\n\n$$y=\\begin{pmatrix}1 & 0 & 0\\end{pmatrix}\\begin{pmatrix}x_1 \\\\ x_2 \\\\ x_3\\end{pmatrix}$$\n\nwhere $y$ is the output and $u$ is the input. The system is controllable for",
+          "options": {
+            "A": "$a_1 \\neq 0$, $a_2 = 0$, $a_3 \\neq 0$",
+            "B": "$a_1 = 0$, $a_2 \\neq 0$, $a_3 \\neq 0$",
+            "C": "$a_1 = 0$, $a_2 \\neq 0$, $a_3 = 0$",
+            "D": "$a_1 \\neq 0$, $a_2 \\neq 0$, $a_3 = 0$"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Controllability"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "The Fourier transform of a signal $h(t)$ is $H(j\\omega)=(2\\cos\\omega)(\\sin 2\\omega)/\\omega$. The value of $h(0)$ is",
+          "options": {
+            "A": "1/4",
+            "B": "1/2",
+            "C": "1",
+            "D": "2"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "Fourier Transform"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "The feedback system shown below oscillates at 2 rad/s when",
+          "image": "q43.png",
+          "options": {
+            "A": "$K = 2$ and $a = 0.75$",
+            "B": "$K = 3$ and $a = 0.75$",
+            "C": "$K = 4$ and $a = 0.5$",
+            "D": "$K = 2$ and $a = 0.5$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Stability"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "The input $x(t)$ and output $y(t)$ of a system are related as $y(t)=\\int_{-\\infty}^{t}x(\\tau)\\cos(3\\tau)\\,d\\tau$. The system is",
+          "options": {
+            "A": "time-invariant and stable",
+            "B": "stable and not time-invariant",
+            "C": "time-invariant and not stable",
+            "D": "not time-invariant and not stable"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Signals and Systems",
+          "topic": "System Properties"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "An analog voltmeter uses external multiplier settings. With a multiplier setting of 20 k$\\Omega$, it reads 440 V and with a multiplier setting of 80 k$\\Omega$, it reads 352 V. For a multiplier setting of 40 k$\\Omega$, the voltmeter reads",
+          "options": {
+            "A": "371 V",
+            "B": "383 V",
+            "C": "394 V",
+            "D": "406 V"
+          },
+          "answer": null,
+          "cancelled": true,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Voltmeters"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "The locked rotor current in a 3-phase, star connected 15 kW, 4-pole, 230 V, 50 Hz induction motor at rated conditions is 50 A. Neglecting losses and magnetizing current, the approximate locked rotor line current drawn when the motor is connected to a 236 V, 57 Hz supply is",
+          "options": {
+            "A": "58.5 A",
+            "B": "45.0 A",
+            "C": "42.7 A",
+            "D": "55.6 A"
+          },
+          "answer": null,
+          "cancelled": true,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical Machines",
+          "topic": "Induction Motors"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "A single phase 10 kVA, 50 Hz transformer with 1 kV primary winding draws 0.5 A and 55 W, at rated voltage and frequency, on no load. A second transformer has a core with all its linear dimensions $\\sqrt{2}$ times the corresponding dimensions of the first transformer. The core material and lamination thickness are the same in both transformers. The primary windings of both the transformers have the same number of turns. If a rated voltage of 2 kV at 50 Hz is applied to the primary of the second transformer, then the no load current and power, respectively, are",
+          "options": {
+            "A": "0.7 A, 77.8 W",
+            "B": "0.7 A, 155.6 W",
+            "C": "1 A, 110 W",
+            "D": "1 A, 220 W"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical Machines",
+          "topic": "Transformers"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "The rms value of load phase voltage is",
+          "options": {
+            "A": "106.1 V",
+            "B": "141.4 V",
+            "C": "212.2 V",
+            "D": "282.8 V"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Electronics",
+          "topic": "Inverters",
+          "passage": "p1",
+          "note": "The dc bus voltage (300 V) is printed only in Q.49."
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "If the dc bus voltage $V_d$ =300 V, the power consumed by 3-phase load is",
+          "options": {
+            "A": "1.5 kW",
+            "B": "2.0 kW",
+            "C": "2.5 kW",
+            "D": "3.0 kW"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Power Electronics",
+          "topic": "Inverters",
+          "passage": "p1"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "For the same network, with 6 V dc connected at port A, 1 $\\Omega$ connected at port B draws 7/3 A. If 8 V dc is connected to port A, the open circuit voltage at port B is",
+          "options": {
+            "A": "6 V",
+            "B": "7 V",
+            "C": "8 V",
+            "D": "9 V"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electric Circuits",
+          "topic": "Two-Port Networks",
+          "passage": "p2"
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "With 10 V dc connected at port A, the current drawn by 7 $\\Omega$ connected at port B is",
+          "options": {
+            "A": "3/7 A",
+            "B": "5/7 A",
+            "C": "1 A",
+            "D": "9/7 A"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electric Circuits",
+          "topic": "Two-Port Networks",
+          "passage": "p2"
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "The power factor of the load is",
+          "options": {
+            "A": "0.45",
+            "B": "0.50",
+            "C": "0.55",
+            "D": "0.60"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Power Factor",
+          "passage": "p3"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "If $R_L=5$ $\\Omega$, the approximate power consumption in the load is",
+          "options": {
+            "A": "700 W",
+            "B": "750 W",
+            "C": "800 W",
+            "D": "850 W"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Power Measurement",
+          "passage": "p3"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "$G_c(s)$ is a lead compensator if",
+          "options": {
+            "A": "$a = 1, b = 2$",
+            "B": "$a = 3, b = 2$",
+            "C": "$a = -3, b = -1$",
+            "D": "$a = 3, b = 1$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Control Systems",
+          "topic": "Compensators",
+          "passage": "p4"
+        },
+        {
+          "number": 55,
+          "type": "SINGLE_CORRECT",
+          "text": "The phase of the above lead compensator is maximum at",
+          "options": {
+            "A": "$\\sqrt{2}$ rad/s",
+            "B": "$\\sqrt{3}$ rad/s",
+            "C": "$\\sqrt{6}$ rad/s",
+            "D": "$1/\\sqrt{3}$ rad/s"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Control Systems",
+          "topic": "Compensators",
+          "passage": "p4"
+        }
+      ]
+    },
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 56,
+          "type": "SINGLE_CORRECT",
+          "text": "One of the parts (A, B, C, D) in the sentence given below contains an ERROR. Which one of the following is INCORRECT?\n\nI requested that he should be given the driving test today instead of tomorrow.",
+          "options": {
+            "A": "requested that",
+            "B": "should be given",
+            "C": "the driving test",
+            "D": "instead of tomorrow"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Grammar"
+        },
+        {
+          "number": 57,
+          "type": "SINGLE_CORRECT",
+          "text": "If $(1.001)^{1259}=3.52$ and $(1.001)^{2062}=7.85$, then $(1.001)^{3321}=$",
+          "options": {
+            "A": "2.23",
+            "B": "4.33",
+            "C": "11.37",
+            "D": "27.64"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Exponents"
+        },
+        {
+          "number": 58,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most appropriate alternative from the options given below to complete the following sentence:\n\nIf the tired soldier wanted to lie down, he ______ the mattress out on the balcony.",
+          "options": {
+            "A": "should take",
+            "B": "shall take",
+            "C": "should have taken",
+            "D": "will have taken"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most appropriate word from the options given below to complete the following sentence:\n\nGiven the seriousness of the situation that he had to face, his ______ was impressive.",
+          "options": {
+            "A": "beggary",
+            "B": "nomenclature",
+            "C": "jealousy",
+            "D": "nonchalance"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 60,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following options is the closest in meaning to the word given below?\n\nLatitude",
+          "options": {
+            "A": "Eligibility",
+            "B": "Freedom",
+            "C": "Coercion",
+            "D": "Meticulousness"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Synonyms"
+        },
+        {
+          "number": 61,
+          "type": "SINGLE_CORRECT",
+          "text": "A and B are friends. They decide to meet between 1 PM and 2 PM on a given day. There is a condition that whoever arrives first will not wait for the other for more than 15 minutes. The probability that they will meet on that day is",
+          "options": {
+            "A": "1/4",
+            "B": "1/16",
+            "C": "7/16",
+            "D": "9/16"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "One of the legacies of the Roman legions was discipline. In the legions, military law prevailed and discipline was brutal. Discipline on the battlefield kept units obedient, intact and fighting, even when the odds and conditions were against them.\n\nWhich one of the following statements best sums up the meaning of the above passage?",
+          "options": {
+            "A": "Thorough regimentation was the main reason for the efficiency of the Roman legions even in adverse circumstances.",
+            "B": "The legions were treated inhumanly as if the men were animals.",
+            "C": "Discipline was the armies’ inheritance from their seniors.",
+            "D": "The harsh discipline to which the legions were subjected to led to the odds and conditions being against them."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Reading Comprehension"
+        },
+        {
+          "number": 63,
+          "type": "SINGLE_CORRECT",
+          "text": "Raju has 14 currency notes in his pocket consisting of only Rs. 20 notes and Rs. 10 notes. The total money value of the notes is Rs. 230. The number of Rs. 10 notes that Raju has is",
+          "options": {
+            "A": "5",
+            "B": "6",
+            "C": "9",
+            "D": "10"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Linear Equations"
+        },
+        {
+          "number": 64,
+          "type": "SINGLE_CORRECT",
+          "text": "There are eight bags of rice looking alike, seven of which have equal weight and one is slightly heavier. The weighing balance is of unlimited capacity. Using this balance, the minimum number of weighings required to identify the heavier bag is",
+          "options": {
+            "A": "2",
+            "B": "3",
+            "C": "4",
+            "D": "8"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Logical Reasoning"
+        },
+        {
+          "number": 65,
+          "type": "SINGLE_CORRECT",
+          "text": "The data given in the following table summarizes the monthly budget of an average household.\n\n$$\\begin{array}{|l|c|}\\hline \\text{Category} & \\text{Amount (Rs.)} \\\\ \\hline \\text{Food} & 4000 \\\\ \\hline \\text{Clothing} & 1200 \\\\ \\hline \\text{Rent} & 2000 \\\\ \\hline \\text{Savings} & 1500 \\\\ \\hline \\text{Other expenses} & 1800 \\\\ \\hline \\end{array}$$\n\nThe approximate percentage of the monthly budget NOT spent on savings is",
+          "options": {
+            "A": "10%",
+            "B": "14%",
+            "C": "81%",
+            "D": "86%"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Data Interpretation"
+        }
+      ]
+    }
+  ]
+}

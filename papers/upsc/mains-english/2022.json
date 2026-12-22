@@ -1,0 +1,217 @@
+{
+  "schemaVersion": "1.0",
+  "id": "upsc-mains-english-2022",
+  "exam": "UPSC",
+  "branch": "MAINS-ENGLISH",
+  "year": 2022,
+  "set": null,
+  "title": "UPSC Civil Services Main Examination 2022, English (Compulsory)",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 300,
+  "totalQuestions": 15,
+  "source": {
+    "site": "https://www.upsc.gov.in/archived-exam-documents/question-papers/",
+    "file": "english-compulsory-3-1.pdf",
+    "answerKey": "none"
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "text": "Read carefully the passage given below and write your answers to the questions that follow in clear, correct and concise language:\n\nNot so long ago a book on human origins would have devoted a substantial number of pages to descriptions of the fossil evidence for primate evolution. This was in part because it was assumed that at each stage of primate evolution one of the fossil primates would have been recognizable as the direct ancestor of modern humans. However, we now know that for various reasons many of these taxa are highly unlikely to be ancestral to living higher primates. Instead, this account will concentrate on what we know of the evolution and relationships of the great apes. It will review how long Western scientists have known about the great apes, and it will show how ideas about their relationships to each other, and to modern humans, have changed. It will also explore which of the living apes is most closely related to modern humans.\n\nAmong the tales of exotic animals brought home by explorers and traders were descriptions of what we now know as the great apes, that is, chimpanzees and gorillas from Africa, and orangutans from Asia. Aristotle referred to ‘apes’ as well as to ‘monkeys’ and ‘baboons’ in his Historia animalium (literally the ‘History of Animals’), but his ‘apes’ were the same as the ‘apes’ dissected by the early anatomists, which were short-tailed macaque monkeys from North Africa.\n\nOne of the first people to undertake a systematic review of the differences between modern humans and the chimpanzee and gorilla was Thomas Henry Huxley. In an essay entitled ‘On the relations of Man to the Lower Animals’ that formed the central section of his 1863 book called Evidence as to Man’s Place in Nature, he concluded the anatomical differences between modern humans and the chimpanzee and gorilla were less marked than the differences between the two African apes and the orangutan.\n\nDarwin used this evidence in his The Descent of Man published in 1871 to suggest that, because the African apes were morphologically closer to modern humans than to the only great ape known from Asia, the ancestors of modern humans were more likely to be found in Africa than elsewhere. This deduction played a critical role in pointing most researchers towards Africa as a likely place to find human ancestors. As we will see in the next chapter, those who considered the orangutan our closest relative looked to South-East Asia as the most likely place to find modern human ancestors.\n\nDevelopments in biochemistry and immunology during the first half of the 20th century allowed the search for evidence about the nature of the relationships between modern humans and the apes to be shifted from traditional morphology to the morphology of molecules. The earliest attempts to use proteins to determine primate relationships were made just after the turn of the century, but the first results of a new generation of analyses were reported in the early 1960s. The famous US biochemist Linus Pauling coined the name ‘molecular anthropology’ for this area of research. Two reports, both published in 1963, provided crucial evidence. Emile Zuckerkandl, another pioneer molecular anthropologist, described how he used enzymes to break up the protein haemoglobin from blood red cells into its peptide components, and that when he separated them using a small electric current, the patterns made by the peptides from a modern human, a chimpanzee, and a gorilla were indistinguishable. The second contribution was by Morris Goodman, who has spent his life working on molecular anthropology, who used techniques borrowed from immunology to study samples of a serum (serum is what is left after blood has clotted) protein called albumin taken from modern humans, apes, and monkeys. He came to the conclusion that the albumins of modern humans and chimpanzees were so alike in their structure that you cannot tell them apart.\n\nProteins are made up of a string of amino acids. In many instances one amino acid may be substituted for another without changing the function of the protein. In the 1960s and 1970s Vince Sarich and Allan Wilson, two Berkeley biochemists interested in primate and human evolution, exploited these minor variations in protein structure in order to determine the evolutionary history of the molecules, and therefore, presumably, the evolutionary history of the taxa being sampled. They, too, concluded that modern humans and the African apes were very closely related."
+    }
+  ],
+  "sections": [
+    {
+      "title": "English (Compulsory)",
+      "instruction": "All questions are to be attempted. Answers must be written in ENGLISH only. Word limit in questions, wherever specified, should be adhered to and if answered in much longer or shorter than the prescribed length, marks will be deducted.",
+      "questions": [
+        {
+          "number": 1,
+          "type": "DESCRIPTIVE",
+          "text": "Write an essay in about 600 words on any one of the following topics:\n(a) Mathematics: A mirror of modern civilization.\n(b) New frontiers of science need to be explored in the current times.\n(c) Education is a means of shaping character and of social change.\n(d) The role of literature in a common man’s life.",
+          "options": {},
+          "answer": null,
+          "marks": 100,
+          "negativeMarks": 0,
+          "wordLimit": 600,
+          "subject": "Essay",
+          "topic": "Essay on one of four topics"
+        },
+        {
+          "number": 2,
+          "part": "a",
+          "type": "DESCRIPTIVE",
+          "text": "What does the author say about earlier assumptions regarding evolution?",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "Human origins and the great apes",
+          "passage": "p1",
+          "note": "The passage is printed with 'blood red cells' (for 'red blood cells')."
+        },
+        {
+          "number": 2,
+          "part": "b",
+          "type": "DESCRIPTIVE",
+          "text": "According to the author, how are modern humans and apes related?",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "Human origins and the great apes",
+          "passage": "p1"
+        },
+        {
+          "number": 2,
+          "part": "c",
+          "type": "DESCRIPTIVE",
+          "text": "What later developments took place in the twentieth century in investigating the relationship of apes and humans?",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "Human origins and the great apes",
+          "passage": "p1"
+        },
+        {
+          "number": 2,
+          "part": "d",
+          "type": "DESCRIPTIVE",
+          "text": "What were the attempts made to use proteins to determine primate relationships?",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "Human origins and the great apes",
+          "passage": "p1"
+        },
+        {
+          "number": 2,
+          "part": "e",
+          "type": "DESCRIPTIVE",
+          "text": "In what way does the latest research prove the relationship between apes and humans?",
+          "options": {},
+          "answer": null,
+          "marks": 15,
+          "negativeMarks": 0,
+          "subject": "Comprehension",
+          "topic": "Human origins and the great apes",
+          "passage": "p1"
+        },
+        {
+          "number": 3,
+          "type": "DESCRIPTIVE",
+          "text": "Make a précis of the following passage in about one-third of its length. Do not give a title to it. The précis should be written in your own language:\n\nEveryone must have had at least one personal experience with a computer error by this time. Bank balances are suddenly reported to have jumped into the millions, appeals for charitable contributions are mailed over and over to people with crazy-sounding names at your address, department stores send the wrong bills, utility companies write that they’re turning everything off, that sort of thing. If you manage to get in touch with someone and complain, you then get instantaneously typed, guilty letters from the same computer, saying, ‘Our computer was in error, and an adjustment is being made in your account.’\n\nThese are supposed to be the sheerest and blindest accidents. Mistakes are not believed to be part of the normal behavior of a good machine. If things go wrong, it must be a personal, human error, the result of fingering, tampering, a button getting stuck, someone hitting the wrong key. The computer, at its normal best, is infallible.\n\nI wonder whether this can be true. After all, the whole point of computers is that they represent an extension of the human brain, vastly improved upon but nonetheless human, super-human maybe. A good computer can think clearly and quickly enough to beat you at chess, and some of them have even been programmed to write obscure verse. They can do anything we can do, and more besides.\n\nIt is not yet known whether a computer has its own consciousness, and it would be hard to find out about this. When you walk into one of those great halls now built for the huge machines, and stand listening, it is easy to imagine that the faint, distant noises are the sound of thinking, and the turning of the spools gives them the look of wild creatures rolling their eyes in the effort to concentrate, choking with information. But real thinking, and dreaming, are other matters.\n\nOn the other hand, the evidences of something like an unconscious, equivalent to ours, are all around, in every mail. As extensions of the human brain, they have been constructed with the same property of error, spontaneous, uncontrolled, and rich in possibilities.\n\nMistakes are at the very base of human thought, embedded there, feeding the structure like root nodules. If we were not provided with the knack of being wrong, we could never get anything useful done. We think our way along by choosing between right and wrong alternatives, and the wrong choices have to be made as frequently as the right ones. We get along in life this way. We are built to make mistakes, coded for error.\n\nWe learn, as we say, by ‘trial and error’. Why do we always say that? Why not ‘trial and rightness’ or ‘trial and triumph’? The old phrase puts it that way because that is, in real life, the way it is done.\n\nA good laboratory, like a good bank or a corporation or government, has to run like a computer. Almost everything is done flawlessly, by the book, and all the numbers add up to the predicted sums. The days go by. And then, if it is a lucky day, and a lucky laboratory, somebody makes a mistake: the wrong buffer, something in one of the blanks, a decimal misplaced in reading counts, the warm room off by a degree and a half, a mouse out of his box, or just a misreading of the day’s protocol. Whatever, when the results come in, something is obviously screwed up, and then the action can begin.\n\nThe misreading is not the important error; it opens the way. The next step is the crucial one. If the investigator can bring himself to say, ‘But even so, look at that!’ then the new finding, whatever it is, is ready for snatching. What is needed, for progress to be made, is the move based on the error.\n\nWhenever new kinds of thinking are about to be accomplished, or new varieties of music, there has to be an argument beforehand. With two sides debating in the same mind, haranguing, there is an amiable understanding that one is right and the other wrong. Sooner or later the thing is settled, but there can be no action at all if there are not the two sides, and the argument. The hope is in the faculty of wrongness, the tendency toward error. The capacity to leap across mountains of information to land lightly on the wrong side represents the highest of human endowments.\n\n(750 words)",
+          "options": {},
+          "answer": null,
+          "marks": 75,
+          "negativeMarks": 0,
+          "subject": "Precis",
+          "topic": "Computers and human error"
+        },
+        {
+          "number": 4,
+          "part": "a",
+          "type": "DESCRIPTIVE",
+          "text": "Rewrite the following sentences after making necessary corrections. Do not make unnecessary changes in the original sentence:\n(i) Every man, woman and child were rescued.\n(ii) No sooner I am out, than the students make a noise.\n(iii) Walk carefully lest you may not fall.\n(iv) The patient died before the doctor arrived.\n(v) Time and tide waits for none.\n(vi) Into what kind of mess have you got me into?\n(vii) I learned the answer would come sooner than I expected.\n(viii) Hardly he had stepped out than it began to rain.\n(ix) Either of the five dancers will dance tonight.\n(x) My client was neither aware nor party to the plot.",
+          "options": {},
+          "answer": null,
+          "marks": 10,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Correction of sentences"
+        },
+        {
+          "number": 4,
+          "part": "b",
+          "type": "DESCRIPTIVE",
+          "text": "Supply the missing words:\n(i) She started the work ________ a few days.\n(ii) There is no exception ________ this rule.\n(iii) We are accountable to God ________ our actions.\n(iv) The police is entrusted ________ the enforcement of law and order.\n(v) The girl was hit with a stone ________ her brother.",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Missing words"
+        },
+        {
+          "number": 4,
+          "part": "c",
+          "type": "DESCRIPTIVE",
+          "text": "Use the correct forms of the verbs given in brackets:\n(i) After she ________ (take) her lunch, she went to the theatre.\n(ii) The doctor ________ (examine) the patients every evening.\n(iii) They ________ (build) that bridge since 2003.\n(iv) He ________ (play) cards, when I saw him.\n(v) If she works hard, she ________ (get) a first class.",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Verb forms"
+        },
+        {
+          "number": 4,
+          "part": "d",
+          "type": "DESCRIPTIVE",
+          "text": "Write the antonyms of the following:\n(i) Ecstasy\n(ii) Advocate\n(iii) Anaemic\n(iv) Allow\n(v) Hyperbole",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Antonyms"
+        },
+        {
+          "number": 5,
+          "part": "a",
+          "type": "DESCRIPTIVE",
+          "text": "Rewrite the following sentences as directed without changing the meaning:\n(i) He is a learned man. He cannot make that mistake. (Combine the sentence by using ‘too’ – ‘to’)\n(ii) Brutus was not without love for Caesar ________? (Add a question tag)\n(iii) As soon as he went there, the uproar commenced. (Remove ‘as soon as’ and put ‘no sooner than’)\n(iv) Either the father or the son has not taken it. (Use ‘neither – nor’)\n(v) You tell me the truth. I shall not punish you. (Rewrite the sentence beginning with ‘unless’.)\n(vi) The Prince said, “It gives me great pleasure to be here this evening”. (Change into Indirect Speech)\n(vii) The minister was spoken to by them. (Change into active voice)\n(viii) Not only Rama but also Gopal did it. (Remove ‘not only’ – ‘but also’ and put ‘as well as’)\n(ix) The farmer worked so hard, that he might not starve. (Remove ‘so’ and ‘that’ and put ‘lest’)\n(x) Hardly had I arrived at the gate, when my servant brought the horse. (Remove ‘hardly’ and put ‘scarcely’)",
+          "options": {},
+          "answer": null,
+          "marks": 10,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Transformation of sentences"
+        },
+        {
+          "number": 5,
+          "part": "b",
+          "type": "DESCRIPTIVE",
+          "text": "Use the following words to make sentences that bring out their meaning clearly. Do not change the form of the words. (No marks will be given for vague and ambiguous sentences):\n(i) Misogynist\n(ii) Unprecedented\n(iii) Orchard\n(iv) Morale\n(v) Volunteer",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Words in sentences"
+        },
+        {
+          "number": 5,
+          "part": "c",
+          "type": "DESCRIPTIVE",
+          "text": "Choose the appropriate word to fill in the blanks:\n(i) Modern youth is fond of ________ life. (ostentatious / ostensible)\n(ii) The poetry of Keats has a ________ beauty. (sensational / sensuous)\n(iii) King Ashoka did not approve of the ________ sport of hunting. (barbarous / barbaric)\n(iv) Everyone despised him for his ________ behaviour. (obnoxious / noxious)\n(v) The ________ party was attacked by militants. (petrol / patrol)",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Choice of words"
+        },
+        {
+          "number": 5,
+          "part": "d",
+          "type": "DESCRIPTIVE",
+          "text": "Use the following idioms/phrases in sentences of your own to bring out their meaning clearly:\n(i) back seat driver\n(ii) call it a day\n(iii) wet behind the ears\n(iv) set off\n(v) run out of",
+          "options": {},
+          "answer": null,
+          "marks": 5,
+          "negativeMarks": 0,
+          "subject": "Grammar and Usage",
+          "topic": "Idioms and phrases"
+        }
+      ]
+    }
+  ]
+}

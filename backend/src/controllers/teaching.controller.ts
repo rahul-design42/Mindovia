@@ -8,6 +8,7 @@ import ApiError from '../utils/ApiError';
 import ApiResponse from '../utils/ApiResponse';
 import asyncHandler from '../utils/asyncHandler';
 import { memberWith } from '../utils/membership';
+import { dropFiles } from '../utils/files';
 import { deleteFileByUrl, fileOut, sameFile, storedFile } from '../utils/cloudinary';
 import { AttendanceService } from '../services/attendance.service';
 import { FeesService } from '../services/fees.service';
@@ -52,14 +53,14 @@ const teachesIn = (cls: any, userId: string, member: any, can: (p: string) => bo
 const openClass = async (classId: unknown, userId: string) => {
     const cls = mongoose.isValidObjectId(String(classId)) ? await Class.findById(classId) : null;
     if (!cls) throw new ApiError(404, 'Class not found');
-    const { member, institution, can } = await memberWith(cls.institutionId, userId);
+    const { member, institution, can, viewer } = await memberWith(cls.institutionId, userId);
     const student = member.role === 'Student';
     if (student && !cls.students.some((s: unknown) => same(s, userId))) throw new ApiError(403, 'You are not in this class');
-    return { cls, member, student, teaches: institution.status === 'Active' && teachesIn(cls, userId, member, can) };
+    return { cls, member, student, viewer, teaches: !viewer && institution.status === 'Active' && teachesIn(cls, userId, member, can) };
 };
 const mustTeach = async (classId: unknown, userId: string) => {
     const found = await openClass(classId, userId);
-    if (!found.teaches) throw new ApiError(403, 'Only a teacher of this class can do this');
+    if (!found.teaches && !found.viewer) throw new ApiError(403, 'Only a teacher of this class can do this');
     return found;
 };
 const subjectOf = (cls: any, value: unknown) => {
@@ -72,12 +73,12 @@ const subjectOf = (cls: any, value: unknown) => {
 
 /** The classes of an institution whose work this person sees, optionally narrowed to one. */
 const myClasses = async (req: Request) => {
-    const { member, institution, can } = await memberWith(req.query.institutionId, req.user.id);
+    const { member, institution, can, viewer } = await memberWith(req.query.institutionId, req.user.id);
     const student = member.role === 'Student';
     const all = await Class.find({ institutionId: member.institutionId, ...(student ? { students: req.user.id } : {}) }).sort({ name: 1 });
     const wanted = String(req.query.classId ?? '');
     if (wanted && !all.some((k: any) => same(k._id, wanted))) throw new ApiError(404, 'Class not found');
-    const open = institution.status === 'Active';
+    const open = institution.status === 'Active' && !viewer;
     const classes = all.map((k: any) => ({
         _id: k._id, name: k.name, subjects: k.subjects.map((s: any) => s.name), teaches: open && teachesIn(k, req.user.id, member, can)
     }));
@@ -134,7 +135,7 @@ export const removeMaterial = asyncHandler(async (req: Request, res: Response) =
     const { teaches, student } = await openClass(m.classId, req.user.id);
     if (student || (!teaches && !same(m.createdBy, req.user.id))) throw new ApiError(403, 'Only a teacher of this class can remove this');
     await m.deleteOne();
-    await deleteFileByUrl(m.file?.url);
+    await dropFiles([m.file?.url]);
     res.status(200).json(new ApiResponse(200, null, 'Removed'));
 });
 
@@ -251,7 +252,7 @@ export const updateHomework = withFiles(async (req, res) => {
     Object.assign(hw, change);
     if (fresh || String(req.body.removeFile) === 'true') hw.markModified('file');
     await hw.save();
-    if (old && old !== hw.file?.url) await deleteFileByUrl(old);
+    if (old && old !== hw.file?.url) await dropFiles([old]);
     res.status(200).json(new ApiResponse(200, { _id: hw._id }, 'Homework changed'));
 });
 
@@ -260,8 +261,8 @@ const dropHomework = async (list: any[]) => {
     const subs = await HomeworkSubmission.find({ homeworkId: { $in: ids } }).select('files');
     await HomeworkSubmission.deleteMany({ homeworkId: { $in: ids } });
     await Homework.deleteMany({ _id: { $in: ids } });
-    const urls = [...list.map((h) => h.file?.url), ...subs.flatMap((s: any) => s.files.map((f: any) => f.url))].filter(Boolean);
-    await Promise.all(urls.map((u) => deleteFileByUrl(u)));
+    await dropFiles(list.map((h) => h.file?.url));
+    await Promise.all(subs.flatMap((s: any) => s.files.map((f: any) => deleteFileByUrl(f.url))));
 };
 
 export const removeHomework = asyncHandler(async (req: Request, res: Response) => {
@@ -282,7 +283,7 @@ export const forgetHandedIn = async (studentId: unknown) => {
 export const removeClassWork = async (classId: unknown) => {
     const materials = await Material.find({ classId }).select('file');
     await Material.deleteMany({ classId });
-    await Promise.all(materials.map((m: any) => deleteFileByUrl(m.file?.url)));
+    await dropFiles(materials.map((m: any) => m.file?.url));
     await dropHomework(await Homework.find({ classId }));
     await AttendanceService.removeClass(classId);
     await FeesService.removeClass(classId);

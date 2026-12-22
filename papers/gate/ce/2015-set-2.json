@@ -1,0 +1,936 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ce-2015-set-2",
+  "exam": "GATE",
+  "branch": "CE",
+  "year": 2015,
+  "set": 2,
+  "title": "GATE 2015 Civil Engineering, Set 2",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "CE2015.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the most appropriate word from the options given below to complete the following sentence.\n\nThe official answered ______ that the complaints of the citizen would be looked into.",
+          "options": {
+            "A": "respectably",
+            "B": "respectfully",
+            "C": "reputably",
+            "D": "respectively"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Choose the statement where underlined word is used correctly.",
+          "options": {
+            "A": "The minister $\\underline{\\text{insured}}$ the victims that everything would be all right.",
+            "B": "He $\\underline{\\text{ensured}}$ that the company will not have to bear any loss.",
+            "C": "The actor got himself $\\underline{\\text{ensured}}$ against any accident.",
+            "D": "The teacher $\\underline{\\text{insured}}$ students of good results."
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Word Usage"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Which word is $\\underline{\\text{not}}$ a synonym for the word vernacular?",
+          "options": {
+            "A": "regional",
+            "B": "indigenous",
+            "C": "indigent",
+            "D": "colloquial"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Synonyms"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "Mr. Vivek walks 6 meters North-east, then turns and walks 6 meters South-east, both at 60 degrees to east. He further moves 2 meters South and 4 meters West. What is the straight distance in metres between the point he started from and the point he finally reached?",
+          "options": {
+            "A": "$2\\sqrt{2}$",
+            "B": "2",
+            "C": "$\\sqrt{2}$",
+            "D": "$1/\\sqrt{2}$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Directions"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Four cards are randomly selected from a pack of 52 cards. If the first two cards are kings, what is the probability that the third card is a king?",
+          "options": {
+            "A": "4/52",
+            "B": "2/50",
+            "C": "$(1/52) \\times (1/52)$",
+            "D": "$(1/52) \\times (1/51) \\times (1/50)$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Probability"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "The word similar in meaning to ‘dreary’ is",
+          "options": {
+            "A": "cheerful",
+            "B": "dreamy",
+            "C": "hard",
+            "D": "dismal"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Synonyms"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "The given question is followed by two statements; select the most appropriate option that solves the question.\n\nCapacity of a solution tank A is 70% of the capacity of tank B. How many gallons of solution are in tank A and tank B?\n\nStatements:\n(I) Tank A is 80% full and tank B is 40% full.\n(II) Tank A if full contains 14,000 gallons of solution.",
+          "options": {
+            "A": "Statement I alone is sufficient.",
+            "B": "Statement II alone is sufficient.",
+            "C": "Either statement I or II alone is sufficient.",
+            "D": "Both the statements I and II together are sufficient."
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Data Sufficiency"
+        },
+        {
+          "number": 8,
+          "type": "NUMERIC",
+          "text": "How many four digit numbers can be formed with the 10 digits 0, 1, 2, ..., 9 if no number can start with 0 and if repetitions are not allowed?",
+          "answer": "4536",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "General Aptitude",
+          "topic": "Permutations"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Read the following table giving sales data of five types of batteries for years 2006 to 2012:\n\n$$\\begin{array}{|c|c|c|c|c|c|}\\hline \\text{Year} & \\text{Type I} & \\text{Type II} & \\text{Type III} & \\text{Type IV} & \\text{Type V} \\\\ \\hline 2006 & 75 & 144 & 114 & 102 & 108 \\\\ \\hline 2007 & 90 & 126 & 102 & 84 & 126 \\\\ \\hline 2008 & 96 & 114 & 75 & 105 & 135 \\\\ \\hline 2009 & 105 & 90 & 150 & 90 & 75 \\\\ \\hline 2010 & 90 & 75 & 135 & 75 & 90 \\\\ \\hline 2011 & 105 & 60 & 165 & 45 & 120 \\\\ \\hline 2012 & 115 & 85 & 160 & 100 & 145 \\\\ \\hline \\end{array}$$\n\nOut of the following, which type of battery achieved highest growth between the years 2006 and 2012?",
+          "options": {
+            "A": "Type V",
+            "B": "Type III",
+            "C": "Type II",
+            "D": "Type I"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Data Interpretation"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "There are 16 teachers who can teach Thermodynamics (TD), 11 who can teach Electrical Sciences (ES), and 5 who can teach both TD and Engineering Mechanics (EM). There are a total of 40 teachers. 6 cannot teach any of the three subjects, i.e. EM, ES or TD. 6 can teach only ES. 4 can teach all three subjects, i.e. EM, ES and TD. 4 can teach ES and TD. How many can teach both ES and EM but not TD?",
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Venn Diagrams"
+        }
+      ]
+    },
+    {
+      "title": "Civil Engineering",
+      "questions": [
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "While minimizing the function $f(x)$, necessary and sufficient conditions for a point, $x_0$ to be a minima are:",
+          "options": {
+            "A": "$f'(x_0) > 0$ and $f''(x_0) = 0$",
+            "B": "$f'(x_0) < 0$ and $f''(x_0) = 0$",
+            "C": "$f'(x_0) = 0$ and $f''(x_0) < 0$",
+            "D": "$f'(x_0) = 0$ and $f''(x_0) > 0$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 12,
+          "type": "NUMERIC",
+          "text": "In Newton-Raphson iterative method, the initial guess value ($x_\\text{ini}$) is considered as zero while finding the roots of the equation: $f(x) = -2 + 6x - 4x^2 + 0.5x^3$. The correction, $\\Delta x$, to be added to $x_\\text{ini}$ in the first iteration is ______.",
+          "answer": "0.3,0.4",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Methods"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "Given, $i = \\sqrt{-1}$, the value of the definite integral, $\\text{I} = \\int_0^{\\pi/2} \\frac{\\cos x + i\\sin x}{\\cos x - i\\sin x}\\,dx$ is:",
+          "options": {
+            "A": "1",
+            "B": "$-1$",
+            "C": "$i$",
+            "D": "$-i$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Definite Integrals"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "$\\lim_{x \\to \\infty}\\left(1 + \\frac{1}{x}\\right)^{2x}$ is equal to",
+          "options": {
+            "A": "$e^{-2}$",
+            "B": "$e$",
+            "C": "1",
+            "D": "$e^2$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Limits"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "Let $\\mathbf{A} = [a_{ij}]$, $1 \\le i, j \\le n$ with $n \\ge 3$ and $a_{ij} = i.j$. The rank of $\\mathbf{A}$ is:",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "$n-1$",
+            "D": "$n$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrices"
+        },
+        {
+          "number": 16,
+          "type": "NUMERIC",
+          "text": "A horizontal beam $ABC$ is loaded as shown in the figure below. The distance of the point of contraflexure from end $A$ (in m) is ______.",
+          "image": "q16.png",
+          "answer": "0.25",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Bending Moment"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "For the plane stress situation shown in the figure, the maximum shear stress and the plane on which it acts are:",
+          "image": "q17.png",
+          "options": {
+            "A": "$-50$ MPa, on a plane $45^\\circ$ clockwise w.r.t. $x$-axis",
+            "B": "$-50$ MPa, on a plane $45^\\circ$ anti-clockwise w.r.t. $x$-axis",
+            "C": "50 MPa, at all orientations",
+            "D": "Zero, at all orientations"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Plane Stress"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "A guided support as shown in the figure below is represented by three springs (horizontal, vertical and rotational) with stiffness $k_x$, $k_y$ and $k_\\theta$ respectively. The limiting values of $k_x$, $k_y$ and $k_\\theta$ are:",
+          "image": "q18.png",
+          "options": {
+            "A": "$\\infty, 0, \\infty$",
+            "B": "$\\infty, \\infty, \\infty$",
+            "C": "$0, \\infty, \\infty$",
+            "D": "$\\infty, \\infty, 0$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Supports and Reactions"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "A column of size 450 mm $\\times$ 600 mm has unsupported length of 3.0 m and is braced against side sway in both directions. According to IS 456: 2000, the minimum eccentricities (in mm) with respect to major and minor principal axes are:",
+          "options": {
+            "A": "20.0 and 20.0",
+            "B": "26.0 and 21.0",
+            "C": "26.0 and 20.0",
+            "D": "21.0 and 15.0"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Reinforced Concrete Columns"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "Prying forces are:",
+          "options": {
+            "A": "shearing forces on the bolts because of the joints",
+            "B": "tensile forces due to the flexibility of connected parts",
+            "C": "bending forces on the bolts because of the joints",
+            "D": "forces due the friction between connected parts"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Bolted Connections",
+          "note": "Option (D) is printed “due the friction” (for “due to the friction”)."
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "A steel member ‘$M$’ has reversal of stress due to live loads, whereas another member ‘$N$’ has reversal of stress due to wind load. As per IS 800: 2007, the maximum slenderness ratio permitted is:",
+          "options": {
+            "A": "less for member ‘$M$’ than that of member ‘$N$’",
+            "B": "more for member ‘$M$’ than for member ‘$N$’",
+            "C": "same for both the members",
+            "D": "not specified in the Code"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Slenderness Ratio"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "If the water content of a fully saturated soil mass is 100%, the void ratio of the sample is:",
+          "options": {
+            "A": "less than specific gravity of soil",
+            "B": "equal to specific gravity of soil",
+            "C": "greater than specific gravity of soil",
+            "D": "independent of specific gravity of soil"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Phase Relationships"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "In friction circle method of slope stability analysis, if $r$ defines the radius of the slip circle, the radius of friction circle is:",
+          "options": {
+            "A": "$r\\sin\\phi$",
+            "B": "$r$",
+            "C": "$r\\cos\\phi$",
+            "D": "$r\\tan\\phi$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Slope Stability"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "Net ultimate bearing capacity of a footing embedded in a clay stratum",
+          "options": {
+            "A": "increases with depth of footing only",
+            "B": "increases with size of footing only",
+            "C": "increases with depth and size of footing",
+            "D": "is independent of depth and size of footing"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Bearing Capacity"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "Surcharge loading required to be placed on the horizontal backfill of a smooth retaining vertical wall so as to completely eliminate tensile crack is:",
+          "options": {
+            "A": "$2c$",
+            "B": "$2ck_\\text{a}$",
+            "C": "$2c\\sqrt{k_a}$",
+            "D": "$2c/\\sqrt{k_a}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Earth Pressure"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "The relationship between the length scale ratio ($L_r$) and the velocity scale ratio ($V_r$) in hydraulic models, in which Froude dynamic similarity is maintained, is:",
+          "options": {
+            "A": "$V_r = L_r$",
+            "B": "$L_r = \\sqrt{V_r}$",
+            "C": "$V_r = L_r^{1.5}$",
+            "D": "$V_r = \\sqrt{L_r}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Model Similitude"
+        },
+        {
+          "number": 27,
+          "type": "NUMERIC",
+          "text": "A nozzle is so shaped that the average flow velocity changes linearly from 1.5 m/s at the beginning to 15 m/s at its end in a distance of 0.375 m. The magnitude of the convective acceleration (in $\\text{m/s}^2$) at the end of the nozzle is ______.",
+          "answer": "540",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Fluid Kinematics"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "A hydraulic jump takes place in a frictionless rectangular channel. The pre-jump depth is $y_p$. The alternate and sequent depths corresponding to $y_p$ are $y_a$ and $y_s$ respectively. The correct relationship among $y_p$, $y_a$ and $y_s$ is:",
+          "options": {
+            "A": "$y_a < y_s < y_p$",
+            "B": "$y_p < y_s < y_a$",
+            "C": "$y_p < y_s = y_a$",
+            "D": "$y_p = y_s = y_a$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Hydraulic Jump"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "The relationship between porosity ($\\eta$), specific yield ($S_\\text{y}$) and specific retention ($S_\\text{r}$) of an unconfined aquifer is:",
+          "options": {
+            "A": "$S_\\text{y} + S_\\text{r} = \\eta$",
+            "B": "$S_\\text{y} + \\eta = S_\\text{r}$",
+            "C": "$S_\\text{r} + \\eta = S_\\text{y}$",
+            "D": "$S_\\text{y} + S_\\text{r} + \\eta = 1$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Groundwater"
+        },
+        {
+          "number": 30,
+          "type": "NUMERIC",
+          "text": "A groundwater sample was found to contain 500 mg/L total dissolved solids (TDS). TDS (in %) present in the sample is ______.",
+          "answer": "0.05",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Water Quality"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "$\\text{SO}_2$ and CO adversely affect",
+          "options": {
+            "A": "oxygen carrying capacity of blood and functioning of lungs respectively",
+            "B": "functioning of the respiratory system and brain respectively",
+            "C": "functioning of the respiratory system and oxygen carrying capacity of blood respectively",
+            "D": "functioning of air passages and chest respectively"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Air Pollution"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "A superspeedway in New Delhi has among the highest super-elevation rates of any track on the Indian Grand Prix circuit. The track requires drivers to negotiate turns with a radius of 335 m and $33^\\circ$ banking. Given this information, the coefficient of side friction required in order to allow a vehicle to travel at 320 km/h along the curve is:",
+          "options": {
+            "A": "1.761",
+            "B": "0.176",
+            "C": "0.253",
+            "D": "2.530"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Superelevation"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "The following statements are made related to the lengths of turning lanes at signalised intersections:\n\n(i) 1.5 times the average number of vehicles (by vehicle type) that would store in turning lane per cycle during the peak hour\n(ii) 2 times the average number of vehicles (by vehicle type) that would store in turning lane per cycle during the peak hour\n(iii) Average number of vehicles (by vehicle type) that would store in the adjacent through lane per cycle during the peak hour\n(iv) Average number of vehicles (by vehicle type) that would store in all lanes per cycle during the peak hour\n\nAs per the IRC recommendations, the correct choice for design length of storage lanes is:",
+          "options": {
+            "A": "Maximum of (ii and iii)",
+            "B": "Maximum of (i and iii)",
+            "C": "Average of (i and iii)",
+            "D": "Only (iv)"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Intersection Design"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "In a leveling work, sum of the Back Sight (B.S.) and Fore Sight (F.S.) have been found to be 3.085 m and 5.645 m respectively. If the Reduced Level (R.L.) of the starting station is 100.000 m, the R.L. (in m) of the last station is ______.",
+          "answer": "97.44",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Geomatics Engineering",
+          "topic": "Levelling"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "The combined correction due to curvature and refraction (in m) for a distance of 1 km on the surface of Earth is:",
+          "options": {
+            "A": "0.0673",
+            "B": "0.673",
+            "C": "7.63",
+            "D": "0.763"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geomatics Engineering",
+          "topic": "Levelling"
+        },
+        {
+          "number": 36,
+          "type": "NUMERIC",
+          "text": "The probability density function of a random variable, $x$ is\n\n$$\\begin{array}{rll} f(x) & = \\frac{x}{4}\\left(4 - x^2\\right) & \\text{for } 0 \\le x \\le 2 \\\\ & = 0 & \\text{otherwise} \\end{array}$$\n\nThe mean, $\\mu_\\text{x}$ of the random variable is ______.",
+          "answer": "1.06,1.07",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability Distributions"
+        },
+        {
+          "number": 37,
+          "type": "NUMERIC",
+          "text": "Consider the following second order linear differential equation\n\n$$\\frac{d^2y}{dx^2} = -12x^2 + 24x - 20$$\n\nThe boundary conditions are: at $x = 0$, $y = 5$ and at $x = 2$, $y = 21$\nThe value of $y$ at $x = 1$ is ______.",
+          "answer": "18",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Ordinary Differential Equations"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "The two Eigen values of the matrix $\\begin{bmatrix} 2 & 1 \\\\ 1 & p \\end{bmatrix}$ have a ratio of 3:1 for $p = 2$. What is another value of $p$ for which the Eigen values have the same ratio of 3:1?",
+          "options": {
+            "A": "$-2$",
+            "B": "1",
+            "C": "7/3",
+            "D": "14/3"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 39,
+          "type": "NUMERIC",
+          "text": "For step-size, $\\Delta x = 0.4$, the value of following integral using Simpson’s 1/3 rule is ______.\n\n$$\\int_0^{0.8} \\left(0.2 + 25x - 200x^2 + 675x^3 - 900x^4 + 400x^5\\right)dx$$",
+          "answer": "1.36,1.37",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Integration"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "In a system, two connected rigid bars $AC$ and $BC$ are of identical length, $L$ with pin supports at $A$ and $B$. The bars are interconnected at $C$ by a frictionless hinge. The rotation of the hinge is restrained by a rotational spring of stiffness, $k$. The system initially assumes a straight line configuration, $ACB$. Assuming both the bars as weightless, the rotation at supports, $A$ and $B$, due to a transverse load, $P$ applied at $C$ is:",
+          "options": {
+            "A": "$\\frac{PL}{4k}$",
+            "B": "$\\frac{PL}{2k}$",
+            "C": "$\\frac{P}{4k}$",
+            "D": "$\\frac{Pk}{4L}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Virtual Work"
+        },
+        {
+          "number": 41,
+          "type": "NUMERIC",
+          "text": "A simply supported reinforced concrete beam of length 10 m sags while undergoing shrinkage. Assuming a uniform curvature of 0.004 $\\text{m}^{-1}$ along the span, the maximum deflection (in m) of the beam at mid-span is ______.",
+          "answer": "0.05",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Deflection of Beams"
+        },
+        {
+          "number": 42,
+          "type": "NUMERIC",
+          "text": "A steel strip of length, $L = 200$ mm is fixed at end $A$ and rests at $B$ on a vertical spring of stiffness, $k = 2$ N/mm. The steel strip is 5 mm wide and 10 mm thick. A vertical load, $P = 50$ N is applied at $B$, as shown in the figure. Considering $E = 200$ GPa, the force (in N) developed in the spring is ______.",
+          "image": "q42.png",
+          "answer": "3.0,3.3",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Deflection of Beams"
+        },
+        {
+          "number": 43,
+          "type": "NUMERIC",
+          "text": "A simply supported beam AB of span, $L = 24$ m is subjected to two wheel loads acting at a distance, $d = 5$ m apart as shown in the figure below. Each wheel transmits a load, $P = 3$ kN and may occupy any position along the beam. If the beam is an $I$-section having section modulus, $S = 16.2\\ \\text{cm}^3$, the maximum bending stress (in GPa) due to the wheel loads is ______.",
+          "image": "q43.png",
+          "answer": "1.78,1.79",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Influence Lines"
+        },
+        {
+          "number": 44,
+          "type": "NUMERIC",
+          "text": "According to the concept of Limit State Design as per IS 456: 2000, the probability of failure of a structure is ______.",
+          "answer": "0.09,0.10",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Limit State Design"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "In a pre-stressed concrete beam section shown in the figure, the net loss is 10% and the final pre-stressing force applied at $X$ is 750 kN. The initial fiber stresses (in $\\text{N/mm}^2$) at the top and bottom of the beam were:",
+          "image": "q45.png",
+          "options": {
+            "A": "4.166 and 20.833",
+            "B": "$-4.166$ and $-20.833$",
+            "C": "4.166 and $-20.833$",
+            "D": "$-4.166$ and 20.833"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Prestressed Concrete"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "A fixed end beam is subjected to a load, W at 1/3rd span from the left support as shown in the figure. The collapse load of the beam is:",
+          "image": "q46.png",
+          "options": {
+            "A": "$16.5\\ \\text{M}_\\text{P}\\text{/L}$",
+            "B": "$15.5\\ \\text{M}_\\text{P}\\text{/L}$",
+            "C": "$15.0\\ \\text{M}_\\text{P}\\text{/L}$",
+            "D": "$16.0\\ \\text{M}_\\text{P}\\text{/L}$"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Plastic Analysis"
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "A 588 $\\text{cm}^3$ volume of moist sand weighs 1010 gm. Its dry weight is 918 gm and specific gravity of solids, $G$ is 2.67. Assuming density of water as 1 $\\text{gm/cm}^3$, the void ratio is ______.",
+          "answer": "0.70,0.72",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Phase Relationships"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "A 4 m thick layer of normally consolidated clay has an average void ratio of 1.30. Its compression index is 0.6 and coefficient of consolidation is 1 $\\text{m}^2\\text{/yr}$. If the increase in vertical pressure due to foundation load on the clay layer is equal to the existing effective overburden pressure, the change in the thickness of the clay layer is ______ mm",
+          "answer": "313.0,316.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Consolidation"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "A pile of diameter 0.4 m is fully embedded in a clay stratum having 5 layers, each 5 m thick as shown in the figure below. Assume a constant unit weight of soil as 18 $\\text{kN/m}^3$ for all the layers. Using $\\lambda$-method ($\\lambda = 0.15$ for 25 m embedment length) and neglecting the end bearing component, the ultimate pile capacity (in kN) is ______.",
+          "image": "q49.png",
+          "answer": "1620.0,1630.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Pile Foundations"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "Stress path equation for tri-axial test upon application of deviatoric stress is, $q = 10\\sqrt{3} + 0.5\\,p$. The respective values of cohesion, $c$ (in kPa) and angle of internal friction, $\\phi$ are:",
+          "options": {
+            "A": "20 and $20^\\circ$",
+            "B": "20 and $30^\\circ$",
+            "C": "30 and $30^\\circ$",
+            "D": "30 and $20^\\circ$"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Triaxial Test"
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "A 6 m high retaining wall having a smooth vertical back face retains a layered horizontal backfill. Top 3 m thick layer of the backfill is sand having an angle of internal friction, $\\phi = 30^\\circ$ while the bottom layer is 3 m thick clay with cohesion, $c = 20$ kPa. Assume unit weight for both sand and clay as 18 $\\text{kN/m}^3$. The total active earth pressure per unit length of the wall (in kN/m) is:",
+          "options": {
+            "A": "150",
+            "B": "216",
+            "C": "156",
+            "D": "196"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Earth Pressure"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "A field channel has cultivable commanded area of 2000 hectares. The intensities of irrigation for gram and wheat are 30% and 50% respectively. Gram has a kor period of 18 days, kor depth of 12 cm, while wheat has a kor period of 18 days and a kor depth of 15 cm. The discharge (in $\\text{m}^3\\text{/s}$) required in the field channel to supply water to the commanded area during the kor period is ______.",
+          "answer": "1.4,1.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Irrigation"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "A triangular gate with a base width of 2 m and a height of 1.5 m lies in a vertical plane. The top vertex of the gate is 1.5 m below the surface of a tank which contains oil of specific gravity 0.8. Considering the density of water and acceleration due to gravity to be 1000 $\\text{kg/m}^3$ and 9.81 $\\text{m/s}^2$ respectively, the hydrostatic force (in kN) exerted by the oil on the gate is ______.",
+          "answer": "29.3,29.5",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Hydrostatic Forces"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "The velocity components of a two dimensional plane motion of a fluid are: $u = \\frac{y^3}{3} + 2x - x^2y$ and $v = xy^2 - 2y - \\frac{x^3}{3}$.\n\nThe correct statement is:",
+          "options": {
+            "A": "Fluid is incompressible and flow is irrotational",
+            "B": "Fluid is incompressible and flow is rotational",
+            "C": "Fluid is compressible and flow is irrotational",
+            "D": "Fluid is compressible and flow is rotational"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Water Resources Engineering",
+          "topic": "Fluid Kinematics"
+        },
+        {
+          "number": 55,
+          "type": "SINGLE_CORRECT",
+          "text": "The average surface area of a reservoir in the month of June is 20 $\\text{km}^2$. In the same month, the average rate of inflow is 10 $\\text{m}^3\\text{/s}$, outflow rate is 15 $\\text{m}^3\\text{/s}$, monthly rainfall is 10 cm, monthly seepage loss is 1.8 cm and the storage change is 16 million $\\text{m}^3$. The evaporation (in cm) in that month is:",
+          "options": {
+            "A": "46.8",
+            "B": "136.0",
+            "C": "13.6",
+            "D": "23.4"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Water Resources Engineering",
+          "topic": "Evaporation"
+        },
+        {
+          "number": 56,
+          "type": "NUMERIC",
+          "text": "A pipe of 0.7 m diameter has a length of 6 km and connects two reservoirs A and B. The water level in reservoir A is at an elevation 30 m above the water level in reservoir B. Halfway along the pipe line, there is a branch through which water can be supplied to a third reservoir C. The friction factor of the pipe is 0.024. The quantity of water discharged into reservoir C is 0.15 $\\text{m}^3\\text{/s}$. Considering the acceleration due to gravity as 9.81 $\\text{m/s}^2$ and neglecting minor losses, the discharge (in $\\text{m}^3\\text{/s}$) into the reservoir B is ______.",
+          "answer": "0.56,0.58",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Pipe Flow"
+        },
+        {
+          "number": 57,
+          "type": "NUMERIC",
+          "text": "A landfill is to be designed to serve a population of 200000 for a period of 25 years. The solid waste (SW) generation is 2 kg/person/day. The density of the un-compacted SW is 100 $\\text{kg/m}^3$ and a compaction ratio of 4 is suggested. The ratio of compacted fill (i.e., SW + cover) to compacted SW is 1.5. The landfill volume (in million $\\text{m}^3$) required is ______.",
+          "answer": "13.6,13.8",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Solid Waste Management"
+        },
+        {
+          "number": 58,
+          "type": "NUMERIC",
+          "text": "A water treatment plant of capacity, 1 $\\text{m}^3\\text{/s}$ has filter boxes of dimensions 6 m $\\times$ 10 m. Loading rate to the filters is 120 $\\text{m}^3\\text{/day/m}^2$. When two of the filters are out of service for back washing, the loading rate (in $\\text{m}^3\\text{/day/m}^2$) is ______.",
+          "answer": "144",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Filtration"
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "Ultimate BOD of a river water sample is 20 mg/L. BOD rate constant (natural log) is 0.15 $\\text{day}^{-1}$. The respective values of BOD (in %) exerted and remaining after 7 days are:",
+          "options": {
+            "A": "45 and 55",
+            "B": "55 and 45",
+            "C": "65 and 35",
+            "D": "75 and 25"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environmental Engineering",
+          "topic": "Biochemical Oxygen Demand"
+        },
+        {
+          "number": 60,
+          "type": "NUMERIC",
+          "text": "In a wastewater treatment plant, primary sedimentation tank (PST) designed at an overflow rate of 32.5 $\\text{m}^3\\text{/day/m}^2$ is 32.5 m long, 8.0 m wide and liquid depth of 2.25 m. If the length of the weir is 75 m, the weir loading rate (in $\\text{m}^3\\text{/day/m}$) is ______.",
+          "answer": "112.0,113.0",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Sedimentation"
+        },
+        {
+          "number": 61,
+          "type": "NUMERIC",
+          "text": "The relation between speed $u$ (in km/h) and density $k$ (number of vehicles / km) for a traffic stream on a road is $u = 70 - 0.7k$. The capacity on this road is ______ vph (vehicles/hour).",
+          "answer": "1750",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Traffic Flow"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "Match the information related to tests on aggregates given in Group-I with that in Group-II.\n\n$$\\begin{array}{ll} \\text{Group-I} & \\text{Group-II} \\\\ \\text{P. Resistance to impact} & \\text{1. Hardness} \\\\ \\text{Q. Resistance to wear} & \\text{2. Strength} \\\\ \\text{R. Resistance to weathering action} & \\text{3. Toughness} \\\\ \\text{S. Resistance to crushing} & \\text{4. Soundness} \\end{array}$$",
+          "options": {
+            "A": "P-1, Q-3, R-4, S-2",
+            "B": "P-3, Q-1, R-4, S-2",
+            "C": "P-4, Q-1, R-3, S-2",
+            "D": "P-3, Q-4, R-2, S-1"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Transportation Engineering",
+          "topic": "Highway Materials"
+        },
+        {
+          "number": 63,
+          "type": "SINGLE_CORRECT",
+          "text": "In Marshall method of mix design, the coarse aggregate, fine aggregate, fines and bitumen having respective values of specific gravity 2.60, 2.70, 2.65 and 1.01, are mixed in the relative proportions (% by weight) of 55.0, 35.8, 3.7 and 5.5 respectively. The theoretical specific gravity of the mix and the effective specific gravity of the aggregates in the mix respectively are:",
+          "options": {
+            "A": "2.42 and 2.63",
+            "B": "2.42 and 2.78",
+            "C": "2.42 and 2.93",
+            "D": "2.64 and 2.78"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Transportation Engineering",
+          "topic": "Marshall Mix Design"
+        },
+        {
+          "number": 64,
+          "type": "SINGLE_CORRECT",
+          "text": "The bearings of two inaccessible stations, $S_1$ (Easting 500 m, Northing 500 m) and $S_2$ (Easting 600 m, Northing 450 m) from a station $S_3$ were observed as $225^\\circ$ and $153^\\circ\\ 26'$ respectively. The independent Easting (in m) of station $S_3$ is:",
+          "options": {
+            "A": "450.000",
+            "B": "570.710",
+            "C": "550.000",
+            "D": "650.000"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geomatics Engineering",
+          "topic": "Bearings and Coordinates"
+        },
+        {
+          "number": 65,
+          "type": "NUMERIC",
+          "text": "Two Pegs A and B were fixed on opposite banks of a 50 m wide river. The level was set up at A and the staff readings on Pegs A and B were observed as 1.350 m and 1.550 m, respectively. Thereafter the instrument was shifted and set up at B. The staff readings on Pegs B and A were observed as 0.750 m and 0.550 m, respectively. If the R.L. of Peg A is 100.200 m, the R.L. (in m) of Peg B is ______.",
+          "answer": "100",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geomatics Engineering",
+          "topic": "Levelling"
+        }
+      ]
+    }
+  ]
+}

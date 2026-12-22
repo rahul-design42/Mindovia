@@ -1,0 +1,1469 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ee-2007",
+  "exam": "GATE",
+  "branch": "EE",
+  "year": 2007,
+  "set": null,
+  "title": "GATE 2007 Electrical Engineering",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 150,
+  "totalQuestions": 85,
+  "source": {
+    "site": "gate2024.iisc.ac.in",
+    "file": "EE2007.pdf",
+    "answerKey": "missing"
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "text": "A three phase squirrel cage induction motor has a starting current of seven times the full load current and full load slip of 5%."
+    },
+    {
+      "id": "p2",
+      "text": "A 1:1 Pulse Transformer (PT) is used to trigger the SCR in the adjacent figure. The SCR is rated at 1.5 kV, 250 A with $I_L = 250$ mA, $I_H = 150$ mA, and $I_{Gmax} = 150$ mA, $I_{Gmin} = 100$ mA. The SCR is connected to an inductive load, where L = 150 mH in series with a small resistance and the supply voltage is 200V dc. The forward drops of all transistors/diodes and gate-cathode junction during ON state are 1.0 V.",
+      "image": "p2.png"
+    },
+    {
+      "id": "p3",
+      "text": "An inductor designed with 400 turns coil wound on an iron core of 16 $\\text{cm}^2$ cross sectional area and with a cut of an air gap length of 1 mm. The coil is connected to a 230 V, 50 Hz ac supply. Neglect coil resistance, core loss, iron reluctance and leakage inductance. ($\\mu_0 = 4\\pi \\times 10^{-7}$ H/m)"
+    },
+    {
+      "id": "p4",
+      "text": "Cayley-Hamilton Theorem states that a square matrix satisfies its own characteristic equation. Consider a matrix\n\n$$A = \\begin{bmatrix} -3 & 2 \\\\ -1 & 0 \\end{bmatrix}$$"
+    },
+    {
+      "id": "p5",
+      "text": "Consider the R-L-C circuit shown in figure.",
+      "image": "p5.png"
+    },
+    {
+      "id": "p6",
+      "text": "The associated figure shows the two types of rotate right instructions R1, R2 available in a microprocessor where Reg is a 8-bit register and C is the carry bit. The rotate left instructions L1 and L2 are similar except that C now links the most significant bit of Reg instead of the least significant one.",
+      "image": "p6.png"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Electrical Engineering",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "The common emitter forward current gain of the transistor shown is $\\beta_F = 100$.\n\nThe transistor is operating in",
+          "image": "q1.png",
+          "options": {
+            "A": "Saturation region",
+            "B": "Cutoff region",
+            "C": "Reverse active region",
+            "D": "Forward active region"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Transistor Biasing"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "The three-terminal linear voltage regulator is connected to a 10 Ω load resistor as shown in the figure. If $V_{in}$ is 10 V, what is the power dissipated in the transistor?",
+          "image": "q2.png",
+          "options": {
+            "A": "0.6 W",
+            "B": "2.4 W",
+            "C": "4.2 W",
+            "D": "5.4 W"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Voltage Regulators"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the transformer connections in a part of a power system shown in the figure. The nature of transformer connections and phase shifts are indicated for all but one transformer.\n\nWhich of the following connections, and the corresponding phase shift θ, should be used for the transformer between A and B?",
+          "image": "q3.png",
+          "options": {
+            "A": "Star – Star ($\\theta = 0^\\circ$)",
+            "B": "Star – Delta ($\\theta = -30^\\circ$)",
+            "C": "Delta – Star ($\\theta = 30^\\circ$)",
+            "D": "Star – Zigzag ($\\theta = 30^\\circ$)"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Power Systems",
+          "topic": "Transformer Connections"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "The incremental cost curves in Rs/ MWhr for two generators supplying a common load of 700 MW are shown in the figures. The maximum and minimum generation limits are also indicated. The optimum generation schedule is:",
+          "image": "q4.png",
+          "options": {
+            "A": "Generator A: 400 MW, Generator B: 300 MW",
+            "B": "Generator A: 350 MW, Generator B: 350 MW",
+            "C": "Generator A: 450 MW, Generator B: 250 MW",
+            "D": "Generator A: 425 MW, Generator B: 275 MW"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Power Systems",
+          "topic": "Economic Load Dispatch"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "Two regional systems, each having several synchronous generators and loads are interconnected by an ac line and a HVDC link as shown in the figure. Which of the following statements is true in the steady state:",
+          "image": "q5.png",
+          "options": {
+            "A": "Both regions need not have the same frequency",
+            "B": "The total power flow between the regions ($P_{ac} + P_{dc}$) can be changed by controlling the HVDC converters alone",
+            "C": "The power sharing between the ac line and the HVDC link can be changed by controlling the HVDC converters alone.",
+            "D": "The direction of power flow in the HVDC link ($P_{dc}$) cannot be reversed."
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Power Systems",
+          "topic": "HVDC"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a bundled conductor of an overhead line, consisting of three identical sub-conductors placed at the corners of an equilateral triangle as shown in the figure. If we neglect the charges on the other phase conductors and ground, and assume that spacing between sub-conductors is much larger than their radius, the maximum electric field intensity is experienced at",
+          "image": "q6.png",
+          "options": {
+            "A": "Point X",
+            "B": "Point Y",
+            "C": "Point Z",
+            "D": "Point W"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Power Systems",
+          "topic": "Bundled Conductors"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "The circuit shown in the figure is",
+          "image": "q7.png",
+          "options": {
+            "A": "a voltage source with voltage $\\frac{rV}{R_1 // R_2}$",
+            "B": "a voltage source with voltage $\\frac{r // R_2}{R_1} V$",
+            "C": "a current source with current $\\frac{r // R_2}{R_1 + R_2} . \\frac{V}{r}$",
+            "D": "a current source with current $\\frac{R_2}{R_1 + R_2} . \\frac{V}{r}$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "The system shown in the figure is",
+          "image": "q8.png",
+          "options": {
+            "A": "stable",
+            "B": "unstable",
+            "C": "conditionally stable",
+            "D": "stable for input $u_1$, but unstable for input $u_2$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Control Systems",
+          "topic": "Stability"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Let a signal $a_1 \\sin(\\omega_1 t + \\phi_1)$ be applied to a stable linear time-invariant system. Let the corresponding steady state output be represented as $a_2 F(\\omega_2 t + \\phi_2)$. Then which of the following statements is true?",
+          "options": {
+            "A": "$F$ is not necessarily a “sine” or “cosine” function but must be periodic with $\\omega_1 = \\omega_2$.",
+            "B": "$F$ must be a “sine” or “cosine” function with $a_1 = a_2$",
+            "C": "$F$ must be a “sine” function with $\\omega_1 = \\omega_2$ and $\\phi_1 = \\phi_2$",
+            "D": "$F$ must be a “sine” or “cosine” function with $\\omega_1 = \\omega_2$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Signals and Systems",
+          "topic": "LTI Systems"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "The frequency spectrum of a signal is shown in the figure. If this signal is ideally sampled at intervals of 1 ms, then the frequency spectrum of the sampled signal will be",
+          "image": "q10.png",
+          "options": {},
+          "optionImages": {
+            "A": "q10-a.png",
+            "B": "q10-b.png",
+            "C": "q10-c.png",
+            "D": "q10-d.png"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Signals and Systems",
+          "topic": "Sampling",
+          "note": "The vertical axis is labelled |U*(jω)| only in option A, as printed."
+        },
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "Divergence of the vector field\n\n$\\mathbf{V}(x,y,z) = -(x \\cos xy + y)\\mathbf{i} + (y \\cos xy)\\mathbf{j} + (\\sin z^2 + x^2 + y^2)\\mathbf{k}$ is",
+          "options": {
+            "A": "$2z \\cos z^2$",
+            "B": "$\\sin xy + 2z \\cos z^2$",
+            "C": "$x \\sin xy - \\cos z$",
+            "D": "none of these"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Calculus"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "$\\mathbf{x} = [x_1 \\; x_2 \\; \\ldots \\; x_n]^T$ is an $n$-tuple nonzero vector. The $n \\times n$ matrix $\\mathbf{V} = \\mathbf{x}\\mathbf{x}^T$",
+          "options": {
+            "A": "has rank zero",
+            "B": "has rank 1",
+            "C": "is orthogonal",
+            "D": "has rank $n$"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrices"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "A single-phase fully controlled thyristor bridge ac-dc converter is operating at a firing angle of 25° and an overlap angle of 10° with constant dc output current of 20 A. The fundamental power factor (displacement factor) at input ac mains is",
+          "options": {
+            "A": "0.78",
+            "B": "0.827",
+            "C": "0.866",
+            "D": "0.9"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Power Electronics",
+          "topic": "Controlled Rectifiers"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "A three-phase, fully-controlled thyristor bridge converter is used as line commutated inverter to feed 50 kW power at 420 V dc to a three-phase, 415 V (line), 50 Hz ac mains. Consider dc link current to be constant. The rms current of the thyristor is",
+          "options": {
+            "A": "119.05 A",
+            "B": "79.37 A",
+            "C": "68.73 A",
+            "D": "39.68 A"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Power Electronics",
+          "topic": "Line Commutated Inverters"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "In a transformer, zero voltage regulation at full load is",
+          "options": {
+            "A": "not possible",
+            "B": "possible at unity power factor load",
+            "C": "possible at leading power factor load",
+            "D": "possible at lagging power factor load"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Electrical Machines",
+          "topic": "Transformers"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "The dc motor, which can provide zero speed regulation at full load without any controller, is",
+          "options": {
+            "A": "series",
+            "B": "shunt",
+            "C": "cumulative compound",
+            "D": "differential compound"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Electrical Machines",
+          "topic": "DC Motors"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "The probes of a non-isolated, two-channel oscilloscope are clipped to points A, B and C in the circuit of the adjacent figure. $V_{in}$ is a square wave of a suitable low frequency. The display on $Ch_1$ and $Ch_2$ are as shown on the right. Then the “Signal” and “Ground” probes $S_1$, $G_1$ and $S_2$, $G_2$ of $Ch_1$ and $Ch_2$ respectively are connected to points:",
+          "image": "q17.png",
+          "options": {
+            "A": "A,B,C,A",
+            "B": "A,B,C,B",
+            "C": "C,B,A,B",
+            "D": "B,A,B,C"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Oscilloscopes"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "A single phase full-wave half-controlled bridge converter feeds an inductive load. The two SCRs in the converter are connected to a common DC bus. The converter has to have a freewheeling diode",
+          "options": {
+            "A": "because the converter inherently does not provide for free-wheeling",
+            "B": "because the converter does not provide for free-wheeling for high values of triggering angles",
+            "C": "or else the free-wheeling action of the converter will cause shorting of the AC supply",
+            "D": "or else if a gate pulse to one of the SCRs is missed, it will subsequently cause a high load current in the other SCR"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Power Electronics",
+          "topic": "Controlled Rectifiers"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "The electromagnetic torque $T_e$ of a drive, and its connected load torque $T_L$ are as shown below. Out of the operating points A, B, C and D, the stable ones are",
+          "image": "q19.png",
+          "options": {
+            "A": "A, C, D",
+            "B": "B, C",
+            "C": "A, D",
+            "D": "B, C, D"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Electrical Machines",
+          "topic": "Electric Drives"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "“Six MOSFETs connected in a bridge configuration (having no other power device) MUST be operated as a Voltage Source Inverter (VSI)”. This statement is",
+          "options": {
+            "A": "True, because being majority carier devices, MOSFETs are voltage driven",
+            "B": "True, because MOSFETs have inherently anti-parallel diodes",
+            "C": "False, because it can be operated both as Current Source Inverter (CSI) or a VSI",
+            "D": "False, because MOSFETs can be operated as excellent constant current sources in the saturation region"
+          },
+          "answer": null,
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "subject": "Power Electronics",
+          "topic": "Inverters",
+          "note": "Option A: \"carier\" is printed so."
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "The input signal $V_{in}$ shown in the figure is a 1 kHz square wave voltage that alternates between +7V and -7V with a 50% duty cycle. Both transistors have the same current gain, which is large. The circuit delivers power to the load resistor $R_L$. What is the efficiency of this circuit for the given input? Choose the closest answer.",
+          "image": "q21.png",
+          "options": {
+            "A": "46%",
+            "B": "55%",
+            "C": "63%",
+            "D": "92%"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Power Amplifiers"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "$A$, $B$, $C$ and $D$ are input bits, and $Y$ is the output bit in the XOR gate circuit of the figure below. Which of the following statements about the sum $S$ of $A$, $B$, $C$, $D$ and $Y$ is correct?",
+          "image": "q22.png",
+          "options": {
+            "A": "$S$ is always either zero or odd",
+            "B": "$S$ is always either zero or even",
+            "C": "$S = 1$ only if the sum of $A$, $B$, $C$ and $D$ is even",
+            "D": "$S = 1$ only if the sum of $A$, $B$, $C$ and $D$ is odd"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Logic Gates"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "The differential equation $\\frac{dx}{dt} = \\frac{1-x}{\\tau}$ is discretised using Euler’s numerical integration method with a time step $\\Delta T > 0$. What is the maximum permissible value of $\\Delta T$ to ensure stability of the solution of the corresponding discrete time equation?",
+          "options": {
+            "A": "1",
+            "B": "$\\tau/2$",
+            "C": "$\\tau$",
+            "D": "$2\\tau$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Methods"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "The switch S in the circuit of the figure is initially closed. It is opened at time $t = 0$. You may neglect the Zener diode forward voltage drops. What is the behaviour of $V_{OUT}$ for $t > 0$?",
+          "image": "q24.png",
+          "options": {
+            "A": "It makes a transition from -5 V to +5 V at $t = 12.98$ μs",
+            "B": "It makes a transition from -5 V to +5 V at $t = 2.57$ μs",
+            "C": "It makes a transition from +5 V to -5 V at $t = 12.98$ μs",
+            "D": "It makes a transition from +5 V to -5 V at $t = 2.57$ μs"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Operational Amplifiers"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "A solid sphere made of insulating material has a radius $R$ and has a total charge $Q$ distributed uniformly in its volume. What is the magnitude of the electric field intensity, $E$, at a distance $r$ ($0 < r < R$) inside the sphere?",
+          "options": {
+            "A": "$\\frac{1}{4\\pi\\varepsilon_0} \\frac{Qr}{R^3}$",
+            "B": "$\\frac{3}{4\\pi\\varepsilon_0} \\frac{Qr}{R^3}$",
+            "C": "$\\frac{1}{4\\pi\\varepsilon_0} \\frac{Q}{r^2}$",
+            "D": "$\\frac{1}{4\\pi\\varepsilon_0} \\frac{QR}{r^3}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Electromagnetic Fields",
+          "topic": "Electrostatics"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "The figure below shows a three phase self-commutated voltage source converter connected to a power system. The converter’s dc bus capacitor is marked as C in the figure. The circuit is initially operating in steady state with $\\delta = 0$ and the capacitor dc voltage is equal to $V_{dc0}$. You may neglect all losses and harmonics. What action should be taken to increase the capacitor dc voltage slowly to a new steady state value?",
+          "image": "q26.png",
+          "options": {
+            "A": "Make $\\delta$ positive and maintain it at a positive value",
+            "B": "Make $\\delta$ positive and return it to its original value",
+            "C": "Make $\\delta$ negative and maintain it at a negative value",
+            "D": "Make $\\delta$ negative and return it to its original value"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Power Systems",
+          "topic": "FACTS"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "The total reactance and total susceptance of a lossless overhead EHV line, operating at 50 Hz, are given by 0.045 pu and 1.2 pu respectively. If the velocity of wave propagation is $3 \\times 10^5$ km/s, then the approximate length of the line is",
+          "options": {
+            "A": "122 km",
+            "B": "172 km",
+            "C": "222 km",
+            "D": "272 km"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Power Systems",
+          "topic": "Transmission Lines"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the protection system shown in the figure below. The circuit breakers, numbered from 1 to 7 are of identical type. A single line to ground fault with zero fault impedance occurs at the midpoint of the line (at point F), but circuit breaker 4 fails to operate (“stuck breaker”). If the relays are coordinated correctly, a valid sequence of circuit breaker operations is",
+          "image": "q28.png",
+          "options": {
+            "A": "1, 2, 6, 7, 3, 5",
+            "B": "1, 2, 5, 6, 7, 3",
+            "C": "5, 6, 7, 3, 1, 2",
+            "D": "5, 1, 2, 3, 6, 7"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Power Systems",
+          "topic": "Protection"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "A three phase balanced star connected voltage source with frequency ω rad/s is connected to a star connected balanced load which is purely inductive. The instantaneous line currents and phase to neutral voltages are denoted by $(i_a, i_b, i_c)$ and $(v_{an}, v_{bn}, v_{cn})$ respectively, and their rms values are denoted by V and I.\n\nIf\n\n$$R = \\begin{bmatrix} v_{an} & v_{bn} & v_{cn} \\end{bmatrix} \\begin{bmatrix} 0 & \\frac{1}{\\sqrt{3}} & -\\frac{1}{\\sqrt{3}} \\\\ -\\frac{1}{\\sqrt{3}} & 0 & \\frac{1}{\\sqrt{3}} \\\\ \\frac{1}{\\sqrt{3}} & -\\frac{1}{\\sqrt{3}} & 0 \\end{bmatrix} \\begin{bmatrix} i_a \\\\ i_b \\\\ i_c \\end{bmatrix}$$\n\n, then the magnitude of R is",
+          "options": {
+            "A": "3VI",
+            "B": "VI",
+            "C": "0.7VI",
+            "D": "0"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Electric Circuits",
+          "topic": "Three Phase Circuits"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider a synchronous generator connected to an infinite bus by two identical parallel transmission lines. The transient reactance $x'$ of the generator is 0.1 pu and the mechanical power input to it is constant at 1.0 pu. Due to some previous disturbance, the rotor angle ($\\delta$) is undergoing an undamped oscillation, with the maximum value of $\\delta(t)$ equal to $130^\\circ$. One of the parallel lines trips due to relay maloperation at an instant when $\\delta(t) = 130^\\circ$ as shown in the figure. The maximum value of the per unit line reactance, $x$, such that the system does not lose synchronism subsequent to this tripping is",
+          "image": "q30.png",
+          "options": {
+            "A": "0.87",
+            "B": "0.74",
+            "C": "0.67",
+            "D": "0.54"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Power Systems",
+          "topic": "Power System Stability"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "Suppose we define a sequence transformation between “a-b-c” and “p-n-o” variables as follows:\n\n$$\\begin{bmatrix} f_a \\\\ f_b \\\\ f_c \\end{bmatrix} = k \\begin{bmatrix} 1 & 1 & 1 \\\\ \\alpha^2 & \\alpha & 1 \\\\ \\alpha & \\alpha^2 & 1 \\end{bmatrix}\\begin{bmatrix} f_p \\\\ f_n \\\\ f_o \\end{bmatrix}$$\n\nwhere $\\alpha = e^{j\\frac{2\\pi}{3}}$ and $k$ is a constant.\n\nNow, if it is given that:\n\n$$\\begin{bmatrix} V_p \\\\ V_n \\\\ V_o \\end{bmatrix} = \\begin{bmatrix} 0.5 & 0 & 0 \\\\ 0 & 0.5 & 0 \\\\ 0 & 0 & 2.0 \\end{bmatrix}\\begin{bmatrix} i_p \\\\ i_n \\\\ i_o \\end{bmatrix}$$\n\nand\n\n$$\\begin{bmatrix} V_a \\\\ V_b \\\\ V_c \\end{bmatrix} = Z \\begin{bmatrix} i_a \\\\ i_b \\\\ i_c \\end{bmatrix}$$\n\nthen,",
+          "options": {
+            "A": "$Z = \\begin{bmatrix} 1.0 & 0.5 & 0.75 \\\\ 0.75 & 1.0 & 0.5 \\\\ 0.5 & 0.75 & 1.0 \\end{bmatrix}$",
+            "B": "$Z = \\begin{bmatrix} 1.0 & 0.5 & 0.5 \\\\ 0.5 & 1.0 & 0.5 \\\\ 0.5 & 0.5 & 1.0 \\end{bmatrix}$",
+            "C": "$Z = 3k^2 \\begin{bmatrix} 1.0 & 0.75 & 0.5 \\\\ 0.5 & 1.0 & 0.75 \\\\ 0.75 & 0.5 & 1.0 \\end{bmatrix}$",
+            "D": "$Z = \\frac{k^2}{3} \\begin{bmatrix} 1.0 & -0.5 & -0.5 \\\\ -0.5 & 1.0 & -0.5 \\\\ -0.5 & -0.5 & 1.0 \\end{bmatrix}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Power Systems",
+          "topic": "Symmetrical Components"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the two power systems shown in figure A below, which are initially not interconnected, and are operating in steady state at the same frequency. Separate loadflow solutions are computed individually for the two systems, corresponding to this scenario. The bus voltage phasors so obtained are indicated on figure A.\n\nThese two isolated systems are now interconnected by a short transmission line as shown in figure B, and it is found that $P_1 = P_2 = Q_1 = Q_2 = 0$.\n\nThe bus voltage phase angular difference between generator bus X and generator bus Y after the interconnection is",
+          "image": "q32.png",
+          "options": {
+            "A": "$10^\\circ$",
+            "B": "$25^\\circ$",
+            "C": "$-30^\\circ$",
+            "D": "$30^\\circ$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Power Systems",
+          "topic": "Load Flow"
+        },
+        {
+          "number": 33,
+          "type": "SINGLE_CORRECT",
+          "text": "The octal equivalent of the HEX number AB.CD is",
+          "options": {
+            "A": "253.314",
+            "B": "253.632",
+            "C": "526.314",
+            "D": "526.632"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Number Systems"
+        },
+        {
+          "number": 34,
+          "type": "SINGLE_CORRECT",
+          "text": "If $x = \\text{Re } G(j\\omega)$, and $y = \\text{Im } G(j\\omega)$ then for $\\omega \\to 0^+$, the Nyquist plot for $G(s) = \\frac{1}{s(s+1)(s+2)}$ becomes asymptotic to the line",
+          "options": {
+            "A": "$x = 0$",
+            "B": "$x = -3/4$",
+            "C": "$x = y - 1/6$",
+            "D": "$x = y/\\sqrt{3}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Control Systems",
+          "topic": "Nyquist Plot"
+        },
+        {
+          "number": 35,
+          "type": "SINGLE_CORRECT",
+          "text": "The system $\\frac{900}{s(s+1)(s+9)}$ is to be compensated such that its gain-crossover frequency becomes same as its uncompensated phase-crossover frequency and provides a 45° phase margin. To achieve this, one may use",
+          "options": {
+            "A": "a lag compensator that provides an attenuation of 20 dB and a phase lag of 45° at the frequency of $3\\sqrt{3}$ rad/s",
+            "B": "a lead compensator that provides an amplification of 20 dB and a phase lead of 45° at the frequency of 3 rad/s",
+            "C": "a lag-lead compensator that provides an amplification of 20 dB and a phase lag of 45° at the frequency of $\\sqrt{3}$ rad/s.",
+            "D": "a lag-lead compensator that provides an attenuation of 20 dB and phase lead of 45° at the frequency of 3 rad/s"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Control Systems",
+          "topic": "Compensators"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the discrete-time system shown in the figure where the impulse response of $G(z)$ is $g(0) = 0$, $g(1) = g(2) = 1$, $g(3) = g(4) = \\ldots = 0$.\n\nThis system is stable for range of values of $K$",
+          "image": "q36.png",
+          "options": {
+            "A": "[-1, 1/2]",
+            "B": "[-1,1]",
+            "C": "[-1/2, 1]",
+            "D": "[-1/2, 2]"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Signals and Systems",
+          "topic": "Discrete Time Systems"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "A signal $x(t)$ is given by\n\n$$x(t) = \\begin{cases} 1, & -T/4 < t \\le 3T/4 \\\\ -1, & 3T/4 < t \\le 7T/4 \\\\ -x(t+T) & \\end{cases}$$\n\nWhich among the following gives the fundamental Fourier term of $x(t)$?",
+          "options": {
+            "A": "$\\frac{4}{\\pi} \\cos(\\frac{\\pi t}{T} - \\frac{\\pi}{4})$",
+            "B": "$\\frac{\\pi}{4} \\cos(\\frac{\\pi t}{2T} + \\frac{\\pi}{4})$",
+            "C": "$\\frac{4}{\\pi} \\sin(\\frac{\\pi t}{T} - \\frac{\\pi}{4})$",
+            "D": "$\\frac{\\pi}{4} \\sin(\\frac{\\pi t}{2T} + \\frac{\\pi}{4})$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Signals and Systems",
+          "topic": "Fourier Series"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "If the loop gain $K$ of a negative feedback system having a loop transfer function $\\frac{K(s+3)}{(s+8)^2}$ is to be adjusted to induce a sustained oscillation then",
+          "options": {
+            "A": "The frequency of this oscillation must be $\\frac{4}{\\sqrt{3}}$ rad/s",
+            "B": "The frequency of this oscillation must be must be 4 rad/s",
+            "C": "The frequency of this oscillation must be must be 4 or $\\frac{4}{\\sqrt{3}}$ rad/s",
+            "D": "such a $K$ does not exist"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Control Systems",
+          "topic": "Stability",
+          "note": "Options B and C: \"must be must be\" is printed so."
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "The system shown in figure below can be reduced to the form with",
+          "image": "q39.png",
+          "options": {
+            "A": "$X = c_0 s + c_1$, $Y = \\frac{1}{(s^2 + a_0 s + a_1)}$, $Z = b_0 s + b_1$",
+            "B": "$X = 1$, $Y = \\frac{(c_0 s + c_1)}{(s^2 + a_0 s + a_1)}$, $Z = b_0 s + b_1$",
+            "C": "$X = c_1 s + c_0$, $Y = \\frac{(b_1 s + b_0)}{(s^2 + a_1 s + a_0)}$, $Z = 1$",
+            "D": "$X = c_1 s + c_0$, $Y = \\frac{1}{(s^2 + a_1 s + a_0)}$, $Z = b_1 s + b_0$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Control Systems",
+          "topic": "Block Diagrams",
+          "note": "The paper has two figures: the system, then the words \"can be reduced to the form\", then the reduced form. Both are in one picture, in that order."
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "The value of $\\oint_C \\frac{dz}{(1+z^2)}$ where $C$ is the contour $|z - i/2| = 1$ is",
+          "options": {
+            "A": "$2\\pi i$",
+            "B": "$\\pi$",
+            "C": "$\\tan^{-1} z$",
+            "D": "$\\pi i \\tan^{-1} z$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Complex Analysis"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "A single-phase voltage source inverter is controlled in a single pulse-width modulated mode with a pulse width of 150° in each half cycle. Total harmonic distortion is defined as\n\n$$\\text{THD} = \\frac{\\sqrt{V_{rms}^2 - V_1^2}}{V_1} \\times 100$$\n\n, where $V_1$ is the rms value of the fundamental component of the output voltage. The THD of output ac voltage waveform is",
+          "options": {
+            "A": "65.65%",
+            "B": "48.42%",
+            "C": "31.83%",
+            "D": "30.49%"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Power Electronics",
+          "topic": "Inverters"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "A voltage source inverter is used to control the speed of a three-phase, 50 Hz, squirrel cage induction motor. Its slip for rated torque is 4%. The flux is maintained at rated value. If the stator resistance and rotational losses are neglected, then the frequency of the impressed voltage to obtain twice the rated torque at starting should be",
+          "options": {
+            "A": "10 Hz",
+            "B": "5 Hz",
+            "C": "4 Hz",
+            "D": "2 Hz"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Electrical Machines",
+          "topic": "Induction Motors"
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "A three-phase, 440 V, 50 Hz ac mains fed thyristor bridge is feeding a 440 V dc, 15 kW, 1500 rpm separately excited dc motor with a ripple free continuous current in the dc link under all operating conditions. Neglecting the losses, the power factor of the ac mains at half the rated speed, is",
+          "options": {
+            "A": "0.354",
+            "B": "0.372",
+            "C": "0.90",
+            "D": "0.955"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Power Electronics",
+          "topic": "DC Drives"
+        },
+        {
+          "number": 44,
+          "type": "SINGLE_CORRECT",
+          "text": "A single-phase, 230V, 50 Hz ac mains fed step down transformer (4:1) is supplying power to a half-wave uncontrolled ac-dc converter used for charging a battery (12 V dc) with the series current limiting resistor being 19.04 Ω. The charging current is",
+          "options": {
+            "A": "2.43 A",
+            "B": "1.65 A",
+            "C": "1.22 A",
+            "D": "1.0 A"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Power Electronics",
+          "topic": "Uncontrolled Rectifiers"
+        },
+        {
+          "number": 45,
+          "type": "SINGLE_CORRECT",
+          "text": "A three-phase synchronous motor connected to ac mains is running at full load and unity power factor. If its shaft load is reduced by half, with field current held constant, its new power factor will be",
+          "options": {
+            "A": "unity",
+            "B": "leading",
+            "C": "lagging",
+            "D": "dependent on machine parameters"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Electrical Machines",
+          "topic": "Synchronous Machines"
+        },
+        {
+          "number": 46,
+          "type": "SINGLE_CORRECT",
+          "text": "A 100 kVA, 415 V (line), star-connected synchronous machine generates rated open circuit voltage of 415 V at a field current of 15 A. The short circuit armature current at a field current of 10 A is equal to the rated armature current. The per unit saturated synchronous reactance is",
+          "options": {
+            "A": "1.731",
+            "B": "1.5",
+            "C": "0.666",
+            "D": "0.577"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Electrical Machines",
+          "topic": "Synchronous Machines"
+        },
+        {
+          "number": 47,
+          "type": "SINGLE_CORRECT",
+          "text": "A three-phase, three-stack, variable reluctance step motor has 20 poles on each rotor and stator stack. The step angle of this step motor is",
+          "options": {
+            "A": "3°",
+            "B": "6°",
+            "C": "9°",
+            "D": "18°"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Electrical Machines",
+          "topic": "Stepper Motors"
+        },
+        {
+          "number": 48,
+          "type": "SINGLE_CORRECT",
+          "text": "A single-phase 50 kVA, 250V/500V two winding transformer has an efficiency of 95% at full load, unity power factor. If it is reconfigured as a 500V/750V autotransformer, its efficiency at its new rated load at unity power factor will be",
+          "options": {
+            "A": "95.752%",
+            "B": "97.851%",
+            "C": "98.276%",
+            "D": "99.241%"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Electrical Machines",
+          "topic": "Autotransformers"
+        },
+        {
+          "number": 49,
+          "type": "SINGLE_CORRECT",
+          "text": "A 230 V (Phase), 50 Hz, three-phase, 4-wire system has a phase sequence ABC. A unity power-factor load of 4 kW is connected between phase A and neutral N. It is desired to achieve zero neutral current through the use of a pure inductor and a pure capacitor in the other two phases. The value of inductor and capacitor is",
+          "options": {
+            "A": "72.95 mH in phase C and 139.02 μF in phase B",
+            "B": "72.95 mH in phase B and 139.02 μF in phase C",
+            "C": "42.12 mH in phase C and 240.79 μF in phase B",
+            "D": "42.12 mH in phase B and 240.79 μF in phase C"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Electric Circuits",
+          "topic": "Three Phase Circuits"
+        },
+        {
+          "number": 50,
+          "type": "SINGLE_CORRECT",
+          "text": "The state equation for the current $I_1$ shown in the network shown below in terms of the voltage $V_x$ and the independent source V, is given by",
+          "image": "q50.png",
+          "options": {
+            "A": "$\\frac{dI_1}{dt} = -1.4V_x - 3.75I_1 + \\frac{5}{4}V$",
+            "B": "$\\frac{dI_1}{dt} = 1.4V_x - 3.75I_1 - \\frac{5}{4}V$",
+            "C": "$\\frac{dI_1}{dt} = -1.4V_x + 3.75I_1 + \\frac{5}{4}V$",
+            "D": "$\\frac{dI_1}{dt} = -1.4V_x + 3.75I_1 - \\frac{5}{4}V$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Electric Circuits",
+          "topic": "State Equations",
+          "note": "In the options the subscript of I is a small slanted stroke that could also be read as the letter l; typed as 1, as in the question."
+        },
+        {
+          "number": 51,
+          "type": "SINGLE_CORRECT",
+          "text": "If $u(t)$, $r(t)$ denote the unit step and unit ramp functions respectively and $u(t)*r(t)$ their convolution, then the function $u(t+1)*r(t-2)$ is given by",
+          "options": {
+            "A": "$(1/2)(t-1)(t-2)$",
+            "B": "$(1/2)(t-1)(t-2)$",
+            "C": "$(1/2)(t-1)^2u(t-1)$",
+            "D": "none of the above"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Signals and Systems",
+          "topic": "Convolution",
+          "note": "Options A and B are printed the same."
+        },
+        {
+          "number": 52,
+          "type": "SINGLE_CORRECT",
+          "text": "The integral $\\frac{1}{2\\pi} \\int_0^{2\\pi} \\sin(t-\\tau) \\cos\\tau \\, d\\tau$ equals",
+          "options": {
+            "A": "$\\sin t \\cos t$",
+            "B": "0",
+            "C": "$(1/2) \\cos t$",
+            "D": "$(1/2) \\sin t$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Definite Integrals"
+        },
+        {
+          "number": 53,
+          "type": "SINGLE_CORRECT",
+          "text": "$X(z) = 1 - 3z^{-1}$, $Y(z) = 1 + 2z^{-2}$ are Z-transforms of two signals $x[n]$, $y[n]$ respectively. A linear time invariant system has the impulse response $h[n]$ defined by these two signals as\n\n$$h[n] = x[n-1] * y[n]$$\n\nwhere * denotes discrete time convolution. Then the output of the system for the input $\\delta[n-1]$",
+          "options": {
+            "A": "has Z-transform $z^{-1}X(z)Y(z)$",
+            "B": "equals $\\delta[n-2] - 3\\delta[n-3] + 2\\delta[n-4] - 6\\delta[n-5]$",
+            "C": "has Z-transform $1 - 3z^{-1} + 2z^{-2} - 6z^{-3}$",
+            "D": "does not satisfy any of the above three."
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Signals and Systems",
+          "topic": "Z-Transform"
+        },
+        {
+          "number": 54,
+          "type": "SINGLE_CORRECT",
+          "text": "A loaded dice has following probability distribution of occurrences\n\n$$\\begin{array}{|c|c|c|c|c|c|c|}\\hline \\text{Dice value} & 1 & 2 & 3 & 4 & 5 & 6 \\\\ \\hline \\text{Probability} & 1/4 & 1/8 & 1/8 & 1/8 & 1/8 & 1/4 \\\\ \\hline \\end{array}$$\n\nIf three identical dice as the above are thrown, the probability of occurrence of values 1, 5 and 6 on the three dice is",
+          "options": {
+            "A": "same as that of occurrence of 3, 4, 5",
+            "B": "same as that of occurrence of 1, 2, 5",
+            "C": "1/128",
+            "D": "5/8"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 55,
+          "type": "SINGLE_CORRECT",
+          "text": "Let x and y be two vectors in a 3 dimensional space and <x,y> denote their dot product. Then the determinant\n\n$$\\det \\begin{bmatrix} <x,x> & <x,y> \\\\ <y,x> & <y,y> \\end{bmatrix}$$",
+          "options": {
+            "A": "is zero when $x$ and $y$ are linearly independent",
+            "B": "is positive when $x$ and $y$ are linearly independent",
+            "C": "is non-zero for all non-zero $x$ and $y$",
+            "D": "is zero only when either $x$ or $y$ is zero"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Linear Algebra"
+        },
+        {
+          "number": 56,
+          "type": "SINGLE_CORRECT",
+          "text": "The linear operation $L(\\mathbf{x})$ is defined by the cross product $L(\\mathbf{x}) = \\mathbf{b} \\times \\mathbf{x}$, where $\\mathbf{b} = [0 \\; 1 \\; 0]^T$ and $\\mathbf{x} = [x_1 \\; x_2 \\; x_3]^T$ are three dimensional vectors. The $3 \\times 3$ matrix M of this operation satisfies\n\n$$L(\\mathbf{x}) = M \\begin{bmatrix} x_1 \\\\ x_2 \\\\ x_3 \\end{bmatrix}$$\n\nThen the eigenvalues of M are",
+          "options": {
+            "A": "0, +1, -1",
+            "B": "1, -1, 1",
+            "C": "$i, -i, 1$",
+            "D": "$i, -i, 0$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Eigenvalues"
+        },
+        {
+          "number": 57,
+          "type": "SINGLE_CORRECT",
+          "text": "In the figure, transformer $T_1$ has two secondaries, all three windings having the same number of turns and with polarities as indicated. One secondary is shorted by a 10 Ω resistor R, and the other by a 15 μF capacitor. The switch SW is opened ($t = 0$) when the capacitor is charged to 5 V with the left plate as positive. At $t = 0+$ the voltage $V_p$ and current $I_R$ are",
+          "image": "q57.png",
+          "options": {
+            "A": "-25 V, 0.0 A",
+            "B": "very large voltage, very large current",
+            "C": "5.0 V, 0.5 A",
+            "D": "-5.0 V, -0.5 A"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Electrical Machines",
+          "topic": "Transformers"
+        },
+        {
+          "number": 58,
+          "type": "SINGLE_CORRECT",
+          "text": "IC 555 in the adjacent figure is configured as an astable multivibrator. It is enabled to oscillate at $t = 0$ by applying a high input to pin 4. The pin description is: 1 and 8 – supply; 2-trigger; 4-reset; 6-threshold; 7-discharge. The waveform appearing across the capacitor starting from $t = 0$, as observed on a storage CRO is",
+          "image": "q58.png",
+          "options": {},
+          "optionImages": {
+            "A": "q58-a.png",
+            "B": "q58-b.png",
+            "C": "q58-c.png",
+            "D": "q58-d.png"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Analog and Digital Electronics",
+          "topic": "555 Timer"
+        },
+        {
+          "number": 59,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit of adjacent figure the diode connects the ac source to a pure inductance L.\n\nThe diode conducts for",
+          "image": "q59.png",
+          "options": {
+            "A": "90°",
+            "B": "180°",
+            "C": "270°",
+            "D": "360°"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Power Electronics",
+          "topic": "Uncontrolled Rectifiers"
+        },
+        {
+          "number": 60,
+          "type": "SINGLE_CORRECT",
+          "text": "The circuit in the figure is a current commutated dc – dc chopper where, $Th_M$ is the main SCR and $Th_{AUX}$ is the auxiliary SCR. The load current is constant at 10 A. $Th_M$ is ON. $Th_{AUX}$ is triggered at $t = 0$. $Th_M$ is turned OFF between",
+          "image": "q60.png",
+          "options": {
+            "A": "0 μs $< t \\le$ 25 μs",
+            "B": "25 μs $< t \\le$ 50 μs",
+            "C": "50 μs $< t \\le$ 75 μs",
+            "D": "75 μs $< t \\le$ 100 μs"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Power Electronics",
+          "topic": "Choppers"
+        },
+        {
+          "number": 61,
+          "type": "SINGLE_CORRECT",
+          "text": "In the circuit shown in figure switch $SW_1$ is initially CLOSED and $SW_2$ is OPEN. The inductor L carries a current of 10 A and the capacitor is charged to 10 V with polarities as indicated. $SW_2$ is initially CLOSED at $t = 0-$ and $SW_1$ is OPENED at $t = 0$. The current through C and the voltage across L at $t = 0+$ is",
+          "image": "q61.png",
+          "options": {
+            "A": "55 A, 4.5 V",
+            "B": "5.5 A, 45 V",
+            "C": "45 A, 5.5 V",
+            "D": "4.5 A, 55 V"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Electric Circuits",
+          "topic": "Transients"
+        },
+        {
+          "number": 62,
+          "type": "SINGLE_CORRECT",
+          "text": "The R-L-C series circuit shown is supplied from a variable frequency voltage source. The admittance-locus of the R-L-C network at terminals AB for increasing frequency $\\omega$ is",
+          "image": "q62.png",
+          "options": {},
+          "optionImages": {
+            "A": "q62-a.png",
+            "B": "q62-b.png",
+            "C": "q62-c.png",
+            "D": "q62-d.png"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Electric Circuits",
+          "topic": "Locus Diagrams"
+        },
+        {
+          "number": 63,
+          "type": "SINGLE_CORRECT",
+          "text": "In the figure given below all phasors are with reference to the potential at point “O”. The locus of voltage phasor $\\mathbf{V}_{YX}$ as R is varied from zero to infinity is shown by",
+          "image": "q63.png",
+          "options": {},
+          "optionImages": {
+            "A": "q63-a.png",
+            "B": "q63-b.png",
+            "C": "q63-c.png",
+            "D": "q63-d.png"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Electric Circuits",
+          "topic": "Locus Diagrams"
+        },
+        {
+          "number": 64,
+          "type": "SINGLE_CORRECT",
+          "text": "A 3 V dc supply with an internal resistance of 2 Ω supplies a passive non-linear resistance characterized by the relation $V_{NL} = I_{NL}^2$. The power dissipated in the non-linear resistance is",
+          "options": {
+            "A": "1.0 W",
+            "B": "1.5 W",
+            "C": "2.5 W",
+            "D": "3.0 W"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Electric Circuits",
+          "topic": "Nonlinear Circuits"
+        },
+        {
+          "number": 65,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the feedback control system shown below which is subjected to a unit step input. The system is stable and has the following parameters $k_p = 4$, $k_i = 10$, $\\omega = 500$ and $\\xi = 0.7$.\n\nThe steady state value of $z$ is",
+          "image": "q65.png",
+          "options": {
+            "A": "1",
+            "B": "0.25",
+            "C": "0.1",
+            "D": "0"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Control Systems",
+          "topic": "Steady State Response"
+        },
+        {
+          "number": 66,
+          "type": "SINGLE_CORRECT",
+          "text": "A three-phase squirrel cage induction motor has a starting torque of 150% and a maximum torque of 300% with respect to rated torque at rated voltage and rated frequency. Neglect the stator resistance and rotational losses. The value of slip for maximum torque is",
+          "options": {
+            "A": "13.48%",
+            "B": "16.24%",
+            "C": "18.92%",
+            "D": "26.79%"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Electrical Machines",
+          "topic": "Induction Motors"
+        },
+        {
+          "number": 67,
+          "type": "SINGLE_CORRECT",
+          "text": "The matrix $A$ given below is the node incidence matrix of a network. The columns correspond to branches of the network while the rows correspond to nodes. Let $\\mathbf{V} = [v_1 \\; v_2 \\ldots v_6]^T$ denote the vector of branch voltages while $\\mathbf{I} = [i_1 \\; i_2 \\ldots i_6]^T$ that of branch currents. The vector $\\mathbf{E} = [e_1 \\; e_2 \\; e_3 \\; e_4]^T$ denotes the vector of node voltages relative to a common ground.\n\n$$A = \\begin{bmatrix} 1 & 1 & 1 & 0 & 0 & 0 \\\\ 0 & -1 & 0 & -1 & 1 & 0 \\\\ -1 & 0 & 0 & 0 & -1 & -1 \\\\ 0 & 0 & -1 & 1 & 0 & 1 \\end{bmatrix}$$\n\nWhich of the following statements is true?",
+          "options": {
+            "A": "The equations\n\n$v_1 - v_2 + v_3 = 0$, $v_3 + v_4 - v_5 = 0$\n\nare KVL equations for the network for some loops",
+            "B": "The equations\n\n$v_1 - v_3 - v_6 = 0$, $v_4 + v_5 - v_6 = 0$\n\nare KVL equations for the network for some loops",
+            "C": "$\\mathbf{E} = A\\mathbf{V}$",
+            "D": "$A\\mathbf{V} = 0$ are KVL equations for the network"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Electric Circuits",
+          "topic": "Network Graphs"
+        },
+        {
+          "number": 68,
+          "type": "SINGLE_CORRECT",
+          "text": "An isolated 50 Hz synchronous generator is rated at 15 MW which is also the maximum continuous power limit of its prime mover. It is equipped with a speed governor with 5% droop. Initially, the generator is feeding three loads of 4 MW each at 50 Hz. One of these loads is programmed to trip permanently if the frequency falls below 48 Hz. If an additional load of 3.5 MW is connected then the frequency will settle down to",
+          "options": {
+            "A": "49.417 Hz",
+            "B": "49.917 Hz",
+            "C": "50.083 Hz",
+            "D": "50.583 Hz"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Power Systems",
+          "topic": "Load Frequency Control"
+        },
+        {
+          "number": 69,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following statements regarding the INT (interrupt) and the BRQ (bus request) pins in a CPU is true?",
+          "options": {
+            "A": "The BRQ pin is sampled after every instruction cycle, but the INT is sampled after every machine cycle",
+            "B": "Both INT and BRQ are sampled after every machine cycle",
+            "C": "The INT pin is sampled after every instruction cycle, but the BRQ is sampled after every machine cycle",
+            "D": "Both INT and BRQ are sampled after every instruction cycle"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Microprocessors"
+        },
+        {
+          "number": 70,
+          "type": "SINGLE_CORRECT",
+          "text": "A bridge circuit is shown in the figure below. Which one of the sequences given below is most suitable for balancing the bridge?",
+          "image": "q70.png",
+          "options": {
+            "A": "First adjust $R_4$, and then adjust $R_1$",
+            "B": "First adjust $R_2$, and then adjust $R_3$",
+            "C": "First adjust $R_2$, and then adjust $R_4$",
+            "D": "First adjust $R_4$, and then adjust $R_2$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "AC Bridges"
+        },
+        {
+          "number": 71,
+          "type": "SINGLE_CORRECT",
+          "text": "If an autotransformer is used for reduced voltage starting to provide 1.5 per unit starting torque, the autotransformer ratio (%) should be",
+          "options": {
+            "A": "57.77%",
+            "B": "72.56%",
+            "C": "78.25%",
+            "D": "81.33%"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Electrical Machines",
+          "topic": "Induction Motors",
+          "passage": "p1"
+        },
+        {
+          "number": 72,
+          "type": "SINGLE_CORRECT",
+          "text": "If a star-delta starter is used to start this induction motor, the per unit starting torque will be",
+          "options": {
+            "A": "0.607",
+            "B": "0.816",
+            "C": "1.225",
+            "D": "1.616"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Electrical Machines",
+          "topic": "Induction Motors",
+          "passage": "p1"
+        },
+        {
+          "number": 73,
+          "type": "SINGLE_CORRECT",
+          "text": "If a starting torque of 0.5 per unit is required then the per unit starting current should be",
+          "options": {
+            "A": "4.65",
+            "B": "3.75",
+            "C": "3.16",
+            "D": "2.13"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Electrical Machines",
+          "topic": "Induction Motors",
+          "passage": "p1"
+        },
+        {
+          "number": 74,
+          "type": "SINGLE_CORRECT",
+          "text": "The resistance R should be",
+          "options": {
+            "A": "4.7 kΩ",
+            "B": "470 Ω",
+            "C": "47 Ω",
+            "D": "4.7 Ω"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Power Electronics",
+          "topic": "Thyristor Triggering",
+          "passage": "p2"
+        },
+        {
+          "number": 75,
+          "type": "SINGLE_CORRECT",
+          "text": "The minimum approximate volt-second rating of the pulse transformer suitable for triggering the SCR should be: (volt–second rating is the maximum of product of the voltage and the width of the pulse that may be applied)",
+          "options": {
+            "A": "2000 μV-s",
+            "B": "200 μV-s",
+            "C": "20 μV-s",
+            "D": "2.0 μV-s"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Power Electronics",
+          "topic": "Thyristor Triggering",
+          "passage": "p2"
+        },
+        {
+          "number": 76,
+          "type": "SINGLE_CORRECT",
+          "text": "The current in the inductor is",
+          "options": {
+            "A": "18.08 A",
+            "B": "9.04 A",
+            "C": "4.56 A",
+            "D": "2.28 A"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Electromagnetic Fields",
+          "topic": "Magnetic Circuits",
+          "passage": "p3"
+        },
+        {
+          "number": 77,
+          "type": "SINGLE_CORRECT",
+          "text": "The average force on the core to reduce the air gap will be",
+          "options": {
+            "A": "832.29 N",
+            "B": "1666.22 N",
+            "C": "3332.47 N",
+            "D": "6664.84 N"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electromagnetic Fields",
+          "topic": "Magnetic Circuits",
+          "passage": "p3"
+        },
+        {
+          "number": 78,
+          "type": "SINGLE_CORRECT",
+          "text": "$A$ satisfies the relation",
+          "options": {
+            "A": "$A + 3I + 2A^{-1} = 0$",
+            "B": "$A^2 + 2A + 2I = 0$",
+            "C": "$(A + I)(A + 2I) = 0$",
+            "D": "$\\exp(A) = 0$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrices",
+          "passage": "p4"
+        },
+        {
+          "number": 79,
+          "type": "SINGLE_CORRECT",
+          "text": "$A^9$ equals",
+          "options": {
+            "A": "$511A + 510I$",
+            "B": "$309A + 104I$",
+            "C": "$154A + 155I$",
+            "D": "$\\exp(9A)$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrices",
+          "passage": "p4"
+        },
+        {
+          "number": 80,
+          "type": "SINGLE_CORRECT",
+          "text": "For a step-input $e_i$, the overshoot in the output $e_o$ will be",
+          "options": {
+            "A": "0, since the system is not under-damped",
+            "B": "5%",
+            "C": "16%",
+            "D": "48%"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Electric Circuits",
+          "topic": "Transients",
+          "passage": "p5"
+        },
+        {
+          "number": 81,
+          "type": "SINGLE_CORRECT",
+          "text": "If the above step response is to be observed on a non-storage CRO, then it would be best to have the $e_i$ as a",
+          "options": {
+            "A": "step function",
+            "B": "square wave of frequency 50 Hz",
+            "C": "square wave of frequency 300 Hz",
+            "D": "square wave of frequency 2.0 kHz"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Electrical and Electronic Measurements",
+          "topic": "Oscilloscopes",
+          "passage": "p5"
+        },
+        {
+          "number": 82,
+          "type": "SINGLE_CORRECT",
+          "text": "Suppose Reg contains the 2’s complement number 11010110. If this number is divided by 2 the answer should be",
+          "options": {
+            "A": "01101011",
+            "B": "10010101",
+            "C": "11101001",
+            "D": "11101011"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Number Systems",
+          "passage": "p6"
+        },
+        {
+          "number": 83,
+          "type": "SINGLE_CORRECT",
+          "text": "Such a division can be correctly performed by the following set of operations",
+          "options": {
+            "A": "L2,R2,R1",
+            "B": "L2,R1,R2",
+            "C": "R2,L1,R1",
+            "D": "R1,L2,R2"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Analog and Digital Electronics",
+          "topic": "Microprocessors",
+          "passage": "p6"
+        },
+        {
+          "number": 84,
+          "type": "SINGLE_CORRECT",
+          "text": "A signal is processed by a causal filter with transfer function $G(s)$. For a distortion free output signal waveform, $G(s)$ must",
+          "options": {
+            "A": "provide zero phase shift for all frequency",
+            "B": "provide constant phase shift for all frequency",
+            "C": "provide linear phase shift that is proportional to frequency",
+            "D": "provide a phase shift that is inversely proportional to frequency"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0.5,
+          "subject": "Signals and Systems",
+          "topic": "Filters",
+          "note": "Printed under \"Statement for Linked Answer Questions 84 & 85:\", but no statement text is printed."
+        },
+        {
+          "number": 85,
+          "type": "SINGLE_CORRECT",
+          "text": "$G(z) = \\alpha z^{-1} + \\beta z^{-3}$ is a low-pass digital filter with a phase characteristics same as that of the above question if",
+          "options": {
+            "A": "$\\alpha = \\beta$",
+            "B": "$\\alpha = -\\beta$",
+            "C": "$\\alpha = \\beta^{(1/3)}$",
+            "D": "$\\alpha = \\beta^{-(1/3)}$"
+          },
+          "answer": null,
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Signals and Systems",
+          "topic": "Filters",
+          "note": "Linked to Q.84 (\"the above question\"); the pair has no shared statement text."
+        }
+      ]
+    }
+  ]
+}

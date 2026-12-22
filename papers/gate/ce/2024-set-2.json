@@ -1,0 +1,964 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gate-ce-2024-set-2",
+  "exam": "GATE",
+  "branch": "CE",
+  "year": 2024,
+  "set": 2,
+  "title": "GATE 2024 Civil Engineering, Set 2",
+  "language": "English",
+  "durationMinutes": 180,
+  "totalMarks": 100,
+  "totalQuestions": 65,
+  "source": {
+    "site": "gate2026.iitg.ac.in",
+    "file": "2024_CE224S4.pdf",
+    "answerKey": "official"
+  },
+  "passages": [],
+  "sections": [
+    {
+      "title": "General Aptitude",
+      "questions": [
+        {
+          "number": 1,
+          "type": "SINGLE_CORRECT",
+          "text": "If ‘→’ denotes increasing order of intensity, then the meaning of the words [drizzle → rain → downpour] is analogous to [ ______ → quarrel → feud].\n\nWhich one of the given options is appropriate to fill the blank?",
+          "options": {
+            "A": "bicker",
+            "B": "bog",
+            "C": "dither",
+            "D": "dodge"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Analogies"
+        },
+        {
+          "number": 2,
+          "type": "SINGLE_CORRECT",
+          "text": "Statements:\n\n1. All heroes are winners.\n2. All winners are lucky people.\n\nInferences:\n\nI. All lucky people are heroes.\nII. Some lucky people are heroes.\nIII. Some winners are heroes.\n\nWhich of the above inferences can be logically deduced from statements 1 and 2?",
+          "options": {
+            "A": "Only I and II",
+            "B": "Only II and III",
+            "C": "Only I and III",
+            "D": "Only III"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Syllogisms"
+        },
+        {
+          "number": 3,
+          "type": "SINGLE_CORRECT",
+          "text": "A student was supposed to multiply a positive real number $p$ with another positive real number $q$. Instead, the student divided $p$ by $q$. If the percentage error in the student’s answer is 80%, the value of $q$ is",
+          "options": {
+            "A": "5",
+            "B": "$\\sqrt{2}$",
+            "C": "2",
+            "D": "$\\sqrt{5}$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Percentages"
+        },
+        {
+          "number": 4,
+          "type": "SINGLE_CORRECT",
+          "text": "If the sum of the first 20 consecutive positive odd numbers is divided by $20^2$, the result is",
+          "options": {
+            "A": "1",
+            "B": "20",
+            "C": "2",
+            "D": "1/2"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Series"
+        },
+        {
+          "number": 5,
+          "type": "SINGLE_CORRECT",
+          "text": "The ratio of the number of girls to boys in class VIII is the same as the ratio of the number of boys to girls in class IX. The total number of students (boys and girls) in classes VIII and IX is 450 and 360, respectively. If the number of girls in classes VIII and IX is the same, then the number of girls in each class is",
+          "options": {
+            "A": "150",
+            "B": "200",
+            "C": "250",
+            "D": "175"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "General Aptitude",
+          "topic": "Ratio and Proportion"
+        },
+        {
+          "number": 6,
+          "type": "SINGLE_CORRECT",
+          "text": "In the given text, the blanks are numbered (i)−(iv). Select the best match for all the blanks.\n\nYoko Roi stands ___(i)___ as an author for standing ___(ii)___ as an honorary fellow, after she stood ___(iii)___ her writings that stand ___(iv)___ the freedom of speech.",
+          "options": {
+            "A": "(i) out (ii) down (iii) in (iv) for",
+            "B": "(i) down (ii) out (iii) by (iv) in",
+            "C": "(i) down (ii) out (iii) for (iv) in",
+            "D": "(i) out (ii) down (iii) by (iv) for"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Sentence Completion"
+        },
+        {
+          "number": 7,
+          "type": "SINGLE_CORRECT",
+          "text": "Seven identical cylindrical chalk-sticks are fitted tightly in a cylindrical container. The figure below shows the arrangement of the chalk-sticks inside the cylinder.\n\nThe length of the container is equal to the length of the chalk-sticks. The ratio of the occupied space to the empty space of the container is",
+          "image": "ga-q7.png",
+          "options": {
+            "A": "5/2",
+            "B": "7/2",
+            "C": "9/2",
+            "D": "3"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Mensuration"
+        },
+        {
+          "number": 8,
+          "type": "SINGLE_CORRECT",
+          "text": "The plot below shows the relationship between the mortality risk of cardiovascular disease and the number of steps a person walks per day. Based on the data, which one of the following options is true?",
+          "image": "ga-q8.png",
+          "options": {
+            "A": "The risk reduction on increasing the steps/day from 0 to 10000 is less than the risk reduction on increasing the steps/day from 10000 to 20000.",
+            "B": "The risk reduction on increasing the steps/day from 0 to 5000 is less than the risk reduction on increasing the steps/day from 15000 to 20000.",
+            "C": "For any 5000 increment in steps/day the largest risk reduction occurs on going from 0 to 5000.",
+            "D": "For any 5000 increment in steps/day the largest risk reduction occurs on going from 15000 to 20000."
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Data Interpretation"
+        },
+        {
+          "number": 9,
+          "type": "SINGLE_CORRECT",
+          "text": "Five cubes of identical size and another smaller cube are assembled as shown in Figure A. If viewed from direction X, the planar image of the assembly appears as Figure B.\n\nIf viewed from direction Y, the planar image of the assembly (Figure A) will appear as",
+          "image": "ga-q9.png",
+          "optionImages": {
+            "A": "ga-q9-a.png",
+            "B": "ga-q9-b.png",
+            "C": "ga-q9-c.png",
+            "D": "ga-q9-d.png"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Spatial Aptitude"
+        },
+        {
+          "number": 10,
+          "type": "SINGLE_CORRECT",
+          "text": "Visualize a cube that is held with one of the four body diagonals aligned to the vertical axis. Rotate the cube about this axis such that its view remains unchanged. The magnitude of the minimum angle of rotation is",
+          "options": {
+            "A": "$120^\\circ$",
+            "B": "$60^\\circ$",
+            "C": "$90^\\circ$",
+            "D": "$180^\\circ$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "General Aptitude",
+          "topic": "Spatial Aptitude"
+        }
+      ]
+    },
+    {
+      "title": "Civil Engineering",
+      "questions": [
+        {
+          "number": 11,
+          "type": "SINGLE_CORRECT",
+          "text": "A partial differential equation\n\n$$\\frac{\\partial^2 T}{\\partial x^2} + \\frac{\\partial^2 T}{\\partial y^2} = 0$$\n\nis defined for the two-dimensional field $T : T(x, y)$, inside a planar square domain of size 2 m × 2 m. Three boundary edges of the square domain are maintained at value $T = 50$, whereas the fourth boundary edge is maintained at $T = 100$.\n\nThe value of $T$ at the center of the domain is",
+          "options": {
+            "A": "50.0",
+            "B": "62.5",
+            "C": "75.0",
+            "D": "87.5"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Laplace Equation"
+        },
+        {
+          "number": 12,
+          "type": "SINGLE_CORRECT",
+          "text": "The statements P and Q are related to matrices $\\mathbf{A}$ and $\\mathbf{B}$, which are conformable for both addition and multiplication.\n\nP: $(\\mathbf{A} + \\mathbf{B})^{\\text{T}} = \\mathbf{A}^{\\text{T}} + \\mathbf{B}^{\\text{T}}$\n\nQ: $(\\mathbf{A}\\mathbf{B})^{\\text{T}} = \\mathbf{A}^{\\text{T}} \\mathbf{B}^{\\text{T}}$\n\nWhich one of the following options is CORRECT?",
+          "options": {
+            "A": "P is TRUE and Q is FALSE",
+            "B": "Both P and Q are TRUE",
+            "C": "P is FALSE and Q is TRUE",
+            "D": "Both P and Q are FALSE"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Matrix Algebra"
+        },
+        {
+          "number": 13,
+          "type": "SINGLE_CORRECT",
+          "text": "The second derivative of a function $f$ is computed using the fourth-order Central Divided Difference method with a step length $h$.\n\nThe CORRECT expression for the second derivative is",
+          "options": {
+            "A": "$\\frac{1}{12h^2}\\left[-f_{i+2} + 16\\,f_{i+1} - 30\\,f_i + 16\\,f_{i-1} - f_{i-2}\\right]$",
+            "B": "$\\frac{1}{12h^2}\\left[f_{i+2} + 16\\,f_{i+1} - 30\\,f_i + 16\\,f_{i-1} - f_{i-2}\\right]$",
+            "C": "$\\frac{1}{12h^2}\\left[-f_{i+2} + 16\\,f_{i+1} - 30\\,f_i + 16\\,f_{i-1} + f_{i-2}\\right]$",
+            "D": "$\\frac{1}{12h^2}\\left[-f_{i+2} - 16\\,f_{i+1} + 30\\,f_i - 16\\,f_{i-1} - f_{i-2}\\right]$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Numerical Differentiation"
+        },
+        {
+          "number": 14,
+          "type": "SINGLE_CORRECT",
+          "text": "The function $f(x) = x^3 - 27x + 4$, $1 \\le x \\le 6$ has",
+          "options": {
+            "A": "Maxima point",
+            "B": "Minima point",
+            "C": "Saddle point",
+            "D": "Inflection point"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Maxima and Minima"
+        },
+        {
+          "number": 15,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider two Ordinary Differential Equations (ODEs):\n\nP: $\\frac{dy}{dx} = \\frac{x^4 + 3x^2y^2 + 2y^4}{x^3y}$\n\nQ: $\\frac{dy}{dx} = \\frac{-y^2}{x^2}$\n\nWhich one of the following options is CORRECT?",
+          "options": {
+            "A": "P is a homogeneous ODE and Q is an exact ODE.",
+            "B": "P is a homogeneous ODE and Q is not an exact ODE.",
+            "C": "P is a nonhomogeneous ODE and Q is an exact ODE.",
+            "D": "P is a nonhomogeneous ODE and Q is not an exact ODE."
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Engineering Mathematics",
+          "topic": "Ordinary Differential Equations"
+        },
+        {
+          "number": 16,
+          "type": "SINGLE_CORRECT",
+          "text": "A 3 m long, horizontal, rigid, uniform beam PQ has negligible mass. The beam is subjected to a 3 kN concentrated vertically downward force at 1 m from P, as shown in the figure. The beam is resting on vertical linear springs at the ends P and Q. For the spring at the end P, the spring constant $\\text{K}_\\text{P} = 100\\ \\text{kN/m}$.\n\n(Figure NOT to scale)\n\nIf the beam DOES NOT rotate under the application of the force and displaces only vertically, the value of the spring constant $\\text{K}_\\text{Q}$ (in kN/m) for the spring at the end Q is",
+          "image": "q16.png",
+          "options": {
+            "A": "150",
+            "B": "100",
+            "C": "50",
+            "D": "200"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Beams on Springs"
+        },
+        {
+          "number": 17,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the statements P and Q.\n\nP: In a Pure project organization, the project manager maintains complete authority and has maximum control over the project.\n\nQ: A Matrix organization structure facilitates quick response to changes, conflicts, and project needs.\n\nWhich one of the following options is CORRECT?",
+          "options": {
+            "A": "Both P and Q are TRUE",
+            "B": "P is TRUE and Q is FALSE",
+            "C": "Both P and Q are FALSE",
+            "D": "P is FALSE and Q is TRUE"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Construction Materials and Management",
+          "topic": "Project Organization"
+        },
+        {
+          "number": 18,
+          "type": "SINGLE_CORRECT",
+          "text": "For a thin-walled section shown in the figure, points P, Q, and R are located on the major bending axis X − X of the section. Point Q is located on the web whereas point S is located at the intersection of the web and the top flange of the section.\n\n(Figure NOT to scale)\n\nQualitatively, the shear center of the section lies at",
+          "image": "q18.png",
+          "options": {
+            "A": "P",
+            "B": "Q",
+            "C": "R",
+            "D": "S"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Shear Centre"
+        },
+        {
+          "number": 19,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the following data for a project of 300 days duration.\n\nBudgeted Cost of Work Scheduled (BCWS) = Rs. 200\nBudgeted Cost of Work Performed (BCWP) = Rs. 150\nActual Cost of Work Performed (ACWP) = Rs. 190\n\nThe ‘schedule variance’ for the project is",
+          "options": {
+            "A": "(−)Rs. 50",
+            "B": "(−)50 days",
+            "C": "(+)Rs. 50",
+            "D": "(+)50 days"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Construction Materials and Management",
+          "topic": "Earned Value Analysis"
+        },
+        {
+          "number": 20,
+          "type": "SINGLE_CORRECT",
+          "text": "A simply supported, uniformly loaded, two-way slab panel is torsionally unrestrained. The effective span lengths along the short span (x) and long span (y) directions of the panel are $l_\\text{x}$ and $l_\\text{y}$, respectively. The design moments for the reinforcements along the x and y directions are $\\text{M}_\\text{ux}$ and $\\text{M}_\\text{uy}$, respectively. By using Rankine-Grashoff method, the ratio $\\text{M}_\\text{ux}/\\text{M}_\\text{uy}$ is proportional to",
+          "options": {
+            "A": "$l_\\text{x}/l_\\text{y}$",
+            "B": "$l_\\text{y}/l_\\text{x}$",
+            "C": "$\\left(l_\\text{x}/l_\\text{y}\\right)^2$",
+            "D": "$\\left(l_\\text{y}/l_\\text{x}\\right)^2$"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Two-Way Slabs"
+        },
+        {
+          "number": 21,
+          "type": "SINGLE_CORRECT",
+          "text": "The structural design method that DOES NOT take into account the safety factors on the design loads is",
+          "options": {
+            "A": "working stress method.",
+            "B": "load factor method.",
+            "C": "ultimate load method.",
+            "D": "limit state method."
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Structural Engineering",
+          "topic": "Design Philosophies"
+        },
+        {
+          "number": 22,
+          "type": "SINGLE_CORRECT",
+          "text": "The contact pressure distribution shown in the figure belongs to a",
+          "image": "q22.png",
+          "options": {
+            "A": "rigid footing resting on a cohesionless soil.",
+            "B": "rigid footing resting on a cohesive soil.",
+            "C": "flexible footing resting on a cohesionless soil.",
+            "D": "flexible footing resting on a cohesive soil."
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Contact Pressure"
+        },
+        {
+          "number": 23,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following saturated fine-grained soils can attain a negative Skempton’s pore pressure coefficient ($A$)?",
+          "options": {
+            "A": "Quick clays",
+            "B": "Normally-consolidated clays",
+            "C": "Lightly-consolidated clays",
+            "D": "Over-consolidated clays"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geotechnical Engineering",
+          "topic": "Pore Pressure Parameters"
+        },
+        {
+          "number": 24,
+          "type": "SINGLE_CORRECT",
+          "text": "The following figure shows a plot between shear stress and velocity gradient for materials/fluids P, Q, R, S, and T.\n\nWhich one of the following options is CORRECT?",
+          "image": "q24.png",
+          "options": {
+            "A": "P → Ideal Fluid; Q → Ideal Bingham plastic\nR → Non-Newtonian fluid; S → Newtonian fluid",
+            "B": "P → Real solid; Q → Ideal Bingham plastic\nS → Newtonian fluid; T → Ideal Fluid",
+            "C": "P → Ideal Fluid; Q → Ideal Bingham plastic\nR → Non-Newtonian fluid; T → Real solid",
+            "D": "P → Real solid; Q → Newtonian fluid\nR → Ideal Bingham plastic; T → Ideal Fluid"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Water Resources Engineering",
+          "topic": "Fluid Properties"
+        },
+        {
+          "number": 25,
+          "type": "SINGLE_CORRECT",
+          "text": "What is the CORRECT match between the air pollutants and treatment techniques given in the table?\n\n$$\\begin{array}{|l|l|}\\hline \\text{Air pollutants} & \\text{Treatment techniques} \\\\ \\hline \\text{P - NO}_2 & \\text{i - Flaring} \\\\ \\text{Q - SO}_2 & \\text{ii - Cyclonic separator} \\\\ \\text{R - CO} & \\text{iii - Lime scrubbing} \\\\ \\text{S - Particles} & \\text{iv - NH}_3\\text{ injection} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P-i, Q-ii, R-iii, S-iv",
+            "B": "P-ii, Q-i, R-iv, S-iii",
+            "C": "P-ii, Q-iii, R-iv, S-i",
+            "D": "P-iv, Q-iii, R-i, S-ii"
+          },
+          "answer": "D",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Air Pollution Control"
+        },
+        {
+          "number": 26,
+          "type": "SINGLE_CORRECT",
+          "text": "Which one of the following products is NOT obtained in anaerobic decomposition of glucose?",
+          "options": {
+            "A": "$\\text{CO}_2$",
+            "B": "$\\text{CH}_4$",
+            "C": "$\\text{H}_2\\text{S}$",
+            "D": "$\\text{H}_2\\text{O}$"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Environmental Engineering",
+          "topic": "Anaerobic Decomposition"
+        },
+        {
+          "number": 27,
+          "type": "SINGLE_CORRECT",
+          "text": "The longitudinal sections of a runway have gradients as shown in the table.\n\n$$\\begin{array}{|c|c|}\\hline \\text{End to end for sections of runway (m)} & \\text{Gradient (\\%)} \\\\ \\hline \\text{0 to 200} & +1.0 \\\\ \\hline \\text{200 to 600} & -1.0 \\\\ \\hline \\text{600 to 1200} & +0.8 \\\\ \\hline \\text{1200 to 1600} & +0.2 \\\\ \\hline \\text{1600 to 2000} & -0.5 \\\\ \\hline \\end{array}$$\n\nConsider the reduced level (RL) at the starting point of the runway as 100 m.\n\nThe effective gradient of the runway is",
+          "options": {
+            "A": "0.02%",
+            "B": "0.35%",
+            "C": "0.28%",
+            "D": "0.18%"
+          },
+          "answer": "C",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Airport Runway Gradient"
+        },
+        {
+          "number": 28,
+          "type": "SINGLE_CORRECT",
+          "text": "In general, the outer edge is raised above the inner edge in horizontal curves for",
+          "options": {
+            "A": "Highways, Railways, and Taxiways",
+            "B": "Highways and Railways only",
+            "C": "Railways and Taxiways only",
+            "D": "Highways only"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Superelevation"
+        },
+        {
+          "number": 29,
+          "type": "SINGLE_CORRECT",
+          "text": "Various stresses in jointed plain concrete pavement with slab size of 3.5 m × 4.5 m are denoted as follows:\n\nWheel load stress at interior = $S_{wl}^i$\nWheel load stress at edge = $S_{wl}^e$\nWheel load stress at corner = $S_{wl}^c$\nWarping stress at interior = $S_t^i$\nWarping stress at edge = $S_t^e$\nWarping stress at corner = $S_t^c$\nFrictional stress between slab and supporting layer = $S_f$\n\nThe critical stress combination in the concrete slab during a summer midnight is",
+          "options": {
+            "A": "$S_{wl}^c + S_t^c$",
+            "B": "$S_{wl}^e + S_t^e + S_f$",
+            "C": "$S_{wl}^e + S_t^e - S_f$",
+            "D": "$S_{wl}^c + S_t^c + S_f$"
+          },
+          "answer": "A",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Transportation Engineering",
+          "topic": "Rigid Pavement Stresses"
+        },
+        {
+          "number": 30,
+          "type": "SINGLE_CORRECT",
+          "text": "For a reconnaissance survey, it is necessary to obtain vertical aerial photographs of a terrain at an average scale of 1:13000 using a camera. If the permissible flying height is assumed as 3000 m above a datum and the average terrain elevation is 1050 m above the datum, the required focal length (in mm) of the camera is",
+          "options": {
+            "A": "100",
+            "B": "150",
+            "C": "125",
+            "D": "200"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geomatics Engineering",
+          "topic": "Photogrammetry"
+        },
+        {
+          "number": 31,
+          "type": "SINGLE_CORRECT",
+          "text": "What is the CORRECT match between the survey instruments/parts of instruments shown in the table and the operations carried out with them?\n\n$$\\begin{array}{|l|l|}\\hline \\text{Instruments/Parts of instruments} & \\text{Operations} \\\\ \\hline \\text{P - Bubble tube} & \\text{i - Tacheometry} \\\\ \\text{Q - Plumb bob} & \\text{ii - Minor movements} \\\\ \\text{R - Tangent screw} & \\text{iii - Centering} \\\\ \\text{S - Stadia cross-wire} & \\text{iv - Levelling} \\\\ \\hline \\end{array}$$",
+          "options": {
+            "A": "P-ii, Q-iii, R-iv, S-i",
+            "B": "P-iv, Q-iii, R-ii, S-i",
+            "C": "P-i, Q-iii, R-ii, S-iv",
+            "D": "P-iii, Q-iv, R-i, S-ii"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geomatics Engineering",
+          "topic": "Survey Instruments"
+        },
+        {
+          "number": 32,
+          "type": "SINGLE_CORRECT",
+          "text": "To finalize the direction of a survey, four surveyors set up a theodolite at a station P and performed all the temporary adjustments. From the station P, each of the surveyors observed the bearing to a tower located at station Q with the same instrument without shifting it. The bearings observed by the surveyors are $30^\\circ\\ 30'\\ 00''$, $30^\\circ\\ 29'\\ 40''$, $30^\\circ\\ 30'\\ 20''$ and $30^\\circ\\ 31'\\ 20''$. Assuming that each measurement is taken with equal precision, the most probable value of the bearing is",
+          "options": {
+            "A": "$30^\\circ\\ 29'\\ 40''$",
+            "B": "$30^\\circ\\ 30'\\ 20''$",
+            "C": "$30^\\circ\\ 30'\\ 00''$",
+            "D": "$30^\\circ\\ 31'\\ 20''$"
+          },
+          "answer": "B",
+          "marks": 1,
+          "negativeMarks": 0.33,
+          "subject": "Geomatics Engineering",
+          "topic": "Most Probable Value"
+        },
+        {
+          "number": 33,
+          "type": "NUMERIC",
+          "text": "The steel angle section shown in the figure has elastic section modulus of 150.92 $\\text{cm}^3$ about the horizontal X − X axis, which passes through the centroid of the section.\n\n(Figure NOT to scale)\n\nThe shape factor of the section is ______ (rounded off to 2 decimal places).",
+          "image": "q33.png",
+          "answer": "1.75,1.85",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Plastic Analysis"
+        },
+        {
+          "number": 34,
+          "type": "NUMERIC",
+          "text": "A reinforced concrete pile of 10 m length and 0.7 m diameter is embedded in a saturated pure clay with unit cohesion of 50 kPa. If the adhesion factor is 0.5, the net ultimate uplift pullout capacity (in kN) of the pile is ______ (rounded off to the nearest integer).",
+          "answer": "545,555",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Pile Foundations"
+        },
+        {
+          "number": 35,
+          "type": "NUMERIC",
+          "text": "A 2 m wide rectangular channel is carrying a discharge of 30 $\\text{m}^3\\text{/s}$ at a bed slope of 1 in 300. Assuming the energy correction factor as 1.1 and acceleration due to gravity as 10 $\\text{m/s}^2$, the critical depth of flow (in meters) is ______ (rounded off to 2 decimal places).",
+          "answer": "2.88,2.94",
+          "marks": 1,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Critical Flow"
+        },
+        {
+          "number": 36,
+          "type": "SINGLE_CORRECT",
+          "text": "In a sample of 100 heart patients, each patient has 80% chance of having a heart attack without medicine X. It is clinically known that medicine X reduces the probability of having a heart attack by 50%. Medicine X is taken by 50 of these 100 patients. The probability that a randomly selected patient, out of the 100 patients, takes medicine X and has a heart attack is",
+          "options": {
+            "A": "40%",
+            "B": "60%",
+            "C": "20%",
+            "D": "30%"
+          },
+          "answer": "C",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Engineering Mathematics",
+          "topic": "Probability"
+        },
+        {
+          "number": 37,
+          "type": "SINGLE_CORRECT",
+          "text": "A linearly elastic beam of length $2l$ with flexural rigidity $EI$ has negligible mass. A massless spring with a spring constant $k$ and a rigid block of mass $m$ are attached to the beam as shown in the figure.\n\nThe natural frequency of this system is",
+          "image": "q37.png",
+          "options": {
+            "A": "$\\sqrt{\\frac{kl^3 + 6EI}{ml^3}}$",
+            "B": "$\\sqrt{\\frac{kl^3 + 48EI}{ml^3}}$",
+            "C": "$\\sqrt{\\frac{6EIk}{(kl^3 + 6EI)m}}$",
+            "D": "$\\sqrt{\\frac{48EIk}{(kl^3 + 48EI)m}}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Structural Dynamics"
+        },
+        {
+          "number": 38,
+          "type": "SINGLE_CORRECT",
+          "text": "A critical activity in a project is estimated to take 15 days to complete at a cost of Rs. 30,000. The activity can be expedited to complete in 12 days by spending a total amount of Rs. 54,000. Consider the statements P and Q.\n\nP: It is economically advisable to complete the activity early by crashing, if the indirect cost of the project is Rs. 8,500 per day.\n\nQ: It is economically advisable to complete the activity early by crashing, if the indirect cost of the project is Rs. 10,000 per day.\n\nWhich one of the following options is CORRECT?",
+          "options": {
+            "A": "Both P and Q are TRUE",
+            "B": "P is TRUE and Q is FALSE",
+            "C": "Both P and Q are FALSE",
+            "D": "P is FALSE and Q is TRUE"
+          },
+          "answer": null,
+          "cancelled": true,
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Construction Materials and Management",
+          "topic": "Project Crashing",
+          "note": "The official key gives marks to all (MTA)."
+        },
+        {
+          "number": 39,
+          "type": "SINGLE_CORRECT",
+          "text": "A homogeneous, prismatic, linearly elastic steel bar fixed at both the ends has a slenderness ratio ($l/r$) of 105, where $l$ is the bar length and $r$ is the radius of gyration. The coefficient of thermal expansion of steel is $12 \\times 10^{-6}\\ /^\\circ\\text{C}$. Consider the effective length of the steel bar as $0.5l$ and neglect the self-weight of the bar.\n\nThe differential increase in temperature (rounded off to the nearest integer) at which the bar buckles is",
+          "options": {
+            "A": "$298\\ ^\\circ\\text{C}$",
+            "B": "$85\\ ^\\circ\\text{C}$",
+            "C": "$400\\ ^\\circ\\text{C}$",
+            "D": "$250\\ ^\\circ\\text{C}$"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Structural Engineering",
+          "topic": "Thermal Buckling"
+        },
+        {
+          "number": 40,
+          "type": "SINGLE_CORRECT",
+          "text": "Consider the statements P and Q related to the analysis/design of retaining walls.\n\nP: When a rough retaining wall moves toward the backfill, the wall friction force/resistance mobilizes in upward direction along the wall.\n\nQ: Most of the earth pressure theories calculate the earth pressure due to surcharge by neglecting the actual distribution of stresses due to surcharge.\n\nWhich one of the following options is CORRECT?",
+          "options": {
+            "A": "Both P and Q are TRUE",
+            "B": "P is TRUE and Q is FALSE",
+            "C": "Both P and Q are FALSE",
+            "D": "P is FALSE and Q is TRUE"
+          },
+          "answer": "D",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Geotechnical Engineering",
+          "topic": "Earth Pressure"
+        },
+        {
+          "number": 41,
+          "type": "SINGLE_CORRECT",
+          "text": "A round-bottom triangular lined canal is to be laid at a slope of 1 in 1500, to carry a discharge of 25 $\\text{m}^3\\text{/s}$. The side slopes of the canal cross-section are to be kept at 1.25H : 1V. If Manning’s roughness coefficient is 0.013, the flow depth (in meters) will be in the range of",
+          "options": {
+            "A": "2.39 to 2.42",
+            "B": "1.94 to 1.97",
+            "C": "2.24 to 2.27",
+            "D": "2.61 to 2.64"
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Water Resources Engineering",
+          "topic": "Canal Design"
+        },
+        {
+          "number": 42,
+          "type": "SINGLE_CORRECT",
+          "text": "A hypothetical multimedia filter, consisting of anthracite particles (specific gravity: 1.50), silica sand (specific gravity: 2.60), and ilmenite sand (specific gravity: 4.20), is to be designed for treating water/wastewater. After backwashing, the particles should settle forming three layers: coarse anthracite particles at the top of the bed, silica sand in the middle, and small ilmenite sand particles at the bottom of the bed.\n\nAssume\n\n(i) Slow discrete settling (Stoke’s law is applicable)\n(ii) All particles are spherical\n(iii) Diameter of silica sand particles is 0.20 mm\n\nThe CORRECT option fulfilling the diameter requirements for this filter media is",
+          "options": {
+            "A": "diameter of anthracite particles is slightly less than 0.35 mm and diameter of ilmenite particles is slightly greater than 0.141 mm.",
+            "B": "diameter of anthracite particles is slightly greater than 0.35 mm and diameter of ilmenite particles is slightly less than 0.141 mm.",
+            "C": "diameter of anthracite particles is slightly less than 0.64 mm and diameter of ilmenite particles is slightly less than 0.10 mm.",
+            "D": "diameter of anthracite particles is slightly greater than 0.64 mm and diameter of ilmenite particles is slightly less than 0.10 mm."
+          },
+          "answer": "A",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Environmental Engineering",
+          "topic": "Filtration",
+          "note": "Printed so: \"Stoke’s law\" (the usual name is Stokes’ law)."
+        },
+        {
+          "number": 43,
+          "type": "SINGLE_CORRECT",
+          "text": "The consolidated data of a spot speed study for a certain stretch of a highway is given in the table.\n\n$$\\begin{array}{|c|c|}\\hline \\text{Speed range (kmph)} & \\text{Number of observations} \\\\ \\hline \\text{0 - 10} & 7 \\\\ \\hline \\text{10 - 20} & 31 \\\\ \\hline \\text{20 - 30} & 76 \\\\ \\hline \\text{30 - 40} & 129 \\\\ \\hline \\text{40 - 50} & 104 \\\\ \\hline \\text{50 - 60} & 78 \\\\ \\hline \\text{60 - 70} & 29 \\\\ \\hline \\text{70 - 80} & 24 \\\\ \\hline \\text{80 - 90} & 13 \\\\ \\hline \\text{90 - 100} & 9 \\\\ \\hline \\end{array}$$\n\nThe “upper speed limit” (in kmph) for the traffic sign is",
+          "options": {
+            "A": "50",
+            "B": "55",
+            "C": "65",
+            "D": "70"
+          },
+          "answer": "B",
+          "marks": 2,
+          "negativeMarks": 0.67,
+          "subject": "Transportation Engineering",
+          "topic": "Spot Speed Study"
+        },
+        {
+          "number": 44,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Three vectors $\\vec{\\text{p}}$, $\\vec{\\text{q}}$, and $\\vec{\\text{r}}$ are given as\n\n$$\\vec{\\text{p}} = \\hat{i} + \\hat{j} + \\hat{k}$$\n\n$$\\vec{\\text{q}} = \\hat{i} + 2\\hat{j} + 3\\hat{k}$$\n\n$$\\vec{\\text{r}} = 2\\hat{i} + 3\\hat{j} + 4\\hat{k}$$\n\nWhich of the following is/are CORRECT?",
+          "options": {
+            "A": "$\\vec{\\text{p}} \\times (\\vec{\\text{q}} \\times \\vec{\\text{r}}) + \\vec{\\text{q}} \\times (\\vec{\\text{r}} \\times \\vec{\\text{p}}) + \\vec{\\text{r}} \\times (\\vec{\\text{p}} \\times \\vec{\\text{q}}) = \\vec{0}$",
+            "B": "$\\vec{\\text{p}} \\times (\\vec{\\text{q}} \\times \\vec{\\text{r}}) = (\\vec{\\text{p}} \\bullet \\vec{\\text{r}})\\,\\vec{\\text{q}} - (\\vec{\\text{p}} \\bullet \\vec{\\text{q}})\\,\\vec{\\text{r}}$",
+            "C": "$\\vec{\\text{p}} \\times (\\vec{\\text{q}} \\times \\vec{\\text{r}}) = (\\vec{\\text{p}} \\times \\vec{\\text{q}}) \\times \\vec{\\text{r}}$",
+            "D": "$\\vec{\\text{r}} \\bullet (\\vec{\\text{p}} \\times \\vec{\\text{q}}) = (\\vec{\\text{q}} \\times \\vec{\\text{p}}) \\bullet \\vec{\\text{r}}$"
+          },
+          "answer": "A,B,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Vector Algebra"
+        },
+        {
+          "number": 45,
+          "type": "MULTIPLE_CORRECT",
+          "text": "Consider the statements P, Q, and R.\n\nP: Compacted fine-grained soils with flocculated structure have isotropic permeability.\n\nQ: Phreatic surface/line is the line along which the pore water pressure is always maximum.\n\nR: The piping phenomenon occurring below the dam foundation is typically known as blowout piping.\n\nWhich of the following option(s) is/are CORRECT?",
+          "options": {
+            "A": "Both P and R are TRUE",
+            "B": "P is FALSE and Q is TRUE",
+            "C": "P is TRUE and R is FALSE",
+            "D": "Both Q and R are FALSE"
+          },
+          "answer": "C,D",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Seepage and Permeability"
+        },
+        {
+          "number": 46,
+          "type": "MULTIPLE_CORRECT",
+          "text": "In the context of pavement material characterization, the CORRECT statement(s) is/are",
+          "options": {
+            "A": "The load penetration curve of CBR test may need origin correction due to the non-vertical penetrating plunger of the loading machine.",
+            "B": "The toughness and hardness of road aggregates are determined by Los Angeles abrasion test and aggregate impact test, respectively.",
+            "C": "Grading of normal (unmodified) bitumen binders is done based on viscosity test results.",
+            "D": "In compacted bituminous mix, Voids in the Mineral Aggregate (VMA) is equal to the sum of total volume of air voids ($V_v$) and total volume of bitumen ($V_b$)."
+          },
+          "answer": "A,C,D",
+          "alsoAccepted": [
+            "A,C"
+          ],
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Pavement Materials",
+          "note": "The official key accepts \"A;C;D OR A;C\"."
+        },
+        {
+          "number": 47,
+          "type": "NUMERIC",
+          "text": "The expression for computing the effective interest rate ($i_{eff}$) using continuous compounding for a nominal interest rate of 5% is\n\n$$i_{eff} = \\lim_{m \\to \\infty} \\left(1 + \\frac{0.05}{m}\\right)^m - 1$$\n\nThe effective interest rate (in percentage) is ______ (rounded off to 2 decimal places).",
+          "answer": "5.11,5.15",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Construction Materials and Management",
+          "topic": "Engineering Economics"
+        },
+        {
+          "number": 48,
+          "type": "NUMERIC",
+          "text": "Consider two matrices $\\mathbf{A} = \\begin{bmatrix} 2 & 1 & 4 \\\\ 1 & 0 & 3 \\end{bmatrix}$ and $\\mathbf{B} = \\begin{bmatrix} -1 & 0 \\\\ 2 & 3 \\\\ 1 & 4 \\end{bmatrix}$.\n\nThe determinant of the matrix $\\mathbf{A}\\mathbf{B}$ is ______ (in integer).",
+          "answer": "10",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Engineering Mathematics",
+          "topic": "Determinants"
+        },
+        {
+          "number": 49,
+          "type": "NUMERIC",
+          "text": "For the 6 m long horizontal cantilever beam PQR shown in the figure, Q is the mid-point. Segment PQ of the beam has flexural rigidity $\\text{EI} = 2 \\times 10^5\\ \\text{kN.m}^2$ whereas the segment QR has infinite flexural rigidity. Segment QR is subjected to uniformly distributed, vertically downward load of 5 kN/m.\n\n(Figure NOT to scale)\n\nThe magnitude of the vertical displacement (in mm) at point Q is ______ (rounded off to 3 decimal places).",
+          "image": "q49.png",
+          "answer": "1.176,1.186",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Deflection of Beams"
+        },
+        {
+          "number": 50,
+          "type": "NUMERIC",
+          "text": "The horizontal beam PQRS shown in the figure has a fixed support at point P, an internal hinge at point Q, and a pin support at point R. A concentrated vertically downward load ($V$) of 10 kN can act at any point over the entire length of the beam.\n\n(Figure NOT to scale)\n\nThe maximum magnitude of the moment reaction (in kN.m) that can act at the support P due to $V$ is ______ (in integer).",
+          "image": "q50.png",
+          "answer": "150",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Influence Lines"
+        },
+        {
+          "number": 51,
+          "type": "NUMERIC",
+          "text": "A concrete column section of size 300 mm × 500 mm as shown in the figure is subjected to both axial compression and bending along the major axis. The depth of the neutral axis ($x_u$) is 1.1 times the depth of the column, as shown.\n\n(Figure NOT to scale)\n\nThe maximum compressive strain ($\\varepsilon_c$) at highly compressive extreme fiber in concrete, where there is no tension in the section, is ______ $\\times 10^{-3}$ (rounded off to 2 decimal places).",
+          "image": "q51.png",
+          "answer": "3.20,3.40",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Structural Engineering",
+          "topic": "Reinforced Concrete Columns"
+        },
+        {
+          "number": 52,
+          "type": "NUMERIC",
+          "text": "The table shows the activities and their durations and dependencies in a project.\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{Activity} & \\text{Duration (Days)} & \\text{Depends on} \\\\ \\hline \\text{A} & 8 & \\text{-} \\\\ \\hline \\text{B} & 4 & \\text{A} \\\\ \\hline \\text{C} & 4 & \\text{B} \\\\ \\hline \\text{D} & 4 & \\text{C, L} \\\\ \\hline \\text{F} & 4 & \\text{A} \\\\ \\hline \\text{G} & 4 & \\text{F} \\\\ \\hline \\text{H} & 6 & \\text{G, L} \\\\ \\hline \\text{K} & 10 & \\text{A} \\\\ \\hline \\text{L} & 6 & \\text{F, K} \\\\ \\hline \\end{array}$$\n\nThe total duration (in days) of the project is ______ (in integer).",
+          "answer": "30",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Construction Materials and Management",
+          "topic": "Critical Path Method"
+        },
+        {
+          "number": 53,
+          "type": "NUMERIC",
+          "text": "A homogeneous earth dam has a maximum water head difference of 15 m between the upstream and downstream sides. A flownet was drawn with the number of potential drops as 10 and the average length of the element as 3 m. Specific gravity of the soil is 2.65. For a factor of safety of 2.0 against piping failure, void ratio of the soil is ______ (rounded off to 2 decimal places).",
+          "answer": "0.63,0.67",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Seepage and Piping"
+        },
+        {
+          "number": 54,
+          "type": "NUMERIC",
+          "text": "The in-situ percentage of voids of a sand deposit is 50%. The maximum and minimum densities of sand determined from the laboratory tests are 1.8 $\\text{g/cm}^3$ and 1.3 $\\text{g/cm}^3$, respectively. Assume the specific gravity of sand as 2.7.\n\nThe relative density index of the in-situ sand is ______ (rounded off to 2 decimal places).",
+          "answer": "0.12,0.14",
+          "alsoAccepted": [
+            "12,14"
+          ],
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Relative Density",
+          "note": "The official key accepts \"0.12 to 0.14 OR 12 to 14\"."
+        },
+        {
+          "number": 55,
+          "type": "NUMERIC",
+          "text": "A drained triaxial test was conducted on a saturated sand specimen using a stress-path triaxial testing system. The specimen failed when the axial stress reached a value of 100 $\\text{kN/m}^2$ from an initial confining pressure of 300 $\\text{kN/m}^2$.\n\nThe angle of shearing plane (in degrees) with respect to horizontal is ______ (rounded off to the nearest integer).",
+          "answer": "30",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geotechnical Engineering",
+          "topic": "Triaxial Test"
+        },
+        {
+          "number": 56,
+          "type": "NUMERIC",
+          "text": "A storm with a recorded precipitation of 11.0 cm, as shown in the table, produced a direct run-off of 6.0 cm.\n\n$$\\begin{array}{|c|c|}\\hline \\text{Time from} & \\text{Recorded cumulative} \\\\ \\text{start (hours)} & \\text{precipitation (cm)} \\\\ \\hline 1 & 0.5 \\\\ \\hline 2 & 1.5 \\\\ \\hline 3 & 3.1 \\\\ \\hline 4 & 5.5 \\\\ \\hline 5 & 7.3 \\\\ \\hline 6 & 8.9 \\\\ \\hline 7 & 10.2 \\\\ \\hline 8 & 11.0 \\\\ \\hline \\end{array}$$\n\nThe ∅-index of this storm is ______ cm/hr (rounded off to 2 decimal places).",
+          "answer": "0.64,0.65",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Infiltration Index",
+          "note": "In print the table has two rows (time above, precipitation below); it is typed as two columns here so that it fits a phone."
+        },
+        {
+          "number": 57,
+          "type": "NUMERIC",
+          "text": "A 500 m long water distribution pipeline P with diameter 1.0 m, is used to convey 0.1 $\\text{m}^3\\text{/s}$ of flow. A new pipeline Q, with the same length and flow rate, is to replace P. The friction factors for P and Q are 0.04 and 0.01, respectively. The diameter of the pipeline Q (in meters) is ______ (rounded off to 2 decimal places).",
+          "answer": "0.70,0.80",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Pipe Flow"
+        },
+        {
+          "number": 58,
+          "type": "NUMERIC",
+          "text": "A 2 m × 1.5 m tank of 6 m height is provided with a 100 mm diameter orifice at the center of its base. The orifice is plugged and the tank is filled up to 5 m height. Consider the average value of discharge coefficient as 0.6 and acceleration due to gravity ($g$) as 10 $\\text{m/s}^2$. After unplugging the orifice, the time (in seconds) taken for the water level to drop from 5 m to 3.5 m under free discharge condition is ______ (rounded off to 2 decimal places).",
+          "answer": "102.00,106.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Flow Through Orifices"
+        },
+        {
+          "number": 59,
+          "type": "NUMERIC",
+          "text": "A rectangular channel is 4.0 m wide and carries a discharge of 2.0 $\\text{m}^3\\text{/s}$ with a depth of 0.4 m. The channel transitions to a maximum width contraction at a downstream location, without influencing the upstream flow conditions. The width (in meters) at the maximum contraction is ______ (rounded off to 2 decimal places).",
+          "answer": "3.30,3.70",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Water Resources Engineering",
+          "topic": "Specific Energy"
+        },
+        {
+          "number": 60,
+          "type": "NUMERIC",
+          "text": "A circular settling tank is to be designed for primary treatment of sewage at a flow rate of 10 million liters/day. Assume a detention period of 2.0 hours and surface loading rate of 40000 $\\text{liters/m}^2\\text{/day}$. The height (in meters) of the water column in the tank is ______ (rounded off to 2 decimal places).",
+          "answer": "3.00,3.40",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Sedimentation"
+        },
+        {
+          "number": 61,
+          "type": "NUMERIC",
+          "text": "An organic waste is represented as $\\text{C}_{240}\\text{O}_{200}\\text{H}_{180}\\text{N}_5\\text{S}$.\n\n(Atomic weights: S-32, H-1, C-12, O-16, N-14).\n\nAssume complete conversion of S to $\\text{SO}_2$ while burning.\n\n$\\text{SO}_2$ generated (in grams) per kg of this waste is ______ (rounded off to 1 decimal place).",
+          "answer": "9.9,10.2",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Environmental Engineering",
+          "topic": "Solid Waste Management"
+        },
+        {
+          "number": 62,
+          "type": "NUMERIC",
+          "text": "A horizontal curve of radius 1080 m (with transition curves on either side) in a Broad Gauge railway track is designed and constructed for an equilibrium speed of 70 kmph. However, a few years after construction, the Railway Authorities decided to run express trains on this track. The maximum allowable cant deficiency is 10 cm.\n\nThe maximum restricted speed (in kmph) of the express trains running on this track is ______ (rounded off to the nearest integer).",
+          "answer": "112,116",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Railway Cant"
+        },
+        {
+          "number": 63,
+          "type": "NUMERIC",
+          "text": "A vertical summit curve on a freight corridor is formed at the intersection of two gradients, +3.0% and –5.0%.\n\nAssume the following:\nOnly large-sized trucks are allowed on this corridor\nDesign speed = 80 kmph\nEye height of truck drivers above the road surface = 2.30 m\nHeight of object above the road surface for which trucks need to stop = 0.35 m\nTotal reaction time of the truck drivers = 2.0 s\nCoefficient of longitudinal friction of the road = 0.36\nStopping sight distance gets compensated on the gradient\n\nThe design length of the summit curve (in meters) to accommodate the stopping sight distance is ______ (rounded off to 2 decimal places).",
+          "answer": "117.00,120.00",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Transportation Engineering",
+          "topic": "Vertical Curves"
+        },
+        {
+          "number": 64,
+          "type": "NUMERIC",
+          "text": "A child walks on a level surface from point P to point Q at a bearing of $30^\\circ$, from point Q to point R at a bearing of $90^\\circ$ and then directly returns to the starting point P at a bearing of $240^\\circ$. The straight-line paths PQ and QR are 4 m each. Assuming that all bearings are measured from the magnetic north in degrees, the straight-line path length RP (in meters) is ______ (rounded off to the nearest integer).",
+          "answer": "6,8",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geomatics Engineering",
+          "topic": "Traversing"
+        },
+        {
+          "number": 65,
+          "type": "NUMERIC",
+          "text": "Differential levelling is carried out from point P (BM: +200.000 m) to point R. The readings taken are given in the table.\n\n$$\\begin{array}{|c|c|c|c|}\\hline & \\text{Staff readings (m)} & & \\\\ \\text{Points} & \\text{Back Sight} & \\text{Fore Sight} & \\text{Remarks} \\\\ \\hline \\text{P} & (-)2.050 & & \\text{BM: +200.000 m} \\\\ \\hline \\text{Q} & 1.050 & 0.950 & \\text{Q is a change point} \\\\ \\hline \\text{R} & & (-)1.655 & \\\\ \\hline \\end{array}$$\n\nReduced Level (in meters) of the point R is ______ (rounded off to 3 decimal places).",
+          "answer": "199.704,199.706",
+          "marks": 2,
+          "negativeMarks": 0,
+          "subject": "Geomatics Engineering",
+          "topic": "Differential Levelling",
+          "note": "In the table the heading \"Staff readings (m)\" is printed once across the two columns Back Sight and Fore Sight; here it stands in the first of them."
+        }
+      ]
+    }
+  ]
+}
