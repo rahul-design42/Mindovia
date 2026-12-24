@@ -225,20 +225,9 @@ export const FeesService = {
     };
   },
 
-  async saveAccount(institutionId: string, userId: string, body: any) {
-    const { institution } = await memberWith(institutionId, userId, 'fees.account');
-    const upiId = text(body.upiId, 'the UPI ID', 100).toLowerCase();
-    const payee = text(body.payee, 'the name on the account', 60);
-    if (upiId && !/^[a-z0-9][a-z0-9._-]{1,79}@[a-z][a-z0-9]{1,19}$/.test(upiId)) throw new ApiError(400, 'That UPI ID does not look right. It looks like name@bank');
-    if (upiId && !payee) throw new ApiError(400, 'Give the name on the account');
-    const before = await accountOf(institutionId);
-    await FeeAccount.updateOne({ institutionId }, { $set: { upiId, payee } }, { upsert: true });
-    if (before.upiId !== upiId) {
-      // Money goes there, so a change is written down and everyone who looks after fees hears of it.
-      await AuditLog.create({ institutionId, userId, action: 'CHANGE_FEE_ACCOUNT', details: { from: before.upiId, to: upiId } });
-      await NotifyService.send(await feePeople(institutionId), { kind: 'class', title: upiId ? 'The UPI ID for fees was changed' : 'The UPI ID for fees was removed', body: [institution.name, upiId].filter(Boolean).join(' · '), screen: 'spaceSection', params: { id: String(institutionId), part: 'Fees' } }, userId);
-    }
-    return { upiId, payee };
+  async saveAccount(institutionId: string, userId: string, _body: any) {
+    await memberWith(institutionId, userId, 'fees.account');
+    throw new ApiError(403, 'Setting UPI for fees is disabled');
   },
 
   async classFees(classId: string, userId: string) {

@@ -13,6 +13,7 @@ import { hasKeyboardLibrary } from '../ui/keyboard';
 import { LiveProvider } from '../ui/live';
 import { Sketching } from '../ui/logo';
 import { usePush } from '../ui/push';
+import { UpdatePrompt } from '../ui/update';
 import { homeFor, R } from '../ui/routes';
 import { Frame } from '../ui/web/frame';
 import { useStarted, web } from '../ui/wide';
@@ -160,6 +161,7 @@ export default function RootLayout() {
             <StatusProvider>
               <LiveProvider>
                 <RootLayoutNav />
+                <UpdatePrompt />
               </LiveProvider>
             </StatusProvider>
           </AuthProvider>

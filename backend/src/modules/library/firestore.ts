@@ -9,7 +9,7 @@ import jwt from 'jsonwebtoken';
  */
 
 type Key = { project_id: string; client_email: string; private_key: string };
-export type Value = string | number | Buffer;
+export type Value = string | number | boolean | Buffer;
 
 const WAIT = 20_000;
 /** A Firestore standing in for the real one, in tests. */
@@ -93,14 +93,28 @@ export const getDoc = async (at: string): Promise<Record<string, Value> | null> 
   const doc = await call('GET', at);
   if (!doc) return null;
   return Object.fromEntries(Object.entries<any>(doc.fields ?? {}).map(([k, v]) => [
-    k, v.bytesValue !== undefined ? Buffer.from(v.bytesValue, 'base64') : v.integerValue !== undefined ? Number(v.integerValue) : (v.stringValue ?? '')
+    k,
+    v.bytesValue !== undefined
+      ? Buffer.from(v.bytesValue, 'base64')
+      : v.booleanValue !== undefined
+        ? !!v.booleanValue
+        : v.integerValue !== undefined
+          ? Number(v.integerValue)
+          : (v.stringValue ?? '')
   ]));
 };
 /** Writes a whole document, whether it is there already or not. */
 export const setDoc = (at: string, fields: Record<string, Value>) =>
   call('PATCH', at, {
     fields: Object.fromEntries(Object.entries(fields).map(([k, v]) => [
-      k, Buffer.isBuffer(v) ? { bytesValue: v.toString('base64') } : typeof v === 'number' ? { integerValue: String(v) } : { stringValue: v }
+      k,
+      Buffer.isBuffer(v)
+        ? { bytesValue: v.toString('base64') }
+        : typeof v === 'boolean'
+          ? { booleanValue: v }
+          : typeof v === 'number'
+            ? { integerValue: String(v) }
+            : { stringValue: v }
     ]))
   });
 export const deleteDoc = (at: string) => call('DELETE', at);

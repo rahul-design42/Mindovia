@@ -95,22 +95,6 @@ export function SettingsPanel({ id }: { id: string }) {
             <Note bad text={banner.error} />
           </Card>
           {can(data).holds('roles') ? <RolesRow id={data._id} /> : null}
-          {can(data).admin ? (
-            <Card lift={4} gap={10}>
-              <T size={17} w={800}>
-                Kind
-              </T>
-              <Tabs
-                key={data.institutionType}
-                items={kinds.map((k) => k[0])}
-                initial={Math.max(
-                  0,
-                  kinds.findIndex((k) => k[1] === data.institutionType),
-                )}
-                onChange={setKind}
-              />
-            </Card>
-          ) : null}
           {codes.map((x) => (
             <Card key={x.type} bg={x.bg} lift={5} gap={4}>
               <T size={14} lh={18} w={600}>
@@ -144,51 +128,24 @@ export function SettingsPanel({ id }: { id: string }) {
             </T>
             <Row gap={12} style={{ minHeight: 44 }}>
               <Col flex>
-                <T w={700}>Approve students before they join</T>
+                <T w={700}>Approve students</T>
               </Col>
               <Toggle
                 key={`approve-${data.settings?.studentJoining}`}
-                label="Approve students before they join"
+                label="Approve students"
                 initial={data.settings?.studentJoining !== 'Auto Approve'}
                 onChange={(on) => save({ studentJoining: on ? 'Require Approval' : 'Auto Approve' })}
               />
             </Row>
             <Row gap={12} style={{ minHeight: 44 }}>
               <Col flex>
-                <T w={700}>Anyone can find us and ask to join</T>
+                <T w={700}>Public</T>
               </Col>
               <Toggle
                 key={`public-${data.settings?.visibility}`}
-                label="Anyone can find us and ask to join"
+                label="Public"
                 initial={data.settings?.visibility !== 'Private'}
                 onChange={(on) => save({ visibility: on ? 'Public' : 'Private' })}
-              />
-            </Row>
-            <Row gap={12} style={{ minHeight: 44 }}>
-              <Col flex>
-                <T w={700}>Students see every class</T>
-              </Col>
-              <Toggle
-                key={`classes-${data.settings?.showClasses}`}
-                label="Students see every class"
-                initial={data.settings?.showClasses !== false}
-                onChange={(showClasses) => save({ showClasses })}
-              />
-            </Row>
-          </Card>
-          <Card lift={4} gap={6}>
-            <T size={17} w={800}>
-              Messages
-            </T>
-            <Row gap={12} style={{ minHeight: 44 }}>
-              <Col flex>
-                <T w={700}>Students under 18 can message adults of their classes</T>
-              </Col>
-              <Toggle
-                key={`child-${data.settings?.childChat}`}
-                label="Students under 18 can message adults of their classes"
-                initial={data.settings?.childChat !== false}
-                onChange={(childChat) => save({ childChat })}
               />
             </Row>
           </Card>

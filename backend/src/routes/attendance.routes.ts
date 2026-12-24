@@ -19,15 +19,21 @@ router.put('/space/:id/rules', send((req) => A.saveRules(id(req), req.user.id, r
 router.get('/space/:id/record', send((req) => A.record(id(req), req.user.id, String(req.query.student || req.user.id), req.query.month), 'Attendance'));
 router.get('/class/:id', send((req) => A.sheet(id(req), req.user.id, req.query.day, req.query.subject), 'Attendance'));
 router.put('/class/:id', send((req) => A.save(id(req), req.user.id, req.body ?? {}), 'Attendance saved'));
+router.put('/class/:id/min', send((req) => A.saveMin(id(req), req.user.id, req.body ?? {}), 'Saved'));
 router.get('/class/:id/report', send(async (req) => {
-  const { sheets: _sheets, ...report } = await A.report(id(req), req.user.id, req.query.month, req.query.from, req.query.to);
+  const { sheets: _sheets, ...report } = await A.report(id(req), req.user.id, req.query.month, req.query.from, req.query.to, req.query.subject);
   return report;
 }, 'Report'));
 router.post('/class/:id/download', send(async (req) => {
-  await A.report(id(req), req.user.id, req.body?.month, req.body?.from, req.body?.to);
+  await A.report(id(req), req.user.id, req.body?.month, req.body?.from, req.body?.to, req.body?.subjectId);
   return downloadLink({
     what: 'attendance', id: id(req), userId: req.user.id,
-    more: { month: String(req.body?.month ?? ''), from: String(req.body?.from ?? ''), to: String(req.body?.to ?? '') }
+    more: {
+      month: String(req.body?.month ?? ''),
+      from: String(req.body?.from ?? ''),
+      to: String(req.body?.to ?? ''),
+      subjectId: String(req.body?.subjectId ?? '')
+    }
   });
 }, 'Link made'));
 

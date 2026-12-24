@@ -68,6 +68,8 @@ export default function ShareResourceScreen() {
   const [file, setFile] = useState<PickedFile | null>(null);
   const { busy, error: problem, run } = useAction();
   const classId = picked || (classes.some((k) => k._id === wanted) ? wanted! : (classes[0]?._id ?? ''));
+  const lockedSubject = !!wanted && !!wantedSubject;
+  const lockedClassName = classes.find((k) => k._id === classId)?.name ?? '';
   const lecture = kind === 1;
   const ready = !!title.trim() && !!classId && (lecture ? !!url.trim() : !!(text.trim() || url.trim() || file));
   const save = () =>
@@ -78,7 +80,10 @@ export default function ShareResourceScreen() {
     });
   return (
     <Screen>
-      <Header title="Add to the library" />
+      <Header
+        title={lecture ? 'Add lecture' : 'Add resource'}
+        subtitle={lockedSubject ? [wantedSubject, lockedClassName].filter(Boolean).join(' · ') : undefined}
+      />
       <Body>
         {!data ? (
           <Waiting error={id ? error : 'Open the library of an institution.'} retry={reload} />
@@ -86,17 +91,19 @@ export default function ShareResourceScreen() {
           <Waiting error="You do not teach a class here." retry={reload} />
         ) : (
           <>
-            <Tabs key={kind} items={['Note', 'Lecture']} initial={kind} onChange={setKind} />
-            <ClassAndSubject
-              classes={classes}
-              classId={classId}
-              subject={subject}
-              onClass={(next) => {
-                setPicked(next);
-                setSubject('');
-              }}
-              onSubject={setSubject}
-            />
+            {!wantedKind ? <Tabs key={kind} items={['Note', 'Lecture']} initial={kind} onChange={setKind} /> : null}
+            {!lockedSubject ? (
+              <ClassAndSubject
+                classes={classes}
+                classId={classId}
+                subject={subject}
+                onClass={(next) => {
+                  setPicked(next);
+                  setSubject('');
+                }}
+                onSubject={setSubject}
+              />
+            ) : null}
             <Field label="Lecture / chapter (optional)" placeholder="e.g. Lecture 1" value={lectureGroup} onChangeText={setLectureGroup} maxLength={80} />
             <Field label="Title" value={title} onChangeText={setTitle} maxLength={150} />
             {lecture ? (

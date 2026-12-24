@@ -2,7 +2,7 @@ import crypto from 'crypto';
 import EmailCode, { CodePurpose } from '../models/EmailCode';
 import ApiError from '../utils/ApiError';
 import { config } from '../config/env';
-import { sendMail } from '../utils/mailer';
+import { renderEmail, sendMail } from '../utils/mailer';
 
 export const CODE_MINUTES = 10;
 const MAX_ATTEMPTS = 5;
@@ -45,10 +45,22 @@ export const sendCode = async (userId: string, purpose: CodePurpose, email: stri
     { upsert: true }
   );
   try {
+    const isReset = purpose === 'reset';
     await sendMail(
       email,
       `${code} ${SUBJECT[purpose]}`,
-      `Your Mindoviaa code is ${code}\n\nIt works for ${CODE_MINUTES} minutes. If you did not ask for it, you can ignore this email. Never share this code with anyone.`
+      `Your Mindoviaa code is ${code}\n\nIt works for ${CODE_MINUTES} minutes. If you did not ask for it, you can ignore this email. Never share this code with anyone.`,
+      renderEmail({
+        eyebrow: isReset ? 'Password Reset' : 'Verify Email',
+        eyebrowBg: isReset ? '#FF9B85' : '#A6D1FF',
+        heading: isReset ? 'Reset your password' : 'Confirm your email',
+        intro: isReset
+          ? `Use the 6-digit code below to reset your Mindoviaa password. It stays valid for ${CODE_MINUTES} minutes.`
+          : `Welcome to Mindoviaa! Enter the 6-digit code below to verify your email address. It stays valid for ${CODE_MINUTES} minutes.`,
+        code,
+        codeBg: isReset ? '#FFF1EE' : '#FFF8D6',
+        note: 'Never share this code with anyone. If you did not request it, you can safely ignore this email.'
+      })
     );
   } catch (error) {
     // The person never got this code, so let them try again straight away.

@@ -1,15 +1,15 @@
 import { useLocalSearchParams } from 'expo-router';
 import { useRef, useState } from 'react';
-import { Animated, PanResponder, Pressable, ScrollView, View } from 'react-native';
+import { Animated, PanResponder, ScrollView, View } from 'react-native';
 
 import api from '@/services/api';
 import { Note, TINTS, useAction, useLoad, Waiting } from '@/ui/data';
 import { plural, when } from '@/ui/exams';
-import { back, Body, Button, Card, Footer, go, Header, IconButton, Link, Press, Row, Screen, T } from '@/ui/kit';
+import { back, Body, Button, Card, Footer, go, Header, IconButton, Link, Press, Row, Screen, T, Tag } from '@/ui/kit';
 import { Avatar } from '@/ui/pictures';
 import { type Mark, MARK } from '@/ui/space/attendance';
 import { Quiet } from '@/ui/space/shared';
-import { c, shadow } from '@/ui/theme';
+import { c } from '@/ui/theme';
 import { Grid } from '@/ui/wide';
 import { DayDialog, dayName } from '@/ui/when';
 
@@ -22,14 +22,13 @@ type Sheet = {
   subjectId: string;
   subject: string;
   canSave: boolean;
+  canPickDay?: boolean;
   rev: number;
   takenAt: string | null;
   takenBy: string;
   students: { _id: string; displayName: string; avatar?: string; mark: Mark | null; left: boolean }[];
   changes: { by: string; at: string; student: string; from: Mark | ''; to: Mark }[];
 };
-const MARKS: Mark[] = ['P', 'A', 'L', 'E'];
-const SHORT: Record<Mark, string> = { P: 'P', A: 'A', L: 'Late', E: 'Leave' };
 
 /** Takes or shows the attendance of a class on one day. Params: id (class), subject, day. */
 export default function AttendanceSheetScreen() {
@@ -42,12 +41,12 @@ export default function AttendanceSheetScreen() {
     <Screen size="page">
       <Header
         title={data?.class.name ?? 'Attendance'}
-        subtitle={data ? dayName(data.day) : undefined}
+        subtitle={data ? [p.subject && data.subject ? data.subject : '', dayName(data.day)].filter(Boolean).join(' · ') : undefined}
         right={
           data ? (
             <Row gap={8}>
-              <IconButton icon="chart" label="Report" onPress={() => go('attendanceReport', { id: p.id! })} />
-              <IconButton icon="calendar" label="Another day" onPress={() => setPicking(true)} />
+              {data.canPickDay !== false ? <IconButton icon="chart" label="Report" onPress={() => go('attendanceReport', { id: p.id! })} /> : null}
+              {data.canPickDay !== false ? <IconButton icon="calendar" label="Another day" onPress={() => setPicking(true)} /> : null}
             </Row>
           ) : undefined
         }
@@ -56,6 +55,7 @@ export default function AttendanceSheetScreen() {
         <Marking
           key={`${data.day}/${data.subjectId}/${data.rev}`}
           data={data}
+          lockedSubject={!!p.subject}
           onSubject={setSubject}
           reload={reload}
         />
@@ -79,26 +79,30 @@ export default function AttendanceSheetScreen() {
   );
 }
 
-function Marking({ data, onSubject, reload }: { data: Sheet; onSubject: (id: string) => void; reload: () => Promise<void> }) {
-  const [marks, setMarks] = useState<Record<string, Mark>>(() => Object.fromEntries(data.students.map((s) => [s._id, s.mark ?? 'P'])));
+function Marking({ data, lockedSubject, onSubject, reload }: { data: Sheet; lockedSubject?: boolean; onSubject: (id: string) => void; reload: () => Promise<void> }) {
+  const [marks, setMarks] = useState<Record<string, Mark | null>>(() =>
+    Object.fromEntries(data.students.map((s) => [s._id, s.mark])),
+  );
   const [showChanges, setShowChanges] = useState(false);
   const { busy, error, run } = useAction();
-  const count = (m: Mark) => data.students.filter((s) => marks[s._id] === m).length;
-  const changed = !data.rev || data.students.some((s) => marks[s._id] !== (s.mark ?? ''));
+  const count = (m: Mark | null) => data.students.filter((s) => (marks[s._id] ?? null) === m).length;
+  const markedCount = data.students.filter((s) => marks[s._id] !== null && marks[s._id] !== undefined).length;
+  const changed = data.students.some((s) => (marks[s._id] ?? null) !== (s.mark ?? null));
   const save = () =>
     run(async () => {
       await api.put(`/attendance/class/${data.class._id}`, {
         day: data.day,
         subjectId: data.subjectId,
         rev: data.rev,
-        marks: Object.fromEntries(Object.entries(marks).filter(([, m]) => m !== 'P')),
+        explicit: true,
+        marks: Object.fromEntries(Object.entries(marks).filter(([, m]) => m !== null)),
       });
       back();
     });
   return (
     <>
       <Body gap={10}>
-        {data.slots.length > 1 ? (
+        {!lockedSubject && data.slots.length > 1 ? (
           <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8, paddingBottom: 4, paddingRight: 4 }}>
             {data.slots.map((s) => {
               const on = s.subjectId === data.subjectId;
@@ -119,54 +123,50 @@ function Marking({ data, onSubject, reload }: { data: Sheet; onSubject: (id: str
         ) : null}
         {data.holiday ? <Note icon="calendar" text={`Holiday: ${data.holiday}`} /> : null}
         {data.rev ? <Quiet text={`Taken by ${data.takenBy} · ${when(data.takenAt!)}`} /> : null}
-        {!data.rev && !data.canSave && !data.holiday ? <Quiet text="Not taken." /> : null}
-        {!data.students.length ? <Quiet text="No students in this class yet." /> : null}
+        {!data.rev && !data.holiday ? <Quiet text="Not taken." /> : null}
+        {!data.students.length ? <Quiet text={data.subjectId ? 'No students in this subject yet.' : 'No students in this class yet.'} /> : null}
         {data.canSave && data.students.length ? (
           <T size={13} lh={18} w={600} color={c.soft}>
-            Swipe right to mark Present, left to mark Absent — or tap below.
+            Swipe left for Present, right for Absent.
           </T>
         ) : null}
         {data.rev || data.canSave ? (
           <Grid rows min={440} gap={10}>
-            {data.students.map((s, i) => (
-              <SwipeRow
-                key={s._id}
-                enabled={data.canSave}
-                onPresent={() => setMarks((prev) => ({ ...prev, [s._id]: 'P' }))}
-                onAbsent={() => setMarks((prev) => ({ ...prev, [s._id]: 'A' }))}
-              >
-                <Row gap={10} style={{ minHeight: 54, paddingHorizontal: 8, paddingVertical: 6, backgroundColor: c.cream, borderRadius: 14 }}>
-                  <Avatar uri={s.avatar} name={s.displayName} size={38} bg={TINTS[i % TINTS.length]} />
-                  <T size={16} lh={20} w={700} lines={2} style={{ flex: 1 }}>
-                    {s.displayName}
-                  </T>
-                  <Row gap={5}>
-                    {MARKS.map((m) => {
-                      const on = marks[s._id] === m;
-                      return (
-                        <Pressable
-                          key={m}
-                          accessibilityRole="radio"
-                          accessibilityState={{ checked: on, disabled: !data.canSave }}
-                          accessibilityLabel={`${s.displayName}: ${MARK[m].name}`}
-                          disabled={!data.canSave}
-                          hitSlop={{ top: 6, bottom: 6, left: 2, right: 2 }}
-                          onPress={() => setMarks((prev) => ({ ...prev, [s._id]: m }))}
-                          style={[
-                            { minWidth: 36, height: 36, paddingHorizontal: 6, borderRadius: 11, borderWidth: 2, alignItems: 'center', justifyContent: 'center' },
-                            on ? [{ borderColor: c.ink, backgroundColor: MARK[m].bg }, shadow(2)] : { borderColor: c.line, backgroundColor: c.white },
-                          ]}
-                        >
-                          <T size={13} lh={17} w={800} color={on ? c.ink : c.soft}>
-                            {SHORT[m]}
-                          </T>
-                        </Pressable>
-                      );
-                    })}
+            {data.students.map((s, i) => {
+              const current = marks[s._id] ?? null;
+              const isPresent = current === 'P' || current === 'L';
+              const isAbsent = current === 'A';
+              const rowBg = isAbsent ? '#FFE5E0' : isPresent ? '#E8F7EE' : c.white;
+              const tagTitle = current ? MARK[current].name : 'Not marked';
+              const tagBg = isAbsent ? c.coral : isPresent ? c.green : current === 'E' ? c.yellow : c.cream;
+              return (
+                <SwipeRow
+                  key={s._id}
+                  enabled={data.canSave}
+                  onPresent={() => setMarks((prev) => ({ ...prev, [s._id]: 'P' }))}
+                  onAbsent={() => setMarks((prev) => ({ ...prev, [s._id]: 'A' }))}
+                >
+                  <Row
+                    gap={12}
+                    style={{
+                      minHeight: 58,
+                      paddingHorizontal: 12,
+                      paddingVertical: 8,
+                      backgroundColor: rowBg,
+                      borderRadius: 14,
+                      borderWidth: 1.5,
+                      borderColor: c.ink,
+                    }}
+                  >
+                    <Avatar uri={s.avatar} name={s.displayName} size={40} bg={TINTS[i % TINTS.length]} />
+                    <T size={16} lh={20} w={700} lines={2} style={{ flex: 1 }}>
+                      {s.displayName}
+                    </T>
+                    <Tag title={tagTitle} bg={tagBg} />
                   </Row>
-                </Row>
-              </SwipeRow>
-            ))}
+                </SwipeRow>
+              );
+            })}
           </Grid>
         ) : null}
         {data.changes.length ? (
@@ -188,9 +188,9 @@ function Marking({ data, onSubject, reload }: { data: Sheet; onSubject: (id: str
       {data.canSave && data.students.length ? (
         <Footer>
           <T size={14} lh={18} w={700} style={{ flex: 1, alignSelf: 'center' }}>
-            {[`${count('P')} present`, count('A') ? `${count('A')} absent` : '', count('L') ? `${count('L')} late` : '', count('E') ? `${count('E')} on leave` : ''].filter(Boolean).join(' · ')}
+            {`${count('P') + count('L')} present · ${count('A')} absent${count(null) ? ` · ${count(null)} not marked` : ''}`}
           </T>
-          <Button title={busy ? 'Saving…' : 'Save'} dark iconRight="check" off={busy || !changed} onPress={save} style={{ minWidth: 130 }} />
+          <Button title={busy ? 'Saving…' : 'Save'} dark iconRight="check" off={busy || !changed || !markedCount} onPress={save} style={{ minWidth: 130 }} />
         </Footer>
       ) : null}
     </>
@@ -218,8 +218,9 @@ function SwipeRow({
         dx.setValue(Math.max(-96, Math.min(96, g.dx)));
       },
       onPanResponderRelease: (_, g) => {
-        if (g.dx > 52) latest.current.onPresent();
-        else if (g.dx < -52) latest.current.onAbsent();
+        // Swipe left -> Present, swipe right -> Absent. No swipe leaves it unchanged.
+        if (g.dx < -52) latest.current.onPresent();
+        else if (g.dx > 52) latest.current.onAbsent();
         Animated.spring(dx, { toValue: 0, useNativeDriver: true, speed: 22, bounciness: 6 }).start();
       },
       onPanResponderTerminate: () => {
@@ -241,14 +242,14 @@ function SwipeRow({
           backgroundColor: c.cream,
         }}
       >
-        <View style={{ backgroundColor: c.green, paddingHorizontal: 10, paddingVertical: 4, borderRadius: 8, borderWidth: 1.5, borderColor: c.ink }}>
-          <T size={12} lh={16} w={800}>
-            Present
-          </T>
-        </View>
         <View style={{ backgroundColor: c.coral, paddingHorizontal: 10, paddingVertical: 4, borderRadius: 8, borderWidth: 1.5, borderColor: c.ink }}>
           <T size={12} lh={16} w={800}>
             Absent
+          </T>
+        </View>
+        <View style={{ backgroundColor: c.green, paddingHorizontal: 10, paddingVertical: 4, borderRadius: 8, borderWidth: 1.5, borderColor: c.ink }}>
+          <T size={12} lh={16} w={800}>
+            Present
           </T>
         </View>
       </View>

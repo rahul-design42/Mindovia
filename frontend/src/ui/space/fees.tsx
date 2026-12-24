@@ -222,7 +222,6 @@ type Overview = {
 };
 function Staff({ space }: { space: Space }) {
   const { data, error, viewing, reload } = useLoad<Overview>(`/fees/space/${space._id}`);
-  const [editing, setEditing] = useState(false);
   const [asking, setAsking] = useState<Claim | null>(null);
   const [refusing, setRefusing] = useState<Claim | null>(null);
   const { busy, error: problem, run } = useAction();
@@ -307,31 +306,6 @@ function Staff({ space }: { space: Space }) {
           </Press>
         ))}
       </Grid>
-      {editing ? (
-        <UpiCard
-          space={space._id}
-          now={data.account}
-          done={async () => {
-            await reload();
-            setEditing(false);
-          }}
-          cancel={() => setEditing(false)}
-        />
-      ) : (
-        <Card lift={4} gap={8} style={FORM}>
-          <Row gap={10}>
-            <Col flex>
-              <T size={17} w={800}>
-                {data.account.upiId ? 'Paid to' : 'UPI is not set'}
-              </T>
-              {data.account.upiId ? (
-                <T size={15} lh={20} w={600}>{`${data.account.payee} · ${data.account.upiId}`}</T>
-              ) : null}
-            </Col>
-            {data.canChangeAccount ? <Link title={data.account.upiId ? 'Change' : 'Set it'} onPress={() => setEditing(true)} /> : null}
-          </Row>
-        </Card>
-      )}
       <Confirm
         open={!!asking}
         title={asking ? `${rupees(asking.amount)} from ${asking.student.displayName} is in the bank?` : ''}
@@ -350,35 +324,5 @@ function Staff({ space }: { space: Space }) {
         onNo={() => setRefusing(null)}
       />
     </>
-  );
-}
-
-function UpiCard({ space, now, done, cancel }: { space: string; now: Upi; done: () => Promise<void>; cancel: () => void }) {
-  const [upiId, setUpiId] = useState(now.upiId);
-  const [payee, setPayee] = useState(now.payee);
-  const { busy, error, run } = useAction();
-  return (
-    <Card lift={4} gap={12}>
-      <Field label="UPI ID of the institution" value={upiId} onChangeText={setUpiId} maxLength={100} autoCapitalize="none" autoCorrect={false} placeholder="name@bank" />
-      <Field label="Name on that account" value={payee} onChangeText={setPayee} maxLength={60} />
-      <Note bad text={error} />
-      <Row gap={10}>
-        <Button title="Cancel" height={44} flex onPress={cancel} />
-        <Button
-          title={busy ? 'Saving…' : 'Save'}
-          icon="check"
-          bg={c.green}
-          height={44}
-          flex
-          off={busy}
-          onPress={() =>
-            run(async () => {
-              await api.put(`/fees/space/${space}/account`, { upiId, payee });
-              await done();
-            })
-          }
-        />
-      </Row>
-    </Card>
   );
 }

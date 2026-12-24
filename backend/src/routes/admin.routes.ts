@@ -5,6 +5,10 @@ import { requireAdmin } from '../middlewares/rbac.middleware';
 import { AdminService } from '../modules/admin/admin.service';
 import { Platform } from '../modules/admin/platform.service';
 import { userFromToken } from '../services/auth.service';
+import { NotifyService } from '../services/notify.service';
+import User from '../models/User';
+import { firestoreReady, getDoc } from '../modules/library/firestore';
+import ApiError from '../utils/ApiError';
 import ApiResponse from '../utils/ApiResponse';
 import asyncHandler from '../utils/asyncHandler';
 
@@ -51,8 +55,70 @@ router.post('/announce', send((req) => AdminService.announce(me(req), req.body),
 export default router;
 
 /** `/api/app`: what the app asks when it opens. No sign-in needed. */
+/** Compares dotted versions like "1.2.0" > "1.1.9". Returns true if `latest` is newer than `current`. */
+const isNewerVersion = (latest: string, current: string): boolean => {
+    const parse = (v: string) => v.replace(/^v/i, '').split('.').map((n) => parseInt(n, 10) || 0);
+    const a = parse(latest);
+    const b = parse(current);
+    const len = Math.max(a.length, b.length);
+    for (let i = 0; i < len; i++) {
+        if ((a[i] ?? 0) > (b[i] ?? 0)) return true;
+        if ((a[i] ?? 0) < (b[i] ?? 0)) return false;
+    }
+    return false;
+};
+
+let versionCache: { at: number; data: { latestVersion: string; downloadUrl: string; forceUpdate: boolean; notes: string } | null } | null = null;
+const readAppConfig = async () => {
+    if (versionCache && Date.now() - versionCache.at < 120_000) return versionCache.data;
+    if (!firestoreReady()) return null;
+    try {
+        const doc = await getDoc('app_config/android');
+        const data = doc && doc.latestVersion
+            ? {
+                latestVersion: String(doc.latestVersion).trim(),
+                downloadUrl: String(doc.downloadUrl ?? '').trim(),
+                forceUpdate: doc.forceUpdate === true,
+                notes: String(doc.notes ?? '').trim()
+            }
+            : null;
+        versionCache = { at: Date.now(), data };
+        return data;
+    } catch {
+        return versionCache?.data ?? null;
+    }
+};
+
 export const appRoutes = Router();
 appRoutes.get('/status', send((req) => Platform.status(req.query.version)));
+
+/** Checks Firebase Firestore (`app_config/android`) for the latest APK version. */
+appRoutes.get('/version', send(async (req) => {
+    const current = String(req.query.version ?? '').trim();
+    const cfg = await readAppConfig();
+    if (!cfg || !cfg.latestVersion || !cfg.downloadUrl) {
+        return { latestVersion: null, downloadUrl: '', forceUpdate: false, notes: '', updateAvailable: false };
+    }
+    const updateAvailable = current ? isNewerVersion(cfg.latestVersion, current) : false;
+    return { ...cfg, updateAvailable };
+}));
+
+/** Platform Admin: broadcast a closed-app push notification about the latest Firebase APK release. */
+appRoutes.post('/version/notify', authenticate, requireAdmin, send(async () => {
+    versionCache = null;
+    const cfg = await readAppConfig();
+    if (!cfg || !cfg.latestVersion || !cfg.downloadUrl) {
+        throw new ApiError(400, 'Set app_config/android (latestVersion and downloadUrl) in Firestore first.');
+    }
+    const users = await User.find({ suspendedAt: null, deletionStatus: 'Active' }).distinct('_id');
+    const sent = await NotifyService.broadcast(users, {
+        kind: 'platform',
+        title: `Update available: v${cfg.latestVersion}`,
+        body: cfg.notes || 'A newer version of Mindoviaa is ready to download and install.',
+        screen: ''
+    });
+    return { sent, latestVersion: cfg.latestVersion };
+}, 'Update notification sent'));
 
 /**
  * `/api/errors`: the app tells the server about an error on someone's device. Signed in or not.

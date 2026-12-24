@@ -23,13 +23,17 @@ import InstitutionJoinRequest from '../models/InstitutionJoinRequest';
 import Class from '../models/Class';
 import Subject from '../models/Subject';
 import User from '../models/User';
-import { sendMail } from '../utils/mailer';
+import { renderEmail, sendMail } from '../utils/mailer';
 import { deleteImageByUrl } from '../utils/cloudinary';
 import { ADMINS, ALL, institutionFor, memberWith, permissionsOf, PERMISSIONS, requireMember, SHUT, STAFF, teacherPermissions, titleOf } from '../utils/membership';
 import EducatorProfile from '../models/EducatorProfile';
 import Exam from '../modules/exam/models/Exam';
 import ExamResult from '../modules/exam/models/ExamResult';
 import AcademicCalendar from '../models/AcademicCalendar';
+import Announcement from '../models/Announcement';
+import Attendance from '../models/Attendance';
+import { FeesService } from '../services/fees.service';
+import { dayOf } from '../utils/day';
 
 const requireAdmin = (institutionId: string, userId: string) => requireMember(institutionId, userId, ADMINS);
 const requireOwner = (institutionId: string, userId: string) => requireMember(institutionId, userId, ['Owner']);
@@ -57,19 +61,131 @@ export const getDashboardData = asyncHandler(async (req: Request, res: Response)
     const active = { institutionId: id, status: 'Active' };
     const pending = MembershipApprovalService.needsAnswer(id);
     const weekAgo = new Date(Date.now() - 7 * 86400_000);
-    const [totalMembers, totalTeachers, totalStudents, newThisWeek, totalClasses, totalSubjects, pendingRequests, oldest] = await Promise.all([
+    const now = new Date();
+    const today = dayOf();
+    const [
+        totalMembers,
+        totalTeachers,
+        totalStudents,
+        newThisWeek,
+        classes,
+        totalSubjects,
+        pendingRequests,
+        oldest,
+        todaySheets,
+        holidayDoc,
+        publishedExams,
+        upcomingExams,
+        recentMembers,
+        recentNotices,
+        recentExams,
+        recentClasses
+    ] = await Promise.all([
         InstitutionMember.countDocuments(active),
         InstitutionMember.countDocuments({ ...active, role: 'Teacher' }),
         InstitutionMember.countDocuments({ ...active, role: 'Student' }),
         InstitutionMember.countDocuments({ ...active, joinedAt: { $gte: weekAgo } }),
-        Class.countDocuments({ institutionId: id }),
+        Class.find({ institutionId: id }).select('name attendanceBy students guestStudents subjects createdAt').lean(),
         Subject.countDocuments({ institutionId: id }),
         InstitutionJoinRequest.countDocuments(pending),
-        InstitutionJoinRequest.findOne(pending).sort({ createdAt: 1 }).select('createdAt')
+        InstitutionJoinRequest.findOne(pending).sort({ createdAt: 1 }).select('createdAt'),
+        Attendance.find({ institutionId: id, day: today }).select('classId subjectId marks').lean(),
+        AcademicCalendar.findOne({ institutionId: id, eventType: 'Holiday', date: { $lte: new Date(`${today}T23:59:59.999Z`) }, $or: [{ endDate: { $gte: new Date(`${today}T00:00:00.000Z`) } }, { date: { $gte: new Date(`${today}T00:00:00.000Z`) } }] }).select('title').lean(),
+        Exam.countDocuments({ institutionId: id, status: 'published', blocked: { $ne: true } }),
+        Exam.countDocuments({
+            institutionId: id,
+            status: 'published',
+            blocked: { $ne: true },
+            $or: [{ 'publishSettings.startAt': { $gte: now } }, { scheduledAt: { $gte: now } }]
+        }),
+        InstitutionMember.find(active).sort({ joinedAt: -1 }).limit(4).populate('userId', 'displayName').lean(),
+        Announcement.find({ institutionId: id }).sort({ createdAt: -1 }).limit(4).populate('authorId', 'displayName').lean(),
+        Exam.find({ institutionId: id, status: 'published', blocked: { $ne: true } }).sort({ updatedAt: -1 }).limit(4).select('title updatedAt').lean(),
+        Class.find({ institutionId: id }).sort({ createdAt: -1 }).limit(4).select('name createdAt').lean()
     ]);
+
+    // Today's operational attendance coverage (sheets marked vs expected + absent count; no blended %)
+    let sheetsTotal = 0;
+    for (const k of classes as any[]) {
+        const classCount = (k.students?.length ?? 0) + (k.guestStudents?.length ?? 0);
+        if (k.attendanceBy === 'subject') {
+            for (const sub of k.subjects ?? []) {
+                const subCount = sub.mode === 'elective' ? (sub.students?.length ?? 0) : classCount;
+                if (subCount > 0) sheetsTotal++;
+            }
+        } else if (classCount > 0) {
+            sheetsTotal++;
+        }
+    }
+    let absent = 0;
+    for (const sh of todaySheets as any[]) {
+        for (const m of sh.marks ?? []) {
+            if (m.mark === 'A') absent++;
+        }
+    }
+    const todayAttendance = {
+        today,
+        holiday: (holidayDoc as any)?.title ?? null,
+        sheetsTotal,
+        sheetsTaken: todaySheets.length,
+        absent
+    };
+
+    // Fees snapshot (safe fallback if caller lacks fees permission)
+    let feesSummary: { thisMonth: number; outstanding: number; overdue: number; toConfirm: number } | null = null;
+    try {
+        const fo: any = await FeesService.overview(id, req.user.id);
+        feesSummary = {
+            thisMonth: fo.thisMonth ?? 0,
+            outstanding: fo.outstanding ?? 0,
+            overdue: fo.overdue ?? 0,
+            toConfirm: fo.claims?.length ?? 0
+        };
+    } catch {
+        feesSummary = null;
+    }
+
+    // Curated campus feed: real academic & people events only (no noisy config/policy updates)
+    const feed: { _id: string; kind: 'member' | 'notice' | 'exam' | 'class'; label: string; by: string; at: Date }[] = [
+        ...(recentMembers as any[]).map((m) => ({
+            _id: `m-${m._id}`,
+            kind: 'member' as const,
+            label: `${m.userId?.displayName ?? 'Someone'} joined as ${m.role === 'Institution Admin' ? 'Admin' : m.role}`,
+            by: '',
+            at: m.joinedAt ?? m.createdAt ?? now
+        })),
+        ...(recentNotices as any[]).map((n) => ({
+            _id: `n-${n._id}`,
+            kind: 'notice' as const,
+            label: n.title,
+            by: n.authorId?.displayName ?? 'Notice',
+            at: n.createdAt ?? now
+        })),
+        ...(recentExams as any[]).map((e) => ({
+            _id: `e-${e._id}`,
+            kind: 'exam' as const,
+            label: `Exam published: ${e.title}`,
+            by: 'Exams',
+            at: e.updatedAt ?? now
+        })),
+        ...(recentClasses as any[]).map((c) => ({
+            _id: `c-${c._id}`,
+            kind: 'class' as const,
+            label: `Class opened: ${c.name}`,
+            by: 'Classes',
+            at: c.createdAt ?? now
+        }))
+    ]
+        .sort((a, b) => new Date(b.at).getTime() - new Date(a.at).getTime())
+        .slice(0, 6);
+
     res.status(200).json(new ApiResponse(200, {
-        stats: { totalMembers, totalTeachers, totalStudents, newThisWeek, totalClasses, totalSubjects, pendingRequests },
-        oldestRequestAt: oldest?.createdAt ?? null
+        stats: { totalMembers, totalTeachers, totalStudents, newThisWeek, totalClasses: classes.length, totalSubjects, pendingRequests },
+        oldestRequestAt: oldest?.createdAt ?? null,
+        todayAttendance,
+        academicPulse: { publishedExams, upcomingExams },
+        feesSummary,
+        recentActivity: feed
     }, 'Institution dashboard fetched successfully'));
 });
 
@@ -163,10 +279,36 @@ export const decide = asyncHandler(async (req: Request, res: Response) => {
     });
     const owner = await User.findById(institution.ownerId).select('email');
     if (owner) {
-        const text = req.body.approve
+        const approved = !!req.body.approve;
+        const text = approved
             ? `${institution.name} is approved. You can now share your join codes from the app.`
             : `${institution.name} was not approved.${note ? `\n\nReason: ${note}` : ''}`;
-        sendMail(owner.email, req.body.approve ? 'Your institution is approved' : 'About your institution', text).catch(() => {});
+        const html = approved
+            ? renderEmail({
+                eyebrow: 'Approved',
+                eyebrowBg: '#86E28F',
+                heading: `${institution.name} is now live!`,
+                intro: 'Your institution has been approved on Mindoviaa and is ready to welcome students and teachers.',
+                calloutLabel: 'Status',
+                calloutText: 'Active · Ready to use',
+                calloutBg: '#E3F6EA',
+                steps: [
+                    'Share your student and teacher join codes from Home',
+                    'Create your classes and choose class-wise or subject-wise attendance',
+                    'Add subjects, timetable, notices, and calendar events'
+                ]
+            })
+            : renderEmail({
+                eyebrow: 'Update',
+                eyebrowBg: '#FF9B85',
+                heading: 'About your institution request',
+                intro: `We reviewed your request for ${institution.name} and could not approve it at this time.`,
+                calloutLabel: note ? 'Reason' : undefined,
+                calloutText: note || undefined,
+                calloutBg: '#FFF1EE',
+                note: 'You can update the details and submit a new request from the Mindoviaa app.'
+            });
+        sendMail(owner.email, approved ? 'Your institution is approved' : 'About your institution', text, html).catch(() => {});
     }
     res.status(200).json(new ApiResponse(200, { _id: institution._id, status: institution.status }, 'Decision saved'));
 });

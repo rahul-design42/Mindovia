@@ -7,13 +7,6 @@ import { Note, useAction } from '@/ui/data';
 import { Body, Button, Field, Footer, go, Header, Link, Row, Screen, T } from '@/ui/kit';
 import { c } from '@/ui/theme';
 
-// Test accounts, shown in development builds only.
-const DEMO = [
-  ['Student', 'demo_student'],
-  ['Teacher', 'demo_teacher'],
-  ['Institution', 'demo_institution'],
-];
-
 /** Design 2: Sign in */
 export default function SignInScreen() {
   const { signIn } = useAuth();
@@ -65,13 +58,6 @@ export default function SignInScreen() {
         />
         <Note bad text={error} />
         <Link title="Forgot password?" onPress={() => go('resetPassword')} style={{ alignSelf: 'flex-start' }} />
-        {__DEV__ ? (
-          <Row gap={8} style={{ marginTop: 8 }}>
-            {DEMO.map(([title, name]) => (
-              <Button key={name} title={title} height={44} off={busy} onPress={() => enter(name, 'demo123')} style={{ flex: 1 }} />
-            ))}
-          </Row>
-        ) : null}
       </Body>
       <Footer column gap={8}>
         <Button title={busy ? 'Signing in…' : 'Sign in'} dark arrow off={busy || !ready} onPress={submit} />

@@ -15,13 +15,24 @@ import { Grid } from '@/ui/wide';
 
 type Person = { _id: string; displayName: string; avatar?: string };
 type Member = { role: string; userId: Person };
-type Subject = { _id: string; name: string; teacher: Person | null; mode?: 'core' | 'elective'; students?: string[]; teaches?: boolean; enrolled?: boolean };
+type Subject = {
+  _id: string;
+  name: string;
+  teacher: Person | null;
+  mode?: 'core' | 'elective';
+  students?: string[];
+  attendanceDelegates?: string[];
+  teaches?: boolean;
+  canTakeAttendance?: boolean;
+  enrolled?: boolean;
+};
 type ClassData = {
   _id: string;
   institutionId: string;
   name: string;
   teacher: Person | null;
   students: Person[];
+  guestStudents?: Person[];
   subjects: Subject[];
   attendanceBy?: 'class' | 'subject';
   manages: boolean;
@@ -68,17 +79,22 @@ export default function SubjectScreen() {
   const cls = useLoad<ClassData>(classId ? `/classes/${classId}` : null);
   const subject = cls.data?.subjects.find((s) => s._id === subjectId);
   const [tab, setTab] = useState(0); // 0 = Lectures & Resources, 1 = Homework
-  const [mode, setMode] = useState<'view' | 'settings' | 'students'>('view');
+  const [mode, setMode] = useState<'view' | 'settings' | 'students' | 'delegates'>('view');
+  const [studentsFrom, setStudentsFrom] = useState<'view' | 'settings'>('settings');
 
   // Properly handle Android hardware back button for sub-views inside Subject Hub.
   useEffect(() => {
     if (mode === 'view') return;
     const sub = BackHandler.addEventListener('hardwareBackPress', () => {
-      setMode('view');
+      setMode((prev) => {
+        if (prev === 'students') return studentsFrom;
+        if (prev === 'delegates') return 'settings';
+        return 'view';
+      });
       return true;
     });
     return () => sub.remove();
-  }, [mode]);
+  }, [mode, studentsFrom]);
 
   const materials = useLoad<{ items: MaterialItem[] }>(
     cls.data && subject ? `/materials?institutionId=${cls.data.institutionId}&classId=${cls.data._id}&subject=${encodeURIComponent(subject.name)}` : null,
@@ -100,7 +116,10 @@ export default function SubjectScreen() {
 
   const teaches = !!subject.teaches || cls.data.manages;
   const isElective = subject.mode === 'elective';
-  const enrolledCount = isElective ? (subject.students?.length ?? 0) : cls.data.students.length;
+  const allStudents = [...cls.data.students, ...(cls.data.guestStudents ?? [])].sort((a, b) =>
+    a.displayName.localeCompare(b.displayName),
+  );
+  const enrolledCount = isElective ? (subject.students?.length ?? 0) : allStudents.length;
 
   if (mode === 'settings') {
     return (
@@ -109,7 +128,11 @@ export default function SubjectScreen() {
         subject={subject}
         canEdit={cls.data.manages}
         canManageStudents={teaches}
-        onStudents={() => setMode('students')}
+        onStudents={() => {
+          setStudentsFrom('settings');
+          setMode('students');
+        }}
+        onDelegates={() => setMode('delegates')}
         done={async () => {
           setMode('view');
           await cls.reload();
@@ -119,16 +142,31 @@ export default function SubjectScreen() {
     );
   }
 
+  if (mode === 'delegates') {
+    return (
+      <DelegateRoster
+        cls={cls.data}
+        subject={subject}
+        done={async () => {
+          setMode('settings');
+          await cls.reload();
+        }}
+        cancel={() => setMode('settings')}
+      />
+    );
+  }
+
   if (mode === 'students') {
     return (
       <ElectiveRoster
         cls={cls.data}
+        allStudents={allStudents}
         subject={subject}
         done={async () => {
-          setMode('view');
+          setMode(studentsFrom);
           await cls.reload();
         }}
-        cancel={() => setMode('view')}
+        cancel={() => setMode(studentsFrom)}
       />
     );
   }
@@ -150,17 +188,19 @@ export default function SubjectScreen() {
       <Body gap={14}>
         <Row gap={8} style={{ flexWrap: 'wrap', alignItems: 'center' }}>
           <Tag title={isElective ? `Elective · ${plural(enrolledCount, 'student')}` : `Core · ${plural(enrolledCount, 'student')}`} bg={isElective ? c.purple : c.blue} />
-          {teaches && isElective ? <Link title="Manage students" onPress={() => setMode('students')} /> : null}
+          {teaches && isElective ? (
+            <Link
+              title="Manage students"
+              onPress={() => {
+                setStudentsFrom('view');
+                setMode('students');
+              }}
+            />
+          ) : null}
         </Row>
 
-        {cls.data.attendanceBy === 'subject' && (cls.data.attendance || !teaches) ? (
-          <Press
-            onPress={() =>
-              cls.data!.attendance
-                ? go('attendanceSheet', { id: cls.data!._id, subject: subject._id })
-                : go('attendanceRecord', { id: cls.data!.institutionId })
-            }
-          >
+        {cls.data.attendanceBy === 'subject' && !!subject.canTakeAttendance ? (
+          <Press onPress={() => go('attendanceSheet', { id: cls.data!._id, subject: subject._id })}>
             <Card lift={4} pad={[12, 14]} gap={12} style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: c.yellow }}>
               <Tile size={42} bg={c.white}>
                 <Icon name="check" size={20} />
@@ -170,7 +210,7 @@ export default function SubjectScreen() {
                   Attendance
                 </T>
                 <T size={13} lh={17} w={600}>
-                  {cls.data.attendance ? `Mark ${subject.name} attendance or export Excel` : 'View your attendance record'}
+                  {`Mark ${subject.name} attendance${teaches ? ' or export Excel' : ''}`}
                 </T>
               </Col>
               <Icon name="chevron" size={20} stroke={2.5} />
@@ -308,6 +348,7 @@ function SubjectSettings({
   canEdit,
   canManageStudents,
   onStudents,
+  onDelegates,
   done,
   cancel,
 }: {
@@ -316,6 +357,7 @@ function SubjectSettings({
   canEdit: boolean;
   canManageStudents: boolean;
   onStudents: () => void;
+  onDelegates: () => void;
   done: () => void;
   cancel: () => void;
 }) {
@@ -386,12 +428,22 @@ function SubjectSettings({
         ) : null}
 
         {canManageStudents ? (
-          <Button
-            title={mode === 'elective' ? `Manage students (${subject.students?.length ?? 0})` : 'Manage subject students'}
-            icon="people"
-            bg={c.blue}
-            onPress={onStudents}
-          />
+          <Col gap={10}>
+            <Button
+              title={mode === 'elective' ? `Manage students (${subject.students?.length ?? 0})` : 'Manage subject students'}
+              icon="people"
+              bg={c.blue}
+              onPress={onStudents}
+            />
+            {cls.attendanceBy === 'subject' ? (
+              <Button
+                title="Attendance takers"
+                icon="check"
+                bg={c.yellow}
+                onPress={onDelegates}
+              />
+            ) : null}
+          </Col>
         ) : null}
 
         <Note bad text={error ?? staff.error ?? ''} />
@@ -423,7 +475,59 @@ function SubjectSettings({
   );
 }
 
-function ElectiveRoster({ cls, subject, done, cancel }: { cls: ClassData; subject: Subject; done: () => void; cancel: () => void }) {
+function DelegateRoster({ cls, subject, done, cancel }: { cls: ClassData; subject: Subject; done: () => void; cancel: () => void }) {
+  const initialIds = (subject.attendanceDelegates ?? []).slice().sort().join(',');
+  const [picked, setPicked] = useState<string[]>(subject.attendanceDelegates ?? []);
+  const { busy, error, setError, run } = useAction();
+  const dirty = [...picked].sort().join(',') !== initialIds;
+  const eligible = subject.mode === 'elective'
+    ? cls.students.filter((s) => (subject.students ?? []).includes(s._id))
+    : cls.students;
+  const save = () =>
+    run(async () => {
+      await api.put(`/classes/${cls._id}/subjects/${subject._id}/attendance-delegates`, { studentIds: picked });
+      done();
+    });
+  return (
+    <Screen size="page">
+      <Header title="Attendance takers" subtitle={subject.name} onBack={cancel} />
+      <Body gap={10}>
+        {eligible.length === 0 ? (
+          <Empty icon="people" title="No eligible students" text="Students with an account must be in this subject first." />
+        ) : (
+          <Card lift={4} gap={2}>
+            {eligible.map((s) => {
+              const on = picked.includes(s._id);
+              return (
+                <CheckLine
+                  key={s._id}
+                  title={s.displayName}
+                  on={on}
+                  onChange={(next) => {
+                    if (next && !on && picked.length >= 2) {
+                      setError('Only 2 students are allowed.');
+                      return;
+                    }
+                    setError('');
+                    setPicked(next ? [...picked, s._id] : picked.filter((x) => x !== s._id));
+                  }}
+                />
+              );
+            })}
+          </Card>
+        )}
+        <Note bad text={error} />
+      </Body>
+      {dirty ? (
+        <Footer>
+          <Button title={busy ? 'Saving…' : 'Save'} dark iconRight="check" flex off={busy} onPress={save} />
+        </Footer>
+      ) : null}
+    </Screen>
+  );
+}
+
+function ElectiveRoster({ cls, allStudents, subject, done, cancel }: { cls: ClassData; allStudents: Person[]; subject: Subject; done: () => void; cancel: () => void }) {
   const initialIds = (subject.students ?? []).slice().sort().join(',');
   const [picked, setPicked] = useState<string[]>(subject.students ?? []);
   const { busy, error, run } = useAction();
@@ -437,11 +541,11 @@ function ElectiveRoster({ cls, subject, done, cancel }: { cls: ClassData; subjec
     <Screen size="page">
       <Header title="Subject students" subtitle={`${subject.name} · ${cls.name}`} onBack={cancel} />
       <Body gap={10}>
-        {cls.students.length === 0 ? (
-          <Empty icon="people" title="No students in this class" text="Students must join the class first." />
+        {allStudents.length === 0 ? (
+          <Empty icon="people" title="No students in this class" text="Add students to the class first." />
         ) : (
           <Card lift={4} gap={2}>
-            {cls.students.map((s) => (
+            {allStudents.map((s) => (
               <CheckLine
                 key={s._id}
                 title={s.displayName}

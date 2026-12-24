@@ -5,7 +5,7 @@ import Institution from '../models/Institution';
 import User from '../models/User';
 import AuditLog from '../models/AuditLog';
 import ApiError from '../utils/ApiError';
-import { sendMail } from '../utils/mailer';
+import { renderEmail, sendMail } from '../utils/mailer';
 import { NotifyService } from './notify.service';
 
 const same = (a: unknown, b: unknown) => String(a) === String(b);
@@ -113,9 +113,21 @@ export class MembershipApprovalService {
       for (const place of places) {
         const owner = owners.find((o: any) => same(o._id, place.ownerId));
         if (!owner) continue;
+        const who = person?.displayName ?? 'A teacher';
         sendMail(
-          owner.email, 'A teacher asked to teach at another institution',
-          `${person?.displayName ?? 'A teacher'} teaches at ${place.name} and has asked to also teach at ${institution.name}.\n\nThey can join only if you allow it. Open People, then Requests, in Mindoviaa to answer.`
+          owner.email,
+          'A teacher asked to teach at another institution',
+          `${who} teaches at ${place.name} and has asked to also teach at ${institution.name}.\n\nThey can join only if you allow it. Open People, then Requests, in Mindoviaa to answer.`,
+          renderEmail({
+            eyebrow: 'Join Request',
+            eyebrowBg: '#D6BCFA',
+            heading: 'Cross-institution teaching request',
+            intro: `${who} currently teaches at ${place.name} and has asked to also teach at another institution.`,
+            calloutLabel: 'Requested institution',
+            calloutText: `${place.name} → ${institution.name}`,
+            calloutBg: '#F3E8FF',
+            note: 'They can only join if you allow it. Open Mindoviaa → People → Requests to approve or decline.'
+          })
         ).catch(() => {});
       }
     }

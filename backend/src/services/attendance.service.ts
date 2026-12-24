@@ -1,5 +1,5 @@
 import mongoose from 'mongoose';
-import * as XLSX from 'xlsx';
+import ExcelJS from 'exceljs';
 import AcademicCalendar from '../models/AcademicCalendar';
 import Attendance, { type Mark } from '../models/Attendance';
 import AuditLog from '../models/AuditLog';
@@ -64,10 +64,13 @@ const openClass = async (classId: unknown, userId: string) => {
   if (!cls) throw new ApiError(404, 'Class not found');
   const { institution, member, can, viewer } = await memberWith(cls.institutionId, userId);
   const manage = can('attendance.manage');
-  const own = member.role !== 'Student' && (same(cls.teacherId, userId) || can('classes.all') || manage);
-  const teaches = member.role !== 'Student' ? cls.subjects.filter((s: any) => same(s.teacherId, userId)) : [];
-  if (!own && !teaches.length) throw new ApiError(403, 'Only the teachers of this class see its attendance');
-  return { cls, institution, rules: rulesOf(institution), manage, own, teaches, open: institution.status === 'Active' && !viewer };
+  const isDelegate = member.role === 'Student';
+  const own = !isDelegate && (same(cls.teacherId, userId) || can('classes.all') || manage);
+  const teaches = !isDelegate
+    ? cls.subjects.filter((s: any) => same(s.teacherId, userId))
+    : cls.subjects.filter((s: any) => (s.attendanceDelegates ?? []).some((d: unknown) => same(d, userId)));
+  if (!own && !teaches.length) throw new ApiError(403, 'Only the teachers or assigned students see its attendance');
+  return { cls, institution, rules: rulesOf(institution), manage, own, teaches, isDelegate, open: institution.status === 'Active' && !viewer };
 };
 /** What there is to mark in a class: each subject, or the day. A class without subjects is always marked by the day. */
 /** Per-class override (`cls.attendanceBy`) wins over the institution default (`rules.by`). */
@@ -77,6 +80,38 @@ const slotsOf = (cls: any, rules: Rules) =>
   classMode(cls, rules) === 'subject' && cls.subjects.length
     ? cls.subjects.map((s: any) => ({ subjectId: String(s._id), subject: s.name, teacherId: s.teacherId }))
     : [{ subjectId: '', subject: '', teacherId: cls.teacherId }];
+
+/** All current student IDs in a class (both registered accounts and name-only guest students). */
+const allClassStudentIds = (cls: any): string[] => [
+  ...cls.students.map(String),
+  ...(cls.guestStudents ?? []).map((g: any) => String(g._id)),
+];
+
+/**
+ * Who is currently enrolled in an attendance slot:
+ * - Whole-class/day slot or core subject: every student in the class (registered + name-only).
+ * - Elective subject: only `subject.students` who are still in the class.
+ * - Removed/historical subject not found on `cls.subjects`: none (saved marks still appear with `left: true`).
+ */
+const enrolledIdsFor = (cls: any, subjectId: string): string[] => {
+  const classSet = new Set<string>(allClassStudentIds(cls));
+  if (!subjectId) return [...classSet];
+  const subject = cls.subjects.find((s: any) => same(s._id, subjectId));
+  if (!subject) return [];
+  if (subject.mode === 'elective') {
+    return (subject.students ?? []).map(String).filter((id: string) => classSet.has(id));
+  }
+  return [...classSet];
+};
+
+const minFor = (cls: any, rules: Rules, subjectId?: string): number => {
+  if (subjectId) {
+    const sub = cls.subjects.find((s: any) => same(s._id, subjectId));
+    if (typeof sub?.minAttendance === 'number') return sub.minAttendance;
+  }
+  if (typeof cls.minAttendance === 'number') return cls.minAttendance;
+  return rules.low;
+};
 
 export const AttendanceService = {
   rulesOf,
@@ -93,6 +128,33 @@ export const AttendanceService = {
     return next;
   },
 
+  /** Sets the minimum attendance percentage for one class or one subject only. */
+  async saveMin(classId: string, userId: string, body: any) {
+    const { cls, manage, own, teaches, open } = await openClass(classId, userId);
+    const subjectId = body.subjectId ? String(body.subjectId).trim() : '';
+    if (!open) throw new ApiError(403, 'You cannot edit this institution');
+    if (subjectId) {
+      const sub: any = cls.subjects.find((s: any) => same(s._id, subjectId));
+      if (!sub) throw new ApiError(404, 'Subject not found');
+      if (!manage && !own && !teaches.some((s: any) => same(s._id, subjectId))) {
+        throw new ApiError(403, 'Only the teacher or attendance manager can change this');
+      }
+      const low = Number(body.low);
+      if (!Number.isInteger(low) || low < 0 || low > 100) throw new ApiError(400, 'Give a percentage from 0 to 100');
+      sub.minAttendance = low;
+      await cls.save();
+      return { subjectId, low };
+    }
+    if (!manage && !own) {
+      throw new ApiError(403, 'Only the class teacher or attendance manager can change this');
+    }
+    const low = Number(body.low);
+    if (!Number.isInteger(low) || low < 0 || low > 100) throw new ApiError(400, 'Give a percentage from 0 to 100');
+    cls.minAttendance = low;
+    await cls.save();
+    return { subjectId: null, low };
+  },
+
   /** For staff: the classes they may look at, and what is still to be marked today. */
   async overview(institutionId: string, userId: string) {
     const { institution, member, can, viewer } = await memberWith(institutionId, userId);
@@ -104,23 +166,39 @@ export const AttendanceService = {
     const taken: any[] = await Attendance.find({ classId: { $in: classes.map((k: any) => k._id) }, day: today }).lean();
     return {
       rules, manage: can('attendance.manage') && !viewer, today, holiday: (await holidays(institutionId, today, today)).get(today) ?? null,
-      classes: classes.map((k: any) => ({
-        _id: k._id, name: k.name, students: k.students.length,
-        slots: slotsOf(k, rules)
-          .filter((s: any) => all || same(k.teacherId, userId) || same(s.teacherId, userId))
-          .map((s: any) => {
-            const sheet = taken.find((t) => same(t.classId, k._id) && String(t.subjectId ?? '') === s.subjectId);
-            return { subjectId: s.subjectId, subject: s.subject, mine: same(s.teacherId, userId), taken: !!sheet, away: sheet ? sheet.marks.filter((m: any) => m.mark === 'A').length : 0 };
-          })
-      }))
+      classes: classes.map((k: any) => {
+        const mode = classMode(k, rules) === 'subject' ? 'subject' : 'class';
+        return {
+          _id: k._id,
+          name: k.name,
+          attendanceBy: mode,
+          students: allClassStudentIds(k).length,
+          slots: slotsOf(k, rules)
+            .filter((s: any) => all || same(k.teacherId, userId) || same(s.teacherId, userId))
+            .map((s: any) => {
+              const sheet = taken.find((t) => same(t.classId, k._id) && String(t.subjectId ?? '') === s.subjectId);
+              return {
+                subjectId: s.subjectId,
+                subject: s.subject,
+                students: enrolledIdsFor(k, s.subjectId).length,
+                mine: same(s.teacherId, userId),
+                taken: !!sheet,
+                away: sheet ? sheet.marks.filter((m: any) => m.mark === 'A').length : 0
+              };
+            })
+        };
+      })
     };
   },
 
-  /** One sheet, or the empty one for a day not marked yet, where everyone starts as present. */
+  /** One sheet, or the empty one for a day not marked yet. */
   async sheet(classId: string, userId: string, dayWanted: unknown, subjectId: unknown) {
-    const { cls, rules, manage, own, teaches, open } = await openClass(classId, userId);
+    const { cls, rules, manage, own, teaches, isDelegate, open } = await openClass(classId, userId);
     const today = dayOf();
     const day = dayWanted ? readDay(dayWanted) : today;
+    if (isDelegate && day !== today) {
+      throw new ApiError(403, 'Assigned students can only take attendance for today');
+    }
     const wanted = String(subjectId ?? '');
     const slots = slotsOf(cls, rules).filter((s: any) => own || teaches.some((t: any) => same(t._id, s.subjectId)));
     const saved: any[] = await Attendance.find({ classId: cls._id, day }).lean();
@@ -130,21 +208,35 @@ export const AttendanceService = {
     const slot = choices.find((s: any) => s.subjectId === wanted) ?? (wanted ? null : choices.find((s: any) => same(s.teacherId, userId)) ?? choices[0]);
     if (!slot) throw new ApiError(wanted ? 404 : 403, wanted ? 'That subject is not yours to mark' : 'Attendance here is taken by the class teacher');
     const sheet = saved.find((x) => String(x.subjectId ?? '') === slot.subjectId);
-    const ids = new Set<string>([...cls.students.map(String), ...(sheet?.marks ?? []).map((m: any) => String(m.studentId))]);
+    const enrolled = enrolledIdsFor(cls, slot.subjectId);
+    const enrolledSet = new Set<string>(enrolled);
+    const ids = new Set<string>([...enrolled, ...(sheet?.marks ?? []).map((m: any) => String(m.studentId))]);
     const changes = (sheet?.changes ?? []).slice(-60).reverse();
     const people: any[] = await User.find({ _id: { $in: [...ids, ...changes.map((x: any) => String(x.by)), ...(sheet ? [String(sheet.takenBy)] : [])] } }).select('displayName avatar').lean();
-    const nameOf = (id: unknown) => people.find((p) => same(p._id, id))?.displayName ?? 'Someone who left';
+    const guestMap = new Map<string, string>((cls.guestStudents ?? []).map((g: any) => [String(g._id), g.name]));
+    const nameOf = (id: unknown) => people.find((p) => same(p._id, id))?.displayName ?? guestMap.get(String(id)) ?? 'Someone who left';
     const holiday = (await holidays(cls.institutionId, day, day)).get(day) ?? null;
+    const studentRows = [...ids].flatMap((id) => {
+      const p = people.find((x) => same(x._id, id));
+      const guestName = guestMap.get(id);
+      if (!p && !guestName) return [];
+      const mark = sheet?.marks.find((m: any) => same(m.studentId, id))?.mark ?? null;
+      return [{
+        _id: id,
+        displayName: p ? p.displayName : guestName!,
+        avatar: p?.avatar,
+        guest: !p,
+        mark,
+        left: !enrolledSet.has(id)
+      }];
+    }).sort((a, b) => a.displayName.localeCompare(b.displayName));
     return {
       class: { _id: cls._id, name: cls.name, institutionId: cls.institutionId }, day, today, rules, manage, holiday,
       slots: choices.map((s: any) => ({ subjectId: s.subjectId, subject: s.subject })), subjectId: slot.subjectId, subject: slot.subject,
       canSave: open && !holiday && day <= today && (day === today || manage),
+      canPickDay: !isDelegate,
       rev: sheet?.rev ?? 0, takenAt: sheet?.takenAt ?? null, takenBy: sheet ? nameOf(sheet.takenBy) : '',
-      students: [...ids].filter((id) => people.some((p) => same(p._id, id))).map((id) => {
-        const p = people.find((x) => same(x._id, id));
-        const mark = sheet?.marks.find((m: any) => same(m.studentId, id))?.mark ?? null;
-        return { _id: id, displayName: p.displayName, avatar: p.avatar, mark, left: !cls.students.some((s: unknown) => same(s, id)) };
-      }).sort((a, b) => a.displayName.localeCompare(b.displayName)),
+      students: studentRows,
       changes: changes.map((x: any) => ({ by: nameOf(x.by), at: x.at, student: nameOf(x.studentId), from: x.from, to: x.to }))
     };
   },
@@ -156,18 +248,31 @@ export const AttendanceService = {
     if (now.day > now.today) throw new ApiError(400, 'That day has not come yet');
     if (!now.canSave) throw new ApiError(403, 'Only those who manage attendance can change an earlier day');
     if (now.day < addDays(now.today, -400)) throw new ApiError(400, 'That day is too long ago');
-    if (!now.students.length) throw new ApiError(400, 'This class has no students yet');
+    if (!now.students.length) throw new ApiError(400, now.subjectId ? 'This subject has no students yet' : 'This class has no students yet');
+    const explicit = body.explicit === true;
     const given = body.marks && typeof body.marks === 'object' && !Array.isArray(body.marks) ? body.marks : {};
     for (const [id, mark] of Object.entries(given)) {
       if (!now.students.some((s) => s._id === id)) throw new ApiError(409, 'The students of this class have changed. Open it again.');
       if (!MARKS.includes(mark as Mark)) throw new ApiError(400, 'A student is present, absent, late or on leave');
     }
+    if (explicit && !Object.keys(given).length) {
+      throw new ApiError(400, 'Mark at least one student before saving');
+    }
     const moved = new ApiError(409, 'Somebody else has just saved this. Open it again.');
     if (Number(body.rev) !== now.rev) throw moved;
-    const marks = now.students.map((s) => ({ studentId: s._id, mark: (given[s._id] ?? 'P') as Mark }));
+    const marks = explicit
+      ? now.students.filter((s) => given[s._id] !== undefined).map((s) => ({ studentId: s._id, mark: given[s._id] as Mark }))
+      : now.students.map((s) => ({ studentId: s._id, mark: (given[s._id] ?? 'P') as Mark }));
+    const markByStudent = new Map<string, Mark>(marks.map((m) => [m.studentId, m.mark]));
     const at = new Date();
     const key = { classId, day: now.day, subjectId: now.subjectId || null };
-    const changed = now.rev ? now.students.flatMap((s, i) => (s.mark === marks[i]!.mark ? [] : [{ by: userId, at, studentId: s._id, from: s.mark ?? '', to: marks[i]!.mark }])) : [];
+    const changed = now.rev
+      ? now.students.flatMap((s) => {
+          const next = markByStudent.get(s._id) ?? null;
+          if (!next || next === s.mark) return [];
+          return [{ by: userId, at, studentId: s._id, from: s.mark ?? '', to: next }];
+        })
+      : [];
     if (now.rev && !changed.length) return { rev: now.rev };
     if (now.rev) {
       const done = await Attendance.updateOne({ ...key, rev: now.rev }, { $set: { marks }, $push: { changes: { $each: changed } }, $inc: { rev: 1 } });
@@ -184,11 +289,15 @@ export const AttendanceService = {
     const about = [now.class.name, now.subject, now.day === now.today ? 'today' : dayText(now.day)].filter(Boolean).join(' · ');
     const tell = new Map<Mark, string[]>();
     for (const s of now.students) {
-      const mark = marks.find((m) => m.studentId === s._id)!.mark;
-      if (now.rev ? mark !== s.mark : mark !== 'P') tell.set(mark, [...(tell.get(mark) ?? []), s._id]);
+      const mark = markByStudent.get(s._id);
+      if (!mark) continue;
+      if (s.mark ? mark !== s.mark : mark !== 'P') tell.set(mark, [...(tell.get(mark) ?? []), s._id]);
     }
+    const guestSet = new Set<string>(now.students.filter((s: any) => s.guest).map((s: any) => s._id));
     for (const [mark, ids] of tell) {
-      await NotifyService.send(ids, {
+      const realIds = ids.filter((id) => !guestSet.has(id));
+      if (!realIds.length) continue;
+      await NotifyService.send(realIds, {
         kind: 'class', title: now.rev ? `Attendance changed to ${WORD[mark]}` : `Marked ${WORD[mark]}`, body: about,
         screen: 'attendanceRecord', params: { id: String(now.class.institutionId) }
       }, userId);
@@ -196,47 +305,194 @@ export const AttendanceService = {
     return { rev: now.rev + 1 };
   },
 
-  /** Every student of a class with their count: for a month, a custom date range (from/to), or all time. */
-  async report(classId: string, userId: string, month?: unknown, from?: unknown, to?: unknown) {
-    const { cls, rules, manage, own, teaches } = await openClass(classId, userId);
-    const customFrom = readDay(from);
-    const customTo = readDay(to);
+  /** Every student of a class (or one subject) with their count: for a month, a custom date range (from/to), or all time. */
+  async report(classId: string, userId: string, month?: unknown, from?: unknown, to?: unknown, subjectId?: unknown) {
+    const { cls, rules, manage, own, teaches, isDelegate, open } = await openClass(classId, userId);
+    const wantedSubject = subjectId ? String(subjectId).trim() : '';
+    let activeSubject: { _id: string; name: string } | null = null;
+    if (wantedSubject) {
+      const found = cls.subjects.find((s: any) => same(s._id, wantedSubject));
+      if (!found) throw new ApiError(404, 'Subject not found');
+      if (!own && !teaches.some((s: any) => same(s._id, wantedSubject))) {
+        throw new ApiError(403, 'That subject is not yours to view');
+      }
+      activeSubject = { _id: String(found._id), name: found.name };
+    }
+    const scopedLow = minFor(cls, rules, wantedSubject || undefined);
+    const scopedRules: Rules = { ...rules, low: scopedLow };
+    const canEditMin = open && !isDelegate && (manage || own || (!!wantedSubject && teaches.some((s: any) => same(s._id, wantedSubject))));
+    const customFrom = from ? readDay(from) : null;
+    const customTo = to ? readDay(to) : null;
     const span = customFrom && customTo && customFrom <= customTo ? { from: customFrom, to: customTo } : monthOf(month);
-    // A teacher of one subject sees the count of that subject.
-    const sheets = await sheetsOf(cls.institutionId, { classId: cls._id, ...(own ? {} : { subjectId: { $in: teaches.map((s: any) => s._id) } }) }, span?.from, span?.to);
-    const count = new Map<string, Count>(cls.students.map((s: unknown) => [String(s), none()]));
+    const sheetFilter = wantedSubject
+      ? { classId: cls._id, subjectId: new mongoose.Types.ObjectId(wantedSubject) }
+      : { classId: cls._id, ...(own ? {} : { subjectId: { $in: teaches.map((s: any) => s._id) } }) };
+    const sheets = await sheetsOf(cls.institutionId, sheetFilter, span?.from, span?.to);
+    const enrolledSeed = wantedSubject
+      ? enrolledIdsFor(cls, wantedSubject)
+      : own
+        ? allClassStudentIds(cls)
+        : [...new Set<string>(teaches.flatMap((s: any) => enrolledIdsFor(cls, String(s._id))))];
+    const enrolledSet = new Set<string>(enrolledSeed);
+    const count = new Map<string, Count>(enrolledSeed.map((s) => [s, none()]));
     for (const s of sheets) for (const m of s.marks) {
       const n = count.get(String(m.studentId)) ?? none();
       n[m.mark as Mark]++;
       count.set(String(m.studentId), n);
     }
     const people: any[] = await User.find({ _id: { $in: [...count.keys()] } }).select('displayName username avatar').lean();
-    const students = people.map((p) => {
-      const n = count.get(String(p._id))!;
+    const guestMap = new Map<string, string>((cls.guestStudents ?? []).map((g: any) => [String(g._id), g.name]));
+    const students = [...count.keys()].flatMap((id) => {
+      const p = people.find((x) => same(x._id, id));
+      const guestName = guestMap.get(id);
+      if (!p && !guestName) return [];
+      const n = count.get(id)!;
       const percent = percentOf(n, rules);
-      return { _id: String(p._id), displayName: p.displayName, username: p.username, avatar: p.avatar, ...n, percent, low: percent !== null && percent < rules.low, left: !cls.students.some((s: unknown) => same(s, p._id)) };
+      return [{
+        _id: id,
+        displayName: p ? p.displayName : guestName!,
+        username: p?.username ?? '',
+        avatar: p?.avatar,
+        guest: !p,
+        ...n,
+        percent,
+        low: percent !== null && percent < scopedLow,
+        left: !enrolledSet.has(id)
+      }];
     }).sort((a, b) => Number(a.left) - Number(b.left) || a.displayName.localeCompare(b.displayName));
     const label = customFrom && customTo ? `${customFrom}_to_${customTo}` : span ? String(month) : null;
-    return { class: { _id: cls._id, name: cls.name, institutionId: cls.institutionId }, rules, manage, month: label, today: dayOf(), taken: sheets.length, students, sheets };
+    const attendanceBy = classMode(cls, rules) === 'subject' ? 'subject' : 'class';
+    const today = dayOf();
+    const byDay = new Map<string, Record<string, Mark>>();
+    for (const s of sheets) {
+      const m: Record<string, Mark> = byDay.get(s.day) ?? {};
+      for (const x of s.marks) m[String(x.studentId)] = x.mark as Mark;
+      byDay.set(s.day, m);
+    }
+    const register: { day: string; taken: boolean; marks: Record<string, Mark> }[] = [];
+    if (sheets.length) {
+      const lastDay = today >= sheets[sheets.length - 1].day ? today : sheets[sheets.length - 1].day;
+      const firstPossible = sheets[0].day;
+      const minStart = addDays(lastDay, -399);
+      const startDay = firstPossible < minStart ? minStart : firstPossible;
+      for (let d = startDay; d <= lastDay; d = addDays(d, 1)) {
+        register.push({ day: d, taken: byDay.has(d), marks: byDay.get(d) ?? {} });
+      }
+    }
+    return { class: { _id: cls._id, name: cls.name, institutionId: cls.institutionId }, subject: activeSubject, attendanceBy, rules: scopedRules, manage, canEditMin, month: label, today, taken: sheets.length, students, register, sheets };
   },
 
-  async file(classId: string, userId: string, month?: string, from?: string, to?: string) {
-    const r = await this.report(classId, userId, month, from, to);
-    const head = r.sheets.map((s) => [s.day, s.subject].filter(Boolean).join(' '));
-    const of = (s: any, id: string) => s.marks.find((m: any) => same(m.studentId, id))?.mark ?? '';
-    const rows = [
-      ['Name', 'Username', 'Present', 'Late', 'Absent', 'On leave', 'Percent (%)', ...head],
-      ...r.students.map((s) => [s.displayName, s.username, s.P, s.L, s.A, s.E, s.percent ?? '', ...r.sheets.map((x) => of(x, s._id))]),
-      [],
-      ['Legend', 'P = Present', 'A = Absent', 'L = Late', 'E = On leave']
+  async file(classId: string, userId: string, month?: string, from?: string, to?: string, subjectId?: string) {
+    const r = await this.report(classId, userId, month, from, to, subjectId);
+    const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    const YEAR_BG = ['FFE8F0FE', 'FFFEF3C7', 'FFE6F4EA', 'FFF3E8FF', 'FFFCE7F3', 'FFE0F2FE'];
+    const formatDate = (iso: string) => {
+      const [y, m, d] = iso.split('-');
+      return `${Number(d)} ${MONTHS[Number(m) - 1]} '${y.slice(2)}`;
+    };
+    const yearFill = (iso: string): ExcelJS.Fill => ({
+      type: 'pattern',
+      pattern: 'solid',
+      fgColor: { argb: YEAR_BG[Number(iso.slice(0, 4)) % YEAR_BG.length] }
+    });
+    const thinBorder: Partial<ExcelJS.Borders> = {
+      top: { style: 'thin', color: { argb: 'FFD6D3C9' } },
+      left: { style: 'thin', color: { argb: 'FFD6D3C9' } },
+      bottom: { style: 'thin', color: { argb: 'FFD6D3C9' } },
+      right: { style: 'thin', color: { argb: 'FFD6D3C9' } }
+    };
+    const headerBorder: Partial<ExcelJS.Borders> = {
+      top: { style: 'medium', color: { argb: 'FF1A1A1A' } },
+      left: { style: 'thin', color: { argb: 'FFD6D3C9' } },
+      bottom: { style: 'medium', color: { argb: 'FF1A1A1A' } },
+      right: { style: 'thin', color: { argb: 'FFD6D3C9' } }
+    };
+
+    const dateCols = r.register.length
+      ? r.register
+      : from && to && from === to
+        ? [{ day: from, taken: false, marks: {} as Record<string, Mark> }]
+        : [];
+
+    const wb = new ExcelJS.Workbook();
+    const sheetTitle = (r.subject?.name || r.class.name || 'Attendance').replace(/[\\/?*[\]:]/g, ' ').trim().slice(0, 31) || 'Attendance';
+    const ws = wb.addWorksheet(sheetTitle, {
+      views: [{ state: 'frozen', xSplit: 1, ySplit: 1 }]
+    });
+
+    ws.columns = [
+      { header: 'Name', key: 'name', width: 24 },
+      { header: 'Present', key: 'present', width: 9 },
+      { header: 'Absent', key: 'absent', width: 9 },
+      { header: 'Percent', key: 'percent', width: 10 },
+      ...dateCols.map((col) => ({ header: formatDate(col.day), key: col.day, width: 12 }))
     ];
-    const ws = XLSX.utils.aoa_to_sheet(rows);
-    ws['!cols'] = [{ wch: 24 }, { wch: 16 }, { wch: 9 }, { wch: 8 }, { wch: 8 }, { wch: 10 }, { wch: 12 }, ...head.map(() => ({ wch: 14 }))];
-    const wb = XLSX.utils.book_new();
-    XLSX.utils.book_append_sheet(wb, ws, 'Attendance');
-    const body = XLSX.write(wb, { type: 'buffer', bookType: 'xlsx' }) as Buffer;
+
+    // Style header row
+    const headRow = ws.getRow(1);
+    headRow.height = 24;
+    headRow.eachCell((cell, colNumber) => {
+      cell.font = { bold: true, size: 10, color: { argb: 'FF1A1A1A' } };
+      cell.alignment = { vertical: 'middle', horizontal: colNumber === 1 ? 'left' : 'center' };
+      cell.border = headerBorder;
+      if (colNumber >= 5) {
+        const col = dateCols[colNumber - 5];
+        cell.fill = yearFill(col.day);
+      } else {
+        cell.fill = { type: 'pattern', pattern: 'solid', fgColor: { argb: 'FFF5F1E8' } };
+      }
+    });
+
+    // Data rows
+    r.students.forEach((st, idx) => {
+      const rowValues = [
+        st.displayName,
+        st.P,
+        st.A,
+        st.percent === null ? '–' : `${st.percent}%`,
+        ...dateCols.map((col) => col.marks[st._id] ?? '–')
+      ];
+      const row = ws.addRow(rowValues);
+      row.height = 20;
+      const isAlt = idx % 2 === 1;
+      const baseFill: ExcelJS.Fill = {
+        type: 'pattern',
+        pattern: 'solid',
+        fgColor: { argb: isAlt ? 'FFFAF9F6' : 'FFFFFFFF' }
+      };
+
+      row.eachCell((cell, colNumber) => {
+        cell.border = thinBorder;
+        cell.alignment = { vertical: 'middle', horizontal: colNumber === 1 ? 'left' : 'center' };
+        if (colNumber === 1) {
+          cell.font = { bold: true, size: 10, color: { argb: st.low ? 'FFB42318' : 'FF1A1A1A' } };
+          cell.fill = st.low ? { type: 'pattern', pattern: 'solid', fgColor: { argb: 'FFFFF1EE' } } : baseFill;
+        } else if (colNumber === 4) {
+          cell.font = { bold: true, size: 10, color: { argb: st.percent === null ? 'FF6B7280' : st.low ? 'FFB42318' : 'FF17693A' } };
+          cell.fill = st.low ? { type: 'pattern', pattern: 'solid', fgColor: { argb: 'FFFFF1EE' } } : baseFill;
+        } else if (colNumber >= 5) {
+          const val = String(cell.value ?? '–');
+          if (val === 'P') {
+            cell.fill = { type: 'pattern', pattern: 'solid', fgColor: { argb: 'FFE3F6EA' } };
+            cell.font = { bold: true, size: 10, color: { argb: 'FF17693A' } };
+          } else if (val === 'A') {
+            cell.fill = { type: 'pattern', pattern: 'solid', fgColor: { argb: 'FFFFE1DC' } };
+            cell.font = { bold: true, size: 10, color: { argb: 'FFB42318' } };
+          } else {
+            cell.fill = baseFill;
+            cell.font = { bold: false, size: 10, color: { argb: 'FF9CA3AF' } };
+          }
+        } else {
+          cell.font = { size: 10, color: { argb: 'FF1A1A1A' } };
+          cell.fill = baseFill;
+        }
+      });
+    });
+
+    const raw = await wb.xlsx.writeBuffer();
+    const body = Buffer.from(raw);
     return {
-      name: `${r.class.name} attendance ${r.month ?? 'all'}`.trim(),
+      name: `${r.class.name}${r.subject ? ` ${r.subject.name}` : ''} attendance ${r.month ?? 'all'}`.trim(),
       body,
       type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
       ext: 'xlsx'
@@ -291,7 +547,11 @@ export const AttendanceService = {
       return { attendance: { percent, low: percent !== null && percent < rules.low } };
     }
     const classes = await Class.find({ institutionId: institution._id, $or: [{ teacherId: userId }, { 'subjects.teacherId': userId }] });
-    const mine = classes.flatMap((k: any) => (k.students.length ? slotsOf(k, rules).filter((s: any) => same(s.teacherId, userId)).map((s: any) => `${k._id}/${s.subjectId}`) : []));
+    const mine = classes.flatMap((k: any) =>
+      slotsOf(k, rules)
+        .filter((s: any) => same(s.teacherId, userId) && enrolledIdsFor(k, s.subjectId).length > 0)
+        .map((s: any) => `${k._id}/${s.subjectId}`)
+    );
     const today = dayOf();
     const done = mine.length ? (await Attendance.find({ classId: { $in: classes.map((k: any) => k._id) }, day: today }).select('classId subjectId').lean()).map((s: any) => `${s.classId}/${s.subjectId ?? ''}`) : [];
     const off = mine.length > 0 && (await holidays(institution._id, today, today)).has(today);

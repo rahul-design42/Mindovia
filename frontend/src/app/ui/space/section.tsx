@@ -33,7 +33,7 @@ export default function SpaceSectionScreen() {
           canManageCal ? (
             <IconButton icon="gear" label="Calendar settings" onPress={() => setCalendarSettings((v) => !v)} />
           ) : canAddClass ? (
-            <IconButton icon={addingClass ? 'close' : 'plus'} label="New class" bg={c.yellow} onPress={() => setAddingClass((v) => !v)} />
+            <IconButton icon="plus" label="New class" bg={c.yellow} onPress={() => setAddingClass(true)} />
           ) : undefined
         }
       />

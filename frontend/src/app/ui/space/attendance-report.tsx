@@ -1,170 +1,357 @@
 import { useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
+import { KeyboardAvoidingView, Modal, Platform, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 
 import api from '@/services/api';
-import { Note, TINTS, useAction, useLoad, Waiting } from '@/ui/data';
-import { plural } from '@/ui/exams';
+import { Note, useAction, useLoad, Waiting } from '@/ui/data';
+import { Menu } from '@/ui/dialog';
 import { download } from '@/ui/files';
-import { Body, Button, Card, Col, go, Header, IconButton, Link, Press, Row, Screen, T, Tabs, Tag } from '@/ui/kit';
-import { Avatar } from '@/ui/pictures';
-import { type Counts, pct, type Rules } from '@/ui/space/attendance';
+import { Body, Button, Card, Col, Field, go, Header, IconButton, Row, Screen, T } from '@/ui/kit';
+import { type Counts, type Mark, pct, type Rules } from '@/ui/space/attendance';
 import { Quiet } from '@/ui/space/shared';
 import { c } from '@/ui/theme';
-import { Grid } from '@/ui/wide';
-import { dateOf, DayDialog, dayKey, dayName } from '@/ui/when';
+import { dayKey } from '@/ui/when';
+
+type RegisterDay = { day: string; taken: boolean; marks: Record<string, Mark> };
 
 type Report = {
   class: { _id: string; name: string; institutionId: string };
+  subject?: { _id: string; name: string } | null;
+  attendanceBy?: 'class' | 'subject';
   rules: Rules;
+  manage?: boolean;
+  canEditMin?: boolean;
+  today: string;
   taken: number;
-  students: ({ _id: string; displayName: string; avatar?: string; percent: number | null; low: boolean; left: boolean } & Counts)[];
+  students: ({ _id: string; displayName: string; avatar?: string; guest?: boolean; percent: number | null; low: boolean; left: boolean } & Counts)[];
+  register?: RegisterDay[];
 };
 
-const MODES = ['This month', 'This week', 'Whole year', 'All', 'Custom'] as const;
-
-const weekBounds = () => {
-  const now = new Date();
-  const diff = (now.getDay() + 6) % 7; // Monday start
-  const start = new Date(now.getFullYear(), now.getMonth(), now.getDate() - diff);
-  return { from: dayKey(start), to: dayKey(now) };
+const CELL_BG: Record<Mark, string> = {
+  P: '#E3F6EA',
+  A: '#FFE1DC',
+  L: '#FFF4C8',
+  E: '#E3EEFF',
 };
 
-const yearBounds = () => {
-  const now = new Date();
-  const start = new Date(now.getFullYear(), 0, 1);
-  return { from: dayKey(start), to: dayKey(now) };
+const CELL_TEXT: Record<Mark, string> = {
+  P: '#17693A',
+  A: '#B42318',
+  L: '#8A5A00',
+  E: '#1D4ED8',
 };
 
-/** Everyone in a class with their attendance and native .xlsx Excel export. Params: id (class). */
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'] as const;
+const YEAR_BG = ['#E8F0FE', '#FEF3C7', '#E6F4EA', '#F3E8FF', '#FCE7F3', '#E0F2FE'] as const;
+const yearBg = (iso: string) => YEAR_BG[Number(iso.slice(0, 4)) % YEAR_BG.length];
+const shortDay = (iso: string) => {
+  const [y, m, d] = iso.split('-');
+  return { top: `${Number(d)} ${MONTHS[Number(m) - 1]}`, yr: `'${y.slice(2)}` };
+};
+
+/** Compact attendance register: pinned student names on the left, scrollable date columns on the right. */
 export default function AttendanceReportScreen() {
-  const { id } = useLocalSearchParams<{ id?: string }>();
+  const { id, subject, subjectName } = useLocalSearchParams<{ id?: string; subject?: string; subjectName?: string }>();
   const today = dayKey(new Date());
-  const [mode, setMode] = useState(0); // 0 Month, 1 Week, 2 Year, 3 All, 4 Custom
-  const [month, setMonth] = useState(today.slice(0, 7));
-  const [customFrom, setCustomFrom] = useState(weekBounds().from);
-  const [customTo, setCustomTo] = useState(today);
-  const [picking, setPicking] = useState<'from' | 'to' | null>(null);
-  const [low, setLow] = useState(false);
+  const [downloadMenu, setDownloadMenu] = useState(false);
+  const [editingMin, setEditingMin] = useState(false);
+  const [minInput, setMinInput] = useState('');
+  const minAct = useAction();
 
-  const range =
-    mode === 1 ? weekBounds() : mode === 2 ? yearBounds() : mode === 4 ? { from: customFrom, to: customTo } : null;
-  const query = range
-    ? `from=${range.from}&to=${range.to}`
-    : mode === 0
-      ? `month=${month}`
-      : 'month=';
-
+  const query = `month=${subject ? `&subject=${encodeURIComponent(subject)}` : ''}`;
   const { data, error, viewing, reload } = useLoad<Report>(id ? `/attendance/class/${id}/report?${query}` : null);
   const { busy, error: problem, run } = useAction();
 
-  const turn = (by: number) => {
-    const d = dateOf(`${month}-01`);
-    setMonth(dayKey(new Date(d.getFullYear(), d.getMonth() + by, 1)).slice(0, 7));
-  };
-
-  const save = () =>
+  const exportFile = (scope: 'today' | 'all') =>
     run(async () => {
-      const body = range ? { from: range.from, to: range.to } : { month: mode === 0 ? month : '' };
+      const targetDay = data?.today || today;
+      const body = {
+        ...(scope === 'today' ? { from: targetDay, to: targetDay } : { month: '' }),
+        ...(subject ? { subjectId: subject } : {}),
+      };
       const res = await api.post(`/attendance/class/${id}/download`, body);
       await download(res.data.data.path);
     });
 
-  const short = data?.students.filter((s) => s.low) ?? [];
-  const shown = low ? short : (data?.students ?? []);
+  const headerTitle = subjectName || data?.subject?.name || data?.class.name || 'Attendance';
+  const headerSubtitle = subject || data?.subject ? data?.class.name : 'Attendance register';
+  const register = data?.register ?? [];
 
   return (
     <Screen size="page">
       <Header
-        title="Attendance report"
-        subtitle={data?.class.name}
-        right={data?.taken && !viewing ? <IconButton icon="download" label="Export Excel (.xlsx)" onPress={busy ? undefined : save} /> : undefined}
+        title={headerTitle}
+        subtitle={headerSubtitle}
+        right={
+          data ? (
+            <Row gap={8}>
+              {data.taken && !viewing ? (
+                <IconButton
+                  icon="download"
+                  label="Download attendance"
+                  onPress={busy ? undefined : () => setDownloadMenu(true)}
+                />
+              ) : null}
+              {(data.canEditMin ?? data.manage) && !viewing ? (
+                <IconButton
+                  icon="gear"
+                  label="Minimum attendance percentage"
+                  onPress={() => {
+                    setMinInput(String(data.rules.low));
+                    minAct.setError('');
+                    setEditingMin(true);
+                  }}
+                />
+              ) : null}
+            </Row>
+          ) : undefined
+        }
       />
-      <Body>
-        <Tabs items={[...MODES]} scroll initial={mode} onChange={setMode} />
-
-        {mode === 0 ? (
-          <Row gap={10}>
-            <T size={19} lh={24} w={800} heading style={{ flex: 1 }}>
-              {dateOf(`${month}-01`).toLocaleDateString('en-IN', { month: 'long', year: 'numeric' })}
-            </T>
-            <IconButton icon="back" label="Earlier month" onPress={() => turn(-1)} />
-            <IconButton
-              icon="next"
-              label="Later month"
-              onPress={month >= today.slice(0, 7) ? undefined : () => turn(1)}
-              style={{ opacity: month >= today.slice(0, 7) ? 0.4 : 1 }}
-            />
-          </Row>
-        ) : mode === 4 ? (
-          <Row gap={10} style={{ alignItems: 'center' }}>
-            <Button title={`From: ${dayName(customFrom)}`} bg={c.white} flex height={42} onPress={() => setPicking('from')} />
-            <Button title={`To: ${dayName(customTo)}`} bg={c.white} flex height={42} onPress={() => setPicking('to')} />
-          </Row>
-        ) : range ? (
-          <T size={15} lh={20} w={700} color={c.soft}>
-            {`${dayName(range.from)} – ${dayName(range.to)}`}
-          </T>
+      <Body gap={10}>
+        {data ? (
+          <View style={{ alignItems: 'center' }}>
+            <View
+              style={{
+                backgroundColor: c.cream,
+                borderWidth: 1.5,
+                borderColor: c.ink,
+                borderRadius: 999,
+                paddingHorizontal: 12,
+                paddingVertical: 4,
+              }}
+            >
+              <T size={12} lh={16} w={800} color={c.ink}>
+                {`Minimum attendance = ${data.rules.low}%`}
+              </T>
+            </View>
+          </View>
         ) : null}
-
         <Note bad text={problem} />
 
         {!data ? (
-          <Waiting error={id ? error : 'Open a class first.'} retry={reload} />
+          <Waiting error={id ? error : 'Open a class or subject first.'} retry={reload} />
+        ) : !data.students.length ? (
+          <Quiet text={subject ? 'No students in this subject yet.' : 'No students in this class yet.'} />
         ) : !data.taken ? (
-          <Quiet text="No attendance taken in this time range." />
+          <Quiet text="No attendance taken yet." />
+        ) : !register.length ? (
+          <Card lift={3} pad={[8, 12]} gap={6}>
+            {data.students.map((st) => (
+              <Row key={st._id} gap={10} style={{ minHeight: 34, alignItems: 'center' }}>
+                <T size={13} lh={16} w={700} lines={1} style={{ flex: 1 }}>
+                  {st.displayName}
+                </T>
+                <T size={12} lh={15} w={700} color={c.soft}>
+                  {`${st.P}P · ${st.A}A`}
+                </T>
+                <T size={12} lh={15} w={800} color={st.percent === null ? c.soft : st.low ? '#B42318' : '#17693A'}>
+                  {pct(st.percent)}
+                </T>
+              </Row>
+            ))}
+          </Card>
         ) : (
-          <>
-            <Card lift={3} pad={[10, 14]} gap={10} style={{ flexDirection: 'row', alignItems: 'center' }}>
-              <T w={700} style={{ flex: 1 }}>
-                {data.rules.by === 'subject' ? `Taken ${data.taken} times` : plural(data.taken, 'day')}
-              </T>
-              {short.length ? <Link title={low ? 'Show everyone' : `${short.length} below ${data.rules.low}%`} onPress={() => setLow(!low)} /> : null}
-              {!viewing ? <Button title={busy ? 'Exporting…' : 'Excel'} icon="download" bg={c.green} height={38} padX={12} off={busy} onPress={save} /> : null}
-            </Card>
-            <Grid rows min={400}>
-              {shown.map((s, i) => (
-                <Press
-                  key={s._id}
-                  row
-                  gap={12}
-                  disabled={s.left}
-                  onPress={() => go('attendanceRecord', { id: data.class.institutionId, user: s._id, name: s.displayName })}
-                >
-                  <Avatar uri={s.avatar} name={s.displayName} size={42} bg={TINTS[i % TINTS.length]} />
-                  <Col flex>
-                    <T size={17} w={700} lines={1}>
-                      {s.displayName}
+          <Card lift={3} pad={[0, 0]} gap={0}>
+            <View style={[s.table, { borderRadius: 18, overflow: 'hidden' }]}>
+              {/* Pinned left column: student names */}
+              <View style={s.leftCol}>
+                <View style={[s.headCell, s.nameHead]}>
+                  <T size={11} lh={14} w={800} color={c.soft}>
+                    STUDENT
+                  </T>
+                </View>
+                {data.students.map((st, idx) => (
+                  <Pressable
+                    key={st._id}
+                    disabled={st.left || !!st.guest}
+                    onPress={() => go('attendanceRecord', { id: data.class.institutionId, user: st._id, name: st.displayName })}
+                    style={[
+                      s.nameCell,
+                      idx % 2 === 1 && s.altRow,
+                      st.low && { backgroundColor: '#FFF1EE' },
+                    ]}
+                  >
+                    <T size={12} lh={15} w={700} lines={1} color={st.low ? '#B42318' : c.ink} style={{ flex: 1 }}>
+                      {st.displayName}
                     </T>
-                    <T size={14} lh={18} w={600} color={c.soft} lines={1}>
-                      {[`${s.P} present`, s.L ? `${s.L} late` : '', s.A ? `${s.A} absent` : '', s.E ? `${s.E} on leave` : '', s.left ? 'left the class' : '']
-                        .filter(Boolean)
-                        .join(' · ')}
+                    <T size={11} lh={14} w={800} color={st.percent === null ? c.soft : st.low ? '#B42318' : '#17693A'}>
+                      {pct(st.percent)}
                     </T>
-                  </Col>
-                  <Tag title={pct(s.percent)} bg={s.percent === null ? c.white : s.low ? c.coral : c.green} style={{ alignSelf: 'center' }} />
-                </Press>
-              ))}
-            </Grid>
-          </>
+                  </Pressable>
+                ))}
+              </View>
+
+              {/* Scrollable right columns: dates from first marked day through today */}
+              <ScrollView horizontal showsHorizontalScrollIndicator={true} style={{ flex: 1 }}>
+                <View>
+                  <View style={s.row}>
+                    {register.map((col) => {
+                      const label = shortDay(col.day);
+                      const isToday = col.day === data.today;
+                      return (
+                        <View
+                          key={col.day}
+                          style={[
+                            s.headCell,
+                            s.dayCell,
+                            { backgroundColor: yearBg(col.day) },
+                            isToday && { borderBottomWidth: 2.5, borderBottomColor: c.ink },
+                          ]}
+                        >
+                          <T size={9} lh={11} w={800} color={col.taken ? c.ink : c.soft} lines={1}>
+                            {label.top}
+                          </T>
+                          <T size={8} lh={10} w={700} color={col.taken ? c.ink : c.soft} lines={1}>
+                            {label.yr}
+                          </T>
+                        </View>
+                      );
+                    })}
+                  </View>
+                  {data.students.map((st, idx) => (
+                    <View key={st._id} style={s.row}>
+                      {register.map((col) => {
+                        const mark = col.marks[st._id];
+                        return (
+                          <View
+                            key={col.day}
+                            style={[
+                              s.markCell,
+                              idx % 2 === 1 && s.altRow,
+                              mark ? { backgroundColor: CELL_BG[mark] } : undefined,
+                            ]}
+                          >
+                            <T
+                              size={11}
+                              lh={14}
+                              w={800}
+                              color={mark ? CELL_TEXT[mark] : '#9CA3AF'}
+                            >
+                              {mark ?? '–'}
+                            </T>
+                          </View>
+                        );
+                      })}
+                    </View>
+                  ))}
+                </View>
+              </ScrollView>
+            </View>
+          </Card>
         )}
+
+        {data?.students.length && register.length ? (
+          <Row gap={12} style={{ flexWrap: 'wrap', paddingHorizontal: 2 }}>
+            <T size={11} lh={14} w={700} color={c.soft}>
+              P = Present · A = Absent · – = Not marked
+            </T>
+          </Row>
+        ) : null}
       </Body>
-      {picking ? (
-        <DayDialog
-          value={picking === 'from' ? customFrom : customTo}
-          max={today}
-          onClose={() => setPicking(null)}
-          onPick={(d) => {
-            if (picking === 'from') {
-              setCustomFrom(d);
-              if (d > customTo) setCustomTo(d);
-            } else {
-              setCustomTo(d);
-              if (d < customFrom) setCustomFrom(d);
-            }
-            setPicking(null);
-          }}
-        />
-      ) : null}
+
+      <Menu
+        open={downloadMenu}
+        title="Download register"
+        onClose={() => setDownloadMenu(false)}
+        items={[
+          { title: 'Today', icon: 'calendar', onPress: () => void exportFile('today') },
+          { title: 'Full register', icon: 'download', onPress: () => void exportFile('all') },
+        ]}
+      />
+
+      <Modal
+        visible={editingMin && !!data}
+        transparent
+        animationType="fade"
+        statusBarTranslucent
+        onRequestClose={() => (minAct.busy ? undefined : setEditingMin(false))}
+      >
+        <Pressable
+          accessible={false}
+          style={{ flex: 1, backgroundColor: 'rgba(26,26,26,0.45)', justifyContent: 'center', padding: 24 }}
+          onPress={() => (minAct.busy ? undefined : setEditingMin(false))}
+        >
+          <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined} style={{ width: '100%', maxWidth: 400, alignSelf: 'center' }}>
+            <Pressable accessible={false}>
+              <Card lift={6} pad={[18, 18]} gap={12}>
+                <T size={20} lh={26} w={800} heading>
+                  Minimum attendance
+                </T>
+                <Field
+                  label="Percentage (0–100)"
+                  value={minInput}
+                  onChangeText={(v) => setMinInput(v.replace(/\D/g, '').slice(0, 3))}
+                  keyboardType="number-pad"
+                  autoFocus
+                />
+                <Note bad text={minAct.error} />
+                <Row gap={10}>
+                  <Button title="Cancel" height={44} flex off={minAct.busy} onPress={() => setEditingMin(false)} />
+                  <Button
+                    title={minAct.busy ? 'Saving…' : 'Save'}
+                    bg={c.green}
+                    height={44}
+                    flex
+                    off={minAct.busy || !minInput || Number(minInput) > 100}
+                    onPress={() =>
+                      minAct.run(async () => {
+                        await api.put(`/attendance/class/${id}/min`, {
+                          low: Number(minInput),
+                          ...(subject ? { subjectId: subject } : {}),
+                        });
+                        await reload();
+                        setEditingMin(false);
+                      })
+                    }
+                  />
+                </Row>
+              </Card>
+            </Pressable>
+          </KeyboardAvoidingView>
+        </Pressable>
+      </Modal>
     </Screen>
   );
 }
+
+const s = StyleSheet.create({
+  table: { flexDirection: 'row', width: '100%' },
+  leftCol: { width: 148, borderRightWidth: 1.5, borderColor: c.ink, backgroundColor: c.white },
+  row: { flexDirection: 'row' },
+  headCell: {
+    height: 30,
+    justifyContent: 'center',
+    borderBottomWidth: 1.5,
+    borderColor: c.ink,
+    backgroundColor: c.cream,
+  },
+  nameHead: { paddingHorizontal: 8 },
+  dayCell: {
+    width: 46,
+    alignItems: 'center',
+    justifyContent: 'center',
+    borderRightWidth: 1,
+    borderColor: c.line,
+  },
+  nameCell: {
+    height: 30,
+    paddingHorizontal: 8,
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 6,
+    borderBottomWidth: 1,
+    borderColor: c.line,
+    backgroundColor: c.white,
+  },
+  markCell: {
+    width: 46,
+    height: 30,
+    alignItems: 'center',
+    justifyContent: 'center',
+    borderRightWidth: 1,
+    borderBottomWidth: 1,
+    borderColor: c.line,
+    backgroundColor: c.white,
+  },
+  altRow: { backgroundColor: '#FAF9F6' },
+});

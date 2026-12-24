@@ -1,14 +1,12 @@
 import { useState } from 'react';
 import { View } from 'react-native';
 
-import api from '@/services/api';
-import { Note, useAction, useFresh, useLoad, Waiting } from '@/ui/data';
+import { Note, useFresh, useLoad, Waiting } from '@/ui/data';
 import { plural } from '@/ui/exams';
 import { Icon } from '@/ui/icons';
-import { CheckLine } from '@/ui/inputs';
-import { Button, Card, Col, Field, go, Link, Press, Row, T, Tabs, Tag, Tile } from '@/ui/kit';
+import { Card, Col, go, Press, Row, T, Tag, Tile } from '@/ui/kit';
 import { c } from '@/ui/theme';
-import { FORM, Grid, Split } from '@/ui/wide';
+import { Grid, Split } from '@/ui/wide';
 import { dateOf, dayKey, dayName, MonthGrid } from '@/ui/when';
 
 import { can, Heading, Quiet, type Space } from './shared';
@@ -34,93 +32,104 @@ type Overview = {
   manage: boolean;
   today: string;
   holiday: string | null;
-  classes: { _id: string; name: string; students: number; slots: { subjectId: string; subject: string; mine: boolean; taken: boolean; away: number }[] }[];
+  classes: {
+    _id: string;
+    name: string;
+    attendanceBy?: 'class' | 'subject';
+    students: number;
+    slots: { subjectId: string; subject: string; students?: number; mine: boolean; taken: boolean; away: number }[];
+  }[];
 };
 function Staff({ space }: { space: Space }) {
   const { data, error, viewing, reload } = useLoad<Overview>(`/attendance/space/${space._id}`);
   useFresh(reload);
-  const [setting, setSetting] = useState(false);
   if (!data) return <Waiting error={error} retry={reload} />;
   return (
     <>
-      <Row style={{ justifyContent: 'space-between' }}>
-        <Heading title={dayName(data.today)} />
-        {data.manage ? <Link title={setting ? 'Close' : 'How it is taken'} onPress={() => setSetting(!setting)} /> : null}
-      </Row>
-      {viewing ? (
-        <Quiet text={[data.rules.by === 'subject' ? 'Taken in each subject' : 'Taken once a day', `low below ${data.rules.low}%`, data.rules.leaveCounts ? 'leave counts as absence' : ''].filter(Boolean).join(' · ')} />
-      ) : null}
-      {setting ? (
-        <RulesCard
-          institution={space._id}
-          rules={data.rules}
-          done={async () => {
-            await reload();
-            setSetting(false);
-          }}
-        />
-      ) : null}
+      <Heading title={dayName(data.today)} />
       {data.holiday ? <Note icon="calendar" text={`Holiday today: ${data.holiday}`} /> : null}
       {data.classes.length === 0 ? <Quiet text={viewing ? 'No classes yet.' : 'No classes of yours yet.'} /> : null}
       <Grid min={400}>
-        {data.classes.map((k) => (
-          <Card key={k._id} lift={4} gap={10}>
-            <Row gap={12}>
-              <Tile size={42} bg={c.purple}>
-                <Icon name="grad" size={20} />
-              </Tile>
-              <Col flex>
-                <T size={17} w={700} lines={1}>
-                  {k.name}
-                </T>
-                <T size={14} lh={18} w={600} color={c.soft}>
-                  {plural(k.students, 'student')}
-                </T>
-              </Col>
-              <Link title="Report" onPress={() => go('attendanceReport', { id: k._id })} />
-            </Row>
-            {k.students && !data.holiday
-              ? k.slots.map((s) => (
-                <Press
-                  key={s.subjectId}
-                  row
-                  gap={10}
-                  label={`${k.name} ${s.subject} attendance`}
-                  onPress={() => go('attendanceSheet', { id: k._id, subject: s.subjectId })}
-                  style={{ minHeight: 48, paddingHorizontal: 12, borderWidth: 2, borderColor: c.ink, borderRadius: 14, backgroundColor: s.taken ? c.white : s.mine ? c.yellow : c.white }}
-                >
-                  <T w={700} style={{ flex: 1 }} lines={1}>
-                    {s.subject || (s.taken ? 'Marked' : viewing ? 'Not taken yet' : 'Take attendance')}
+        {data.classes.map((k) => {
+          const isSubjectWise = k.attendanceBy === 'subject';
+          if (!isSubjectWise) {
+            const slot = k.slots[0];
+            return (
+              <Press
+                key={k._id}
+                label={`${k.name} attendance report`}
+                onPress={() => go('attendanceReport', { id: k._id })}
+              >
+                <Card lift={4} gap={12} style={{ flexDirection: 'row', alignItems: 'center' }}>
+                  <Tile size={42} bg={c.purple}>
+                    <Icon name="grad" size={20} />
+                  </Tile>
+                  <Col flex>
+                    <T size={17} w={700} lines={1}>
+                      {k.name}
+                    </T>
+                    <T size={14} lh={18} w={600} color={c.soft}>
+                      {plural(k.students, 'student')}
+                    </T>
+                  </Col>
+                  <Icon name="chevron" size={20} stroke={2.5} />
+                </Card>
+              </Press>
+            );
+          }
+          return (
+            <Card key={k._id} lift={4} gap={10}>
+              <Row gap={12}>
+                <Tile size={42} bg={c.purple}>
+                  <Icon name="grad" size={20} />
+                </Tile>
+                <Col flex>
+                  <T size={17} w={700} lines={1}>
+                    {k.name}
                   </T>
-                  {s.taken ? <Tag title={s.away ? `${s.away} absent` : 'Nobody absent'} bg={s.away ? c.coral : c.green} style={{ alignSelf: 'center' }} /> : <Icon name="chevron" size={20} stroke={2.5} />}
-                </Press>
-              ))
-              : null}
-          </Card>
-        ))}
+                  <T size={14} lh={18} w={600} color={c.soft}>
+                    {plural(k.students, 'student')}
+                  </T>
+                </Col>
+              </Row>
+              {k.slots.length === 0 ? (
+                <Quiet text="No subjects yet." />
+              ) : (
+                k.slots.map((s) => (
+                  <Press
+                    key={s.subjectId}
+                    row
+                    gap={10}
+                    label={`${k.name} ${s.subject} attendance report`}
+                    onPress={() => go('attendanceReport', { id: k._id, subject: s.subjectId, subjectName: s.subject })}
+                    style={{
+                      minHeight: 48,
+                      paddingHorizontal: 12,
+                      borderWidth: 2,
+                      borderColor: c.ink,
+                      borderRadius: 14,
+                      backgroundColor: c.white,
+                    }}
+                  >
+                    <Col flex>
+                      <T w={700} lines={1}>
+                        {s.subject || k.name}
+                      </T>
+                      {s.students !== undefined ? (
+                        <T size={12} lh={16} w={600} color={c.soft}>
+                          {plural(s.students, 'student')}
+                        </T>
+                      ) : null}
+                    </Col>
+                    <Icon name="chevron" size={20} stroke={2.5} />
+                  </Press>
+                ))
+              )}
+            </Card>
+          );
+        })}
       </Grid>
     </>
-  );
-}
-
-function RulesCard({ institution, rules, done }: { institution: string; rules: Rules; done: () => Promise<void> }) {
-  const [by, setBy] = useState(rules.by);
-  const [low, setLow] = useState(String(rules.low));
-  const [leaveCounts, setLeaveCounts] = useState(rules.leaveCounts);
-  const { busy, error, run } = useAction();
-  const save = () =>
-    run(async () => {
-      await api.put(`/attendance/space/${institution}/rules`, { by, low: Number(low), leaveCounts });
-      await done();
-    });
-  return (
-    <Card lift={4} gap={12} style={FORM}>
-      <Tabs items={['Once a day', 'In each subject']} initial={by === 'subject' ? 1 : 0} onChange={(i) => setBy(i ? 'subject' : 'day')} />
-      <Field label="Low below, in percent" value={low} onChangeText={(v) => setLow(v.replace(/\D/g, '').slice(0, 3))} keyboardType="number-pad" />
-      <CheckLine title="Leave counts as absence" on={leaveCounts} onChange={setLeaveCounts} />
-      <Note bad text={error} />
-      <Button title={busy ? 'Saving…' : 'Save'} icon="check" bg={c.green} height={44} off={busy || !low || Number(low) > 100} onPress={save} />
-    </Card>
   );
 }
 

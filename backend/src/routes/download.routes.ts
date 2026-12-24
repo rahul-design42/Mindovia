@@ -10,7 +10,7 @@ import { type Download, readDownload } from '../utils/download';
 /** /api/downloads/<link>: files for a phone's browser. Each maker checks again that the person may have it. */
 const MAKERS: Record<string, (d: Download) => Promise<{ name: string; body: string | Buffer; type?: string; ext?: string }>> = {
   exam: (d) => Insight.file(d.id, d.userId),
-  attendance: (d) => AttendanceService.file(d.id, d.userId, d.more?.month, d.more?.from, d.more?.to),
+  attendance: (d) => AttendanceService.file(d.id, d.userId, d.more?.month, d.more?.from, d.more?.to, d.more?.subjectId),
   fees: (d) => FeesService.file(d.id, d.userId),
   receipt: (d) => FeesService.page(d.id, d.userId)
 };

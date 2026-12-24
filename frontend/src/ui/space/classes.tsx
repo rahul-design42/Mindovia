@@ -1,13 +1,14 @@
 import { useState } from 'react';
-import { View } from 'react-native';
+import { KeyboardAvoidingView, Modal, Platform, Pressable, ScrollView, View } from 'react-native';
 
 import api from '@/services/api';
 import { Note, TINTS, useAction, useLoad, Waiting } from '@/ui/data';
 import { plural } from '@/ui/exams';
 import { Icon } from '@/ui/icons';
+import { RadioCards } from '@/ui/inputs';
 import { Button, Card, Col, Field, go, Link, Press, Row, T, Tag, Tile } from '@/ui/kit';
 import { c } from '@/ui/theme';
-import { FORM, Grid } from '@/ui/wide';
+import { Grid } from '@/ui/wide';
 
 import { AddRow, can, Quiet, type Space } from './shared';
 
@@ -35,6 +36,7 @@ export function Classes({ space, adding: controlledAdding, setAdding: controlled
   const setAdding = controlledSetAdding ?? setLocalAdding;
   const [name, setName] = useState('');
   const [section, setSection] = useState('');
+  const [attendanceBy, setAttendanceBy] = useState<'class' | 'subject'>('class');
   const { busy, error: problem, run } = useAction();
   const { student, may } = can(space);
   const staff = may('classes.create');
@@ -46,34 +48,69 @@ export function Classes({ space, adding: controlledAdding, setAdding: controlled
     });
   const create = () =>
     run(async () => {
-      const made = (await api.post('/classes', { institutionId: space._id, name, section })).data.data;
+      const made = (await api.post('/classes', { institutionId: space._id, name, section, attendanceBy })).data.data;
       setName('');
       setSection('');
+      setAttendanceBy('class');
       setAdding(false);
       go('classDetail', { id: made._id });
     });
   if (!data) return <Waiting error={error} retry={reload} />;
   return (
     <>
-      {!staff ? null : adding ? (
-        <Card lift={4} gap={10} style={FORM}>
-          <Field label="Class name" value={name} onChangeText={setName} maxLength={80} autoFocus />
-          <Field
-            label="When it meets, if fixed"
-            value={section}
-            onChangeText={setSection}
-            maxLength={80}
-            placeholder="For example: Mon Wed Fri, 10 am"
-          />
-          <Note bad text={problem} />
-          <Row gap={10}>
-            <Button title="Cancel" height={42} flex onPress={() => setAdding(false)} />
-            <Button title={busy ? 'Opening…' : 'Open class'} icon="check" bg={c.green} height={42} flex off={busy || !name.trim()} onPress={create} />
-          </Row>
-        </Card>
-      ) : data.length === 0 ? (
-        <AddRow title="New class" onPress={() => setAdding(true)} />
-      ) : null}
+      {staff && data.length === 0 ? <AddRow title="New class" onPress={() => setAdding(true)} /> : null}
+      <Modal
+        visible={!!staff && adding}
+        transparent
+        animationType="fade"
+        statusBarTranslucent
+        onRequestClose={() => (busy ? undefined : setAdding(false))}
+      >
+        <Pressable
+          accessible={false}
+          style={{ flex: 1, backgroundColor: 'rgba(26,26,26,0.45)', justifyContent: 'center', padding: 20 }}
+          onPress={() => (busy ? undefined : setAdding(false))}
+        >
+          <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined} style={{ width: '100%', maxWidth: 440, alignSelf: 'center', maxHeight: '90%' }}>
+            <Pressable accessible={false}>
+              <ScrollView keyboardShouldPersistTaps="handled" showsVerticalScrollIndicator={false}>
+                <Card lift={6} pad={[18, 18]} gap={12}>
+                  <T size={20} lh={26} w={800} heading>
+                    New class
+                  </T>
+                  <Field label="Class name" value={name} onChangeText={setName} maxLength={80} autoFocus />
+                  <Field
+                    label="When it meets, if fixed"
+                    value={section}
+                    onChangeText={setSection}
+                    maxLength={80}
+                    placeholder="For example: Mon Wed Fri, 10 am"
+                  />
+                  <Col gap={6}>
+                    <T size={14} lh={18} w={700}>
+                      Attendance
+                    </T>
+                    <RadioCards
+                      label="Attendance mode"
+                      initial={attendanceBy === 'subject' ? 1 : 0}
+                      onChange={(i) => setAttendanceBy(i === 1 ? 'subject' : 'class')}
+                      items={[
+                        { icon: 'people', title: 'Complete class', note: 'One attendance sheet for the entire class' },
+                        { icon: 'book', title: 'Per subject', note: 'Each subject maintains its own attendance' },
+                      ]}
+                    />
+                  </Col>
+                  <Note bad text={problem} />
+                  <Row gap={10}>
+                    <Button title="Cancel" height={44} flex off={busy} onPress={() => setAdding(false)} />
+                    <Button title={busy ? 'Opening…' : 'Open class'} icon="check" bg={c.green} height={44} flex off={busy || !name.trim()} onPress={create} />
+                  </Row>
+                </Card>
+              </ScrollView>
+            </Pressable>
+          </KeyboardAvoidingView>
+        </Pressable>
+      </Modal>
       {student ? <Link title="I have a class code" onPress={() => go('joinCode')} style={{ alignSelf: 'flex-start' }} /> : null}
       <Note bad text={join.error} />
       {data.length === 0 ? <Quiet text={student ? 'You are not in a class yet.' : 'No classes yet.'} /> : null}

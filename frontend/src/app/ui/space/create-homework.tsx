@@ -31,7 +31,10 @@ export default function CreateHomeworkScreen() {
     : list.data?.classes.filter((k) => k.teaches);
   return (
     <Screen>
-      <Header title={homework ? 'Change homework' : 'Give homework'} />
+      <Header
+        title={homework ? 'Change homework' : 'Give homework'}
+        subtitle={classId && subject && !homework ? [subject, classes?.find((k) => k._id === classId)?.name].filter(Boolean).join(' · ') : undefined}
+      />
       {!classes ? (
         <Body>
           <Waiting
@@ -74,16 +77,18 @@ function Form({ classes, wanted, wantedSubject, old }: { classes: TaughtClass[];
   return (
     <>
       <Body>
-        <ClassAndSubject
-          classes={classes}
-          classId={classId}
-          subject={subject}
-          onClass={(next) => {
-            setClassId(next);
-            setSubject('');
-          }}
-          onSubject={setSubject}
-        />
+        {!(wanted && wantedSubject && !old) ? (
+          <ClassAndSubject
+            classes={classes}
+            classId={classId}
+            subject={subject}
+            onClass={(next) => {
+              setClassId(next);
+              setSubject('');
+            }}
+            onSubject={setSubject}
+          />
+        ) : null}
         <Field label="Title" value={title} onChangeText={setTitle} maxLength={150} />
         <Field
           label="What to do"
